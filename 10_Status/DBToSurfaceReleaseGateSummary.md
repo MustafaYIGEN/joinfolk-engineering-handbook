@@ -87,3 +87,14 @@ The next authorized audit actions are:
 5. run the polling-contract technical verification wave
 
 No implementation wave is authorized before those remaining evidence gaps are reviewed.
+
+## Wave 10G corrective chain repair
+
+- Status: BLOCKED - local corrective chain reconstructed; production apply remains unauthorized.
+- Classification: `JOINFOLK_WAVE10G_ROLLBACK_OR_BASELINE_BINDING_INSUFFICIENT`
+- Evidence: `C:\dev\joinfolk-evidence\joinfolk-finalization-master\run_20260804_233957\waves\10G_CORRECTIVE_CHAIN_CONCURRENCY_IDEMPOTENCY_REPAIR`
+- Repairs: shared event mutation lock, nullable lifecycle authorization, atomic lifecycle dual-write, canonical commerce normalization, SHA256 idempotency fingerprint/conflict path, persisted active-mobile purchase intents.
+- Blockers: Wave 10D did not capture the exact lifecycle ACL set required for hash-bound rollback; full capacity-mutating path inventory remains separate.
+- Production SQL/write/apply: none.
+- UI Finalization: blocked.
+- Runtime concurrency/rollback PASS: not claimed.

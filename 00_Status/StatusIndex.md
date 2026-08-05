@@ -272,3 +272,14 @@ Evidence:
 - C38 diff/untracked review: C:\dev\joinfolk-evidence\broad-launch-readiness-audit-v1\c38-issue-tickets-from-order-diff-and-untracked-review-20260804_115649\c38_final_result.json
 - C39F forensic: C:\dev\joinfolk-evidence\broad-launch-readiness-audit-v1\c39f-issue-tickets-from-order-scoped-add-false-negative-forensic-20260804_120819\c39f_final_result.json
 <!-- C39_ISSUE_TICKETS_FROM_ORDER_BODY_ALIGNMENT_STATUS_END -->
+
+## Wave 10G corrective chain repair
+
+- Status: BLOCKED - local corrective chain reconstructed; production apply remains unauthorized.
+- Classification: `JOINFOLK_WAVE10G_ROLLBACK_OR_BASELINE_BINDING_INSUFFICIENT`
+- Evidence: `C:\dev\joinfolk-evidence\joinfolk-finalization-master\run_20260804_233957\waves\10G_CORRECTIVE_CHAIN_CONCURRENCY_IDEMPOTENCY_REPAIR`
+- Repairs: shared event mutation lock, nullable lifecycle authorization, atomic lifecycle dual-write, canonical commerce normalization, SHA256 idempotency fingerprint/conflict path, persisted active-mobile purchase intents.
+- Blockers: Wave 10D did not capture the exact lifecycle ACL set required for hash-bound rollback; full capacity-mutating path inventory remains separate.
+- Production SQL/write/apply: none.
+- UI Finalization: blocked.
+- Runtime concurrency/rollback PASS: not claimed.
