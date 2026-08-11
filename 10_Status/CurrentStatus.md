@@ -420,3 +420,15 @@ EVENT-VISUAL-01 is now frozen at the decision layer, but implementation and rele
 | POSTER_VIDEO_DOMAIN_OVERALL | OPEN | Decision is accepted, but parity, entitlement, and processing remain open. |
 
 See [EventVisualStatusGates.md](EventVisualStatusGates.md) for the canonical gate record.
+
+## 38. Release Completion Item07 Inventory Concurrency
+
+Release Completion V1 Item07, `inventory race and concurrency proof`, is closed from the durable production and postverify evidence recorded in [Item07InventoryConcurrencyProofCloseout.md](Item07InventoryConcurrencyProofCloseout.md).
+
+The canonical sellable-inventory field is `public.event_ticket_products_v1.capacity`, with numeric zero meaning sold out. `public.events.max_tickets_per_buyer` remains an independent per-buyer limit, and legacy `public.events.capacity` is excluded from canonical product-inventory arithmetic.
+
+All six Item07 gaps are closed, all eight concurrency-proof criteria pass, migration `20260811100000` is durably applied and nonreusable, and Items04–06 remain closed. The postverify runner's missing marker was a local `MARKER_TEXT_DRIFT` false negative; preserved read-only evidence completed 12 of 12 facts with no failures.
+
+The Golden Windows PowerShell harness, including the actual postverify SQL-to-FakePsql-to-runner marker contract, is mandatory for production-capable workflows in Items08–13.
+
+The controlling launch ledger is now 7/13 closed. Item08, `push delivery device UAT`, remains the next existing item and was not started by the Item07 closeout.
