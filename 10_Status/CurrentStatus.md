@@ -444,3 +444,15 @@ The dispatcher reported two registered targets. Because no duplicate visible not
 This closes the server-push device-visibility gate only. Separate local-reminder device acceptance and legacy RPC rollout gates remain governed independently, so the broader notification domain remains conditional.
 
 The controlling launch ledger is now 8/13 closed. Item09, `auth email and dashboard recovery UAT`, is the next existing item and was not started by the Item08 closeout.
+
+## 40. Post-Item08 Normal Push Pipeline Sanity
+
+The scoped aggregate-only production observation `I08-NORMAL-PUSH-20260812T084103536Z-bc108cec` completed in a read-only transaction with explicit rollback. The cron was active with 1,440 successful and zero failed executions in the bounded 24-hour window, both due-backlog samples were zero, no in-flight or recent failed delivery existed, and a current successful batch response was observed.
+
+The binding classification is `NORMAL_PUSH_PIPELINE_CURRENTLY_HEALTHY_PAST_OUTAGE_UNRESOLVED`. No current defect or repair requirement is proven; the historical outage root cause remains `UNRESOLVED_NON_BLOCKING`. Item08 remains closed and the launch counter remains 8/13.
+
+## 41. Release Completion Item09 Auth Email and Dashboard Recovery UAT
+
+Existing Item09, `auth email and dashboard recovery UAT`, is now active. Its accepted contract remains browser-first on `https://join-folk.com`: password recovery completes at `/auth/reset-password`, confirmation completes at `/auth/verified`, and `app.join-folk.com` is not an auth-email host.
+
+The current blocker is `browser-first recovery UAT incomplete`. The scoped closure work is token-bearing browser reset UAT (valid, expired, invalid, already-used where distinguishable, and network failure), explicit post-success CTA behavior, dashboard sign-in with the recovered password, legacy-native recovery isolation, normal onboarding regression, and rollout-safe cleanup proof. No production mutation or cleanup is authorized by starting this UAT.
