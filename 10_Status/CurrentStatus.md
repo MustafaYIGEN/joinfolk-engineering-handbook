@@ -462,3 +462,13 @@ Substantial physical-iPhone UAT subsequently proved that the recovery email open
 Those two browser-only defects are now repaired and deployed from clean production-branch commits: JoinFolk platform `5a16882584eecb4b82134cae7ee911c490c37ad0` and dashboard `239cad8979bcd14438ba4b2b476eafd00965e6ea`. Twelve focused deterministic gates pass, both production login surfaces expose the canonical recovery request, and `/auth/forgot-password` is live. No database, Auth configuration, AASA, mobile, onboarding, or general dashboard redesign change was made.
 
 Item09 remains blocked only on the minimal post-patch operator recheck. Its gate is `ITEM09_SCOPED_PATCH_DEPLOYED_OPERATOR_RECHECK_REQUIRED`, blocker `MINIMAL_ITEM09_POSTPATCH_BROWSER_UAT_PENDING`, and next action `RUN_MINIMAL_ITEM09_POSTPATCH_BROWSER_UAT`. The launch counter remains 8/13 and Item10 has not started.
+
+The hash-bound minimal operator recheck subsequently passed all nine browser-production observations. Item09 is closed at `ITEM09_AUTH_RECOVERY_PRODUCTION_CLOSED`; the launch counter is 9/13. No database connection or write was used for the closeout.
+
+## 42. Release Completion Item10 Account Deletion and Data Retention
+
+Existing Item10, `account deletion and data retention`, is now started from the controlling ledger and binds to LB-019 / RR-GAP-020 / BLR-007 and the existing [PP-03 Account Deletion / Data Request Decision Pack](../08_PatchPlans/PP03AccountDeletionDataRequestDecisionPack.md).
+
+The narrow current-source check found no self-service account-deletion, erasure, data-export, or privacy-request implementation signal superseding the canonical evidence. PP-03 remains decision-first and expressly does not authorize code, SQL, production deletion, or export work.
+
+Item10 is `IN_PROGRESS` at `ITEM10_ACCOUNT_DELETION_DATA_RETENTION_PRODUCT_LEGAL_DECISION_REQUIRED`. The concrete blocker is `PRODUCT_LEGAL_ACCOUNT_DELETION_MODEL_DECISION_REQUIRED`; the next action is `OBTAIN_ITEM10_PRODUCT_LEGAL_ACCOUNT_DELETION_DECISION`. Required decisions include the deletion model, data-request/export stance, per-domain retention/redaction taxonomy, treatment of hosted events/sole-host ownership/pending transfers/issued tickets/orders/audit records, and support privacy-request ownership.
