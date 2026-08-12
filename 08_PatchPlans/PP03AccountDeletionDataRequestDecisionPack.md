@@ -2,14 +2,22 @@
 
 ## 1. Metadata
 
-- Status: Draft
-- Version: 0.2
+- Status: Product model accepted; domain implementation contract incomplete
+- Version: 0.3
 - Owner: Mustafa / JoinFolk
 - Last reviewed: TBD
 - Source confidence: Handbook audit synthesis only
 - canonical: false
 - Execution status: Not executed
 - Legal status: Engineering planning only; not legal advice
+
+## 1.1 Item10 Accepted Product Model and Readiness Verification (2026-08-12)
+
+The product owner accepted an in-app self-service account-deletion control backed by domain-scoped erasure, redaction, suppression, or minimum-necessary retention. Blanket retention, a default 30-day deletion grace period, and a deactivation-only implementation are rejected. Data export V1 is support-mediated; self-service export is deferred.
+
+Read-only implementation verification reviewed all 24 domains in section 12. Current source has no account-level deletion/erasure authority, no deletion preflight or idempotency contract, no in-app deletion entry, and no support-mediated export process beyond a general support contact. Tracked schema has compatible cascades for some user-private data, but venue, ticket, reservation, message, older social-graph, host-transfer, diagnostics, storage, commerce, and audit domains cannot be treated as one implicit auth-user cascade.
+
+Before implementation authorization, the exact behavior must be bound for: active sole-host events/venues/pending transfers; retained commerce/ticket/claim/reservation fields and durations; media-object deletion versus retained event/business assets; deleted-account messaging semantics; minimum-necessary diagnostics/audit/moderation/support records; and support-mediated export ownership. Exact current production foreign-key/delete actions, profile/auth topology, storage policies, privacy-sensitive relation inventory, and durable commerce dependencies also require a definition-only read-only binding. No production connection or write was used for this verification.
 
 ## 2. Purpose
 
