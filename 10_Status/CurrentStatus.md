@@ -353,7 +353,7 @@ Notification delivery has moved to a conditional pass state, not a final close.
 | SERVER_PUSH_AUTHORIZATION | PASS | push-dispatch requires the dispatch secret before service-role access. |
 | SERVER_PUSH_POLICY_ENFORCEMENT | PASS | Reminder notifications are excluded from server push. |
 | SERVER_PUSH_PROVIDER_DISPATCH | PASS | Guarded Expo dispatch and dead-token cleanup are recorded. |
-| SERVER_PUSH_DEVICE_VISIBILITY | DEVICE_UAT_REQUIRED | Closed-app visible receipt still needs explicit device evidence unless separately proven. |
+| SERVER_PUSH_DEVICE_VISIBILITY | PASS | Item08 production UAT proved visible correlated server-push receipt on a physical iPhone while JoinFolk was terminated. |
 | LOCAL_REMINDER_IMPLEMENTATION | IMPLEMENTED_NOT_RELEASED | Local reminder scheduling exists but is not yet accepted as released device evidence. |
 | LOCAL_REMINDER_DEVICE_DELIVERY | DEVICE_UAT_REQUIRED | Closed-app reminder delivery must be confirmed on device. |
 | LEGACY_NOTIFICATION_RPC_PHASE_B | ROLLOUT_DEPENDENT | Legacy authenticated RPC access remains temporary during installed-client rollout. |
@@ -432,3 +432,15 @@ All six Item07 gaps are closed, all eight concurrency-proof criteria pass, migra
 The Golden Windows PowerShell harness, including the actual postverify SQL-to-FakePsql-to-runner marker contract, is mandatory for production-capable workflows in Items08–13.
 
 The controlling launch ledger is now 7/13 closed. Item08, `push delivery device UAT`, remains the next existing item and was not started by the Item07 closeout.
+
+## 39. Release Completion Item08 Push Delivery Device UAT
+
+Release Completion V1 Item08, `push delivery device UAT`, is closed from the privacy-safe physical-device evidence recorded in [Item08PushDeliveryDeviceUATCloseout.md](Item08PushDeliveryDeviceUATCloseout.md).
+
+The guarded production `push-dispatch → Expo → APNs` path returned `sent`, and a physical iPhone visibly received the exactly correlated notification while JoinFolk was terminated. The earlier manual `401 UNAUTHORIZED` was caused by submitting a displayed secret digest rather than the actual Vault secret; no production secret drift, authentication defect, rotation requirement, or configuration patch was proven.
+
+The dispatcher reported two registered targets. Because no duplicate visible notification was observed and Item08 does not require single-token cardinality, this remains a non-blocking token-hygiene observation.
+
+This closes the server-push device-visibility gate only. Separate local-reminder device acceptance and legacy RPC rollout gates remain governed independently, so the broader notification domain remains conditional.
+
+The controlling launch ledger is now 8/13 closed. Item09, `auth email and dashboard recovery UAT`, is the next existing item and was not started by the Item08 closeout.
