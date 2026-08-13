@@ -511,3 +511,15 @@ The canonical account-deletion Edge source had regressed locally to its pre-CORS
 Current source-ahead states are explicit: platform/database include parked Item11 local-only work, dashboard contains later local source, and mobile contains later local source. Public web and Edge are aligned with known production evidence. None of these classifications fabricates a deployment.
 
 The controlling ledger is 12/13 closed with one remaining. Item11 remains BLOCKED_EXTERNAL_DEPENDENCY_LEGAL_ENTITY_FORMATION_AND_LEGAL_REVIEW, Item12 remains closed, and Item11 work does not resume until its recorded maturity trigger is satisfied. See Item13CrossRepoDeploymentSourceRootProvenance.md.
+
+## 47. Launch Completion V2 Product Surface and Runtime Truth Map
+
+The one-time Launch Completion V2 truth map is frozen at 8264923282725F18753D099A945748AE5D8B294A76038D11A0C2DF01B22C0D7E. It adds the operator's product/runtime/UX/UI/public-surface/lint/taxonomy bar without reopening Release Completion Items 01-10, 12, or 13 and without invalidating parked Item11.
+
+The baseline contains 116 launch-relevant surfaces (83 source-traced complete, 6 functionally broken, 13 UX incomplete, 8 UI incomplete, and 6 missing required surfaces), 46 capability nodes (25 connected, 5 broken, 6 missing UI, 3 unresolved, and 7 internal-only), and 33 stable issues: 8 P0, 17 P1, 4 P2, and 4 P3. Source-traced completion is not a production UAT claim.
+
+The initial P0 wave binds the observed City Memory Wall and free-ticket wallet failures plus the discovered profile-visibility ACL/client mismatch and the open event-video contract. The seat architecture follows in V2-02. Security/performance snapshot warnings remain unadjudicated until separately authorized production read-only rebinding; they must be fixed or intentionally hash-bound, not blindly zeroed.
+
+Use LaunchCompletionV2ProductSurfaceRuntimeTruthMap.md and the machine-readable V2 ledger. Do not repeat the broad audit. Item11 remains BLOCKED_EXTERNAL_DEPENDENCY_LEGAL_ENTITY_FORMATION_AND_LEGAL_REVIEW. TECHNICAL_PRODUCT_LAUNCH_READY and PUBLIC_LAUNCH_READY remain separate; public readiness cannot pass while Item11 is blocked.
+
+Current gate: JF_LAUNCH_COMPLETION_V2_WAVE_01_P0_FUNCTIONAL_INTEGRITY_READY. The next action is a separate Wave V2-01 gate; it was not started by this baseline.
