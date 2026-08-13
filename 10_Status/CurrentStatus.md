@@ -494,3 +494,9 @@ D01 remains intentionally unbound because the legal entity is not yet formed. Th
 Entity-independent local preparation is complete: paid purchase surfaces remain guarded off; contradictory absolute no-refund copy is removed locally; D09/D10 product-level copy is aligned locally; age behavior is consistent; and a local-only versioned legal-acceptance schema/client foundation is prepared with exact subject binding, document/version/context/timestamp persistence, idempotency, fail-closed configured-version enforcement, and no fabricated approved version. No migration, source, or legal content from this work is deployed.
 
 Item11 is parked at `ITEM11_LEGAL_ENTITY_MATURITY_TRIGGER_WAIT` with status `BLOCKED_EXTERNAL_DEPENDENCY_LEGAL_ENTITY_FORMATION_AND_LEGAL_REVIEW`. Items01-10 remain closed; Item12 may proceed independently. When formation evidence exists, resume from [Item11 Legal Pages, Terms, Privacy, Refund Policy](Item11LegalPagesTermsPrivacyRefundPolicy.md), beginning at Phase 1 rather than restarting discovery.
+
+## 45. Release Completion Item12 CI Build and Typecheck Baseline
+
+Item12, `CI build and typecheck baseline`, is CLOSED. Deterministic lockfile installs, strict typechecks, and canonical non-release builds pass for the platform, independent nested mobile repository, public web, and organizer dashboard. Verification-only GitHub workflows now bind those commands without production secrets, deployment jobs, or masked failures. Local validation executed 12 commands with 12 exit-zero results; remote GitHub Actions was not run and is not required for this closure.
+
+The controlling launch ledger is 11/13 closed with 2 remaining. Item11 remains `BLOCKED_EXTERNAL_DEPENDENCY_LEGAL_ENTITY_FORMATION_AND_LEGAL_REVIEW`; its maturity contract and local-only acceptance foundation are preserved. Item13 is ready only under a separate gate. See [Item12CIBuildTypecheckBaseline.md](Item12CIBuildTypecheckBaseline.md).
