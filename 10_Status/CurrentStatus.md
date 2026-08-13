@@ -500,3 +500,14 @@ Item11 is parked at `ITEM11_LEGAL_ENTITY_MATURITY_TRIGGER_WAIT` with status `BLO
 Item12, `CI build and typecheck baseline`, is CLOSED. Deterministic lockfile installs, strict typechecks, and canonical non-release builds pass for the platform, independent nested mobile repository, public web, and organizer dashboard. Verification-only GitHub workflows now bind those commands without production secrets, deployment jobs, or masked failures. Local validation executed 12 commands with 12 exit-zero results; remote GitHub Actions was not run and is not required for this closure.
 
 The controlling launch ledger is 11/13 closed with 2 remaining. Item11 remains `BLOCKED_EXTERNAL_DEPENDENCY_LEGAL_ENTITY_FORMATION_AND_LEGAL_REVIEW`; its maturity contract and local-only acceptance foundation are preserved. Item13 is ready only under a separate gate. See [Item12CIBuildTypecheckBaseline.md](Item12CIBuildTypecheckBaseline.md).
+## 46. Release Completion Item13 Cross-Repo Deployment and Source-Root Provenance
+
+Item13, cross-repo deployment and source-root provenance, is CLOSED. Canonical production roots are now bound per surface: public web is C:\dev\hostos\apps\web; dashboard is C:\dev\joinfolk-web\dashboard; mobile is the independent nested repository C:\dev\hostos\apps\mobile; database migrations are only C:\dev\hostos\supabase\migrations; and Edge Functions are only C:\dev\hostos\supabase\functions.
+
+The fail-closed validator rejects wrong repositories, the platform root as a mobile deploy source, staging/evidence/quarantine inputs, alternate Cloudflare roots, unknown Supabase targets, unbound identities, and modified tracked deployment inputs. Its 20-case offline suite passes. Item12 CI remains verification-only and contains no deployment command.
+
+The canonical account-deletion Edge source had regressed locally to its pre-CORS bytes while production contained the accepted repair. Item13 restored only the already deployed CORS delta, producing exact SHA-256 8FA55AB465F6C7826B50CFFAE38360E5CCCC5CCB04A83EF93AE32E24EA14AFD5; 14 targeted CORS tests and Deno check pass. No production deployment, connection, migration, or write occurred.
+
+Current source-ahead states are explicit: platform/database include parked Item11 local-only work, dashboard contains later local source, and mobile contains later local source. Public web and Edge are aligned with known production evidence. None of these classifications fabricates a deployment.
+
+The controlling ledger is 12/13 closed with one remaining. Item11 remains BLOCKED_EXTERNAL_DEPENDENCY_LEGAL_ENTITY_FORMATION_AND_LEGAL_REVIEW, Item12 remains closed, and Item11 work does not resume until its recorded maturity trigger is satisfied. See Item13CrossRepoDeploymentSourceRootProvenance.md.
