@@ -523,3 +523,13 @@ The initial P0 wave binds the observed City Memory Wall and free-ticket wallet f
 Use LaunchCompletionV2ProductSurfaceRuntimeTruthMap.md and the machine-readable V2 ledger. Do not repeat the broad audit. Item11 remains BLOCKED_EXTERNAL_DEPENDENCY_LEGAL_ENTITY_FORMATION_AND_LEGAL_REVIEW. TECHNICAL_PRODUCT_LAUNCH_READY and PUBLIC_LAUNCH_READY remain separate; public readiness cannot pass while Item11 is blocked.
 
 Current gate: JF_LAUNCH_COMPLETION_V2_WAVE_01_P0_FUNCTIONAL_INTEGRITY_READY. The next action is a separate Wave V2-01 gate; it was not started by this baseline.
+
+## 48. Launch Completion V2 Wave01 PD-006 / Event Visual Local Completion
+
+PD-006 is operator-accepted and bound: new JoinFolk event videos use the managed Cloudflare Stream pipeline. The launch output contract is H.264 SDR, maximum 1080p, provider-generated thumbnail, managed streaming playback, and a downloadable MP4 derivative. Upload is direct creator-to-Stream through a one-time server-provisioned URL; no provider credential is permitted in a web or mobile client.
+
+`EVENT-VISUAL-001` is locally remediated and awaits a separately authorized scoped production release and UAT. The local architecture uses an authenticated event-video lifecycle function, a distinct signature-verified webhook function, service-role-only provider-state persistence, bounded polling recovery when the webhook is delayed or missed, readiness only after thumbnail/playback/MP4 convergence, retryable provider deletion, and legacy raw-video rendering compatibility. The creator sees upload/processing/ready/failure product states without provider terminology. No provider call, production connection, database write, migration apply, or deployment occurred.
+
+Cloudflare Stream is not yet production-active. Production enablement remains blocked on the intended provider account and owner binding, plan/cost approval, least-privilege API token, webhook secret and callback registration, the hash-bound migration/functions/mobile release projection, provider smoke testing, disposable event-video lifecycle/delete UAT, and the Item11 processor/DPA review at legal-entity maturity. Item11 remains `BLOCKED_EXTERNAL_DEPENDENCY_LEGAL_ENTITY_FORMATION_AND_LEGAL_REVIEW`.
+
+All four Wave V2-01 assigned P0s now have local remediation and require production verification. The next gate is a hash-bound scoped Wave01 production release projection that excludes unrelated parked Item11 source-ahead work. Wave V2-02 has not started.

@@ -167,3 +167,9 @@ Authoritative question source: `item11_legal_product_review_preparation_v1.json`
 ## Governance routing while waiting
 
 Item11 is parked, not failed and not closed. Continue Item12 under a separate gate. When actual formation evidence exists, return here and execute Phase 1. Do not restart Item11 discovery and do not reopen Items01-10.
+
+## Cloudflare Stream processor maturity link (PD-006)
+
+The product architecture for new event-video derivatives is bound to `CLOUDFLARE_STREAM` under the managed Stream operating model. This is a technical/product fact only; it is not evidence of a current contracting legal entity, DPA approval, processor-law disclosure approval, or production enablement.
+
+At Item11 maturity Phase 1/2, bind the actual Cloudflare account owner and contracting product/entity, current processor/subprocessor facts, applicable international-transfer terms, and DPA/legal wording. `PROCESSOR_LEGAL_DPA_FINAL_BINDING=PENDING_ACTUAL_LEGAL_ENTITY_AND_EXTERNAL_LEGAL_REVIEW`. Item11 status is unchanged.

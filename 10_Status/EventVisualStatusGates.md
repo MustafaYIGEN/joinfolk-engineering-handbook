@@ -42,3 +42,24 @@ This status gate record captures the accepted JoinFolk event-visual product deci
 - public canonical derivative processing;
 - dashboard video creation parity;
 - cross-surface compatibility and UAT.
+
+## 6. Launch Completion V2 PD-006 continuation (2026-08-14)
+
+PD-006 is now `OPERATOR_ACCEPTED_BOUND` with:
+
+- provider: `CLOUDFLARE_STREAM`;
+- operating model: `MANAGED_CLOUDFLARE_STREAM_PIPELINE`;
+- direct creator upload via a server-created one-time URL;
+- H.264 SDR output, maximum 1080p;
+- provider-generated canonical thumbnail;
+- Stream-managed playback and required downloadable MP4 derivative;
+- signed webhook acceleration plus bounded server polling recovery;
+- private media signed access when the event visibility contract requires it;
+- no permanent Supabase raw-video duplicate for new uploads;
+- server-authorized delete propagation to the provider.
+
+Local implementation is complete for `EVENT-VISUAL-001` and is not production-active. `READY` requires thumbnail, playback, and MP4 references. Provider asset IDs and lifecycle state are service-role-only. Clients receive no Cloudflare credential or provider asset ID. A signature-only webhook is isolated from the authenticated lifecycle function, and legacy Supabase raw video remains renderable/deletable through the prior safe path.
+
+Production prerequisites are: provider account/owner binding; operator plan/cost approval; least-privilege API token; webhook secret and callback registration; migration/function/mobile release authorization; non-destructive provider smoke test; disposable event-video upload/ready/playback UAT; and delete-propagation UAT. Provider legal/DPA binding remains linked to the Item11 legal-entity maturity gate.
+
+Current local gate result: `LOCAL_REMEDIATION_PASS_PRODUCTION_VERIFY_REQUIRED`. Do not claim Cloudflare Stream is production-enabled until the separate deployment and UAT gate passes.
