@@ -2,18 +2,18 @@
 
 ## 1. Metadata
 
-- Status: Draft
-- Version: 0.2
+- Status: Mixed — canonical terminal free-ticket lifecycle; broader ticketing areas remain Draft
+- Version: 0.3
 - Owner: Mustafa / JoinFolk
-- Last reviewed: TBD
-- Source confidence: User-stated + Prior audit summary
-- canonical: false
+- Last reviewed: 2026-08-23
+- Source confidence: Terminal production acceptance evidence + tracked migrations/source + prior audit summary
+- canonical: true for Section 23; false for explicitly deferred broader areas
 
 ## 2. Purpose
 
-This document is a platform-level draft specification for the JoinFolk Ticketing System.
+This document is the platform-level specification for the JoinFolk Ticketing System. Section 23 is the canonical, production-proven free-ticket lifecycle accepted by `FUNC-TICKET-001`; the remaining draft sections continue to track broader ticketing areas that were not proven by that closure.
 
-It records known ticketing concepts, known risk areas, and areas that must be verified before any behavior is treated as accepted or canonical. It does not define exact ticketing schema, ticket product schema, ownership rules, lifecycle/status flows, purchase/request/claim/gift/transfer behavior, check-in behavior, staff scanner behavior, RPC contracts, RLS policies, product-section mapping behavior, or public sharing behavior.
+It records known ticketing concepts, accepted authority boundaries, known risk areas, and areas that still require verification. Any older “unknown” statement in this document is superseded only for the terminal free-ticket slice explicitly defined in Section 23; it continues to apply to paid commerce, transfer/gift, public sharing, and other unaccepted behavior.
 
 ## 3. Ticketing System Definition
 
@@ -139,7 +139,7 @@ Prior project context mentioned tables or concepts such as:
 - `tickets`
 - `event_ticket_products_v1`
 
-Prior audit/project context mentioned RPC or RPC-like names related to ticketing. These names are known concepts only and are not accepted canonical schema or RPC contracts until verified.
+Prior audit/project context mentioned RPC or RPC-like names related to ticketing. Names outside the terminal contract remain concepts only until verified. The production-proven terminal contract in Section 23 binds `public.tickets`, commerce order/line/issuance provenance, scanner state, and `public.undo_checkin_ticket_v2`.
 
 Known RPC/RPC-like concept names:
 
@@ -163,16 +163,16 @@ Unknown / needs verification:
 
 ## 7. Non-Accepted Ticketing Areas
 
-The following areas are not accepted yet:
+The following areas are not accepted yet except for the bounded terminal free-ticket lifecycle in Section 23:
 
 - Exact ticketing schema.
 - Exact ticket product schema.
 - Exact ticket ownership model.
 - Exact wallet ownership model.
-- Exact ticket lifecycle/status flow.
-- Exact purchase/request/claim/gift/transfer behavior.
-- Exact check-in behavior.
-- Exact staff scanner behavior.
+- Ticket lifecycle/status behavior outside the accepted `valid -> checked_in -> valid` scan/Undo slice.
+- Paid purchase, request, claim, gift, and transfer behavior. Free acquisition is accepted only as specified in Section 23.
+- Check-in behavior outside the accepted staff scan contract.
+- Staff scanner behavior outside the accepted event-bound QR scan contract.
 - Exact ticketing RPC contracts.
 - Exact ticketing RLS policies.
 - Exact product-section mapping behavior.
@@ -198,7 +198,7 @@ Unknown / needs verification:
 - Whether ticket lifecycle state affects commerce, reservations, notifications, or venue/business tools.
 - Whether lifecycle/status is represented in frontend state, backend schema, RPC behavior, or RLS policies.
 
-No exact ticket statuses are accepted in this draft.
+For the terminal free-ticket slice, `valid` and `checked_in` and the scan/Undo transitions between them are accepted in Section 23. Statuses and transitions outside that slice remain unaccepted here.
 
 ## 9. Ticket Products Draft
 
@@ -243,7 +243,7 @@ No exact ticket ownership or wallet ownership behavior is accepted in this draft
 
 Known facts:
 
-- Exact purchase/request/claim/gift/transfer behavior is not accepted yet.
+- Paid purchase, request, claim, gift, and transfer behavior is not accepted yet. The amount-due-zero free acquisition path is accepted in Section 23.
 - Ticketing behavior may interact with commerce, reservations, wallet/ownership, notifications, and public sharing.
 
 Unknown / needs verification:
@@ -258,7 +258,7 @@ Unknown / needs verification:
 - Which backend/RPC/RLS rules enforce each flow.
 - Whether these flows affect ticket lifecycle/status, ownership, wallet, reservations, notifications, commerce, check-in, staff scanner, or public sharing.
 
-No purchase/request/claim/gift/transfer behavior is accepted in this draft.
+The free acquisition behavior in Section 23 is accepted. Paid purchase/provider integration, request, claim, gift, and transfer behavior remains outside this acceptance.
 
 ## 12. Check-in / Staff Scanner Draft
 
@@ -271,7 +271,7 @@ Known facts:
 
 Unknown / needs verification:
 
-- Exact check-in behavior.
+- Check-in behavior outside the event-bound QR scan and canonical ticket-state transition accepted in Section 23.
 - Exact staff scanner behavior.
 - Exact ticket queue behavior.
 - Which viewer roles may check in tickets.
@@ -280,7 +280,7 @@ Unknown / needs verification:
 - Exact RPC contracts for ticket queue and check-in behavior.
 - Exact RLS policies for ticket queue and check-in behavior.
 
-No exact check-in or staff scanner behavior is accepted in this draft.
+The bounded production behavior in Section 23 is accepted. Other scanner modes and check-in behavior remain subject to targeted verification.
 
 ## 13. Ticket / Product-Section Mapping Relationship
 
@@ -420,7 +420,12 @@ Unknown / needs verification:
 
 ### Mobile
 
-Unknown / needs verification:
+Accepted terminal ticket behavior:
+
+- Host Undo is reachable through `Control -> Host Event -> Ticket Queue -> checked-in ticket -> Undo`.
+- The existing backend RPC remains authoritative; client visibility, confirmation, pending state, refresh, and normalized errors are UX responsibilities.
+
+Unknown / needs verification outside that accepted slice:
 
 - Whether mobile supports ticketing tools.
 - Whether mobile consumes ticket data, ticket products, ownership/wallet data, reservation data, check-in data, scanner data, notifications, public sharing data, or product-section mapping data.
@@ -432,10 +437,11 @@ Known facts:
 
 - Dashboard may support ticketing/product management.
 - Dashboard audit found ticket/product-section mapping as a high-risk area.
+- The owner-oriented ticket route `/events/:id/tickets` exposes Undo only when `row.ticket_status === "checked_in"` and calls the canonical backend authority.
 
 Unknown / needs verification:
 
-- Exact dashboard route/component/service ownership for ticketing tools.
+- Dashboard route/component/service ownership outside the accepted `/events/:id/tickets` Undo slice.
 - Exact dashboard ticket product management behavior.
 - Exact dashboard product-section mapping behavior.
 - Exact dashboard reservation, ownership, check-in, staff scanner, notification, or public sharing behavior related to ticketing.
@@ -529,7 +535,7 @@ Risks to verify:
 
 ## 19. Current Known Implementation
 
-Current accepted implementation knowledge is limited to the facts in this draft:
+Current accepted implementation includes the terminal free-ticket slice in Section 23 and the following broader facts:
 
 - Ticketing is a JoinFolk product domain.
 - Commerce model may include ticketing.
@@ -540,7 +546,7 @@ Current accepted implementation knowledge is limited to the facts in this draft:
 - Check-in authority is security-sensitive.
 - Staff scanner authority is security-sensitive.
 - Prior project context mentioned tables or concepts such as `tickets` and `event_ticket_products_v1`.
-- Prior context mentioned RPC or RPC-like ticketing names, but none are accepted canonical contracts.
+- RPC-like names outside Section 23 remain unaccepted until separately verified.
 
 Unknown / needs verification:
 
@@ -554,10 +560,9 @@ The following must be verified before v1.0:
 - Exact ticket product schema.
 - Exact ticket ownership model.
 - Exact wallet ownership model.
-- Exact ticket lifecycle/status flow.
-- Exact purchase/request/claim/gift/transfer behavior.
-- Exact check-in behavior.
-- Exact staff scanner behavior.
+- Ticket lifecycle/status behavior outside the accepted free acquisition, scan, and Undo transitions.
+- Paid purchase/provider, request, claim, gift, and transfer behavior.
+- Check-in and scanner modes outside the accepted event-bound QR path.
 - Exact ticketing RPC contracts.
 - Exact ticketing RLS policies.
 - Exact product-section mapping behavior.
@@ -593,20 +598,20 @@ Ticketing System v1.0 can be accepted only after verification establishes:
 - Accepted security-sensitive enforcement boundaries.
 - Accepted maintainability ownership for routes, components, services, backend contracts, RLS, ownership, check-in, scanner, commerce, reservations, notifications, and public sharing.
 
-Until these criteria are met, this document remains non-canonical.
+Until these broader criteria are met, the document remains mixed-status. Section 23 is canonical and must not be downgraded by unresolved adjacent areas.
 
 ## 22. Open Questions
 
 - What is the accepted ticketing schema?
 - What is the accepted ticket product schema?
-- What are the accepted ticket lifecycle statuses and transitions?
+- What additional ticket lifecycle statuses and transitions are needed beyond the accepted `valid -> checked_in -> valid` slice?
 - What is the accepted ticket ownership model?
 - What is the accepted wallet ownership model?
 - How do ticket ownership and wallet ownership relate?
-- Which purchase, request, claim, gift, or transfer flows are accepted product behavior?
+- Which paid purchase, request, claim, gift, or transfer flows should become accepted product behavior? The free path is already bounded by Section 23.
 - Which viewer roles can access tickets, manage ticket products, change ownership, check in tickets, or use staff scanner behavior?
-- What is the accepted check-in behavior?
-- What is the accepted staff scanner behavior?
+- What additional check-in behavior is required beyond the accepted event-bound QR scan?
+- What additional staff scanner modes require acceptance?
 - What is the accepted ticket queue behavior?
 - What is the accepted ticket/product-section mapping behavior?
 - Which backend/RPC/RLS rules enforce ticket/product-section mapping?
@@ -618,3 +623,90 @@ Until these criteria are met, this document remains non-canonical.
 - What ticketing data, products, availability, ownership, reservation, commerce, venue/business, check-in, or scanner information can be publicly shared?
 - What dashboard routes, components, and services own ticketing/product management?
 - Which surfaces support ticketing today: mobile, dashboard, web/public, staff scanner, and Supabase backend?
+
+## 23. Canonical Terminal Free-Ticket Lifecycle — FUNC-TICKET-001
+
+### Scope and authority
+
+This section is canonical for the shared production free-ticket path. It is not event-, seat-, or user-specific. Seat `C5` was only the production acceptance canary and must never appear in product logic.
+
+Authority follows the JoinFolk governance hierarchy: terminal production logs/final evidence, hashed evidence artifacts, tracked commits and migrations, this Handbook contract, local source inspection, then memory or inference. The Handbook records stable architecture; the evidence artifact proves the specific production execution.
+
+### Canonical flow
+
+```text
+event
+  -> event ticket product
+  -> commerce order
+  -> commerce order line
+  -> commerce issuance
+  -> ticket
+  -> reserved seat binding when applicable
+  -> public.tickets.code QR authority
+  -> event-scoped staff scan
+  -> checked_in
+  -> optional safe Undo
+  -> valid
+```
+
+For an amount due of zero, the order and ticket issuance path completes without an external payment provider. Paid `amount_due > 0` behavior and payment-provider integration were not proven by `FUNC-TICKET-001`; they remain separately scoped and must stay payment-gated.
+
+### Provenance and identity
+
+Ticket issuance provenance is carried by:
+
+- `public.tickets.source_order_id`: the originating commerce order.
+- `public.tickets.source_order_line_id`: the canonical `public.commerce_order_lines.id` that binds product and line identity.
+- `public.tickets.source_issuance_id`: the canonical `public.commerce_order_issuances.id` that binds the issuance attempt/ledger identity.
+
+Reserved tickets retain event, product, section, seat ID, and seat-label binding. QR authority remains `public.tickets.code`; clients may render its product URI but documentation and operational evidence must not disclose actual ticket codes.
+
+### Check-in and Undo authority
+
+Primary check-in persistence is `public.tickets.status` plus `public.tickets.checked_in_at`; `checked_in_by` records the actor where applicable. A successful staff scan transitions an event-bound valid ticket to `checked_in`. A separate `public.checkin_proofs` row is not mandatory for the production staff scanner path. `checkin_proofs` is optional/shareable proof infrastructure, not the primary check-in state authority.
+
+The canonical Undo mutation is `public.undo_checkin_ticket_v2`. It must:
+
+- transition `checked_in -> valid`;
+- clear `checked_in_at`, `checked_in_by`, and `receipt_token`;
+- refresh `updated_at` using the canonical timestamp convention;
+- delete an optional proof only with the exact `ticket_id + event_id` predicate;
+- treat a missing ticket-specific proof as a valid no-op; and
+- never broaden deletion to `event_id + user_id + method` or delete another ticket's proof.
+
+`public.remove_ticket_checkin_proof_v1` is shared proof infrastructure. Its global behavior is not the canonical ticket-specific Undo cleanup contract and must not be casually rewritten as part of an Undo UI or lifecycle change.
+
+### Operator surfaces
+
+- Mobile host surface: `Control -> Host Event -> Ticket Queue -> checked-in ticket -> Undo`.
+- Web owner surface: `/events/:id/tickets -> checked-in ticket -> Undo Check-in`.
+- Web visibility predicate: `row.ticket_status === "checked_in"`.
+
+Both surfaces require explicit confirmation, one mutation per confirmation, per-ticket pending/double-submit protection, state/count refresh after success, and normalized safe errors. Neither frontend may duplicate backend proof cleanup or authorization logic. The current Web ticket route remains owner-oriented; scanner/manager Web route parity is not claimed by this acceptance.
+
+### Terminal production acceptance
+
+`FUNC-TICKET-001` proved exactly one free acquisition, reserved-seat binding, canonical order/line/issuance provenance, QR rendering, staff QR recognition, exactly-once check-in, safe Undo, Mobile Undo reachability, Web Undo parity, exactly one Web Undo mutation, final restoration to `valid`, no unrelated proof deletion, and no duplicate order or ticket creation.
+
+The terminal evidence is:
+
+- [func_ticket_001_terminal_evidence_closure_v1.json](../../joinfolk-evidence/changes/JF-V2/V2-01/FUNC-TICKET-001-TERMINAL-CLOSURE-V1/func_ticket_001_terminal_evidence_closure_v1.json)
+- SHA-256: `EAFD705D386658E49B75A17C687997F51348FD1EB17D5F1F43F791C247AAAF30`
+
+The linked evidence is in the sibling `joinfolk-evidence` repository under the common `C:/dev` workspace. No raw production log, QR value, credential, or token belongs in the Handbook.
+
+### Regression and reopen contract
+
+The issue is `CLOSED_PROVEN` and `DO_NOT_REOPEN_UNLESS_CONTRADICTORY_HARD_EVIDENCE_APPEARS`. Normal ticket acquisition, scanning, check-in, Undo, multi-event, or multi-user production use is runtime behavior and does not reopen the gate. Periodic/manual retesting alone is not a reopen reason.
+
+Use targeted regression when a change touches ticket acquisition or issuance, commerce order/line binding, provenance, reserved-seat binding, QR authority, scanner RPC/functions, ticket state lifecycle, `undo_checkin_ticket_v2`, proof cleanup, Mobile Ticket Queue, Web Tickets/Undo, or their authorization contract. Reopen only for contradictory hard production evidence such as a real bug, telemetry/log contradiction, schema drift, failed migration, regression-test failure, or user-visible behavior that contradicts this terminal contract. Do not prescribe a broad audit.
+
+### Developer impact map
+
+| Change | Targeted contract checks |
+|---|---|
+| New ticket transfer feature | Provenance continuity, QR ownership/authority, ticket status lifecycle, and check-in binding |
+| New scanner mode | Scanner RPC, event binding, `checked_in` transition, concurrency, and idempotency |
+| New Undo UI | Same canonical RPC, confirmation, per-ticket pending protection, refresh, normalized errors, and route/role boundary |
+| Issuance or order-line change | Exactly-once order/ticket creation, all three provenance fields, product/seat binding, and free-vs-paid gating |
+| Proof infrastructure change | Ticket state remains primary; missing proof is a no-op; no cross-ticket deletion |

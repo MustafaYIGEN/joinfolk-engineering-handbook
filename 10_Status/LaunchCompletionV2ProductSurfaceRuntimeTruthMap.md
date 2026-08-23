@@ -39,7 +39,7 @@ A COMPLETE surface in the static matrix means the route and its client/backend p
 ## Highest-priority facts
 
 - FUNC-MEMORY-001: City Memory Wall sharing follows Storage plus post_standalone_photo_v1; the client exposes raw backend messages and the operator observed the action blocked.
-- FUNC-TICKET-001: free acquisition, ticket event emission, focus refresh, and get_my_tickets_v2 exist, but the observed wallet lifecycle does not converge.
+- FUNC-TICKET-001: `CLOSED_PROVEN`. The shared amount-due-zero flow now has terminal production acceptance across order/line/issuance provenance, reserved-seat ticket creation, wallet/QR rendering, event-bound staff scan, canonical checked-in persistence, safe Undo, Mobile Undo reachability, and Web Undo parity. See [terminal acceptance](FuncTicket001TerminalAcceptance.md).
 - PRIVACY-PROFILE-001: mobile Settings calls set_profile_visibility_v1 as the authenticated user while the later canonical ACL grants it only to service_role.
 - SEAT-001: editor, template adapters, buyer snapshot reads, area selection, seat picker, holds and assignment pieces exist but are not one frozen runtime-verified architecture.
 - EVENT-VISUAL-001: host/pro entitlement, thumbnail, and public derivative handling remain open under the existing event-visual gate.
@@ -82,6 +82,9 @@ PUBLIC_LAUNCH_READY additionally requires Item11 legal maturity and cannot be in
 
 ## Current gate
 
-- Current gate: JF_LAUNCH_COMPLETION_V2_WAVE_01_P0_FUNCTIONAL_INTEGRITY_READY
-- Next exact action: EXECUTE_P0_FUNCTIONAL_INTEGRITY_AGAINST_FROZEN_V2_LEDGER
-- Stop rule: do not begin Wave V2-01 from the baseline-freeze gate.
+- Closed issue: `FUNC-TICKET-001=CLOSED_PROVEN`
+- Current gate: `JF_LAUNCH_COMPLETION_V2_WAVE01_EVENT_VISUAL_001_EXISTING_PRODUCTION_VERIFICATION_REQUIRED`
+- Next existing blocker: `EVENT-VISUAL-001`
+- Existing blocker state: `LOCAL_REMEDIATION_PASS_PRODUCTION_VERIFY_REQUIRED`
+- Next exact action: `RESUME_EVENT_VISUAL_001_FROM_EXISTING_FROZEN_LEDGER_STATE_WITHOUT_BROAD_AUDIT`
+- Stop rule: do not reopen `FUNC-TICKET-001` without contradictory hard evidence and do not start Event Visual production work without its scoped authorization.

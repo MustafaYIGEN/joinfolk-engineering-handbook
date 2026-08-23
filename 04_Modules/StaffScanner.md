@@ -2,18 +2,18 @@
 
 ## 1. Metadata
 
-- Status: Draft
-- Version: 0.2
+- Status: Mixed — canonical terminal ticket scan/Undo slice; broader scanner areas remain Draft
+- Version: 0.3
 - Owner: Mustafa / JoinFolk
-- Last reviewed: TBD
-- Source confidence: User-stated + Prior audit summary
-- canonical: false
+- Last reviewed: 2026-08-23
+- Source confidence: Terminal production acceptance evidence + tracked function contracts + prior audit summary
+- canonical: true for Section 24; false for explicitly deferred broader areas
 
 ## 2. Purpose
 
-This document is a platform-level draft specification for the JoinFolk Staff Scanner and Check-in System.
+This document is the platform-level specification for the JoinFolk Staff Scanner and Check-in System. Section 24 is canonical for the production-proven ticket scan and safe Undo slice; broader scanner administration and modes remain draft.
 
-It records known staff scanner and check-in concepts, known risk areas, and areas that must be verified before any behavior is treated as accepted or canonical. It does not define exact staff scanner schema, check-in schema, staff assignment behavior, scanner permissions, check-in behavior, ticket queue behavior, RPC contracts, RLS policies, reservation relationships, notification behavior, dashboard ownership, or mobile behavior.
+It records known staff scanner and check-in concepts, accepted authority boundaries, known risks, and areas still requiring verification. Older unknown statements are superseded only for the bounded behavior in Section 24.
 
 ## 3. Staff Scanner System Definition
 
@@ -171,7 +171,7 @@ The following areas are not accepted yet:
 - Exact check-in schema.
 - Exact staff assignment model.
 - Exact scanner permission model.
-- Exact check-in behavior.
+- Check-in behavior outside the accepted event-bound ticket scan in Section 24.
 - Exact ticket queue behavior.
 - Exact scanner RPC contracts.
 - Exact scanner RLS policies.
@@ -240,7 +240,7 @@ Unknown / needs verification:
 - Exact RPC contracts for check-in behavior.
 - Exact RLS policies for check-in behavior.
 
-No check-in behavior is accepted in this draft.
+The event-bound staff scan and canonical ticket-state transition in Section 24 are accepted. Other scanner modes remain unaccepted here.
 
 ## 11. Scanner Permission Draft
 
@@ -447,11 +447,11 @@ Unknown / needs verification:
 Known facts:
 
 - Mobile may participate in staff scanner or scanner-related flows where applicable.
-- Exact mobile scanner behavior is not accepted yet.
+- Mobile scanner behavior outside the accepted production ticket scan and host Ticket Queue Undo surface is not accepted yet.
 
 Unknown / needs verification:
 
-- Whether mobile supports scanner UI, ticket queue display, check-in behavior, staff assignment, scanner permissions, scanner management, or notification behavior.
+- Mobile scanner administration, staff assignment, notification behavior, and modes outside the accepted scan/Undo slice.
 - Whether mobile consumes ticketing data, wallet/ownership data, reservation data, venue/business data, media/gallery data, notification data, ops/admin data, or public sharing data for scanner/check-in flows.
 - Which mobile behavior must match dashboard, Web/Public, or backend behavior.
 
@@ -467,8 +467,7 @@ Unknown / needs verification:
 - Exact dashboard route/component/service ownership for scanner management.
 - Exact dashboard staff assignment behavior.
 - Exact dashboard scanner permission behavior.
-- Exact dashboard ticket queue behavior.
-- Exact dashboard check-in behavior.
+- Dashboard ticket queue/check-in behavior outside the accepted owner-oriented Tickets/Undo slice.
 - Exact dashboard notification, ops/admin, reservation, venue/business, media/gallery, ownership, or public sharing behavior related to scanner/check-in flows.
 
 ### Web/Public
@@ -572,7 +571,7 @@ Current accepted implementation knowledge is limited to the facts in this draft:
 - Ticketing behavior may interact with check-in and staff scanner.
 - Reservation behavior may interact with staff scanner or check-in where applicable.
 - Media/gallery behavior may interact with staff scanner where applicable.
-- Prior context mentioned RPC or RPC-like scanner/check-in names, but none are accepted canonical contracts.
+- RPC-like scanner/check-in names outside Section 24 remain unaccepted until separately verified.
 
 Unknown / needs verification:
 
@@ -586,7 +585,7 @@ The following must be verified before v1.0:
 - Exact check-in schema.
 - Exact staff assignment model.
 - Exact scanner permission model.
-- Exact check-in behavior.
+- Check-in behavior outside the accepted event-bound scan and safe Undo slice.
 - Exact ticket queue behavior.
 - Exact scanner RPC contracts.
 - Exact scanner RLS policies.
@@ -627,7 +626,7 @@ Staff Scanner v1.0 can be accepted only after verification establishes:
 - Accepted security-sensitive enforcement boundaries.
 - Accepted maintainability ownership for routes, components, services, backend contracts, RLS, staff assignment, scanner permissions, ticket queue, check-in, ownership, reservations, notifications, ops/admin, and public sharing.
 
-Until these criteria are met, this document remains non-canonical.
+Until these broader criteria are met, the document remains mixed-status. Section 24 is canonical and remains valid independently.
 
 ## 23. Open Questions
 
@@ -638,7 +637,7 @@ Until these criteria are met, this document remains non-canonical.
 - What is the accepted scanner permission model?
 - Which viewer roles can access scanner flows, ticket queues, and check-in actions?
 - What is the accepted ticket queue behavior?
-- What is the accepted check-in behavior?
+- What additional check-in behavior is needed beyond the accepted event-bound scan and safe Undo slice?
 - How does scanner/check-in behavior interact with ticket ownership?
 - How does scanner/check-in behavior interact with wallet ownership?
 - Where do reservations apply to scanner/check-in flows, if anywhere?
@@ -652,3 +651,20 @@ Until these criteria are met, this document remains non-canonical.
 - What dashboard routes, components, and services own scanner management?
 - What mobile scanner behavior is accepted?
 - Which surfaces support staff scanner/check-in today: mobile, dashboard, Web/Public, and Supabase backend?
+
+## 24. Canonical Ticket Scan and Undo Persistence Contract
+
+The terminal `FUNC-TICKET-001` acceptance establishes this shared contract:
+
+- QR recognition resolves the authoritative `public.tickets.code` and binds the ticket to the scanned event.
+- Successful production staff scanning transitions the ticket from `valid` to `checked_in` exactly once.
+- Primary persistence authority is `public.tickets.status` plus `public.tickets.checked_in_at`; `checked_in_by` records the actor where applicable.
+- `public.checkin_proofs` is optional/shareable proof infrastructure. The production staff scanner path does not require a ticket-specific proof row.
+- Exactly-once acceptance is established by the canonical ticket state transition and timestamp, not by assuming one separate proof row.
+- A repeated scan must follow the canonical already-checked-in/idempotency contract; it must not create a second check-in transition.
+
+Safe Undo is owned by `public.undo_checkin_ticket_v2`. It transitions `checked_in -> valid`, clears `checked_in_at`, `checked_in_by`, and `receipt_token`, refreshes `updated_at`, and removes only a proof bound by the exact `ticket_id + event_id` predicate. No proof is a valid cleanup no-op. The Undo path must never use the historical broad `event_id + user_id + method` fallback or delete another ticket's proof.
+
+The shared `public.remove_ticket_checkin_proof_v1` helper is not itself the canonical ticket-specific Undo contract. Changes to that helper require separate caller-impact analysis; an Undo feature must not rewrite its global behavior merely to obtain exact ticket cleanup.
+
+Operator-facing Undo surfaces and the terminal evidence are defined in [Ticketing System](TicketingSystem.md#23-canonical-terminal-free-ticket-lifecycle--func-ticket-001). Scanner and Undo UI changes must preserve backend event authorization, explicit confirmation, pending-state protection, safe error normalization, and targeted state refresh.

@@ -296,7 +296,15 @@ Known implementation facts:
 - Current dashboard audit did not complete backend/RLS verification.
 - Prior audit/project context mentioned the RPC or RPC-like names listed in this document.
 
-These facts are not accepted as canonical RPC contracts.
+These general facts are not a complete canonical RPC inventory. The following bounded production contract is accepted through `FUNC-TICKET-001`:
+
+- `public.undo_checkin_ticket_v2` is the sole canonical ticket-specific Undo authority used by Mobile and Web operator surfaces.
+- It authorizes on the backend, transitions a checked-in ticket to `valid`, clears `checked_in_at`, `checked_in_by`, and `receipt_token`, refreshes `updated_at`, and limits optional proof cleanup to exact `ticket_id + event_id` identity.
+- A missing ticket proof is a no-op. A broad `event_id + user_id + method` fallback is forbidden from the Undo path.
+- Frontend callers own confirmation, pending/double-submit protection, refresh, and safe error presentation; they do not reproduce authorization or proof-deletion rules.
+- The shared `public.remove_ticket_checkin_proof_v1` helper is not the canonical Undo cleanup contract and is not implicitly authorized for global redesign by this acceptance.
+
+The accepted free issuance path binds tickets to the originating order, order line, and issuance ledger through `source_order_id`, `source_order_line_id`, and `source_issuance_id`. Paid-provider behavior is outside this accepted RPC slice.
 
 ## Unknowns / Needs Verification
 

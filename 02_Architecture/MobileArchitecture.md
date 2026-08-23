@@ -339,8 +339,11 @@ Known implementation facts:
 - Mobile may create or interact with reservations.
 - Mobile may interact with ticketing and wallet/ownership behavior.
 - Mobile may interact with media/gallery behavior.
+- The canonical host Undo surface is `Control -> Host Event -> Ticket Queue -> checked-in ticket -> Undo`.
+- That surface reuses the canonical `public.undo_checkin_ticket_v2` backend authority. It requires confirmation, per-ticket pending/double-submit protection, post-success ticket/count refresh, and normalized errors.
+- Mobile must not duplicate ticket-state, authorization, or proof-cleanup business logic. The terminal acceptance is documented in [Ticketing System](../04_Modules/TicketingSystem.md#23-canonical-terminal-free-ticket-lifecycle--func-ticket-001).
 
-These facts are not accepted as canonical mobile architecture rules.
+The Ticket Queue Undo bullets above are canonical for the bounded `FUNC-TICKET-001` operator surface. The remaining general facts are not a complete canonical mobile architecture.
 
 ## Unknowns / Needs Verification
 

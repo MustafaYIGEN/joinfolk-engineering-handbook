@@ -330,8 +330,12 @@ Known implementation facts from current dashboard audit:
 - No complete backend/RLS verification yet.
 - No complete test/lint coverage accepted yet.
 - Large complex files that require careful scoped changes.
+- The canonical owner-oriented ticket management route is `/events/:id/tickets`.
+- A row exposes Undo Check-in only when `row.ticket_status === "checked_in"` and calls `public.undo_checkin_ticket_v2` after explicit confirmation.
+- The mutation uses pending/double-submit protection, refreshes ticket rows and checked-in counts after success, and presents normalized errors without reproducing backend authorization or proof-cleanup logic.
+- This accepted route does not establish scanner/manager Web route parity or broaden the owner-oriented route boundary. See [Ticketing System](../04_Modules/TicketingSystem.md#23-canonical-terminal-free-ticket-lifecycle--func-ticket-001).
 
-These facts are not accepted as canonical dashboard architecture rules.
+The Tickets-page Undo bullets above are canonical for the bounded `FUNC-TICKET-001` operator surface. The remaining general facts are not a complete canonical dashboard architecture.
 
 ## Unknowns / Needs Verification
 

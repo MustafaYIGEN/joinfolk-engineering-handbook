@@ -37,6 +37,7 @@ This does not authorize private row inspection or storage object listing.
 
 | Artifact | Type | Status meaning | Implementation status | Notes |
 | --- | --- | --- | --- | --- |
+| `10_Status/FuncTicket001TerminalAcceptance.md` | Terminal production acceptance | Records the production-proven free-ticket, provenance, QR, scan, safe Undo, and operator-surface closure | Closed / Proven | `FUNC-TICKET-001=CLOSED_PROVEN`; do not reopen without contradictory hard evidence. |
 | `00_Status/Wave10ECanonicalCorrectiveMigrationChainReconstruction.md` | Canonical corrective migration chain status | Records Wave 10D production reality, pending migration disposition, and the local Wave 10E corrective chain | Ready for independent review; production apply pending | No production mutation; lifecycle ACL precheck remains required before any apply. |
 | `00_Status/OperatorConfirmedReadOnlySupabaseProductionAccessProtocol.md` | Read-only access protocol | Records operator-confirmed production read-only access boundaries and evidence handling expectations | Not authorized | Governs evidence discipline; does not authorize implementation, mutation, or private data extraction. |
 | `00_Status/P0AnonRpcContainmentProductionExecutionAndVerificationReport.md` | Production execution & verification report | Records P0 anon RPC surface containment target-only production apply and post-apply verification evidence | Applied & Verified | Gate: P0_ANON_RPC_CONTAINMENT_PRODUCTION_CLOSED (CLOSED / PASSED). |
