@@ -173,3 +173,56 @@ Item11 is parked, not failed and not closed. Continue Item12 under a separate ga
 The product architecture for new event-video derivatives is bound to `CLOUDFLARE_STREAM` under the managed Stream operating model. This is a technical/product fact only; it is not evidence of a current contracting legal entity, DPA approval, processor-law disclosure approval, or production enablement.
 
 At Item11 maturity Phase 1/2, bind the actual Cloudflare account owner and contracting product/entity, current processor/subprocessor facts, applicable international-transfer terms, and DPA/legal wording. `PROCESSOR_LEGAL_DPA_FINAL_BINDING=PENDING_ACTUAL_LEGAL_ENTITY_AND_EXTERNAL_LEGAL_REVIEW`. Item11 status is unchanged.
+
+## Cloudflare Stream post-company entity rebind obligation
+
+### Current temporary authority
+
+For `EVENT-VISUAL-001`, the operator has approved the following pre-formation provider state:
+
+- Stream account: `373b97103eb62855ab08fb2598138531`;
+- Stream service enablement and the recorded usage-based cost baseline: approved;
+- DPA decision: `ACCEPT_EXISTING_CLOUDFLARE_DPA_FOR_CURRENT_ACCOUNT_HOLDER`;
+- current classification: `EVENT_VISUAL_001_PROVIDER_BINDING_NOW=AUTHORIZED_TO_PROCEED`.
+
+Authority: `joinfolk-evidence/changes/JF-V2/V2-01/EVENT-VISUAL-001-STREAM-OPERATOR-BINDING-V1/event_visual_001_stream_operator_binding_decision_v1.json`, SHA-256 `24B7B9E3FAD15A33653FD5D9A4867B32AE01E44CE460A30A7C4DCBD80B324141`.
+
+This bounded decision permits Event Visual provider configuration before final company formation. It does not establish final legal-entity facts, close Item11, or waive future cost controls.
+
+### Deferred obligation
+
+- Obligation: `CLOUDFLARE_STREAM_POST_COMPANY_ENTITY_REBIND_V1`
+- State: `PENDING_FUTURE_ENTITY_FORMATION`
+- Trigger: `JOINFOLK_LEGAL_ENTITY_FORMED_AND_READY_TO_ASSUME_PROVIDER_COMMERCIAL_LEGAL_GOVERNANCE`
+- Event Visual classification: `POST_COMPANY_CLOUDFLARE_ENTITY_REBIND=DEFERRED_GOVERNANCE_OBLIGATION`
+
+This is a post-company governance obligation, not an `EVENT-VISUAL-001` launch blocker after the current temporary account-holder decision. Normal Stream usage does not trigger or close it.
+
+### Preferred strategy
+
+`KEEP_EXISTING_CLOUDFLARE_ACCOUNT_IF_PROVIDER_AND_LEGAL_CONTRACT_ALLOW`
+
+Prefer to retain account `373b97103eb62855ab08fb2598138531`, its Stream assets, provider identifiers, and the existing Event Visual architecture. No database redesign, video re-upload, or Event Visual reimplementation is expected merely because company governance changes. Do not assume Cloudflare permits a contracting-party transfer; verify the then-current provider and legal procedure first.
+
+### Triggered checklist
+
+When the trigger is satisfied:
+
+1. Bind the exact new JoinFolk legal entity identity from formation evidence.
+2. Verify whether the current Cloudflare account can transfer its contracting party or customer legal identity without changing the account ID.
+3. Update supported company, billing, tax, and account-holder information.
+4. Verify the Cloudflare DPA and processor/controller binding for the new entity.
+5. Review account membership and roles; remove obsolete personal-only access where appropriate and add company-governed administrator access.
+6. Create or rotate a least-privileged `Stream Write` server token restricted to account `373b97103eb62855ab08fb2598138531` if that account remains canonical.
+7. Replace the canonical Supabase Edge secret `CLOUDFLARE_STREAM_API_TOKEN` without exposing its value in logs, chat, or evidence.
+8. Verify that `CLOUDFLARE_ACCOUNT_ID` remains correct.
+9. Revoke the superseded token only after the replacement secret is proven operational.
+10. Review the webhook binding. Company-governance change alone does not require webhook-secret rotation.
+11. If the callback changes, expect provider signing-secret rotation and replace `CLOUDFLARE_STREAM_WEBHOOK_SECRET` with the newly returned secret.
+12. Run only bounded provider-connectivity verification.
+13. Do not rerun full `EVENT_VISUAL_001` production UAT unless provider/account migration changes functional behavior or contradictory production evidence appears.
+14. After completion, mark this obligation closed and synchronize the Handbook governance state.
+
+### Conditional new-account branch
+
+If the then-current provider or legal contract requires a new company account, stop and create a separate migration decision before moving resources. Do not automatically create a new Cloudflare account. That decision must cover Stream asset portability, provider asset IDs, webhook binding, signed access, Edge secrets, billing, downtime risk, and retirement of old credentials.

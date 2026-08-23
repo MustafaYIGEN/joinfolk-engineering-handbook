@@ -3,9 +3,9 @@
 ## 1. Metadata
 
 - Status: Accepted
-- Version: 1.0
+- Version: 1.1
 - Owner: Mustafa / JoinFolk
-- Last reviewed: 2026-07-13
+- Last reviewed: 2026-08-23
 - canonical: true
 
 ## 2. Purpose
@@ -63,3 +63,13 @@ Local implementation is complete for `EVENT-VISUAL-001` and is not production-ac
 Production prerequisites are: provider account/owner binding; operator plan/cost approval; least-privilege API token; webhook secret and callback registration; migration/function/mobile release authorization; non-destructive provider smoke test; disposable event-video upload/ready/playback UAT; and delete-propagation UAT. Provider legal/DPA binding remains linked to the Item11 legal-entity maturity gate.
 
 Current local gate result: `LOCAL_REMEDIATION_PASS_PRODUCTION_VERIFY_REQUIRED`. Do not claim Cloudflare Stream is production-enabled until the separate deployment and UAT gate passes.
+
+## 7. Temporary Stream account binding and post-company obligation (2026-08-23)
+
+The operator has bound Cloudflare account `373b97103eb62855ab08fb2598138531` as the intended Event Visual Stream account, approved Stream enablement and the recorded commercial baseline, and accepted the existing Cloudflare DPA for the current account holder. This makes `EVENT_VISUAL_001_PROVIDER_BINDING_NOW=AUTHORIZED_TO_PROCEED`; it does not itself configure the provider, deploy code, or prove production UAT.
+
+Authority: `joinfolk-evidence/changes/JF-V2/V2-01/EVENT-VISUAL-001-STREAM-OPERATOR-BINDING-V1/event_visual_001_stream_operator_binding_decision_v1.json`, SHA-256 `24B7B9E3FAD15A33653FD5D9A4867B32AE01E44CE460A30A7C4DCBD80B324141`.
+
+The mandatory future obligation is `CLOUDFLARE_STREAM_POST_COMPANY_ENTITY_REBIND_V1`, currently `PENDING_FUTURE_ENTITY_FORMATION`. It triggers when the JoinFolk legal entity is formed and ready to assume provider commercial and legal governance. This obligation is non-blocking for Event Visual launch after the temporary account-holder decision; it must not keep `EVENT-VISUAL-001` open after production acceptance.
+
+The preferred result is to retain the same Cloudflare account, account ID, Stream assets, provider asset IDs, and Event Visual architecture while changing only commercial, legal, access, and credential governance. Whether Cloudflare supports that contracting-party transition must be verified under the procedures in force at the trigger date. The deterministic checklist and new-account fallback are maintained in [Item11LegalPagesTermsPrivacyRefundPolicy.md](Item11LegalPagesTermsPrivacyRefundPolicy.md#cloudflare-stream-post-company-entity-rebind-obligation).
