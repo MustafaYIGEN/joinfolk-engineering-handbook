@@ -253,3 +253,12 @@ The evolving V2 ledger does not match its frozen manifest hash; it is not accept
 - Mobile authority: `9cbf1f13cf92420afaff733ec10094f82befcf82` / tree `b75eed032484b89895efba646d437b8e7c052d78`.
 - Evidence: `C:\dev\joinfolk-evidence\jf-v1-local-release-completion-train-v1\checkpoint-01-session.json` / SHA256 `DF9D710BA5465C5F0E8E488C431ABBC1E7498B6D09F49B153838F9BC02D153D5`.
 - Next batch: `F_OPERATIONS_DASHBOARD_V1`.
+### Release train checkpoint: minimum safe Operations
+
+- Result: local automated acceptance PASS; production migration/deploy/UAT not performed.
+- Platform authority: `fdb01229a8dfd6ead69f1e174b956c20b3a56fda` / tree `f52e6364f438a8a2b3136d680726c12d35287fbe`.
+- Web authority: `7efc883a24ba222bd46cccd0f184be95e3372c86` / tree `22f220ecaaa2cc248f98ea3233b69ac11497c6f8`.
+- Prepared Operations migration: `20260902170000_operations_dashboard_v1.sql` / SHA256 `E32E749845D14144B129792BD99E34BE44FA13814208E7A69B1EDD56D9A26B18`.
+- Test authority: Platform 23/23 Operations + 26/26 Venue + 9/9 Session; Web 25/25 Operations + 169/169 full contracts; TypeScript/build/artifact verifier PASS.
+- Evidence: `C:\dev\joinfolk-evidence\jf-v1-local-release-completion-train-v1\checkpoint-02-operations.json` / SHA256 `16D776A22560FF2CADA246D5370435DF3516D4CA390B0811013ACBBBD32B4700`.
+- Next batch: `H_EXISTING_INCOMPLETE_SURFACE_AND_UI_FINALIZATION`.

@@ -101,3 +101,10 @@ The physically missing V1-required surface count is now zero. Six governed block
 `G_SESSION_BEHAVIORAL_CLOSURE` is locally accepted. The exact historically accepted Session Platform authority is merged into the current G+E Platform train at `fb5debb2dd88db054668dcb4b3d6a70e56cf4030`. Mobile commit `9cbf1f13cf92420afaff733ec10094f82befcf82` closes the device-canary localization, locale-date, responsive layout and selection-protocol defects without changing frozen Session semantics.
 
 Automated acceptance includes 9 Platform Session authority tests, 8 focused Mobile Session tests, 130 Mobile Node regressions, 29 Deno regressions, Mobile TypeScript, changed-file lint and an Android export. Manual device/production UAT remains pending. The train continues directly to `F_OPERATIONS_DASHBOARD_V1`.
+## Local Release Completion Train - Operations checkpoint
+
+`F_OPERATIONS_DASHBOARD_V1` is locally accepted. The Platform train is `fdb01229a8dfd6ead69f1e174b956c20b3a56fda` (tree `f52e6364f438a8a2b3136d680726c12d35287fbe`); the Web train is `7efc883a24ba222bd46cccd0f184be95e3372c86` (tree `22f220ecaaa2cc248f98ea3233b69ac11497c6f8`).
+
+The V1 Operations product now exposes a purpose-built, privacy-minimized 19-capability read authority and UUID-scoped bounded lookups, plus only the frozen audited host-transfer write. Manual SQL, tier mutation, event override, and media editorial routes are not V1 product routes. PUBLIC/anon Operations execute remains denied; the browser has no service-role dependency.
+
+Acceptance: Platform Operations 23/23, Venue regression 26/26, Session regression 9/9, Web Operations 25/25, all Web contracts 169/169, TypeScript PASS, production build and artifact verifier PASS. Migration `20260902170000_operations_dashboard_v1.sql` is prepared after the G and E migrations and remains unapplied. The train continues to `H_EXISTING_INCOMPLETE_SURFACE_AND_UI_FINALIZATION`.
