@@ -270,3 +270,13 @@ The evolving V2 ledger does not match its frozen manifest hash; it is not accept
 - Surface checkpoint: `C:\dev\joinfolk-evidence\jf-v1-local-release-completion-train-v1\checkpoint-03-surface-functional-closure.json` / SHA256 `BC1D76A6EC821947B9C4537A1E98DB328E61119C6ADD680980BB11A2DD31CCAA`.
 - Security/release stop checkpoint: `C:\dev\joinfolk-evidence\jf-v1-local-release-completion-train-v1\checkpoint-04-security-privacy-release-stop.json` / SHA256 `9499378753EA5392DF233883BB563C1A0DF1CDC5647C78742D1B9A80677D7E0E`.
 - Exact stop: `ACTUAL_LEGAL_ENTITY_FORMATION_AND_EXTERNAL_LEGAL_REVIEW_PENDING`; current Supabase Advisor authority remains production-readonly RC work.
+### Gate: JOINFOLK_V1_TECHNICAL_RELEASE_CANDIDATE_PREPARATION_V1
+
+- Result: technical RC preparation PASS; legal and production-release holds remain OPEN.
+- Authorities: Web 1837220563754b9a21d328a95ce682255d75d0d9; Mobile d7fb7d9313375c93cbea5188bdaa993ea14d5ff1; Platform 7086883ba6cff63389b3d3e598b033fa54c1946a.
+- Surfaces: 110/110 V1-required complete; 0 local implementation blockers.
+- Validation: Dashboard 169/169 + typecheck/build/artifact; public Web lint/build; Mobile 135/135 + typecheck/local export; Platform Venue/Operations/notifications/media-social/Sessions/account-deletion/legal-foundation validators PASS.
+- Migrations: four-file ordered chain exact/hash/collision/dependency/RLS/ACL/static validation PASS; production apply not performed.
+- Recommended Mobile RC build: 25; TestFlight upload not performed.
+- Fresh Advisor state: owner read-only token/export required; historical PASS is not current authority.
+- Evidence root: C:\dev\joinfolk-evidence\jf-v1-technical-rc-preparation-v1.
