@@ -60,3 +60,10 @@ This is the first real wave because it resolves which missing/incomplete surface
 ## Evidence
 
 Canonical gate evidence: C:\dev\joinfolk-evidence\jf-v1-launch-program-rehydration-v1\final_evidence.json and manifest.json.
+## Phase C product contract freeze
+
+Phase C is complete. The canonical product contract is [JoinFolkV1ProductContract.md](JoinFolkV1ProductContract.md), and the full 116-surface successor registry is bound in `C:\dev\joinfolk-evidence\jf-v1-product-contract-decisions-v1\surface_registry_v1_frozen.json`.
+
+The public venue page is V1-required. Printable ticket and reservation-pass documents, anonymous public organizer/user profiles, reminders, and the Ops media editorial CMS are explicitly post-launch. Operations has a 20-capability minimum read model plus only one audited explicit write (host identity transfer). Media likes/comments and configured event sessions are V1-required. Event Schema Phase D is minimal contract freeze only.
+
+The next implementation wave is `G_MEDIA_SOCIAL_INTERACTION_AUTHORITY_REMEDIATION`; it precedes public-venue completion because visible broken user behavior outranks hidden future features.

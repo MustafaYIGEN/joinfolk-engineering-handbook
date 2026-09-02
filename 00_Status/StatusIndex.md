@@ -293,3 +293,7 @@ Evidence:
 - Closed authorities promoted here: database replay and Analytics R1-R4.
 - First execution wave: C_V1_PRODUCT_CONTRACT_AND_MISSING_SURFACE_DECISIONS.
 - This entry supersedes stale draft/unknown claims only for facts bound by the cited immutable evidence.
+## V1 product contract
+
+- [JoinFolk V1 Product Contract](JoinFolkV1ProductContract.md)
+- [Current Handoff](CurrentHandoff.md)

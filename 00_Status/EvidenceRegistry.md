@@ -206,3 +206,10 @@ Restrictions preserved:
 | V1 launch rehydration | C:\dev\joinfolk-evidence\jf-v1-launch-program-rehydration-v1\final_evidence.json | see adjacent manifest.json | active handoff |
 
 The evolving V2 ledger does not match its frozen manifest hash; it is not accepted as immutable live authority. Its separately bound matrices and later final evidence remain admissible.
+## JoinFolk V1 Phase C product contract freeze (2026-09-02)
+
+- Gate evidence: `C:\dev\joinfolk-evidence\jf-v1-product-contract-decisions-v1\final_evidence.json`
+- Frozen Surface Registry: `C:\dev\joinfolk-evidence\jf-v1-product-contract-decisions-v1\surface_registry_v1_frozen.json`
+- Product contract: [JoinFolkV1ProductContract.md](JoinFolkV1ProductContract.md)
+- Parent authority: `C:\dev\joinfolk-evidence\jf-v1-launch-program-rehydration-v1\final_evidence.json` (`C3B51AF4CB28FA4B18BBE7899751D5743751B4BCC3C78794EB052A41861AD1B7`)
+- Result: Phase C decisions resolved; next wave `G_MEDIA_SOCIAL_INTERACTION_AUTHORITY_REMEDIATION`.

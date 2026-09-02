@@ -1,0 +1,45 @@
+# JoinFolk V1 Product Contract
+
+## Authority
+
+This is the canonical Phase C product-decision freeze. It inherits the accepted DB replay and Analytics R1-R4 authorities and does not reopen them. Exact machine-readable contracts live under `C:\dev\joinfolk-evidence\jf-v1-product-contract-decisions-v1`.
+
+## V1 surface decisions
+
+- `SURF-MISSING-001` public venue Web page: **V1_REQUIRED / LAUNCH_BLOCKER**. The Mobile app already emits `https://join-folk.com/venue/{id}` and accepted event/venue journeys need a privacy-minimized public destination.
+- `SURF-MISSING-003` printable ticket: **POST_LAUNCH_P1**. V1 uses Mobile tickets, Web personal tickets and governed verification; no dead print affordance may ship.
+- `SURF-MISSING-004` printable/shareable reservation pass: **POST_LAUNCH_P2**. V1 uses authenticated reservation status; no dead pass affordance may ship.
+
+## Profiles
+
+Public organizer/business aggregation and anonymous public user profiles are **POST_LAUNCH_P1**. For V1, the public venue page is the business destination, while Mobile authenticated social profiles remain the user/host relationship surface. Private account, authenticated social and anonymous public projections must stay separate. `/organizers/:id` and `/u/:handle` placeholders must not be advertised as completed V1 destinations. Public projections must never expose email, phone, owner IDs, tier/ops flags, private relationships, reservation contacts, payment, audit or security data.
+
+## Operations V1
+
+Operations is **V1_REQUIRED** with 20 minimum capabilities: nineteen read-only visibility/diagnostic capabilities and one explicit safe write, the existing audited host-identity-transfer workflow. Browser service-role use, generic RLS bypass, manual SQL as an in-product action, tier mutation and lifecycle override are not V1 write authorities. The exact capability table and authorization/failure rules are in `operations_v1_contract.json`.
+
+## Photo likes and comments
+
+Media likes and comments are **V1_REQUIRED + FIX_REQUIRED / LAUNCH_BLOCKER**. The UI/client model and database objects exist, but event-gallery wiring is incomplete and tracked canonical containment migrations revoke authenticated execution from the client-called RPCs. The repair must restore only justified authenticated RPC grants after internal authorization review, wire authoritative counts/actions, retain anon/PUBLIC denial unless explicitly safe, add behavioral/ACL tests and never place a service-role credential in a client.
+
+Minimum likes: authenticated authorized viewer; one `(media_id,user_id)` toggle; server-authoritative count; optimistic rollback; hidden/deleted media denied. Minimum comments: authenticated owner or `_can_access_media_v1`-authorized viewer; list/count/create, one-level reply, author delete and owner hide; bounded empty/error/deleted states. Advanced reactions/thread depth/edit history are not V1.
+
+## Sessions and reminders
+
+Sessions are **V1_REQUIRED / LAUNCH_BLOCKER** when configured: host session authoring and buyer session selection form one ticket-purchase authority. They need bounded behavioral/ACL acceptance, not a new event schema. Personal/event reminders are **POST_LAUNCH_P1**: no accepted core V1 journey depends on them, so visible V1 reminder entry points must be disabled/removed unless a later explicit decision promotes and accepts the feature; local user data is not deleted.
+
+## Event schema Phase D
+
+Phase D is **D_MINIMAL_CONTRACT_FREEZE_ONLY**. Existing core fields support Phase-C V1 requirements. No template, arbitrary custom-field, no-code or shared-schema refactor blocks the next implementation. Duplicated client definitions remain maintainability debt.
+
+## Frozen registry and counts
+
+The canonical successor registry is `surface_registry_v1_frozen.json`: 116 total, 110 V1-required (82 physically complete, 27 incomplete, 1 missing), 6 post-launch, 0 rejected. Physical existence and product classification remain distinct.
+
+## Next execution wave
+
+`G_MEDIA_SOCIAL_INTERACTION_AUTHORITY_REMEDIATION` executes next because visible broken V1 behavior outranks hidden future features. It is limited to the Platform/Mobile authority and tests required to repair likes/comments locally. It does not authorize production or reopen closed DB replay.
+
+## Do not repeat
+
+Do not redo DB replay or Analytics R1-R4; do not create R5/R6; do not implement printable documents, anonymous public profiles, reminders, generic admin bypasses or broad design-system work as V1 scope; do not call manual SQL an Operations product action; do not begin UI finalization before the functional waves close.
