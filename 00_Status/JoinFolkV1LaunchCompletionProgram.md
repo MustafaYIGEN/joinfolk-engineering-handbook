@@ -67,3 +67,13 @@ Phase C is complete. The canonical product contract is [JoinFolkV1ProductContrac
 The public venue page is V1-required. Printable ticket and reservation-pass documents, anonymous public organizer/user profiles, reminders, and the Ops media editorial CMS are explicitly post-launch. Operations has a 20-capability minimum read model plus only one audited explicit write (host identity transfer). Media likes/comments and configured event sessions are V1-required. Event Schema Phase D is minimal contract freeze only.
 
 The next implementation wave is `G_MEDIA_SOCIAL_INTERACTION_AUTHORITY_REMEDIATION`; it precedes public-venue completion because visible broken user behavior outranks hidden future features.
+
+## Phase G media-social interaction remediation
+
+Phase G is locally accepted. The visible Mobile event-gallery like/comment path was broken by two coupled defects: the post-R2 V3 baseline denied `authenticated` EXECUTE on RPCs the authenticated client calls, and the event-gallery viewer suppressed or hard-coded social state. The canonical remediation is Mobile commit `9e487b7bea6bc71cc8f251bd486f45bb8b9229a0` (tree `26a8cdce33d7ea64669fa7da540490eebce4f96c`) plus Platform authority commits `bdbd668dd8c519432e460f37f6494203fc42b2c8` and `03190e2e8f911c9265cc863734c6480f453ce4a8` (final tree `a9d180c58e31f56d9708e1cd021b3ab89d9cd1f5`).
+
+The prepared migration is `supabase/migrations/20260902090000_media_social_interaction_authority_v1.sql` (SHA256 `A6D69D9EEE8DD540A36BAD13C2B106B738D141D4B7550339FEE2B0CAC43702B1`). It grants only the seven exact client RPC signatures to `authenticated` and `service_role`, keeps anon/PUBLIC denied, preserves internal actor/visibility checks, safe `search_path`, and RLS assertions. It has not been applied to production.
+
+Local acceptance: 46/46 Mobile media-social contract tests PASS; Mobile TypeScript PASS; changed-file ESLint has zero errors; Android Expo export PASS; Platform/Mobile authority validator 80/80 PASS. Media like/comment implementation is `FIXED_AUTOMATED_ACCEPTANCE_MANUAL_UAT_PENDING`; both launch blockers are `REMEDIATED_PENDING_PRODUCTION_UAT`, not production-closed.
+
+The next wave is `D_MINIMAL_EVENT_CONTRACT_FREEZE`. It is a bounded no-expansion contract freeze that unlocks both public-venue and configured-session work; it must not become an Event Schema redesign.

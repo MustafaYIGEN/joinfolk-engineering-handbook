@@ -213,3 +213,13 @@ The evolving V2 ledger does not match its frozen manifest hash; it is not accept
 - Product contract: [JoinFolkV1ProductContract.md](JoinFolkV1ProductContract.md)
 - Parent authority: `C:\dev\joinfolk-evidence\jf-v1-launch-program-rehydration-v1\final_evidence.json` (`C3B51AF4CB28FA4B18BBE7899751D5743751B4BCC3C78794EB052A41861AD1B7`)
 - Result: Phase C decisions resolved; next wave `G_MEDIA_SOCIAL_INTERACTION_AUTHORITY_REMEDIATION`.
+
+### Gate: `JOINFOLK_V1_G_MEDIA_SOCIAL_INTERACTION_AUTHORITY_REMEDIATION_V1`
+
+- Result: local implementation accepted; manual device and production UAT pending.
+- Mobile authority: `9e487b7bea6bc71cc8f251bd486f45bb8b9229a0` / tree `26a8cdce33d7ea64669fa7da540490eebce4f96c`.
+- Platform authority sequence: `bdbd668dd8c519432e460f37f6494203fc42b2c8` then `03190e2e8f911c9265cc863734c6480f453ce4a8`; final tree `a9d180c58e31f56d9708e1cd021b3ab89d9cd1f5`.
+- Prepared migration: `20260902090000_media_social_interaction_authority_v1.sql` (`A6D69D9EEE8DD540A36BAD13C2B106B738D141D4B7550339FEE2B0CAC43702B1`); production apply not performed.
+- Test authority: Mobile media-social contract 46/46 PASS; Platform/Mobile authority validator 80/80 PASS; Mobile TypeScript and Android export PASS; changed-file ESLint zero errors.
+- Evidence root: `C:\dev\joinfolk-evidence\jf-v1-g-media-social-interaction-remediation-v1`.
+- Next wave: `D_MINIMAL_EVENT_CONTRACT_FREEZE`.

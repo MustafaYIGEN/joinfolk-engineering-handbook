@@ -43,3 +43,13 @@ The canonical successor registry is `surface_registry_v1_frozen.json`: 116 total
 ## Do not repeat
 
 Do not redo DB replay or Analytics R1-R4; do not create R5/R6; do not implement printable documents, anonymous public profiles, reminders, generic admin bypasses or broad design-system work as V1 scope; do not call manual SQL an Operations product action; do not begin UI finalization before the functional waves close.
+
+## Phase G implementation authority (product semantics unchanged)
+
+The frozen V1 Like and Comment semantics remain unchanged. Their locally accepted implementation authority is:
+
+- Mobile: `9e487b7bea6bc71cc8f251bd486f45bb8b9229a0` (tree `26a8cdce33d7ea64669fa7da540490eebce4f96c`).
+- Platform: `bdbd668dd8c519432e460f37f6494203fc42b2c8`, followed by line-ending-only normalization `03190e2e8f911c9265cc863734c6480f453ce4a8` (final tree `a9d180c58e31f56d9708e1cd021b3ab89d9cd1f5`).
+- Prepared migration: `20260902090000_media_social_interaction_authority_v1.sql`, SHA256 `A6D69D9EEE8DD540A36BAD13C2B106B738D141D4B7550339FEE2B0CAC43702B1`.
+
+The Mobile event gallery now loads authoritative counts/state, performs actor-scoped idempotent like toggles with deterministic rollback, opens the canonical comment sheet, and exposes persistence/list failures. Comment reactions remain post-launch; V1 retains one-level replies. Production apply and device/production UAT remain pending for the governed release phases.
