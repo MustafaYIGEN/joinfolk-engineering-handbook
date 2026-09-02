@@ -203,3 +203,14 @@ A separate owner-approved implementation prompt is required for any app/dashboar
 - No credentials, hostnames, full project refs, service_role keys, database passwords, connection strings, webhook secrets, API keys, environment variable values, or secrets were included.
 - No files were staged or committed.
 - Only `00_Governance/RepositoryTopologyAndSourceOfTruth.md` was created/modified.
+<!-- JF_V1_REHYDRATION_REPO_AUTHORITY -->
+## Current accepted analytics and launch source authority (2026-09-02)
+
+- Platform repository: C:\dev\hostos; original dirty state must be preserved.
+- Mobile independent repository: C:\dev\hostos\apps\mobile; original dirty state must be preserved.
+- Web repository: C:\dev\joinfolk-web; original dirty state must be preserved.
+- Canonical R4 Web source authority: d72857b333424e75a9e4033181ea421f7eb9ee63, tree 12e8ddf212fa8f31ea1d5dfa2527c12360b8cf68.
+- Canonical R4 Mobile source authority: 45e6a663fb1dfc45c12618387131f09b328108be, tree e8ba4c16ebe357f020bba2d763e00345f318749d.
+- Canonical R4 closure governance: 4802e88bf67752211750a715232c7d796c140403, tree 11a6ba58c0d4abb5e86a3abed64fd8d79cdf6ec8.
+- Future analytics work touching those surfaces must inherit or prove integration of the accepted R4 commits; pre-R4 parents are not valid silent fallbacks.
+- Registered invalid/retired worktrees and generated exports are not canonical by directory name. See C:\dev\joinfolk-evidence\jf-v1-launch-program-rehydration-v1\worktree_inventory.json.

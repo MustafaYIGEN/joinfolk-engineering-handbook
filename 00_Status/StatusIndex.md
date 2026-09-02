@@ -284,3 +284,12 @@ Evidence:
 - Production SQL/write/apply: none.
 - UI Finalization: blocked.
 - Runtime concurrency/rollback PASS: not claimed.
+<!-- JF_V1_REHYDRATION_STATUS_INDEX -->
+## JoinFolk V1 launch-completion current authority
+
+- Program: 00_Status/JoinFolkV1LaunchCompletionProgram.md
+- Deterministic session handoff: 00_Status/CurrentHandoff.md
+- Canonical evidence: C:\dev\joinfolk-evidence\jf-v1-launch-program-rehydration-v1\final_evidence.json
+- Closed authorities promoted here: database replay and Analytics R1-R4.
+- First execution wave: C_V1_PRODUCT_CONTRACT_AND_MISSING_SURFACE_DECISIONS.
+- This entry supersedes stale draft/unknown claims only for facts bound by the cited immutable evidence.

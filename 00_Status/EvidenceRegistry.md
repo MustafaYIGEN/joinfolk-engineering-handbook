@@ -193,3 +193,16 @@ Restrictions preserved:
 - Production SQL/write/apply: none.
 - UI Finalization: blocked.
 - Runtime concurrency/rollback PASS: not claimed.
+<!-- JF_V1_REHYDRATION_EVIDENCE_REGISTRY -->
+## JoinFolk V1 launch-completion authority bindings (2026-09-02)
+
+| Authority | Final evidence / record | SHA256 | State |
+| --- | --- | --- | --- |
+| Database replay | 	ools/database-baseline/post-r2-database-replay-closure-v1.json in canonical governance worktree | 38B92CCFF91AC082A3C0292362DA5AFF0BC171F53CBBA481E75A7E7A040A0CA1 | CLOSED_ACCEPTED |
+| Analytics R1 | C:\dev\joinfolk-evidence\jf-da-r1-postrun-v1\result.json | 3AED55573ADAD63944E06613D4BDA4A8D6BA14A77EC4426E9F8BE574F54F37B7 | CLOSED_ACCEPTED |
+| Analytics R2 | C:\dev\joinfolk-evidence\jf-da-r2-postrun-v1\result.json | 7113046BC1029FCE612D4EE5B47615A186C6133CD429ABF4F96F17CCA2926C69 | CLOSED_ACCEPTED |
+| Analytics R3 | R4 remediation evidence includes R3 poll regression PASS | D2CCB20D2D588CAEEE2796432FBA649AAB4E41A1678C5310B6C7A34DF706F4F1 | CLOSED_ACCEPTED |
+| Analytics R4 | C:\dev\joinfolk-evidence\jf-analytics-r4-canonical-closure-v1\final_evidence.json | 561BFC7617CCD002A4B04F431EA7C35C21AEF243CD2E1C78EC159F25B0C27DE0 | CLOSED_ACCEPTED |
+| V1 launch rehydration | C:\dev\joinfolk-evidence\jf-v1-launch-program-rehydration-v1\final_evidence.json | see adjacent manifest.json | active handoff |
+
+The evolving V2 ledger does not match its frozen manifest hash; it is not accepted as immutable live authority. Its separately bound matrices and later final evidence remain admissible.
