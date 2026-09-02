@@ -95,3 +95,9 @@ The new `get_public_venue_surface_v1(uuid)` migration exposes only the frozen pu
 Local authority: Platform tests 26/26, Web tests 21/21, TypeScript and build PASS, public Event regression 4/4 and R4 analytics regression 12/12. No production migration, write or deploy occurred. The Phase-E migration and Phase-G migration remain prepared/unapplied.
 
 The physically missing V1-required surface count is now zero. Six governed blockers remain. The next wave is `G_SESSION_BEHAVIORAL_CLOSURE`; broad UI, Operations and release work remain dependency-later.
+
+## Local Release Completion Train — Session checkpoint
+
+`G_SESSION_BEHAVIORAL_CLOSURE` is locally accepted. The exact historically accepted Session Platform authority is merged into the current G+E Platform train at `fb5debb2dd88db054668dcb4b3d6a70e56cf4030`. Mobile commit `9cbf1f13cf92420afaff733ec10094f82befcf82` closes the device-canary localization, locale-date, responsive layout and selection-protocol defects without changing frozen Session semantics.
+
+Automated acceptance includes 9 Platform Session authority tests, 8 focused Mobile Session tests, 130 Mobile Node regressions, 29 Deno regressions, Mobile TypeScript, changed-file lint and an Android export. Manual device/production UAT remains pending. The train continues directly to `F_OPERATIONS_DASHBOARD_V1`.

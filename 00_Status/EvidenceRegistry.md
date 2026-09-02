@@ -245,3 +245,11 @@ The evolving V2 ledger does not match its frozen manifest hash; it is not accept
 - Successor Surface Registry: `C:\dev\joinfolk-evidence\jf-v1-e-public-venue-v1\surface_registry_v1_frozen_phase_e.json`.
 - Evidence root: `C:\dev\joinfolk-evidence\jf-v1-e-public-venue-v1`.
 - Next wave: `G_SESSION_BEHAVIORAL_CLOSURE`.
+
+### Release train checkpoint: Session behavioral closure
+
+- Result: local automated acceptance PASS; manual device/production UAT pending.
+- Platform integrated authority: `fb5debb2dd88db054668dcb4b3d6a70e56cf4030` / tree `94cf636e91e8c11c25b9840b5d64a38579f649ae`.
+- Mobile authority: `9cbf1f13cf92420afaff733ec10094f82befcf82` / tree `b75eed032484b89895efba646d437b8e7c052d78`.
+- Evidence: `C:\dev\joinfolk-evidence\jf-v1-local-release-completion-train-v1\checkpoint-01-session.json` / SHA256 `DF9D710BA5465C5F0E8E488C431ABBC1E7498B6D09F49B153838F9BC02D153D5`.
+- Next batch: `F_OPERATIONS_DASHBOARD_V1`.
