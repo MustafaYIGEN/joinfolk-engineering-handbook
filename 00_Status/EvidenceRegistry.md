@@ -301,3 +301,13 @@ The evolving V2 ledger does not match its frozen manifest hash; it is not accept
 - Six pending migrations preserved byte-for-byte and remain unapplied.
 - Post-normalization validation: Dashboard tests/typecheck/build, Mobile tests/typecheck/export, Platform contract/security tests and public-Web lint/build PASS.
 - Evidence root: C:\dev\joinfolk-evidence\jf-v1-release-filesystem-normalization-v1.
+### Program: JOINFOLK_V1_NEW_RELEASE_CANDIDATE_PREPARATION_V2
+
+- Result: PASS; `JOINFOLK_V1_RC_V2_20260903` locally frozen for production authorization.
+- Authorities: Web `2629b51e36329cc92d1a423d2e853a1f7e6397c2`; Mobile `e3cfc23cfb76abe94c8a96937b8af3625149e644`; Platform `8befe24301558f5e7685d3b7a222c8a41cf1dd5e`.
+- Product state: 119 total; 115 owner-required complete; 0 incomplete; 0 missing.
+- Validation: Dashboard 179/179; Mobile 143/143; Platform Node 79/79, media-social 80/80, Deno 75/75; all typechecks/builds and 30 critical journey categories PASS.
+- Six accepted migrations remain ordered, hash-bound, collision-free, and unapplied.
+- Mobile app 1.0.0/build 24; read-only EAS history confirms build 25 as the next RC build.
+- Legal, production, manual-device, production-UAT, and current production Advisor checks remain pending; no production action occurred.
+- Evidence root: `C:\dev\joinfolk-evidence\jf-v1-new-release-candidate-preparation-v2`.

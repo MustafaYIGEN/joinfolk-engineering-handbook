@@ -237,3 +237,15 @@ This section is the accepted release-reconstruction authority. It supersedes old
 - Tool caches/configuration remain tool-managed. Historical evidence, dirty worktrees, unique loose artifacts, and unknown artifacts must not be deleted by inference.
 - Current invariants: one release authority per source repository; zero active external source dependencies; zero nonportable active project dependencies; zero unresolved duplicate active authorities; zero unknown critical program paths.
 - Full inventory: C:\dev\joinfolk-evidence\jf-v1-release-filesystem-normalization-v1.
+<!-- JF_V1_NEW_RC_V2_AUTHORITY -->
+## New Release Candidate V2 authority (2026-09-03)
+
+This RC authority supersedes the filesystem-normalization commit bindings while preserving their ancestry and invariants.
+
+| Repository | RC worktree | Commit | Tree |
+|---|---|---|---|
+| Web / Dashboard | C:\dev\joinfolk-worktrees\e-public-venue-web-v1 | 2629b51e36329cc92d1a423d2e853a1f7e6397c2 | bedcce89e453b021089100399e277892b5721a8f |
+| Mobile | C:\dev\joinfolk-worktrees\g-media-social-mobile-v1 | e3cfc23cfb76abe94c8a96937b8af3625149e644 | 75d8b570bbabb3c0637637407697cbfec6a0794c |
+| Platform / public Web / migrations | C:\dev\joinfolk-worktrees\e-public-venue-platform-v1 | 8befe24301558f5e7685d3b7a222c8a41cf1dd5e | 25bcfeef733eb4f5900535fe925ec2a3f9d173c0 |
+
+The Mobile delta restores only the accepted environment-bound signup legal-version metadata foundation. The Platform delta makes legal-authority tests consume the explicit `JOINFOLK_MOBILE_RELEASE_ROOT`. Neither change creates an external source dependency, legal-content approval, or production mutation. Release reconstruction remains confined to canonical Git worktrees plus documented toolchain/environment configuration.

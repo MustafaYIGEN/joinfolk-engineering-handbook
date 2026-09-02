@@ -96,7 +96,7 @@ Local authority: Platform tests 26/26, Web tests 21/21, TypeScript and build PAS
 
 The physically missing V1-required surface count is now zero. Six governed blockers remain. The next wave is `G_SESSION_BEHAVIORAL_CLOSURE`; broad UI, Operations and release work remain dependency-later.
 
-## Local Release Completion Train — Session checkpoint
+## Local Release Completion Train â€” Session checkpoint
 
 `G_SESSION_BEHAVIORAL_CLOSURE` is locally accepted. The exact historically accepted Session Platform authority is merged into the current G+E Platform train at `fb5debb2dd88db054668dcb4b3d6a70e56cf4030`. Mobile commit `9cbf1f13cf92420afaff733ec10094f82befcf82` closes the device-canary localization, locale-date, responsive layout and selection-protocol defects without changing frozen Session semantics.
 
@@ -140,3 +140,13 @@ Owner product completion remains accepted. The deterministic release authorities
 All 48 registered worktrees were classified: four required, 35 historical retained, and nine dirty unresolved retained. No worktree met every safe-removal condition. Five loose Event Schema intermediate files were proven integrated or superseded and removed; no canonical build/test depends on loose user-profile source.
 
 The six pending migrations remain ordered, hash-bound, and unapplied. Post-normalization Dashboard, Mobile, Platform, and public-Web validation passes. Next: PREPARE_NEW_JOINFOLK_V1_RELEASE_CANDIDATE.
+<!-- JF_V1_NEW_RC_V2_FREEZE -->
+## New owner-complete Release Candidate V2 freeze
+
+`JOINFOLK_V1_RC_V2_20260903` is locally frozen and ready for production authorization. Owner-product completeness remains 115/115, filesystem authority remains deterministic, and final integrated validation passes on Web `2629b51e36329cc92d1a423d2e853a1f7e6397c2`, Mobile `e3cfc23cfb76abe94c8a96937b8af3625149e644`, and Platform `8befe24301558f5e7685d3b7a222c8a41cf1dd5e`.
+
+The six-migration chain is exact, collision-free, security validated, and unapplied. App version is 1.0.0; read-only EAS authority confirms finished build 24 remains latest and build 25 is the recommended single RC build. All 30 critical journey categories have automated PASS authority; manual device and production UAT remain pending.
+
+The final freeze repaired only two reproduced integration blockers: environment-bound technical signup legal-version metadata in canonical Mobile, and Platform cross-repository tests that now bind the independent Mobile release root. Legal content was neither invented nor approved.
+
+Legal and production holds remain open. A fresh production Advisor/RLS export is a pre-production owner check. No production database apply, Web deployment, TestFlight upload, App Store submission, or production UAT occurred. The next action is `AUTHORIZE_JOINFOLK_V1_PRODUCTION_RELEASE_CANDIDATE_SEQUENCE`; execution details and rollback authority are in `C:\dev\joinfolk-evidence\jf-v1-new-release-candidate-preparation-v2`.
