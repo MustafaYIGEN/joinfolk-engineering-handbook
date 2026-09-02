@@ -262,3 +262,11 @@ The evolving V2 ledger does not match its frozen manifest hash; it is not accept
 - Test authority: Platform 23/23 Operations + 26/26 Venue + 9/9 Session; Web 25/25 Operations + 169/169 full contracts; TypeScript/build/artifact verifier PASS.
 - Evidence: `C:\dev\joinfolk-evidence\jf-v1-local-release-completion-train-v1\checkpoint-02-operations.json` / SHA256 `16D776A22560FF2CADA246D5370435DF3516D4CA390B0811013ACBBBD32B4700`.
 - Next batch: `H_EXISTING_INCOMPLETE_SURFACE_AND_UI_FINALIZATION`.
+
+### Release train checkpoint: required-surface closure and release stop
+
+- Required Surface Registry: 110/110 required complete, 0 incomplete, 0 missing.
+- Successor registry: `C:\dev\joinfolk-evidence\jf-v1-local-release-completion-train-v1\surface_registry_v1_local_release_train.json` / SHA256 `F96BF022D045CDDAFAA53655B4936AC2B7423ACBAF99387C77387A6E21940335`.
+- Surface checkpoint: `C:\dev\joinfolk-evidence\jf-v1-local-release-completion-train-v1\checkpoint-03-surface-functional-closure.json` / SHA256 `EBBC4DC5D149B263C427EC64AF617B334408C4D985274427FEB03B14C8CAC741`.
+- Security/release stop checkpoint: `C:\dev\joinfolk-evidence\jf-v1-local-release-completion-train-v1\checkpoint-04-security-privacy-release-stop.json` / SHA256 `9499378753EA5392DF233883BB563C1A0DF1CDC5647C78742D1B9A80677D7E0E`.
+- Exact stop: `ACTUAL_LEGAL_ENTITY_FORMATION_AND_EXTERNAL_LEGAL_REVIEW_PENDING`; current Supabase Advisor authority remains production-readonly RC work.

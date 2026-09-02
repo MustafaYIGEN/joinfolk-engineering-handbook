@@ -108,3 +108,11 @@ Automated acceptance includes 9 Platform Session authority tests, 8 focused Mobi
 The V1 Operations product now exposes a purpose-built, privacy-minimized 19-capability read authority and UUID-scoped bounded lookups, plus only the frozen audited host-transfer write. Manual SQL, tier mutation, event override, and media editorial routes are not V1 product routes. PUBLIC/anon Operations execute remains denied; the browser has no service-role dependency.
 
 Acceptance: Platform Operations 23/23, Venue regression 26/26, Session regression 9/9, Web Operations 25/25, all Web contracts 169/169, TypeScript PASS, production build and artifact verifier PASS. Migration `20260902170000_operations_dashboard_v1.sql` is prepared after the G and E migrations and remains unapplied. The train continues to `H_EXISTING_INCOMPLETE_SURFACE_AND_UI_FINALIZATION`.
+
+## Local Release Completion Train - functional and security checkpoint
+
+The train has completed Session, minimum Operations, notification-settings authority repair, and deterministic reconciliation of all 27 formerly incomplete required-surface records. The successor registry contains 116 surfaces: 110 V1-required complete, 0 required incomplete, and 0 required missing. Production/device UAT remains separate.
+
+Current integrated authorities are Platform `7086883ba6cff63389b3d3e598b033fa54c1946a`, Web `1837220563754b9a21d328a95ce682255d75d0d9`, and Mobile `4ebafee95c2a2137a707b0fc1a810bd765039eb1`. Public Web and Dashboard production dependency audits are zero after bounded non-major security updates; their canonical builds pass. Mobile Expo/React Native transitive toolchain advisories remain bound for RC SDK review and are not represented as a proven application-runtime exploit.
+
+The train is stopped under canonical Item11: the legal entity is not yet formed and external legal review is pending. No source inference can supply operator identity, approved legal text, or document versions. A fresh Supabase Advisor export also remains an explicit production-readonly RC requirement. Do not declare `LOCAL_V1_CODE_COMPLETE`, apply migrations, deploy, or create TestFlight until the external legal boundary and next authorization are satisfied.
