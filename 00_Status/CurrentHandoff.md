@@ -59,5 +59,5 @@ Do not redo DB replay, Analytics R1-R4, media-social remediation, Public Venue, 
 
 - `C:\dev\joinfolk-evidence\jf-v1-local-release-completion-train-v1\checkpoint-01-session.json` - `DF9D710BA5465C5F0E8E488C431ABBC1E7498B6D09F49B153838F9BC02D153D5`.
 - `C:\dev\joinfolk-evidence\jf-v1-local-release-completion-train-v1\checkpoint-02-operations.json` - `16D776A22560FF2CADA246D5370435DF3516D4CA390B0811013ACBBBD32B4700`.
-- `C:\dev\joinfolk-evidence\jf-v1-local-release-completion-train-v1\checkpoint-03-surface-functional-closure.json` - `EBBC4DC5D149B263C427EC64AF617B334408C4D985274427FEB03B14C8CAC741`.
+- `C:\dev\joinfolk-evidence\jf-v1-local-release-completion-train-v1\checkpoint-03-surface-functional-closure.json` - `BC1D76A6EC821947B9C4537A1E98DB328E61119C6ADD680980BB11A2DD31CCAA`.
 - `C:\dev\joinfolk-evidence\jf-v1-local-release-completion-train-v1\checkpoint-04-security-privacy-release-stop.json` - `9499378753EA5392DF233883BB563C1A0DF1CDC5647C78742D1B9A80677D7E0E`.
