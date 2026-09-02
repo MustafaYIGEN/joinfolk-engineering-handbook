@@ -214,3 +214,26 @@ A separate owner-approved implementation prompt is required for any app/dashboar
 - Canonical R4 closure governance: 4802e88bf67752211750a715232c7d796c140403, tree 11a6ba58c0d4abb5e86a3abed64fd8d79cdf6ec8.
 - Future analytics work touching those surfaces must inherit or prove integration of the accepted R4 commits; pre-R4 parents are not valid silent fallbacks.
 - Registered invalid/retired worktrees and generated exports are not canonical by directory name. See C:\dev\joinfolk-evidence\jf-v1-launch-program-rehydration-v1\worktree_inventory.json.
+
+<!-- JF_V1_FILESYSTEM_AUTHORITY_NORMALIZATION -->
+## Release filesystem authority normalization (2026-09-03)
+
+This section is the accepted release-reconstruction authority. It supersedes older general topology examples where they conflict.
+
+| Repository | Canonical release worktree | Branch | Commit | Tree |
+|---|---|---|---|---|
+| Web / Dashboard | C:\dev\joinfolk-worktrees\e-public-venue-web-v1 | feat/v1-public-venue-v1 | 2629b51e36329cc92d1a423d2e853a1f7e6397c2 | bedcce89e453b021089100399e277892b5721a8f |
+| Mobile | C:\dev\joinfolk-worktrees\g-media-social-mobile-v1 | fix/v1-media-social-interaction-v1 | 4ad99f40a6fe087617ad64f77f78b6df31c40f37 | fd15972a1ede81e4565f629d50109766a9bcdfba |
+| Platform / public Web / migrations | C:\dev\joinfolk-worktrees\e-public-venue-platform-v1 | feat/v1-public-venue-authority-v1 | fe5b59c1d2f58d2fb3706a1e9ca1b2dfd520d09a | 6526a2096151e4f4e861fc42aabef08cbc002c82 |
+| Handbook | C:\dev\joinfolk-engineering-handbook | master | normalization checkpoint commit | recorded by Git |
+
+- Canonical repository object stores remain C:\dev\joinfolk-web, C:\dev\hostos\apps\mobile, C:\dev\hostos, and C:\dev\joinfolk-engineering-handbook.
+- C:\dev\joinfolk-evidence is immutable evidence authority; evidence is not runtime source.
+- C:\dev\joinfolk-worktrees contains development isolation. A worktree path is not authority without the commit/tree binding above.
+- Four worktrees are active/required. Thirty-five are retained historical worktrees and nine are dirty unresolved worktrees. None met every safe-retirement precondition in this checkpoint.
+- Six prepared migrations under the Platform authority are ordered from 20260902090000 through 20260902220000 and remain unapplied.
+- Cross-repository tests use explicit JOINFOLK_PLATFORM_RELEASE_ROOT and JOINFOLK_MOBILE_RELEASE_ROOT bindings; they do not pin arbitrary historical worktree paths.
+- JoinFolk source must live in canonical Git repositories/worktrees. Temporary Codex/LLM files outside those roots are non-authoritative and may never become build/runtime dependencies.
+- Tool caches/configuration remain tool-managed. Historical evidence, dirty worktrees, unique loose artifacts, and unknown artifacts must not be deleted by inference.
+- Current invariants: one release authority per source repository; zero active external source dependencies; zero nonportable active project dependencies; zero unresolved duplicate active authorities; zero unknown critical program paths.
+- Full inventory: C:\dev\joinfolk-evidence\jf-v1-release-filesystem-normalization-v1.

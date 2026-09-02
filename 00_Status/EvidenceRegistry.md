@@ -291,3 +291,13 @@ The evolving V2 ledger does not match its frozen manifest hash; it is not accept
 - Pending migration manifest: C:\dev\joinfolk-evidence\jf-v1-owner-product-completion-train-v1\pending_migration_manifest.json; six migrations remain unapplied.
 - Final evidence: C:\dev\joinfolk-evidence\jf-v1-owner-product-completion-train-v1\final_evidence.json.
 - Legal and production release holds remain OPEN; no production write/deploy/TestFlight upload occurred.
+
+### Program: JOINFOLK_V1_RELEASE_FILESYSTEM_AUTHORITY_NORMALIZATION_V1
+
+- Result: PASS; owner product authority preserved and filesystem release authority deterministic.
+- Canonical authorities: Web 2629b51e36329cc92d1a423d2e853a1f7e6397c2; Mobile 4ad99f40a6fe087617ad64f77f78b6df31c40f37; Platform fe5b59c1d2f58d2fb3706a1e9ca1b2dfd520d09a.
+- Worktrees: 48 registered; 4 required; 35 historical retained; 9 dirty unresolved retained; 0 removed.
+- External loose artifacts: 141 inventoried; 5 proven Event Schema intermediates removed; no active external source dependency.
+- Six pending migrations preserved byte-for-byte and remain unapplied.
+- Post-normalization validation: Dashboard tests/typecheck/build, Mobile tests/typecheck/export, Platform contract/security tests and public-Web lint/build PASS.
+- Evidence root: C:\dev\joinfolk-evidence\jf-v1-release-filesystem-normalization-v1.

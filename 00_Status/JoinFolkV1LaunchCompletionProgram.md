@@ -132,3 +132,11 @@ Corrected registry: 119 total surfaces; 115 owner-required complete; 0 required 
 Integrated authorities are Web e882a6d9763748ba08ab49a1a4308875b41cc125, Mobile 4ad99f40a6fe087617ad64f77f78b6df31c40f37, Platform 5c219f846b090655f51e54e8ad23aef58abd252e. The pending production chain now contains six ordered migrations, adding the Event-definition and public-identity authorities after the four preserved accepted migrations.
 
 Local acceptance passes: Dashboard 182 tests/typecheck/build/artifact; Mobile 143 tests/typecheck/Android export; Platform 18 owner-authority tests and public Web lint/build. LOCAL_IMPLEMENTATION_BLOCKER_COUNT=0. Legal and production holds remain open. Next: prepare a new consolidated Technical RC; do not deploy, apply migrations or upload TestFlight without explicit authorization.
+
+## Release filesystem authority normalization checkpoint
+
+Owner product completion remains accepted. The deterministic release authorities are Web 2629b51e36329cc92d1a423d2e853a1f7e6397c2, Mobile 4ad99f40a6fe087617ad64f77f78b6df31c40f37, and Platform fe5b59c1d2f58d2fb3706a1e9ca1b2dfd520d09a. Two historical-worktree test pins were replaced by explicit release-root environment bindings; product source semantics did not change.
+
+All 48 registered worktrees were classified: four required, 35 historical retained, and nine dirty unresolved retained. No worktree met every safe-removal condition. Five loose Event Schema intermediate files were proven integrated or superseded and removed; no canonical build/test depends on loose user-profile source.
+
+The six pending migrations remain ordered, hash-bound, and unapplied. Post-normalization Dashboard, Mobile, Platform, and public-Web validation passes. Next: PREPARE_NEW_JOINFOLK_V1_RELEASE_CANDIDATE.
