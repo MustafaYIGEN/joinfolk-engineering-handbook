@@ -99,3 +99,20 @@ The prepared migration is `20260902130000_public_venue_surface_v1.sql` (SHA256 `
 The full Public Business Profile and Public User Profile remain `POST_LAUNCH_P1`; Venue UUID remains the only canonical V1 public identity. Do not add a slug route or broaden the projection. The 116-record Phase-E successor Registry reports 110 V1-required surfaces: 83 complete, 27 incomplete and 0 physically missing.
 
 The next wave is `G_SESSION_BEHAVIORAL_CLOSURE`; Venue completion does not change the frozen Session model.
+## Owner product-completeness override and accepted implementation
+
+The product owner supersedes the earlier narrow exclusion of central Event Schema, Templates, Custom Fields, public organizer/user identity, Dashboard Event Editor finalization and unified UI work. This section is later authority and overrides contradictory earlier POST_LAUNCH or maintainability-only classifications for those capabilities.
+
+The corrected owner registry is C:\dev\joinfolk-evidence\jf-v1-owner-product-completion-train-v1\owner_product_surface_registry.json: 119 total, 115 owner-required complete, 0 owner-required incomplete, 0 owner-required missing and 4 explicit post-launch items. Newly explicit workflow records are Dashboard Event edit, Event template workflow and Custom Event Field builder. /organizers/:id and /u/:handle are promoted to required, complete public identity destinations.
+
+joinfolk.event-schema.v1 is the single V1 Event-definition authority. It defines every canonical field's stable identity, key, label, data type, requirement/default/validation/visibility/editor/display/order/group/applicability/template/public/edit/version semantics and the System/Template/Custom/Internal/Derived category boundary. Platform migration 20260902210000_event_definition_system_v1.sql stores versioned schema/templates and bounded structured custom definitions/values behind explicit owner-scoped RLS/RPC ACLs. Clients may render differently but may not invent different meaning.
+
+Templates are versioned overlays on that schema, never a parallel Event model; applying or changing one preserves authored Event data. Custom Fields are bounded structured types (short_text, long_text, number, boolean, single_select, multi_select, date, time, date_time) with stable IDs and validated options/order/group/visibility/public-display state. Arbitrary code, HTML, SQL and client-defined columns are prohibited.
+
+Dashboard create/edit is one progressive editor authority at /events/new and /events/:id/edit. Mobile uses the same schema identity and persistence model. Dashboard Pro event video now uses the accepted managed Stream edge authority with a generated poster and mutually exclusive image/video persistence; provider credentials never enter the browser.
+
+Public identity authority get_public_identity_surface_v1(text,text) powers /organizers/:id and /u/:handle, exposing only bounded public identity and eligible public Events. Private account/contact, operational and relationship data remain absent.
+
+The Universal Design System token document has exact SHA256 F365E689195FE94CC180C94A08C5C17153623D383B597E01375A4EFB445A4CD5 across Platform, Dashboard and Mobile. It governs typography, spacing, radius, semantic surfaces, component/state/accessibility and responsive primitives. UI parity means coherent semantics and interaction hierarchy, not pixel identity.
+
+The accepted local authorities are Web e882a6d9763748ba08ab49a1a4308875b41cc125, Mobile 4ad99f40a6fe087617ad64f77f78b6df31c40f37, and Platform 5c219f846b090655f51e54e8ad23aef58abd252e. No production migration, deploy or TestFlight action occurred. The legal and production-release holds remain open.

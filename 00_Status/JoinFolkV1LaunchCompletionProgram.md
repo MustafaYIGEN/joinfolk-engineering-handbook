@@ -123,3 +123,12 @@ Technical implementation is complete independently of the external legal hold: 1
 The technical state is JOINFOLK_V1_TECHNICAL_RC_READY_LEGAL_AND_PRODUCTION_RELEASE_HOLD, not public-launch ready. The four prepared migrations remain ordered, hash-bound, security-validated, and unapplied. The next iOS RC is build 25 from remote EAS auto-increment authority; no build/upload occurred. Fresh Advisor and Cloudflare deployment identity checks require scoped read-only owner credentials.
 
 The legal hold remains open for entity formation, external review, content/version approval, and consent conclusions. Existing legal routes, links, account-deletion surface, and acceptance-storage foundation do not constitute legal approval. The coordinated future sequence is C:\dev\joinfolk-evidence\jf-v1-technical-rc-preparation-v1\release-sequence-plan.json.
+## Owner-intended V1 product completion checkpoint
+
+The previous narrow Technical RC is superseded for product-completeness scope only; all accepted technical work remains preserved. Owner-required central Event Schema, Templates, Custom Fields, Dashboard Event Editor finalization, public organizer/user identity and unified UI authority are now locally accepted.
+
+Corrected registry: 119 total surfaces; 115 owner-required complete; 0 required incomplete; 0 required missing; 4 post-launch. The previous 110/110 count must not be used as final owner-product authority.
+
+Integrated authorities are Web e882a6d9763748ba08ab49a1a4308875b41cc125, Mobile 4ad99f40a6fe087617ad64f77f78b6df31c40f37, Platform 5c219f846b090655f51e54e8ad23aef58abd252e. The pending production chain now contains six ordered migrations, adding the Event-definition and public-identity authorities after the four preserved accepted migrations.
+
+Local acceptance passes: Dashboard 182 tests/typecheck/build/artifact; Mobile 143 tests/typecheck/Android export; Platform 18 owner-authority tests and public Web lint/build. LOCAL_IMPLEMENTATION_BLOCKER_COUNT=0. Legal and production holds remain open. Next: prepare a new consolidated Technical RC; do not deploy, apply migrations or upload TestFlight without explicit authorization.

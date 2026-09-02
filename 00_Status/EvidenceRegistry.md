@@ -280,3 +280,14 @@ The evolving V2 ledger does not match its frozen manifest hash; it is not accept
 - Recommended Mobile RC build: 25; TestFlight upload not performed.
 - Fresh Advisor state: owner read-only token/export required; historical PASS is not current authority.
 - Evidence root: C:\dev\joinfolk-evidence\jf-v1-technical-rc-preparation-v1.
+### Program: JOINFOLK_V1_OWNER_PRODUCT_COMPLETION_TRAIN_V1
+
+- Result: owner-intended local product completion PASS; previous narrow Technical RC superseded.
+- Corrected Surface Registry: C:\dev\joinfolk-evidence\jf-v1-owner-product-completion-train-v1\owner_product_surface_registry.json (119 total; 115 owner-required complete; 0 incomplete; 0 missing).
+- Event-definition authority: Platform 5c219f846b090655f51e54e8ad23aef58abd252e; Web e882a6d9763748ba08ab49a1a4308875b41cc125; Mobile 4ad99f40a6fe087617ad64f77f78b6df31c40f37.
+- Central schema artifact SHA256: D17F21C5F4EFF81F7DF544487F589A52B367892FC53C86D9C55A8FA55C19C732.
+- Universal token artifact SHA256: F365E689195FE94CC180C94A08C5C17153623D383B597E01375A4EFB445A4CD5.
+- Validation: Dashboard 182/182 + typecheck/build/artifact; Mobile 143/143 + typecheck/export; Platform 18/18 + public Web lint/build.
+- Pending migration manifest: C:\dev\joinfolk-evidence\jf-v1-owner-product-completion-train-v1\pending_migration_manifest.json; six migrations remain unapplied.
+- Final evidence: C:\dev\joinfolk-evidence\jf-v1-owner-product-completion-train-v1\final_evidence.json.
+- Legal and production release holds remain OPEN; no production write/deploy/TestFlight upload occurred.

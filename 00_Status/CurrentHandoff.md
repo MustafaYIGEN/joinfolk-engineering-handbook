@@ -1,58 +1,69 @@
-# Current Handoff — JoinFolk V1 Technical Release Candidate
+# Current Handoff - JoinFolk V1 Owner Product Completion
 
 ## CURRENT_CANONICAL_STATE
 
-TECHNICAL_LOCAL_V1_CODE_COMPLETE=PASS. All 110 V1-required surfaces are locally complete: 110 complete, 0 incomplete, 0 missing, with 0 local implementation blockers. Consolidated Dashboard, public Web, Mobile, Platform, migration-security, and critical-regression validation pass. This does not assert public-launch, production, or legal acceptance.
+OWNER_INTENDED_LOCAL_PRODUCT_COMPLETE=PASS. The former narrow technical RC is superseded because its 116-surface registry omitted owner-required public identity and Event-definition workflows. The corrected registry contains 119 surfaces: 115 owner-required and locally complete, 0 owner-required incomplete, 0 owner-required missing, and 4 explicit post-launch items.
 
-TECHNICAL_RC_STATE=JOINFOLK_V1_TECHNICAL_RC_READY_LEGAL_AND_PRODUCTION_RELEASE_HOLD. The release-candidate manifest is C:\dev\joinfolk-evidence\jf-v1-technical-rc-preparation-v1\release-candidate-manifest.json.
+This is local product acceptance only. LEGAL_RELEASE_HOLD=OPEN and PRODUCTION_RELEASE_HOLD=OPEN. No production migration, Web deployment, TestFlight upload, App Store submission, or production write occurred.
 
-## CURRENT_CANONICAL_AUTHORITIES
+## CLOSED_SINCE_PREVIOUS_CHECKPOINT
 
-- Web: 1837220563754b9a21d328a95ce682255d75d0d9, tree 5735113440d4e6c013f18544da3a705e2af0863b.
-- Mobile: d7fb7d9313375c93cbea5188bdaa993ea14d5ff1, tree 863cc7249fe4f624592bf4219a049ced7d0b8f8a.
-- Platform: 7086883ba6cff63389b3d3e598b033fa54c1946a, tree 95e53250c8e94bcb4802a24ec6f8fdf85bc2e6ec.
-- Mobile build 24 remains the latest finished production EAS build. Remote auto-increment makes 25 the next deterministic RC build number. No build or upload was performed.
+- Central Event Schema joinfolk.event-schema.v1 is the single semantic authority for System, Template, Custom, Internal and Derived fields.
+- Versioned Templates initialize the canonical Event definition and preserve authored values.
+- Bounded Custom Fields persist through owner-scoped definitions/values and exact RPC/RLS authority.
+- Dashboard create and /events/:id/edit use one progressive schema-driven editor with draft, publish, recovery, Session, Venue/free-text location and Pro managed-video behavior.
+- Mobile binds the same schema identity, bounded event types, definition persistence and validation semantics.
+- /organizers/:id and /u/:handle are complete privacy-minimized public identity destinations rather than placeholders.
+- One exact Universal Design System token artifact is bound across public Web, Dashboard and Mobile; Dashboard navigation, hierarchy, responsive behavior and state/accessibility patterns are normalized.
 
-## TECHNICAL_RC_VALIDATION
+## CURRENT_REPO_AUTHORITIES
 
-- Dashboard: 169/169 tests, TypeScript, production build, and artifact verifier PASS.
-- Public Web: lint 0 errors / 5 nonblocking warnings; 40-page Next production build PASS.
-- Mobile: 135/135 tests, TypeScript, and local Android release export PASS. Commit d7fb7d9 repairs corrupted iOS location permission copy and binds identity/version/deep-link configuration with 3 tests.
-- Platform: Venue 26/26, Operations 23/23, notification authority 8/8, media-social authority 80/80, Sessions 9/9, account-deletion 10/10, and legal-acceptance foundation 21/21 PASS.
-- The Item11 client test is deliberately not applicable while its exclusion manifest and legal hold remain active. The independent-Mobile memory path is covered by the current Mobile full suite and accepted media authority.
+- Web/Dashboard: e882a6d9763748ba08ab49a1a4308875b41cc125, tree c449352f5db04f32a2736dd7eddb3643fe54fdc4.
+- Mobile: 4ad99f40a6fe087617ad64f77f78b6df31c40f37, tree fd15972a1ede81e4565f629d50109766a9bcdfba.
+- Platform/public Web: 5c219f846b090655f51e54e8ad23aef58abd252e, tree 3567756ce1eb2e10c7fc7a74d0cc1a0f5382c12e.
+- Corrected owner Surface Registry: C:\dev\joinfolk-evidence\jf-v1-owner-product-completion-train-v1\owner_product_surface_registry.json, SHA256 0CD32AF032EDC938E12D8BC907D65246C21A6E0695E4A4500FFC36116D955755.
+
+## LOCAL_ACCEPTANCE
+
+- Dashboard: 182/182 tests, TypeScript, production build and artifact verifier PASS.
+- Mobile: 143/143 tests, TypeScript and local Android release export PASS.
+- Platform/public Web: 18/18 owner authority tests, lint with 0 errors (5 pre-existing warnings), and 40-page Next production build PASS.
+- Event Schema, Templates, Custom Fields, Dashboard editor, Web/Mobile semantic parity, public identity privacy boundary and unified token authority PASS.
+- LOCAL_IMPLEMENTATION_BLOCKER_COUNT=0.
 
 ## CURRENT_PENDING_MIGRATIONS
 
-1. 20260902090000_media_social_interaction_authority_v1.sql — A6D69D9EEE8DD540A36BAD13C2B106B738D141D4B7550339FEE2B0CAC43702B1.
-2. 20260902130000_public_venue_surface_v1.sql — 5A5A54F71B6247AEDD1F4491C8ED816ADB4924F82A5522011EEDFB8236958616.
-3. 20260902170000_operations_dashboard_v1.sql — E32E749845D14144B129792BD99E34BE44FA13814208E7A69B1EDD56D9A26B18.
-4. 20260902180000_notification_settings_authenticated_authority_v1.sql — 33B3EE453A349A60D9E9A395BE20672FAD4E7E807A929EF5BE7B85C3797F04EB.
+The deterministic six-file chain is prepared and unapplied:
 
-The ordered chain passes exact hash, ordering, collision, dependency, static SQL, RLS, and ACL validation. It remains unapplied. Before production apply, capture the live schema/ACL state and approve reviewed compensating migrations; no automatic rollback is inferred.
+1. 20260902090000_media_social_interaction_authority_v1.sql
+2. 20260902130000_public_venue_surface_v1.sql
+3. 20260902170000_operations_dashboard_v1.sql
+4. 20260902180000_notification_settings_authenticated_authority_v1.sql
+5. 20260902210000_event_definition_system_v1.sql
+6. 20260902220000_public_identity_surface_v1.sql
 
-## LEGAL_RELEASE_HOLD
+Exact hashes are in C:\dev\joinfolk-evidence\jf-v1-owner-product-completion-train-v1\pending_migration_manifest.json.
 
-OPEN: legal entity formation, qualified external legal review, legal content approval, legal document-version acceptance policy, and cookie/SDK consent conclusions remain external owner authorities. Terms, Privacy, account-deletion routes, navigation, and versioned-acceptance storage foundations exist technically; their legal text and activation are not approved. No legal fact or wording was invented.
+## OPEN_ITEMS_AND_HOLDS
 
-## PRODUCTION_RELEASE_HOLD
+- LEGAL_RELEASE_HOLD remains open: entity formation, qualified legal review, approved legal content/version policy and consent conclusions require external authority.
+- PRODUCTION_RELEASE_HOLD remains open: six migrations, Web deployment, one consolidated Mobile RC/TestFlight build, production/device UAT and fresh Advisor review remain unauthorized/unperformed.
+- Public Business Profile beyond bounded organizer/Venue identity, printable ticket, printable reservation pass and reminders remain explicit post-launch scope.
 
-OPEN: no production migration, Web deploy, TestFlight upload, App Store submission, or production write occurred. Thirteen production UAT items and ten manual-device UAT items remain in the RC manifest.
+## NEXT_EXACT_ACTION
 
-The fresh Supabase Advisor review could not run because this machine has no Supabase CLI or management token. The existing GET-only exporter is ready at C:\dev\joinfolk-evidence\changes\JF-RELEASE-COMPLETION-V1\governance\launch-item-06\item06_lb006_security_advisor_management_api_export_v1.ps1. Historical 2026-08-11 PASS is not represented as current authority. A read-only Cloudflare deployment lookup likewise requires an API token; historical rollback authority remains joinfolk-v1-rc2.2-web-dashboard at e11c5cee44959ce20d900eaa5acf28dc4e8f75bb until current deployment identity is rebound.
-
-## NEXT_OWNER_ACTION
-
-Supply authoritative legal entity/review/content/version decisions and scoped read-only Supabase/Cloudflare access (or fresh exports), then authorize one coordinated production RC sequence: read-only preflight, four ordered migrations, post-apply assertions, Web deploy, Web smoke, one TestFlight build 25, consolidated device/production UAT, final Advisor/legal verification, and launch decision.
+Prepare a new consolidated JoinFolk V1 technical Release Candidate from the three owner-complete authorities. Rebind the six-migration chain, consolidated builds, rollback authorities and production/manual UAT checklist. Stop before production apply, deployment or TestFlight upload unless separately authorized.
 
 ## DO_NOT_REPEAT
 
-Do not redo DB replay, Analytics R1-R4, media-social, Public Venue, Session, Operations, notification settings, or the 110-surface closure. Do not edit or reorder the four pending migrations. Do not invent legal facts or approve current placeholder text. Do not apply production migrations, deploy, upload TestFlight, or submit to stores without explicit authorization.
+Do not revert to the superseded 110/110 narrow registry. Do not reopen accepted DB replay, Analytics R1-R4, media-social, Venue, Session, Operations or notification remediation without regression evidence. Do not fork client-specific Event semantics, build a second template/custom-field model, edit accepted migrations, invent legal facts, apply production migrations, deploy, or upload TestFlight from this handoff.
 
 ## EVIDENCE_BINDINGS
 
-- C:\dev\joinfolk-evidence\jf-v1-technical-rc-preparation-v1\authority-binding.json
-- C:\dev\joinfolk-evidence\jf-v1-technical-rc-preparation-v1\ordered-migration-manifest.json
-- C:\dev\joinfolk-evidence\jf-v1-technical-rc-preparation-v1\consolidated-validation.json
-- C:\dev\joinfolk-evidence\jf-v1-technical-rc-preparation-v1\regression-uat-matrix.json
-- C:\dev\joinfolk-evidence\jf-v1-technical-rc-preparation-v1\legal-release-hold-manifest.json
-- C:\dev\joinfolk-evidence\jf-v1-technical-rc-preparation-v1\release-candidate-manifest.json
+- C:\dev\joinfolk-evidence\jf-v1-owner-product-completion-train-v1\authority_binding.json
+- C:\dev\joinfolk-evidence\jf-v1-owner-product-completion-train-v1\owner_product_surface_registry.json
+- C:\dev\joinfolk-evidence\jf-v1-owner-product-completion-train-v1\event_system_acceptance.json
+- C:\dev\joinfolk-evidence\jf-v1-owner-product-completion-train-v1\ui_system_acceptance.json
+- C:\dev\joinfolk-evidence\jf-v1-owner-product-completion-train-v1\validation_summary.json
+- C:\dev\joinfolk-evidence\jf-v1-owner-product-completion-train-v1\pending_migration_manifest.json
+- C:\dev\joinfolk-evidence\jf-v1-owner-product-completion-train-v1\final_evidence.json
