@@ -53,3 +53,37 @@ The frozen V1 Like and Comment semantics remain unchanged. Their locally accepte
 - Prepared migration: `20260902090000_media_social_interaction_authority_v1.sql`, SHA256 `A6D69D9EEE8DD540A36BAD13C2B106B738D141D4B7550339FEE2B0CAC43702B1`.
 
 The Mobile event gallery now loads authoritative counts/state, performs actor-scoped idempotent like toggles with deterministic rollback, opens the canonical comment sheet, and exposes persistence/list failures. Comment reactions remain post-launch; V1 retains one-level replies. Production apply and device/production UAT remain pending for the governed release phases.
+
+## Phase D canonical Event / Session / Venue contract
+
+Phase D is complete as `D_MINIMAL_CONTRACT_FREEZE_ONLY`; it does not expand the schema or authorize implementation. Machine-readable authority is `C:\dev\joinfolk-evidence\jf-v1-d-minimal-event-contract-freeze-v1`.
+
+### Event
+
+`public.events.id` is the Event identity and `host_id` is the active owner authority. The V1 parent time envelope is `starts_at` through `ends_at` (UTC instants, end strictly after start). The authoring client converts its local date/time to UTC; V1 stores no IANA event timezone. `multi-day` is derived UI state, not a persisted flag, and all-day events are not V1.
+
+Free-text `location_name` plus an optional valid geo pair remains supported. `linked_venue_id` is optional, singular, active and same-owner. Event lifecycle remains `draft -> published -> live -> ended -> archived`; ordinary deletion is not a second V1 lifecycle. Ticket products, scanner authority and check-in lifecycle remain Event-owned.
+
+### Session
+
+A Session is exactly a first-class `event_sessions_v1` child, not a second Event and not client-only state. It has an ID, parent Event, optional label, required start, optional end and optional nonnegative capacity. It inherits Event visibility, venue/location and lifecycle; it has no independent V1 status or public route. Its time must remain inside the Event envelope. Canonical order is start then creation time.
+
+No explicit sessions means the Event envelope is the implicit occurrence and existing event-scoped purchase/check-in behavior continues. With one or more explicit sessions, the buyer must carry the selected `session_id` into the session-aware purchase path. Ticket products remain Event-owned; Session supplies capacity and attribution. Check-in remains Event-scoped. Host management is the nested Dashboard `/events/:id/sessions` surface; buyer selection is embedded in the Event Detail purchase journey through Mobile `/event/[id]/session-picker`. A standalone public Session page is not V1.
+
+### Venue
+
+A Venue is a first-class `public.venues` entity owned by a host. Its canonical public identifier is the Venue UUID; the V1 public route is `/venue/:id` and share URL is `https://join-folk.com/venue/{id}`. One host may own multiple venues, one venue may host multiple events, and one event may link at most one venue. Events without a canonical venue and events using free-text location are supported.
+
+The public page is an anonymous, active-only, privacy-minimized Venue identity -- not a full Public Business Profile. It may render public name/category/description/address or owner-authored location, public media/offerings and upcoming published/live public linked events. It must never expose `host_id`, contacts, reservation guest data/notes, internal configuration/status, audit/security data, or private/unpublished events. Active pages are indexable; unknown, inactive, archived or unavailable venues use one non-leaking noindex state.
+
+The current anonymous venue RPCs expose `host_id` and omit the complete upcoming-event projection. Wave E therefore requires the smallest sanitized public projection plus the missing Web route. No migration was created in Phase D.
+
+### Validation, parity and boundary
+
+Draft creation requires governed owner identity, a working title, supported type, valid start/end, visibility and draft lifecycle; description/location/venue/media/capacity/ticketing/sessions remain optional. Publish additionally enforces owner/persona/tier/visibility, time, audience and configured-commerce readiness. Sessions require start within the Event envelope; end is optional but valid when present; capacity is null or nonnegative. Linked venues must be active and same-owner.
+
+Field meaning, time, venue identity, Session ordering, visibility and publish validation are identical across Public Web, Dashboard and Mobile; layout is platform-specific. Custom fields, arbitrary schemas, advanced templates, recurring events, reminders, Session ticket inventories/check-in lifecycle, complex venue hierarchy and full public Business/User profiles remain post-launch.
+
+### Implementation gaps and next wave
+
+Event core has no V1 implementation gap. Session has one bounded behavioral-acceptance gap. Venue has two coupled gaps: the missing public Web surface and the missing privacy-safe complete projection. The next execution wave is `E_V1_SCOPE_BOUNDARY_AND_PUBLIC_VENUE`; `G_SESSION_BEHAVIORAL_CLOSURE` remains the following independent functional wave.

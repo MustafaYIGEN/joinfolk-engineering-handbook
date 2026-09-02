@@ -223,3 +223,13 @@ The evolving V2 ledger does not match its frozen manifest hash; it is not accept
 - Test authority: Mobile media-social contract 46/46 PASS; Platform/Mobile authority validator 80/80 PASS; Mobile TypeScript and Android export PASS; changed-file ESLint zero errors.
 - Evidence root: `C:\dev\joinfolk-evidence\jf-v1-g-media-social-interaction-remediation-v1`.
 - Next wave: `D_MINIMAL_EVENT_CONTRACT_FREEZE`.
+
+### Gate: `JOINFOLK_V1_D_MINIMAL_EVENT_CONTRACT_FREEZE_V1`
+
+- Result: Event / Session / Venue V1 contract frozen; no application or schema implementation performed.
+- Event authority: `public.events`; UTC parent envelope; optional singular same-owner Venue; Event-owned lifecycle/tickets/check-in.
+- Session authority: `public.event_sessions_v1`; optional first-class child constrained to Event envelope; configured purchase dimension; no independent public page or check-in lifecycle.
+- Venue authority: `public.venues` UUID; future anonymous route `/venue/:id`; current public RPC owner-ID leak is explicitly an implementation gap, not accepted public authority.
+- Full successor registry: `C:\dev\joinfolk-evidence\jf-v1-d-minimal-event-contract-freeze-v1\surface_registry_v1_frozen_phase_d.json` (116 records preserved; three relevant records refined).
+- Evidence root: `C:\dev\joinfolk-evidence\jf-v1-d-minimal-event-contract-freeze-v1`.
+- Next wave: `E_V1_SCOPE_BOUNDARY_AND_PUBLIC_VENUE`.

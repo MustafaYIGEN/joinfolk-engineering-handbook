@@ -77,3 +77,11 @@ The prepared migration is `supabase/migrations/20260902090000_media_social_inter
 Local acceptance: 46/46 Mobile media-social contract tests PASS; Mobile TypeScript PASS; changed-file ESLint has zero errors; Android Expo export PASS; Platform/Mobile authority validator 80/80 PASS. Media like/comment implementation is `FIXED_AUTOMATED_ACCEPTANCE_MANUAL_UAT_PENDING`; both launch blockers are `REMEDIATED_PENDING_PRODUCTION_UAT`, not production-closed.
 
 The next wave is `D_MINIMAL_EVENT_CONTRACT_FREEZE`. It is a bounded no-expansion contract freeze that unlocks both public-venue and configured-session work; it must not become an Event Schema redesign.
+
+## Phase D minimal Event / Session / Venue contract freeze
+
+Phase D is accepted as a contract-only gate. Event remains the parent lifecycle, visibility, ticket-product and check-in authority. Sessions are optional first-class `event_sessions_v1` children constrained to the parent time envelope; configured sessions become a required purchase dimension but do not create session-scoped ticket products or check-in lifecycle. Venue is a first-class host-owned entity identified publicly by UUID at `/venue/:id`; free-text Event location and events without a canonical venue remain supported.
+
+No application source, baseline, migration or production state changed. The existing anonymous venue RPCs return `host_id`, so Wave E must introduce the narrow privacy-safe active-venue/upcoming-public-event projection instead of directly exposing those payloads. Event editor client duplication remains post-launch maintainability debt.
+
+The full 116-record successor Surface Registry is `C:\dev\joinfolk-evidence\jf-v1-d-minimal-event-contract-freeze-v1\surface_registry_v1_frozen_phase_d.json`. The next execution wave is `E_V1_SCOPE_BOUNDARY_AND_PUBLIC_VENUE`; configured-session behavioral closure follows independently.
