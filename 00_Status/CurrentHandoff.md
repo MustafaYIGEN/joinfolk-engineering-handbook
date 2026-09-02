@@ -30,6 +30,17 @@ LEGAL_RELEASE_HOLD=OPEN. Fresh HTTP inspection shows the deployed localized Term
 
 PRODUCTION_DB_APPLY_PERFORMED=NO. PRODUCTION_WEB_DEPLOY_PERFORMED=NO. TESTFLIGHT_UPLOAD_PERFORMED=NO. No Supabase or Cloudflare mutation occurred.
 
+## OWNER_ASSISTED_READONLY_RESOLUTION
+
+A visible secure local prompt was launched on 2026-09-03, but no credential input was completed and no sanitized capture file was produced. The managed Codex window was stopped cleanly. No credential was captured, persisted, printed, or placed in chat, and no production connection or mutation occurred.
+
+A self-contained retry mechanism is prepared at `C:\dev\joinfolk-evidence\jf-v1-production-release-preflight-v1\owner-assisted-readonly-resolution-v1\Run-OwnerAssistedReadonlyCapture.ps1`. It uses the existing Model-B runbook boundary, forces PostgreSQL `default_transaction_read_only=on`, uses `BEGIN READ ONLY`, rejects privileged DB usernames, performs only aggregate/catalog SQL, calls Supabase Advisor and Cloudflare through GET-only APIs, persists sanitized response data only, and clears process-scoped secrets.
+
+Run it in an owner-controlled local PowerShell window after provisioning the temporary hardened Model-B verifier:
+
+`powershell.exe -NoProfile -ExecutionPolicy Bypass -File "C:\dev\joinfolk-evidence\jf-v1-production-release-preflight-v1\owner-assisted-readonly-resolution-v1\Run-OwnerAssistedReadonlyCapture.ps1"`
+
+Enter credentials only into that local masked prompt. Do not paste them into chat, source, Handbook, evidence, or command arguments. When the script reports completion, tell the next Codex session only `capture complete`; it must read the sanitized files under the adjacent `capture` directory and resume only the blocked DB/Advisor/Cloudflare determinations.
 ## OWNER_ACTION_REQUIRED
 
 1. Provision a fresh temporary hardened Model-B read-only verifier per the existing Handbook runbook, securely enter its password into the approved hash-bound `psql` runner, and revoke it immediately after capture. Do not paste credentials into chat or evidence.
@@ -39,7 +50,7 @@ PRODUCTION_DB_APPLY_PERFORMED=NO. PRODUCTION_WEB_DEPLOY_PERFORMED=NO. TESTFLIGHT
 
 ## NEXT_EXACT_ACTION
 
-`OWNER_RESOLVE_EXACT_PREFLIGHT_BLOCKER`. Then rerun only the fresh DB/Advisor/Cloudflare/legal portions against this same RC and, if clean, request explicit production execution authorization.
+Provision the temporary hardened Model-B verifier, run the prepared local secure-capture script above, and report only `capture complete`. Then resolve only the fresh DB/Advisor/Cloudflare fields against this same RC; do not restart preflight or product work.
 
 ## EVIDENCE
 
