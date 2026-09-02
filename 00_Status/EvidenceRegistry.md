@@ -233,3 +233,15 @@ The evolving V2 ledger does not match its frozen manifest hash; it is not accept
 - Full successor registry: `C:\dev\joinfolk-evidence\jf-v1-d-minimal-event-contract-freeze-v1\surface_registry_v1_frozen_phase_d.json` (116 records preserved; three relevant records refined).
 - Evidence root: `C:\dev\joinfolk-evidence\jf-v1-d-minimal-event-contract-freeze-v1`.
 - Next wave: `E_V1_SCOPE_BOUNDARY_AND_PUBLIC_VENUE`.
+
+### Gate: `JOINFOLK_V1_E_SCOPE_BOUNDARY_AND_PUBLIC_VENUE_V1`
+
+- Result: bounded public Venue implementation locally accepted; production apply/deploy/UAT not performed.
+- Web authority: `2d7012a133764bca51c843312b3948132e01db37` / tree `3d5608ee590190c9168b6311bbf05c6e49c0166e`.
+- Platform authority: `10b96722a7246b25898142e54355deba28257f62` / tree `0f43152a2ddc0f10e17809fd7b1e90dd94cbf77d`.
+- Prepared Venue migration: `20260902130000_public_venue_surface_v1.sql` / SHA256 `5A5A54F71B6247AEDD1F4491C8ED816ADB4924F82A5522011EEDFB8236958616`.
+- Phase-G migration preserved: SHA256 `A6D69D9EEE8DD540A36BAD13C2B106B738D141D4B7550339FEE2B0CAC43702B1`; still unapplied to production.
+- Local tests: Platform 26/26; Web 21/21; TypeScript/build PASS; public Event 4/4; R4 analytics 12/12.
+- Successor Surface Registry: `C:\dev\joinfolk-evidence\jf-v1-e-public-venue-v1\surface_registry_v1_frozen_phase_e.json`.
+- Evidence root: `C:\dev\joinfolk-evidence\jf-v1-e-public-venue-v1`.
+- Next wave: `G_SESSION_BEHAVIORAL_CLOSURE`.

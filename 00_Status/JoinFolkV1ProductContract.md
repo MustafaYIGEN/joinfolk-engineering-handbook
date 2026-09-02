@@ -87,3 +87,15 @@ Field meaning, time, venue identity, Session ordering, visibility and publish va
 ### Implementation gaps and next wave
 
 Event core has no V1 implementation gap. Session has one bounded behavioral-acceptance gap. Venue has two coupled gaps: the missing public Web surface and the missing privacy-safe complete projection. The next execution wave is `E_V1_SCOPE_BOUNDARY_AND_PUBLIC_VENUE`; `G_SESSION_BEHAVIORAL_CLOSURE` remains the following independent functional wave.
+
+## Phase E public Venue implementation authority
+
+`SURF-MISSING-001` is locally accepted as `EXISTS_COMPLETE`. Canonical Web authority is `2d7012a133764bca51c843312b3948132e01db37` (tree `3d5608ee590190c9168b6311bbf05c6e49c0166e`). Canonical Platform authority is `10b96722a7246b25898142e54355deba28257f62` (tree `0f43152a2ddc0f10e17809fd7b1e90dd94cbf77d`).
+
+The public route is exactly `/venue/:id`, where `id` is the Venue UUID. `get_public_venue_surface_v1(uuid)` is the sole new browser data authority: it is stable, read-only, active-only, grants exact execution to anon/authenticated/service_role after revoking PUBLIC, and returns only the frozen Venue allowlist plus active media/offerings and upcoming published/live public Events linked by `linked_venue_id`. It does not expose `host_id`, reservation/contact data, operational configuration or private/ineligible Events.
+
+The prepared migration is `20260902130000_public_venue_surface_v1.sql` (SHA256 `5A5A54F71B6247AEDD1F4491C8ED816ADB4924F82A5522011EEDFB8236958616`). It has not been applied to production. The Web route includes meaningful loading, ready, no-events, unavailable and authority-error states. SEO metadata and server-readable fallback content are provided by `web/functions/venue/[id].js`; production deployment/UAT are pending.
+
+The full Public Business Profile and Public User Profile remain `POST_LAUNCH_P1`; Venue UUID remains the only canonical V1 public identity. Do not add a slug route or broaden the projection. The 116-record Phase-E successor Registry reports 110 V1-required surfaces: 83 complete, 27 incomplete and 0 physically missing.
+
+The next wave is `G_SESSION_BEHAVIORAL_CLOSURE`; Venue completion does not change the frozen Session model.

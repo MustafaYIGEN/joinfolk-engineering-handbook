@@ -85,3 +85,13 @@ Phase D is accepted as a contract-only gate. Event remains the parent lifecycle,
 No application source, baseline, migration or production state changed. The existing anonymous venue RPCs return `host_id`, so Wave E must introduce the narrow privacy-safe active-venue/upcoming-public-event projection instead of directly exposing those payloads. Event editor client duplication remains post-launch maintainability debt.
 
 The full 116-record successor Surface Registry is `C:\dev\joinfolk-evidence\jf-v1-d-minimal-event-contract-freeze-v1\surface_registry_v1_frozen_phase_d.json`. The next execution wave is `E_V1_SCOPE_BOUNDARY_AND_PUBLIC_VENUE`; configured-session behavioral closure follows independently.
+
+## Phase E bounded public Venue implementation
+
+Phase E is locally accepted. `/venue/:id` is now a complete anonymous Web destination on Web commit `2d7012a133764bca51c843312b3948132e01db37`; the privacy-safe projection is prepared on Platform commit `10b96722a7246b25898142e54355deba28257f62`. Both descend directly from the frozen Phase-D authorities, and Platform preserves the Phase-G media-social migration byte-for-byte.
+
+The new `get_public_venue_surface_v1(uuid)` migration exposes only the frozen public allowlist and eligible linked Events. PUBLIC execute stays revoked; anon/authenticated authority is explicit; source-table RLS remains enabled. Web implements loading, ready, empty-events, unavailable and error states, canonical Event links, client metadata and deployed-root Pages Function metadata/SSR fallback.
+
+Local authority: Platform tests 26/26, Web tests 21/21, TypeScript and build PASS, public Event regression 4/4 and R4 analytics regression 12/12. No production migration, write or deploy occurred. The Phase-E migration and Phase-G migration remain prepared/unapplied.
+
+The physically missing V1-required surface count is now zero. Six governed blockers remain. The next wave is `G_SESSION_BEHAVIORAL_CLOSURE`; broad UI, Operations and release work remain dependency-later.
