@@ -1,83 +1,190 @@
-# Current Handoff - JoinFolk V1 Production Release Preflight
+# Current Handoff - JoinFolk V1 Production Execution
 
+## EVENT_SCHEMA_RUNTIME_ID_AUTHORITY_RECONCILED
+
+PROGRAM=JOINFOLK_V1_EVENT_SCHEMA_RUNTIME_ID_AUTHORITY_RECONCILIATION_V1. RESULT=PASS. No production connection or write occurred, and no product, migration, Web, or Mobile source changed.
+
+`joinfolk.event-schema.v1` is the governance/system label for the single Event Schema system. The canonical artifact is `packages/event-schema/event-schema-v1.json` (SHA256 `D17F21C5F4EFF81F7DF544487F589A52B367892FC53C86D9C55A8FA55C19C732`), its artifact-schema declaration is `joinfolk.event-definition.v1`, and its canonical runtime schema identity is `joinfolk.event.v1`, version `1`.
+
+Migration 5, its Platform contract suite, frozen Web, and frozen Mobile all require runtime `schema_id=joinfolk.event.v1`; templates and Custom Fields are carried through the same versioned Event-definition authority. Focused Platform/Web/Mobile contract validation passed 19/19. ALL_RUNTIME_SCHEMA_ID_AUTHORITIES_AGREE=PASS.
+
+The old production postcondition `RUNTIME_EVENT_SCHEMA_ID=joinfolk.event-schema.v1` conflated the system label with the runtime identifier. It is superseded by `RUNTIME_EVENT_SCHEMA_ID=joinfolk.event.v1` under classification RELEASE_POSTCONDITION_AUTHORITY_CORRECTION. PRODUCT_BEHAVIOR_CHANGED=NO. MIGRATION_5_CHANGE_REQUIRED=NO; preserve SHA256 `A9D26274A4EB2F67C10E6ED37D2EBD10A3C2DE518CE4CF1773272037AD80855C`. MIGRATION_6_CHANGE_REQUIRED=NO; preserve SHA256 `6BFB4C94CFE8DD8BAADA5E3BBE231B44BA41F40423B73E77A94635D5CEE1B0C7`.
+
+Production remains at head `20260902180000`; Migrations 1-4 remain accepted and Migrations 5-6 remain unapplied. NEXT_EXACT_ACTION=OWNER_AUTHORIZE_RESUME_FROM_MIGRATION_5_WITH_CORRECTED_RUNTIME_SCHEMA_ID_AUTHORITY. Require the existing scoped drift/head check before write. LEGAL_RELEASE_HOLD=OPEN; PUBLIC_LAUNCH_AUTHORIZED=NO.
+
+## PATCH1_DB_RESUME_STOPPED_BEFORE_MIGRATION_5
+
+PROGRAM=JOINFOLK_V1_PRODUCTION_RELEASE_CANDIDATE_EXECUTION_V1. RESULT=BLOCKED_FAIL_CLOSED.
+
+CHECKPOINT_R0=PASS. PATCH1 Migration 3 SHA256 `3E1D6B017C1D5FA78EB52D86BD789A091670C0B75236BF5B6A309665C12064EF` applied and asserted PASS. Operations PUBLIC/anon denial, authenticated/service-role authority, ops guards, four frozen transfer-write functions, and safe definer posture passed.
+
+PATCH1 Migration 4 SHA256 `AA2024CC1567658D2C8AA2047A3F99691C2672C86BD12E3A58FCF5700723BCDA` applied and asserted PASS. Notification settings PUBLIC/anon denial, authenticated/service-role authority, actor ownership, idempotency, search path, and RLS passed.
+
+Production head is `20260902180000`. Migration 5 and Migration 6 ledger counts are zero; their objects remain absent. No Web deployment or TestFlight upload occurred.
+
+FAILED_CHECKPOINT=CHECKPOINT_R3_UNCHANGED_MIGRATION_5_PREAPPLY. The continuation requires EVENT_SCHEMA_ID=`joinfolk.event-schema.v1`, but the immutable accepted Migration 5, its contract test, and frozen Web/Mobile clients all bind `joinfolk.event.v1`. Applying Migration 5 cannot satisfy the authorized postcondition, so execution stopped before staging or writing it.
+
+Both known Session anomalies remain byte-state equivalent for technical timestamps with dependencies preserved: legacy row has 1 ticket and 13 orders; corrupt pre-RC row has zero ticket/order dependencies. No Session repair occurred.
+
+NEXT_EXACT_ACTION=OWNER_RESOLVE_EVENT_SCHEMA_ID_AUTHORITY_CONFLICT_BEFORE_MIGRATION_5. If `joinfolk.event.v1` is confirmed as canonical, issue a corrected resume assertion and authorize continuation at Migration 5. If `joinfolk.event-schema.v1` is intended, a new reviewed product/RC change is required. LEGAL_RELEASE_HOLD=OPEN; PUBLIC_LAUNCH_AUTHORIZED=NO.
+
+## RC_PATCH1_ASSERTION_COMPATIBILITY_REPAIR
+
+PROGRAM=JOINFOLK_V1_RC_REMAINING_MIGRATION_ASSERTION_COMPATIBILITY_REPAIR_V1. RESULT=PASS. This program made no production connection or write.
+
+RC_AMENDMENT_ID=JOINFOLK_V1_RC_V2_20260903_PATCH1. Parent RC manifest SHA256 remains `9A45B7CF0DB0D0A6F55433777135FC757F773C5F8EE7610F14C36E2920FA8A19`. New Platform authority is commit `97bb84d50e2cec203882ea671f115160212b4bbd`, tree `6724e066643fa3d3e126edf789f0e22411718fe9`, a clean descendant of `8befe24301558f5e7685d3b7a222c8a41cf1dd5e`.
+
+Changed only the assertion blocks in unapplied Migrations 3 and 4. Migration 3 SHA256 is now `3E1D6B017C1D5FA78EB52D86BD789A091670C0B75236BF5B6A309665C12064EF`; Migration 4 SHA256 is now `AA2024CC1567658D2C8AA2047A3F99691C2672C86BD12E3A58FCF5700723BCDA`. Operational SQL is identical to the parent RC. Migrations 1/2 were not changed or replayed; Migrations 5/6 remain unchanged.
+
+PostgreSQL 18.4 catalog validation, full local execution of both repaired migration assertion blocks, all remaining-migration invalid-helper scans, and 45 contract tests passed. PUBLIC default EXECUTE, explicit revoke, and non-PUBLIC role cases were exercised against a real isolated local catalog.
+
+PRODUCTION_CURRENT_HEAD remains `20260902130000` from the prior fail-closed read-only adjudication. Production was not contacted in this repair. Preserve composite preapply snapshot `892F1A1ACB60F8470B0715EE18E203DBF2FE82336CCAA13EBEC757E59317880C`; require a fresh scoped head/drift check before resume.
+
+NEXT_EXACT_ACTION=OWNER_AUTHORIZE_RESUME_FROM_CHECKPOINT_4_MIGRATION_3_USING_JOINFOLK_V1_RC_V2_20260903_PATCH1. Do not replay Migrations 1 or 2. LEGAL_RELEASE_HOLD=OPEN and PUBLIC_LAUNCH_AUTHORIZED=NO.
+
+## CHECKPOINT_4_FAIL_CLOSED
+
+PROGRAM=JOINFOLK_V1_PRODUCTION_RELEASE_CANDIDATE_EXECUTION_V1. RESULT=BLOCKED_FAIL_CLOSED.
+
+CHECKPOINT_2_MIGRATION_1=PASS and CHECKPOINT_3_MIGRATION_2=PASS. Production migration head is now `20260902130000`; both accepted migrations are recorded exactly once and their immediate RPC/ACL/RLS postconditions passed.
+
+FAILED_CHECKPOINT=CHECKPOINT_4_MIGRATION_3. FAILED_MIGRATION=`20260902170000_operations_dashboard_v1.sql` (SHA256 `E32E749845D14144B129792BD99E34BE44FA13814208E7A69B1EDD56D9A26B18`). The canonical Supabase runner exited 1 at migration statement 14 with SQLSTATE 42704 because the frozen assertion calls `has_function_privilege('PUBLIC', v_fn, 'EXECUTE')`; `PUBLIC` is a PostgreSQL pseudo-role for grants, not a role resolvable by that function.
+
+The chain stopped immediately. A read-only failure-state query proved Migration 3 was transactionally rolled back: ledger count 0, both new Operations RPCs absent, and Migration 4/5/6 ledger counts 0. No application/session data repair occurred. Migration 4 was not staged or applied.
+
+LAST_GOOD_CHECKPOINT=CHECKPOINT_3_MIGRATION_2. PRODUCTION_DB_AUTHORITY=HEAD_20260902130000_WITH_MIGRATIONS_1_AND_2_ACCEPTED. DATABASE_POSTAPPLY_ACCEPTANCE=NOT_REACHED. POSTAPPLY_ADVISOR=NOT_REACHED. PRODUCTION_WEB_AUTHORITY=UNCHANGED. TESTFLIGHT_BUILD_25=NOT_STARTED.
+
+COMPENSATING_OR_ROLLBACK_AUTHORITY=NO_DATABASE_COMPENSATION_REQUIRED_FOR_MIGRATION_3 because the failed migration transaction rolled back completely. Preserve successful Migrations 1 and 2; do not improvise rollback.
+
+LEGAL_RELEASE_HOLD=OPEN. PUBLIC_LAUNCH_AUTHORIZED=NO. Public Web deployment and TestFlight upload were not performed.
+
+CURRENT_BLOCKER=ACCEPTED_MIGRATION_3_DEPLOYMENT_ASSERTION_DEFECT. NEXT_EXACT_ACTION=OWNER_AUTHORIZE_REVIEWED_CORRECTION_OR_REPLACEMENT_OF_MIGRATION_3_ASSERTION_WITH_A_CATALOG_PUBLIC_ACL_CHECK_AND_REFREEZE_THE_CHANGED_MIGRATION_RC_AUTHORITY. Do not retry the unchanged Migration 3.
+
+
+## CHECKPOINT_1_COMPLETE
+
+ACTION=RESUME_CHECKPOINT_1_SUPPLEMENTAL_READONLY_SCHEMA_ACL_AND_SESSION_COMPATIBILITY_ADJUDICATION. RESULT=PASS.
+
+RELEVANT_SCHEMA_ACLS_CAPTURED=PASS for public, uth, extensions, and supabase_migrations, including relevant default ACLs. Both supplemental psql capture and adjudication were read-only; no credential or PII was persisted.
+
+SESSION_TOTAL=3. INVALID_RANGE_SESSION_COUNT=1. OUTSIDE_ENVELOPE_SESSION_COUNT=2. SAME_SESSION_CAUSES_BOTH_CONFLICTS=YES. The corrected outside count is 2 because the prior aggregate predicate undercounted the reversed-range row whose start is also after its parent event end.
+
+Conflicting sessions: 62ee458d-b4f2-490a-b35b-e735f935bb16 is LEGACY_VALID_UNDER_PREVIOUS_MODEL and has 1 ticket plus 13 order references; c9c2dd48-8a1c-481e-baf8-56a16dadcad2 is CORRUPT_IMPOSSIBLE_RANGE with zero dependent records. Both predate the accepted 20260828210000 hardening authority, which explicitly preserves known legacy invalid windows without data rewrite/backfill and enforces the canonical window only at new mutation boundaries.
+
+MIGRATION_5_WITH_CURRENT_DATA=SAFE_NO_EFFECT_ON_CONFLICT. The exact migration has SHA256 A9D26274A4EB2F67C10E6ED37D2EBD10A3C2DE518CE4CF1773272037AD80855C; it neither reads nor rewrites session rows and adds no session-time constraint.
+
+PRODUCTION_DATA_COMPATIBILITY=PASS. BACKFILL_REQUIRED=NO. PREAPPLY_SNAPSHOT_COMPLETE=PASS. COMPOSITE_PREAPPLY_SNAPSHOT_SHA256=892F1A1ACB60F8470B0715EE18E203DBF2FE82336CCAA13EBEC757E59317880C.
+
+CAN_APPLY_MIGRATIONS_1_TO_4_BEFORE_SESSION_REPAIR=YES. CAN_APPLY_MIGRATION_5_WITHOUT_SESSION_REPAIR=YES. CAN_APPLY_MIGRATION_6_WITHOUT_SESSION_REPAIR=YES.
+
+This continuation explicitly set PRODUCTION_WRITES_AUTHORIZED=false, so MIGRATION_1_APPLY=NOT_STARTED and all production deployment/upload actions remain NO. NEXT_EXACT_ACTION=OWNER_AUTHORIZE_RESUME_FROM_CHECKPOINT_2_PRODUCTION_DB_APPLY.
+## PRODUCTION_EXECUTION_STOP_STATE
+
+PROGRAM=JOINFOLK_V1_PRODUCTION_RELEASE_CANDIDATE_EXECUTION_V1. RESULT=BLOCKED_FAIL_CLOSED.
+
+RC_HASH_FREEZE=PASS. CHECKPOINT_0 completed against JOINFOLK_V1_RC_V2_20260903 with exact Web, Mobile, Platform, manifest, Handbook, preflight-package, and six migration hashes. The official Supabase dry run proposed exactly migration 1 and performed no mutation.
+
+FAILED_CHECKPOINT=CHECKPOINT_1_IMMEDIATE_PRE_APPLY_PRODUCTION_SNAPSHOT.
+
+FAILED_ASSERTION=PREAPPLY_SNAPSHOT_COMPLETE_AND_PREAPPLY_SNAPSHOT_SHA256_BOUND. The official CLI rejected the catalog request before query execution because the invocation supplied --project-ref without the required --linked flag. The snapshot is incomplete and no snapshot SHA may be claimed.
+
+CURRENT_PRODUCTION_STATE: migration head 20260830190000; RC versions present  ; latest completed physical backup 1560198292 at 2026-09-03T02:28:03.345Z; PITR disabled; database/Web/TestFlight production mutations all NO.
+
+SUCCESSFULLY_COMPLETED_CHECKPOINTS=CHECKPOINT_0_FINAL_RC_HASH_FREEZE.
+
+LAST_KNOWN_GOOD_AUTHORITY remains the accepted production preflight, the unchanged current Cloudflare deployments, TestFlight build 24, and the production database at migration head 20260830190000.
+
+ROLLBACK_OR_COMPENSATING_PLAN: no rollback is required because no production write occurred. Preserve physical backup 1560198292, Dashboard rollback joinfolk-dashboard-live:7c87756c-649c-460c-acc1-daef102a1e29, public Web rollback joinfolk-web:d3171147-e078-4c6f-b2b8-39764db8c4be, and TestFlight build 24. Do not reactivate Model-B.
+
+PRODUCTION_DB_AUTHORITY=UNCHANGED_HEAD_20260830190000. PRODUCTION_WEB_AUTHORITY=UNCHANGED. MOBILE_RC_AUTHORITY=BUILD_24_REMAINS_CURRENT; BUILD_25_NOT_STARTED. PRODUCTION_UAT_STATE=NOT_STARTED. MANUAL_UAT_STATE=NOT_STARTED.
+
+LEGAL_RELEASE_HOLD=OPEN. PUBLIC_LAUNCH_AUTHORIZED=NO. CURRENT_BLOCKERS=CHECKPOINT_1_INCOMPLETE_PREAPPLY_SNAPSHOT.
+
+NEXT_EXACT_ACTION=OWNER_AUTHORIZE_RESUME_AT_CHECKPOINT_1_WITH_CORRECTED_LINKED_READONLY_QUERY. A resumed execution must run the accepted snapshot with --linked --project-ref nufwrcqjiwbtydgcsukv, bind the snapshot SHA, reconfirm head 20260830190000, and repeat the exact one-migration dry run before any production write.
+
+## PRIOR_ACCEPTED_PREFLIGHT
 ## RELEASE_CANDIDATE
 
-RC_ID=JOINFOLK_V1_RC_V2_20260903. RC_BINDING=PASS. Owner-product completeness, filesystem authority, local validation, and the exact Web/Mobile/Platform/Handbook authorities remain accepted. No local product work was reopened.
+RC_ID=JOINFOLK_V1_RC_V2_20260903. RC_BINDING=PASS. The exact accepted Web, Mobile, Platform, Handbook, and six-migration authorities remain unchanged. No product work was reopened.
 
-- Web: `2629b51e36329cc92d1a423d2e853a1f7e6397c2` / `bedcce89e453b021089100399e277892b5721a8f`.
-- Mobile: `e3cfc23cfb76abe94c8a96937b8af3625149e644` / `75d8b570bbabb3c0637637407697cbfec6a0794c`.
-- Platform: `8befe24301558f5e7685d3b7a222c8a41cf1dd5e` / `25bcfeef733eb4f5900535fe925ec2a3f9d173c0`.
-- RC manifest SHA256: `9A45B7CF0DB0D0A6F55433777135FC757F773C5F8EE7610F14C36E2920FA8A19`.
+## TECHNICAL_PRODUCTION_PREFLIGHT
 
-## PRODUCTION_PREFLIGHT_STATE
+PROGRAM=JOINFOLK_V1_PRODUCTION_PREFLIGHT_OWNER_ASSISTED_READONLY_RESOLUTION_V1.
 
-TECHNICAL_PRODUCTION_PREFLIGHT=FAIL and PRODUCTION_EXECUTION_READY=NO because required fresh production authority is unavailable, not because of a reproduced local RC defect.
+RESULT=PASS. TECHNICAL_PRODUCTION_PREFLIGHT=PASS. PRODUCTION_EXECUTION_READY=YES.
 
-- Production DB read-only catalog authority: UNAVAILABLE. The accepted Model-B verifier is intentionally revoked/not credentialed in this process; no password or database token is stored or requested in chat. Current migration head, six-migration absence/equivalence, schema drift, RLS/RPC ACL state, aggregate data compatibility, and backfill need are therefore UNKNOWN.
-- Supabase Advisor: OWNER_READONLY_EXPORT_REQUIRED. No Supabase Management API token/CLI session is present. Historical Advisor output is not promoted as current.
-- Cloudflare: public Web and Dashboard roots return HTTP 200 through Cloudflare, but `wrangler pages deployment list` cannot authenticate without a scoped read-only token. Current deployment commit/ID and exact rollback deployment remain UNKNOWN.
-- EAS/TestFlight: read-only authority PASS. Build 24 is the highest observed finished iOS build; build 25 is available and remains recommended. No upload occurred.
+The legal gate remains independent: LEGAL_RELEASE_HOLD=OPEN and PUBLIC_LAUNCH_LEGAL_READINESS=BLOCKED. Technical execution may proceed only after explicit owner authorization; public launch remains held until legal authority closes.
 
-## MIGRATION_PRECONDITION_STATE
+## MODEL_B_FINAL_STATE
 
-All six immutable RC migrations remain hash-bound and locally validated, but each production precondition is `BLOCKED_UNKNOWN` until the live catalog snapshot proves it is `SAFE_TO_APPLY`, `ALREADY_SATISFIED`, or `CONFLICT`. No migration was applied.
+MODEL_B_CLEANUP=PASS. MODEL_B_ACTIVE=NO. MODEL_B_RECAPTURE_REQUIRED=NO.
 
-## LEGAL_HOLD
+Independent fresh production catalog verification supersedes the earlier lifecycle-wrapper failure for final cleanup authority. Role `jf_pp01_verifier_20260707` is NOLOGIN, non-superuser, cannot create databases or roles, has NOINHERIT, no replication or RLS-bypass authority, connection limit 2, validity `1970-01-01T00:00:00Z`, zero memberships, zero owned objects, and zero direct grants. Do not reactivate Model-B.
 
-LEGAL_RELEASE_HOLD=OPEN. Fresh HTTP inspection shows the deployed localized Terms and Privacy routes return 200 but contain explicit placeholder bodies; canonical RC source contains the same placeholder bodies and no complete Impressum authority. Therefore `PUBLIC_PRODUCTION_DEPLOYMENT_BLOCKED_BY_LEGAL_HOLD=YES`. This is a technical exposure fact, not legal advice or approval.
+## DATABASE_AUTHORITY
+
+DB_CAPTURE_ARTIFACT_STATE=PASS. PRODUCTION_DB_READONLY_AUTHORITY=PASS. The captured session had `transaction_read_only=on`, both queries exited 0, both terminated with ROLLBACK, and production mutation count was zero.
+
+PRODUCTION_CURRENT_MIGRATION_HEAD=20260830190000. This equals the accepted post-R2 canonical baseline cutover. RC_PENDING_MIGRATION_ALREADY_APPLIED_COUNT=0. UNEXPECTED_PRODUCTION_MIGRATION_COUNT=0. PRODUCTION_SCHEMA_DRIFT=NONE.
+
+MIGRATION_1_PRECONDITION=SAFE_TO_APPLY.
+MIGRATION_2_PRECONDITION=SAFE_TO_APPLY.
+MIGRATION_3_PRECONDITION=SAFE_TO_APPLY.
+MIGRATION_4_PRECONDITION=SAFE_TO_APPLY.
+MIGRATION_5_PRECONDITION=SAFE_TO_APPLY.
+MIGRATION_6_PRECONDITION=SAFE_TO_APPLY.
+ALL_RC_MIGRATIONS_SAFE_TO_APPLY=YES.
+
+PRODUCTION_DATA_COMPATIBILITY=PASS. BACKFILL_REQUIRED=NO. PRODUCTION_RLS_BASELINE=PASS. PRODUCTION_RPC_ACL_BASELINE=PASS. The accepted post-R2 structural capture supplements the fresh scoped catalog for `user_notification_settings_v1` RLS/policy authority.
+
+## SUPABASE_ADVISOR
+
+SUPABASE_ADVISOR_CAPTURE=PASS. The fresh GET-only Management API capture returned HTTP 200 for Security and Performance, made zero non-GET requests, persisted no secret, and performed zero production mutations.
+
+SUPABASE_ADVISOR_SECURITY_FINDING_COUNT=360. SUPABASE_ADVISOR_PERFORMANCE_FINDING_COUNT=310. CURRENT_SECURITY_LAUNCH_BLOCKER_COUNT=0.
+
+Canonical governance classification across all 670 findings:
+
+- LAUNCH_BLOCKER=0.
+- V1_REQUIRED_NONBLOCKING=1: leaked-password protection provider configuration owner decision.
+- POST_LAUNCH_P1=604: targeted function/search-path, SECURITY DEFINER contract, RLS-plan/policy, foreign-key-index and duplicate-index review; no mass mutation is authorized.
+- POST_LAUNCH_P2=32: unused-index, no-primary-key, table-bloat and Auth connection-allocation maintenance.
+- ACCEPTED_FALSE_POSITIVE_WITH_AUTHORITY=33: 32 deny-by-default RLS-with-no-policy findings and the pinned-search-path `guard_ticket_section_marketability_v1` trigger lint, which is not an RPC product entrypoint.
+
+The 63 remaining anonymous SECURITY DEFINER fingerprints pre-exist the governed post-apply export. Under the canonical severity mapping, only an unexpected sensitive anonymous entrypoint is P0; no current finding met that condition. Authenticated SECURITY DEFINER warnings remain function-by-function P1 review, not automatic launch blockers.
+
+## CLOUDFLARE_AUTHORITY
+
+CLOUDFLARE_CAPTURE_ARTIFACT_STATE=PASS. CLOUDFLARE_READONLY_AUTHORITY=PASS. WEB_PRODUCTION_BASELINE=PASS.
+
+WEB_CURRENT_PRODUCTION_AUTHORITY: Dashboard `joinfolk-dashboard-live:43977a63-9088-4992-a9ed-3fbb4081336b`; public Web `joinfolk-web:943e7f9a-c798-4356-8e91-17b1fb420624`.
+
+WEB_ROLLBACK_AUTHORITY: Dashboard `joinfolk-dashboard-live:7c87756c-649c-460c-acc1-daef102a1e29`; public Web `joinfolk-web:d3171147-e078-4c6f-b2b8-39764db8c4be`.
+
+## MOBILE_AND_LEGAL
+
+CURRENT_HIGHEST_TESTFLIGHT_BUILD=24. RECOMMENDED_RC_BUILD_NUMBER=25.
+
+LEGAL_RELEASE_HOLD=OPEN. PUBLIC_LAUNCH_LEGAL_READINESS=BLOCKED. Placeholder legal content and missing final legal entity/text/version/consent authority remain independent of the accepted technical preflight.
 
 ## PRODUCTION_ACTIONS
 
-PRODUCTION_DB_APPLY_PERFORMED=NO. PRODUCTION_WEB_DEPLOY_PERFORMED=NO. TESTFLIGHT_UPLOAD_PERFORMED=NO. No Supabase or Cloudflare mutation occurred.
+PRODUCTION_DB_APPLY_PERFORMED=NO. PRODUCTION_WEB_DEPLOY_PERFORMED=NO. TESTFLIGHT_UPLOAD_PERFORMED=NO. No production mutation was performed in this resolution.
 
-## OWNER_ASSISTED_READONLY_RESOLUTION
-
-A visible secure local prompt was launched on 2026-09-03, but no credential input was completed and no sanitized capture file was produced. The managed Codex window was stopped cleanly. No credential was captured, persisted, printed, or placed in chat, and no production connection or mutation occurred.
-
-A self-contained retry mechanism is prepared at `C:\dev\joinfolk-evidence\jf-v1-production-release-preflight-v1\owner-assisted-readonly-resolution-v1\Run-OwnerAssistedReadonlyCapture.ps1`. It uses the existing Model-B runbook boundary, forces PostgreSQL `default_transaction_read_only=on`, uses `BEGIN READ ONLY`, rejects privileged DB usernames, performs only aggregate/catalog SQL, calls Supabase Advisor and Cloudflare through GET-only APIs, persists sanitized response data only, and clears process-scoped secrets.
-
-Run it in an owner-controlled local PowerShell window after provisioning the temporary hardened Model-B verifier:
-
-`powershell.exe -NoProfile -ExecutionPolicy Bypass -File "C:\dev\joinfolk-evidence\jf-v1-production-release-preflight-v1\owner-assisted-readonly-resolution-v1\Run-OwnerAssistedReadonlyCapture.ps1"`
-
-Enter credentials only into that local masked prompt. Do not paste them into chat, source, Handbook, evidence, or command arguments. When the script reports completion, tell the next Codex session only `capture complete`; it must read the sanitized files under the adjacent `capture` directory and resume only the blocked DB/Advisor/Cloudflare determinations.
-## TEMPORARY_MODEL_B_VERIFIER_LIFECYCLE
-
-PROGRAM=JOINFOLK_V1_TEMPORARY_MODEL_B_VERIFIER_PROVISION_AND_CAPTURE_V1 remains BLOCKED because the managed Codex GUI did not surface the secure input window. The exact child process was stopped; no lifecycle result, verifier safety record, or capture artifact was produced. No credential was captured or persisted. Because fresh DB authority was not available after the interrupted prompt, current production role state remains UNKNOWN and must be verified by the owner-controlled run before any release action.
-
-The bounded lifecycle runner is `C:\dev\joinfolk-evidence\jf-v1-production-release-preflight-v1\temporary-model-b-verifier-provision-and-capture-v1\Run-TemporaryModelBVerifierLifecycle.ps1`. It uses the historical role `jf_pp01_verifier_20260707`, the recorded Model-B attributes, exact metadata and aggregate-read grants only, `default_transaction_read_only=on`, `BEGIN READ ONLY`, GET-only Advisor/Cloudflare reads, and a `finally` revocation path that sets `NOLOGIN`, removes the password, and removes temporary grants. It performs no application/schema migration/data/Web/TestFlight mutation.
-
-Run from an owner-controlled local PowerShell window:
-
-`powershell.exe -NoProfile -ExecutionPolicy Bypass -File "C:\dev\joinfolk-evidence\jf-v1-production-release-preflight-v1\temporary-model-b-verifier-provision-and-capture-v1\Run-TemporaryModelBVerifierLifecycle.ps1"`
-
-Enter secrets only into its masked prompts. After it reports `Final lifecycle status: PASS` and `Verifier revoked/disabled: PASS`, tell Codex only `capture complete`.
-## MODEL_B_RUNNER_PATCH_20260903
-
-ROOT_CAUSE=PUBLIC_SCHEMA_USAGE_REGRANT_WITHOUT_GRANT_OPTION. Fresh owner-supplied read-only catalog evidence proves all five aggregate-read target tables have RLS enabled; `public` is owned by `pg_database_owner`, PUBLIC already has USAGE, and `postgres` has USAGE without grant option. The local lifecycle runner now grants schema USAGE only on owner-controlled `supabase_migrations` and `extensions`; it does not alter the `public` schema ACL.
-
-Patched runner: `C:\dev\joinfolk-evidence\jf-v1-production-release-preflight-v1\temporary-model-b-verifier-provision-and-capture-v1\Run-TemporaryModelBVerifierLifecycle.ps1`, SHA256 `7274B87731EF82194B530E31A420D5D12D3E5455A1C677A75643263A6FC540A0`. The second reproduced root cause was `POWERSHELL_C_STYLE_BACKSLASH_IDENTIFIER_ESCAPING_GENERATED_INVALID_PSQL_COMMAND`: every SQL identifier path now interpolates one PostgreSQL-safe `$QuotedRoleName`; literal `\"` occurrence count is zero. PowerShell syntax, secret-redaction fixtures, and credential-free generated-SQL CREATE/ALTER/GRANT/REVOKE/DROP shape tests pass. Failure handling remains hardened: it marks an existing or newly created role as lifecycle-touched immediately, independently rechecks role existence during every credentialed cleanup path, forces `NOLOGIN`/password invalidation and grant removal when present, and surfaces only secret-redacted provisioning stderr.
-
-Current owner-observed verifier state is safe and dormant: `rolcanlogin=false`, no elevated attributes or bypass, no inheritance, and the historical read-only settings remain. No production command or credential request was executed during this patch.
-
-Owner rerun command:
-
-`powershell.exe -NoProfile -ExecutionPolicy Bypass -File "C:\dev\joinfolk-evidence\jf-v1-production-release-preflight-v1\temporary-model-b-verifier-provision-and-capture-v1\Run-TemporaryModelBVerifierLifecycle.ps1"`
 ## OWNER_ACTION_REQUIRED
 
-1. Provision a fresh temporary hardened Model-B read-only verifier per the existing Handbook runbook, securely enter its password into the approved hash-bound `psql` runner, and revoke it immediately after capture. Do not paste credentials into chat or evidence.
-2. Provide a fresh Supabase Advisor Security/Performance JSON export for project `nufwrcqjiwbtydgcsukv`, or inject a scoped Management API token at runtime into the existing GET-only exporter.
-3. Inject a scoped Cloudflare Pages read-only API token at runtime so deployment ID/commit/domain and rollback target can be listed for `joinfolk-web` and `joinfolk-dashboard-live`.
-4. Supply owner-approved legal entity data, Terms, Privacy, Impressum, document versions/acceptance policy, and cookie/SDK consent conclusion before public deployment.
+EXACT_REMAINING_OWNER_ACTION=Authorize the already prepared JoinFolk V1 production execution sequence; keep public launch blocked until the independent legal hold is closed.
 
-## NEXT_EXACT_ACTION
+NEXT_REQUIRED_ACTION=OWNER_AUTHORIZE_JOINFOLK_V1_PRODUCTION_EXECUTION.
 
-Run the owner-controlled temporary Model-B lifecycle command above. Require `Final lifecycle status: PASS` and `Verifier revoked/disabled: PASS`, then report only `capture complete`; resume only the blocked DB/Advisor/Cloudflare determinations.
+FINAL_CLASSIFICATION=JOINFOLK_V1_TECHNICAL_PRODUCTION_PREFLIGHT_ACCEPTED_LEGAL_HOLD_OPEN.
 
 ## EVIDENCE
 
-`C:\dev\joinfolk-evidence\jf-v1-production-release-preflight-v1`
+Canonical updated package: `C:\dev\joinfolk-evidence\jf-v1-production-release-preflight-v1\owner-assisted-readonly-resolution-v1\production_authorization_package.json`.
+
+Fresh DB/Cloudflare artifacts and the fresh Advisor artifacts remain under `C:\dev\joinfolk-evidence\jf-v1-production-release-preflight-v1\temporary-model-b-verifier-provision-and-capture-v1`. They were bound, not recaptured.
 
 ## DO_NOT_REPEAT
 
-Do not rebuild or change the RC, apply migrations, deploy Web, upload TestFlight, infer live catalog state from source, reuse stale Advisor output, or treat HTTP 200 as deployment-identity/rollback proof. Do not publish placeholder legal content.
+Do not rerun any capture, reactivate Model-B, rebuild or change the RC, apply migrations, deploy Web, upload TestFlight, or close the legal hold without explicit owner authority.
