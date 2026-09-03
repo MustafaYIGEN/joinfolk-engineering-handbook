@@ -1,5 +1,19 @@
 # Current Handoff - JoinFolk V1 Production Execution
 
+## CLOUDFLARE_PRODUCTION_AUTHORITY_RECONCILED
+
+PROGRAM=JOINFOLK_V1_CLOUDFLARE_CURRENT_DEPLOYMENT_DRIFT_ADJUDICATION_V1. RESULT=PASS. The adjudication made seven Cloudflare GET requests and zero mutation requests; it performed no deployment, rollback, configuration change, domain change, or TestFlight action.
+
+Dashboard deployment `6af28433-eeec-4b42-af5d-eeefd29e5c97` is the exact frozen Web RC, not unexpected drift. Cloudflare binds it to full commit `2629b51e36329cc92d1a423d2e853a1f7e6397c2`, branch `refactor/joinfolk-stabilization-p0`, trigger `ad_hoc`, successful deploy at `2026-09-03T20:06:30.563257Z`, and production alias `https://app.join-folk.com`. Local Wrangler provenance proves the trigger was the previously owner-authorized `wrangler pages deploy` runner. Its public index, entry JavaScript, and CSS are byte-identical to the frozen local RC build and differ from the previous baseline.
+
+Dashboard classification is RC_ALREADY_DEPLOYED. CURRENT_DASHBOARD_PRODUCTION_AUTHORITY=`joinfolk-dashboard-live:6af28433-eeec-4b42-af5d-eeefd29e5c97`. UPDATED_DASHBOARD_ROLLBACK_AUTHORITY=`joinfolk-dashboard-live:43977a63-9088-4992-a9ed-3fbb4081336b`, the immediately preceding successful production deployment. Do not deploy Dashboard again; proceed to its production UAT when authorized.
+
+The same prior authorized runner also deployed exact-RC public Web deployment `765cde40-42cf-424c-986b-b4fbd7a4f998` at `2026-09-03T20:06:45.873053Z`. Cloudflare binds the full RC commit and its public entry assets are byte-identical to the frozen RC build. PUBLIC_WEB_DRIFT=EXPECTED. CURRENT_PUBLIC_WEB_PRODUCTION_AUTHORITY=`joinfolk-web:765cde40-42cf-424c-986b-b4fbd7a4f998`; UPDATED_PUBLIC_WEB_ROLLBACK_AUTHORITY=`joinfolk-web:943e7f9a-c798-4356-8e91-17b1fb420624`.
+
+This supersedes the prior wrapper-derived statement that no Web deployment occurred. Both remote deployments completed before the local evidence wrapper exited without writing its result; the later drift gate observed those same exact-RC deployments.
+
+WEB_RC_CHANGED=NO. NEXT_EXACT_ACTION=OWNER_AUTHORIZE_RESUME_WEB_TESTFLIGHT_PHASE_WITH_UPDATED_CLOUDFLARE_AUTHORITY, beginning with Dashboard/Public Web production UAT and without redeploying either surface. LEGAL_RELEASE_HOLD=OPEN; PUBLIC_LAUNCH_AUTHORIZED=NO.
+
 ## WEB_TESTFLIGHT_PHASE_STOPPED_ON_CLOUDFLARE_DRIFT
 
 PROGRAM=JOINFOLK_V1_WEB_PRODUCTION_AND_TESTFLIGHT_TECHNICAL_ACCEPTANCE_V1. RESULT=BLOCKED. The accepted production database remains CLOSED_ACCEPTED at migration head `20260902220000`; no database work was reopened.
