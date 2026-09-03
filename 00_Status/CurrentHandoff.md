@@ -52,6 +52,17 @@ Run from an owner-controlled local PowerShell window:
 `powershell.exe -NoProfile -ExecutionPolicy Bypass -File "C:\dev\joinfolk-evidence\jf-v1-production-release-preflight-v1\temporary-model-b-verifier-provision-and-capture-v1\Run-TemporaryModelBVerifierLifecycle.ps1"`
 
 Enter secrets only into its masked prompts. After it reports `Final lifecycle status: PASS` and `Verifier revoked/disabled: PASS`, tell Codex only `capture complete`.
+## MODEL_B_RUNNER_PATCH_20260903
+
+ROOT_CAUSE=PUBLIC_SCHEMA_USAGE_REGRANT_WITHOUT_GRANT_OPTION. Fresh owner-supplied read-only catalog evidence proves all five aggregate-read target tables have RLS enabled; `public` is owned by `pg_database_owner`, PUBLIC already has USAGE, and `postgres` has USAGE without grant option. The local lifecycle runner now grants schema USAGE only on owner-controlled `supabase_migrations` and `extensions`; it does not alter the `public` schema ACL.
+
+Patched runner: `C:\dev\joinfolk-evidence\jf-v1-production-release-preflight-v1\temporary-model-b-verifier-provision-and-capture-v1\Run-TemporaryModelBVerifierLifecycle.ps1`, SHA256 `A20D0CF0BF8741C98148BE86308EB71E3D00D893342E745177F2198E29992282`. PowerShell syntax and secret-redaction fixture tests pass. Failure handling now marks an existing or newly created role as lifecycle-touched immediately, independently rechecks role existence during every credentialed cleanup path, forces `NOLOGIN`/password invalidation and grant removal when present, and surfaces only secret-redacted provisioning stderr.
+
+Current owner-observed verifier state is safe and dormant: `rolcanlogin=false`, no elevated attributes or bypass, no inheritance, and the historical read-only settings remain. No production command or credential request was executed during this patch.
+
+Owner rerun command:
+
+`powershell.exe -NoProfile -ExecutionPolicy Bypass -File "C:\dev\joinfolk-evidence\jf-v1-production-release-preflight-v1\temporary-model-b-verifier-provision-and-capture-v1\Run-TemporaryModelBVerifierLifecycle.ps1"`
 ## OWNER_ACTION_REQUIRED
 
 1. Provision a fresh temporary hardened Model-B read-only verifier per the existing Handbook runbook, securely enter its password into the approved hash-bound `psql` runner, and revoke it immediately after capture. Do not paste credentials into chat or evidence.
