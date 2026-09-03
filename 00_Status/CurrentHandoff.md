@@ -1,5 +1,21 @@
 # Current Handoff - JoinFolk V1 Production Execution
 
+## WEB_TESTFLIGHT_PHASE_STOPPED_ON_CLOUDFLARE_DRIFT
+
+PROGRAM=JOINFOLK_V1_WEB_PRODUCTION_AND_TESTFLIGHT_TECHNICAL_ACCEPTANCE_V1. RESULT=BLOCKED. The accepted production database remains CLOSED_ACCEPTED at migration head `20260902220000`; no database work was reopened.
+
+CHECKPOINT_W0=PASS for frozen Web commit `2629b51e36329cc92d1a423d2e853a1f7e6397c2`, tree `bedcce89e453b021089100399e277892b5721a8f`. Dashboard typecheck/build/artifact verification passed, public Web production-bound build and 21 contract tests passed, the accepted exact-commit Web regression authority remains PASS_179, and EXTERNAL_LOOSE_FILE_DEPENDENCY_COUNT=0.
+
+CHECKPOINT_W1=PASS. The frozen Dashboard/Public Web source has no legal route or surface for Impressum, Terms, Privacy, cookie consent, legal entity/registered address, or document-version acceptance. Deploying this RC would not newly publish unapproved substantive legal content or fabricated legal identity. This does not close LEGAL_RELEASE_HOLD=OPEN.
+
+Execution stopped before Cloudflare mutation because the mandatory current-authority rebind observed Dashboard production `joinfolk-dashboard-live:6af28433-eeec-4b42-af5d-eeefd29e5c97`, not the accepted baseline `joinfolk-dashboard-live:43977a63-9088-4992-a9ed-3fbb4081336b`. FAILED_CHECKPOINT=CHECKPOINT_W2_PREDEPLOY_CLOUDFLARE_CURRENT_AUTHORITY_REBIND. FAILED_ASSERTION=CURRENT_DASHBOARD_PRODUCTION_EQUALS_ACCEPTED_BASELINE.
+
+No Dashboard deployment, public Web deployment, production Web UAT, TestFlight build 25, or TestFlight upload occurred. Mobile revalidation passed at commit `e3cfc23cfb76abe94c8a96937b8af3625149e644`, tree `75d8b570bbabb3c0637637407697cbfec6a0794c`, with typecheck PASS, 143 tests PASS, EAS remote iOS build number 24, and next production auto-increment 25.
+
+The corrupt pre-RC Session anomaly remains unmodified; its parent Event is archived/ended and it has zero critical references, so it is not on an active core journey under captured authority.
+
+CURRENT_BLOCKERS=UNADJUDICATED_DASHBOARD_PRODUCTION_DEPLOYMENT_DRIFT. NEXT_EXACT_ACTION=OWNER_ADJUDICATE_CLOUDFLARE_DASHBOARD_DEPLOYMENT_6af28433-eeec-4b42-af5d-eeefd29e5c97_AND_ISSUE_UPDATED_CURRENT_PRODUCTION_AND_ROLLBACK_AUTHORITY. PUBLIC_LAUNCH_READY=NO.
+
 ## PRODUCTION_DATABASE_ACCEPTED_PATCH1
 
 PROGRAM=JOINFOLK_V1_PRODUCTION_RELEASE_CANDIDATE_EXECUTION_V1. RESULT=PASS_DB_READY_FOR_WEB_AUTHORIZATION. RC_DATABASE_PHASE=CLOSED_ACCEPTED.
