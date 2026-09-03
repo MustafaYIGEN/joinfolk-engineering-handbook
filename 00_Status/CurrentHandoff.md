@@ -1,5 +1,19 @@
 # Current Handoff - JoinFolk V1 Production Execution
 
+## PRODUCTION_DATABASE_ACCEPTED_PATCH1
+
+PROGRAM=JOINFOLK_V1_PRODUCTION_RELEASE_CANDIDATE_EXECUTION_V1. RESULT=PASS_DB_READY_FOR_WEB_AUTHORIZATION. RC_DATABASE_PHASE=CLOSED_ACCEPTED.
+
+The fresh scoped gate passed at head `20260902180000` with Migrations 1-4 present exactly once, Migrations 5-6 absent, no unexpected migration, and SCOPED_SCHEMA_DRIFT=NONE. Migration 5 SHA256 `A9D26274A4EB2F67C10E6ED37D2EBD10A3C2DE518CE4CF1773272037AD80855C` and Migration 6 SHA256 `6BFB4C94CFE8DD8BAADA5E3BBE231B44BA41F40423B73E77A94635D5CEE1B0C7` were each dry-run as the exact next migration, applied through Supabase CLI 2.116.0, and immediately asserted PASS.
+
+Production head is `20260902220000`; all six RC migration ledger versions are present exactly once with zero duplicates or unexpected newer migrations. DATABASE_SCHEMA_MATCHES_RC_PATCH1=PASS, PRODUCTION_RLS_BASELINE=PASS, PRODUCTION_RPC_ACL_BASELINE=PASS, PRODUCTION_DATA_COMPATIBILITY=PASS, BACKFILL_REQUIRED=NO, and RUNTIME_EVENT_SCHEMA_ID=`joinfolk.event.v1`.
+
+Both known pre-RC Session anomalies and their technical timestamp/reference fingerprint remained unchanged. The corrupt impossible-range row remains DATA_QUALITY_STATE=CORRUPT_IMPOSSIBLE_RANGE_EXISTING_PRE_RC; it was not repaired or classified fixed.
+
+Fresh Supabase Advisor GET-only capture passed with 387 security and 315 performance findings. Stable-key comparison found 27 new and 0 resolved security findings. Under accepted governance, 23 are POST_LAUNCH_P1 bounded SECURITY DEFINER RPC warnings and 4 are ACCEPTED_FALSE_POSITIVE_WITH_AUTHORITY RPC-only/RLS-no-policy warnings. POSTAPPLY_SECURITY_LAUNCH_BLOCKER_COUNT=0 and NEW_LAUNCH_BLOCKER_COUNT=0.
+
+No Web deployment or TestFlight upload occurred. NEXT_EXACT_ACTION=OWNER_AUTHORIZE_WEB_PRODUCTION_AND_TESTFLIGHT_PHASE. That phase must begin at the legal-surface deployment boundary. LEGAL_RELEASE_HOLD=OPEN and PUBLIC_LAUNCH_AUTHORIZED=NO.
+
 ## EVENT_SCHEMA_RUNTIME_ID_AUTHORITY_RECONCILED
 
 PROGRAM=JOINFOLK_V1_EVENT_SCHEMA_RUNTIME_ID_AUTHORITY_RECONCILIATION_V1. RESULT=PASS. No production connection or write occurred, and no product, migration, Web, or Mobile source changed.
