@@ -41,6 +41,17 @@ Run it in an owner-controlled local PowerShell window after provisioning the tem
 `powershell.exe -NoProfile -ExecutionPolicy Bypass -File "C:\dev\joinfolk-evidence\jf-v1-production-release-preflight-v1\owner-assisted-readonly-resolution-v1\Run-OwnerAssistedReadonlyCapture.ps1"`
 
 Enter credentials only into that local masked prompt. Do not paste them into chat, source, Handbook, evidence, or command arguments. When the script reports completion, tell the next Codex session only `capture complete`; it must read the sanitized files under the adjacent `capture` directory and resume only the blocked DB/Advisor/Cloudflare determinations.
+## TEMPORARY_MODEL_B_VERIFIER_LIFECYCLE
+
+PROGRAM=JOINFOLK_V1_TEMPORARY_MODEL_B_VERIFIER_PROVISION_AND_CAPTURE_V1 remains BLOCKED because the managed Codex GUI did not surface the secure input window. The exact child process was stopped; no lifecycle result, verifier safety record, or capture artifact was produced. No credential was captured or persisted. Because fresh DB authority was not available after the interrupted prompt, current production role state remains UNKNOWN and must be verified by the owner-controlled run before any release action.
+
+The bounded lifecycle runner is `C:\dev\joinfolk-evidence\jf-v1-production-release-preflight-v1\temporary-model-b-verifier-provision-and-capture-v1\Run-TemporaryModelBVerifierLifecycle.ps1`. It uses the historical role `jf_pp01_verifier_20260707`, the recorded Model-B attributes, exact metadata and aggregate-read grants only, `default_transaction_read_only=on`, `BEGIN READ ONLY`, GET-only Advisor/Cloudflare reads, and a `finally` revocation path that sets `NOLOGIN`, removes the password, and removes temporary grants. It performs no application/schema migration/data/Web/TestFlight mutation.
+
+Run from an owner-controlled local PowerShell window:
+
+`powershell.exe -NoProfile -ExecutionPolicy Bypass -File "C:\dev\joinfolk-evidence\jf-v1-production-release-preflight-v1\temporary-model-b-verifier-provision-and-capture-v1\Run-TemporaryModelBVerifierLifecycle.ps1"`
+
+Enter secrets only into its masked prompts. After it reports `Final lifecycle status: PASS` and `Verifier revoked/disabled: PASS`, tell Codex only `capture complete`.
 ## OWNER_ACTION_REQUIRED
 
 1. Provision a fresh temporary hardened Model-B read-only verifier per the existing Handbook runbook, securely enter its password into the approved hash-bound `psql` runner, and revoke it immediately after capture. Do not paste credentials into chat or evidence.
@@ -50,7 +61,7 @@ Enter credentials only into that local masked prompt. Do not paste them into cha
 
 ## NEXT_EXACT_ACTION
 
-Provision the temporary hardened Model-B verifier, run the prepared local secure-capture script above, and report only `capture complete`. Then resolve only the fresh DB/Advisor/Cloudflare fields against this same RC; do not restart preflight or product work.
+Run the owner-controlled temporary Model-B lifecycle command above. Require `Final lifecycle status: PASS` and `Verifier revoked/disabled: PASS`, then report only `capture complete`; resume only the blocked DB/Advisor/Cloudflare determinations.
 
 ## EVIDENCE
 
