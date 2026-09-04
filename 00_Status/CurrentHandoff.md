@@ -9,7 +9,7 @@ All previously accepted production UAT remains closed PASS: Public Identity, Pub
 
 Mobile RC was rebound cleanly at commit `e3cfc23cfb76abe94c8a96937b8af3625149e644`, tree `75d8b570bbabb3c0637637407697cbfec6a0794c`, version `1.0.0`. Exactly one production iOS Build 25 was created: EAS build `48970282-2c79-4ff9-9108-7beaf9fa3463`, status FINISHED, exact source commit, build number 25. Auto-submit created exactly one submission `45d7e474-5051-4003-95a8-ab6148a96f7c`; current status is IN_QUEUE with no error. Do not create Build 26 or another submission while processing continues.
 
-Evidence: `C:\dev\joinfolk-evidence\jf-v1-production-release-candidate-execution-v1\checkpoint-13-operations-uat-testflight-20260905T003332Z\final-operations-uat-result.json`, SHA256 `58031FDC99679DF242932C157F7055A58FD58A9C19818F39231AF500213D685E`. The canonical 12-case owner checklist is adjacent, SHA256 `BB47EA74B7E98B7ECBF54EAF6F9AC9B13519A8776BD64E54D27DDAA04189213E`.
+Evidence: `C:\dev\joinfolk-evidence\jf-v1-production-release-candidate-execution-v1\checkpoint-13-operations-uat-testflight-20260905T003332Z\final-operations-uat-result.json`, SHA256 `6E485EC452A1E678C8B4B3EFA6BBC7A676B4DECEBEAAD16B93BC2AC2C0879166`. The canonical 12-case owner checklist is adjacent, SHA256 `BB47EA74B7E98B7ECBF54EAF6F9AC9B13519A8776BD64E54D27DDAA04189213E`.
 
 NEXT_EXACT_ACTION=WAIT_FOR_EXISTING_TESTFLIGHT_BUILD_25_SUBMISSION_AND_APPLE_PROCESSING; WHEN_VISIBLE, OWNER_COMPLETE_THE_12_TESTFLIGHT_BUILD_25_MANUAL_UAT_CASES. LEGAL_RELEASE_HOLD=OPEN. PUBLIC_LAUNCH_READY=NO.
 
