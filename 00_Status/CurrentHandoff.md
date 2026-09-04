@@ -1,4 +1,17 @@
 # Current Handoff - JoinFolk V1 Production Execution
+## OPERATIONS_AND_AUTOMATED_PRODUCTION_UAT_ACCEPTED_TESTFLIGHT_25_PROCESSING
+
+PROGRAM=JOINFOLK_V1_OPERATIONS_UAT_IDENTITY_BINDING_AND_FINAL_TECHNICAL_ACCEPTANCE_V1. The distinct positive Operations authority was resolved without elevating the governed Pro Host or using a real customer. Existing canonical JoinFolk System identity UUID `4593bdf3-a960-4551-806b-915122205f07` is production-bound by `public.user_profiles.is_ops=true` and the canonical system-identity migration. An owner-controlled Admin-generated short-lived flow established an authenticated session locally; no credential, email, token, or service-role secret was persisted or exposed to a client. The session was revoked after UAT.
+
+The previously accepted negative boundary remains PASS: normal governed Pro Host `eee7605f-1d4f-486c-93c6-74c99e471a8e` is denied Operations access and was not elevated. The distinct governed Operations identity passed all 19 frozen privacy-minimized read capabilities. The one explicit safe-write capability, audited host-transfer rejection, passed using an exact synthetic fixture inside a production transaction that was rolled back. The expected audit record was asserted inside the transaction; post-rollback transfer, audit, and notification residue is zero. OPERATIONS_REQUIRED_CAPABILITY_COUNT=20, OPERATIONS_REQUIRED_CAPABILITY_PASS_COUNT=20, OPERATIONS_PRODUCTION_UAT=PASS, OPERATIONS_UAT_DATA_CLEANUP=PASS, and TEMPORARY_OPERATIONS_SESSION_ACTIVE_AFTER_TEST=NO.
+
+All previously accepted production UAT remains closed PASS: Public Identity, Public Event, Public Venue, Photo Like, Photo Comment, Session, Event Schema, Templates, Custom Fields, and Notification Settings. Consolidated AUTOMATED_PRODUCTION_UAT=PASS, CRITICAL_PRODUCTION_REGRESSION_COUNT=0, and TECHNICAL_RELEASE_BLOCKER_COUNT=0.
+
+Mobile RC was rebound cleanly at commit `e3cfc23cfb76abe94c8a96937b8af3625149e644`, tree `75d8b570bbabb3c0637637407697cbfec6a0794c`, version `1.0.0`. Exactly one production iOS Build 25 was created: EAS build `48970282-2c79-4ff9-9108-7beaf9fa3463`, status FINISHED, exact source commit, build number 25. Auto-submit created exactly one submission `45d7e474-5051-4003-95a8-ab6148a96f7c`; current status is IN_QUEUE with no error. Do not create Build 26 or another submission while processing continues.
+
+Evidence: `C:\dev\joinfolk-evidence\jf-v1-production-release-candidate-execution-v1\checkpoint-13-operations-uat-testflight-20260905T003332Z\final-operations-uat-result.json`, SHA256 `58031FDC99679DF242932C157F7055A58FD58A9C19818F39231AF500213D685E`. The canonical 12-case owner checklist is adjacent, SHA256 `BB47EA74B7E98B7ECBF54EAF6F9AC9B13519A8776BD64E54D27DDAA04189213E`.
+
+NEXT_EXACT_ACTION=WAIT_FOR_EXISTING_TESTFLIGHT_BUILD_25_SUBMISSION_AND_APPLE_PROCESSING; WHEN_VISIBLE, OWNER_COMPLETE_THE_12_TESTFLIGHT_BUILD_25_MANUAL_UAT_CASES. LEGAL_RELEASE_HOLD=OPEN. PUBLIC_LAUNCH_READY=NO.
 
 ## AUTHENTICATED_PRODUCTION_UAT_ACCEPTED_EXCEPT_OPERATIONS_AUTHORITY
 
