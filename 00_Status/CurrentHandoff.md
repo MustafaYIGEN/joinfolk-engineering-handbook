@@ -1,5 +1,23 @@
 # Current Handoff - JoinFolk V1 Production Execution
 
+## PUBLIC_IDENTITY_PATCH3_ACCEPTED_PRODUCTION_UAT_STOPPED_AT_PUBLIC_VENUE_FIXTURE
+
+PROGRAM=JOINFOLK_V1_PUBLIC_IDENTITY_HANDLE_ROUTE_NORMALIZATION_PATCH3_V1. RESULT=BLOCKED. PATCH3 Web authority is commit 6ddf53248ccc5acffeec0ea58f5b6c344780cc21, tree bd55523e3cf388ba252e32bf6a5c1a9fa4561499, amendment JOINFOLK_V1_RC_V2_20260903_PATCH3_PUBLIC_IDENTITY_HANDLE_NORMALIZATION with SHA256 A5491719B1772104978E2FD5D7A508BF43DEE8F2AC07623F404F9ACD63762276.
+
+PATCH3 deployed exactly once to joinfolk-web:36813b57-b6a9-47db-a7d4-75502678c237. Cloudflare GET-only adjudication binds status success and exact source commit. Dashboard remains unchanged at joinfolk-dashboard-live:6af28433-eeec-4b42-af5d-eeefd29e5c97. PUBLIC_WEB_PATCH3_ROLLBACK_AUTHORITY=joinfolk-web:32d59e5e-1b5e-4ca0-8719-a90976451743. No database, Dashboard, Mobile, legal, or TestFlight mutation occurred.
+
+PUBLIC_IDENTITY_PRODUCTION_UAT=PASS. Raw /u/@handle, encoded /u/%40handle, and both refresh forms returned HTTP 200 and the same bounded identity hash. Canonical metadata uses /u/@handle and contains no %40. The RPC receives the canonical leading-@ handle. Organizer routing, private-data exclusion, and placeholder absence passed.
+
+Remaining anonymous public Event UAT passed: root and Event HTTP health, 51 discoverable public Events, real Event rendering, stable refresh, deep link, bounded not-found, coherent unknown-route behavior, title metadata, anonymous access, and private-marker exclusion.
+
+Execution stopped at RESUMED_PUBLIC_VENUE_PRODUCTION_UAT because production exposes zero active Venues to anonymous authority and no public Event references a currently available linked Venue. The bounded unavailable route passes HTTP 404/noindex, but the mandatory valid ready-state cannot be proven. No approved production UAT identity or runner exists in captured authority to create a dedicated active Venue safely. This is an evidence/fixture blocker, not a demonstrated production regression.
+
+CRITICAL_PRODUCTION_REGRESSION_COUNT=0. TECHNICAL_RELEASE_BLOCKER_COUNT=1. Dashboard/core, Media Social, Session, Event Definition, Operations/Settings, consolidated automated UAT, and TestFlight Build 25 remain NOT_REACHED/NOT_STARTED under fail-closed sequencing.
+
+Evidence: C:\dev\joinfolk-evidence\jf-v1-production-release-candidate-execution-v1\checkpoint-11-web-uat\patch3-production-uat-20260904T204625Z\patch3-production-uat-stop.json, SHA256 C12ED608258E1C67E56FF210CE0D83E9AD43A92C0B44A7BD7679954D37022410.
+
+NEXT_EXACT_ACTION=OWNER_PROVIDE_OR_AUTHORIZE_CREATION_OF_DEDICATED_PRODUCTION_UAT_IDENTITY_AND_ACTIVE_PUBLIC_VENUE_FIXTURE_THEN_RESUME_AT_PUBLIC_VENUE_UAT. LEGAL_RELEASE_HOLD=OPEN. PUBLIC_LAUNCH_READY=NO.
+
 ## PUBLIC_IDENTITY_PATCH2_PRODUCTION_UAT_STOP
 
 PROGRAM=JOINFOLK_V1_WEB_PRODUCTION_AND_TESTFLIGHT_TECHNICAL_ACCEPTANCE_V1. RESULT=BLOCKED. Public Web PATCH2 deployed exactly once to joinfolk-web:32d59e5e-1b5e-4ca0-8719-a90976451743; Cloudflare GET-only adjudication binds successful production source commit c1a6e5487502c6955f1e834911ebf64e52761498. Dashboard remained unchanged at joinfolk-dashboard-live:6af28433-eeec-4b42-af5d-eeefd29e5c97; no database write, Dashboard deploy, rollback, Mobile change, or TestFlight action occurred.
