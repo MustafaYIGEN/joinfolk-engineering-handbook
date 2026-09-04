@@ -1,5 +1,21 @@
 # Current Handoff - JoinFolk V1 Production Execution
 
+## WEB_TESTFLIGHT_PHASE_BLOCKED_ON_PUBLIC_IDENTITY_RUNTIME
+
+PROGRAM=JOINFOLK_V1_WEB_PRODUCTION_AND_TESTFLIGHT_TECHNICAL_ACCEPTANCE_V1. RESULT=BLOCKED. The production database remains CLOSED_ACCEPTED at head `20260902220000`; no database work was reopened.
+
+CHECKPOINT_U0_CURRENT_PRODUCTION_HEALTH=PASS. Cloudflare GET-only rebinding on 2026-09-04 proved Dashboard deployment `6af28433-eeec-4b42-af5d-eeefd29e5c97` and public Web deployment `765cde40-42cf-424c-986b-b4fbd7a4f998` remain current, with no deployment drift. Both production aliases returned HTTP 200 and their HTML/entry asset hashes remain byte-identical to frozen Web RC commit `2629b51e36329cc92d1a423d2e853a1f7e6397c2`, tree `bedcce89e453b021089100399e277892b5721a8f`. No deployment or rollback occurred.
+
+Execution stopped fail-closed at CHECKPOINT_U2_PUBLIC_WEB_PRODUCTION_UAT on flow PUBLIC_IDENTITY. The exact-RC `/organizers/:id` and `/u/:handle` routes render the static text `Organizer profile is coming soon.` and do not import Supabase, load identity data, or invoke the production `get_public_identity_surface_v1` RPC. The live exact-RC bundle contains the placeholder and no public-identity RPC identifier. This fails the required anonymous public-identity projection UAT; it is not a database or legal-hold failure.
+
+WEB_PRODUCTION_UAT=FAIL. PUBLIC_IDENTITY_PRODUCTION_UAT=FAIL. CRITICAL_PRODUCTION_REGRESSION_COUNT=1. TECHNICAL_WEB_RELEASE_BLOCKER_COUNT=1. Later authenticated/write UAT checkpoints were not run after the first critical failure. The known corrupt pre-RC Session remains classified not user-visible and not on an active core journey under the prior accepted read-only authority; no Session data was changed.
+
+Mobile RC revalidation remains PASS at commit `e3cfc23cfb76abe94c8a96937b8af3625149e644`, tree `75d8b570bbabb3c0637637407697cbfec6a0794c`. TESTFLIGHT_BUILD_25=NOT_STARTED and TESTFLIGHT_UPLOAD=NOT_STARTED because the blocker occurred before T0/T1. Build 24 remains the previous accepted TestFlight authority.
+
+SAFE_REMEDIATION_BOUNDARY=Prepare and review a scoped Web-only public identity route implementation against the already-accepted `get_public_identity_surface_v1` RPC, create a bounded RC amendment, revalidate it, and separately authorize its Web deployment. Do not change or roll back the accepted database. Preserve Dashboard rollback `43977a63-9088-4992-a9ed-3fbb4081336b` and public Web rollback `943e7f9a-c798-4356-8e91-17b1fb420624`.
+
+NEXT_EXACT_ACTION=OWNER_RESOLVE_EXACT_TECHNICAL_RELEASE_BLOCKER. LEGAL_RELEASE_HOLD=OPEN. PUBLIC_LAUNCH_READY=NO.
+
 ## CLOUDFLARE_PRODUCTION_AUTHORITY_RECONCILED
 
 PROGRAM=JOINFOLK_V1_CLOUDFLARE_CURRENT_DEPLOYMENT_DRIFT_ADJUDICATION_V1. RESULT=PASS. The adjudication made seven Cloudflare GET requests and zero mutation requests; it performed no deployment, rollback, configuration change, domain change, or TestFlight action.
