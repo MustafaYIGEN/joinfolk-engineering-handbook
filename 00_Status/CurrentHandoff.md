@@ -1,5 +1,23 @@
 # Current Handoff - JoinFolk V1 Production Execution
 
+## PUBLIC_IDENTITY_WEB_PATCH2_LOCAL_ACCEPTED
+
+PROGRAM=JOINFOLK_V1_PUBLIC_IDENTITY_WEB_RUNTIME_REMEDIATION_V1. RESULT=PASS. This was a Web-only local remediation; no production database write, migration, Web deployment, rollback, TestFlight upload, or public release occurred.
+
+PUBLIC_IDENTITY_PRODUCTION_UAT=BLOCKED_CURRENT_PRODUCTION. The currently deployed public Web remains exact parent RC deployment `joinfolk-web:765cde40-42cf-424c-986b-b4fbd7a4f998` and still owns the known placeholder blocker until PATCH2 is separately deployed and verified.
+
+PUBLIC_IDENTITY_WEB_FIX=LOCAL_ACCEPTED. The shared anonymous loader now invokes `public.get_public_identity_surface_v1(text,text)` with organizer UUID mapping for `/organizers/:id` and username mapping for `/u/:handle`. Rendering is restricted to the RPC allowlist, includes deterministic loading/ready/unavailable/error states, and supports direct Pages navigation plus bounded public metadata. The placeholder runtime is absent.
+
+WEB_PATCH2_AUTHORITY=commit `c1a6e5487502c6955f1e834911ebf64e52761498`, tree `080d1f96a96254a4a43c90495faa2c63ecc8d2cb`, direct descendant of parent Web RC `2629b51e36329cc92d1a423d2e853a1f7e6397c2`. RC_AMENDMENT_ID=JOINFOLK_V1_RC_V2_20260903_PATCH2_PUBLIC_IDENTITY_WEB. Amendment manifest SHA256=`985FFD684D61B3CCB86970C20DB77E5F4EA1F452FC3A22B5FC194E2D929F5D35`.
+
+Validation passed: 17/17 targeted Public Identity tests, 38/38 public-Web tests, 182/182 Dashboard contract tests, both Web typechecks, Dashboard production build/artifact verification, and public-Web build. An anonymous read-only production RPC shape probe returned the bounded `IDENTITY_UNAVAILABLE` response for both lookup modes and performed zero writes.
+
+DATABASE_PRODUCTION_ACCEPTANCE=PASS_UNCHANGED. PRODUCTION_DB_HEAD=`20260902220000`. MOBILE_AUTHORITY=UNCHANGED. TESTFLIGHT_BUILD_25=NOT_STARTED.
+
+WEB_DEPLOYMENT_PENDING=YES. DASHBOARD_DEPLOY_REQUIRED=NO because its Git subtree is byte-identical to the parent RC. PUBLIC_WEB_DEPLOY_REQUIRED=YES for project `joinfolk-web`; preserve current rollback `943e7f9a-c798-4356-8e91-17b1fb420624`.
+
+NEXT_EXACT_ACTION=OWNER_AUTHORIZE_PUBLIC_IDENTITY_WEB_PATCH2_PRODUCTION_DEPLOY_AND_RESUME_UAT. Do not mark PUBLIC_IDENTITY_PRODUCTION_UAT=PASS before deployment and production verification. LEGAL_RELEASE_HOLD=OPEN. PUBLIC_LAUNCH_READY=NO.
+
 ## WEB_TESTFLIGHT_PHASE_BLOCKED_ON_PUBLIC_IDENTITY_RUNTIME
 
 PROGRAM=JOINFOLK_V1_WEB_PRODUCTION_AND_TESTFLIGHT_TECHNICAL_ACCEPTANCE_V1. RESULT=BLOCKED. The production database remains CLOSED_ACCEPTED at head `20260902220000`; no database work was reopened.
