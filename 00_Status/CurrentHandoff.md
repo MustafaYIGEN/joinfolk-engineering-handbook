@@ -1,5 +1,21 @@
 # Current Handoff - JoinFolk V1 Production Execution
 
+## PUBLIC_IDENTITY_PATCH2_PRODUCTION_UAT_STOP
+
+PROGRAM=JOINFOLK_V1_WEB_PRODUCTION_AND_TESTFLIGHT_TECHNICAL_ACCEPTANCE_V1. RESULT=BLOCKED. Public Web PATCH2 deployed exactly once to joinfolk-web:32d59e5e-1b5e-4ca0-8719-a90976451743; Cloudflare GET-only adjudication binds successful production source commit c1a6e5487502c6955f1e834911ebf64e52761498. Dashboard remained unchanged at joinfolk-dashboard-live:6af28433-eeec-4b42-af5d-eeefd29e5c97; no database write, Dashboard deploy, rollback, Mobile change, or TestFlight action occurred.
+
+PUBLIC_WEB_UPDATED_ROLLBACK_AUTHORITY=joinfolk-web:765cde40-42cf-424c-986b-b4fbd7a4f998, the immediately previous healthy exact-RC production deployment. CHECKPOINT_P2_PATCH2_HTTP_ROUTE_SMOKE=PASS: public HTTP health, anonymous organizer route, raw-handle user route, organizer refresh, bounded unavailable states, SPA routing, and placeholder removal passed.
+
+Execution stopped fail-closed at CHECKPOINT_P3_PUBLIC_IDENTITY_PRODUCTION_UAT. A real public organizer and the same identity's username were discovered through anonymous public authority; evidence persists only SHA256 identifiers, response-field names, HTTP states, and body hashes. /organizers/:id renders HTTP 200 and refreshes stably. The production username begins with @: raw /u/@handle renders HTTP 200, but PATCH2 generates canonical /u/%40handle; Cloudflare supplies the percent-encoded parameter to the Pages Function, which forwards it unchanged to get_public_identity_surface_v1, returning HTTP 404 unavailable. Therefore canonical/direct-navigation parity for /u/:handle fails.
+
+PUBLIC_IDENTITY_PRODUCTION_UAT=FAIL. WEB_PRODUCTION_UAT=FAIL. CRITICAL_PRODUCTION_REGRESSION_COUNT=1. TECHNICAL_WEB_RELEASE_BLOCKER_COUNT=1. Remaining P4-P10 UAT was not run after the first critical failure. TESTFLIGHT_BUILD_25=NOT_STARTED, TESTFLIGHT_UPLOAD=NOT_STARTED, MANUAL_TESTFLIGHT_UAT=NOT_REACHED.
+
+SAFE_REMEDIATION_BOUNDARY=Web-only follow-up that decodes/normalizes the route parameter exactly once at the shared Public Identity boundary and adds an @-prefixed production-shape direct-navigation test. Do not change the database RPC, Dashboard, Mobile, migrations, legal content, or public launch state.
+
+Evidence: C:\dev\joinfolk-evidence\jf-v1-production-release-candidate-execution-v1\checkpoint-11-web-uat\patch2-public-identity-uat-20260904T201816Z\patch2-public-identity-uat-stop.json, SHA256 8BE7DDC8D3A626AE9A23DADD7015F5FB78196853B4523FD0DF6731BEE30E3C0E.
+
+NEXT_EXACT_ACTION=OWNER_RESOLVE_EXACT_TECHNICAL_RELEASE_BLOCKER. LEGAL_RELEASE_HOLD=OPEN. PUBLIC_LAUNCH_READY=NO.
+
 ## PUBLIC_IDENTITY_WEB_PATCH2_LOCAL_ACCEPTED
 
 PROGRAM=JOINFOLK_V1_PUBLIC_IDENTITY_WEB_RUNTIME_REMEDIATION_V1. RESULT=PASS. This was a Web-only local remediation; no production database write, migration, Web deployment, rollback, TestFlight upload, or public release occurred.
