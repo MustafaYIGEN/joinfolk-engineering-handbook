@@ -82577,6 +82577,31 @@
         "brief S-OPS-2A.md": "89402DB76D36D37BFEAA6EEBC7D0B774963D62DAEB2DC8E2A990E50160891A0E"
       },
       "limitations": "implementer evidence; platform repos .gitignore gaps not touched (P3); handbook pre-existing uncommitted changes (incl. release/ ledger) stay uncommitted; PRODUCTION NOT_APPLIED for migrations 121-185"
+    },
+    {
+      "evidence_id": "EV-JF027-SOPS-2B-20261018",
+      "class": "OPERATIONS_HYGIENE",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-ops-2b/S_OPS_2B_RECORD.md",
+      "sha256": "A89E20DC588215B906839E535261E0E5A438FAC34B49636483691CED2B8D3829",
+      "directory": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-ops-2b",
+      "observed_at": "2026-10-18T17:15:47.000Z",
+      "status": "DONE",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "git add release/ + git commit (snapshot 1 c288040d); git archive export + render-checklist, evaluate-gates, evaluate-gates.test on the committed tree; tar.exe -a (ledger + JF-CLOSE-027 evidence zips); record_s_ops_2b.py (--dry-run first); snapshot 2 commit after this entry",
+      "exit_code": 0,
+      "scope": "JF-CLOSE-027 S-OPS-2B: closure ledger committed to joinfolk-engineering-handbook (snapshot 1 c288040da065b0180af49f08d2d7e872030e71d1, 18 files); backups C:/dev/_archive/20261018/backup/ ledger_20261018.zip + evidence_JF-CLOSE-027_20261018.zip",
+      "files": {
+        "S_OPS_2B_RECORD.md": "A89E20DC588215B906839E535261E0E5A438FAC34B49636483691CED2B8D3829",
+        "logs/10_action_a_ledger_commit1.log": "67EC82641BB0BF43AEDD4BDD27BD66775B884822A0BD61510E614988B991A010",
+        "logs/11_action_a_committed_tree_checks.log": "3BC1C8569D36A9CEC814FD0D4F3B893219977CB981B8124C88AB07890EFC971A",
+        "logs/12_action_a_committed_tree_checks_rerun.log": "B37932A3D781118C60D8FA4D51DD52B98391DF443A67BA79C28B95A5643B70C3",
+        "logs/20_action_b_backup.log": "4902F7D8F02399FE850047E1A2C48A324DD7413121B4221FAC550C164DFB61C9",
+        "brief S-OPS-2B.md": "774DE222D0F01B6A6EB381C51CBAF96B0E9C4C54B26DA384529EE12F9560C2D9",
+        "ledger_20261018.zip": "2B24ABBC2A693B40D8C27BE7E3450EB81C37DECECE324C6F7903DA54978D6A74",
+        "evidence_JF-CLOSE-027_20261018.zip": "F44E509DD54A26D2B2E2A01866D8C7ADEB18238C08F2B73894A0CE94F133C7EF"
+      },
+      "limitations": "implementer evidence; local commits only, no push; snapshot 2 hash is in s-ops-2b/logs (it commits this entry); the evidence zip was taken while s-ops-2b was in progress; 4 other handbook entries left uncommitted (OQ-SOPS2B-1); PRODUCTION NOT_APPLIED for migrations 121-185"
     }
   ],
   "source_references": [
@@ -83069,7 +83094,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF012_LOCAL_FUNCTIONAL_CLOSURE_ACCEPTED_PLATFORM_952d8934_WEB_ff91f56a_MOBILE_2c008e08_012_IN_PROGRESS_PARENT_NOT_VERIFIED",
-  "updated_at": "2026-10-18T17:05:57.000Z",
+  "updated_at": "2026-10-18T17:15:47.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -83232,5 +83257,6 @@
   "updated_at_before_20261018_jf027_review77": "2026-10-18T10:25:19.000Z",
   "updated_at_before_20261018_jf027_d3_owner_acceptance": "2026-10-18T11:45:18.000Z",
   "updated_at_before_20261018_jf027_s_ops_1": "2026-10-18T15:00:20.000Z",
-  "updated_at_before_20261018_jf027_s_ops_2a": "2026-10-18T16:57:44.000Z"
+  "updated_at_before_20261018_jf027_s_ops_2a": "2026-10-18T16:57:44.000Z",
+  "updated_at_before_20261018_jf027_s_ops_2b": "2026-10-18T17:05:57.000Z"
 }
