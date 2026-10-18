@@ -4014,3 +4014,9 @@ Owner decisions (verbatim, P3-RULINGS.md sec. 2; brief id D-OQ-SDB-3 is recorded
   >   §Open items, 24 rows) answered row by row in the task record."
 
 Effects: D-P3-RENUMBER-7 supersedes D-P3-RENUMBER-6 for the list; D-187-CLIENT supersedes D-P2A-CHUNK-100; D-OQ-SDB-3-RULED supersedes the deferred D-OQ-SDB-3; evidence EV-JF027-P3-DOSSIER-20261018 and EV-JF027-SFEED-DOSSIER-20261018 registered (READ_ONLY); AE pointer JF027-P3 brief issued. Task statuses, accepted heads, G6 and execution checkpoint unchanged. PRODUCTION NOT_APPLIED for migrations 121-185. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md (SHA-256 245A8F016D6D6F2631F9F7B056283915F0E7C7EC2CD569057409E23194C4504E)
+
+## AE track: JF027-P3 implemented (implementation note, not an Owner decision; 2026-10-18T22:58:00.000Z)
+
+- D-186-SPEC .. D-190-SPEC at Platform p3-platform (on 268f1745): P3-186 e96c6518b58064b33adbde4843c17a8dc18d7759, P3-187 da5373ca874d8fe1b2f113a52d445c3db12fbc7a, P3-188 350e546b4455fb601b36f3a82d2440168784434f, P3-189 66e2fe7c82796fc5e5b2044497c2252a56e6d6cf, P3-190 1e41d70cacce78f230d2f326f1a566a915aae3fb. D-187-CLIENT at Web p3-web e80eacb4d29497b84b9a8a3f65c9b088845803cc (on d0f8336d). P3 -> IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW; next AE JF027-P3-INDEPENDENT-REVIEW (review 79).
+- No acceptance: task statuses, accepted heads and G6 unchanged (D-P3-OWNER-GATE). Open questions: OQ-P3-1, OQ-P3-2, OQ-P3-3, OQ-P3-4, OQ-P3-5, OQ-P3-6, OQ-P3-7, OQ-P3-8, OQ-P3-9, OQ-P3-10, OQ-P3-11.
+- Record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p3-20261018/TASK_RECORD_JF027_P3.md (SHA-256 969075EC2817555881877D9D338FB94E0FE2F9E8700607C2741563A6AA182DD0). PRODUCTION NOT_APPLIED for migrations 121-190.

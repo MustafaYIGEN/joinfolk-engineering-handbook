@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-18T18:06:39.000Z",
+  "updated_at": "2026-10-18T22:58:00.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33494,6 +33494,13 @@
           "status": "OPEN",
           "reason": "S-OPS-1 recorded (S track, implementer): operations cleanup stages 1-3 per brief v4; node s_ops_1_20261018_s_ops_1 -> IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW; EV-JF027-SOPS-1-20261018 registered; no other status, pointer, accepted head or G6 change; PRODUCTION NOT_APPLIED for migrations 121-185.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-ops-1/TASK_RECORD_S_OPS_1.md"
+        },
+        {
+          "at": "2026-10-18T22:58:00.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-P3 implemented: Platform p3-platform e96c6518 da5373ca 350e546b 66e2fe7c 1e41d70c (186-190) and Web p3-web e80eacb4 (D-187-CLIENT): P3 -> IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW; next AE JF027-P3-INDEPENDENT-REVIEW (review 79); task status, accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-190.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p3-20261018/TASK_RECORD_JF027_P3.md"
         }
       ],
       "execution_subgates": [
@@ -47338,6 +47345,98 @@
           "production": "PRODUCTION NOT_APPLIED for migrations 121-185",
           "task_status_note": "JF-CLOSE-027 stays OPEN"
         }
+      },
+      "jf027_p3_20261018_jf027_p3": {
+        "at": "2026-10-18T22:58:00.000Z",
+        "packet": "JF027-P3 (AE track): Platform migrations 186-190 + Web companion D-187-CLIENT",
+        "state": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW (review 79)",
+        "platform": {
+          "branch": "p3-platform",
+          "worktree": "C:/dev/joinfolk-worktrees/p3-platform",
+          "base": "268f174554eb1b5b27e3f26ed3a3489dce706d9e",
+          "commits": {
+            "186": "e96c6518b58064b33adbde4843c17a8dc18d7759",
+            "187": "da5373ca874d8fe1b2f113a52d445c3db12fbc7a",
+            "188": "350e546b4455fb601b36f3a82d2440168784434f",
+            "189": "66e2fe7c82796fc5e5b2044497c2252a56e6d6cf",
+            "190": "1e41d70cacce78f230d2f326f1a566a915aae3fb"
+          },
+          "subjects": [
+            "P3-186: order basket section keys checked against the Event plan (create_commerce_order_v2; OQ-027-37)",
+            "P3-187: atomic multi-op plan save v2 (set-based seat update, idempotent request key)",
+            "P3-188: public call to action on the public Event projection (get_event_share public_cta)",
+            "P3-189: host role predicates for reservations (Manager list / decisions, Staff check-in)",
+            "P3-190: city walls (one wall Event per city, open_city_wall_v1, get_city_wall_v1, backfill)"
+          ],
+          "diffstat": "77 files changed, 8061 insertions(+), 133 deletions(-)"
+        },
+        "web": {
+          "branch": "p3-web",
+          "worktree": "C:/dev/joinfolk-worktrees/p3-web",
+          "base": "d0f8336de90c3dec2233125005056cf13ed0cd4c",
+          "commit": "e80eacb4d29497b84b9a8a3f65c9b088845803cc",
+          "subject": "P3-187-CLIENT: area editor saves one action as one save_event_area_plan_v2 call (D-187-CLIENT)",
+          "diffstat": "15 files changed, 501 insertions(+), 579 deletions(-)"
+        },
+        "decisions": [
+          "D-P3-RENUMBER-7",
+          "D-186-SPEC",
+          "D-187-SPEC",
+          "D-187-CLIENT",
+          "D-188-SPEC",
+          "D-189-SPEC",
+          "D-190-SPEC",
+          "D-OQ-SDB-3-RULED",
+          "D-P3-PROOF",
+          "D-P3-ORDER",
+          "D-P3-OUT-OF-SCOPE",
+          "D-P3-GAP-CLOSE",
+          "D-P3-OWNER-GATE"
+        ],
+        "proofs": {
+          "chain": "baseline v3 + manifest through 128 (10 skips) + runbook 129..185 -> w185 catalogue EQUAL review-59 w185 (9,562 rows); per N 186..190: wN rc 0, rN REAPPLY rc 0, tN first / second EQUAL gN, two-back refused (exit 2, DB unchanged)",
+          "028e": "one state row per migration (68 -> 73 ok; 6 vault / pg_net rows fail on every local DB); plants 7 / 14 / 8 / 9 / 11 = 49 [p3-*]; full battery run 3 on w190: 410 plants, 401 caught, 0 missed, 8 not applicable, 0 plant errors",
+          "contracts": "LF exports: 1e41d70c 146 files 1,206 pass; 268f1745 141 files 1,162 pass; the same 3 pre-existing failing files on both; manifest validator PASS (190 executable)",
+          "behaviour": "every behaviour file at 1e41d70c on w185 and w190: P3 files 186 9/10 (O02 OQ-P3-1), 187 26/26, 188 14/14, 189 30/31 (R04 MA OQ-P3-2), 190 13/13; every other failing row identical on w185 (pre-existing)",
+          "timing_187": "quiet bench, 5 samples: 500 seat updates 215.4 ms (<= 500), 601-op move 282.8 ms (<= 1,000), replay 3.8 ms (<= 50); one UPDATE statement per call; v1 same 500: 6,151 ms (report)",
+          "timing_p1_on_w190": "184 / 185 timing files pass on w190 (31 t, 0 f)",
+          "f031_matrix_189": "PostgREST w189 15/16 MATCH (R04 MA = OQ-P3-2); lock re-check JF028_AUTHORITY_ENDED",
+          "city_walls_190": "concurrency: one Event, one row; backfill 2, reapply 0; duplicates 0 (idx_events_one_per_city); relic award fires; GAP-13 privileges traced",
+          "web_suites": "clean clone e80eacb: dashboard typecheck 0, node 618/618 (PG 4/4), vitest 898 pass / 11 skip; web typecheck 0, suite 114 / 0 fail / 1 skip (pre-existing); test names vs d0f8336d PASS (11 declared removals, 2 renames)",
+          "web_gates": "scanners AE 0 / outside 0; type-checker sweep AE 0 (T 3 pinned outside area-plan); production build guard (fake governed pair): B refused, A built and verified, 0 production-reference hits",
+          "e2e": "flows.mjs 9/9; flows-r1 A-N 14/14 151/151; flows-p2b 17/17 190/190; flow P 54 samples 199-338 ms (0 over 500; quiet bench CPU 9.8 %); review-75 probes P1 + U7a-d + U7d-replay 6/6 31/31 (P1 no partial / no overwrite; U7d applied once, one undo entry; U7d-replay replayed true)"
+        },
+        "open_questions": {
+          "OQ-P3-1": "O02 fails on the 10-skip chain (legacy order body c0154758; plan-reading body in skipped 20261116120000)",
+          "OQ-P3-2": "D-189-SPEC (c) Manager 200 on metrics does not hold on the 10-skip chain (body 328d7f5a Owner-only)",
+          "OQ-P3-3": "no RSVP module key exists: public_cta never 'rsvp'",
+          "OQ-P3-4": "_event_commerce_mode_v1 reads ticketSales without a reservation key as none",
+          "OQ-P3-5": "user_city_memory_access anon / authenticated arwd with own-row policies (GAP-13)",
+          "OQ-P3-6": "idx_events_one_per_city makes 190 duplicates impossible; NOTICE path only where the index is absent",
+          "OQ-P3-7": "pre-existing contract / behaviour failures identical at 268f1745 / w185",
+          "OQ-P3-8": "pre-existing mojibake in reservation strings",
+          "OQ-P3-9": "U7d (reset before the server) cannot be replayed; replay shown by U7d-replay",
+          "OQ-P3-10": "client policy after 3 re-sends: wait on the re-read, then one more same-key send",
+          "OQ-P3-11": "dropping database postgres segfaults pg_net and restarts the server (harness)"
+        },
+        "deviations": [
+          "reference worktree write by gen_p3.py run 1, moved out at once",
+          "byte-mirrored mixed CRLF / LF checkout (10-skip chain)",
+          "Platform commits re-created to fold the 184 writer-set widening into P3-187 (old 663535f0 / 1a1a4e73 / f2e7dac0 / 8866bef9)",
+          "D-KEEP-LOGS: contracts run 1 per-file outputs overwritten by run 2",
+          "negative-control battery runs 1 and 2 NOT COUNTED (pg_net segfault; script rewritten); run 3 from a git archive",
+          "browser world on database p3w (not postgres)",
+          "path slips in ported scripts (out/runs moved; clients run 1 failed)",
+          "review-75 probes ported to the one call; U7d-replay added; U3 / U4 not re-run",
+          "Web node_modules junctions to final-integrated-web-v1"
+        ],
+        "accepted_heads_and_g6": "unchanged (no acceptance; D-P3-OWNER-GATE)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p3-20261018/TASK_RECORD_JF027_P3.md",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p3-20261018",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-190",
+        "pass_is_not_closure": true,
+        "subagents": 0,
+        "record_sha256": "969075EC2817555881877D9D338FB94E0FE2F9E8700607C2741563A6AA182DD0"
       }
     },
     {
@@ -126798,7 +126897,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P2C_ACCEPTED_BY_OWNER_WEB_d0f8336d",
+  "execution_checkpoint": "JF027_P3_IMPLEMENTED_AWAITING_REVIEW79_P_1e41d70c_W_e80eacb4",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -130015,6 +130114,16 @@
       "change_request": "none",
       "authority": "OWNER_EXPLICIT_MESSAGE (P3-RULINGS brief, RECORDS SESSION): D-P3-RENUMBER-7, D-186-SPEC, D-187-SPEC, D-187-CLIENT, D-188-SPEC, D-189-SPEC, D-190-SPEC, D-OQ-SDB-3-RULED, D-P3-PROOF, D-P3-ORDER, D-P3-OUT-OF-SCOPE, D-P3-GAP-CLOSE, D-P3-OWNER-GATE",
       "reason": "Owner rulings for P3 (migrations 186-190) recorded verbatim (AE track; source P3 dossier); D-OQ-SDB-3 recorded as D-OQ-SDB-3-RULED (gate rejects duplicate ids); EV-JF027-P3-DOSSIER-20261018 and EV-JF027-SFEED-DOSSIER-20261018 registered (READ_ONLY); AE pointer JF027-P3 brief issued. No status, accepted head, G6 or execution checkpoint change; PRODUCTION NOT_APPLIED for migrations 121-185."
+    },
+    {
+      "at": "2026-10-18T22:58:00.000Z",
+      "kind": "JF027_P3_IMPLEMENTED_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF027-P3 implementer pass (brief P3.md; Owner rulings D-P3-RENUMBER-7, D-186-SPEC, D-187-SPEC, D-187-CLIENT, D-188-SPEC, D-189-SPEC, D-190-SPEC, D-OQ-SDB-3-RULED, D-P3-PROOF, D-P3-ORDER, D-P3-OUT-OF-SCOPE, D-P3-GAP-CLOSE, D-P3-OWNER-GATE)",
+      "reason": "Record the JF027-P3 implementation (Platform 1e41d70c, Web e80eacb4); P3 -> IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW; next AE JF027-P3-INDEPENDENT-REVIEW (review 79); AE track; no task status, accepted head or G6 change; PRODUCTION NOT_APPLIED for migrations 121-190."
     }
   ],
   "delegated_decision_policy": {
@@ -145639,7 +145748,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p2c-accept-20261017/OWNER_DECISIONS_RECORD_P2C_ACCEPT.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p3-20261018/TASK_RECORD_JF027_P3.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -251154,12 +251263,164 @@
         }
       },
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p2c-accept-20261017/OWNER_DECISIONS_RECORD_P2C_ACCEPT.md"
+    },
+    {
+      "at": "2026-10-18T22:58:00.000Z",
+      "previous": "JF027_P2C_ACCEPTED_BY_OWNER_WEB_d0f8336d",
+      "current": "JF027_P3_IMPLEMENTED_AWAITING_REVIEW79_P_1e41d70c_W_e80eacb4",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "JF027-P3 implemented at Platform 1e41d70c / Web e80eacb4; awaiting independent review 79",
+      "previous_next_checkpoint": {
+        "task_id": "JF-CLOSE-027",
+        "check_id": "JF027-P3",
+        "scope": "JF027-P3 (AE track): next AE packet P3 (migrations 186-190); brief issued (P3-RULINGS 2026-10-18: D-P3-RENUMBER-7, D-186-SPEC, D-187-SPEC, D-187-CLIENT, D-188-SPEC, D-189-SPEC, D-190-SPEC, D-OQ-SDB-3-RULED, D-P3-PROOF, D-P3-ORDER, D-P3-OUT-OF-SCOPE, D-P3-GAP-CLOSE, D-P3-OWNER-GATE). P2c ACCEPTED_BY_OWNER at Web d0f8336d (review 75 CLOSED); Web accepted head = d0f8336d; final-integrated-web-v1 fast-forwarded ed78e972 -> d0f8336d; the AE client track is complete pending migration 187's companion commit. Routed to 187: R75-1 (client companion commit of migration 187, D-R75-1); R75-2 (= OQ-027-P2A-R3-2, D-R75-2); the earlier list (OQ-027-P2A-R3-2, OQ-027-P2A-R3-5, R68-2, R70-2, R73-3 real fix (D-R73-3); D-P2A-OWNER-ACCEPTANCE, D-P2B-OWNER-ACCEPTANCE). Packet C gates: D-187-BEFORE-LAUNCH (Web not deployed to production until migration 187 and the rest of P3 are accepted; flag stays on in the repository); D-PROD-KEY-ROTATION (production anon + service keys rotated before production deployment; Web git history not rewritten). G6 Web minimum >= d0f8336d (D-G6-CLIENT-MINIMUMS-5). PRODUCTION NOT_APPLIED for migrations 121-185.",
+        "decision_dependencies": [
+          "D-027S-OQ-ALL",
+          "D-027S-F031-FIRST",
+          "D-027S-ORDER",
+          "D-LEDGER-TRACKS",
+          "D-027-TRACKS",
+          "D-R47-1",
+          "D-R47-2",
+          "D-R47-3",
+          "D-R47-4",
+          "D-R47-7",
+          "D-R47-5",
+          "D-P1A-LOCK-WINDOWS-3",
+          "D-P3-RENUMBER-2",
+          "D-R48-1",
+          "D-R48-2",
+          "D-R48-3",
+          "D-R48-4",
+          "D-OQ027-P1R3-1",
+          "D-OQ027-P1R3-2",
+          "D-P3-RENUMBER-3",
+          "D-R51-1",
+          "D-R51-2",
+          "D-R51-3",
+          "D-P3-RENUMBER-4",
+          "D-R55-1",
+          "D-R55-2",
+          "D-R55-3",
+          "D-R55-4",
+          "D-185-STAMP-INCREMENTAL",
+          "D-P3-RENUMBER-5",
+          "D-OQ027-P1R6-2",
+          "D-OQ027-P1R6-4",
+          "D-OQ-R59-1",
+          "D-OQ-R59-2",
+          "D-OQ-R59-3",
+          "D-OQ027-P1R6-3",
+          "D-OQ027-P1R6-5",
+          "D-OQ027-P1R6-6",
+          "D-OQ027-P1R6-7",
+          "D-OQ027-P1R6-8",
+          "D-P1-OWNER-ACCEPTANCE",
+          "D-P2A-START",
+          "D-P2A-SAVE-SHAPE",
+          "D-P2A-PREVIEW",
+          "D-P2A-OLD-TOOLS",
+          "D-P2A-BROWSER-RUNNER",
+          "D-P2A-MIDPASS-RATIFIED",
+          "D-OQ027-P2A-1",
+          "D-OQ027-P2A-2",
+          "D-OQ027-P2A-3",
+          "D-OQ027-P2A-4",
+          "D-OQ027-P2A-5",
+          "D-OQ027-P2A-6",
+          "D-R63-1",
+          "D-R63-2",
+          "D-R63-3",
+          "D-R63-4",
+          "D-R63-5",
+          "D-R63-6/7",
+          "D-OQ-R63-2",
+          "D-C02-P2B",
+          "D-DEVIATION-P2A-R1",
+          "D-P2A-CHUNK-200",
+          "D-187-SEAT-BATCH",
+          "D-OQ027-P2A-R1-3..8",
+          "D-OQ027-P2A-R2-1",
+          "D-OQ027-P2A-R2-2",
+          "D-OQ027-P2A-R2-5",
+          "D-R66-1",
+          "D-R66-5",
+          "D-R66-2",
+          "D-R66-3",
+          "D-R66-6",
+          "D-R66-4",
+          "D-R66-7",
+          "D-P2A-ATOMICITY-BAR",
+          "D-187-SCOPE",
+          "D-SUBAGENT-LIMIT",
+          "D-OQ-R3-1",
+          "D-R68-1",
+          "D-R68-2",
+          "D-OQ-R68-1",
+          "D-OQ-R68-4",
+          "D-REVIEW-METHODS-COMMITTED-R68",
+          "D-OQ-R4-1",
+          "D-OQ-R4-2",
+          "D-OQ-R4-3",
+          "D-OQ-R70-1",
+          "D-R70-1",
+          "D-R70-2",
+          "D-P2A-OWNER-ACCEPTANCE",
+          "D-P2B-SCOPE",
+          "D-P2B-OLD-EDITOR",
+          "D-RULINGS-RECORDED",
+          "D-PERF-BENCH",
+          "D-OQ-R73R2-2",
+          "D-R73-1",
+          "D-R73-3",
+          "D-R73-4",
+          "D-R73-5",
+          "D-R73-6",
+          "D-P2B-OWNER-ACCEPTANCE",
+          "D-P2A-CHUNK-100",
+          "D-P2C-SCOPE",
+          "D-G6-WEB-PROPOSAL",
+          "D-187-BEFORE-LAUNCH",
+          "D-PROD-KEY-ROTATION",
+          "D-OQ-R75-3",
+          "D-OQ-R75-5",
+          "D-R75-1",
+          "D-R75-2",
+          "D-G6-CLIENT-MINIMUMS-5",
+          "D-P2C-OWNER-ACCEPTANCE",
+          "D-P3-RENUMBER-7",
+          "D-186-SPEC",
+          "D-187-SPEC",
+          "D-187-CLIENT",
+          "D-188-SPEC",
+          "D-189-SPEC",
+          "D-190-SPEC",
+          "D-OQ-SDB-3-RULED",
+          "D-P3-PROOF",
+          "D-P3-ORDER",
+          "D-P3-OUT-OF-SCOPE",
+          "D-P3-GAP-CLOSE",
+          "D-P3-OWNER-GATE"
+        ],
+        "rederived_at": "2026-10-17T18:41:12.000Z",
+        "rederived_after": "JF027-P2C-OWNER-ACCEPTANCE (P2c ACCEPTED_BY_OWNER at d0f8336d)",
+        "restored_20261008_d022s8_pass2": {
+          "keys": [
+            "scope_before_20261007_f028_03_reacceptance",
+            "check_id_before_20261007_f028_03_reacceptance"
+          ],
+          "source": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-022/d022s8-physical-deletion-20261007/ledger-before/CHECKLIST.json",
+          "reason": "R13-4: dropped by the pass-1 write, not relocated; the review-13 before-copy (taken after pass 1) does not contain them"
+        },
+        "brief_state_20261018_jf027_p3_rulings": "ISSUED (P3 brief issued: P3-RULINGS (C:/dev/jf-briefs/P3-RULINGS.md, SHA-256 29126B9ACCF6743165BC2E714377001D759FBCE20D7C22C73957DAA495D71A26; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md); P3 = migrations 186-190 per D-P3-RENUMBER-7; implementation spec D-186-SPEC .. D-190-SPEC, D-187-CLIENT, D-P3-PROOF, D-P3-ORDER; acceptance gate D-P3-OWNER-GATE)"
+      },
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p3-20261018/TASK_RECORD_JF027_P3.md"
     }
   ],
   "next_checkpoint": {
     "task_id": "JF-CLOSE-027",
-    "check_id": "JF027-P3",
-    "scope": "JF027-P3 (AE track): next AE packet P3 (migrations 186-190); brief issued (P3-RULINGS 2026-10-18: D-P3-RENUMBER-7, D-186-SPEC, D-187-SPEC, D-187-CLIENT, D-188-SPEC, D-189-SPEC, D-190-SPEC, D-OQ-SDB-3-RULED, D-P3-PROOF, D-P3-ORDER, D-P3-OUT-OF-SCOPE, D-P3-GAP-CLOSE, D-P3-OWNER-GATE). P2c ACCEPTED_BY_OWNER at Web d0f8336d (review 75 CLOSED); Web accepted head = d0f8336d; final-integrated-web-v1 fast-forwarded ed78e972 -> d0f8336d; the AE client track is complete pending migration 187's companion commit. Routed to 187: R75-1 (client companion commit of migration 187, D-R75-1); R75-2 (= OQ-027-P2A-R3-2, D-R75-2); the earlier list (OQ-027-P2A-R3-2, OQ-027-P2A-R3-5, R68-2, R70-2, R73-3 real fix (D-R73-3); D-P2A-OWNER-ACCEPTANCE, D-P2B-OWNER-ACCEPTANCE). Packet C gates: D-187-BEFORE-LAUNCH (Web not deployed to production until migration 187 and the rest of P3 are accepted; flag stays on in the repository); D-PROD-KEY-ROTATION (production anon + service keys rotated before production deployment; Web git history not rewritten). G6 Web minimum >= d0f8336d (D-G6-CLIENT-MINIMUMS-5). PRODUCTION NOT_APPLIED for migrations 121-185.",
+    "check_id": "JF027-P3-INDEPENDENT-REVIEW",
+    "scope": "JF027-P3-INDEPENDENT-REVIEW (review 79; clean session): independent review of JF027-P3 at Platform p3-platform 1e41d70c (five commits 186-190 on 268f1745: e96c6518 da5373ca 350e546b 66e2fe7c 1e41d70c) and Web p3-web e80eacb4 (one commit on d0f8336d) against D-186-SPEC .. D-190-SPEC, D-187-CLIENT, D-P3-PROOF, D-P3-ORDER; the 24 open-items rows; perf on a quiet bench (D-PERF-BENCH); OQ-P3-n to the Owner. Acceptance per D-P3-OWNER-GATE. PASS IS NOT CLOSURE. PRODUCTION NOT_APPLIED for migrations 121-190.",
     "decision_dependencies": [
       "D-027S-OQ-ALL",
       "D-027S-F031-FIRST",
@@ -251288,8 +251549,8 @@
       "D-P3-GAP-CLOSE",
       "D-P3-OWNER-GATE"
     ],
-    "rederived_at": "2026-10-17T18:41:12.000Z",
-    "rederived_after": "JF027-P2C-OWNER-ACCEPTANCE (P2c ACCEPTED_BY_OWNER at d0f8336d)",
+    "rederived_at": "2026-10-18T22:58:00.000Z",
+    "rederived_after": "JF027-P3-IMPLEMENTED",
     "task_id_before_20261009_p2_rpc_contract": "JF-CLOSE-022",
     "check_id_before_20261009_p2_rpc_contract": "JF-CLOSE-022-NEXT-TASK-SELECTION-PENDING-OWNER-AFTER-D022S8-REACCEPTANCE",
     "scope_before_20261009_p2_rpc_contract": "Selection only (NOT started, NOT chosen): the JF022 D-022S-8 security delta is Owner-reaccepted (D-022-SECURITY-DELTA-OWNER-REACCEPTANCE-D022S8, local only, PRODUCTION NOT_APPLIED for migrations 121-137); Owner selects the next task; recorded follow-ups R18-2..R18-4 (before release candidate), D-022S-OQ-P3-2 client retry (JF-CLOSE-027), R22S-2, R9-3.",
@@ -254380,8 +254641,8 @@
     "next_checkpoint_by_track": {
       "AE": {
         "task_id": "JF-CLOSE-027",
-        "check_id": "JF027-P3",
-        "scope": "JF027-P3 (AE track): next AE packet P3 (migrations 186-190); brief issued (P3-RULINGS 2026-10-18: D-P3-RENUMBER-7, D-186-SPEC, D-187-SPEC, D-187-CLIENT, D-188-SPEC, D-189-SPEC, D-190-SPEC, D-OQ-SDB-3-RULED, D-P3-PROOF, D-P3-ORDER, D-P3-OUT-OF-SCOPE, D-P3-GAP-CLOSE, D-P3-OWNER-GATE). P2c ACCEPTED_BY_OWNER at Web d0f8336d (review 75 CLOSED); Web accepted head = d0f8336d; final-integrated-web-v1 fast-forwarded ed78e972 -> d0f8336d; the AE client track is complete pending migration 187's companion commit. Routed to 187: R75-1 (client companion commit of migration 187, D-R75-1); R75-2 (= OQ-027-P2A-R3-2, D-R75-2); the earlier list (OQ-027-P2A-R3-2, OQ-027-P2A-R3-5, R68-2, R70-2, R73-3 real fix (D-R73-3); D-P2A-OWNER-ACCEPTANCE, D-P2B-OWNER-ACCEPTANCE). Packet C gates: D-187-BEFORE-LAUNCH (Web not deployed to production until migration 187 and the rest of P3 are accepted; flag stays on in the repository); D-PROD-KEY-ROTATION (production anon + service keys rotated before production deployment; Web git history not rewritten). G6 Web minimum >= d0f8336d (D-G6-CLIENT-MINIMUMS-5). PRODUCTION NOT_APPLIED for migrations 121-185.",
+        "check_id": "JF027-P3-INDEPENDENT-REVIEW",
+        "scope": "JF027-P3-INDEPENDENT-REVIEW (review 79; clean session): independent review of JF027-P3 at Platform p3-platform 1e41d70c (five commits 186-190 on 268f1745: e96c6518 da5373ca 350e546b 66e2fe7c 1e41d70c) and Web p3-web e80eacb4 (one commit on d0f8336d) against D-186-SPEC .. D-190-SPEC, D-187-CLIENT, D-P3-PROOF, D-P3-ORDER; the 24 open-items rows; perf on a quiet bench (D-PERF-BENCH); OQ-P3-n to the Owner. Acceptance per D-P3-OWNER-GATE. PASS IS NOT CLOSURE. PRODUCTION NOT_APPLIED for migrations 121-190.",
         "decision_dependencies": [
           "D-027S-OQ-ALL",
           "D-027S-F031-FIRST",
@@ -254656,8 +254917,8 @@
           "D-P1A-LOCK-WINDOWS-2",
           "D-P3-RENUMBER"
         ],
-        "rederived_at": "2026-10-17T18:41:12.000Z",
-        "rederived_after": "JF027-P2C-OWNER-ACCEPTANCE (P2c ACCEPTED_BY_OWNER at d0f8336d)",
+        "rederived_at": "2026-10-18T22:58:00.000Z",
+        "rederived_after": "JF027-P3-IMPLEMENTED",
         "check_id_before_20261016_jf027_p2a": "JF027-P2A-WEB-EDITOR-1",
         "scope_before_20261016_jf027_p2a": "JF027-P2A-WEB-EDITOR-1: packet scope per the Owner's P2A brief (C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p2a-20261016/BRIEF_P2A.md, SHA-256 C62A2A79F9E7CB1A7C0C1F76B495E781F523B51A4E35FA0D39A6E11532C4BCBB). PRODUCTION NOT_APPLIED for migrations 121-185.",
         "rederived_at_before_20261016_jf027_p2a": "2026-10-16T00:40:50.000Z",
@@ -255903,7 +256164,11 @@
         ],
         "brief_state_20261017_jf027_p2c_owner_acceptance": "PENDING_OWNER (P3 brief not yet supplied; migrations 186-190)",
         "scope_before_20261018_jf027_p3_rulings": "JF027-P3 (AE track): next AE packet P3 (migrations 186-190); brief pending (Owner). P2c ACCEPTED_BY_OWNER at Web d0f8336d (review 75 CLOSED); Web accepted head = d0f8336d; final-integrated-web-v1 fast-forwarded ed78e972 -> d0f8336d; the AE client track is complete pending migration 187's companion commit. Routed to 187: R75-1 (client companion commit of migration 187, D-R75-1); R75-2 (= OQ-027-P2A-R3-2, D-R75-2); the earlier list (OQ-027-P2A-R3-2, OQ-027-P2A-R3-5, R68-2, R70-2, R73-3 real fix (D-R73-3); D-P2A-OWNER-ACCEPTANCE, D-P2B-OWNER-ACCEPTANCE). Packet C gates: D-187-BEFORE-LAUNCH (Web not deployed to production until migration 187 and the rest of P3 are accepted; flag stays on in the repository); D-PROD-KEY-ROTATION (production anon + service keys rotated before production deployment; Web git history not rewritten). G6 Web minimum >= d0f8336d (D-G6-CLIENT-MINIMUMS-5). PRODUCTION NOT_APPLIED for migrations 121-185.",
-        "brief_state_20261018_jf027_p3_rulings": "ISSUED (P3 brief issued: P3-RULINGS (C:/dev/jf-briefs/P3-RULINGS.md, SHA-256 29126B9ACCF6743165BC2E714377001D759FBCE20D7C22C73957DAA495D71A26; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md); P3 = migrations 186-190 per D-P3-RENUMBER-7; implementation spec D-186-SPEC .. D-190-SPEC, D-187-CLIENT, D-P3-PROOF, D-P3-ORDER; acceptance gate D-P3-OWNER-GATE)"
+        "brief_state_20261018_jf027_p3_rulings": "ISSUED (P3 brief issued: P3-RULINGS (C:/dev/jf-briefs/P3-RULINGS.md, SHA-256 29126B9ACCF6743165BC2E714377001D759FBCE20D7C22C73957DAA495D71A26; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md); P3 = migrations 186-190 per D-P3-RENUMBER-7; implementation spec D-186-SPEC .. D-190-SPEC, D-187-CLIENT, D-P3-PROOF, D-P3-ORDER; acceptance gate D-P3-OWNER-GATE)",
+        "check_id_before_20261018_jf027_p3": "JF027-P3",
+        "scope_before_20261018_jf027_p3": "JF027-P3 (AE track): next AE packet P3 (migrations 186-190); brief issued (P3-RULINGS 2026-10-18: D-P3-RENUMBER-7, D-186-SPEC, D-187-SPEC, D-187-CLIENT, D-188-SPEC, D-189-SPEC, D-190-SPEC, D-OQ-SDB-3-RULED, D-P3-PROOF, D-P3-ORDER, D-P3-OUT-OF-SCOPE, D-P3-GAP-CLOSE, D-P3-OWNER-GATE). P2c ACCEPTED_BY_OWNER at Web d0f8336d (review 75 CLOSED); Web accepted head = d0f8336d; final-integrated-web-v1 fast-forwarded ed78e972 -> d0f8336d; the AE client track is complete pending migration 187's companion commit. Routed to 187: R75-1 (client companion commit of migration 187, D-R75-1); R75-2 (= OQ-027-P2A-R3-2, D-R75-2); the earlier list (OQ-027-P2A-R3-2, OQ-027-P2A-R3-5, R68-2, R70-2, R73-3 real fix (D-R73-3); D-P2A-OWNER-ACCEPTANCE, D-P2B-OWNER-ACCEPTANCE). Packet C gates: D-187-BEFORE-LAUNCH (Web not deployed to production until migration 187 and the rest of P3 are accepted; flag stays on in the repository); D-PROD-KEY-ROTATION (production anon + service keys rotated before production deployment; Web git history not rewritten). G6 Web minimum >= d0f8336d (D-G6-CLIENT-MINIMUMS-5). PRODUCTION NOT_APPLIED for migrations 121-185.",
+        "rederived_at_before_20261018_jf027_p3": "2026-10-17T18:41:12.000Z",
+        "rederived_after_before_20261018_jf027_p3": "JF027-P2C-OWNER-ACCEPTANCE (P2c ACCEPTED_BY_OWNER at d0f8336d)"
       },
       "S": {
         "task_id": "JF-CLOSE-027",
@@ -258298,7 +258563,11 @@
       "D-G6-WEB-PROPOSAL"
     ],
     "scope_before_20261018_jf027_p3_rulings": "JF027-P3 (AE track): next AE packet P3 (migrations 186-190); brief pending (Owner). P2c ACCEPTED_BY_OWNER at Web d0f8336d (review 75 CLOSED); Web accepted head = d0f8336d; final-integrated-web-v1 fast-forwarded ed78e972 -> d0f8336d; the AE client track is complete pending migration 187's companion commit. Routed to 187: R75-1 (client companion commit of migration 187, D-R75-1); R75-2 (= OQ-027-P2A-R3-2, D-R75-2); the earlier list (OQ-027-P2A-R3-2, OQ-027-P2A-R3-5, R68-2, R70-2, R73-3 real fix (D-R73-3); D-P2A-OWNER-ACCEPTANCE, D-P2B-OWNER-ACCEPTANCE). Packet C gates: D-187-BEFORE-LAUNCH (Web not deployed to production until migration 187 and the rest of P3 are accepted; flag stays on in the repository); D-PROD-KEY-ROTATION (production anon + service keys rotated before production deployment; Web git history not rewritten). G6 Web minimum >= d0f8336d (D-G6-CLIENT-MINIMUMS-5). PRODUCTION NOT_APPLIED for migrations 121-185.",
-    "brief_state_20261018_jf027_p3_rulings": "ISSUED (P3 brief issued: P3-RULINGS (C:/dev/jf-briefs/P3-RULINGS.md, SHA-256 29126B9ACCF6743165BC2E714377001D759FBCE20D7C22C73957DAA495D71A26; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md); P3 = migrations 186-190 per D-P3-RENUMBER-7; implementation spec D-186-SPEC .. D-190-SPEC, D-187-CLIENT, D-P3-PROOF, D-P3-ORDER; acceptance gate D-P3-OWNER-GATE)"
+    "brief_state_20261018_jf027_p3_rulings": "ISSUED (P3 brief issued: P3-RULINGS (C:/dev/jf-briefs/P3-RULINGS.md, SHA-256 29126B9ACCF6743165BC2E714377001D759FBCE20D7C22C73957DAA495D71A26; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md); P3 = migrations 186-190 per D-P3-RENUMBER-7; implementation spec D-186-SPEC .. D-190-SPEC, D-187-CLIENT, D-P3-PROOF, D-P3-ORDER; acceptance gate D-P3-OWNER-GATE)",
+    "check_id_before_20261018_jf027_p3": "JF027-P3",
+    "scope_before_20261018_jf027_p3": "JF027-P3 (AE track): next AE packet P3 (migrations 186-190); brief issued (P3-RULINGS 2026-10-18: D-P3-RENUMBER-7, D-186-SPEC, D-187-SPEC, D-187-CLIENT, D-188-SPEC, D-189-SPEC, D-190-SPEC, D-OQ-SDB-3-RULED, D-P3-PROOF, D-P3-ORDER, D-P3-OUT-OF-SCOPE, D-P3-GAP-CLOSE, D-P3-OWNER-GATE). P2c ACCEPTED_BY_OWNER at Web d0f8336d (review 75 CLOSED); Web accepted head = d0f8336d; final-integrated-web-v1 fast-forwarded ed78e972 -> d0f8336d; the AE client track is complete pending migration 187's companion commit. Routed to 187: R75-1 (client companion commit of migration 187, D-R75-1); R75-2 (= OQ-027-P2A-R3-2, D-R75-2); the earlier list (OQ-027-P2A-R3-2, OQ-027-P2A-R3-5, R68-2, R70-2, R73-3 real fix (D-R73-3); D-P2A-OWNER-ACCEPTANCE, D-P2B-OWNER-ACCEPTANCE). Packet C gates: D-187-BEFORE-LAUNCH (Web not deployed to production until migration 187 and the rest of P3 are accepted; flag stays on in the repository); D-PROD-KEY-ROTATION (production anon + service keys rotated before production deployment; Web git history not rewritten). G6 Web minimum >= d0f8336d (D-G6-CLIENT-MINIMUMS-5). PRODUCTION NOT_APPLIED for migrations 121-185.",
+    "rederived_at_before_20261018_jf027_p3": "2026-10-17T18:41:12.000Z",
+    "rederived_after_before_20261018_jf027_p3": "JF027-P2C-OWNER-ACCEPTANCE (P2c ACCEPTED_BY_OWNER at d0f8336d)"
   },
   "uiux_v02_integration": {
     "at": "2026-09-30T08:59:11.551268+00:00",
@@ -265747,5 +266016,7 @@
   "updated_at_before_20261018_jf027_s_ops_1": "2026-10-18T15:00:20.000Z",
   "updated_at_before_20261018_jf027_s_ops_2a": "2026-10-18T16:57:44.000Z",
   "updated_at_before_20261018_jf027_sops_rulings": "2026-10-18T17:05:57.000Z",
-  "updated_at_before_20261018_jf027_p3_rulings": "2026-10-18T17:26:23.000Z"
+  "updated_at_before_20261018_jf027_p3_rulings": "2026-10-18T17:26:23.000Z",
+  "checkpoint_evidence_before_20261018_jf027_p3": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p2c-accept-20261017/OWNER_DECISIONS_RECORD_P2C_ACCEPT.md",
+  "updated_at_before_20261018_jf027_p3": "2026-10-18T18:06:39.000Z"
 }
