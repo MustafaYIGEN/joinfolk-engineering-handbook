@@ -3805,3 +3805,88 @@ Effects: D-3 ACCEPTED_BY_OWNER at Mobile d3 5f269b42 (chain 9423fbdb -> 90140b49
 - Open questions: OQ-SOPS1-5: production ref in KEEP web\.env.example (joinfolk-v3-web, p2b-web, sdb-web, dashboard-core-v2-recovered-live-integration-v1, dashboard-live-source-recovery-v1); no action in S-OPS-1, carried to S-OPS-2 / Packet C (brief v4 sec.0.1) | OQ-SOPS1-6: .gitignore does not ignore .env / .env.* in joinfolk-engineering-handbook, final-integrated-platform-v1, joinfolk-v3-platform, C:\dev\hostos; tracked .env in jf-ticket-healthy-v1-8b73c1a4; carried to S-OPS-2 / Packet C | OQ-SOPS1-7: 36 tracked .env files (production URL + anon key) in git history of the archived / deleted lineages; rotation stays in Packet C (D-OQ-SOPS-1, D-PROD-KEY-ROTATION) | OQ-SOPS2-1: C:\dev\r64-clone: empty directory held open by another process (3 retries); Owner closes the holder and runs Remove-Item C:\dev\r64-clone | OQ-SOPS2-2: stage2_common.ps1 W() writes to the pipeline, so status-returning helpers return truthy arrays; fix before any reuse (disclosed in STAGE2_DELETE.md).
 - No task status, pointer, accepted head or G6 change. EV-JF027-SOPS-1-20261018 registered. PRODUCTION NOT_APPLIED for migrations 121-185.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-ops-1/TASK_RECORD_S_OPS_1.md (SHA-256 6821005A84F92D310FAE0CF2C0C6075B1F5657595BC32F7AFB1C3AEE530A7F00)
+
+## S track: S-OPS rulings - OWNER_DECISION_RECORDED (Owner, 2026-10-18; SOPS-RULINGS brief; source: S-OPS-1 bridges; recorded 2026-10-18T17:26:23.000Z)
+
+Owner decisions (verbatim; D-OQ-SOPS1-* quote S-OPS-1.md sec. 0.1, the rest quote SOPS-RULINGS.md sec. 2):
+
+- D-OQ-SOPS1-1:
+  > - OQ-SOPS1-1: the RULE wins over the listed row numbers. Every row whose main
+  >   checkout is `C:\dev\hostos` or `C:\dev\hostos\apps\mobile` per INVENTORY §2.2
+  >   (ARCHIVE 5–10, 13, 39, 44, 56, 65, 70, 73, 74, 76, 107, 114, 115; DELETE 63, 83,
+  >   84, 98, 108, 109, 110) is removed with `Remove-Item -Recurse -Force` only; no git
+  >   command of any kind runs against those directories or against hostos.
+- D-OQ-SOPS1-2:
+  > - OQ-SOPS1-2: row 18 (`C:\dev\jf-mobile-discover-ota-v1`) is a junction to row 93.
+  >   Do NOT zip it, do NOT `git worktree remove` it, do NOT `Remove-Item -Recurse` it.
+  >   Run `cmd /c rmdir "C:\dev\jf-mobile-discover-ota-v1"` (removes the link only),
+  >   verify row 93's directory is intact afterwards, then handle row 93 as listed.
+  >   Before every Remove-Item in §3/§4, check `(Get-Item <path>).LinkType`; any other
+  >   junction/symlink found is treated the same way and reported.
+- D-OQ-SOPS1-3:
+  > - OQ-SOPS1-3: no `git status` in hostos-main rows. Their pre-flight is: INVENTORY
+  >   dirty = 0 AND no file (excluding node_modules) with LastWriteTime later than
+  >   2026-10-17T21:25+02:00; otherwise SKIP and report.
+- D-OQ-SOPS1-4:
+  > - OQ-SOPS1-4: dropping `.env.example` from the zips is accepted (it is in git
+  >   history); the zip check only requires that no `.env` / `.env.*` entry is present.
+- D-OQ-SOPS1-5:
+  > - OQ-SOPS1-5 (prod ref in KEEP `joinfolk-v3-web\.env.example`), OQ-SOPS1-6
+  >   (.gitignore gaps in 4 repos; tracked `.env` in jf-ticket-healthy) and
+  >   OQ-SOPS1-7 (36 tracked `.env` in history): no action in this brief; carried to
+  >   S-OPS-2 / Packet C (D-OQ-SOPS-1). Quote them again in the Stage 3 bridge.
+- D-OQ-SOPS1-6:
+  > - OQ-SOPS1-5 (prod ref in KEEP `joinfolk-v3-web\.env.example`), OQ-SOPS1-6
+  >   (.gitignore gaps in 4 repos; tracked `.env` in jf-ticket-healthy) and
+  >   OQ-SOPS1-7 (36 tracked `.env` in history): no action in this brief; carried to
+  >   S-OPS-2 / Packet C (D-OQ-SOPS-1). Quote them again in the Stage 3 bridge.
+- D-OQ-SOPS1-7:
+  > - OQ-SOPS1-5 (prod ref in KEEP `joinfolk-v3-web\.env.example`), OQ-SOPS1-6
+  >   (.gitignore gaps in 4 repos; tracked `.env` in jf-ticket-healthy) and
+  >   OQ-SOPS1-7 (36 tracked `.env` in history): no action in this brief; carried to
+  >   S-OPS-2 / Packet C (D-OQ-SOPS-1). Quote them again in the Stage 3 bridge.
+- D-OQ-SOPS1-8:
+  > - OQ-SOPS1-8 (KEEP-main rows 55, 67, 72, 87–92, 96, 97, 119, 120): `git -C <KEEP
+  >   main> worktree remove --force <path>` and a final `git worktree prune` in that
+  >   main ARE permitted — they write only `.git\worktrees` metadata. Guard: record
+  >   `git status --porcelain | Measure-Object` of each KEEP main before and after; the
+  >   counts must be identical (handbook 5, v3-mobile 79, v3-web 38), else stop and report.
+  >   Junction rule of OQ-SOPS1-2 applies first to every link inside those rows.
+- D-OQ-SOPS1-PGTEST:
+  > - pg_test: JoinFolk-owned (Owner statement 2026-10-18). Stage 3 removes all 39
+  >   containers; the "except pg_test" clause in §5 is withdrawn.
+- D-SOPS-1-OWNER-CLOSE:
+  > - D-SOPS-1-OWNER-CLOSE: S-OPS-1 (EV-JF027-SOPS-1-20261018) is closed by the Owner
+  >   without independent review: operations cleanup, no product code changed. The
+  >   implementer's disclosed defects (stage2_common.ps1 status-return; removed
+  >   `git prune` line before execution) are acknowledged. Carried: OQ-SOPS1-5/6/7 →
+  >   S-OPS-2 / Packet C; OQ-SOPS2-1 r64-clone → S-OPS-2; OQ-SOPS2-2 → fix before
+  >   reuse. S-OPS node → CLOSED_BY_OWNER_RULING.
+- D-SOPS-2A-CLOSE:
+  > - D-SOPS-2A-CLOSE: S-OPS-2A (final-integrated-mobile-v1 74a80fad → 5f269b42
+  >   ff-only; handbook .gitignore commit 6466e6b7) closed by the Owner; closes
+  >   OQ-D3-ACCEPT-1.
+- D-SOPS-2B-CLOSE:
+  > - D-SOPS-2B-CLOSE: S-OPS-2B (ledger snapshot commits c288040d, c442b497; backups
+  >   ledger_20261018.zip 2B24ABBC…6A74, evidence_JF-CLOSE-027_20261018.zip
+  >   F44E509D…C7EF) closed by the Owner. OQ-SOPS2B-1 (four 10_Status files) is
+  >   outside JF-CLOSE-027 and untouched.
+- D-LEDGER-SNAPSHOT:
+  > - D-LEDGER-SNAPSHOT: every records or acceptance session ends with a commit of
+  >   `release/` in the handbook repo, message `JF-CLOSE-027 ledger snapshot <date>
+  >   (<session>)`. The bridge of such a session reports the commit hash.
+- D-LEDGER-EOL:
+  > - D-LEDGER-EOL: ledger files are byte-exact artefacts. The handbook repo carries
+  >   `.gitattributes` with `release/joinfolk-v3-closure/** -text` so git never
+  >   rewrites their line endings; evidence SHA-256s are computed on the bytes on disk.
+- D-SOPS-IMAGES:
+  > - D-SOPS-IMAGES: the 38 tagged Docker images (30 GB) stay until the Owner orders
+  >   `docker image prune -a` in S-OPS-2 (explicit GO, after P3's local Supabase runs).
+- D-SOPS-2-SCOPE:
+  > - D-SOPS-2-SCOPE: S-OPS-2 (Tuesday or later) covers: `C:\Users\yigen\joinfolk-owner-
+  >   experience-v2*` inventory; r64-clone removal; .gitignore gaps in
+  >   final-integrated-platform-v1 / joinfolk-v3-platform (with P3) and hostos
+  >   (untouched until hostos is handled); tracked .env in jf-ticket-healthy; image
+  >   prune decision; the three ARCHIVE-PENDING mains' order of operations.
+
+Effects: S-OPS-1 node `s_ops_1_20261018_s_ops_1` IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW -> CLOSED_BY_OWNER_RULING (D-SOPS-1-OWNER-CLOSE, no independent review); OQ-D3-ACCEPT-1 closed (D-SOPS-2A-CLOSE); handbook `.gitattributes` gains `release/joinfolk-v3-closure/** -text` (D-LEDGER-EOL, commit 2be9ccd3); evidence EV-JF027-SOPS-RULINGS-20261018 registered. Carried: OQ-SOPS1-5/6/7 -> S-OPS-2 / Packet C; OQ-SOPS2-1 -> S-OPS-2; OQ-SOPS2-2 -> fix before reuse. Task statuses, pointers (S JF027-S-PW), accepted heads, G6 and execution checkpoint unchanged. PRODUCTION NOT_APPLIED for migrations 121-185. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sops-rulings-20261018/OWNER_RULINGS_SOPS.md (SHA-256 BFB90300C78B023D7E6086114F94916D1A39739EB2AD87D2EBC9DAFF57F324E3)

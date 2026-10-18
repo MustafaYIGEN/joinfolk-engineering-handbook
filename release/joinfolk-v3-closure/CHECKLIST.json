@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-18T17:05:57.000Z",
+  "updated_at": "2026-10-18T17:26:23.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -47228,7 +47228,7 @@
       "s_ops_1_20261018_s_ops_1": {
         "at": "2026-10-18T16:57:44.000Z",
         "track": "S",
-        "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+        "status": "CLOSED_BY_OWNER_RULING",
         "packet": "JF027-S-OPS-1 (D-SOPS-STAGES operations cleanup, stages 1-3)",
         "kind": "implementer session (PASS IS NOT CLOSURE); stages bridged separately with Owner GO STAGE 2 / GO STAGE 3",
         "brief": "C:/dev/jf-briefs/S-OPS-1.md",
@@ -47285,7 +47285,59 @@
         "pointers": "unchanged (S stays JF027-S-PW)",
         "sub_agents": "0",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-185",
-        "jf027_verified": "False"
+        "jf027_verified": "False",
+        "status_before_20261018_jf027_sops_rulings": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+        "sops-rulings": {
+          "at": "2026-10-18T17:26:23.000Z",
+          "status": "CLOSED_BY_OWNER_RULING",
+          "decision": "D-SOPS-1-OWNER-CLOSE",
+          "decision_text": "D-SOPS-1-OWNER-CLOSE: S-OPS-1 (EV-JF027-SOPS-1-20261018) is closed by the Owner\n  without independent review: operations cleanup, no product code changed. The\n  implementer's disclosed defects (stage2_common.ps1 status-return; removed\n  `git prune` line before execution) are acknowledged. Carried: OQ-SOPS1-5/6/7 →\n  S-OPS-2 / Packet C; OQ-SOPS2-1 r64-clone → S-OPS-2; OQ-SOPS2-2 → fix before\n  reuse. S-OPS node → CLOSED_BY_OWNER_RULING.",
+          "decisions": [
+            "D-OQ-SOPS1-1",
+            "D-OQ-SOPS1-2",
+            "D-OQ-SOPS1-3",
+            "D-OQ-SOPS1-4",
+            "D-OQ-SOPS1-5",
+            "D-OQ-SOPS1-6",
+            "D-OQ-SOPS1-7",
+            "D-OQ-SOPS1-8",
+            "D-OQ-SOPS1-PGTEST",
+            "D-SOPS-1-OWNER-CLOSE",
+            "D-SOPS-2A-CLOSE",
+            "D-SOPS-2B-CLOSE",
+            "D-LEDGER-SNAPSHOT",
+            "D-LEDGER-EOL",
+            "D-SOPS-IMAGES",
+            "D-SOPS-2-SCOPE"
+          ],
+          "independent_review": "none (Owner closure without independent review: operations cleanup, no product code changed)",
+          "acknowledged_defects": [
+            "stage2_common.ps1 status-return (pipeline-return) defect",
+            "removed `git prune` line before execution"
+          ],
+          "owner_answers_recorded": "brief v4 sec.0.1 OQ-SOPS1-1..8 + pg_test now recorded as D-OQ-SOPS1-1..8, D-OQ-SOPS1-PGTEST (supersedes the owner_answers_in_brief note)",
+          "carried": {
+            "S-OPS-2 / Packet C": [
+              "OQ-SOPS1-5",
+              "OQ-SOPS1-6",
+              "OQ-SOPS1-7"
+            ],
+            "S-OPS-2": [
+              "OQ-SOPS2-1 r64-clone"
+            ],
+            "fix before reuse": [
+              "OQ-SOPS2-2"
+            ]
+          },
+          "brief": "C:/dev/jf-briefs/SOPS-RULINGS.md",
+          "brief_sha256": "52F1D5F95C63F17EB77660748FBD1D4885F7B9B0C45A9374588B3F9B4BAD4E5B",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sops-rulings-20261018/OWNER_RULINGS_SOPS.md",
+          "evidence_id": "EV-JF027-SOPS-RULINGS-20261018",
+          "g6": "unchanged",
+          "pointers": "unchanged (S stays JF027-S-PW)",
+          "production": "PRODUCTION NOT_APPLIED for migrations 121-185",
+          "task_status_note": "JF-CLOSE-027 stays OPEN"
+        }
       }
     },
     {
@@ -129943,6 +129995,16 @@
       "change_request": "none",
       "authority": "OWNER_EXPLICIT_MESSAGE (S-OPS-2A brief sec.3)",
       "reason": "S-OPS-2A: final-integrated-mobile-v1 fast-forwarded 74a80fad -> 5f269b42 (note on D-3 node); handbook .gitignore ignores .env / .env.* (commit 6466e6b7); EV-JF027-SOPS-2A-20261018; no task status, pointer, accepted head or G6 change; PRODUCTION NOT_APPLIED for migrations 121-185."
+    },
+    {
+      "at": "2026-10-18T17:26:23.000Z",
+      "kind": "JF027_SOPS_RULINGS_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER_EXPLICIT_MESSAGE (SOPS-RULINGS brief, RECORDS SESSION): D-OQ-SOPS1-1, D-OQ-SOPS1-2, D-OQ-SOPS1-3, D-OQ-SOPS1-4, D-OQ-SOPS1-5, D-OQ-SOPS1-6, D-OQ-SOPS1-7, D-OQ-SOPS1-8, D-OQ-SOPS1-PGTEST, D-SOPS-1-OWNER-CLOSE, D-SOPS-2A-CLOSE, D-SOPS-2B-CLOSE, D-LEDGER-SNAPSHOT, D-LEDGER-EOL, D-SOPS-IMAGES, D-SOPS-2-SCOPE",
+      "reason": "Owner rulings on the S-OPS-1 / 2A / 2B bridges recorded verbatim (S track); S-OPS-1 node IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW -> CLOSED_BY_OWNER_RULING (D-SOPS-1-OWNER-CLOSE); EV-JF027-SOPS-RULINGS-20261018 registered; handbook .gitattributes -text for the ledger (D-LEDGER-EOL, commit 2be9ccd3). No other status, pointer, accepted head or G6 change; PRODUCTION NOT_APPLIED for migrations 121-185."
     }
   ],
   "delegated_decision_policy": {
@@ -144983,6 +145045,261 @@
         "76": "REPAIR_REQUIRED",
         "77": "NO_FINDINGS"
       }
+    },
+    {
+      "id": "D-OQ-SOPS1-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T17:26:23.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "S-OPS-1 bridges",
+      "authority": "OWNER_EXPLICIT_MESSAGE (SOPS-RULINGS brief section 2; source: S-OPS-1 bridges)",
+      "decision": "OQ-SOPS1-1: the RULE wins over the listed row numbers. Every row whose main\n  checkout is `C:\\dev\\hostos` or `C:\\dev\\hostos\\apps\\mobile` per INVENTORY §2.2\n  (ARCHIVE 5–10, 13, 39, 44, 56, 65, 70, 73, 74, 76, 107, 114, 115; DELETE 63, 83,\n  84, 98, 108, 109, 110) is removed with `Remove-Item -Recurse -Force` only; no git\n  command of any kind runs against those directories or against hostos.",
+      "verbatim_source": "S-OPS-1.md sec. 0.1 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "S",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sops-rulings-20261018/OWNER_RULINGS_SOPS.md",
+      "answers": "OQ-SOPS1-1"
+    },
+    {
+      "id": "D-OQ-SOPS1-2",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T17:26:23.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "S-OPS-1 bridges",
+      "authority": "OWNER_EXPLICIT_MESSAGE (SOPS-RULINGS brief section 2; source: S-OPS-1 bridges)",
+      "decision": "OQ-SOPS1-2: row 18 (`C:\\dev\\jf-mobile-discover-ota-v1`) is a junction to row 93.\n  Do NOT zip it, do NOT `git worktree remove` it, do NOT `Remove-Item -Recurse` it.\n  Run `cmd /c rmdir \"C:\\dev\\jf-mobile-discover-ota-v1\"` (removes the link only),\n  verify row 93's directory is intact afterwards, then handle row 93 as listed.\n  Before every Remove-Item in §3/§4, check `(Get-Item <path>).LinkType`; any other\n  junction/symlink found is treated the same way and reported.",
+      "verbatim_source": "S-OPS-1.md sec. 0.1 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "S",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sops-rulings-20261018/OWNER_RULINGS_SOPS.md",
+      "answers": "OQ-SOPS1-2"
+    },
+    {
+      "id": "D-OQ-SOPS1-3",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T17:26:23.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "S-OPS-1 bridges",
+      "authority": "OWNER_EXPLICIT_MESSAGE (SOPS-RULINGS brief section 2; source: S-OPS-1 bridges)",
+      "decision": "OQ-SOPS1-3: no `git status` in hostos-main rows. Their pre-flight is: INVENTORY\n  dirty = 0 AND no file (excluding node_modules) with LastWriteTime later than\n  2026-10-17T21:25+02:00; otherwise SKIP and report.",
+      "verbatim_source": "S-OPS-1.md sec. 0.1 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "S",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sops-rulings-20261018/OWNER_RULINGS_SOPS.md",
+      "answers": "OQ-SOPS1-3"
+    },
+    {
+      "id": "D-OQ-SOPS1-4",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T17:26:23.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "S-OPS-1 bridges",
+      "authority": "OWNER_EXPLICIT_MESSAGE (SOPS-RULINGS brief section 2; source: S-OPS-1 bridges)",
+      "decision": "OQ-SOPS1-4: dropping `.env.example` from the zips is accepted (it is in git\n  history); the zip check only requires that no `.env` / `.env.*` entry is present.",
+      "verbatim_source": "S-OPS-1.md sec. 0.1 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "S",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sops-rulings-20261018/OWNER_RULINGS_SOPS.md",
+      "answers": "OQ-SOPS1-4"
+    },
+    {
+      "id": "D-OQ-SOPS1-5",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T17:26:23.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "S-OPS-1 bridges",
+      "authority": "OWNER_EXPLICIT_MESSAGE (SOPS-RULINGS brief section 2; source: S-OPS-1 bridges)",
+      "decision": "OQ-SOPS1-5 (prod ref in KEEP `joinfolk-v3-web\\.env.example`), OQ-SOPS1-6\n  (.gitignore gaps in 4 repos; tracked `.env` in jf-ticket-healthy) and\n  OQ-SOPS1-7 (36 tracked `.env` in history): no action in this brief; carried to\n  S-OPS-2 / Packet C (D-OQ-SOPS-1). Quote them again in the Stage 3 bridge.",
+      "verbatim_source": "S-OPS-1.md sec. 0.1 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "S",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sops-rulings-20261018/OWNER_RULINGS_SOPS.md",
+      "answers": "OQ-SOPS1-5"
+    },
+    {
+      "id": "D-OQ-SOPS1-6",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T17:26:23.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "S-OPS-1 bridges",
+      "authority": "OWNER_EXPLICIT_MESSAGE (SOPS-RULINGS brief section 2; source: S-OPS-1 bridges)",
+      "decision": "OQ-SOPS1-5 (prod ref in KEEP `joinfolk-v3-web\\.env.example`), OQ-SOPS1-6\n  (.gitignore gaps in 4 repos; tracked `.env` in jf-ticket-healthy) and\n  OQ-SOPS1-7 (36 tracked `.env` in history): no action in this brief; carried to\n  S-OPS-2 / Packet C (D-OQ-SOPS-1). Quote them again in the Stage 3 bridge.",
+      "verbatim_source": "S-OPS-1.md sec. 0.1 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "S",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sops-rulings-20261018/OWNER_RULINGS_SOPS.md",
+      "answers": "OQ-SOPS1-6"
+    },
+    {
+      "id": "D-OQ-SOPS1-7",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T17:26:23.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "S-OPS-1 bridges",
+      "authority": "OWNER_EXPLICIT_MESSAGE (SOPS-RULINGS brief section 2; source: S-OPS-1 bridges)",
+      "decision": "OQ-SOPS1-5 (prod ref in KEEP `joinfolk-v3-web\\.env.example`), OQ-SOPS1-6\n  (.gitignore gaps in 4 repos; tracked `.env` in jf-ticket-healthy) and\n  OQ-SOPS1-7 (36 tracked `.env` in history): no action in this brief; carried to\n  S-OPS-2 / Packet C (D-OQ-SOPS-1). Quote them again in the Stage 3 bridge.",
+      "verbatim_source": "S-OPS-1.md sec. 0.1 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "S",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sops-rulings-20261018/OWNER_RULINGS_SOPS.md",
+      "answers": "OQ-SOPS1-7"
+    },
+    {
+      "id": "D-OQ-SOPS1-8",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T17:26:23.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "S-OPS-1 bridges",
+      "authority": "OWNER_EXPLICIT_MESSAGE (SOPS-RULINGS brief section 2; source: S-OPS-1 bridges)",
+      "decision": "OQ-SOPS1-8 (KEEP-main rows 55, 67, 72, 87–92, 96, 97, 119, 120): `git -C <KEEP\n  main> worktree remove --force <path>` and a final `git worktree prune` in that\n  main ARE permitted — they write only `.git\\worktrees` metadata. Guard: record\n  `git status --porcelain | Measure-Object` of each KEEP main before and after; the\n  counts must be identical (handbook 5, v3-mobile 79, v3-web 38), else stop and report.\n  Junction rule of OQ-SOPS1-2 applies first to every link inside those rows.",
+      "verbatim_source": "S-OPS-1.md sec. 0.1 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "S",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sops-rulings-20261018/OWNER_RULINGS_SOPS.md",
+      "answers": "OQ-SOPS1-8"
+    },
+    {
+      "id": "D-OQ-SOPS1-PGTEST",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T17:26:23.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "S-OPS-1 bridges",
+      "authority": "OWNER_EXPLICIT_MESSAGE (SOPS-RULINGS brief section 2; source: S-OPS-1 bridges)",
+      "decision": "pg_test: JoinFolk-owned (Owner statement 2026-10-18). Stage 3 removes all 39\n  containers; the \"except pg_test\" clause in §5 is withdrawn.",
+      "verbatim_source": "S-OPS-1.md sec. 0.1 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "S",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sops-rulings-20261018/OWNER_RULINGS_SOPS.md",
+      "answers": "pg_test ownership (brief label D-OQ-SOPS1-8b)"
+    },
+    {
+      "id": "D-SOPS-1-OWNER-CLOSE",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T17:26:23.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "S-OPS-1 bridges",
+      "authority": "OWNER_EXPLICIT_MESSAGE (SOPS-RULINGS brief section 2; source: S-OPS-1 bridges)",
+      "decision": "D-SOPS-1-OWNER-CLOSE: S-OPS-1 (EV-JF027-SOPS-1-20261018) is closed by the Owner\n  without independent review: operations cleanup, no product code changed. The\n  implementer's disclosed defects (stage2_common.ps1 status-return; removed\n  `git prune` line before execution) are acknowledged. Carried: OQ-SOPS1-5/6/7 →\n  S-OPS-2 / Packet C; OQ-SOPS2-1 r64-clone → S-OPS-2; OQ-SOPS2-2 → fix before\n  reuse. S-OPS node → CLOSED_BY_OWNER_RULING.",
+      "verbatim_source": "SOPS-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "S",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sops-rulings-20261018/OWNER_RULINGS_SOPS.md",
+      "node": "s_ops_1_20261018_s_ops_1",
+      "state": {
+        "before": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+        "after": "CLOSED_BY_OWNER_RULING"
+      },
+      "carried": {
+        "S-OPS-2 / Packet C": [
+          "OQ-SOPS1-5",
+          "OQ-SOPS1-6",
+          "OQ-SOPS1-7"
+        ],
+        "S-OPS-2": [
+          "OQ-SOPS2-1 (r64-clone)"
+        ],
+        "fix before reuse": [
+          "OQ-SOPS2-2"
+        ]
+      }
+    },
+    {
+      "id": "D-SOPS-2A-CLOSE",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T17:26:23.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "S-OPS-1 bridges",
+      "authority": "OWNER_EXPLICIT_MESSAGE (SOPS-RULINGS brief section 2; source: S-OPS-1 bridges)",
+      "decision": "D-SOPS-2A-CLOSE: S-OPS-2A (final-integrated-mobile-v1 74a80fad → 5f269b42\n  ff-only; handbook .gitignore commit 6466e6b7) closed by the Owner; closes\n  OQ-D3-ACCEPT-1.",
+      "verbatim_source": "SOPS-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "S",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sops-rulings-20261018/OWNER_RULINGS_SOPS.md",
+      "closes": [
+        "OQ-D3-ACCEPT-1"
+      ]
+    },
+    {
+      "id": "D-SOPS-2B-CLOSE",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T17:26:23.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "S-OPS-1 bridges",
+      "authority": "OWNER_EXPLICIT_MESSAGE (SOPS-RULINGS brief section 2; source: S-OPS-1 bridges)",
+      "decision": "D-SOPS-2B-CLOSE: S-OPS-2B (ledger snapshot commits c288040d, c442b497; backups\n  ledger_20261018.zip 2B24ABBC…6A74, evidence_JF-CLOSE-027_20261018.zip\n  F44E509D…C7EF) closed by the Owner. OQ-SOPS2B-1 (four 10_Status files) is\n  outside JF-CLOSE-027 and untouched.",
+      "verbatim_source": "SOPS-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "S",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sops-rulings-20261018/OWNER_RULINGS_SOPS.md"
+    },
+    {
+      "id": "D-LEDGER-SNAPSHOT",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T17:26:23.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "S-OPS-1 bridges",
+      "authority": "OWNER_EXPLICIT_MESSAGE (SOPS-RULINGS brief section 2; source: S-OPS-1 bridges)",
+      "decision": "D-LEDGER-SNAPSHOT: every records or acceptance session ends with a commit of\n  `release/` in the handbook repo, message `JF-CLOSE-027 ledger snapshot <date>\n  (<session>)`. The bridge of such a session reports the commit hash.",
+      "verbatim_source": "SOPS-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "S",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sops-rulings-20261018/OWNER_RULINGS_SOPS.md"
+    },
+    {
+      "id": "D-LEDGER-EOL",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T17:26:23.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "S-OPS-1 bridges",
+      "authority": "OWNER_EXPLICIT_MESSAGE (SOPS-RULINGS brief section 2; source: S-OPS-1 bridges)",
+      "decision": "D-LEDGER-EOL: ledger files are byte-exact artefacts. The handbook repo carries\n  `.gitattributes` with `release/joinfolk-v3-closure/** -text` so git never\n  rewrites their line endings; evidence SHA-256s are computed on the bytes on disk.",
+      "verbatim_source": "SOPS-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "S",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sops-rulings-20261018/OWNER_RULINGS_SOPS.md",
+      "gitattributes_commit": "2be9ccd3aec57d4a33243e61826c52995995d56e"
+    },
+    {
+      "id": "D-SOPS-IMAGES",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T17:26:23.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "S-OPS-1 bridges",
+      "authority": "OWNER_EXPLICIT_MESSAGE (SOPS-RULINGS brief section 2; source: S-OPS-1 bridges)",
+      "decision": "D-SOPS-IMAGES: the 38 tagged Docker images (30 GB) stay until the Owner orders\n  `docker image prune -a` in S-OPS-2 (explicit GO, after P3's local Supabase runs).",
+      "verbatim_source": "SOPS-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "S",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sops-rulings-20261018/OWNER_RULINGS_SOPS.md"
+    },
+    {
+      "id": "D-SOPS-2-SCOPE",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T17:26:23.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "S-OPS-1 bridges",
+      "authority": "OWNER_EXPLICIT_MESSAGE (SOPS-RULINGS brief section 2; source: S-OPS-1 bridges)",
+      "decision": "D-SOPS-2-SCOPE: S-OPS-2 (Tuesday or later) covers: `C:\\Users\\yigen\\joinfolk-owner-\n  experience-v2*` inventory; r64-clone removal; .gitignore gaps in\n  final-integrated-platform-v1 / joinfolk-v3-platform (with P3) and hostos\n  (untouched until hostos is handled); tracked .env in jf-ticket-healthy; image\n  prune decision; the three ARCHIVE-PENDING mains' order of operations.",
+      "verbatim_source": "SOPS-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "S",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sops-rulings-20261018/OWNER_RULINGS_SOPS.md"
     }
   ],
   "scope_dispositions": [
@@ -265154,5 +265471,6 @@
   "updated_at_before_20261018_jf027_review77": "2026-10-18T10:25:19.000Z",
   "updated_at_before_20261018_jf027_d3_owner_acceptance": "2026-10-18T11:45:18.000Z",
   "updated_at_before_20261018_jf027_s_ops_1": "2026-10-18T15:00:20.000Z",
-  "updated_at_before_20261018_jf027_s_ops_2a": "2026-10-18T16:57:44.000Z"
+  "updated_at_before_20261018_jf027_s_ops_2a": "2026-10-18T16:57:44.000Z",
+  "updated_at_before_20261018_jf027_sops_rulings": "2026-10-18T17:05:57.000Z"
 }

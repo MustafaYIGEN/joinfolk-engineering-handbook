@@ -82602,6 +82602,39 @@
         "evidence_JF-CLOSE-027_20261018.zip": "F44E509DD54A26D2B2E2A01866D8C7ADEB18238C08F2B73894A0CE94F133C7EF"
       },
       "limitations": "implementer evidence; local commits only, no push; snapshot 2 hash is in s-ops-2b/logs (it commits this entry); the evidence zip was taken while s-ops-2b was in progress; 4 other handbook entries left uncommitted (OQ-SOPS2B-1); PRODUCTION NOT_APPLIED for migrations 121-185"
+    },
+    {
+      "evidence_id": "EV-JF027-SOPS-RULINGS-20261018",
+      "class": "OWNER_DECISION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sops-rulings-20261018/OWNER_RULINGS_SOPS.md",
+      "sha256": "BFB90300C78B023D7E6086114F94916D1A39739EB2AD87D2EBC9DAFF57F324E3",
+      "observed_at": "2026-10-18T17:26:23.000Z",
+      "status": "OWNER_DECISION_RECORDED",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "directory": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sops-rulings-20261018",
+      "decisions": [
+        "D-OQ-SOPS1-1",
+        "D-OQ-SOPS1-2",
+        "D-OQ-SOPS1-3",
+        "D-OQ-SOPS1-4",
+        "D-OQ-SOPS1-5",
+        "D-OQ-SOPS1-6",
+        "D-OQ-SOPS1-7",
+        "D-OQ-SOPS1-8",
+        "D-OQ-SOPS1-PGTEST",
+        "D-SOPS-1-OWNER-CLOSE",
+        "D-SOPS-2A-CLOSE",
+        "D-SOPS-2B-CLOSE",
+        "D-LEDGER-SNAPSHOT",
+        "D-LEDGER-EOL",
+        "D-SOPS-IMAGES",
+        "D-SOPS-2-SCOPE"
+      ],
+      "status_effect": "S-OPS-1 node IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW -> CLOSED_BY_OWNER_RULING",
+      "command": "owner-decisions-jf027-sops-rulings-20261018/scripts/record_sops_rulings.py",
+      "scope": "Owner rulings on the S-OPS-1 / S-OPS-2A / S-OPS-2B bridges; handbook .gitattributes -text for release/joinfolk-v3-closure (commit 2be9ccd3aec57d4a33243e61826c52995995d56e)",
+      "limitations": "records session; no repository other than the handbook (.gitattributes + ledger snapshot commit), no container, no database, no network; PRODUCTION NOT_APPLIED for migrations 121-185"
     }
   ],
   "source_references": [
@@ -83094,7 +83127,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF012_LOCAL_FUNCTIONAL_CLOSURE_ACCEPTED_PLATFORM_952d8934_WEB_ff91f56a_MOBILE_2c008e08_012_IN_PROGRESS_PARENT_NOT_VERIFIED",
-  "updated_at": "2026-10-18T17:15:47.000Z",
+  "updated_at": "2026-10-18T17:26:23.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -83258,5 +83291,6 @@
   "updated_at_before_20261018_jf027_d3_owner_acceptance": "2026-10-18T11:45:18.000Z",
   "updated_at_before_20261018_jf027_s_ops_1": "2026-10-18T15:00:20.000Z",
   "updated_at_before_20261018_jf027_s_ops_2a": "2026-10-18T16:57:44.000Z",
-  "updated_at_before_20261018_jf027_s_ops_2b": "2026-10-18T17:05:57.000Z"
+  "updated_at_before_20261018_jf027_s_ops_2b": "2026-10-18T17:05:57.000Z",
+  "updated_at_before_20261018_jf027_sops_rulings": "2026-10-18T17:15:47.000Z"
 }
