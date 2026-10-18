@@ -1,0 +1,62 @@
+BEGIN_JF_BRIDGE
+
+JF022_OWNER_DECISION
+- D-022-LOCAL-FUNCTIONAL-CLOSURE = OWNER_APPROVED, scope OWNER_APPROVED_LOCAL_FUNCTIONAL_CLOSURE_ONLY. Records only: no product source change, no product commit, no DB / runtime / browser / native test, no next task started.
+- Recorded in CHECKLIST.json, EVIDENCE_INDEX.json (EV-JF022-OWNER-ACCEPTANCE-20261004), DECISIONS.md, HANDOFF.md; before-copies in JF-CLOSE-022/owner-acceptance-20261004/records-before; record: owner-acceptance-20261004/TASK_RECORD.md.
+- Gates: render-checklist ok, evaluate-gates valid, evaluate-gates.test 7/7, JSON byte-exact round-trip.
+
+JF022_FINAL_STATE
+- status IN_PROGRESS; parent_verified=false; local_closure_classification LOCAL_FUNCTIONAL_CLOSURE_ACCEPTED; owner_acceptance_status OWNER_APPROVED_LOCAL_FUNCTIONAL_CLOSURE_ONLY. NOT VERIFIED. C1 / C2 / C3 unchanged. Browser, Native, LOCAL_AUTH_RUNTIME, Production and real provider acceptance remain separate.
+
+FINAL_HEADS
+- Platform ca443cc366e85f51def5eadee03ab778ce36b03e; Web 4c899917cfa02bdaa6fdcbe5baf21150fb08b4af; Mobile 8b99d141d66c881232f3e1ff9b2c01078c5b340e (confirmed read-only against the worktrees before recording).
+
+ACCEPTED_SCOPE
+- Canonical media authority (Host / Event identity; uploader = attribution; no rewrite of media / uploader / path / Event / Host / asset ids on Host transfer; old Owner loses, new Owner gains, active global Manager keeps; Event Manager / Staff / Scanner gain no Host-wide moderation; Personal Event Owner keeps theirs).
+- Web Host Gallery moderation through the bounded RPC (Owner, active Manager, Personal Event Owner; former Owner, Event Manager, Staff, Scanner, participant, stranger, anon denied).
+- One media interaction truth (count / preview / thread aligned; Event media uploader / moderator / participant / friend subject to visibility, hidden, block, deleted-pending account and soft-deleted Event; standalone keeps Personal privacy).
+- Independent comment-hide provenance (media owner vs Host / Event moderator; legacy hides stay hidden as hidden_legacy_unattributed until reviewed; author hard delete kept).
+- Soft-deleted Event is not a product media surface (service-role cleanup allowed).
+- Server-enforced single Event presentation IMAGE xor MANAGED_VIDEO.
+- Always-signed managed video, readiness only on provider-confirmed signed access, no anonymous playback; legacy unsigned = LEGACY_UNSIGNED / RECONCILIATION_REQUIRED, not playable until reconciliation actually runs and the provider state is re-read (local intent / outbox accepted).
+- Compare-and-clear video delete completion; canonical lock order (bounded final matrix 0 x 40P01, 0 timeouts, 0 incomplete / vacuous, 0 leaked children / sessions, no stale pointer clear, no lost hide reason, no resurrection; PRE control 30 x 40P01 preserved).
+- Event-media storage authority follows canonical authority (never the stale uploader UUID in a key); Q4 PSEUDONYMOUS_OPAQUE_STORAGE_LOCATOR_RESIDUAL accepted, no rewrite.
+- 008 account-deletion integration (Personal media per 008, surviving Host / Event media retained and detached, stream / stream-thumb cleanup, late provider delete cannot clear a replacement pointer).
+- Local evidence accepted: SOURCE_CONTRACT, UNIT, LOCAL_DB_RUNTIME, POSTGREST/JWT, CONCURRENCY, bounded independent read-only review.
+
+NOT_CLAIMED
+- Browser; Native / device; LOCAL_AUTH_RUNTIME; real Supabase Storage API; real Edge runtime; real Cloudflare / provider mutation; production state or production-ledger reconciliation; provider reconciliation worker; provider-delete worker; C1 / C2 / C3 completion; parent VERIFIED. Local acceptance is not permission to ship unsigned playable assets: provider reconciliation is a PRODUCTION RELEASE BLOCKER.
+
+MIGRATION_DELTA
+- Complete 022 set, all manifest-registered (100 entries), local apply / reapply as recorded, PRODUCTION NOT_APPLIED, historical migrations unedited, ordering after the 010 / 023 authority migrations preserved: 20261107120000 gallery / row authority; 20261107130000 social visibility / likes / votes / grants; 20261107140000 storage object authority; 20261108120000 comment access / Host comment moderation; 20261108130000 presentation invariant / signed managed video; 20261108140000 account-deletion stream-pointer follow-up; 20261109120000 lock order / delete pointer safety; 20261109130000 soft-deleted Event boundary / comment-hide provenance.
+
+RELEASE_PREFLIGHT_REQUIREMENTS
+- Exact migration hashes / order; media / social RLS and privileges; storage.objects policies; bucket public flags; Realtime publication; storage path classes; conflicting active Event presentation rows; managed-video signed-access state; legacy unsigned provider asset count; reconcile pending / failed; provider-delete pending; Cloudflare / provider configuration; production catalog drift; old-client compatibility; events generated-column rewrite and deploy ordering (apply 20261108130000 before the Edge deploy); stale historical attribution where recorded (RELEASE_PREFLIGHT_022.sql items 1-24). No production action taken.
+
+PRESERVED_RESIDUALS
+- 024: tombstoned notification recipient / identity, media / comment notification delivery, preview identity, failure semantics.
+- 027: Mobile comment unhide UI; final media / video unavailable strings and IA / polish.
+- Release / provider delivery: signed-access reconciliation worker, Cloudflare PATCH, provider-delete delivery, production drift / rewrite / deploy order (production blocker).
+- 028: R16 attach_poster_video_v1 missing-vs-existing Event existence signal (pre-existing, does NOT block 022) and other security-review items already routed there.
+- Venue media: 019 / 016. Ops media: 039. Accepted residual: opaque former-uploader storage key.
+- R17: detached-uploader media-owner hide cannot be exercised after uploader deletion (no live uploader actor); Host moderation stays functional; stale reconciliation outbox handling = provider / release delivery. 022 is not reopened for R16 / R17 unless a direct task-owned authority failure is later proven.
+
+DOWNSTREAM_DEPENDENCY_EFFECT
+- Direct consumers of 022: 027, 028, 030 (all OPEN). LOCAL satisfaction recorded in each dependency_scope (decision_022, note_022_20261004, not_satisfied: parent 022 VERIFIED). All edges retained; edges_removed=false; nothing VERIFIED. Counts unchanged (13 open, 17 in progress, 2 verified).
+
+LIVE_DEPENDENCY_READ
+- JF-CLOSE-024: OPEN; dependencies 007, 009, 010, 017, 023 all LOCAL_FUNCTIONAL_CLOSURE_ACCEPTED; unlocks 027, 028, 029, 030; gap: invitation / transfer notification exceptions swallowed, password-email boundary and local / live delivery isolation unverified; carries 021 / 022 / 023 notification handoffs.
+- JF-CLOSE-025: OPEN; dependencies 005, 010, 023 all LOCAL_FUNCTIONAL_CLOSURE_ACCEPTED; unlocks 027, 028, 030; gap: accepted Ops contract must map to current consolidated routes; no replay-proven defect recorded.
+- Not ready: 014 (waits on 011, IN_PROGRESS), 015 (014), 020 (014 + 015), 027 / 028 / 029 / 030 (024 / 025 and 014 / 015 / 020), 031-035 downstream.
+
+NEXT_ONE_TASK
+- JF-CLOSE-024, notification preferences, delivery and job boundaries. Selection only; not started. Alternative: JF-CLOSE-025.
+
+WHY_THIS_TASK_IS_NEXT
+- Dependency readiness: equal (both ready). Severity: 024 higher. Proven defect: 024 has swallowed invitation / transfer notification failures; 025 has none proven. Downstream unlock: 024 -> 027, 028, 029, 030; 025 -> 027, 028, 030. Continuity: 024 owns the notification fan-out from 023 Host messaging and the media / comment and tombstone-identity handoffs from 022.
+
+PROCESS / RESET
+- Records only: no product / runtime / DB / container / browser / native action; no task process or container running; no production, ledger-of-production, Storage or Cloudflare access.
+RESET:YES
+
+END_JF_BRIDGE
