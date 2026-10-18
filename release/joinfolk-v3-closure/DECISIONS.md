@@ -3890,3 +3890,127 @@ Owner decisions (verbatim; D-OQ-SOPS1-* quote S-OPS-1.md sec. 0.1, the rest quot
   >   prune decision; the three ARCHIVE-PENDING mains' order of operations.
 
 Effects: S-OPS-1 node `s_ops_1_20261018_s_ops_1` IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW -> CLOSED_BY_OWNER_RULING (D-SOPS-1-OWNER-CLOSE, no independent review); OQ-D3-ACCEPT-1 closed (D-SOPS-2A-CLOSE); handbook `.gitattributes` gains `release/joinfolk-v3-closure/** -text` (D-LEDGER-EOL, commit 2be9ccd3); evidence EV-JF027-SOPS-RULINGS-20261018 registered. Carried: OQ-SOPS1-5/6/7 -> S-OPS-2 / Packet C; OQ-SOPS2-1 -> S-OPS-2; OQ-SOPS2-2 -> fix before reuse. Task statuses, pointers (S JF027-S-PW), accepted heads, G6 and execution checkpoint unchanged. PRODUCTION NOT_APPLIED for migrations 121-185. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sops-rulings-20261018/OWNER_RULINGS_SOPS.md (SHA-256 BFB90300C78B023D7E6086114F94916D1A39739EB2AD87D2EBC9DAFF57F324E3)
+
+## AE track: P3 rulings (migrations 186-190) - OWNER_DECISION_RECORDED (Owner, 2026-10-18; P3-RULINGS brief; source: P3 dossier; recorded 2026-10-18T18:06:39.000Z)
+
+Owner decisions (verbatim, P3-RULINGS.md sec. 2; brief id D-OQ-SDB-3 is recorded as D-OQ-SDB-3-RULED because the id exists and the gate rejects duplicates):
+
+- D-P3-RENUMBER-7:
+  > - D-P3-RENUMBER-7: "P3 = migrations 186 order-body check, 187 atomic multi-op save
+  >   v2 (set-based seat update, idempotent request key), 188 public CTA field, 189 host
+  >   role predicates, 190 city walls. Supersedes D-P3-RENUMBER-6 for the list; numbers
+  >   186–189 unchanged. Versions 20270203120000 … 20270207120000, one day apart."
+- D-186-SPEC:
+  > - D-186-SPEC: "186 (OQ-027-37). Step 0, before any DDL: reproduce P1b row O02 on the
+  >   replayed chain and name the function that raises INVALID_SECTION_KEY for an
+  >   editor-created area key (RAISE context / pg_exception_context in the behaviour
+  >   log). Then: (a) `create_commerce_order_v2` validates every basket line's
+  >   section_key against the Event plan (`event_layout_areas` of the Event's snapshot)
+  >   before delegating to v1, refusing INVALID_SECTION_KEY with DETAIL
+  >   {section_key}; (b) if the repro shows the issuance body
+  >   `_issue_tickets_from_order_v1_legacy_v4` as the source, 186 replaces its lookup
+  >   with a plan-first lookup in a new body `_v5` (same signature; pins updated;
+  >   callers repointed); (c) `create_commerce_order_v1` and
+  >   `create_commerce_order_v1_item07_legacy` are not edited; (d) behaviour test O02
+  >   asserts success, not only `reason <> 'AREA_CAPACITY'`. If the repro does not
+  >   reproduce, 186 ships (a) + (d) only and the record says so."
+- D-187-SPEC:
+  > - D-187-SPEC: "187. New RPC `save_event_area_plan_v2(p_event_id uuid,
+  >   p_expected_revision bigint, p_request_key uuid, p_ops jsonb, p_products jsonb
+  >   DEFAULT NULL) RETURNS jsonb`, SECURITY DEFINER, authenticated + service_role, v1
+  >   untouched. (1) One call = one action: p_ops 1..2000 ops, whole call one
+  >   transaction (any refusal leaves the plan unchanged). (2) Client temporary ids:
+  >   `area_add.ref` echoed as today; `seats_add`, `seat_update`, `area_update`,
+  >   `area_delete` may address an area by `area_ref` created earlier in the same call.
+  >   (3) p_products: array of {area_id | area_ref, products} applied after the ops with
+  >   `set_event_area_products_v1` semantics inside the same transaction. (4) Set-based
+  >   seat_update: all seat_update ops of the call are applied by one UPDATE … FROM
+  >   jsonb_to_recordset after one set-based FOR UPDATE lock in id order; seats_add
+  >   inserts set-based; capacity recompute stays set-based. (5) Idempotent request key:
+  >   table `event_area_plan_requests_v1(event_id uuid, request_key uuid, plan_revision
+  >   bigint, result jsonb, created_at timestamptz, PRIMARY KEY (event_id,
+  >   request_key))`; on a repeated (event_id, request_key) the stored result is
+  >   returned with `replayed: true` and no revision check; rows older than 7 days for
+  >   that event are deleted at insert time; no cron. (6) Revision stays plan-level
+  >   (area-level revision is not in 187). (7) Conflict / refusal names unchanged
+  >   (EVENT_LAYOUT_REVISION_CONFLICT, INVALID_EVENT_LAYOUT_AREA, EVENT_LAYOUT_FROZEN,
+  >   ELEMENT_HAS_HISTORY). (8) No statement_timeout change anywhere (GAP-3 closed as
+  >   'no change'); the perf budget replaces it. (9) Perf budget on the review-55 plant,
+  >   quiet bench (D-PERF-BENCH): 500 seat_update ops ≤ 500 ms; the 601-op move in one
+  >   call ≤ 1,000 ms; a replayed call ≤ 50 ms; timing test committed."
+- D-187-CLIENT:
+  > - D-187-CLIENT: "Web companion commit (same packet, worktree p3-web on d0f8336d):
+  >   area-plan calls v2 only; one call per action with a fresh uuid request key per
+  >   attempt, re-used on UNAVAILABLE / connection reset re-sends; MAX_OPS_PER_SAVE
+  >   removed (server bound 2000; D-P2A-CHUNK-100 superseded); split / merge /
+  >   duplicate / undo-of-delete / large move become single calls with refs (OQ-AE-20a);
+  >   `recoverIds` by name removed (OQ-027-P2A-R3-5 closed by the key); the D-R68-2
+  >   interim re-read stays as a fallback for v1-era conflicts; partial entries can no
+  >   longer arise (OQ-027-P2A-R3-2, R70-2 closed); R75-1 fixed (floor after stretch).
+  >   Flows A–N, P and the review-75 probes P1 / U7a–d re-run; perf gate ≤ 500 ms per
+  >   action."
+- D-188-SPEC:
+  > - D-188-SPEC: "188. `get_event_share(uuid)` redefined with the same signature,
+  >   additive keys `public_cta` text ∈ {tickets, reservation, rsvp, none} and
+  >   `public_cta_source` text. Derivation: `_event_commerce_mode_v1` ticket_sales_only
+  >   → tickets; reservation_only → reservation; illegal_dual_mode → none; none → rsvp
+  >   if the Event has an enabled attendance / RSVP module in `event_modules.modules`
+  >   (the implementer names the key in the record; if no such module exists, rsvp is
+  >   never produced and the record says so), else none. Only get_event_share changes
+  >   (GAP-7); readers tolerate the keys' absence. Web / Mobile consumers are S-PW / S-DE."
+- D-189-SPEC:
+  > - D-189-SPEC: "189. (a) `get_event_reservations_v1` new body, same signature: guard
+  >   `can_manage_event_row_v1(p_event_id)` + `_assert_host_authority_locked_v1(NULL,
+  >   p_event_id, NULL, 'event')`; Manager allowed, Staff and Personal NOT_HOST.
+  >   (b) `update_reservation_status_v3` new body, same signature: approve / reject /
+  >   cancel require can_manage_event_row_v1; the checked_in transition is allowed for
+  >   can_manage_event_row_v1 OR `has_host_staff_capability_v1(owning_host_id,
+  >   'reservation_check_in')`; lock re-check as today. (c) `get_event_ticket_metrics_v1`
+  >   unchanged; 189's behaviour test pins Manager 200 / Staff NOT_AUTHORIZED. (d) No
+  >   Staff reservation list read (GAP-10: not granted). (e) Behaviour cells R04 / R09 /
+  >   C10 / C11 for OA / MA / SA / P on the F031 fixture world."
+- D-190-SPEC:
+  > - D-190-SPEC: "190. Table `city_walls_v1(city_id uuid PRIMARY KEY REFERENCES
+  >   city_catalog(id), event_id uuid NOT NULL UNIQUE REFERENCES events(id), opened_at
+  >   timestamptz NOT NULL DEFAULT now(), opened_by uuid)`. `open_city_wall_v1(p_city_id
+  >   uuid) RETURNS jsonb` SECURITY DEFINER, authenticated: under
+  >   pg_advisory_xact_lock(hashtext('city_wall'), city id) returns the existing wall
+  >   {city_id, event_id, created:false}; otherwise creates the system-managed
+  >   `city_memory` Event (title = city_catalog.name, city_id set, system_managed true,
+  >   lifecycle open for discovery per D-LIFE-1, host = service) and the wall row, and
+  >   returns created:true. `get_city_wall_v1(p_city_id uuid)` anon + authenticated:
+  >   event_id, media count, opened_at. Backfill in 190: one row per existing
+  >   city_memory Event with a city_id (oldest per city wins; others listed in the
+  >   migration's NOTICE and the record, never deleted). Relic award unchanged (already
+  >   keyed by city_id). Mobile moves from title to city_id / slug in S-FEED (not P3)."
+- D-OQ-SDB-3-RULED:
+  > - D-OQ-SDB-3: "Deferred no longer: 186–190 are proven on the 10-skip chain exactly
+  >   as 121–185 were (D-TESTCHAIN-SKIP10); the full-chain preimage drift
+  >   (JF010_AUTHORITY_PREIMAGE_DRIFT / JF028R_PREIMAGE_DRIFT) is a Packet C item under
+  >   the restored-production-clone gate, not a P3 blocker."
+- D-P3-PROOF:
+  > - D-P3-PROOF: "Each of 186–190: static contract test, behaviour .sql on the replayed
+  >   chain, timing .sql where a budget is ruled (187), runbook mode N, manifest entry,
+  >   028E state rows + negative-control plants, widening of prior contract tests; the
+  >   task record lists every test edit. Stack recipe: review 59's (Q65/Q66), on a quiet
+  >   bench; the Owner stops leftover containers first (D-OQ-P2C-6)."
+- D-P3-ORDER:
+  > - D-P3-ORDER: "One Platform commit per migration, 186 → 190, on a worktree p3-platform
+  >   from 268f1745; the Web companion (D-187-CLIENT) one commit on p3-web from
+  >   d0f8336d. One task record, one bridge; review 79 reviews both."
+- D-P3-OUT-OF-SCOPE:
+  > - D-P3-OUT-OF-SCOPE: "Not in P3: area-level revision; Mobile consumers of 188 / 190
+  >   (S-FEED / S-DE); OQ-027S-HM-3 writer RPC (Platform packet after P3); hostos /
+  >   venue_layout_sections legacy cleanup; any statement_timeout change."
+- D-P3-GAP-CLOSE:
+  > - D-P3-GAP-CLOSE: "GAP-1 → D-186-SPEC Step 0; GAP-2 → D-186-SPEC; GAP-3..5 →
+  >   D-187-SPEC; GAP-6/7 → D-188-SPEC; GAP-8..10 → D-189-SPEC; GAP-11..13 →
+  >   D-190-SPEC (client privileges on city_catalog / user_city_memory_access are
+  >   traced in 190's record); GAP-14/15 → D-P3-PROOF; GAP-16 → the dossier's open-items
+  >   table is the P3 closure list."
+- D-P3-OWNER-GATE:
+  > - D-P3-OWNER-GATE: "P3 acceptance requires review 79 NO_FINDINGS or CLOSED_BY_OWNER
+  >   _RULING, the perf budget met on a quiet bench, and the open-items table (dossier
+  >   §Open items, 24 rows) answered row by row in the task record."
+
+Effects: D-P3-RENUMBER-7 supersedes D-P3-RENUMBER-6 for the list; D-187-CLIENT supersedes D-P2A-CHUNK-100; D-OQ-SDB-3-RULED supersedes the deferred D-OQ-SDB-3; evidence EV-JF027-P3-DOSSIER-20261018 and EV-JF027-SFEED-DOSSIER-20261018 registered (READ_ONLY); AE pointer JF027-P3 brief issued. Task statuses, accepted heads, G6 and execution checkpoint unchanged. PRODUCTION NOT_APPLIED for migrations 121-185. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md (SHA-256 245A8F016D6D6F2631F9F7B056283915F0E7C7EC2CD569057409E23194C4504E)

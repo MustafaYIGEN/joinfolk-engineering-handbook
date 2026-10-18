@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-18T17:26:23.000Z",
+  "updated_at": "2026-10-18T18:06:39.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -130005,6 +130005,16 @@
       "change_request": "none",
       "authority": "OWNER_EXPLICIT_MESSAGE (SOPS-RULINGS brief, RECORDS SESSION): D-OQ-SOPS1-1, D-OQ-SOPS1-2, D-OQ-SOPS1-3, D-OQ-SOPS1-4, D-OQ-SOPS1-5, D-OQ-SOPS1-6, D-OQ-SOPS1-7, D-OQ-SOPS1-8, D-OQ-SOPS1-PGTEST, D-SOPS-1-OWNER-CLOSE, D-SOPS-2A-CLOSE, D-SOPS-2B-CLOSE, D-LEDGER-SNAPSHOT, D-LEDGER-EOL, D-SOPS-IMAGES, D-SOPS-2-SCOPE",
       "reason": "Owner rulings on the S-OPS-1 / 2A / 2B bridges recorded verbatim (S track); S-OPS-1 node IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW -> CLOSED_BY_OWNER_RULING (D-SOPS-1-OWNER-CLOSE); EV-JF027-SOPS-RULINGS-20261018 registered; handbook .gitattributes -text for the ledger (D-LEDGER-EOL, commit 2be9ccd3). No other status, pointer, accepted head or G6 change; PRODUCTION NOT_APPLIED for migrations 121-185."
+    },
+    {
+      "at": "2026-10-18T18:06:39.000Z",
+      "kind": "JF027_P3_RULINGS_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3-RULINGS brief, RECORDS SESSION): D-P3-RENUMBER-7, D-186-SPEC, D-187-SPEC, D-187-CLIENT, D-188-SPEC, D-189-SPEC, D-190-SPEC, D-OQ-SDB-3-RULED, D-P3-PROOF, D-P3-ORDER, D-P3-OUT-OF-SCOPE, D-P3-GAP-CLOSE, D-P3-OWNER-GATE",
+      "reason": "Owner rulings for P3 (migrations 186-190) recorded verbatim (AE track; source P3 dossier); D-OQ-SDB-3 recorded as D-OQ-SDB-3-RULED (gate rejects duplicate ids); EV-JF027-P3-DOSSIER-20261018 and EV-JF027-SFEED-DOSSIER-20261018 registered (READ_ONLY); AE pointer JF027-P3 brief issued. No status, accepted head, G6 or execution checkpoint change; PRODUCTION NOT_APPLIED for migrations 121-185."
     }
   ],
   "delegated_decision_policy": {
@@ -145300,6 +145310,240 @@
       "task": "JF-CLOSE-027",
       "track": "S",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sops-rulings-20261018/OWNER_RULINGS_SOPS.md"
+    },
+    {
+      "id": "D-P3-RENUMBER-7",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T18:06:39.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "P3 dossier",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3-RULINGS brief section 2; source: P3 dossier)",
+      "decision": "D-P3-RENUMBER-7: \"P3 = migrations 186 order-body check, 187 atomic multi-op save\n  v2 (set-based seat update, idempotent request key), 188 public CTA field, 189 host\n  role predicates, 190 city walls. Supersedes D-P3-RENUMBER-6 for the list; numbers\n  186–189 unchanged. Versions 20270203120000 … 20270207120000, one day apart.\"",
+      "verbatim_source": "P3-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md",
+      "evidence_ids": [
+        "EV-JF027-P3-DOSSIER-20261018"
+      ],
+      "supersedes": "D-P3-RENUMBER-6 (for the list; numbers 186-189 unchanged)"
+    },
+    {
+      "id": "D-186-SPEC",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T18:06:39.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "P3 dossier",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3-RULINGS brief section 2; source: P3 dossier)",
+      "decision": "D-186-SPEC: \"186 (OQ-027-37). Step 0, before any DDL: reproduce P1b row O02 on the\n  replayed chain and name the function that raises INVALID_SECTION_KEY for an\n  editor-created area key (RAISE context / pg_exception_context in the behaviour\n  log). Then: (a) `create_commerce_order_v2` validates every basket line's\n  section_key against the Event plan (`event_layout_areas` of the Event's snapshot)\n  before delegating to v1, refusing INVALID_SECTION_KEY with DETAIL\n  {section_key}; (b) if the repro shows the issuance body\n  `_issue_tickets_from_order_v1_legacy_v4` as the source, 186 replaces its lookup\n  with a plan-first lookup in a new body `_v5` (same signature; pins updated;\n  callers repointed); (c) `create_commerce_order_v1` and\n  `create_commerce_order_v1_item07_legacy` are not edited; (d) behaviour test O02\n  asserts success, not only `reason <> 'AREA_CAPACITY'`. If the repro does not\n  reproduce, 186 ships (a) + (d) only and the record says so.\"",
+      "verbatim_source": "P3-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md",
+      "evidence_ids": [
+        "EV-JF027-P3-DOSSIER-20261018"
+      ]
+    },
+    {
+      "id": "D-187-SPEC",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T18:06:39.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "P3 dossier",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3-RULINGS brief section 2; source: P3 dossier)",
+      "decision": "D-187-SPEC: \"187. New RPC `save_event_area_plan_v2(p_event_id uuid,\n  p_expected_revision bigint, p_request_key uuid, p_ops jsonb, p_products jsonb\n  DEFAULT NULL) RETURNS jsonb`, SECURITY DEFINER, authenticated + service_role, v1\n  untouched. (1) One call = one action: p_ops 1..2000 ops, whole call one\n  transaction (any refusal leaves the plan unchanged). (2) Client temporary ids:\n  `area_add.ref` echoed as today; `seats_add`, `seat_update`, `area_update`,\n  `area_delete` may address an area by `area_ref` created earlier in the same call.\n  (3) p_products: array of {area_id | area_ref, products} applied after the ops with\n  `set_event_area_products_v1` semantics inside the same transaction. (4) Set-based\n  seat_update: all seat_update ops of the call are applied by one UPDATE … FROM\n  jsonb_to_recordset after one set-based FOR UPDATE lock in id order; seats_add\n  inserts set-based; capacity recompute stays set-based. (5) Idempotent request key:\n  table `event_area_plan_requests_v1(event_id uuid, request_key uuid, plan_revision\n  bigint, result jsonb, created_at timestamptz, PRIMARY KEY (event_id,\n  request_key))`; on a repeated (event_id, request_key) the stored result is\n  returned with `replayed: true` and no revision check; rows older than 7 days for\n  that event are deleted at insert time; no cron. (6) Revision stays plan-level\n  (area-level revision is not in 187). (7) Conflict / refusal names unchanged\n  (EVENT_LAYOUT_REVISION_CONFLICT, INVALID_EVENT_LAYOUT_AREA, EVENT_LAYOUT_FROZEN,\n  ELEMENT_HAS_HISTORY). (8) No statement_timeout change anywhere (GAP-3 closed as\n  'no change'); the perf budget replaces it. (9) Perf budget on the review-55 plant,\n  quiet bench (D-PERF-BENCH): 500 seat_update ops ≤ 500 ms; the 601-op move in one\n  call ≤ 1,000 ms; a replayed call ≤ 50 ms; timing test committed.\"",
+      "verbatim_source": "P3-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md",
+      "evidence_ids": [
+        "EV-JF027-P3-DOSSIER-20261018"
+      ]
+    },
+    {
+      "id": "D-187-CLIENT",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T18:06:39.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "P3 dossier",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3-RULINGS brief section 2; source: P3 dossier)",
+      "decision": "D-187-CLIENT: \"Web companion commit (same packet, worktree p3-web on d0f8336d):\n  area-plan calls v2 only; one call per action with a fresh uuid request key per\n  attempt, re-used on UNAVAILABLE / connection reset re-sends; MAX_OPS_PER_SAVE\n  removed (server bound 2000; D-P2A-CHUNK-100 superseded); split / merge /\n  duplicate / undo-of-delete / large move become single calls with refs (OQ-AE-20a);\n  `recoverIds` by name removed (OQ-027-P2A-R3-5 closed by the key); the D-R68-2\n  interim re-read stays as a fallback for v1-era conflicts; partial entries can no\n  longer arise (OQ-027-P2A-R3-2, R70-2 closed); R75-1 fixed (floor after stretch).\n  Flows A–N, P and the review-75 probes P1 / U7a–d re-run; perf gate ≤ 500 ms per\n  action.\"",
+      "verbatim_source": "P3-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md",
+      "evidence_ids": [
+        "EV-JF027-P3-DOSSIER-20261018"
+      ],
+      "supersedes": "D-P2A-CHUNK-100",
+      "closes_on_implementation": [
+        "OQ-AE-20a",
+        "OQ-027-P2A-R3-5",
+        "OQ-027-P2A-R3-2",
+        "R70-2",
+        "R75-1"
+      ]
+    },
+    {
+      "id": "D-188-SPEC",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T18:06:39.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "P3 dossier",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3-RULINGS brief section 2; source: P3 dossier)",
+      "decision": "D-188-SPEC: \"188. `get_event_share(uuid)` redefined with the same signature,\n  additive keys `public_cta` text ∈ {tickets, reservation, rsvp, none} and\n  `public_cta_source` text. Derivation: `_event_commerce_mode_v1` ticket_sales_only\n  → tickets; reservation_only → reservation; illegal_dual_mode → none; none → rsvp\n  if the Event has an enabled attendance / RSVP module in `event_modules.modules`\n  (the implementer names the key in the record; if no such module exists, rsvp is\n  never produced and the record says so), else none. Only get_event_share changes\n  (GAP-7); readers tolerate the keys' absence. Web / Mobile consumers are S-PW / S-DE.\"",
+      "verbatim_source": "P3-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md",
+      "evidence_ids": [
+        "EV-JF027-P3-DOSSIER-20261018"
+      ]
+    },
+    {
+      "id": "D-189-SPEC",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T18:06:39.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "P3 dossier",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3-RULINGS brief section 2; source: P3 dossier)",
+      "decision": "D-189-SPEC: \"189. (a) `get_event_reservations_v1` new body, same signature: guard\n  `can_manage_event_row_v1(p_event_id)` + `_assert_host_authority_locked_v1(NULL,\n  p_event_id, NULL, 'event')`; Manager allowed, Staff and Personal NOT_HOST.\n  (b) `update_reservation_status_v3` new body, same signature: approve / reject /\n  cancel require can_manage_event_row_v1; the checked_in transition is allowed for\n  can_manage_event_row_v1 OR `has_host_staff_capability_v1(owning_host_id,\n  'reservation_check_in')`; lock re-check as today. (c) `get_event_ticket_metrics_v1`\n  unchanged; 189's behaviour test pins Manager 200 / Staff NOT_AUTHORIZED. (d) No\n  Staff reservation list read (GAP-10: not granted). (e) Behaviour cells R04 / R09 /\n  C10 / C11 for OA / MA / SA / P on the F031 fixture world.\"",
+      "verbatim_source": "P3-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md",
+      "evidence_ids": [
+        "EV-JF027-P3-DOSSIER-20261018"
+      ]
+    },
+    {
+      "id": "D-190-SPEC",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T18:06:39.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "P3 dossier",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3-RULINGS brief section 2; source: P3 dossier)",
+      "decision": "D-190-SPEC: \"190. Table `city_walls_v1(city_id uuid PRIMARY KEY REFERENCES\n  city_catalog(id), event_id uuid NOT NULL UNIQUE REFERENCES events(id), opened_at\n  timestamptz NOT NULL DEFAULT now(), opened_by uuid)`. `open_city_wall_v1(p_city_id\n  uuid) RETURNS jsonb` SECURITY DEFINER, authenticated: under\n  pg_advisory_xact_lock(hashtext('city_wall'), city id) returns the existing wall\n  {city_id, event_id, created:false}; otherwise creates the system-managed\n  `city_memory` Event (title = city_catalog.name, city_id set, system_managed true,\n  lifecycle open for discovery per D-LIFE-1, host = service) and the wall row, and\n  returns created:true. `get_city_wall_v1(p_city_id uuid)` anon + authenticated:\n  event_id, media count, opened_at. Backfill in 190: one row per existing\n  city_memory Event with a city_id (oldest per city wins; others listed in the\n  migration's NOTICE and the record, never deleted). Relic award unchanged (already\n  keyed by city_id). Mobile moves from title to city_id / slug in S-FEED (not P3).\"",
+      "verbatim_source": "P3-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md",
+      "evidence_ids": [
+        "EV-JF027-P3-DOSSIER-20261018"
+      ]
+    },
+    {
+      "id": "D-OQ-SDB-3-RULED",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T18:06:39.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "P3 dossier",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3-RULINGS brief section 2; source: P3 dossier)",
+      "decision": "D-OQ-SDB-3: \"Deferred no longer: 186–190 are proven on the 10-skip chain exactly\n  as 121–185 were (D-TESTCHAIN-SKIP10); the full-chain preimage drift\n  (JF010_AUTHORITY_PREIMAGE_DRIFT / JF028R_PREIMAGE_DRIFT) is a Packet C item under\n  the restored-production-clone gate, not a P3 blocker.\"",
+      "verbatim_source": "P3-RULINGS.md sec. 2 (verbatim bullet, brief id D-OQ-SDB-3)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md",
+      "evidence_ids": [
+        "EV-JF027-P3-DOSSIER-20261018"
+      ],
+      "brief_id": "D-OQ-SDB-3",
+      "supersedes": "D-OQ-SDB-3 (deferred entry, unchanged in the ledger)",
+      "answers": "OQ-027S-DB-3",
+      "id_note": "brief id D-OQ-SDB-3 already exists; evaluate-gates.mjs rejects duplicate decision ids, so the ruling is recorded under D-OQ-SDB-3-RULED (brief section 3)"
+    },
+    {
+      "id": "D-P3-PROOF",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T18:06:39.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "P3 dossier",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3-RULINGS brief section 2; source: P3 dossier)",
+      "decision": "D-P3-PROOF: \"Each of 186–190: static contract test, behaviour .sql on the replayed\n  chain, timing .sql where a budget is ruled (187), runbook mode N, manifest entry,\n  028E state rows + negative-control plants, widening of prior contract tests; the\n  task record lists every test edit. Stack recipe: review 59's (Q65/Q66), on a quiet\n  bench; the Owner stops leftover containers first (D-OQ-P2C-6).\"",
+      "verbatim_source": "P3-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md",
+      "evidence_ids": [
+        "EV-JF027-P3-DOSSIER-20261018"
+      ]
+    },
+    {
+      "id": "D-P3-ORDER",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T18:06:39.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "P3 dossier",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3-RULINGS brief section 2; source: P3 dossier)",
+      "decision": "D-P3-ORDER: \"One Platform commit per migration, 186 → 190, on a worktree p3-platform\n  from 268f1745; the Web companion (D-187-CLIENT) one commit on p3-web from\n  d0f8336d. One task record, one bridge; review 79 reviews both.\"",
+      "verbatim_source": "P3-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md",
+      "evidence_ids": [
+        "EV-JF027-P3-DOSSIER-20261018"
+      ]
+    },
+    {
+      "id": "D-P3-OUT-OF-SCOPE",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T18:06:39.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "P3 dossier",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3-RULINGS brief section 2; source: P3 dossier)",
+      "decision": "D-P3-OUT-OF-SCOPE: \"Not in P3: area-level revision; Mobile consumers of 188 / 190\n  (S-FEED / S-DE); OQ-027S-HM-3 writer RPC (Platform packet after P3); hostos /\n  venue_layout_sections legacy cleanup; any statement_timeout change.\"",
+      "verbatim_source": "P3-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md",
+      "evidence_ids": [
+        "EV-JF027-P3-DOSSIER-20261018"
+      ]
+    },
+    {
+      "id": "D-P3-GAP-CLOSE",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T18:06:39.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "P3 dossier",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3-RULINGS brief section 2; source: P3 dossier)",
+      "decision": "D-P3-GAP-CLOSE: \"GAP-1 → D-186-SPEC Step 0; GAP-2 → D-186-SPEC; GAP-3..5 →\n  D-187-SPEC; GAP-6/7 → D-188-SPEC; GAP-8..10 → D-189-SPEC; GAP-11..13 →\n  D-190-SPEC (client privileges on city_catalog / user_city_memory_access are\n  traced in 190's record); GAP-14/15 → D-P3-PROOF; GAP-16 → the dossier's open-items\n  table is the P3 closure list.\"",
+      "verbatim_source": "P3-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md",
+      "evidence_ids": [
+        "EV-JF027-P3-DOSSIER-20261018"
+      ]
+    },
+    {
+      "id": "D-P3-OWNER-GATE",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-18T18:06:39.000Z",
+      "date": "2026-10-18",
+      "author": "Owner",
+      "source": "P3 dossier",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3-RULINGS brief section 2; source: P3 dossier)",
+      "decision": "D-P3-OWNER-GATE: \"P3 acceptance requires review 79 NO_FINDINGS or CLOSED_BY_OWNER\n  _RULING, the perf budget met on a quiet bench, and the open-items table (dossier\n  §Open items, 24 rows) answered row by row in the task record.\"",
+      "verbatim_source": "P3-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md",
+      "evidence_ids": [
+        "EV-JF027-P3-DOSSIER-20261018"
+      ]
     }
   ],
   "scope_dispositions": [
@@ -250915,7 +251159,7 @@
   "next_checkpoint": {
     "task_id": "JF-CLOSE-027",
     "check_id": "JF027-P3",
-    "scope": "JF027-P3 (AE track): next AE packet P3 (migrations 186-190); brief pending (Owner). P2c ACCEPTED_BY_OWNER at Web d0f8336d (review 75 CLOSED); Web accepted head = d0f8336d; final-integrated-web-v1 fast-forwarded ed78e972 -> d0f8336d; the AE client track is complete pending migration 187's companion commit. Routed to 187: R75-1 (client companion commit of migration 187, D-R75-1); R75-2 (= OQ-027-P2A-R3-2, D-R75-2); the earlier list (OQ-027-P2A-R3-2, OQ-027-P2A-R3-5, R68-2, R70-2, R73-3 real fix (D-R73-3); D-P2A-OWNER-ACCEPTANCE, D-P2B-OWNER-ACCEPTANCE). Packet C gates: D-187-BEFORE-LAUNCH (Web not deployed to production until migration 187 and the rest of P3 are accepted; flag stays on in the repository); D-PROD-KEY-ROTATION (production anon + service keys rotated before production deployment; Web git history not rewritten). G6 Web minimum >= d0f8336d (D-G6-CLIENT-MINIMUMS-5). PRODUCTION NOT_APPLIED for migrations 121-185.",
+    "scope": "JF027-P3 (AE track): next AE packet P3 (migrations 186-190); brief issued (P3-RULINGS 2026-10-18: D-P3-RENUMBER-7, D-186-SPEC, D-187-SPEC, D-187-CLIENT, D-188-SPEC, D-189-SPEC, D-190-SPEC, D-OQ-SDB-3-RULED, D-P3-PROOF, D-P3-ORDER, D-P3-OUT-OF-SCOPE, D-P3-GAP-CLOSE, D-P3-OWNER-GATE). P2c ACCEPTED_BY_OWNER at Web d0f8336d (review 75 CLOSED); Web accepted head = d0f8336d; final-integrated-web-v1 fast-forwarded ed78e972 -> d0f8336d; the AE client track is complete pending migration 187's companion commit. Routed to 187: R75-1 (client companion commit of migration 187, D-R75-1); R75-2 (= OQ-027-P2A-R3-2, D-R75-2); the earlier list (OQ-027-P2A-R3-2, OQ-027-P2A-R3-5, R68-2, R70-2, R73-3 real fix (D-R73-3); D-P2A-OWNER-ACCEPTANCE, D-P2B-OWNER-ACCEPTANCE). Packet C gates: D-187-BEFORE-LAUNCH (Web not deployed to production until migration 187 and the rest of P3 are accepted; flag stays on in the repository); D-PROD-KEY-ROTATION (production anon + service keys rotated before production deployment; Web git history not rewritten). G6 Web minimum >= d0f8336d (D-G6-CLIENT-MINIMUMS-5). PRODUCTION NOT_APPLIED for migrations 121-185.",
     "decision_dependencies": [
       "D-027S-OQ-ALL",
       "D-027S-F031-FIRST",
@@ -251029,7 +251273,20 @@
       "D-R75-1",
       "D-R75-2",
       "D-G6-CLIENT-MINIMUMS-5",
-      "D-P2C-OWNER-ACCEPTANCE"
+      "D-P2C-OWNER-ACCEPTANCE",
+      "D-P3-RENUMBER-7",
+      "D-186-SPEC",
+      "D-187-SPEC",
+      "D-187-CLIENT",
+      "D-188-SPEC",
+      "D-189-SPEC",
+      "D-190-SPEC",
+      "D-OQ-SDB-3-RULED",
+      "D-P3-PROOF",
+      "D-P3-ORDER",
+      "D-P3-OUT-OF-SCOPE",
+      "D-P3-GAP-CLOSE",
+      "D-P3-OWNER-GATE"
     ],
     "rederived_at": "2026-10-17T18:41:12.000Z",
     "rederived_after": "JF027-P2C-OWNER-ACCEPTANCE (P2c ACCEPTED_BY_OWNER at d0f8336d)",
@@ -254124,7 +254381,7 @@
       "AE": {
         "task_id": "JF-CLOSE-027",
         "check_id": "JF027-P3",
-        "scope": "JF027-P3 (AE track): next AE packet P3 (migrations 186-190); brief pending (Owner). P2c ACCEPTED_BY_OWNER at Web d0f8336d (review 75 CLOSED); Web accepted head = d0f8336d; final-integrated-web-v1 fast-forwarded ed78e972 -> d0f8336d; the AE client track is complete pending migration 187's companion commit. Routed to 187: R75-1 (client companion commit of migration 187, D-R75-1); R75-2 (= OQ-027-P2A-R3-2, D-R75-2); the earlier list (OQ-027-P2A-R3-2, OQ-027-P2A-R3-5, R68-2, R70-2, R73-3 real fix (D-R73-3); D-P2A-OWNER-ACCEPTANCE, D-P2B-OWNER-ACCEPTANCE). Packet C gates: D-187-BEFORE-LAUNCH (Web not deployed to production until migration 187 and the rest of P3 are accepted; flag stays on in the repository); D-PROD-KEY-ROTATION (production anon + service keys rotated before production deployment; Web git history not rewritten). G6 Web minimum >= d0f8336d (D-G6-CLIENT-MINIMUMS-5). PRODUCTION NOT_APPLIED for migrations 121-185.",
+        "scope": "JF027-P3 (AE track): next AE packet P3 (migrations 186-190); brief issued (P3-RULINGS 2026-10-18: D-P3-RENUMBER-7, D-186-SPEC, D-187-SPEC, D-187-CLIENT, D-188-SPEC, D-189-SPEC, D-190-SPEC, D-OQ-SDB-3-RULED, D-P3-PROOF, D-P3-ORDER, D-P3-OUT-OF-SCOPE, D-P3-GAP-CLOSE, D-P3-OWNER-GATE). P2c ACCEPTED_BY_OWNER at Web d0f8336d (review 75 CLOSED); Web accepted head = d0f8336d; final-integrated-web-v1 fast-forwarded ed78e972 -> d0f8336d; the AE client track is complete pending migration 187's companion commit. Routed to 187: R75-1 (client companion commit of migration 187, D-R75-1); R75-2 (= OQ-027-P2A-R3-2, D-R75-2); the earlier list (OQ-027-P2A-R3-2, OQ-027-P2A-R3-5, R68-2, R70-2, R73-3 real fix (D-R73-3); D-P2A-OWNER-ACCEPTANCE, D-P2B-OWNER-ACCEPTANCE). Packet C gates: D-187-BEFORE-LAUNCH (Web not deployed to production until migration 187 and the rest of P3 are accepted; flag stays on in the repository); D-PROD-KEY-ROTATION (production anon + service keys rotated before production deployment; Web git history not rewritten). G6 Web minimum >= d0f8336d (D-G6-CLIENT-MINIMUMS-5). PRODUCTION NOT_APPLIED for migrations 121-185.",
         "decision_dependencies": [
           "D-027S-OQ-ALL",
           "D-027S-F031-FIRST",
@@ -254238,7 +254495,20 @@
           "D-R75-1",
           "D-R75-2",
           "D-G6-CLIENT-MINIMUMS-5",
-          "D-P2C-OWNER-ACCEPTANCE"
+          "D-P2C-OWNER-ACCEPTANCE",
+          "D-P3-RENUMBER-7",
+          "D-186-SPEC",
+          "D-187-SPEC",
+          "D-187-CLIENT",
+          "D-188-SPEC",
+          "D-189-SPEC",
+          "D-190-SPEC",
+          "D-OQ-SDB-3-RULED",
+          "D-P3-PROOF",
+          "D-P3-ORDER",
+          "D-P3-OUT-OF-SCOPE",
+          "D-P3-GAP-CLOSE",
+          "D-P3-OWNER-GATE"
         ],
         "check_id_before_20261016_jf027_p2a_start": "JF027-P1-R46-REPAIR-THEN-DELTA-REVIEW",
         "scope_before_20261016_jf027_p2a_start": "JF027-P1 repair pass for review 46: R46-1 (get_event_seat_availability_v5 returns the stored area / seat geometry unfiltered; on plans copied from a venue layout it carries the area capacity, the section key, layout_id and topology_meta: PP-4; build the buyer geometry from an allow-list; add a venue-sourced plan to the 180 proof V10 and the [p1b] plants); the Owner rates R46-1 / R46-2 (R46-2: the legacy upsert rewrites an archived product's keys, observation); then a delta independent review of the repair (174-180 with the repair), then Owner acceptance of P1a and P1b as one (D-P1-MERGED-REVIEW). Pre-rulings recorded: OQ-027-36 (modules: Owner + active Manager; at 180 Owner-only, to implement), OQ-027-37 known limit (P3 / 181), OQ-027-38 P4, OQ-027-39 P2 / P4. PRODUCTION NOT_APPLIED for migrations 121-180. Owner decisions on review 46 recorded (D-R46-1, D-R46-2, D-OQ027-36-IMPL, D-P1A-LOCK-WINDOWS-2, D-P3-RENUMBER): R46-1 / R46-2 rated P4, repaired in 181 with OQ-027-36 (Owner + active Manager modules); 178 lock window joins D-P1A-LOCK-WINDOWS; P3 Platform migrations renumbered 182 / 183.",
@@ -255631,7 +255901,9 @@
           "D-P2C-SCOPE",
           "D-G6-WEB-PROPOSAL"
         ],
-        "brief_state_20261017_jf027_p2c_owner_acceptance": "PENDING_OWNER (P3 brief not yet supplied; migrations 186-190)"
+        "brief_state_20261017_jf027_p2c_owner_acceptance": "PENDING_OWNER (P3 brief not yet supplied; migrations 186-190)",
+        "scope_before_20261018_jf027_p3_rulings": "JF027-P3 (AE track): next AE packet P3 (migrations 186-190); brief pending (Owner). P2c ACCEPTED_BY_OWNER at Web d0f8336d (review 75 CLOSED); Web accepted head = d0f8336d; final-integrated-web-v1 fast-forwarded ed78e972 -> d0f8336d; the AE client track is complete pending migration 187's companion commit. Routed to 187: R75-1 (client companion commit of migration 187, D-R75-1); R75-2 (= OQ-027-P2A-R3-2, D-R75-2); the earlier list (OQ-027-P2A-R3-2, OQ-027-P2A-R3-5, R68-2, R70-2, R73-3 real fix (D-R73-3); D-P2A-OWNER-ACCEPTANCE, D-P2B-OWNER-ACCEPTANCE). Packet C gates: D-187-BEFORE-LAUNCH (Web not deployed to production until migration 187 and the rest of P3 are accepted; flag stays on in the repository); D-PROD-KEY-ROTATION (production anon + service keys rotated before production deployment; Web git history not rewritten). G6 Web minimum >= d0f8336d (D-G6-CLIENT-MINIMUMS-5). PRODUCTION NOT_APPLIED for migrations 121-185.",
+        "brief_state_20261018_jf027_p3_rulings": "ISSUED (P3 brief issued: P3-RULINGS (C:/dev/jf-briefs/P3-RULINGS.md, SHA-256 29126B9ACCF6743165BC2E714377001D759FBCE20D7C22C73957DAA495D71A26; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md); P3 = migrations 186-190 per D-P3-RENUMBER-7; implementation spec D-186-SPEC .. D-190-SPEC, D-187-CLIENT, D-P3-PROOF, D-P3-ORDER; acceptance gate D-P3-OWNER-GATE)"
       },
       "S": {
         "task_id": "JF-CLOSE-027",
@@ -258024,7 +258296,9 @@
       "D-P2A-CHUNK-100",
       "D-P2C-SCOPE",
       "D-G6-WEB-PROPOSAL"
-    ]
+    ],
+    "scope_before_20261018_jf027_p3_rulings": "JF027-P3 (AE track): next AE packet P3 (migrations 186-190); brief pending (Owner). P2c ACCEPTED_BY_OWNER at Web d0f8336d (review 75 CLOSED); Web accepted head = d0f8336d; final-integrated-web-v1 fast-forwarded ed78e972 -> d0f8336d; the AE client track is complete pending migration 187's companion commit. Routed to 187: R75-1 (client companion commit of migration 187, D-R75-1); R75-2 (= OQ-027-P2A-R3-2, D-R75-2); the earlier list (OQ-027-P2A-R3-2, OQ-027-P2A-R3-5, R68-2, R70-2, R73-3 real fix (D-R73-3); D-P2A-OWNER-ACCEPTANCE, D-P2B-OWNER-ACCEPTANCE). Packet C gates: D-187-BEFORE-LAUNCH (Web not deployed to production until migration 187 and the rest of P3 are accepted; flag stays on in the repository); D-PROD-KEY-ROTATION (production anon + service keys rotated before production deployment; Web git history not rewritten). G6 Web minimum >= d0f8336d (D-G6-CLIENT-MINIMUMS-5). PRODUCTION NOT_APPLIED for migrations 121-185.",
+    "brief_state_20261018_jf027_p3_rulings": "ISSUED (P3 brief issued: P3-RULINGS (C:/dev/jf-briefs/P3-RULINGS.md, SHA-256 29126B9ACCF6743165BC2E714377001D759FBCE20D7C22C73957DAA495D71A26; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md); P3 = migrations 186-190 per D-P3-RENUMBER-7; implementation spec D-186-SPEC .. D-190-SPEC, D-187-CLIENT, D-P3-PROOF, D-P3-ORDER; acceptance gate D-P3-OWNER-GATE)"
   },
   "uiux_v02_integration": {
     "at": "2026-09-30T08:59:11.551268+00:00",
@@ -265472,5 +265746,6 @@
   "updated_at_before_20261018_jf027_d3_owner_acceptance": "2026-10-18T11:45:18.000Z",
   "updated_at_before_20261018_jf027_s_ops_1": "2026-10-18T15:00:20.000Z",
   "updated_at_before_20261018_jf027_s_ops_2a": "2026-10-18T16:57:44.000Z",
-  "updated_at_before_20261018_jf027_sops_rulings": "2026-10-18T17:05:57.000Z"
+  "updated_at_before_20261018_jf027_sops_rulings": "2026-10-18T17:05:57.000Z",
+  "updated_at_before_20261018_jf027_p3_rulings": "2026-10-18T17:26:23.000Z"
 }
