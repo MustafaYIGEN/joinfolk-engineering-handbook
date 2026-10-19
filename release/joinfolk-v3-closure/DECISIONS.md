@@ -4027,3 +4027,63 @@ Effects: D-P3-RENUMBER-7 supersedes D-P3-RENUMBER-6 for the list; D-187-CLIENT s
 - Findings: R79-2 (proposed P2, repair): On the production-order chain (TEST_ONLY-substitute full chain, which runs 20260917120006) a one-call split or merge of an area that has a Sold-here product is refused PRODUCT_AREA_MAPPING_FAILED: save_event_area_plan_v2 applies p_products after the operations, so set_event_area_products_v1 writes allowed_section_keys that still name the area the same call deleted, and 20260917120006's trigger _sync_event_ticket_product_areas_trigger_v2 refuses a key with no area. The 10-skip chain skips 20260917120006, so every P3 proof passed there.; R79-1 (proposed P3, repair): open_city_wall_v1 creates the wall Event without a location and with geo_required = true (the events column default), so every client upload to a wall opened by 190 is refused by create_event_media_v2: GEO_REQUIRED without coordinates, EVENT_MISSING_LOCATION with the city centre's coordinates. The city relic is never awarded through the client path on such a wall.; R79-3 (proposed P4, routed to record / comment correction in the next AE pass (JF027-P3-R1)): Accuracy: (a) the task record says the 028E passing rows go 68 -> 73; the implementer's own files and review 79's runs show 67 -> 72 (w185 PASS 67, w190 PASS 72, FAIL 6 on both); (b) Web dashboard/src/pages/area-plan/api.ts names migration 187 as 'Platform p3-platform 663535f0', a commit of the first, re-created set that is no longer on the branch (the 187 bytes are identical to da5373ca); (c) the ledger's P3 node (CHECKLIST.json jf027_p3_20261018_jf027_p3.deviations) lists 8 deviations and omits the record's deviation 4 (D-KEEP-LOGS: contracts run 1 overwritten), which the record itself declares; its proofs.028e repeats '68 -> 73'.
 - Open questions: OQ-R79-1: production legacy wall. The production Izmir wall (Event 537f24b1..., kept live by 20260605_restore_izmir_city_memory_wall.sql and matched by title) is backfilled by 190 only if it carries a city_id (D-190-SPEC: 'with a city_id'). If it does not, open_city_wall_v1(Izmir) creates a second Izmir wall Event (shown with a seeded NULL-city wall: out/item7/R79_190_run3.txt W06). Is a production data check / title backfill wanted before S-FEED? | OQ-R79-2: idx_events_one_per_city is unique on city_id for every system-managed Event, not only city_memory. A system-managed Event of another type (e.g. 'system') with a city_id makes open_city_wall_v1 for that city fail with a raw unique_violation (23505) instead of a CITY_* code (W06). Accept as data-dependent, or guard? | OQ-R79-3: the 10-skip chain's skip set depends on the reference worktree's mixed CRLF / LF bytes (an all-LF checkout skips 3, implementer deviation 2; review 79 had to mirror 574 files to reproduce the review-59 w185 catalogue). Should the test chain's bytes be pinned (e.g. an archived byte set) so D-TESTCHAIN-SKIP10 is reproducible from git alone? | OQ-R79-4: R79-2 shows behaviour that differs between the 10-skip chain and the production-order chain beyond the two A-1 cells. Should P3's behaviour proofs be required on the TEST_ONLY-substitute chain before acceptance (not only at the Packet C restored-production-clone gate)? | OQ-R79-5: flow P on a quiet bench: 1 of 162 samples over three runs exceeded 500 ms (567 ms, "plan name", run 1: 53/54); runs 2 and 3 54/54 (max 401 / 361 ms). Does D-P3-OWNER-GATE's "perf budget met on a quiet bench" read as met?
 - P3 -> REPAIR_REQUIRED. No Owner acceptance; task status, accepted heads and G6 unchanged; next AE = JF027-P3-R1; PRODUCTION NOT_APPLIED for migrations 121-190.
+
+## AE track: P3R79 rulings (after review 79) - OWNER_DECISION_RECORDED (Owner, 2026-10-19; P3R79-RULINGS brief; source: review 79 bridge; recorded 2026-10-19T08:38:54.000Z)
+
+Owner decisions (verbatim, P3R79-RULINGS.md sec. 2):
+
+- D-R79-RATINGS:
+  > - D-R79-RATINGS: "R79-2 P2 repair; R79-1 P3 repair; R79-3 P4 (record / api.ts
+  >   comment / ledger note corrected in P3-R1). OQ-R79-5: one 567 ms sample in run 1
+  >   with two clean 54/54 re-runs is accepted under D-PERF-BENCH; not a finding."
+- D-187-SPEC-3A:
+  > - D-187-SPEC-3A: "Amends D-187-SPEC (3). Order inside one save_event_area_plan_v2
+  >   call: (i) every op except area_delete, in given order; (ii) p_products, so a
+  >   product can be mapped to areas created in (i) and unmapped from areas that (iii)
+  >   deletes; (iii) area_delete ops; (iv) capacity, revision, path validation, stamp.
+  >   The Sold-here orphan rule is checked on the end state. Split / merge /
+  >   duplicate-with-seats / undo-of-delete of an area with Sold-here products succeed
+  >   in one call on the production-order chain. Replay semantics unchanged."
+- D-190-SPEC-1A:
+  > - D-190-SPEC-1A: "Amends D-190-SPEC. open_city_wall_v1 sets the wall Event's
+  >   location to city_catalog lat / lng with radius_m, keeps geo_required = true
+  >   (uploads only at the city), and refuses CITY_WALL_CONFLICT with DETAIL
+  >   {city_id, event_id} where idx_events_one_per_city is already held by a
+  >   non-city_memory system Event (never a raw 23505). The backfill also assigns
+  >   city_id to system-managed city_memory Events that lack it when their title
+  >   equals city_catalog.name exactly (the production İzmir wall); each assignment
+  >   is listed in the migration NOTICE and the record; unmatched walls are reported,
+  >   not changed."
+- D-P3-PROOF-2:
+  > - D-P3-PROOF-2: "Amends D-P3-PROOF. From P3-R1 on, every behaviour and timing
+  >   battery runs on both chains: the 10-skip chain (D-TESTCHAIN-SKIP10) and the
+  >   TEST_ONLY-substitute production-order chain (review 67 / 79 builder). A cell
+  >   that passes on only one chain is reported with the chain named; acceptance
+  >   requires the production-order result. The 10-skip chain's byte dependence
+  >   (OQ-R79-3) is a harness note carried to Packet C."
+- D-R79-CARRY:
+  > - D-R79-CARRY: "OQ-P3-4 (commerce mode reads {ticketSales:true} without a
+  >   reservation key as none): review 80 characterises the helper on the four
+  >   combinations and the clients' writes; the Owner rules at P3 acceptance. OQ-P3-5
+  >   (client DML on user_city_memory_access): P3, Platform packet P4-PLATFORM before
+  >   launch. OQ-P3-8 mojibake → S-DE. OQ-P3-10 offline policy: accepted. OQ-P3-11
+  >   and OQ-R79-3: harness notes."
+- D-P3-R1-SCOPE:
+  > - D-P3-R1-SCOPE: "P3-R1 = 187 and 190 re-cut as new files with the SAME versions
+  >   (20270204120000, 20270207120000) replacing the P3 files on p3-platform through
+  >   new commits; permitted once because no chain outside this closure has applied
+  >   them (PRODUCTION NOT_APPLIED) — declared in the record. 186 / 188 / 189
+  >   untouched. Web companion re-tested with model.ts product steps per
+  >   D-187-SPEC-3A. R79-3 corrections. Both chains per D-P3-PROOF-2. Next AE after
+  >   R1 = JF027-P3-INDEPENDENT-REVIEW-80."
+- D-OQ-R79-1:
+  > - D-OQ-R79-1: "The production İzmir wall gains its city_id by the 190 backfill
+  >   (D-190-SPEC-1A)."
+- D-OQ-R79-2:
+  > - D-OQ-R79-2: "CITY_WALL_CONFLICT per D-190-SPEC-1A; the conflicting Event is
+  >   reported for Owner data repair in Packet C, not altered by 190."
+- D-OQ-R79-4:
+  > - D-OQ-R79-4: "Substitute-chain proofs are required before acceptance
+  >   (D-P3-PROOF-2)."
+
+Effects: D-187-SPEC-3A amends D-187-SPEC (3); D-190-SPEC-1A amends D-190-SPEC; D-P3-PROOF-2 amends D-P3-PROOF; evidence EV-JF027-P3R79-RULINGS-20261019 registered; AE pointer JF027-P3-R1 brief issued (next AE after R1 = JF027-P3-INDEPENDENT-REVIEW-80). P3 stays REPAIR_REQUIRED; task statuses, accepted heads, G6 and execution checkpoint unchanged. PRODUCTION NOT_APPLIED for migrations 121-190. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md (SHA-256 38A61209DCB4779B9ADA4B0348F5A7F3E2B0BE99B433EB20CCA79BB32C3DB9A5)

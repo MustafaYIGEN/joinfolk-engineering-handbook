@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-19T01:02:36.000Z",
+  "updated_at": "2026-10-19T08:38:54.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -130245,6 +130245,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 79 (review-only clean session)",
       "reason": "Record the review-79 verdict REPAIR_REQUIRED on JF027-P3 (Platform 1e41d70c, Web e80eacb4); AE track (D-LEDGER-TRACKS), other tracks' pointers kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-190."
+    },
+    {
+      "at": "2026-10-19T08:38:54.000Z",
+      "kind": "JF027_P3R79_RULINGS_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3R79-RULINGS brief, RECORDS SESSION): D-R79-RATINGS, D-187-SPEC-3A, D-190-SPEC-1A, D-P3-PROOF-2, D-R79-CARRY, D-P3-R1-SCOPE, D-OQ-R79-1, D-OQ-R79-2, D-OQ-R79-4",
+      "reason": "Owner rulings after review 79 recorded verbatim (AE track; source review 79 bridge); EV-JF027-P3R79-RULINGS-20261019 registered; AE pointer JF027-P3-R1 brief issued. P3 stays REPAIR_REQUIRED. No status, accepted head, G6 or execution checkpoint change; PRODUCTION NOT_APPLIED for migrations 121-190."
     }
   ],
   "delegated_decision_policy": {
@@ -145802,6 +145812,203 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review79-20261019/INDEPENDENT_REVIEW_79.md"
+    },
+    {
+      "id": "D-R79-RATINGS",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-19T08:38:54.000Z",
+      "date": "2026-10-19",
+      "author": "Owner",
+      "source": "review 79 bridge",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3R79-RULINGS brief section 2; source: review 79 bridge)",
+      "decision": "D-R79-RATINGS: \"R79-2 P2 repair; R79-1 P3 repair; R79-3 P4 (record / api.ts\n  comment / ledger note corrected in P3-R1). OQ-R79-5: one 567 ms sample in run 1\n  with two clean 54/54 re-runs is accepted under D-PERF-BENCH; not a finding.\"",
+      "verbatim_source": "P3R79-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md",
+      "evidence_ids": [
+        "EV-JF027-P3R79-RULINGS-20261019",
+        "EV-JF027-P3-REVIEW79-20261019"
+      ],
+      "answers": [
+        "R79-1",
+        "R79-2",
+        "R79-3",
+        "OQ-R79-5"
+      ],
+      "review_decision": "D-027-P3-REVIEW79"
+    },
+    {
+      "id": "D-187-SPEC-3A",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-19T08:38:54.000Z",
+      "date": "2026-10-19",
+      "author": "Owner",
+      "source": "review 79 bridge",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3R79-RULINGS brief section 2; source: review 79 bridge)",
+      "decision": "D-187-SPEC-3A: \"Amends D-187-SPEC (3). Order inside one save_event_area_plan_v2\n  call: (i) every op except area_delete, in given order; (ii) p_products, so a\n  product can be mapped to areas created in (i) and unmapped from areas that (iii)\n  deletes; (iii) area_delete ops; (iv) capacity, revision, path validation, stamp.\n  The Sold-here orphan rule is checked on the end state. Split / merge /\n  duplicate-with-seats / undo-of-delete of an area with Sold-here products succeed\n  in one call on the production-order chain. Replay semantics unchanged.\"",
+      "verbatim_source": "P3R79-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md",
+      "evidence_ids": [
+        "EV-JF027-P3R79-RULINGS-20261019",
+        "EV-JF027-P3-REVIEW79-20261019"
+      ],
+      "amends": "D-187-SPEC (3)",
+      "answers": [
+        "R79-2"
+      ]
+    },
+    {
+      "id": "D-190-SPEC-1A",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-19T08:38:54.000Z",
+      "date": "2026-10-19",
+      "author": "Owner",
+      "source": "review 79 bridge",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3R79-RULINGS brief section 2; source: review 79 bridge)",
+      "decision": "D-190-SPEC-1A: \"Amends D-190-SPEC. open_city_wall_v1 sets the wall Event's\n  location to city_catalog lat / lng with radius_m, keeps geo_required = true\n  (uploads only at the city), and refuses CITY_WALL_CONFLICT with DETAIL\n  {city_id, event_id} where idx_events_one_per_city is already held by a\n  non-city_memory system Event (never a raw 23505). The backfill also assigns\n  city_id to system-managed city_memory Events that lack it when their title\n  equals city_catalog.name exactly (the production İzmir wall); each assignment\n  is listed in the migration NOTICE and the record; unmatched walls are reported,\n  not changed.\"",
+      "verbatim_source": "P3R79-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md",
+      "evidence_ids": [
+        "EV-JF027-P3R79-RULINGS-20261019",
+        "EV-JF027-P3-REVIEW79-20261019"
+      ],
+      "amends": "D-190-SPEC",
+      "answers": [
+        "R79-1",
+        "OQ-R79-1",
+        "OQ-R79-2"
+      ]
+    },
+    {
+      "id": "D-P3-PROOF-2",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-19T08:38:54.000Z",
+      "date": "2026-10-19",
+      "author": "Owner",
+      "source": "review 79 bridge",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3R79-RULINGS brief section 2; source: review 79 bridge)",
+      "decision": "D-P3-PROOF-2: \"Amends D-P3-PROOF. From P3-R1 on, every behaviour and timing\n  battery runs on both chains: the 10-skip chain (D-TESTCHAIN-SKIP10) and the\n  TEST_ONLY-substitute production-order chain (review 67 / 79 builder). A cell\n  that passes on only one chain is reported with the chain named; acceptance\n  requires the production-order result. The 10-skip chain's byte dependence\n  (OQ-R79-3) is a harness note carried to Packet C.\"",
+      "verbatim_source": "P3R79-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md",
+      "evidence_ids": [
+        "EV-JF027-P3R79-RULINGS-20261019",
+        "EV-JF027-P3-REVIEW79-20261019"
+      ],
+      "amends": "D-P3-PROOF",
+      "answers": [
+        "OQ-R79-3",
+        "OQ-R79-4"
+      ]
+    },
+    {
+      "id": "D-R79-CARRY",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-19T08:38:54.000Z",
+      "date": "2026-10-19",
+      "author": "Owner",
+      "source": "review 79 bridge",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3R79-RULINGS brief section 2; source: review 79 bridge)",
+      "decision": "D-R79-CARRY: \"OQ-P3-4 (commerce mode reads {ticketSales:true} without a\n  reservation key as none): review 80 characterises the helper on the four\n  combinations and the clients' writes; the Owner rules at P3 acceptance. OQ-P3-5\n  (client DML on user_city_memory_access): P3, Platform packet P4-PLATFORM before\n  launch. OQ-P3-8 mojibake → S-DE. OQ-P3-10 offline policy: accepted. OQ-P3-11\n  and OQ-R79-3: harness notes.\"",
+      "verbatim_source": "P3R79-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md",
+      "evidence_ids": [
+        "EV-JF027-P3R79-RULINGS-20261019",
+        "EV-JF027-P3-REVIEW79-20261019"
+      ],
+      "answers": [
+        "OQ-P3-4",
+        "OQ-P3-5",
+        "OQ-P3-8",
+        "OQ-P3-10",
+        "OQ-P3-11",
+        "OQ-R79-3"
+      ]
+    },
+    {
+      "id": "D-P3-R1-SCOPE",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-19T08:38:54.000Z",
+      "date": "2026-10-19",
+      "author": "Owner",
+      "source": "review 79 bridge",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3R79-RULINGS brief section 2; source: review 79 bridge)",
+      "decision": "D-P3-R1-SCOPE: \"P3-R1 = 187 and 190 re-cut as new files with the SAME versions\n  (20270204120000, 20270207120000) replacing the P3 files on p3-platform through\n  new commits; permitted once because no chain outside this closure has applied\n  them (PRODUCTION NOT_APPLIED) — declared in the record. 186 / 188 / 189\n  untouched. Web companion re-tested with model.ts product steps per\n  D-187-SPEC-3A. R79-3 corrections. Both chains per D-P3-PROOF-2. Next AE after\n  R1 = JF027-P3-INDEPENDENT-REVIEW-80.\"",
+      "verbatim_source": "P3R79-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md",
+      "evidence_ids": [
+        "EV-JF027-P3R79-RULINGS-20261019",
+        "EV-JF027-P3-REVIEW79-20261019"
+      ],
+      "scope_of": "JF027-P3-R1",
+      "next_ae_after": "JF027-P3-INDEPENDENT-REVIEW-80"
+    },
+    {
+      "id": "D-OQ-R79-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-19T08:38:54.000Z",
+      "date": "2026-10-19",
+      "author": "Owner",
+      "source": "review 79 bridge",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3R79-RULINGS brief section 2; source: review 79 bridge)",
+      "decision": "D-OQ-R79-1: \"The production İzmir wall gains its city_id by the 190 backfill\n  (D-190-SPEC-1A).\"",
+      "verbatim_source": "P3R79-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md",
+      "evidence_ids": [
+        "EV-JF027-P3R79-RULINGS-20261019",
+        "EV-JF027-P3-REVIEW79-20261019"
+      ],
+      "answers": "OQ-R79-1"
+    },
+    {
+      "id": "D-OQ-R79-2",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-19T08:38:54.000Z",
+      "date": "2026-10-19",
+      "author": "Owner",
+      "source": "review 79 bridge",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3R79-RULINGS brief section 2; source: review 79 bridge)",
+      "decision": "D-OQ-R79-2: \"CITY_WALL_CONFLICT per D-190-SPEC-1A; the conflicting Event is\n  reported for Owner data repair in Packet C, not altered by 190.\"",
+      "verbatim_source": "P3R79-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md",
+      "evidence_ids": [
+        "EV-JF027-P3R79-RULINGS-20261019",
+        "EV-JF027-P3-REVIEW79-20261019"
+      ],
+      "answers": "OQ-R79-2"
+    },
+    {
+      "id": "D-OQ-R79-4",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-19T08:38:54.000Z",
+      "date": "2026-10-19",
+      "author": "Owner",
+      "source": "review 79 bridge",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P3R79-RULINGS brief section 2; source: review 79 bridge)",
+      "decision": "D-OQ-R79-4: \"Substitute-chain proofs are required before acceptance\n  (D-P3-PROOF-2).\"",
+      "verbatim_source": "P3R79-RULINGS.md sec. 2 (verbatim bullet)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md",
+      "evidence_ids": [
+        "EV-JF027-P3R79-RULINGS-20261019",
+        "EV-JF027-P3-REVIEW79-20261019"
+      ],
+      "answers": "OQ-R79-4"
     }
   ],
   "scope_dispositions": [
@@ -251721,7 +251928,7 @@
   "next_checkpoint": {
     "task_id": "JF-CLOSE-027",
     "check_id": "JF027-P3-R1",
-    "scope": "JF027-P3-R1 (AE track; brief pending, Owner): repair of review 79 R79-2 (187 order on the production chain; Owner ruling on D-187-SPEC (3) first) and R79-1 (190 wall Event geo; Owner ruling on the geo policy), R79-3 corrections; OQ-R79-1..4 to the Owner. PRODUCTION NOT_APPLIED for migrations 121-190.",
+    "scope": "JF027-P3-R1 (AE track; brief issued, P3R79-RULINGS 2026-10-19): repair of review 79 R79-2 (187 order on the production chain; Owner ruling on D-187-SPEC (3) first) and R79-1 (190 wall Event geo; Owner ruling on the geo policy), R79-3 corrections; OQ-R79-1..4 to the Owner. PRODUCTION NOT_APPLIED for migrations 121-190.",
     "decision_dependencies": [
       "D-027S-OQ-ALL",
       "D-027S-F031-FIRST",
@@ -251848,7 +252055,16 @@
       "D-P3-ORDER",
       "D-P3-OUT-OF-SCOPE",
       "D-P3-GAP-CLOSE",
-      "D-P3-OWNER-GATE"
+      "D-P3-OWNER-GATE",
+      "D-R79-RATINGS",
+      "D-187-SPEC-3A",
+      "D-190-SPEC-1A",
+      "D-P3-PROOF-2",
+      "D-R79-CARRY",
+      "D-P3-R1-SCOPE",
+      "D-OQ-R79-1",
+      "D-OQ-R79-2",
+      "D-OQ-R79-4"
     ],
     "rederived_at": "2026-10-19T01:02:36.000Z",
     "rederived_after": "JF027-P3-REVIEW79-REPAIR_REQUIRED",
@@ -254943,7 +255159,7 @@
       "AE": {
         "task_id": "JF-CLOSE-027",
         "check_id": "JF027-P3-R1",
-        "scope": "JF027-P3-R1 (AE track; brief pending, Owner): repair of review 79 R79-2 (187 order on the production chain; Owner ruling on D-187-SPEC (3) first) and R79-1 (190 wall Event geo; Owner ruling on the geo policy), R79-3 corrections; OQ-R79-1..4 to the Owner. PRODUCTION NOT_APPLIED for migrations 121-190.",
+        "scope": "JF027-P3-R1 (AE track; brief issued, P3R79-RULINGS 2026-10-19): repair of review 79 R79-2 (187 order on the production chain; Owner ruling on D-187-SPEC (3) first) and R79-1 (190 wall Event geo; Owner ruling on the geo policy), R79-3 corrections; OQ-R79-1..4 to the Owner. PRODUCTION NOT_APPLIED for migrations 121-190.",
         "decision_dependencies": [
           "D-027S-OQ-ALL",
           "D-027S-F031-FIRST",
@@ -255070,7 +255286,16 @@
           "D-P3-ORDER",
           "D-P3-OUT-OF-SCOPE",
           "D-P3-GAP-CLOSE",
-          "D-P3-OWNER-GATE"
+          "D-P3-OWNER-GATE",
+          "D-R79-RATINGS",
+          "D-187-SPEC-3A",
+          "D-190-SPEC-1A",
+          "D-P3-PROOF-2",
+          "D-R79-CARRY",
+          "D-P3-R1-SCOPE",
+          "D-OQ-R79-1",
+          "D-OQ-R79-2",
+          "D-OQ-R79-4"
         ],
         "check_id_before_20261016_jf027_p2a_start": "JF027-P1-R46-REPAIR-THEN-DELTA-REVIEW",
         "scope_before_20261016_jf027_p2a_start": "JF027-P1 repair pass for review 46: R46-1 (get_event_seat_availability_v5 returns the stored area / seat geometry unfiltered; on plans copied from a venue layout it carries the area capacity, the section key, layout_id and topology_meta: PP-4; build the buyer geometry from an allow-list; add a venue-sourced plan to the 180 proof V10 and the [p1b] plants); the Owner rates R46-1 / R46-2 (R46-2: the legacy upsert rewrites an archived product's keys, observation); then a delta independent review of the repair (174-180 with the repair), then Owner acceptance of P1a and P1b as one (D-P1-MERGED-REVIEW). Pre-rulings recorded: OQ-027-36 (modules: Owner + active Manager; at 180 Owner-only, to implement), OQ-027-37 known limit (P3 / 181), OQ-027-38 P4, OQ-027-39 P2 / P4. PRODUCTION NOT_APPLIED for migrations 121-180. Owner decisions on review 46 recorded (D-R46-1, D-R46-2, D-OQ027-36-IMPL, D-P1A-LOCK-WINDOWS-2, D-P3-RENUMBER): R46-1 / R46-2 rated P4, repaired in 181 with OQ-027-36 (Owner + active Manager modules); 178 lock window joins D-P1A-LOCK-WINDOWS; P3 Platform migrations renumbered 182 / 183.",
@@ -256473,7 +256698,9 @@
         "check_id_before_20261019_review79": "JF027-P3-INDEPENDENT-REVIEW",
         "scope_before_20261019_review79": "JF027-P3-INDEPENDENT-REVIEW (review 79; clean session): independent review of JF027-P3 at Platform p3-platform 1e41d70c (five commits 186-190 on 268f1745: e96c6518 da5373ca 350e546b 66e2fe7c 1e41d70c) and Web p3-web e80eacb4 (one commit on d0f8336d) against D-186-SPEC .. D-190-SPEC, D-187-CLIENT, D-P3-PROOF, D-P3-ORDER; the 24 open-items rows; perf on a quiet bench (D-PERF-BENCH); OQ-P3-n to the Owner. Acceptance per D-P3-OWNER-GATE. PASS IS NOT CLOSURE. PRODUCTION NOT_APPLIED for migrations 121-190.",
         "rederived_at_before_20261019_review79": "2026-10-18T22:58:00.000Z",
-        "rederived_after_before_20261019_review79": "JF027-P3-IMPLEMENTED"
+        "rederived_after_before_20261019_review79": "JF027-P3-IMPLEMENTED",
+        "scope_before_20261019_jf027_p3r79_rulings": "JF027-P3-R1 (AE track; brief pending, Owner): repair of review 79 R79-2 (187 order on the production chain; Owner ruling on D-187-SPEC (3) first) and R79-1 (190 wall Event geo; Owner ruling on the geo policy), R79-3 corrections; OQ-R79-1..4 to the Owner. PRODUCTION NOT_APPLIED for migrations 121-190.",
+        "brief_state_20261019_jf027_p3r79_rulings": "ISSUED (P3-R1 brief issued: P3R79-RULINGS (C:/dev/jf-briefs/P3R79-RULINGS.md, SHA-256 6EA1E5436487926598CA8F0D14FD82BD62FDA4C16E209E436B8D416443C37A62; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md); scope D-P3-R1-SCOPE; specs D-187-SPEC-3A, D-190-SPEC-1A; proof D-P3-PROOF-2)"
       },
       "S": {
         "task_id": "JF-CLOSE-027",
@@ -258876,7 +259103,9 @@
     "check_id_before_20261019_review79": "JF027-P3-INDEPENDENT-REVIEW",
     "scope_before_20261019_review79": "JF027-P3-INDEPENDENT-REVIEW (review 79; clean session): independent review of JF027-P3 at Platform p3-platform 1e41d70c (five commits 186-190 on 268f1745: e96c6518 da5373ca 350e546b 66e2fe7c 1e41d70c) and Web p3-web e80eacb4 (one commit on d0f8336d) against D-186-SPEC .. D-190-SPEC, D-187-CLIENT, D-P3-PROOF, D-P3-ORDER; the 24 open-items rows; perf on a quiet bench (D-PERF-BENCH); OQ-P3-n to the Owner. Acceptance per D-P3-OWNER-GATE. PASS IS NOT CLOSURE. PRODUCTION NOT_APPLIED for migrations 121-190.",
     "rederived_at_before_20261019_review79": "2026-10-18T22:58:00.000Z",
-    "rederived_after_before_20261019_review79": "JF027-P3-IMPLEMENTED"
+    "rederived_after_before_20261019_review79": "JF027-P3-IMPLEMENTED",
+    "scope_before_20261019_jf027_p3r79_rulings": "JF027-P3-R1 (AE track; brief pending, Owner): repair of review 79 R79-2 (187 order on the production chain; Owner ruling on D-187-SPEC (3) first) and R79-1 (190 wall Event geo; Owner ruling on the geo policy), R79-3 corrections; OQ-R79-1..4 to the Owner. PRODUCTION NOT_APPLIED for migrations 121-190.",
+    "brief_state_20261019_jf027_p3r79_rulings": "ISSUED (P3-R1 brief issued: P3R79-RULINGS (C:/dev/jf-briefs/P3R79-RULINGS.md, SHA-256 6EA1E5436487926598CA8F0D14FD82BD62FDA4C16E209E436B8D416443C37A62; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md); scope D-P3-R1-SCOPE; specs D-187-SPEC-3A, D-190-SPEC-1A; proof D-P3-PROOF-2)"
   },
   "uiux_v02_integration": {
     "at": "2026-09-30T08:59:11.551268+00:00",
@@ -266330,5 +266559,6 @@
   "updated_at_before_20261018_jf027_p3": "2026-10-18T18:06:39.000Z",
   "execution_checkpoint_before_20261019_review79": "JF027_P3_IMPLEMENTED_AWAITING_REVIEW79_P_1e41d70c_W_e80eacb4",
   "checkpoint_evidence_before_20261019_review79": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p3-20261018/TASK_RECORD_JF027_P3.md",
-  "updated_at_before_20261019_review79": "2026-10-18T22:58:00.000Z"
+  "updated_at_before_20261019_review79": "2026-10-18T22:58:00.000Z",
+  "updated_at_before_20261019_jf027_p3r79_rulings": "2026-10-19T01:02:36.000Z"
 }
