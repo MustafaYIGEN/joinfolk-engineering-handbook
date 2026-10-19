@@ -4101,3 +4101,86 @@ Effects: D-187-SPEC-3A amends D-187-SPEC (3); D-190-SPEC-1A amends D-190-SPEC; D
 - Findings: R80-1 (proposed P3): A backfilled title-only city_memory wall (the production İzmir shape) keeps no location and geo_required true; client uploads to it are refused EVENT_MISSING_LOCATION on both chains (R79-1 symptom remains for backfilled walls; per D-190-SPEC-1A); R80-2 (proposed P4): P3-R1-PINS dc6d8e76 also changes the manifest sha256 and the runbook PIN of 188 / 189 (file-SHA pins forced by the literal change), not declared in the record; 188 / 189 themselves change only 3 literals on 2 lines each; R80-3 (proposed P4): P3-R1-187 commit message says 55 widened contract tests; counted 53 (52 + runbook contract test); R80-4 (proposed P4): Inline (ii) matches set_event_area_products_v1 on 15 / 15 parity inputs; a non-uuid area_id answers INVALID_EVENT_LAYOUT_AREA {index:null} instead of 22P02; no committed parity test (drift caught only by body-md5 pins); R80-5 (proposed P4): A p_products entry may name an area the same call deletes; accepted, one revision step, mapping silently removed in (iii); R80-6 (proposed P4): Swapping Sold-here products between two existing areas in one call is refused PRODUCT_SECTION_MAPPING_ORPHANED in either entry order (per-entry orphan check in (ii))
 - Open questions: OQ-R80-1: does A-PINS cover the forced file-SHA pins of 188 / 189 (manifest, runbook, contract tests)? | OQ-R80-2: commerce mode reads single-key client patches ({ticketSales:true} / {reservation:true}) as none for all 12 callers incl. 188 public_cta; helper or writers? | OQ-R80-3: substitute-chain buckets should be created by the builder (Packet C harness)
 - P3 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE. No Owner acceptance; task status, accepted heads and G6 unchanged; next AE = JF027-P3-ACCEPT; PRODUCTION NOT_APPLIED for migrations 121-190.
+
+## 2026-10-20 · P3-ACCEPT
+
+AE track (§4: D track; D-LEDGER-EOL-LEGACY-6: S track) - OWNER_DECISION_RECORDED (Owner, 2026-10-20; brief C:/dev/jf-briefs/P3-ACCEPT.md SHA-256 A358062CEE6ACAB247B7CEFC250EA49737A0DFD4D38DBECD31BB1F1B1A628853; recorded 2026-10-19T19:30:16.000Z). Each id with its full text, verbatim from the brief.
+
+### §2 Owner acceptance
+
+- D-P3-OWNER-ACCEPTANCE:
+  > **D-P3-OWNER-ACCEPTANCE** — P3 (migrations 186–190 at versions 20270203120000…20270207120000, Platform `120409cc`; Web model.ts order at `0a7a1206`) is ACCEPTED by the Owner on the basis of review 79 (REPAIR_REQUIRED, ruled by D-R79-RATINGS/D-R79-CARRY), P3-R1 (record 873EBC3D…4838C) and review 80 (PASS, 0 P1, 0 P2, 1 P3, 5 P4, both chains per D-P3-PROOF-2). P3 ledger status → `ACCEPTED_BY_OWNER`. Implementer PASS and reviewer PASS were not closure; this ruling is. PRODUCTION NOT_APPLIED for migrations 121–190 remains in force; production apply is rehearsed in Packet C.
+- D-G6-MINIMUMS-7:
+  > **D-G6-MINIMUMS-7** — supersedes D-G6-CLIENT-MINIMUMS-6 for the Platform line only: Platform ≥ `120409cc` (final-integrated-platform-v1 integration of p3-platform is a Packet C step; until then the minimum names the p3-platform head). Web ≥ `d0f8336d`, Mobile ≥ `5f269b42` unchanged. Web `0a7a1206` (p3-web) is the base for the D-2 packet, not a G6 minimum yet. G6 still not reached while S-FEED-CHIP-1 is open.
+- D-P3-R1-PINS:
+  > **D-P3-R1-PINS** — records the Owner's P3-R1 choice (option 3): a separate commit `P3-R1-PINS` (`dc6d8e76`) changing the `save_event_area_plan_v2` body-md5 literal in 188 and 189 (3 literals on 2 lines per file) **and the pin files that follow necessarily from it** (the two contract-test constants, the manifest SHA and the runbook PIN for 188/189). D-P3-R1-SCOPE's "byte-identical 188/189" is read with this exception. Answers OQ-R80-1: yes, A-PINS covers those four files. R80-2 rated P4, no action; the two undeclared pin files are a record omission, not a scope breach.
+
+### §3 Rulings on review-80 findings and open questions
+
+- D-OQ-R80-1:
+  > - **D-OQ-R80-1 (R80-1, P3 → fix, not in P3)** — Backfilled walls (title-matched by 190's backfill) receive `city_id` but keep `location_lat/lng` null, so uploads refuse EVENT_MISSING_LOCATION. 190 is **not** re-cut. Fix is **migration 191** in P4-PLATFORM: "backfilled city walls take the city's lat/lng/radius where their own location is null", forward-only, proven on both chains with R80-1's seed as the behaviour row. Packet C's production data step additionally verifies the production İzmir wall after 190+191 (upload at city centre succeeds). Closes OQ-P3R1-2 as "fix scheduled".
+- D-OQ-R80-2:
+  > - **D-OQ-R80-2 (R80-3, P4)** — commit message 55 vs actual 53: noted, history append-only, no action.
+- D-OQ-R80-3:
+  > - **D-OQ-R80-3 (R80-4, P4)** — inline product path vs `set_event_area_products_v1`: parity 15/15 accepted; the non-uuid difference (22P02 vs INVALID_EVENT_LAYOUT_AREA {index:null}) is accepted as the inline path's contract. P4-PLATFORM adds a committed parity test over the same 15 inputs so a later change to the function cannot drift silently. Closes OQ-P3R1-4.
+- D-OQ-R80-4:
+  > - **D-OQ-R80-4 (R80-5, P4)** — a `p_products` entry naming an area deleted in the same call is accepted, counted as a revision step and dropped in (iii). Documented as current behaviour; not refused. `model.ts` must not emit such entries (D-187-CLIENT already orders deletes last); a client test asserting that is added with the D-2 packet.
+- D-OQ-R80-5:
+  > - **D-OQ-R80-5 (R80-6, P4)** — swapping Sold-here products between two areas in one call refuses PRODUCT_SECTION_MAPPING_ORPHANED. The editor has no swap action today (AREA-EDITOR-INV §C: Sold-here edit affordance is disabled), so unreachable. Carried to S-DE with the note "if a swap action is ever added, (ii) must evaluate the orphan rule on the end state".
+- D-OQ-P3R1-3:
+  > - **D-OQ-P3R1-3** — CITY_WALL_CONFLICT for *any* system-managed Event holding the city's slot (not only non-wall Events) is accepted as the rule; clients cannot create such Events, so no adoption path is needed. D-190-SPEC-1A is read accordingly.
+- D-LEDGER-EOL-LEGACY-6:
+  > **D-LEDGER-EOL-LEGACY-6** — the six legacy CRLF ledger files identified in S-OPS-2A stay CRLF (history is append-only; renormalising would rewrite bytes). `.gitattributes` `release/joinfolk-v3-closure/** -text` governs every file written from 2026-10-18 on. Record the six file names from the S-OPS-2A record.
+
+Dispositions in §3 (verbatim, not new ids):
+
+  > - **OQ-P3R1-1** closed (9 entries, numbered, no duplicate). **OQ-P3R1-5/6/7** closed as harness notes (substitute chain has no buckets unless added; two 028E rows depend on skip-set objects; identical at 185) — recorded in the P3 node's harness section, no action.
+  > - **OQ-R80-2, OQ-R80-3** (text in FINDINGS_80.md): quote each verbatim in the record; status `carried · Owner to rule at SFEED-RULINGS`. Do not close them.
+  > - **Commerce-mode helper (D-R79-CARRY, OQ-P3-4)**: if INDEPENDENT_REVIEW_80.md contains its characterisation (§4 "A-6" of the review-80 brief), quote the branch list in the record and set OQ-P3-4 `carried · Owner to rule at P4-PLATFORM rulings`; if absent, record "not characterised in review 80 → P4-PLATFORM characterises before changing".
+  > - **Remaining OQ-P3-3..11 and OQ-R79-5**: list each with its current status from the P3 node. Already-ruled ones (OQ-P3-5 → P4-PLATFORM, OQ-P3-8 → S-DE, OQ-P3-10 accepted) stay as ruled. Any other still-open one: status `carried · Owner-pending` with its target packet from D-R79-CARRY; none is closed by this session.
+
+### §4 Pending-record addenda from the design track
+
+- D-AREA-INV-1:
+  > - **D-AREA-INV-1** — AREA-EDITOR-INV (inventory sha `00DBFF5234E88DDA8D500A53787D8CEE397E9D05B72F496D621B532F4D82A580`, evidence `area-editor-inv-20261019`) establishes that non-sellable landmark areas (feature_kind stage/bar/entrance/exit/toilet/…) are supported by editor and server (P187:594-613, P174:218-219). No Platform or editor change for landmarks.
+- D-D2-V5:
+  > - **D-D2-V5** (mandatory, D-2 packet) — Mobile buyer map moves from `get_event_seat_availability_v3` (area select) / v4 (exact seat) to **v5**: reads feature_kind, colour and flat geometry; `snapshot.source_geometry` null-safe (area-select.tsx:455); feature areas drawn, not selectable. Acceptance: a plan with stage/bar/entrance built in the editor renders with the same shapes on Mobile (e2e).
+- D-D2-PRICE-TIER:
+  > - **D-D2-PRICE-TIER** (D-2) — area fills by effective price tier + price legend on the Mobile overview; seat-status legend unchanged.
+- D-D5-PHONE-PREVIEW:
+  > - **D-D5-PHONE-PREVIEW** (D-5) — editor gains a 390 px preview mode; area-name headers render in buyer preview too (PlanCanvas.tsx:417-422 mode guard lifted); single-selection inspector gains the colour field.
+- D-UNDERLAY-SDE:
+  > - **D-UNDERLAY-SDE** — venue floor-plan underlay is S-DE (post-launch).
+- D-DESIGN-D9:
+  > - **D-9 package** — `jf027-d9-design-v1_0-20261019.zip` SHA-256 `93610BFA8DC09B7BE156D1CD02A4855DEB0079A4FBADE3097E12ED0293B2053C` (18 files; `DESIGN_SPEC_D9.md` `1FE39B85E7BF6542F52CA11C8AFF678A42A487CC3106361FAE0BAF6A368168D9`) is the Owner-approved design for Mesajlar, Engellenenler, Bildirimler, Şehir seç, Mekanlar, Dashboard Rezervasyonlar/Ekip/Mesajlar and the D-8 icon map (§9). Record as **D-DESIGN-D9**. The v1.4 package (zip `EF820AF65AD85B1C62693CABA2CA14A217C9366B1DEE5A9A8F3E04B11AA12C97`, spec `87E9DD67DFF3298411BE2E327F62A69FECBB7E37035B33C34CFAFD10868C1996`) is **D-DESIGN-D4D7**. Their §8 mechanics rulings (D-FEED-1, D-MEDIA-1, D-EDITOR-REMOVAL, D-VIEWER-1, D-UGC-REPORT-FLOW-DESIGN, D-CITY-WALL-CLIENT, D-VIDEO-STATES, D-RELIC-NAMES) are recorded at SFEED-RULINGS, not here.
+- D-DESIGN-D4D7:
+  > - **D-9 package** — `jf027-d9-design-v1_0-20261019.zip` SHA-256 `93610BFA8DC09B7BE156D1CD02A4855DEB0079A4FBADE3097E12ED0293B2053C` (18 files; `DESIGN_SPEC_D9.md` `1FE39B85E7BF6542F52CA11C8AFF678A42A487CC3106361FAE0BAF6A368168D9`) is the Owner-approved design for Mesajlar, Engellenenler, Bildirimler, Şehir seç, Mekanlar, Dashboard Rezervasyonlar/Ekip/Mesajlar and the D-8 icon map (§9). Record as **D-DESIGN-D9**. The v1.4 package (zip `EF820AF65AD85B1C62693CABA2CA14A217C9366B1DEE5A9A8F3E04B11AA12C97`, spec `87E9DD67DFF3298411BE2E327F62A69FECBB7E37035B33C34CFAFD10868C1996`) is **D-DESIGN-D4D7**. Their §8 mechanics rulings (D-FEED-1, D-MEDIA-1, D-EDITOR-REMOVAL, D-VIEWER-1, D-UGC-REPORT-FLOW-DESIGN, D-CITY-WALL-CLIENT, D-VIDEO-STATES, D-RELIC-NAMES) are recorded at SFEED-RULINGS, not here.
+
+### As recorded
+
+- D-LEDGER-EOL-LEGACY-6 legacy files (S-OPS-2B record lines 28-30; the S-OPS-2A record has no CRLF list): DECISIONS.md, DELEGATED_CONTRACTS.md, HANDOFF.md, MASTER_PLAN.md, SOURCE_AND_CLEANUP_MAP.json, UX_CONTRACT.md.
+- OQ-R80-2 (FINDINGS_80.md, verbatim; carried · Owner to rule at SFEED-RULINGS):
+  > - **OQ-R80-2 (A-6 / OQ-P3-4, D-R79-CARRY).** `_event_commerce_mode_v1` (body 1698c5e9, both chains) reads `{ticketSales: true}` without a reservation key as `none`. It also reads `{reservation: true}` without a ticketSales key as `none`. Web (ModulesPage, useToggleEventModule) and Mobile (HostEventControlCard) send single-key patches. set_event_modules_v1 stores them as given, and clear_event_module_v1 removes a key. So `{ticketSales: true}` is the normal stored state after a host first enables ticket sales. All 12 callers see `none` for such an Event, and so does 188's get_event_share (public_cta none). Should the helper treat a missing opposite key as false, or should the writers store both keys? Needs the Owner.
+- OQ-R80-3 (FINDINGS_80.md, verbatim; carried · Owner to rule at SFEED-RULINGS):
+  > - **OQ-R80-3 (harness).** The substitute chain's Storage buckets. I created them through the real Storage API on 'postgres' before the f185 template, where P3-R1 used an SQL insert. The f185 catalogue is EQUAL either way. Should the review-79 / P3-R1 builder create them itself for Packet C?
+- Commerce-mode helper: characterised in review 80; branch list quoted from INDEPENDENT_REVIEW_80.md; OQ-P3-4 carried · Owner to rule at P4-PLATFORM rulings:
+  > - **A-6 / OQ-P3-4 (commerce-mode helper at HEAD, body 1698c5e9).**
+  >   - Input: p_event_id. It reads `event_modules.modules` of that Event and returns text.
+  >   - Branches use jsonb equality with `'true'::jsonb`. A missing key gives NULL, which makes the "not true" test NULL:
+  >     - no row: NULL;
+  >     - `{}`: none;
+  >     - `{ticketSales: true}`: **none**;
+  >     - `{ticketSales: true, reservation: false}`: ticket_sales_only;
+  >     - `{reservation: true}`: **none**;
+  >     - `{ticketSales: false, reservation: true}`: reservation_only;
+  >     - both true: illegal_dual_mode;
+  >     - `{ticketSales: false}`: none; both false: none;
+  >     - `{ticketSales: "true"}` (a string): none.
+  >   - Writers: set_event_modules_v1 stores the client's patch as given, and clear_event_module_v1 removes a key. Web's ModulesPage / useToggleEventModule and Mobile's HostEventControlCard send single-key patches. Only Web's "switch" dialog sends both keys.
+  >   - Callers (12): _event_publish_readiness_guard_v1, _upsert_event_ticket_product_internal_v1, _event_plan_assert_editor_v1, create_reservation_v2, _event_product_assert_writer_v1, resnapshot_event_layout_v2, _event_publish_readiness_v2, snapshot_venue_layout_for_event_v2, **get_event_share (188, line 396, `COALESCE(..., 'none')`)**, transition_event_status_v2, request_ticket_v2, transition_event_status_v3.
+  >   - 186's create_commerce_order_v2 has no direct call.
+  >   - 188's public_cta per shape: tickets only for ts true + res false; reservation only for ts false + res true; none otherwise, with public_cta_source = the mode. OQ-R80-2 goes to the Owner (D-R79-CARRY).
+- OQ statuses: OQ-R80-1: closed: answered yes by D-P3-R1-PINS (A-PINS covers the four pin files) | OQ-R80-2: carried · Owner to rule at SFEED-RULINGS | OQ-R80-3: carried · Owner to rule at SFEED-RULINGS | OQ-P3R1-1: closed (9 entries, numbered, no duplicate) | OQ-P3R1-2: closed as "fix scheduled" (D-OQ-R80-1: migration 191 in P4-PLATFORM; Packet C verifies the production İzmir wall) | OQ-P3R1-3: closed by D-OQ-P3R1-3 (CITY_WALL_CONFLICT for any system-managed holder accepted) | OQ-P3R1-4: closed by D-OQ-R80-3 (parity accepted; committed parity test in P4-PLATFORM) | OQ-P3R1-5: closed as harness note (substitute chain has no buckets unless added) | OQ-P3R1-6: closed as harness note (two 028E rows depend on skip-set objects) | OQ-P3R1-7: closed as harness note (identical at 185) | OQ-P3-3: carried · Owner-pending (target packet: not named in D-R79-CARRY) | OQ-P3-4: carried · Owner to rule at P4-PLATFORM rulings (characterised in review 80, A-6) | OQ-P3-5: ruled (D-R79-CARRY): P3, Platform packet P4-PLATFORM before launch | OQ-P3-6: carried · Owner-pending (target packet: not named in D-R79-CARRY) | OQ-P3-7: carried · Owner-pending (target packet: not named in D-R79-CARRY) | OQ-P3-8: ruled (D-R79-CARRY): mojibake -> S-DE | OQ-P3-9: carried · Owner-pending (target packet: not named in D-R79-CARRY) | OQ-P3-10: ruled (D-R79-CARRY): offline policy accepted | OQ-P3-11: ruled (D-R79-CARRY): harness note | OQ-R79-5: ruled (D-R79-RATINGS): one 567 ms sample with two clean 54/54 re-runs accepted under D-PERF-BENCH; not a finding.
+- Findings: R80-1: P3 -> fix in migration 191 (P4-PLATFORM), 190 not re-cut (D-OQ-R80-1) | R80-2: P4, no action; record omission, not a scope breach (D-P3-R1-PINS) | R80-3: P4, noted, history append-only, no action (D-OQ-R80-2) | R80-4: P4, parity 15/15 accepted; parity test added in P4-PLATFORM (D-OQ-R80-3) | R80-5: P4, documented as current behaviour; client test with the D-2 packet (D-OQ-R80-4) | R80-6: P4, unreachable today; carried to S-DE with the end-state note (D-OQ-R80-5).
+
+Effects: P3 ACCEPTED_BY_OWNER at Platform p3-platform 120409cc (1e41d70c + 9e6a8381 / dc6d8e76 / 120409cc) and Web p3-web 0a7a1206 (on e80eacb4); G6 proof leaf -> Platform >= 120409cc, Web >= d0f8336d, Mobile >= 5f269b42 (D-G6-MINIMUMS-7; G6 NOT_DONE, not reached while S-FEED-CHIP-1 is open); next AE = SFEED-RULINGS; accepted-head leaves and task statuses unchanged; final-integrated-platform-v1 not touched (Packet C). PRODUCTION NOT_APPLIED for migrations 121-190. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-accept-20261020/OWNER_DECISIONS_P3_ACCEPT.md (SHA-256 567679C0AE9CB6C78079CABB4F0554107676054506FE7795C068B9EDCD16E0A1)
