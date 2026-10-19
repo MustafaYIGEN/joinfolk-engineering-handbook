@@ -4472,3 +4472,11 @@ P3-RULINGS recorded (AE track): 13 Owner decisions for P3 = migrations 186-190 (
 - Report: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review79-20261019/INDEPENDENT_REVIEW_79.md (SHA-256 65CC50F13C13492CB32F5BAE2EB596BDAF50087663826675D4F7ECD7346DD65C); evidence C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review79-20261019.
 
 P3R79-RULINGS recorded (AE track): 9 Owner decisions after review 79 (D-R79-RATINGS, D-187-SPEC-3A, D-190-SPEC-1A, D-P3-PROOF-2, D-R79-CARRY, D-P3-R1-SCOPE, D-OQ-R79-1, D-OQ-R79-2, D-OQ-R79-4; source "review 79 bridge"); EV-JF027-P3R79-RULINGS-20261019 registered; AE pointer JF027-P3-R1 brief issued (P3R79-RULINGS; next AE after R1 = JF027-P3-INDEPENDENT-REVIEW-80 per D-P3-R1-SCOPE); P3 stays REPAIR_REQUIRED; no status, accepted head or G6 change; PRODUCTION NOT_APPLIED for migrations 121-190.
+
+# HANDOFF - JF-CLOSE-027 JF027-P3-R1 implemented (AE track, 2026-10-19)
+
+- Platform p3-platform 9e6a8381 dc6d8e76 120409cc (three commits on 1e41d70c); Web p3-web 0a7a1206 (one commit on e80eacb4). P3 stays REPAIR_REQUIRED. PASS IS NOT CLOSURE. No sub-agents.
+- Proofs: both chains: 187 38/38, 190 18/18 behaviour rows; review-79 repro 6/6; timing w/f 237.8/221.2, 295.2/295.2, 3.9/3.6, split 324.7/349.7 ms; 028E [p3-*] 51/51 per chain; contracts 1,207 (same 3 prior failures); Web 618 / 899 / 114, flows 14/14 both worlds, P max 291 / 355 ms
+- Open: OQ-P3R1-1, OQ-P3R1-2, OQ-P3R1-3, OQ-P3R1-4, OQ-P3R1-5, OQ-P3R1-6, OQ-P3R1-7 (record).
+- Next: JF027-P3-INDEPENDENT-REVIEW-80 (review 80; clean session): independent review of JF027-P3-R1 at Platform p3-platform 120409cc (three commits on 1e41d70c: 9e6a8381 dc6d8e76 120409cc) and Web p3-web 0a7a1206 (one commit on e80eacb4) against D-187-SPEC-3A, D-190-SPEC-1A, D-P3-PROOF-2 (both chains), D-P3-R1-SCOPE (the declared 188 / 189 hash-pin commit), D-R79-CARRY (OQ-P3-4 characterisation); OQ-P3R1-n to the Owner. PASS IS NOT CLOSURE. PRODUCTION NOT_APPLIED for migrations 121-190.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p3-r1-20261019/TASK_RECORD_JF027_P3_R1.md (SHA-256 873EBC3D02572D1E598D7E3C1837E70667A739AA2D9E3DE4CDE7527A60B4838C)

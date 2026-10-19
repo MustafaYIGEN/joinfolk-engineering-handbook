@@ -4087,3 +4087,10 @@ Owner decisions (verbatim, P3R79-RULINGS.md sec. 2):
   >   (D-P3-PROOF-2)."
 
 Effects: D-187-SPEC-3A amends D-187-SPEC (3); D-190-SPEC-1A amends D-190-SPEC; D-P3-PROOF-2 amends D-P3-PROOF; evidence EV-JF027-P3R79-RULINGS-20261019 registered; AE pointer JF027-P3-R1 brief issued (next AE after R1 = JF027-P3-INDEPENDENT-REVIEW-80). P3 stays REPAIR_REQUIRED; task statuses, accepted heads, G6 and execution checkpoint unchanged. PRODUCTION NOT_APPLIED for migrations 121-190. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md (SHA-256 38A61209DCB4779B9ADA4B0348F5A7F3E2B0BE99B433EB20CCA79BB32C3DB9A5)
+
+## AE track: JF027-P3-R1 implemented (implementation note, not an Owner decision; 2026-10-19T12:50:59.000Z)
+
+- D-187-SPEC-3A / D-190-SPEC-1A at Platform p3-platform (on 1e41d70c): P3-R1-187 9e6a838192d85bcc438bcfd36e20f0d6eff05dfa, P3-R1-PINS dc6d8e7600d4440c7a037d452845b513788e47ff, P3-R1-190 120409cc6e7897d403128b9371a962f8850cc276. D-187-CLIENT companion at Web p3-web 0a7a1206be19d11eb0a70a7c7ec53ab829711669 (on e80eacb4). P3 stays REPAIR_REQUIRED; next AE JF027-P3-INDEPENDENT-REVIEW-80.
+- Declared: 187 and 190 re-cut as new files under the same versions (the P3 files deleted, D-P3-R1-SCOPE); the 188 / 189 save_event_area_plan_v2 hash literal moved in its own commit P3-R1-PINS (Owner answer in session, 2026-10-19).
+- No acceptance: task statuses, accepted heads and G6 unchanged. Open questions: OQ-P3R1-1, OQ-P3R1-2, OQ-P3R1-3, OQ-P3R1-4, OQ-P3R1-5, OQ-P3R1-6, OQ-P3R1-7.
+- Record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p3-r1-20261019/TASK_RECORD_JF027_P3_R1.md (SHA-256 873EBC3D02572D1E598D7E3C1837E70667A739AA2D9E3DE4CDE7527A60B4838C). PRODUCTION NOT_APPLIED for migrations 121-190.

@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-19T08:38:54.000Z",
+  "updated_at": "2026-10-19T12:50:59.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33508,6 +33508,13 @@
           "status": "OPEN",
           "reason": "Independent review 79 of JF027-P3 (Platform 1e41d70c, Web e80eacb4): REPAIR_REQUIRED. Findings R79-2 (P2, repair: one-call split / merge of an area with a Sold-here product refused PRODUCT_AREA_MAPPING_FAILED on the production-order (TEST_ONLY-substitute) chain), R79-1 (P3, repair: a wall opened by open_city_wall_v1 refuses every client upload: geo_required with no location), R79-3 (P4: record / comment / ledger accuracy). Everything else verified: chains, 186 Step 0 and (a)+(d), A-1 cells pass on the substitute chain (O02, R04 MA), 187 own tests 30/30 and timing on a quiet bench, 188, 189 matrix and lock re-check, 028E, contracts, Web suites, gates, flows and own probes. P3 -> REPAIR_REQUIRED; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-190.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review79-20261019/INDEPENDENT_REVIEW_79.md"
+        },
+        {
+          "at": "2026-10-19T12:50:59.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-P3-R1 implemented: Platform p3-platform 9e6a8381 dc6d8e76 120409cc and Web p3-web 0a7a1206; P3 stays REPAIR_REQUIRED; next AE JF027-P3-INDEPENDENT-REVIEW-80; task status, accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-190.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p3-r1-20261019/TASK_RECORD_JF027_P3_R1.md"
         }
       ],
       "execution_subgates": [
@@ -47402,7 +47409,7 @@
         ],
         "proofs": {
           "chain": "baseline v3 + manifest through 128 (10 skips) + runbook 129..185 -> w185 catalogue EQUAL review-59 w185 (9,562 rows); per N 186..190: wN rc 0, rN REAPPLY rc 0, tN first / second EQUAL gN, two-back refused (exit 2, DB unchanged)",
-          "028e": "one state row per migration (68 -> 73 ok; 6 vault / pg_net rows fail on every local DB); plants 7 / 14 / 8 / 9 / 11 = 49 [p3-*]; full battery run 3 on w190: 410 plants, 401 caught, 0 missed, 8 not applicable, 0 plant errors",
+          "028e": "one state row per migration (67 -> 72 ok; corrected by P3-R1, R79-3a; 6 vault / pg_net rows fail on every local DB); plants 7 / 14 / 8 / 9 / 11 = 49 [p3-*]; full battery run 3 on w190: 410 plants, 401 caught, 0 missed, 8 not applicable, 0 plant errors",
           "contracts": "LF exports: 1e41d70c 146 files 1,206 pass; 268f1745 141 files 1,162 pass; the same 3 pre-existing failing files on both; manifest validator PASS (190 executable)",
           "behaviour": "every behaviour file at 1e41d70c on w185 and w190: P3 files 186 9/10 (O02 OQ-P3-1), 187 26/26, 188 14/14, 189 30/31 (R04 MA OQ-P3-2), 190 13/13; every other failing row identical on w185 (pre-existing)",
           "timing_187": "quiet bench, 5 samples: 500 seat updates 215.4 ms (<= 500), 601-op move 282.8 ms (<= 1,000), replay 3.8 ms (<= 50); one UPDATE statement per call; v1 same 500: 6,151 ms (report)",
@@ -47411,7 +47418,8 @@
           "city_walls_190": "concurrency: one Event, one row; backfill 2, reapply 0; duplicates 0 (idx_events_one_per_city); relic award fires; GAP-13 privileges traced",
           "web_suites": "clean clone e80eacb: dashboard typecheck 0, node 618/618 (PG 4/4), vitest 898 pass / 11 skip; web typecheck 0, suite 114 / 0 fail / 1 skip (pre-existing); test names vs d0f8336d PASS (11 declared removals, 2 renames)",
           "web_gates": "scanners AE 0 / outside 0; type-checker sweep AE 0 (T 3 pinned outside area-plan); production build guard (fake governed pair): B refused, A built and verified, 0 production-reference hits",
-          "e2e": "flows.mjs 9/9; flows-r1 A-N 14/14 151/151; flows-p2b 17/17 190/190; flow P 54 samples 199-338 ms (0 over 500; quiet bench CPU 9.8 %); review-75 probes P1 + U7a-d + U7d-replay 6/6 31/31 (P1 no partial / no overwrite; U7d applied once, one undo entry; U7d-replay replayed true)"
+          "e2e": "flows.mjs 9/9; flows-r1 A-N 14/14 151/151; flows-p2b 17/17 190/190; flow P 54 samples 199-338 ms (0 over 500; quiet bench CPU 9.8 %); review-75 probes P1 + U7a-d + U7d-replay 6/6 31/31 (P1 no partial / no overwrite; U7d applied once, one undo entry; U7d-replay replayed true)",
+          "028e_before_20261019_jf027_p3_r1": "one state row per migration (68 -> 73 ok; 6 vault / pg_net rows fail on every local DB); plants 7 / 14 / 8 / 9 / 11 = 49 [p3-*]; full battery run 3 on w190: 410 plants, 401 caught, 0 missed, 8 not applicable, 0 plant errors"
         },
         "open_questions": {
           "OQ-P3-1": "O02 fails on the 10-skip chain (legacy order body c0154758; plan-reading body in skipped 20261116120000)",
@@ -47453,7 +47461,123 @@
             "R79-1"
           ],
           "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review79-20261019/INDEPENDENT_REVIEW_79.md"
-        }
+        },
+        "p3_r1_20261019": {
+          "at": "2026-10-19T12:50:59.000Z",
+          "packet": "JF027-P3-R1 (AE track): repair of review 79 (R79-2 187 re-cut, R79-1 190 re-cut, R79-3 corrections) + Web companion",
+          "state_of_p3": "REPAIR_REQUIRED (unchanged; review 80 next)",
+          "platform": {
+            "branch": "p3-platform",
+            "worktree": "C:/dev/joinfolk-worktrees/p3-platform",
+            "base": "1e41d70cacce78f230d2f326f1a566a915aae3fb",
+            "commits": {
+              "187": "9e6a838192d85bcc438bcfd36e20f0d6eff05dfa",
+              "pins_188_189": "dc6d8e7600d4440c7a037d452845b513788e47ff",
+              "190": "120409cc6e7897d403128b9371a962f8850cc276"
+            },
+            "subjects": [
+              "P3-R1-187: atomic plan save v2 re-cut: products before the area deletes (D-187-SPEC-3A; R79-2)",
+              "P3-R1-PINS: 188 / 189 pin the re-cut save_event_area_plan_v2 body (hash literal only)",
+              "P3-R1-190: city walls re-cut: wall Event at the city, CITY_WALL_CONFLICT, title backfill (D-190-SPEC-1A; R79-1)"
+            ],
+            "diffstat": "71 files changed, 699 insertions(+), 240 deletions(-)",
+            "files": {
+              "187": {
+                "old": "20270204120000_atomic_multi_op_area_plan_save_v2_set_based_seat_update_and_idempotent_request_key_v1.sql (deleted)",
+                "old_sha256_lf": "04E8836803391B9F4EA328C544B4AAFEE894EC4053402904454601DD41D44A8B",
+                "new": "20270204120000_atomic_multi_op_area_plan_save_v2_with_products_before_area_deletes_v1.sql",
+                "new_sha256_lf": "7611241F0E56E23AE7EB4F9BA7F8D9D035D923FC1EBFA25DCAD081B61E62ED53",
+                "v2_md5": "54748df1b8823bae9806c33523648cd0 -> 9721524e6dd5b8eaee7099a5ee51c2c1"
+              },
+              "188": {
+                "sha256_lf": "B627278388FF43EE5D7AFAEDFC93D9911AB7183327775363ABD342F1D608D7B4 -> 3B537FB907E96B247EE37A5CB392A96332632612DC3C1764D0BAB69AE7FBBBE5",
+                "change": "v2 md5 literal only (3 on 2 lines)"
+              },
+              "189": {
+                "sha256_lf": "AB71DEE320DDA2E7771BC7771C6F86FC14BC8A34FCEE97B7F819852A88AC5095 -> 88BB204D3143F1EA87A6690D37E7A3E4E71CD5A392113B42B6532B77BC45B046",
+                "change": "v2 md5 literal only (3 on 2 lines)"
+              },
+              "190": {
+                "old": "20270207120000_city_walls_one_wall_event_per_city_v1.sql (deleted)",
+                "old_sha256_lf": "B9B2DAADE1B0813C1522A705E9839650B7BDC4DD682C08648F392A6E3D14D970",
+                "new": "20270207120000_city_walls_one_wall_event_per_city_located_at_the_city_v1.sql",
+                "new_sha256_lf": "30FE3256F5CA261B852952BEFD65609F8124053852866F7B84EAD7624F9B8E14",
+                "open_city_wall_v1_md5": "b12b8d9fbb56bc01f8d75cba24034a6c -> 5da821b00a2e5b575e6ebbe6c05b8b82",
+                "audit_v6_md5": "6cfd55355ca29b995de479cf1517af48 -> fd976141600cfe7fb0b0f023bf5b4e46"
+              },
+              "186": "byte-identical to 1e41d70c"
+            }
+          },
+          "web": {
+            "branch": "p3-web",
+            "worktree": "C:/dev/joinfolk-worktrees/p3-web",
+            "base": "e80eacb4d29497b84b9a8a3f65c9b088845803cc",
+            "commit": "0a7a1206be19d11eb0a70a7c7ec53ab829711669",
+            "subject": "P3-R1-187-CLIENT: Sold-here steps map before they unmap (D-187-SPEC-3A); api.ts names the re-cut 187",
+            "diffstat": "3 files changed, 33 insertions(+), 8 deletions(-)"
+          },
+          "decisions": [
+            "D-R79-RATINGS",
+            "D-187-SPEC-3A",
+            "D-190-SPEC-1A",
+            "D-P3-PROOF-2",
+            "D-R79-CARRY",
+            "D-P3-R1-SCOPE",
+            "D-OQ-R79-1",
+            "D-OQ-R79-2",
+            "D-OQ-R79-4"
+          ],
+          "owner_answer_in_session": "AskUserQuestion 2026-10-19 before any change: \"Separate pin commit\" (188 / 189 v2 md5 literal only, commit P3-R1-PINS, declared): logs/OWNER_ANSWER_PINS_188_189.txt",
+          "proofs": {
+            "chains": "10-skip: w185 EQUAL review-59 (9,562); per N 186..190 wN/rN rc 0, tN first/second and wN EQUAL gN, two-back refused. Substitute: review 79 builder (2E15FE47...) ported; to 185 OK 139 / TEST_ONLY 2 / NEUTRALIZED 44 / REFUSED 0, f185 EQUAL review 79 f185 (9,719); per N verbatim refuses PREIMAGE_DRIFT, neutralized copy applied, fN/rN/tN EQUAL gN; runbook verbatim refused, DB unchanged. Catalogue after 190: the 185->190 change identical on both chains (+59/-5); w190 vs f190 differences == w185 vs f185 (29 / 186 rows: the skip-set substitutes own objects)",
+            "behaviour": "every behaviour file of 120409cc on w185/w190/f185/f190 (run 2): rows PASS/FAIL 909/24, 983/6, 891/23, 965/5; no new failing cell on either chain; 187 38/38 and 190 18/18 on both chains; 22 cells differ between chains, all identical at 185 (178 unmaps fixture on production order, 10-skip body pins K186/Q189, R04_MA)",
+            "review79_repro": "r79_187_fullchain.py ported: merge / split one call / v1 control: 6/6 PASS (f190 included)",
+            "timing": "w190 / f190 medians: 500 seat_update 237.8 / 221.2 ms; 601-op move 295.2 / 295.2 ms; replay 3.9 / 3.6 ms; split with Sold-here products 324.7 / 349.7 ms (budgets 500 / 1,000 / 50 / 1,000); quiet bench",
+            "190": "located at the city; upload inside the radius succeeds (relic), outside OUT_OF_GEO_RANGE, without coordinates GEO_REQUIRED; CITY_WALL_CONFLICT {city_id, event_id} (also on the concurrent race, no raw 23505); backfill title-only Izmir assigned 1, unmatched 2, reapply writes nothing; both chains",
+            "028e": "10-skip state rows PASS 67..72 (FAIL 6 local); substitute 65..68 (state:186 / :189 pin 10-skip bodies; D-LIFE-5A / RLS fail already at f185); [p3-N] plants 7/14/8/9/13 = 51 caught on each chain, 0 missed; full battery: full battery on w190 (rc=0): plants 412: caught 403, missed 0, not applicable 8, plant errors 0, silence controls passed 1; [p3-*] caught 51; catalogue unchanged by the tool: yes | full battery on f190 (rc=0): plants 412: caught 403, missed 0, not applicable 8, plant errors 0, silence controls passed 1; [p3-*] caught 51; catalogue unchanged by the tool: yes",
+            "contracts": "LF exports: 120409cc 146 files 1,207 pass; 268f1745 141 files 1,162 pass; the same 3 pre-existing failing files; manifest validator exit 0",
+            "web": "clean clone 0a7a1206: typecheck 0, node 618/618, vitest 899 passed / 11 skipped, web 114/0/1; test names +1 / -0; scanners 0; sweep AE 0; production build guard ok; flows-r1 A-N 14/14 151/151 on both worlds (10-skip p3w, substitute p3wf); flow P 19/19 max 291 / 355 ms"
+          },
+          "open_questions": {
+            "OQ-P3R1-1": "R79-3c: the P3 node already listed deviation 4 (index 3, since 2ce7569); numbered copy added, nothing duplicated",
+            "OQ-P3R1-2": "production Izmir wall: city_id assigned by the backfill; its own location / geo_required kept: uploads still refused if it has no location (Packet C data check)",
+            "OQ-P3R1-3": "CITY_WALL_CONFLICT for any other system-managed slot holder (also a city_memory one without a wall row): confirm or rule adoption",
+            "OQ-P3R1-4": "(ii) p_products inline with set_event_area_products_v1 semantics (the function would stamp with p_refuse false before (iv)): confirm the reading",
+            "OQ-P3R1-5": "harness: the substitute chain has no Storage buckets unless created",
+            "OQ-P3R1-6": "harness: 178 unmaps fixture, K186 / 180 O02 replica-role mappings and the 10-skip body pins are not chain-neutral (Packet C)",
+            "OQ-P3R1-7": "harness: 028E D-LIFE-5A audit and RLS-pins rows fail on the substitute chain already at f185"
+          },
+          "deviations": [
+            "188 / 189 hash literal moved in P3-R1-PINS (Owner answer in session) against D-P3-R1-SCOPE \"untouched\"",
+            "D-KEEP-LOGS: f-chain template catalogues overwritten by a case-insensitive name collision; regenerated from the kept templates",
+            "behaviour battery run 1 not counted (substitute chain without Storage buckets; buckets added by SQL); its script overlapped run 2 for 3 minutes on different files",
+            "patch_r1_pins.py run 2 partial write restored by exact reverse replacement",
+            "byte-mirrored worktree inherited from P3 (CRLF working-tree test failure, LF exports pass)",
+            "P3-R1-187 commit message count of widened tests (55) inaccurate (52 + 1), not amended",
+            "ported harness (P3 harness, review 79 builder and repro, substitute-world browser harness)",
+            "browser worlds on p3w / p3wf, not postgres",
+            "dev runs not counted"
+          ],
+          "accepted_heads_and_g6": "unchanged (no acceptance)",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p3-r1-20261019/TASK_RECORD_JF027_P3_R1.md",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p3-r1-20261019",
+          "production": "PRODUCTION NOT_APPLIED for migrations 121-190",
+          "pass_is_not_closure": true,
+          "subagents": 0,
+          "record_sha256": "873EBC3D02572D1E598D7E3C1837E70667A739AA2D9E3DE4CDE7527A60B4838C"
+        },
+        "deviations_numbered_20261019_jf027_p3_r1": [
+          "1. reference worktree write by gen_p3.py run 1, moved out at once",
+          "2. byte-mirrored mixed CRLF / LF checkout (10-skip chain)",
+          "3. Platform commits re-created to fold the 184 writer-set widening into P3-187 (old 663535f0 / 1a1a4e73 / f2e7dac0 / 8866bef9)",
+          "4. D-KEEP-LOGS: contracts run 1 per-file outputs overwritten by run 2",
+          "5. negative-control battery runs 1 and 2 NOT COUNTED (pg_net segfault; script rewritten); run 3 from a git archive",
+          "6. browser world on database p3w (not postgres)",
+          "7. path slips in ported scripts (out/runs moved; clients run 1 failed)",
+          "8. review-75 probes ported to the one call; U7d-replay added; U3 / U4 not re-run",
+          "9. Web node_modules junctions to final-integrated-web-v1"
+        ],
+        "r79_3c_check_20261019_jf027_p3_r1": "R79-3c: the P3 node's deviations list holds the record's deviation 4 (D-KEEP-LOGS: contracts run 1 overwritten) at index 3 since snapshot 2ce7569 (9 entries, not 8); the numbered copy deviations_numbered_20261019_jf027_p3_r1 labels it \"4.\"; no entry duplicated (OQ-P3R1-1)"
       },
       "jf027_p3_independent_review79_20261019_review79": {
         "at": "2026-10-19T01:02:36.000Z",
@@ -127008,7 +127132,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P3_REVIEW79_REPAIR_REQUIRED_P_1e41d70c_W_e80eacb4",
+  "execution_checkpoint": "JF027_P3_R1_IMPLEMENTED_AWAITING_REVIEW80_P_120409cc_W_0a7a1206",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -130255,6 +130379,16 @@
       "change_request": "none",
       "authority": "OWNER_EXPLICIT_MESSAGE (P3R79-RULINGS brief, RECORDS SESSION): D-R79-RATINGS, D-187-SPEC-3A, D-190-SPEC-1A, D-P3-PROOF-2, D-R79-CARRY, D-P3-R1-SCOPE, D-OQ-R79-1, D-OQ-R79-2, D-OQ-R79-4",
       "reason": "Owner rulings after review 79 recorded verbatim (AE track; source review 79 bridge); EV-JF027-P3R79-RULINGS-20261019 registered; AE pointer JF027-P3-R1 brief issued. P3 stays REPAIR_REQUIRED. No status, accepted head, G6 or execution checkpoint change; PRODUCTION NOT_APPLIED for migrations 121-190."
+    },
+    {
+      "at": "2026-10-19T12:50:59.000Z",
+      "kind": "JF027_P3_R1_IMPLEMENTED_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF027-P3-R1 implementer pass (brief P3-R1.md; Owner rulings D-R79-RATINGS, D-187-SPEC-3A, D-190-SPEC-1A, D-P3-PROOF-2, D-R79-CARRY, D-P3-R1-SCOPE, D-OQ-R79-1, D-OQ-R79-2, D-OQ-R79-4)",
+      "reason": "Record the JF027-P3-R1 implementation (Platform 120409cc, Web 0a7a1206); P3 stays REPAIR_REQUIRED; next AE JF027-P3-INDEPENDENT-REVIEW-80 (review 80); AE track; no task status, accepted head or G6 change; PRODUCTION NOT_APPLIED for migrations 121-190."
     }
   ],
   "delegated_decision_policy": {
@@ -146104,7 +146238,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review79-20261019/INDEPENDENT_REVIEW_79.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p3-r1-20261019/TASK_RECORD_JF027_P3_R1.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -251923,12 +252057,174 @@
         "brief_state_20261018_jf027_p3_rulings": "ISSUED (P3 brief issued: P3-RULINGS (C:/dev/jf-briefs/P3-RULINGS.md, SHA-256 29126B9ACCF6743165BC2E714377001D759FBCE20D7C22C73957DAA495D71A26; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md); P3 = migrations 186-190 per D-P3-RENUMBER-7; implementation spec D-186-SPEC .. D-190-SPEC, D-187-CLIENT, D-P3-PROOF, D-P3-ORDER; acceptance gate D-P3-OWNER-GATE)"
       },
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review79-20261019/INDEPENDENT_REVIEW_79.md"
+    },
+    {
+      "at": "2026-10-19T12:50:59.000Z",
+      "previous": "JF027_P3_REVIEW79_REPAIR_REQUIRED_P_1e41d70c_W_e80eacb4",
+      "current": "JF027_P3_R1_IMPLEMENTED_AWAITING_REVIEW80_P_120409cc_W_0a7a1206",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "JF027-P3-R1 implemented at Platform 120409cc / Web 0a7a1206; awaiting independent review 80",
+      "previous_next_checkpoint": {
+        "task_id": "JF-CLOSE-027",
+        "check_id": "JF027-P3-R1",
+        "scope": "JF027-P3-R1 (AE track; brief issued, P3R79-RULINGS 2026-10-19): repair of review 79 R79-2 (187 order on the production chain; Owner ruling on D-187-SPEC (3) first) and R79-1 (190 wall Event geo; Owner ruling on the geo policy), R79-3 corrections; OQ-R79-1..4 to the Owner. PRODUCTION NOT_APPLIED for migrations 121-190.",
+        "decision_dependencies": [
+          "D-027S-OQ-ALL",
+          "D-027S-F031-FIRST",
+          "D-027S-ORDER",
+          "D-LEDGER-TRACKS",
+          "D-027-TRACKS",
+          "D-R47-1",
+          "D-R47-2",
+          "D-R47-3",
+          "D-R47-4",
+          "D-R47-7",
+          "D-R47-5",
+          "D-P1A-LOCK-WINDOWS-3",
+          "D-P3-RENUMBER-2",
+          "D-R48-1",
+          "D-R48-2",
+          "D-R48-3",
+          "D-R48-4",
+          "D-OQ027-P1R3-1",
+          "D-OQ027-P1R3-2",
+          "D-P3-RENUMBER-3",
+          "D-R51-1",
+          "D-R51-2",
+          "D-R51-3",
+          "D-P3-RENUMBER-4",
+          "D-R55-1",
+          "D-R55-2",
+          "D-R55-3",
+          "D-R55-4",
+          "D-185-STAMP-INCREMENTAL",
+          "D-P3-RENUMBER-5",
+          "D-OQ027-P1R6-2",
+          "D-OQ027-P1R6-4",
+          "D-OQ-R59-1",
+          "D-OQ-R59-2",
+          "D-OQ-R59-3",
+          "D-OQ027-P1R6-3",
+          "D-OQ027-P1R6-5",
+          "D-OQ027-P1R6-6",
+          "D-OQ027-P1R6-7",
+          "D-OQ027-P1R6-8",
+          "D-P1-OWNER-ACCEPTANCE",
+          "D-P2A-START",
+          "D-P2A-SAVE-SHAPE",
+          "D-P2A-PREVIEW",
+          "D-P2A-OLD-TOOLS",
+          "D-P2A-BROWSER-RUNNER",
+          "D-P2A-MIDPASS-RATIFIED",
+          "D-OQ027-P2A-1",
+          "D-OQ027-P2A-2",
+          "D-OQ027-P2A-3",
+          "D-OQ027-P2A-4",
+          "D-OQ027-P2A-5",
+          "D-OQ027-P2A-6",
+          "D-R63-1",
+          "D-R63-2",
+          "D-R63-3",
+          "D-R63-4",
+          "D-R63-5",
+          "D-R63-6/7",
+          "D-OQ-R63-2",
+          "D-C02-P2B",
+          "D-DEVIATION-P2A-R1",
+          "D-P2A-CHUNK-200",
+          "D-187-SEAT-BATCH",
+          "D-OQ027-P2A-R1-3..8",
+          "D-OQ027-P2A-R2-1",
+          "D-OQ027-P2A-R2-2",
+          "D-OQ027-P2A-R2-5",
+          "D-R66-1",
+          "D-R66-5",
+          "D-R66-2",
+          "D-R66-3",
+          "D-R66-6",
+          "D-R66-4",
+          "D-R66-7",
+          "D-P2A-ATOMICITY-BAR",
+          "D-187-SCOPE",
+          "D-SUBAGENT-LIMIT",
+          "D-OQ-R3-1",
+          "D-R68-1",
+          "D-R68-2",
+          "D-OQ-R68-1",
+          "D-OQ-R68-4",
+          "D-REVIEW-METHODS-COMMITTED-R68",
+          "D-OQ-R4-1",
+          "D-OQ-R4-2",
+          "D-OQ-R4-3",
+          "D-OQ-R70-1",
+          "D-R70-1",
+          "D-R70-2",
+          "D-P2A-OWNER-ACCEPTANCE",
+          "D-P2B-SCOPE",
+          "D-P2B-OLD-EDITOR",
+          "D-RULINGS-RECORDED",
+          "D-PERF-BENCH",
+          "D-OQ-R73R2-2",
+          "D-R73-1",
+          "D-R73-3",
+          "D-R73-4",
+          "D-R73-5",
+          "D-R73-6",
+          "D-P2B-OWNER-ACCEPTANCE",
+          "D-P2A-CHUNK-100",
+          "D-P2C-SCOPE",
+          "D-G6-WEB-PROPOSAL",
+          "D-187-BEFORE-LAUNCH",
+          "D-PROD-KEY-ROTATION",
+          "D-OQ-R75-3",
+          "D-OQ-R75-5",
+          "D-R75-1",
+          "D-R75-2",
+          "D-G6-CLIENT-MINIMUMS-5",
+          "D-P2C-OWNER-ACCEPTANCE",
+          "D-P3-RENUMBER-7",
+          "D-186-SPEC",
+          "D-187-SPEC",
+          "D-187-CLIENT",
+          "D-188-SPEC",
+          "D-189-SPEC",
+          "D-190-SPEC",
+          "D-OQ-SDB-3-RULED",
+          "D-P3-PROOF",
+          "D-P3-ORDER",
+          "D-P3-OUT-OF-SCOPE",
+          "D-P3-GAP-CLOSE",
+          "D-P3-OWNER-GATE",
+          "D-R79-RATINGS",
+          "D-187-SPEC-3A",
+          "D-190-SPEC-1A",
+          "D-P3-PROOF-2",
+          "D-R79-CARRY",
+          "D-P3-R1-SCOPE",
+          "D-OQ-R79-1",
+          "D-OQ-R79-2",
+          "D-OQ-R79-4"
+        ],
+        "rederived_at": "2026-10-19T01:02:36.000Z",
+        "rederived_after": "JF027-P3-REVIEW79-REPAIR_REQUIRED",
+        "restored_20261008_d022s8_pass2": {
+          "keys": [
+            "scope_before_20261007_f028_03_reacceptance",
+            "check_id_before_20261007_f028_03_reacceptance"
+          ],
+          "source": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-022/d022s8-physical-deletion-20261007/ledger-before/CHECKLIST.json",
+          "reason": "R13-4: dropped by the pass-1 write, not relocated; the review-13 before-copy (taken after pass 1) does not contain them"
+        },
+        "brief_state_20261018_jf027_p3_rulings": "ISSUED (P3 brief issued: P3-RULINGS (C:/dev/jf-briefs/P3-RULINGS.md, SHA-256 29126B9ACCF6743165BC2E714377001D759FBCE20D7C22C73957DAA495D71A26; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md); P3 = migrations 186-190 per D-P3-RENUMBER-7; implementation spec D-186-SPEC .. D-190-SPEC, D-187-CLIENT, D-P3-PROOF, D-P3-ORDER; acceptance gate D-P3-OWNER-GATE)",
+        "brief_state_20261019_jf027_p3r79_rulings": "ISSUED (P3-R1 brief issued: P3R79-RULINGS (C:/dev/jf-briefs/P3R79-RULINGS.md, SHA-256 6EA1E5436487926598CA8F0D14FD82BD62FDA4C16E209E436B8D416443C37A62; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md); scope D-P3-R1-SCOPE; specs D-187-SPEC-3A, D-190-SPEC-1A; proof D-P3-PROOF-2)"
+      },
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p3-r1-20261019/TASK_RECORD_JF027_P3_R1.md"
     }
   ],
   "next_checkpoint": {
     "task_id": "JF-CLOSE-027",
-    "check_id": "JF027-P3-R1",
-    "scope": "JF027-P3-R1 (AE track; brief issued, P3R79-RULINGS 2026-10-19): repair of review 79 R79-2 (187 order on the production chain; Owner ruling on D-187-SPEC (3) first) and R79-1 (190 wall Event geo; Owner ruling on the geo policy), R79-3 corrections; OQ-R79-1..4 to the Owner. PRODUCTION NOT_APPLIED for migrations 121-190.",
+    "check_id": "JF027-P3-INDEPENDENT-REVIEW-80",
+    "scope": "JF027-P3-INDEPENDENT-REVIEW-80 (review 80; clean session): independent review of JF027-P3-R1 at Platform p3-platform 120409cc (three commits on 1e41d70c: 9e6a8381 dc6d8e76 120409cc) and Web p3-web 0a7a1206 (one commit on e80eacb4) against D-187-SPEC-3A, D-190-SPEC-1A, D-P3-PROOF-2 (both chains), D-P3-R1-SCOPE (the declared 188 / 189 hash-pin commit), D-R79-CARRY (OQ-P3-4 characterisation); OQ-P3R1-n to the Owner. PASS IS NOT CLOSURE. PRODUCTION NOT_APPLIED for migrations 121-190.",
     "decision_dependencies": [
       "D-027S-OQ-ALL",
       "D-027S-F031-FIRST",
@@ -252066,8 +252362,8 @@
       "D-OQ-R79-2",
       "D-OQ-R79-4"
     ],
-    "rederived_at": "2026-10-19T01:02:36.000Z",
-    "rederived_after": "JF027-P3-REVIEW79-REPAIR_REQUIRED",
+    "rederived_at": "2026-10-19T12:50:59.000Z",
+    "rederived_after": "JF027-P3-R1-IMPLEMENTED",
     "task_id_before_20261009_p2_rpc_contract": "JF-CLOSE-022",
     "check_id_before_20261009_p2_rpc_contract": "JF-CLOSE-022-NEXT-TASK-SELECTION-PENDING-OWNER-AFTER-D022S8-REACCEPTANCE",
     "scope_before_20261009_p2_rpc_contract": "Selection only (NOT started, NOT chosen): the JF022 D-022S-8 security delta is Owner-reaccepted (D-022-SECURITY-DELTA-OWNER-REACCEPTANCE-D022S8, local only, PRODUCTION NOT_APPLIED for migrations 121-137); Owner selects the next task; recorded follow-ups R18-2..R18-4 (before release candidate), D-022S-OQ-P3-2 client retry (JF-CLOSE-027), R22S-2, R9-3.",
@@ -255158,8 +255454,8 @@
     "next_checkpoint_by_track": {
       "AE": {
         "task_id": "JF-CLOSE-027",
-        "check_id": "JF027-P3-R1",
-        "scope": "JF027-P3-R1 (AE track; brief issued, P3R79-RULINGS 2026-10-19): repair of review 79 R79-2 (187 order on the production chain; Owner ruling on D-187-SPEC (3) first) and R79-1 (190 wall Event geo; Owner ruling on the geo policy), R79-3 corrections; OQ-R79-1..4 to the Owner. PRODUCTION NOT_APPLIED for migrations 121-190.",
+        "check_id": "JF027-P3-INDEPENDENT-REVIEW-80",
+        "scope": "JF027-P3-INDEPENDENT-REVIEW-80 (review 80; clean session): independent review of JF027-P3-R1 at Platform p3-platform 120409cc (three commits on 1e41d70c: 9e6a8381 dc6d8e76 120409cc) and Web p3-web 0a7a1206 (one commit on e80eacb4) against D-187-SPEC-3A, D-190-SPEC-1A, D-P3-PROOF-2 (both chains), D-P3-R1-SCOPE (the declared 188 / 189 hash-pin commit), D-R79-CARRY (OQ-P3-4 characterisation); OQ-P3R1-n to the Owner. PASS IS NOT CLOSURE. PRODUCTION NOT_APPLIED for migrations 121-190.",
         "decision_dependencies": [
           "D-027S-OQ-ALL",
           "D-027S-F031-FIRST",
@@ -255443,8 +255739,8 @@
           "D-P1A-LOCK-WINDOWS-2",
           "D-P3-RENUMBER"
         ],
-        "rederived_at": "2026-10-19T01:02:36.000Z",
-        "rederived_after": "JF027-P3-REVIEW79-REPAIR_REQUIRED",
+        "rederived_at": "2026-10-19T12:50:59.000Z",
+        "rederived_after": "JF027-P3-R1-IMPLEMENTED",
         "check_id_before_20261016_jf027_p2a": "JF027-P2A-WEB-EDITOR-1",
         "scope_before_20261016_jf027_p2a": "JF027-P2A-WEB-EDITOR-1: packet scope per the Owner's P2A brief (C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p2a-20261016/BRIEF_P2A.md, SHA-256 C62A2A79F9E7CB1A7C0C1F76B495E781F523B51A4E35FA0D39A6E11532C4BCBB). PRODUCTION NOT_APPLIED for migrations 121-185.",
         "rederived_at_before_20261016_jf027_p2a": "2026-10-16T00:40:50.000Z",
@@ -256700,7 +256996,11 @@
         "rederived_at_before_20261019_review79": "2026-10-18T22:58:00.000Z",
         "rederived_after_before_20261019_review79": "JF027-P3-IMPLEMENTED",
         "scope_before_20261019_jf027_p3r79_rulings": "JF027-P3-R1 (AE track; brief pending, Owner): repair of review 79 R79-2 (187 order on the production chain; Owner ruling on D-187-SPEC (3) first) and R79-1 (190 wall Event geo; Owner ruling on the geo policy), R79-3 corrections; OQ-R79-1..4 to the Owner. PRODUCTION NOT_APPLIED for migrations 121-190.",
-        "brief_state_20261019_jf027_p3r79_rulings": "ISSUED (P3-R1 brief issued: P3R79-RULINGS (C:/dev/jf-briefs/P3R79-RULINGS.md, SHA-256 6EA1E5436487926598CA8F0D14FD82BD62FDA4C16E209E436B8D416443C37A62; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md); scope D-P3-R1-SCOPE; specs D-187-SPEC-3A, D-190-SPEC-1A; proof D-P3-PROOF-2)"
+        "brief_state_20261019_jf027_p3r79_rulings": "ISSUED (P3-R1 brief issued: P3R79-RULINGS (C:/dev/jf-briefs/P3R79-RULINGS.md, SHA-256 6EA1E5436487926598CA8F0D14FD82BD62FDA4C16E209E436B8D416443C37A62; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md); scope D-P3-R1-SCOPE; specs D-187-SPEC-3A, D-190-SPEC-1A; proof D-P3-PROOF-2)",
+        "check_id_before_20261019_jf027_p3_r1": "JF027-P3-R1",
+        "scope_before_20261019_jf027_p3_r1": "JF027-P3-R1 (AE track; brief issued, P3R79-RULINGS 2026-10-19): repair of review 79 R79-2 (187 order on the production chain; Owner ruling on D-187-SPEC (3) first) and R79-1 (190 wall Event geo; Owner ruling on the geo policy), R79-3 corrections; OQ-R79-1..4 to the Owner. PRODUCTION NOT_APPLIED for migrations 121-190.",
+        "rederived_at_before_20261019_jf027_p3_r1": "2026-10-19T01:02:36.000Z",
+        "rederived_after_before_20261019_jf027_p3_r1": "JF027-P3-REVIEW79-REPAIR_REQUIRED"
       },
       "S": {
         "task_id": "JF-CLOSE-027",
@@ -259105,7 +259405,11 @@
     "rederived_at_before_20261019_review79": "2026-10-18T22:58:00.000Z",
     "rederived_after_before_20261019_review79": "JF027-P3-IMPLEMENTED",
     "scope_before_20261019_jf027_p3r79_rulings": "JF027-P3-R1 (AE track; brief pending, Owner): repair of review 79 R79-2 (187 order on the production chain; Owner ruling on D-187-SPEC (3) first) and R79-1 (190 wall Event geo; Owner ruling on the geo policy), R79-3 corrections; OQ-R79-1..4 to the Owner. PRODUCTION NOT_APPLIED for migrations 121-190.",
-    "brief_state_20261019_jf027_p3r79_rulings": "ISSUED (P3-R1 brief issued: P3R79-RULINGS (C:/dev/jf-briefs/P3R79-RULINGS.md, SHA-256 6EA1E5436487926598CA8F0D14FD82BD62FDA4C16E209E436B8D416443C37A62; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md); scope D-P3-R1-SCOPE; specs D-187-SPEC-3A, D-190-SPEC-1A; proof D-P3-PROOF-2)"
+    "brief_state_20261019_jf027_p3r79_rulings": "ISSUED (P3-R1 brief issued: P3R79-RULINGS (C:/dev/jf-briefs/P3R79-RULINGS.md, SHA-256 6EA1E5436487926598CA8F0D14FD82BD62FDA4C16E209E436B8D416443C37A62; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md); scope D-P3-R1-SCOPE; specs D-187-SPEC-3A, D-190-SPEC-1A; proof D-P3-PROOF-2)",
+    "check_id_before_20261019_jf027_p3_r1": "JF027-P3-R1",
+    "scope_before_20261019_jf027_p3_r1": "JF027-P3-R1 (AE track; brief issued, P3R79-RULINGS 2026-10-19): repair of review 79 R79-2 (187 order on the production chain; Owner ruling on D-187-SPEC (3) first) and R79-1 (190 wall Event geo; Owner ruling on the geo policy), R79-3 corrections; OQ-R79-1..4 to the Owner. PRODUCTION NOT_APPLIED for migrations 121-190.",
+    "rederived_at_before_20261019_jf027_p3_r1": "2026-10-19T01:02:36.000Z",
+    "rederived_after_before_20261019_jf027_p3_r1": "JF027-P3-REVIEW79-REPAIR_REQUIRED"
   },
   "uiux_v02_integration": {
     "at": "2026-09-30T08:59:11.551268+00:00",
@@ -266560,5 +266864,8 @@
   "execution_checkpoint_before_20261019_review79": "JF027_P3_IMPLEMENTED_AWAITING_REVIEW79_P_1e41d70c_W_e80eacb4",
   "checkpoint_evidence_before_20261019_review79": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p3-20261018/TASK_RECORD_JF027_P3.md",
   "updated_at_before_20261019_review79": "2026-10-18T22:58:00.000Z",
-  "updated_at_before_20261019_jf027_p3r79_rulings": "2026-10-19T01:02:36.000Z"
+  "updated_at_before_20261019_jf027_p3r79_rulings": "2026-10-19T01:02:36.000Z",
+  "execution_checkpoint_before_20261019_jf027_p3_r1": "JF027_P3_REVIEW79_REPAIR_REQUIRED_P_1e41d70c_W_e80eacb4",
+  "checkpoint_evidence_before_20261019_jf027_p3_r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review79-20261019/INDEPENDENT_REVIEW_79.md",
+  "updated_at_before_20261019_jf027_p3_r1": "2026-10-19T08:38:54.000Z"
 }
