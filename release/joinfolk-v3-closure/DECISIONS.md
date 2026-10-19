@@ -4184,3 +4184,65 @@ Dispositions in §3 (verbatim, not new ids):
 - Findings: R80-1: P3 -> fix in migration 191 (P4-PLATFORM), 190 not re-cut (D-OQ-R80-1) | R80-2: P4, no action; record omission, not a scope breach (D-P3-R1-PINS) | R80-3: P4, noted, history append-only, no action (D-OQ-R80-2) | R80-4: P4, parity 15/15 accepted; parity test added in P4-PLATFORM (D-OQ-R80-3) | R80-5: P4, documented as current behaviour; client test with the D-2 packet (D-OQ-R80-4) | R80-6: P4, unreachable today; carried to S-DE with the end-state note (D-OQ-R80-5).
 
 Effects: P3 ACCEPTED_BY_OWNER at Platform p3-platform 120409cc (1e41d70c + 9e6a8381 / dc6d8e76 / 120409cc) and Web p3-web 0a7a1206 (on e80eacb4); G6 proof leaf -> Platform >= 120409cc, Web >= d0f8336d, Mobile >= 5f269b42 (D-G6-MINIMUMS-7; G6 NOT_DONE, not reached while S-FEED-CHIP-1 is open); next AE = SFEED-RULINGS; accepted-head leaves and task statuses unchanged; final-integrated-platform-v1 not touched (Packet C). PRODUCTION NOT_APPLIED for migrations 121-190. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-accept-20261020/OWNER_DECISIONS_P3_ACCEPT.md (SHA-256 567679C0AE9CB6C78079CABB4F0554107676054506FE7795C068B9EDCD16E0A1)
+
+## 2026-10-20 · SFEED-RULINGS
+
+S track - OWNER_DECISION_RECORDED (Owner, 2026-10-20; brief C:/dev/jf-briefs/SFEED-RULINGS.md v2 SHA-256 0B82B246B459E1ED0408C593FA6CFF85F1090739B8B1C007B60D988EAA8F8B71; recorded 2026-10-19T19:50:16.000Z). Eleven ids, each with its full text verbatim. §2a from DESIGN_SPEC_D0_D4.md v1.4 §8 lines 9-15 (SHA-256 87E9DD67DFF3298411BE2E327F62A69FECBB7E37035B33C34CFAFD10868C1996); §2b and §3 from the brief.
+
+### §2a Spec §8 mechanics rulings (seven ids, verbatim)
+
+- D-FEED-1:
+  > - **D-FEED-1** — Etkinlikler and Keşfet are free vertical scroll lists (no interval snapping, no full-screen paging): FlatList without `snapToInterval` / `snapToOffsets`; cards are 4:5 (`width : height = 4 : 5`, 342×428 at 390), 10 px gap, no scene-filling `maxPosterH`; the "active" card is the one ≥ 60 % visible; exactly one video plays at a time, muted by default, global mute persists; adjacent ±1 preload stays. Keşfet: the city rail scrolls away, the mode switch (Etkinlikler / Mekanlar) and the chip row stay sticky under the header. Etkinlikler reads pages (`onEndReached`, 50 per page) instead of one 50-row read. States (S-PM) unchanged.
+  Source: DESIGN_SPEC_D0_D4.md v1.4 §8, sha 87E9DD67…1996, recorded at SFEED-RULINGS
+- D-MEDIA-1:
+  > - **D-MEDIA-1** — One source image per Event; derived frames: feed card 4:5 (cover + focal point), Event detail header 16:9 (cover + focal), lists 1:1 (cover + focal). Focal point `{x, y}` in 0..1 stored with the media (new column on `event_media` / poster config — Platform P4). Upload step offers 4:5 crop (pan + pinch) and a focal handle; nothing else. Video: 9:16 or 16:9, ≤ 60 s (longer → in-app range trim), cover frame chosen from 5 candidates, "starts muted in feed" toggle; the viewer plays video at its own ratio with sound; a video never leaves a blank card (D-VIDEO-STATES: hazırlanıyor / oynatılamadı / çevrimdışı badges over the poster).
+  Source: DESIGN_SPEC_D0_D4.md v1.4 §8, sha 87E9DD67…1996, recorded at SFEED-RULINGS
+- D-EDITOR-REMOVAL:
+  > - **D-EDITOR-REMOVAL** — The story poster editor is removed: `components/poster/editor/StoryPosterEditor.v2.tsx`, `PosterEditorBoundary.v2.tsx`, `BackgroundPicker.tsx`, `KeyboardDockPanel.tsx`, `EditorKeyboardToolbarMinimal.tsx`, `StickerTray.tsx` (dossier §3.3 A) plus `lib/poster-editor.v2.ts` and the create-flow Step 1 canvas regions (CreateEventScreen.tsx `:44-46`, `:59`, `:217`, `:3034-3091`) — Step 1 becomes "Temel bilgiler" with the cover-media picker (§6e). Kept: `PosterSurfaceV2`, `OverlayItem`, `lib/poster-config.ts`, `lib/poster-backgrounds.ts`, `posterSnapshot.ts`, `ensurePosterReference.ts` (existing posters keep rendering). `components/control/PhotoBadgeEditor.tsx` (dead) is removed and `lib/event-modules-load-contract.test.mjs:10` updated (declared test edit). Google-font packages used only by the editor are removed from `package.json` (declared).
+  Source: DESIGN_SPEC_D0_D4.md v1.4 §8, sha 87E9DD67…1996, recorded at SFEED-RULINGS
+- D-VIEWER-1:
+  > - **D-VIEWER-1** — `UnifiedViewer` gains a horizontal pager: items = the media of the same Event or city wall, swipe left/right between them, counter "n / N", pull-down (and ✕) closes; vertical free scroll is removed from the viewer. New item kind `video` (expo-video, sound on, tap toggles play). The "⋯" menu exists for every item: own media → Gizle / Sil; others' media → Bildir / <kişi>yi engelle / Paylaş / Bu içeriği gizle (local). QR and relic overlays stay a live layer (overlay_type) and are composed only on save / share (unchanged).
+  Source: DESIGN_SPEC_D0_D4.md v1.4 §8, sha 87E9DD67…1996, recorded at SFEED-RULINGS
+- D-UGC-REPORT-FLOW-DESIGN:
+  > - **D-UGC-REPORT-FLOW-DESIGN** — Report targets: media, event, profile (user), message. One sheet: single-choice reasons `spam`, `harassment_or_abuse`, `scam_or_fraud`, `sexual_or_inappropriate`, `minor`, `copyright_or_consent`, `other` + optional details (≤ 1000). After sending: toast "Bildirimin alındı. Bu içerik artık sana gösterilmeyecek.", the item is hidden for the reporter (local hide list, synced later), and a one-tap "engelle" suggestion for media / profile. Block: confirmation sheet names the consequences; reversible in Ayarlar › Engellenenler. Organizer takedown on Mobile: event media grid with chips Tümü / Bildirilen / Gizlenen / Öne çıkan and a per-item "⋯" (Etkinlikten kaldır, Gizle, Bildirimleri gör, Öne çıkar) using the existing `host_moderate_media_v1` / `get_event_media_for_moderation_v1`. Platform (P4-PLATFORM): `content_reports_v1.target_kind` widened to `('user','message','media','event')` with `submit_report_v1` accepting them; `ops_moderate_media_v1(p_media_id, p_action, p_note)` for Ops takedown / warn; reports of a deleted target auto-resolve. Dashboard Ops queue shows all target kinds (§6g 4).
+  Source: DESIGN_SPEC_D0_D4.md v1.4 §8, sha 87E9DD67…1996, recorded at SFEED-RULINGS
+- D-CITY-WALL-CLIENT:
+  > - **D-CITY-WALL-CLIENT** — Mobile identifies a city wall by `city_id` through `open_city_wall_v1` / `get_city_wall_v1` (190), never by Event title; `cityRelicGrant.ts` and `getDiscoverCityEventsV2` move to `city_id` / slug. Geo gate copy: inside radius → "Şehirdesin · yükleyebilirsin"; outside → disabled CTA + distance; no permission → "Konuma izin ver" (viewing never needs location). A wall is opened lazily on first visit (created:true → the empty state "İlk anıyı sen ekle").
+  Source: DESIGN_SPEC_D0_D4.md v1.4 §8, sha 87E9DD67…1996, recorded at SFEED-RULINGS
+- D-RELIC-NAMES:
+  > - **D-RELIC-NAMES** — 157 `gamification:relic_name.<id>` keys land with S-FEED (tr/en/de/es from the Owner-approved list; city relics keep the city name as-is).
+  Source: DESIGN_SPEC_D0_D4.md v1.4 §8, sha 87E9DD67…1996, recorded at SFEED-RULINGS
+
+### §2b Owner addendum (verbatim)
+
+- D-VIDEO-STATES:
+  > **D-VIDEO-STATES** — A video item never shows a blank card. The poster (cover frame per D-MEDIA-1) is always drawn; over it exactly one state badge from the D-3 badge component when the video is not playable: `hazırlanıyor` (upload accepted, transcode pending; kind info), `oynatılamadı` (playback error; kind warn; tap retries once, then the badge stays), `çevrimdışı` (no network and not cached; kind off; poster from cache if present, else the imgBg placeholder). The feed autoplayer skips items in any of these states and does not count them as the active card's player; the viewer shows the same badge centred over the poster at its own ratio. Board: D-4 4 (`d4/project/Feed.dc.html`). Source: Owner addendum at SFEED-RULINGS, 2026-10-20; referenced by DESIGN_SPEC_D0_D4.md v1.4 §8 D-MEDIA-1 (sha 87E9DD67…1996).
+
+### §3 Owner rulings (verbatim)
+
+- D-SFEED-SCOPE:
+  > **D-SFEED-SCOPE** — The S-FEED packet (Mobile, base `5f269b42` / worktree d1a-mobile) delivers, in this order:
+  > 1. **S-FEED-CHIP-1** (D-OQ-R77-1): `flexShrink: 0` + `minHeight` on `chipsScroll` in tickets.tsx:962; narrow-gate sample.
+  > 2. **D-FEED-1** feed physics (free scroll, 4:5 cards, single player, paging) for Etkinlikler and Keşfet.
+  > 3. **D-VIEWER-1** pager viewer + `video` item kind + ⋯ menu.
+  > 4. **D-UGC-REPORT-FLOW-DESIGN client side**: report sheet (7 reasons + details), post-report hide (local list, synced later), block confirmation, Ayarlar › Engellenenler (D-9 6/7), Mesajlar ⋯ report/block (D-9 3), organizer media grid (D-4 10) on the existing `host_moderate_media_v1` / `get_event_media_for_moderation_v1`. Report targets `media` and `event` call `submit_report_v1` with the widened `target_kind`; until P4-PLATFORM lands, the client codes against the P4 contract and its behaviour tests plant the widened enum on the test stack (declared harness step).
+  > 5. **D-EDITOR-REMOVAL** (file list in the ruling) + Step 1 "Temel bilgiler" with the cover-media picker; the 4:5 crop + focal handle UI ships, focal persisted only when P4's column exists (feature-flag by RPC presence, default off).
+  > 6. **D-CITY-WALL-CLIENT**: city walls by `city_id` via `open_city_wall_v1` / `get_city_wall_v1`; geo-gate copy; Şehir seç sheet (D-9 9) with wall markers.
+  > 7. **D-VIDEO-STATES** badges over the poster.
+  > 8. **D-RELIC-NAMES**: 157 `gamification:relic_name.<id>` keys in tr/en/de/es from `C:\dev\joinfolk-audits\copy\jf027-copy-20261018\RELIC_NAMES.md` if present, else the implementer lists the 157 ids and stops that item as `BLOCKED: names file missing` (not the packet).
+  > Out of scope: Bildirimler screen (D-9 8), Mekanlar (D-9 10–12), Mesajlar list/thread redesign (D-9 1/2/4/5) — these go to D-2/D-8. Any Platform change is out of scope (→ P4-PLATFORM).
+- D-SFEED-PROOF:
+  > **D-SFEED-PROOF** — Proof per spec v1.4 §7: scroll-physics test (no `snapToInterval`/`snapToOffsets`), 4:5 frame-math test, single-player test, pager + pull-down tests, report/block behaviour tests with the plant control, import graph for the removed editor (0 importers) with the declared test edit, D-NARROW-GATE for the FeedNarrow samples, e2e: build an event with media → report it → hidden for reporter → organizer grid shows "Bildirilen". One stack (Platform `120409cc` 10-skip chain) is enough: S-FEED touches no migration. Both-chain proof (D-P3-PROOF-2) is not required for a client packet; the implementer says so in the record.
+- D-SFEED-REVIEW:
+  > **D-SFEED-REVIEW** — Independent review 81 follows the S-FEED bridge (fresh `C:\dev\jf-review-81`, CLEAN).
+
+### Pending entries (not ids; FINDINGS_80.md SHA-256 D2DEBCC1DEAD5B06A10B2B7AE12351D5B2AC6AC0AF3D24768B80A47E8E2A4C40, verbatim)
+
+- OQ-R80-2 (FINDINGS_80.md line 18) — Owner ruling pending — ruled at the next rulings session after the Owner reads the text:
+  > - **OQ-R80-2 (A-6 / OQ-P3-4, D-R79-CARRY).** `_event_commerce_mode_v1` (body 1698c5e9, both chains) reads `{ticketSales: true}` without a reservation key as `none`. It also reads `{reservation: true}` without a ticketSales key as `none`. Web (ModulesPage, useToggleEventModule) and Mobile (HostEventControlCard) send single-key patches. set_event_modules_v1 stores them as given, and clear_event_module_v1 removes a key. So `{ticketSales: true}` is the normal stored state after a host first enables ticket sales. All 12 callers see `none` for such an Event, and so does 188's get_event_share (public_cta none). Should the helper treat a missing opposite key as false, or should the writers store both keys? Needs the Owner.
+- OQ-R80-3 (FINDINGS_80.md line 19) — Owner ruling pending — ruled at the next rulings session after the Owner reads the text:
+  > - **OQ-R80-3 (harness).** The substitute chain's Storage buckets. I created them through the real Storage API on 'postgres' before the f185 template, where P3-R1 used an SQL insert. The f185 catalogue is EQUAL either way. Should the review-79 / P3-R1 builder create them itself for Packet C?
+
+Not to be confused with D-OQ-R80-2 / D-OQ-R80-3 (P3-ACCEPT, rulings on findings R80-3 / R80-4).
+
+Effects: new S-FEED node (RULED · implementer next) at Mobile d1a-mobile base 5f269b42; next = S-FEED (global and S track); the P3 node pointer and the AE track -> P4-RULINGS (Platform follow-ups; the P4-PLATFORM scope list is in the record, not here); G6, accepted heads and task statuses unchanged. PRODUCTION NOT_APPLIED for migrations 121-190. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sfeed-rulings-20261020/OWNER_DECISIONS_SFEED_RULINGS.md (SHA-256 80215A90B1F509B8F15B02FE3EED95D19F1F5A5245AC814DA162C067C9365CAD)

@@ -4495,3 +4495,5 @@ P3R79-RULINGS recorded (AE track): 9 Owner decisions after review 79 (D-R79-RATI
 - Report: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review80-20261019/INDEPENDENT_REVIEW_80.md (SHA-256 B8CA7C5C1A7F240B5CDE00A2E1268F9990B76301F9E9EA867094FD701E9C2CED); evidence C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review80-20261019.
 
 P3-ACCEPT recorded (2026-10-20): P3 (186-190) ACCEPTED_BY_OWNER at Platform 120409cc / Web 0a7a1206; G6 Platform >= 120409cc, Web >= d0f8336d, Mobile >= 5f269b42 (D-G6-MINIMUMS-7, not reached while S-FEED-CHIP-1 is open); next AE SFEED-RULINGS; P4-PLATFORM carries migration 191 (R80-1). PRODUCTION NOT_APPLIED for migrations 121-190.
+
+SFEED-RULINGS recorded (2026-10-20): 11 ids (D-FEED-1, D-MEDIA-1, D-EDITOR-REMOVAL, D-VIEWER-1, D-UGC-REPORT-FLOW-DESIGN, D-CITY-WALL-CLIENT, D-RELIC-NAMES, D-VIDEO-STATES, D-SFEED-SCOPE, D-SFEED-PROOF, D-SFEED-REVIEW); S-FEED RULED · implementer next on d1a-mobile 5f269b42, next S-FEED then review 81; P3 / AE -> P4-RULINGS (16 P4-PLATFORM rows compiled); OQ-R80-2 / OQ-R80-3 pending. PRODUCTION NOT_APPLIED for migrations 121-190.
