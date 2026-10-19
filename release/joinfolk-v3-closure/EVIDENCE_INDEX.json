@@ -82685,6 +82685,23 @@
         "SHA256_EVIDENCE.txt": "written after this record"
       },
       "limitations": "implementer evidence (PASS IS NOT CLOSURE); local stack, 10-skip chain (D-TESTCHAIN-SKIP10); PRODUCTION NOT_APPLIED for migrations 121-190"
+    },
+    {
+      "evidence_id": "EV-JF027-P3-REVIEW79-20261019",
+      "class": "INDEPENDENT_REVIEW+OWN_CHAIN+TEST_ONLY_SUBSTITUTE_CHAIN+OWN_BEHAVIOUR_TESTS+OWN_TIMING_QUIET+NEGATIVE_CONTROL+F031_MATRIX_BOTH_CHAINS+028E_BATTERY+CONTRACTS+CLIENT_SUITES+TEST_NAME_DIFF+PROD_BUILD_GUARD+BROWSER_FLOWS+OWN_TAP_PROBES",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review79-20261019/INDEPENDENT_REVIEW_79.md",
+      "sha256": "65CC50F13C13492CB32F5BAE2EB596BDAF50087663826675D4F7ECD7346DD65C",
+      "observed_at": "2026-10-19T01:02:36.000Z",
+      "command": "review79-20261019/scripts (h/build_a_r79.sh, h/build_b_r79.sh, full/chain_full_r79.py, h/as2_r79.sh, contracts_r79.sh, r79/*.py and *.sql, web/*, e2e/runs_r79.sh with r79tap.mjs and r79_ui.mjs)",
+      "exit_code": 0,
+      "scope": "JF027-P3 at Platform 1e41d70c (on 268f1745) and Web e80eacb4 (on d0f8336d); own --no-local clones; own disposable stack jf027r79-* / jf027r79f-* (removed at finish); worktrees and Mobile not touched",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_R79.json": "5CFD52970848DB4EE2B7F70B8998DCA4BF69EF4325D87216AA3984320EC1E3FE",
+        "out/VERDICT_R79.json": "B550065645945F796E0C940C46A371C1167AD0063909E4B3251A147E20BA59FA",
+        "SHA256_EVIDENCE_AT_FINISH.txt": "written after this record (hash in the bridge)"
+      },
+      "limitations": "local disposable stack (PostgreSQL 17.6.1.167, GoTrue v2.196.0, Storage API v1.77.0, PostgREST v16.2); the 10-skip chain needs the reference worktree's CRLF bytes (mirrored); the substitute chain neutralizes refusing DO-block guards (186-190 pre-image drift); headless Chrome; Mobile not read; procedural AI-session independence, not an external professional audit"
     }
   ],
   "source_references": [
@@ -83177,7 +83194,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF012_LOCAL_FUNCTIONAL_CLOSURE_ACCEPTED_PLATFORM_952d8934_WEB_ff91f56a_MOBILE_2c008e08_012_IN_PROGRESS_PARENT_NOT_VERIFIED",
-  "updated_at": "2026-10-18T22:58:00.000Z",
+  "updated_at": "2026-10-19T01:02:36.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -83344,5 +83361,6 @@
   "updated_at_before_20261018_jf027_s_ops_2b": "2026-10-18T17:05:57.000Z",
   "updated_at_before_20261018_jf027_sops_rulings": "2026-10-18T17:15:47.000Z",
   "updated_at_before_20261018_jf027_p3_rulings": "2026-10-18T17:26:23.000Z",
-  "updated_at_before_20261018_jf027_p3": "2026-10-18T18:06:39.000Z"
+  "updated_at_before_20261018_jf027_p3": "2026-10-18T18:06:39.000Z",
+  "updated_at_before_20261019_review79": "2026-10-18T22:58:00.000Z"
 }
