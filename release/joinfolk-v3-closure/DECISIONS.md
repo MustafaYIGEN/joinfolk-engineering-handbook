@@ -4309,3 +4309,39 @@ Effects: new P4-PLATFORM node (RULED · implementer next) at Platform base 12040
 - Findings: R82-1 (proposed P3): after a viewer Sil the deleted photo stays in the Event's Oylama module until a reload (onOwnMediaChanged refreshes only the gallery); R82-2 (proposed P4): 15 messages:report.* strings x 4 locales of the deleted sheet have no code consumer (kept only by a Deno pin; OQ-SFEED-R1-6); R82-3 (proposed P4): R1 tap test: gallery Sil criterion confounded by the preceding Gizle; no non-owner case (covered by the reviewer's X1-X6)
 - Open questions: OQ-R82-1: should the Event page's other media surfaces (Oylama) follow a viewer Gizle / Sil at once (fix at S-FEED-ACCEPT or carry)?
 - S-FEED -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE (node +review-82). No Owner acceptance; task status, accepted heads and G6 unchanged; next S / global = S-FEED-ACCEPT; PRODUCTION NOT_APPLIED for migrations 121-196.
+
+## 2026-10-20 · S-FEED-ACCEPT
+
+S / AE tracks - OWNER_DECISION_RECORDED (Owner, 2026-10-20; brief C:/dev/jf-briefs/S-FEED-ACCEPT.md SHA-256 E6C54710FDC2C7205981EBEBEF3F7A71FACA69F6863B70315EE12998E91009D6; recorded 2026-10-20T09:23:43.000Z). Ten ids, each with its full text verbatim from the brief §2-§3. D-P4-PROOF-1A is defined inside the D-OQ-SFEED-R1-5 paragraph and is recorded with that paragraph.
+
+### Acceptance (S track: D-SFEED-OWNER-ACCEPTANCE, D-G6-MINIMUMS-8)
+
+- D-SFEED-OWNER-ACCEPTANCE:
+  > **D-SFEED-OWNER-ACCEPTANCE** — S-FEED (Mobile `8a7c5d2d`, branch `sfeed`) is ACCEPTED by the Owner on the basis of S-FEED (record 75C43E7D…5F9C), review 81 (REPAIR_REQUIRED, 1 P2 + 4 P3 + 5 P4), S-FEED-R1 (record 629ACF55…F335) and review 82 (PASS, 0 P1, 0 P2, 1 P3, 2 P4). S-FEED node status → `ACCEPTED_BY_OWNER`. **S-FEED-CHIP-1 is closed** (D-OQ-R77-1 satisfied; review 81/82 narrow 10/10). D-FEED-1A, D-FEED-1B and D-RELIC-NAMES-1A are satisfied by this head (review 81: edge-to-edge yes, no hand-off yes, relic csv 157 yes).
+- D-G6-MINIMUMS-8:
+  > **D-G6-MINIMUMS-8** — supersedes D-G6-MINIMUMS-7 for the Mobile line: Mobile ≥ `8a7c5d2d` (sfeed branch; integration into final-integrated-mobile-v1 is a Packet C step). Web ≥ `d0f8336d`, Platform ≥ `120409cc` unchanged. With S-FEED-CHIP-1 closed, the remaining G6 blockers are the D-2 / D-8 client packets and P4/P5 Platform integration.
+
+### Rulings on review 81 / 82 (S track; D-P4-PROOF-1A and D-P4-SCOPE-1B on the AE track)
+
+- D-R81-RATINGS:
+  > **D-R81-RATINGS** — R81-1 P2 fixed (R1); R81-2, R81-4, R81-5 P3 fixed (R1); R81-6 P4 fixed (R1); R81-3 P3 tolerated on the client, server side carried to P4 (D-P4-SCOPE-1A); R81-7..10 P4 carried (quote each from FINDINGS_81.md with target: D-8 unless the text names another packet).
+- D-R82-RATINGS:
+  > **D-R82-RATINGS** — R82-1 P3 (viewer Sil does not refresh the Oylama module until reload) → **fix in D-2** (D-2 starts on `8a7c5d2d`; mandatory item, one-line notify). R82-2 P4 (15 orphan `messages:report.*` strings ×4 held only by a Deno pin) → D-8 locale cleanup. R82-3 P4 → the reviewer's 9 supplementary checks are adopted into the Mobile suite in D-2 (copy from review 82 evidence, declared).
+- D-OQ-SFEED-R1-1:
+  > **D-OQ-SFEED-R1-1** — the Event cover is an `event_media` row written by the create flow via `create_event_media_v2` (with focal when 194 lands); client change in D-8; focal probe stays off until then.
+- D-OQ-SFEED-R1-3:
+  > **D-OQ-SFEED-R1-3** — cover-frame identity: the next Platform packet (P5) adds nullable `events.poster_video_cover_time_ms` written by `attach_poster_video_v1` and returned by the feed read without signature change; D-8 adds a 0 ms "ilk kare" candidate as the default of the 5; the cross-fade then skips when `cover_time_ms = 0`. Until then the fade runs (accepted).
+- D-OQ-SFEED-R1-5:
+  > **D-OQ-SFEED-R1-5** — review numbering: 82 = S-FEED-R1, 83 = P4-PLATFORM; **D-P4-PROOF-1A** amends D-P4-PROOF accordingly.
+- D-P4-PROOF-1A:
+  > **D-OQ-SFEED-R1-5** — review numbering: 82 = S-FEED-R1, 83 = P4-PLATFORM; **D-P4-PROOF-1A** amends D-P4-PROOF accordingly.
+- D-OQ-SFEED-R1-6:
+  > **D-OQ-SFEED-R1-6** — same as R82-2 (D-8).
+- D-P4-SCOPE-1B:
+  > **D-P4-SCOPE-1B** — the four P4 implementer choices approved by the Owner on 2026-10-20: 193 widens `content_reports_v1.reason` and `submit_report_v1` to the 7 D-UGC reasons; `report_count` counts open reports only; 194's older hosted preflights (017C ACL, 022S6, 028L2/3/4, 028P, D3b hosted audit) stay unedited and are listed as an OQ for Packet C; 196 adds no column (insert-if-missing, otherwise unchanged row).
+
+R81-7..10 carried (D-R81-RATINGS; quoted in full in the record): R81-7 -> D-8 (the finding text names no other packet); R81-8 -> D-8 (the finding text names no other packet); R81-9 -> D-8 (the finding text names no other packet); R81-10 -> D-8 (the finding text names no other packet).
+Open questions closed: OQ-SFEED-R1-1 (closed by D-OQ-SFEED-R1-1), OQ-SFEED-R1-3 (closed by D-OQ-SFEED-R1-3), OQ-SFEED-R1-5 (closed by D-OQ-SFEED-R1-5 / D-P4-PROOF-1A), OQ-SFEED-R1-6 (closed by D-OQ-SFEED-R1-6), OQ-R82-1 (closed by D-R82-RATINGS).
+Owner-pending · D-2 rulings: OQ-SFEED-R1-2, OQ-SFEED-R1-4, OQ-R81-2, OQ-SFEED-1, OQ-SFEED-2, OQ-SFEED-3, OQ-SFEED-4, OQ-SFEED-5, OQ-SFEED-6, OQ-SFEED-8, OQ-SFEED-9, OQ-SFEED-10, OQ-SFEED-12, OQ-SFEED-13, DEV-SFEED-1, DEV-SFEED-5, DEV-SFEED-9.
+
+Effects: S-FEED node ACCEPTED_BY_OWNER (mobile_accepted_head 8a7c5d2d); S-FEED-CHIP-1 closed; G6 proof leaf Mobile >= 8a7c5d2d (D-G6-MINIMUMS-8; G6 NOT_DONE); S and global pointer -> D2-RULINGS; AE (P4-PLATFORM) and D tracks unchanged; task statuses unchanged. PRODUCTION NOT_APPLIED for migrations 121–196. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sfeed-accept-20261020/OWNER_DECISIONS_SFEED_ACCEPT.md (SHA-256 A28F59FA411A84BA50CFAC01FDBB8E3B62657F7EFD81F12AD0038128745EEF60)

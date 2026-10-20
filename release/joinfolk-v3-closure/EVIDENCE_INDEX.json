@@ -82906,6 +82906,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "web-export renders + expo export only (no device / emulator); native video picker not drivable (R81-4 by unit + source); one stack (D-SFEED-PROOF); PRODUCTION NOT_APPLIED for migrations 121-196"
+    },
+    {
+      "evidence_id": "EV-JF027-S-FEED-ACCEPT-20261020",
+      "class": "OWNER_DECISION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sfeed-accept-20261020/OWNER_DECISIONS_SFEED_ACCEPT.md",
+      "sha256": "A28F59FA411A84BA50CFAC01FDBB8E3B62657F7EFD81F12AD0038128745EEF60",
+      "observed_at": "2026-10-20T09:23:43.000Z",
+      "status": "OWNER_DECISIONS_RECORDED",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "owner-decisions-jf027-sfeed-accept-20261020/scripts/record_sfeed_accept.py (--dry-run first); render-checklist, evaluate-gates, evaluate-gates.test",
+      "exit_code": 0,
+      "scope": "JF-CLOSE-027 S-FEED Owner acceptance at Mobile sfeed 8a7c5d2d (after reviews 81 / 82), D-G6-MINIMUMS-8, review-81/82 rulings, OQ-SFEED-R1 rulings, D-P4-PROOF-1A, D-P4-SCOPE-1B",
+      "files": {
+        "OWNER_DECISIONS_SFEED_ACCEPT.md": "A28F59FA411A84BA50CFAC01FDBB8E3B62657F7EFD81F12AD0038128745EEF60",
+        "brief S-FEED-ACCEPT.md": "E6C54710FDC2C7205981EBEBEF3F7A71FACA69F6863B70315EE12998E91009D6",
+        "SHA256_EVIDENCE.txt": "written after this record"
+      },
+      "limitations": "records only; no repository other than the handbook ledger touched (sfeed-mobile rev-parse + log only); procedural AI-session independence, not an external audit; PRODUCTION NOT_APPLIED for migrations 121–196"
     }
   ],
   "source_references": [
@@ -83397,8 +83416,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_SFEED_REVIEW82_PASS_AWAITING_OWNER_ACCEPTANCE_M_8a7c5d2d",
-  "updated_at": "2026-10-20T09:10:36.000Z",
+  "execution_checkpoint": "JF027_S_FEED_ACCEPTED_BY_OWNER_M_8a7c5d2d",
+  "updated_at": "2026-10-20T09:23:43.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -83579,5 +83598,7 @@
   "updated_at_before_20261020_s_feed_r1": "2026-10-20T05:32:00.000Z",
   "execution_checkpoint_before_20261020_s_feed_r1": "JF027_SFEED_REVIEW81_REPAIR_REQUIRED_M_fdfccec2",
   "updated_at_before_20261020_review82": "2026-10-20T08:06:15.000Z",
-  "execution_checkpoint_before_20261020_review82": "JF027_SFEED_R1_REPAIRED_REVIEW_82_NEXT_M_8a7c5d2d"
+  "execution_checkpoint_before_20261020_review82": "JF027_SFEED_R1_REPAIRED_REVIEW_82_NEXT_M_8a7c5d2d",
+  "updated_at_before_20261020_s_feed_accept": "2026-10-20T09:10:36.000Z",
+  "execution_checkpoint_before_20261020_s_feed_accept": "JF027_SFEED_REVIEW82_PASS_AWAITING_OWNER_ACCEPTANCE_M_8a7c5d2d"
 }
