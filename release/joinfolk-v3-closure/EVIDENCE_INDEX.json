@@ -82964,6 +82964,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "local disposable stacks only; procedural AI-session independence, not an external audit; the full-chain preimage drift is a Packet C item (D-OQ-SDB-3-RULED); PRODUCTION NOT_APPLIED for migrations 121-196"
+    },
+    {
+      "evidence_id": "EV-JF027-D-2-20261020",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-2-20261020/TASK_RECORD_JF027_D2.md",
+      "sha256": "2B3F8B8B631406DFE6FC70AE72E2365FA33E121CE7F38812C8E25FF4C0F0EE05",
+      "observed_at": "2026-10-20T13:47:18.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-2-20261020/scripts: run_suites_d2.sh, native_export_d2.sh, behaviour/run_behaviour_d2.sh, e2e/run_e2e_d2.sh, e2e/narrow_d2.mjs, r82/run_r82_chain.sh, ledger_d2.py (--dry-run first); render-checklist, evaluate-gates, evaluate-gates.test",
+      "exit_code": 0,
+      "scope": "JF027-D-2 implementation (Mobile d2 e28aea1c = 8a7c5d2d + 15 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_D2.md": "2B3F8B8B631406DFE6FC70AE72E2365FA33E121CE7F38812C8E25FF4C0F0EE05",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; independent review 84 pending; no device / emulator (expo export only); web-export e2e (no keystore on the web: cached-proof stamp native-only); paid success not proven (no provider-webhook hook); two declared world plants; PRODUCTION NOT_APPLIED for migrations 121-196"
     }
   ],
   "source_references": [
@@ -83455,8 +83474,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P4_PLATFORM_REVIEW83_PASS_AWAITING_OWNER_ACCEPTANCE_P_ea73673c",
-  "updated_at": "2026-10-20T13:11:06.000Z",
+  "execution_checkpoint": "JF027_D2_IMPLEMENTED_AWAITING_REVIEW84_M_e28aea1c",
+  "updated_at": "2026-10-20T13:47:18.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -83643,5 +83662,7 @@
   "updated_at_before_20261020_p4_platform": "2026-10-20T09:23:43.000Z",
   "execution_checkpoint_before_20261020_p4_platform": "JF027_S_FEED_ACCEPTED_BY_OWNER_M_8a7c5d2d",
   "updated_at_before_20261020_review83": "2026-10-20T11:11:02.000Z",
-  "execution_checkpoint_before_20261020_review83": "JF027_P4_PLATFORM_IMPLEMENTED_REVIEW_83_NEXT_P_ea73673c"
+  "execution_checkpoint_before_20261020_review83": "JF027_P4_PLATFORM_IMPLEMENTED_REVIEW_83_NEXT_P_ea73673c",
+  "updated_at_before_20261020_d2": "2026-10-20T13:11:06.000Z",
+  "execution_checkpoint_before_20261020_d2": "JF027_P4_PLATFORM_REVIEW83_PASS_AWAITING_OWNER_ACCEPTANCE_P_ea73673c"
 }
