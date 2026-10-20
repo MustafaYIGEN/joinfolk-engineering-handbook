@@ -4246,3 +4246,52 @@ S track - OWNER_DECISION_RECORDED (Owner, 2026-10-20; brief C:/dev/jf-briefs/SFE
 Not to be confused with D-OQ-R80-2 / D-OQ-R80-3 (P3-ACCEPT, rulings on findings R80-3 / R80-4).
 
 Effects: new S-FEED node (RULED · implementer next) at Mobile d1a-mobile base 5f269b42; next = S-FEED (global and S track); the P3 node pointer and the AE track -> P4-RULINGS (Platform follow-ups; the P4-PLATFORM scope list is in the record, not here); G6, accepted heads and task statuses unchanged. PRODUCTION NOT_APPLIED for migrations 121-190. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sfeed-rulings-20261020/OWNER_DECISIONS_SFEED_RULINGS.md (SHA-256 80215A90B1F509B8F15B02FE3EED95D19F1F5A5245AC814DA162C067C9365CAD)
+
+## 2026-10-20 · P4-RULINGS
+
+AE / S / D tracks - OWNER_DECISION_RECORDED (Owner, 2026-10-20; brief C:/dev/jf-briefs/P4-RULINGS.md SHA-256 DEF7FE9088A7EA06256CA127B005EDA2FB1FE81BE3EB9E2220F61BD77357B39B; recorded 2026-10-20T04:56:58.000Z). Thirteen ids, each with its full text verbatim. D-FEED-1A / D-FEED-1B from DESIGN_SPEC_D0_D4.md v1.4.1 §8 lines 10-11 (SHA-256 CB0D35EAD949A71607F4F21EA075E2D801229D298D591E5936DF98750D9369B8); all others from the brief §2.
+
+### P4-PLATFORM and P3 open questions (AE track, nine ids)
+
+- D-P4-SCOPE:
+  > **D-P4-SCOPE** — The P4-PLATFORM packet delivers six forward-only migrations on top of `120409cc`, versions continuing the daily pattern of D-P3-RENUMBER-7:
+  > - **191** `20270208120000` — backfilled city walls take the city's lat/lng/radius where their own location is null; geo_required stays true (D-OQ-R80-1). Behaviour row = review 80's R80-1 seed (title-only İzmir wall → after 191 an upload at the city centre succeeds).
+  > - **192** `20270209120000` — `_event_commerce_mode_v1`: a missing opposite module key is read as `false` (`{ticketSales:true}` → `tickets`; `{reservation:true}` → `reservation`; both true → existing precedence; neither → `none`). Writers unchanged. 188's `get_event_share` then yields `tickets` / `reservation` for single-key states. Behaviour rows: the four key states × `get_event_share.public_cta` + the 12 caller sites listed in review 80 A-6 unchanged in signature. If 188 or any contract test pins the helper's body md5, the pin update is a separate commit `P4-PINS` per D-P3-R1-PINS (literal-only + necessary pin files).
+  > - **193** `20270210120000` — report flow: `content_reports_v1.target_kind` CHECK widened to `('user','message','media','event')`; `submit_report_v1` accepts them (same name, body replaced, request-key replay kept); reports whose target row is deleted auto-resolve (`status = 'resolved_target_deleted'`, trigger on the four target tables or a resolver run inside the delete RPCs — implementer chooses, says why); new `ops_moderate_media_v1(p_media_id uuid, p_action text, p_note text)` with actions `remove | hide | reject | warn_uploader`, Ops-only (`is_ops_v1` predicate as used by the existing Ops RPCs), audit row per call; existing `host_moderate_media_v1` untouched.
+  > - **194** `20270211120000` — focal point: `event_media.focal_x`, `event_media.focal_y` numeric 0..1 nullable (CHECK), accepted by the existing media write RPC used by the create flow (new optional params, default null) and returned by the read RPCs the feed/detail use; S-FEED's probe flips on when the param is present (D-SFEED-SCOPE item 5).
+  > - **195** `20270212120000` — `set_event_linked_venue_v1(p_event_id, p_venue_id)` writer RPC (OQ-027S-HM-3 / D-S-HM-LINKED-VENUE): Host authority, same validation as the current direct write; the direct write path stays granted until the client moves (D-8), then revoked in the retire migration (D-P4-RETIRE).
+  > - **196** `20270213120000` — OQ-P3-5: `touch_user_city_memory_access_v1(p_city_id)` RPC replaces client DML on `user_city_memory_access` for inserts/updates; anon/authenticated DML grants stay until Mobile moves to the RPC (D-8), then revoked in D-P4-RETIRE. Own-row RLS policies unchanged.
+  > Test-only: the 15-input parity test inline-products vs `set_event_area_products_v1` (D-OQ-R80-3) committed under `supabase/tests`.
+- D-P4-RETIRE:
+  > **D-P4-RETIRE** — P4-11..16 (availability v3/v4 client paths, published-availability snapshot, `prepare_buyer_snapshot_for_publish_v2`, `get_buyer_venue_zones_v1`, `get_venue_layout_v1` buyer grants, `get_event_ticket_products_v1` buyer-branch counts, OQ-027-39 column revoke, the 195/196 direct-write grants) are **one retire migration in a later packet `P5-RETIRE`**, scheduled after D-2 is accepted (Mobile on v5, D-D2-V5) and D-8 is accepted (clients on 195/196 RPCs), and before Packet C's production rehearsal. Not part of P4-PLATFORM.
+- D-P4-PROOF:
+  > **D-P4-PROOF** — D-P3-PROOF-2 applies: contract tests + behaviour batteries on BOTH the 10-skip chain and the TEST_ONLY-substitute production-order chain (D-OQ-SDB-3-RULED); 028E on both; timing rows for 192 (helper ≤5 ms) and 193 (`submit_report_v1` ≤50 ms); catalogues per step; versions and order per D-P4-SCOPE; manifest/runbook pins updated as necessary consequents (D-P3-R1-PINS pattern). Base for contracts: `120409cc`. Independent review 82 follows (fresh `C:\dev\jf-review-82`).
+- D-OQ-P3-4:
+  > **D-OQ-P3-4** (closes OQ-P3-4 and OQ-R80-2) — ruled by 192 above: the helper treats a missing opposite key as false; writers are not changed.
+- D-OQ-R80-3-BUCKETS:
+  > **D-OQ-R80-3-BUCKETS** (closes OQ-R80-3) — the chain builder used for review and Packet C creates the Storage buckets itself through the Storage API before the f185 template; SQL inserts are not used. The P4-PLATFORM implementer adds this to the shared harness script and declares it.
+- D-OQ-P3-3:
+  > **D-OQ-P3-3** — accepted and closed: no RSVP module key exists, so `public_cta` is never `rsvp` (consistent with D-188-SPEC).
+- D-OQ-P3-6:
+  > **D-OQ-P3-6** — accepted and closed: `idx_events_one_per_city` makes 190 duplicates impossible; the NOTICE path exists only where the index is absent. 191 must not change this.
+- D-OQ-P3-7:
+  > **D-OQ-P3-7** — closed as harness: pre-existing contract/behaviour failures identical at `268f1745` / w185 are not P3 regressions; the list stays in the P3 node.
+- D-OQ-P3-9:
+  > **D-OQ-P3-9** — accepted and closed: U7d (reset before the server) is not replayable; replay is shown by U7d-replay.
+
+### S-FEED addendum and design (S track: D-RELIC-NAMES-1A, D-FEED-1A, D-FEED-1B; D track: D-DESIGN-D4D7-1)
+
+- D-RELIC-NAMES-1A:
+  > **D-RELIC-NAMES-1A** (Owner addendum, binding on S-FEED) — relic names are not localised: one English name per relic, identical string in all four locale files under `gamification:relic_name.<id>`; subtitles `gamification:relic_desc.<id>` are localised, English now, tr/de/es by copy change (D-8). City relics keep the city name. Supersedes the tr/en/de/es wording of D-RELIC-NAMES.
+- D-FEED-1A:
+  > - **D-FEED-1A** — In the feed a video item *is* the card: no poster-then-video hand-off. The cover frame is drawn only until the first video frame is ready (normally never visible thanks to ±1 preload) and in D-VIDEO-STATES states. The cover frame defaults to the video's first frame; if the organizer picked another candidate, playback starts with a ≤150 ms cross-fade. Outside the feed and the viewer (tickets, wallet, Event detail header, lists, Dashboard, share, public web) the cover frame is the still image and video never plays.
+  Source: DESIGN_SPEC_D0_D4.md v1.4.1 §8, sha CB0D35EA…69B8, recorded at P4-RULINGS
+- D-FEED-1B:
+  > - **D-FEED-1B** — Feed media is edge-to-edge: width = screen width (390 × 488 at 390, 4:5), radius 0, no card border. The organizer row, title/date/price and the action icons keep the 24 px gutters. Keşfet's city rail and the sticky chip row are unchanged; the viewer is full-bleed already.
+  Source: DESIGN_SPEC_D0_D4.md v1.4.1 §8, sha CB0D35EA…69B8, recorded at P4-RULINGS
+- D-DESIGN-D4D7-1:
+  > **D-DESIGN-D4D7-1** — the v1.4.1 package (zip SHA-256 `805216F13CCE021519D6D6E96B948F324BB15B2F9CBCCB8A1FCE694FFB27ACD8`, 64 files) is the Owner-approved D-4…D-7 design; v1.4 stays recorded as history.
+
+Closed in the P3 node: OQ-P3-3 by D-OQ-P3-3, OQ-P3-4 by D-OQ-P3-4, OQ-P3-6 by D-OQ-P3-6, OQ-P3-7 by D-OQ-P3-7, OQ-P3-9 by D-OQ-P3-9, OQ-R80-2 by D-OQ-P3-4, OQ-R80-3 by D-OQ-R80-3-BUCKETS.
+
+Effects: new P4-PLATFORM node (RULED · implementer next) at Platform base 120409cc; AE pointer -> P4-PLATFORM; global and S pointer REVIEW-81 and the D track unchanged; G6, accepted heads and task statuses unchanged. PRODUCTION NOT_APPLIED for migrations 121–196. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p4-rulings-20261020/OWNER_DECISIONS_P4_RULINGS.md (SHA-256 73CF96F603287966F5800393FE7128E8CD2F038397F39FCF1E77EA2689DD0341)
