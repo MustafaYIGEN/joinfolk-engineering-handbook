@@ -4581,3 +4581,10 @@ P4-ACCEPT recorded (2026-10-20): P4-PLATFORM (191-196 + parity) ACCEPTED_BY_OWNE
 - Report: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review84-20261020/INDEPENDENT_REVIEW_84.md (SHA-256 7A243D1572DFC12FF79BB11D8163FEE56DBA70A2C45B8D1AD8672BC6859A485F); evidence C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review84-20261020.
 
 P5-RULINGS recorded (2026-10-20): 4 ids (D-P5-SCOPE, D-P4-RETIRE-1A, D-P5-PROOF, D-PROD-COMPUTE-1); P5 RULED · implementer brief after review 84: migrations 197-199 (20270214120000..20270216120000) on p4 ea73673c + R83-1 test-only + R83-3 doc commits, review 85; retire -> P6-RETIRE after D-2 and D-8 acceptance; Packet C PC-IN-2, PC-OPS-1 (compute -> micro in the apply window); closed OQ-P4-12, OQ-R83-2, OQ-R83-3; Owner-pending P5-ACCEPT: OQ-P4-4, OQ-P4-5, OQ-P4-7, OQ-P4-10, OQ-P4-11. PRODUCTION NOT_APPLIED for migrations 121–199.
+
+# HANDOFF - JF-CLOSE-027 D-2-R1 repaired (D track, 2026-10-20)
+
+- Mobile d2 5492b357 = e28aea1c + D2-R1-R84-2..4 (0 sub-agents; not pushed): R84-2 board-8 chrome, R84-3 X7 own precondition, R84-4 v3 only after v5 none; R84-1 ruled down; R84-5..9 carried.
+- Proof on Platform ea73673c (d2-* stack, w196): unit 42/42, node 898/898, behaviour 12/12, e2e 11/11, narrow 10/10 (incl. N5 seat picker), adopted R82 10/10, expo export android + ios EXIT 0.
+- 9 declared deviations; OQ-D2-R1-1..5 (two ungated v3 sites: TicketSalesModule, seat-occupancy); OQ-R84-1 / -2 / -5 answered, OQ-R84-3 / -4 need Owner.
+- D-2 -> REPAIRED · awaiting review 85; next S = REVIEW-85 (global pointer unchanged). Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-2-r1-20261020/TASK_RECORD_JF027_D2_R1.md (SHA-256 851F65D3B4A0687A74EAD9053404E2B5092CC0311F0899E2E2C77279263F12F4). PRODUCTION NOT_APPLIED for migrations 121-196.

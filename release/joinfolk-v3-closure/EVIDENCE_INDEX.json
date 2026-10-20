@@ -83041,6 +83041,25 @@
         "SHA256_EVIDENCE.txt": "written after this record"
       },
       "limitations": "records only; no repository other than the handbook ledger touched; production load facts are Owner-collected evidence, not re-measured; procedural AI-session independence, not an external audit; PRODUCTION NOT_APPLIED for migrations 121–199"
+    },
+    {
+      "evidence_id": "EV-JF027-D-2-R1-20261020",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-2-r1-20261020/TASK_RECORD_JF027_D2_R1.md",
+      "sha256": "851F65D3B4A0687A74EAD9053404E2B5092CC0311F0899E2E2C77279263F12F4",
+      "observed_at": "2026-10-20T17:35:05.000Z",
+      "status": "REPAIRED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "d-2-r1-20261020/scripts: stack/build_w196.sh, world/build_world.sh, run_suites_d2.sh, native_export_d2.sh, behaviour/run_behaviour_d2.sh, e2e/run_e2e_d2.sh, e2e/narrow_d2.mjs, r82/run_r82_chain.sh, eslint_diff_d2.mjs, ledger_d2r1.py (--dry-run first); render-checklist, evaluate-gates, evaluate-gates.test",
+      "exit_code": 0,
+      "scope": "JF027-D-2-R1 (Mobile d2 5492b357 = e28aea1c + D2-R1-R84-2..4)",
+      "verdict": "REPAIRED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_D2_R1.md": "851F65D3B4A0687A74EAD9053404E2B5092CC0311F0899E2E2C77279263F12F4",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; independent review 85 pending; no device / emulator (expo export only); web-export e2e; paid success not proven (S-DE); two declared world plants; PRODUCTION NOT_APPLIED for migrations 121-196"
     }
   ],
   "source_references": [
@@ -83532,8 +83551,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_D2_REVIEW84_REPAIR_REQUIRED_M_e28aea1c",
-  "updated_at": "2026-10-20T16:56:20.000Z",
+  "execution_checkpoint": "JF027_D2_R1_REPAIRED_REVIEW_85_NEXT_M_5492b357",
+  "updated_at": "2026-10-20T17:35:05.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -83727,5 +83746,7 @@
   "execution_checkpoint_before_20261020_p4_accept": "JF027_D2_IMPLEMENTED_AWAITING_REVIEW84_M_e28aea1c",
   "updated_at_before_20261020_review84": "2026-10-20T16:24:57.000Z",
   "execution_checkpoint_before_20261020_review84": "JF027_P4_ACCEPTED_BY_OWNER_P_ea73673c",
-  "updated_at_before_20261020_p5_rulings": "2026-10-20T16:50:58.000Z"
+  "updated_at_before_20261020_p5_rulings": "2026-10-20T16:50:58.000Z",
+  "updated_at_before_20261020_d_2_r1": "2026-10-20T16:56:20.000Z",
+  "execution_checkpoint_before_20261020_d_2_r1": "JF027_D2_REVIEW84_REPAIR_REQUIRED_M_e28aea1c"
 }
