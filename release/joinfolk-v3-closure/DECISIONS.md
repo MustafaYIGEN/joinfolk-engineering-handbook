@@ -4496,3 +4496,80 @@ Open questions closed by these rulings: OQ-D2-6 (closed as harness by D-R84-RATI
 Compiled for D8-RULINGS (31, Owner-pending · D8-RULINGS; nothing closed by §4; quoted verbatim with source file:line in the record): OQ-SFEED-1, OQ-SFEED-2, OQ-SFEED-3, OQ-SFEED-4, OQ-SFEED-5, OQ-SFEED-6, OQ-SFEED-8, OQ-SFEED-9, OQ-SFEED-10, OQ-SFEED-12, OQ-SFEED-13, DEV-SFEED-1, DEV-SFEED-5, DEV-SFEED-9, OQ-SFEED-R1-2, OQ-SFEED-R1-4, OQ-R81-2, OQ-D2-1, OQ-D2-2, OQ-D2-3, OQ-D2-4, OQ-D2-5, OQ-D2-7, OQ-D2-8, OQ-D2-9, OQ-D2-10, OQ-R84-3, OQ-R84-4, OQ-D2-R1-4, OQ-D2-R1-5, OQ-R85-1.
 
 Effects: D-2 node ACCEPTED_BY_OWNER (mobile_accepted_head 5492b357); G6 proof leaf Mobile >= 5492b357 (D-G6-MINIMUMS-10; G6 NOT_DONE); S, D and global pointers -> D8-RULINGS (D2-RULINGS folded into D-2-ACCEPT); AE unchanged; task statuses unchanged. PRODUCTION NOT_APPLIED for migrations 121–200. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d2-accept-20261020/OWNER_DECISIONS_D2_ACCEPT.md (SHA-256 5E916E682565BAAB4829C3051BCF5CC7D46073D8A337EDBA36AF7D8E4265E425)
+
+## 2026-10-20 · D8-RULINGS
+
+D track records - OWNER_DECISION_RECORDED (Owner, 2026-10-20; brief C:/dev/jf-briefs/D8-RULINGS.md SHA-256 E3B3115DAF0D2D4C0E83BD0896EF58976B9933F1B059AEA2A7EE2F9B2D35A346; recorded 2026-10-20T18:58:17.000Z). Four ids, each with its full text verbatim from the brief §2. The two batch ids dispose of the 31 OQs compiled in the §4 table of the D-2-ACCEPT record (SHA-256 5E916E682565BAAB4829C3051BCF5CC7D46073D8A337EDBA36AF7D8E4265E425); each OQ's text is quoted below its ruling.
+
+- D-OQ-SFEED-BATCH-1:
+  > **D-OQ-SFEED-BATCH-1** — dispositions:
+  > - OQ-SFEED-1 → **P6**: `get_home_feed_events_v3` (and the Keşfet read) return `min_price_cents`, `currency`, `is_free`; Mobile draws the price row from them (D-8, probe until P6 lands).
+  > - OQ-SFEED-2 → **P6**: keyset cursor (`p_after_starts_at`, `p_after_id`) on the feed reads; limit growth to 200 accepted until then.
+  > - OQ-SFEED-3 → post-launch: the hide list stays local in v1 (closed).
+  > - OQ-SFEED-4 → **P6**: `submit_report_v1` gains `p_context_message_ids uuid[]` (≤ 20) for thread reports; "Sessize al" stays local (closed for v1); "Sohbeti sil" local as D-9 (closed).
+  > - OQ-SFEED-5, OQ-SFEED-6 → closed by 193 (`report_count`, widened targets).
+  > - OQ-SFEED-8 → accepted: "sessiz başlasın" is a device preference (closed).
+  > - OQ-SFEED-9 → **P6**: city list read returns `event_count` and `has_wall` (Şehir seç counts); markers unchanged.
+  > - OQ-SFEED-10 → post-launch: the wall header shows the memory count only; "n kişi" removed from the board (closed).
+  > - OQ-SFEED-12 / OQ-SFEED-R1-2 → post-launch: > 60 s videos stay refused (closed; S-DE records user feedback).
+  > - OQ-SFEED-13 → **P6**: gallery and wall media reads return `uploader_user_id` and `uploader_display_name`; Mobile shows the name in the viewer footer and uses the id for Bildir / engelle (D-8, probe).
+  > - DEV-SFEED-1 → **D-8**: Keşfet follows the app colour scheme (no fixed dark palette).
+  > - DEV-SFEED-5 → accepted (generic fade/scale; closed).
+  > - DEV-SFEED-9 → **D-8 (D-EC fold)**: Step 1 "Temel bilgiler" = title, date, place **and** the cover picker (D-EC boards 1b–1d); Step 2 keeps the rest.
+  > - OQ-SFEED-R1-4 → **D-8**: the thread hides messages on the reporter's local hide list.
+  > - OQ-R81-2 → **P6 test-only**: a behaviour row pins `submit_report_v1`'s check order (kind → reason → existence → dedupe) so the nil-uuid probe keeps returning REPORT_TARGET_UNAVAILABLE (closed by that row).
+  > Quoted OQ texts (from the §4 table of C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d2-accept-20261020/OWNER_DECISIONS_D2_ACCEPT.md, SHA-256 5E916E682565BAAB4829C3051BCF5CC7D46073D8A337EDBA36AF7D8E4265E425):
+  > - OQ-SFEED-1 (s-feed-20261020/TASK_RECORD_JF027_S_FEED.md:267): Feed reads carry no price, so the price row is drawn only when given. Should P4 add one?
+  > - OQ-SFEED-2 (s-feed-20261020/TASK_RECORD_JF027_S_FEED.md:268): `get_home_feed_events_v3` has no offset; paging grows the limit 50 → 200 (the server clamp). Does P4 add an offset or cursor?
+  > - OQ-SFEED-3 (s-feed-20261020/TASK_RECORD_JF027_S_FEED.md:269): The hide list is local only (`TODO(OQ-SFEED-HIDE-SYNC)`). Should it sync?
+  > - OQ-SFEED-4 (s-feed-20261020/TASK_RECORD_JF027_S_FEED.md:270): Thread ⋯: "Sessize al" is local (no dm mute RPC); "Sohbeti sil" is local (as D-9); "Sohbeti bildir" reports only the latest counterpart message, because `submit_report_v1` takes one id. "The last 20 messages travel" needs P4.
+  > - OQ-SFEED-5 (s-feed-20261020/TASK_RECORD_JF027_S_FEED.md:271): Report counts in the organizer grid are a P4 field. Before P4 the grid shows "not available", never 0. The stack plant adds `report_count` / `report_reasons` (plant P3).
+  > - OQ-SFEED-6 (s-feed-20261020/TASK_RECORD_JF027_S_FEED.md:272): On a legacy server a media / event report degrades to the owner as a user target, naming the item in details. Is that acceptable until P4?
+  > - OQ-SFEED-8 (s-feed-20261020/TASK_RECORD_JF027_S_FEED.md:274): "Akışta sessiz başlasın" is stored on the device only.
+  > - OQ-SFEED-9 (s-feed-20261020/TASK_RECORD_JF027_S_FEED.md:275): Şehir seç shows no per-city event counts; the wall markers come from an events read by city_id.
+  > - OQ-SFEED-10 (s-feed-20261020/TASK_RECORD_JF027_S_FEED.md:276): The wall header has no "n kişi" count (no field).
+  > - OQ-SFEED-12 (s-feed-20261020/TASK_RECORD_JF027_S_FEED.md:278): Trim for videos over 60 s: add a native dependency or a P4 clip action?
+  > - OQ-SFEED-13 (s-feed-20261020/TASK_RECORD_JF027_S_FEED.md:279): Viewer items from the gallery and the wall carry no uploader name, so the footer shows the time only. The grid rows have no name, and the base gallery viewer is the same. Should a P4 field or an identity read be added?
+  > - DEV-SFEED-1 (s-feed-20261020/TASK_RECORD_JF027_S_FEED.md:250): The Keşfet card is drawn with `scheme="dark"`: the Keşfet chrome stays a fixed dark palette until D-8. Etkinlikler follows the app scheme.
+  > - DEV-SFEED-5 (s-feed-20261020/TASK_RECORD_JF027_S_FEED.md:254): Viewer open / close uses a generic fade / scale. The source-rect hero transition was dropped with the vertical feed; the `layoutMode` prop is accepted and ignored.
+  > - DEV-SFEED-9 (s-feed-20261020/TASK_RECORD_JF027_S_FEED.md:258): Step 1 holds only the cover picker under the "Temel bilgiler" header. Title, date and place stay in the existing Step 2 sheet.
+  > - OQ-SFEED-R1-2 (s-feed-r1-20261020/TASK_RECORD_JF027_S_FEED_R1.md:227): In-app trim for videos over 60 s (D-MEDIA-1 "longer → in-app range trim") returns with D-8 once a trim path exists: a native dependency or a P4 clip action. Carried, per the ruling; this was OQ-SFEED-12.
+  > - OQ-SFEED-R1-4 (s-feed-r1-20261020/TASK_RECORD_JF027_S_FEED_R1.md:229): A message reported by long-press goes on the local hide list (`message:<id>`), but the thread does not filter hidden messages. The thread ⋯ "Sohbeti bildir" has done the same since S-FEED. Should the thread hide a reported message for the reporter? Needs the Owner.
+  > - OQ-R81-2 (review81-20261020/FINDINGS_81.md:171): **OQ-R81-2.** The S-FEED capability probe calls `submit_report_v1` with the nil uuid. It relies on this check order: kind → reason → existence → (dedupe / rate limit). The legacy body at 120409cc and the plant both follow it; it produces REPORT_TARGET_UNAVAILABLE on a widened server. Should P4 193 keep that order, with a P4 behaviour row for the probe?
+- D-OQ-D2-BATCH-1:
+  > **D-OQ-D2-BATCH-1** — dispositions:
+  > - OQ-D2-1 → **P6**: the venue surface read returns `upcoming_event_count` (D-8 draws it, probe).
+  > - OQ-D2-2 → closed: Event reservations are for the Event's time; no time parameter (board 14 "Saat" dropped).
+  > - OQ-D2-3 → **P6**: `get_event_scan_context_v1` returns `role` (owner | manager | gate_staff) and `staff_checkin_ticket_v4`'s answer includes `holder_display_name`, `section_label`, `seat_label`; D-8 draws the banner and routes gate staff (probe).
+  > - OQ-D2-4 → **P6**: v5 rows carry `section_key` (additive).
+  > - OQ-D2-5 → closed: the 10-skip chain is a proof harness; Packet C and S-DE use the production-order chain / staging, which have the column.
+  > - OQ-D2-7 → closed by D-OQ-D2-R1-1/-2 + D-P4-RETIRE-1A (legacy consumers move in D-8, retire in P6).
+  > - OQ-D2-8, OQ-D2-10, OQ-D2-R1-5 → closed (recorded / pointers moved at D-2-ACCEPT).
+  > - OQ-D2-9, OQ-R84-3 → closed by routing: the paid path (webhook → `payments_apply_confirmed_payment_v1` → ticket → QR) is proven on **staging with Stripe test mode in S-DE**, and the Mobile e2e world runs there (production-order schema, no plants).
+  > - OQ-R84-4 → **P6**: `get_my_ticket_by_id_v2` returns the plan area's name as `section_label` and `section_type` for plan tickets (R84-8).
+  > - OQ-D2-R1-4 → accepted: mixed-basket header omits the per-seat price (closed).
+  > - OQ-R85-1 → closed by D-R85-RATINGS (both in D-8).
+  > Quoted OQ texts (from the §4 table of C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d2-accept-20261020/OWNER_DECISIONS_D2_ACCEPT.md, SHA-256 5E916E682565BAAB4829C3051BCF5CC7D46073D8A337EDBA36AF7D8E4265E425):
+  > - OQ-D2-1 (d-2-20261020/TASK_RECORD_JF027_D2.md:320): Venue "n yaklaşan etkinlik" count: the discover read has none. Add it at P5?
+  > - OQ-D2-2 (d-2-20261020/TASK_RECORD_JF027_D2.md:321): Reservation time: `create_reservation_v3` has no time parameter (Saat omitted). Should P5 add one?
+  > - OQ-D2-3 (d-2-20261020/TASK_RECORD_JF027_D2.md:322): Scan: `get_event_scan_context_v1` returns no role, and the check-in answer has no name or seat. Should the reservation_check_in staff routing and the name/seat banner wait for a Platform field?
+  > - OQ-D2-4 (d-2-20261020/TASK_RECORD_JF027_D2.md:323): v5 has no `section_key`; the client joins by area id. Should v5 carry the key (P5)?
+  > - OQ-D2-5 (d-2-20261020/TASK_RECORD_JF027_D2.md:324): 10-skip chain gap: `get_public_venue_surface_v2` needs `hosts.public_profile_visibility` (from 20260917090000). Plant used. Should the chain be made whole (Packet C)?
+  > - OQ-D2-7 (d-2-20261020/TASK_RECORD_JF027_D2.md:326): Legacy v3/v4 buyer consumers and the legacy area-select/seat-picker chrome are kept. Retire them at P5-RETIRE?
+  > - OQ-D2-8 (d-2-20261020/TASK_RECORD_JF027_D2.md:327): D2-RULINGS is folded into D-2-ACCEPT, per the brief; to be recorded there.
+  > - OQ-D2-9 (d-2-20261020/TASK_RECORD_JF027_D2.md:328): Paid success on the stack needs a provider-webhook hook. Should a harness hook be added (Packet C)?
+  > - OQ-D2-10 (d-2-20261020/TASK_RECORD_JF027_D2.md:329): Ledger pointers: as the brief says, only the S pointer moves (→ REVIEW-84). The global pointer still reads D2-RULINGS (folded into D-2-ACCEPT) and the D pointer still reads JF027-D-NEXT. Should D-2-ACCEPT re-derive both?
+  > - OQ-R84-3 (review84-20261020/FINDINGS_84.md:29): **OQ-R84-3 (OQ-D2-6, OQ-D2-9).** Packet C should prove the paid path end to end on the production-order chain: webhook → `payments_apply_confirmed_payment_v1` → plan-seat ticket → wallet QR. This review proved `confirm_order_payment_v1` directly. Should the D-2 behaviour / e2e world also run on the production-order chain? There no plant is needed: it has 20261116120000 and `hosts.public_profile_visibility`.
+  > - OQ-R84-4 (review84-20261020/FINDINGS_84.md:30): **OQ-R84-4 (R84-8).** Should `get_my_ticket_by_id_v2` return the plan area's name as `section_label` for plan tickets (P5)?
+  > - OQ-D2-R1-4 (d-2-r1-20261020/TASK_RECORD_JF027_D2_R1.md:156): **OQ-D2-R1-4.** Board 8 header: with a mixed basket (lines priced differently in the area), the subtitle leaves the per-seat price out ("2 koltuk seç"). The board shows one price. Confirm? Needs Owner.
+  > - OQ-D2-R1-5 (d-2-r1-20261020/TASK_RECORD_JF027_D2_R1.md:157): **OQ-D2-R1-5.** Global pointer: still D2-RULINGS (OQ-D2-10). This pass moves only the D-2 node and the S track to REVIEW-85. Needs Owner (at D-2-ACCEPT).
+  > - OQ-R85-1 (review85-20261020/INDEPENDENT_REVIEW_85.md:174): New: **OQ-R85-1.** Should R85-1 (a repo-wide v3 / v4 inventory guard) and R85-2 (P6-RETIRE wording) be done in D-8, where these legacy paths move to v5? Or at D-2-ACCEPT as a carried note?
+- D-P6-SCOPE:
+  > **D-P6-SCOPE** — the P6 Platform packet (base = the accepted P5 head) delivers **two** migrations: **201** additive follow-ups (every P6 item above: feed price fields + cursor, report context ids, city counts, media uploader identity, venue upcoming count, scan context role + check-in answer fields, v5 `section_key`, ticket `section_label`/`section_type` for plan tickets; all same-name body replacements or new optional params, output supersets) + the OQ-R81-2 test row; **202** the retire migration of D-P4-RETIRE-1A (applied only after D-8 is accepted; P6's implementer brief states the order). Both chains, review after D-8 acceptance. Mobile (D-8) codes against this contract behind presence probes.
+- D-D8-SCOPE:
+  > **D-D8-SCOPE** — the D-8 Mobile packet (base `5492b357`) delivers: (1) D-EC create flow (boards EventCreate / EventCreateMedia / EventCreateDashboard; Step 1 basics + cover; cover written as an `event_media` row via `create_event_media_v2` with focal (D-OQ-SFEED-R1-1, 194), 0 ms "ilk kare" default cover candidate and `cover_time_ms` (199 contract, probe)); (2) Bildirimler screen (D-9 8); (3) Mesajlar list / thread / request / empty (D-9 1, 2, 4, 5) + reporter-side hidden messages; (4) the seven legacy v3/v4 sites → v5, the repo-wide guard test (R85-1), stale comments (R85-2); (5) 195/196 client moves (`set_event_linked_venue_v1`, `touch_user_city_memory_access_v1`); (6) Keşfet scheme (DEV-SFEED-1); (7) P6-contract consumers behind probes (feed price row, cursor paging, thread report context, city counts, uploader name, venue count, scan banner + gate-staff routing); (8) locale cleanup (15 orphan `report.*` strings, D-8 legacy keys of removed screens) and relic subtitle translations if `C:\dev\joinfolk-audits\copy\jf027-copy-20261018\RELIC_SUBTITLES.csv` exists (else carried, not blocked); (9) D-3 carried items: guest sign-in contrast, icons outside the tab bar completed app-wide per D-9 §9; (10) R84-5..9 P4 notes where client-side. Review after implementation; then **S-DE** (staging + TestFlight) follows.
+
+Dispositions (31): closed 14 (OQ-SFEED-5, OQ-SFEED-6, OQ-SFEED-8, DEV-SFEED-5, OQ-D2-2, OQ-D2-5, OQ-D2-7, OQ-D2-8, OQ-D2-9, OQ-D2-10, OQ-R84-3, OQ-D2-R1-4, OQ-D2-R1-5, OQ-R85-1); post-launch, closed for v1 4 (OQ-SFEED-3, OQ-SFEED-10, OQ-SFEED-12, OQ-SFEED-R1-2); routed P6 10 (OQ-SFEED-1, OQ-SFEED-2, OQ-SFEED-4, OQ-SFEED-9, OQ-SFEED-13, OQ-R81-2, OQ-D2-1, OQ-D2-3, OQ-D2-4, OQ-R84-4); routed D-8 3 (DEV-SFEED-1, DEV-SFEED-9, OQ-SFEED-R1-4).
+P6-routed items with a D-8 consumer behind a probe: OQ-SFEED-1, OQ-SFEED-13, OQ-D2-1, OQ-D2-3.
+
+Effects: new nodes D-8 (RULED · implementer next) and P6 (RULED · after P5 acceptance and D-8 acceptance); S, D and global pointers -> D-8; AE unchanged (P5); G6, accepted heads and task statuses unchanged. PRODUCTION NOT_APPLIED for migrations 121–200. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d8-rulings-20261020/OWNER_DECISIONS_D8_RULINGS.md (SHA-256 CF2D7C71488C63E24A901CD93ED0C2E34155BB95C9ED748F0BB5340641D92383)
