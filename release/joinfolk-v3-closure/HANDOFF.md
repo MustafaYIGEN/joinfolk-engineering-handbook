@@ -4620,3 +4620,10 @@ D8-RULINGS recorded (2026-10-20): 4 ids (D-OQ-SFEED-BATCH-1, D-OQ-D2-BATCH-1, D-
 - R87-6 (proposed P4): Record / harness accuracy: OQ-D5-8 statement; D-5 harness flows assert the plant's audit action names and sign the guest in after the suspension (would not run on real P5)
 - Open questions: OQ-R87-1 (Platform, for review 86 / P5-R1): ops_suspend_user_v1 sets auth.users.banned_until = 'infinity'; GoTrue v2.196.0 cannot scan it and answers 500 'Database error querying schema' on sign-in instead of user_banned (logs/gotrue_banned_until_errors.log) | OQ-R87-2: R87-4 is a plant mismatch (P2 by the brief's rule) but proposed P3 on its merits; Owner to rule | OQ-R87-3: with P5 landed, should D-5-R1 keep or drop the P5 presence probes (dropping also removes R87-2's cause)?
 - D / S / global pointers stay at D-8. Report: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review87-20261020/INDEPENDENT_REVIEW_87.md (SHA-256 DA52C2A1F8C7D242B8E822EB8FA2680726304F19C7E8C19715029FA9728B401E); evidence C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review87-20261020. PRODUCTION NOT_APPLIED for migrations 121-200.
+
+# HANDOFF - JF-CLOSE-027 D-5-R1 repaired (D track, Web, 2026-10-20)
+
+- Web d5 5e255284 = 07ce6313 + 7 commits (REAL, R87-1..5, R87-4 proxy; 0 sub-agents; not pushed), on the real P5 p5-platform 8a2a9a82: probes / plants removed.
+- Proof: tsc 0, node 625/625, vitest 930+11, web 114/115, flows A-I 9/9, D-5-R1 flows 10/10 on the real P5. R87-3 count path is an OQ (P6 201); the suspended sign-in copy on the real stack awaits P5-R1 (OQ-R87-1).
+- 3 declared deviations; OQ-D5-R1-1..6; OQ-D5-2/4/11/14/16/20 need Owner at D-5-ACCEPT. Next for D-5: REVIEW-89. D / S / global pointers stay at D-8.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-5-r1-20261020/TASK_RECORD_JF027_D5R1.md (SHA-256 40899A89E442B8358D21FE211F6C4F8636245F7E985B949A484E9D2991633241). PRODUCTION NOT_APPLIED for migrations 121-200.

@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-20T20:06:44.000Z",
+  "updated_at": "2026-10-20T21:47:21.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33662,6 +33662,13 @@
           "status": "OPEN",
           "reason": "Independent review 87 of JF027-D-5 (Web d5 07ce6313): REPAIR_REQUIRED. 0 P1, 2 P2 (R87-1 audit page queries ops_audit_log_v1 on the plant's p_kind / range contract: every kind filter returns 0 rows on real P5; R87-2 the P5 presence probe writes an audit.read row on every Ops page load), 2 P3 (R87-3 media report count always 1; R87-4 a suspended account's fresh sign-in shows no suspension copy), 2 P4; on own r87-* stack with REAL P5 197-200 (p5-platform 8a2a9a82): flows A-I 9/9, D-5 flows 9/9 + no-P5 1/1, review flows 4/7 (3 failures = findings), media actions 4/4, node 621/621, vitest 912+11, web 114/115, tsc 0, scanners / sweep = base D-5 node -> REPAIR_REQUIRED, node pointer D-5-R1; D / S / global pointers unchanged at D-8; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-200.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review87-20261020/INDEPENDENT_REVIEW_87.md"
+        },
+        {
+          "at": "2026-10-20T21:47:21.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-5-R1 repaired review 87 at Web d5 5e255284 (07ce6313 + 7 commits, 0 sub-agents) on the real P5 (p5-platform 8a2a9a82, 197-200; probes and plants removed, D-D5-P5-REAL): R87-1 audit filter on action prefixes + 93-day guard + presets; R87-2 no audit.read outside the audit page; R87-3 no guessed media count (count path OQ: list has no target_media_id until P6 201); R87-4 suspended sign-in copy (the real 200 still answers 500, OQ-R87-1 -> P5-R1; proved on a finite ban); R87-5 idempotent notices, unsuspend reason sent when accepted; R87-6 record corrected. tsc 0, node 625/625, vitest 930+11, web 114/115 (0 fail), flows A-I 9/9, D-5-R1 flows 10/10 on the real P5 (d5-* stack, stopped); 3 declared deviations, OQ-D5-R1-1..6; D-5 node REPAIRED, node pointer REVIEW-89; D / S / global pointers unchanged at D-8; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-200.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-5-r1-20261020/TASK_RECORD_JF027_D5R1.md"
         }
       ],
       "execution_subgates": [
@@ -50250,9 +50257,9 @@
         "at": "2026-10-20T19:28:49.000Z",
         "date": "2026-10-20",
         "packet": "JF027-D-5 (D track; Web Dashboard)",
-        "node": "D-5 +d-5 +review-87",
-        "status": "REPAIR_REQUIRED",
-        "pointer": "D-5-R1",
+        "node": "D-5 +d-5 +review-87 +d-5-r1",
+        "status": "REPAIRED · awaiting review 89",
+        "pointer": "REVIEW-89",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/D-5.md (sha256 E189D3C6ECC94D0972C44809A16244644422B922B03B4D425B1908AE7195A518)",
         "step0": "19/19 ruling ids present in DECISIONS.md (f37d27aa at start; re-checked at 900389db); pending-record addenda D-OQ-R80-4-1A, D-D5-SCOPE, D-D5-CORRECTIONS, D-D5-TABS, D-D5-SETTINGS applied as written; dossier 6DB67F3B...6073 match",
@@ -50355,6 +50362,14 @@
           "report_sha256": "DA52C2A1F8C7D242B8E822EB8FA2680726304F19C7E8C19715029FA9728B401E",
           "next": "D-5-R1",
           "see": "d_5_independent_review87_20261020_review87"
+        },
+        "repaired_in_d_5_r1_20261020_d_5_r1": {
+          "at": "2026-10-20T21:47:21.000Z",
+          "head": "5e25528441e9df14eb0d0b32abb707aa84fefa02",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-5-r1-20261020/TASK_RECORD_JF027_D5R1.md",
+          "record_sha256": "40899A89E442B8358D21FE211F6C4F8636245F7E985B949A484E9D2991633241",
+          "next": "REVIEW-89",
+          "see": "d_5_r1_20261020_d_5_r1"
         }
       },
       "d_5_independent_review87_20261020_review87": {
@@ -50489,6 +50504,87 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-200",
         "jf027_verified": false
+      },
+      "d_5_r1_20261020_d_5_r1": {
+        "at": "2026-10-20T21:47:21.000Z",
+        "date": "2026-10-20",
+        "packet": "JF027-D-5-R1 (D track; Web Dashboard repair after review 87)",
+        "node": "+d-5-r1",
+        "status": "REPAIRED · awaiting review 89",
+        "pointer": "REVIEW-89",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-5-R1.md (sha256 0719927406C75449FCDD0D93A04DFFE621887C9C3B30D33B78D2479336FA8BFB)",
+        "step0": "13/13 ruling ids present in DECISIONS.md (9110f877 at start and at ledger time); pending-record D-D5-P5-REAL, R87 ratings (D-R87-RATINGS at D-5-ACCEPT), D-P6-SCOPE-1A applied as written; review 87 hashes match",
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/d5-web",
+          "branch": "d5",
+          "base": "07ce6313bf4b3ca56342857490acf1fe5b8a761b",
+          "head": "5e25528441e9df14eb0d0b32abb707aa84fefa02",
+          "commits": [
+            "D5-R1-REAL 19246db5b3dbdcc7762946ad63f8aa92c8aeea01",
+            "D5-R1-R87-1 09a9ca2b0f28e70e7794339790533a7fd25f74cf",
+            "D5-R1-R87-2 d31a570c4819b5f6aec290710147abf43ab85bb5",
+            "D5-R1-R87-3 570a1f4013078604a6718878b88564df8f0364c7",
+            "D5-R1-R87-4 d18f6401bfc5f75f7da522a802caaf7ef66ee8ef",
+            "D5-R1-R87-5 216138a11d18fee6e80487571da64abc3d61c89d",
+            "D5-R1-R87-4 (2nd, e2e proxy) 5e25528441e9df14eb0d0b32abb707aa84fefa02"
+          ],
+          "pushed": false
+        },
+        "platform": "p5-platform 8a2a9a82 (197-200), committed bytes via git archive (the worktree was moved by a parallel session mid-pass)",
+        "fixed": {
+          "REAL": "probes / plants removed; Ops actions and audit nav always present; errors shown",
+          "R87-1": "done; filter real yes (action prefixes); 93-day guard yes; presets 7/30/90",
+          "R87-2": "done; audit.read outside the audit page 0; ops_audit_log_v1 = write in rpc-access",
+          "R87-3": "done; count path OQ (no target_media_id on the list until P6 201; no N+1); no guessed count",
+          "R87-4": "done; banned message yes; server 500 still yes (OQ-R87-1 -> P5-R1); e2e proxy exposes X-Supabase-Api-Version",
+          "R87-5": "done; zaten askida / askida degil notices; unsuspend p_reason sent, dropped on PGRST202 only",
+          "R87-6": "record corrected yes"
+        },
+        "proof": {
+          "tsc": "exit 0",
+          "node": "625/625 (base 621/621)",
+          "vitest": "930 passed + 11 skipped (base 912 + 11)",
+          "web": "typecheck 0; suite 114 pass / 115, 0 fail (= base)",
+          "scanners": "0/0",
+          "sweep": "T3 (250 files)",
+          "fpguard": "A accepted, B refused, 0 prod-ref hits",
+          "e2e_A_I": "9/9",
+          "e2e_d5r1": "10/10 on the real P5 (R1 44/44)",
+          "mutants": "M-R1-1..6 killed",
+          "timing_ms": {
+            "first_paint_median": 344,
+            "editor_open_median": 1000
+          }
+        },
+        "open_questions": [
+          "OQ-D5-R1-1",
+          "OQ-D5-R1-2",
+          "OQ-D5-R1-3",
+          "OQ-D5-R1-4",
+          "OQ-D5-R1-5",
+          "OQ-D5-R1-6"
+        ],
+        "owner_pending": [
+          "OQ-D5-2",
+          "OQ-D5-4",
+          "OQ-D5-11",
+          "OQ-D5-14",
+          "OQ-D5-16",
+          "OQ-D5-20"
+        ],
+        "declared_deviations": 3,
+        "pointer_note": "D / S / global pointers unchanged at D-8 (D-5 in-session Owner answer); the D-5 node carries its own pointer",
+        "stack": "d5-* (6480x); w200 = w196 + 197..200; worlds d5wtr / d5wtr0 (no plant); stopped, volumes kept",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-5-r1-20261020/TASK_RECORD_JF027_D5R1.md",
+        "record_sha256": "40899A89E442B8358D21FE211F6C4F8636245F7E985B949A484E9D2991633241",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-5-r1-20261020/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 89 next",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-200"
       }
     },
     {
@@ -133424,6 +133520,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 87 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-87 verdict REPAIR_REQUIRED on JF027-D-5 (Web d5 07ce6313): the D-5 node only (+review-87, pointer D-5-R1); D / S / global pointers kept at D-8; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-200."
+    },
+    {
+      "at": "2026-10-20T21:47:21.000Z",
+      "kind": "JF027_D5R1_REPAIRED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-5-R1 brief; 0 sub-agents)",
+      "reason": "JF027-D-5-R1 repaired review 87 at Web d5 5e255284 (07ce6313 + 7 commits, 0 sub-agents) on the real P5 (p5-platform 8a2a9a82, 197-200; probes and plants removed, D-D5-P5-REAL): R87-1 audit filter on action prefixes + 93-day guard + presets; R87-2 no audit.read outside the audit page; R87-3 no guessed media count (count path OQ: list has no target_media_id until P6 201); R87-4 suspended sign-in copy (the real 200 still answers 500, OQ-R87-1 -> P5-R1; proved on a finite ban); R87-5 idempotent notices, unsuspend reason sent when accepted; R87-6 record corrected. tsc 0, node 625/625, vitest 930+11, web 114/115 (0 fail), flows A-I 9/9, D-5-R1 flows 10/10 on the real P5 (d5-* stack, stopped); 3 declared deviations, OQ-D5-R1-1..6; D-5 node REPAIRED, node pointer REVIEW-89; D / S / global pointers unchanged at D-8; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-200."
     }
   ],
   "delegated_decision_policy": {
@@ -259096,6 +259202,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 87 of JF027-D-5 at Web d5 07ce6313: REPAIR_REQUIRED; D-5 node pointer D-5-R1; execution checkpoint and D / S / global pointers unchanged (D-8)",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review87-20261020/INDEPENDENT_REVIEW_87.md"
+    },
+    {
+      "at": "2026-10-20T21:47:21.000Z",
+      "previous": "JF027_D2_ACCEPTED_BY_OWNER_M_5492b357",
+      "current": "JF027_D2_ACCEPTED_BY_OWNER_M_5492b357",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-5-R1 repaired (Web d5 5e255284, REPAIRED · awaiting review 89; D-5 node pointer REVIEW-89); execution checkpoint and D / S / global pointers unchanged (D-8)",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-5-r1-20261020/TASK_RECORD_JF027_D5R1.md"
     }
   ],
   "next_checkpoint": {
@@ -275694,5 +275808,6 @@
   "updated_at_before_20261020_d2_accept": "2026-10-20T18:16:33.000Z",
   "updated_at_before_20261020_d8_rulings": "2026-10-20T18:34:24.000Z",
   "updated_at_before_20261020_d_5": "2026-10-20T18:58:17.000Z",
-  "updated_at_before_20261020_review87": "2026-10-20T19:28:49.000Z"
+  "updated_at_before_20261020_review87": "2026-10-20T19:28:49.000Z",
+  "updated_at_before_20261020_d_5_r1": "2026-10-20T20:06:44.000Z"
 }
