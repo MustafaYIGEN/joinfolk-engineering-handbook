@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-19T19:50:16.000Z",
+  "updated_at": "2026-10-20T01:00:00.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33536,6 +33536,13 @@
           "status": "OPEN",
           "reason": "JF027-SFEED-RULINGS recorded (11 Owner decisions: D-FEED-1, D-MEDIA-1, D-EDITOR-REMOVAL, D-VIEWER-1, D-UGC-REPORT-FLOW-DESIGN, D-CITY-WALL-CLIENT, D-RELIC-NAMES, D-VIDEO-STATES, D-SFEED-SCOPE, D-SFEED-PROOF, D-SFEED-REVIEW); S-FEED node RULED · implementer next; next = S-FEED (global, S track); P3 follow-ups / AE -> P4-RULINGS; OQ-R80-2 / OQ-R80-3 pending; task status unchanged; PRODUCTION NOT_APPLIED for migrations 121-190.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sfeed-rulings-20261020/OWNER_DECISIONS_SFEED_RULINGS.md"
+        },
+        {
+          "at": "2026-10-20T01:00:00.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-S-FEED implemented at Mobile sfeed fdfccec2 (8 commits, 0 sub-agents): unit 32/32 (node 850/850), behaviour 44/44 (run 6), narrow 4/4 x 2 modes + CHIP-1, e2e 13/13 (run 9), tsc green, lint 0 new (20 = base), boot: no emulator, expo export android + ios EXIT 0; 10 declared deviations, OQ-SFEED-1..17; S-FEED node IMPLEMENTED · awaiting review 81; global + S pointer -> REVIEW-81; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-190.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-feed-20261020/TASK_RECORD_JF027_S_FEED.md"
         }
       ],
       "execution_subgates": [
@@ -48025,7 +48032,99 @@
         "brief": "C:/dev/jf-briefs/SFEED-RULINGS.md",
         "brief_sha256": "0B82B246B459E1ED0408C593FA6CFF85F1090739B8B1C007B60D988EAA8F8B71",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-190",
-        "jf027_verified": false
+        "jf027_verified": false,
+        "status_after_20261020_s_feed": "implemented: see s_feed_20261020_s_feed (IMPLEMENTED · awaiting review 81)"
+      },
+      "s_feed_20261020_s_feed": {
+        "at": "2026-10-20T01:00:00.000Z",
+        "date": "2026-10-20",
+        "packet": "JF027-S-FEED (S track)",
+        "node": "+s-feed",
+        "status": "IMPLEMENTED · awaiting review 81",
+        "pointer": "REVIEW-81",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/S-FEED.md (sha256 566BA4265F9D59AB16E026659182AC817BE20FB1702D938FCE3479397D7069E3)",
+        "step0": "21/21 ruling ids present; design zip 805216F1…ACD8, spec CB0D35EA…69B8, D-9 1FE39B85…68D9 verified",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/sfeed-mobile",
+          "branch": "sfeed",
+          "base": "5f269b42a4ef21dcd06e483030f45fe86c801502",
+          "head": "fdfccec2f4df93be2fb31d87bceeb75b53bdb45b",
+          "commits": [
+            "S-FEED-1 fb55dacb3eb7636818274ed5bfb77e387eae0f8f CHIP-1",
+            "S-FEED-2 d9211f444178c459dfdad9063ffc01cfce8c5cde feed physics",
+            "S-FEED-3 87c316ac7246c612020ac639c96af19befafa29b viewer",
+            "S-FEED-4 9ba5cfa4cae78f4ee34b4b8b6e0989e8d9e6412e report / block / hide",
+            "S-FEED-5 fc7560295f60b5b51bcb3a9e9f3797e2d25516e0 editor removal",
+            "S-FEED-6 fce73d0e217894e9f9528fe1f424a200b592882b city walls",
+            "S-FEED-7 a74355d01f08cb2ffa8bd2fe422ca8ec8e14dba3 video states",
+            "S-FEED-8 fdfccec2f4df93be2fb31d87bceeb75b53bdb45b relic names"
+          ],
+          "pushed": false,
+          "note": "d1a-mobile untouched (brief §1: own worktree sfeed-mobile)"
+        },
+        "items": {
+          "1 CHIP-1": "done",
+          "2 feed": "done (tests SF-2a..g)",
+          "3 viewer": "done",
+          "4 report/block": "done; plant yes; probe yes",
+          "5 editor removal": "done; importers 0; deps removed @expo-google-fonts/bebas-neue, @expo-google-fonts/pacifico",
+          "6 city walls": "done",
+          "7 video states": "done",
+          "8 relic names": "done; catalogue csv 157 rows"
+        },
+        "proof": {
+          "unit": "32/32 (s-feed.test.mjs); node suite 850/850 (worktree at fdfccec)",
+          "behaviour": "44/44 (run 6: pre 13/13, post 31/31, fresh world)",
+          "tsc": "green (tsconfig + nodom)",
+          "lint": "20 errors = base 20 (identical set), 0 new",
+          "suite": "green (clean-archive diffs identical to base)",
+          "boot": "no simulator / emulator; expo export android + ios EXIT 0",
+          "narrow": "4/4 both modes + CHIP-1 (10 shots, proofs/narrow)",
+          "e2e": "13/13 (run 9) + observation G1a (react-native-web first-card stall, OQ-SFEED-14)",
+          "timing_ms": {
+            "feed_first_render": 1613,
+            "viewer_open": 16
+          }
+        },
+        "deps": {
+          "added": [],
+          "removed": [
+            "@expo-google-fonts/bebas-neue",
+            "@expo-google-fonts/pacifico"
+          ]
+        },
+        "declared_deviations": 10,
+        "open_questions": [
+          "OQ-SFEED-1",
+          "OQ-SFEED-2",
+          "OQ-SFEED-3",
+          "OQ-SFEED-4",
+          "OQ-SFEED-5",
+          "OQ-SFEED-6",
+          "OQ-SFEED-7",
+          "OQ-SFEED-8",
+          "OQ-SFEED-9",
+          "OQ-SFEED-10",
+          "OQ-SFEED-11",
+          "OQ-SFEED-12",
+          "OQ-SFEED-13",
+          "OQ-SFEED-14",
+          "OQ-SFEED-15",
+          "OQ-SFEED-16",
+          "OQ-SFEED-17"
+        ],
+        "stack": "sfeed-* (volumes copied from P3-R1) on Platform 120409cc 10-skip chain, world sfw from w190; gateway 127.0.0.1:54321; stopped, not removed",
+        "harness_plants": "proofs/harness_plant.sql P1 widened CHECKs, P2 tolerant submit_report_v1, P3 report_count / report_reasons (declared extension); proofs/harness_fixtures.sql",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-feed-20261020/TASK_RECORD_JF027_S_FEED.md",
+        "record_sha256": "75C43E7D9A0D88160C3DCBE4FF780143CC2C49F7CA176645DEB1CD3895FC5F9C",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-feed-20261020/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "5D9B0E82AB6F0D0D31BB04501BEBDF839AD84D204FE7F70BE25D0174A8DA9C71",
+        "review": "independent review 81 next (D-SFEED-REVIEW, fresh C:/dev/jf-review-81, CLEAN)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-190"
       }
     },
     {
@@ -127488,7 +127587,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_SFEED_RULED_S_FEED_NEXT",
+  "execution_checkpoint": "JF027_SFEED_IMPLEMENTED_REVIEW_81_NEXT",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -130775,6 +130874,16 @@
       "change_request": "none",
       "authority": "OWNER_EXPLICIT_MESSAGE (SFEED-RULINGS brief v2, RECORDS SESSION): D-FEED-1, D-MEDIA-1, D-EDITOR-REMOVAL, D-VIEWER-1, D-UGC-REPORT-FLOW-DESIGN, D-CITY-WALL-CLIENT, D-RELIC-NAMES, D-VIDEO-STATES, D-SFEED-SCOPE, D-SFEED-PROOF, D-SFEED-REVIEW",
       "reason": "S-FEED ruled (scope / proof / review) with the seven spec §8 mechanics rulings and the D-VIDEO-STATES addendum; new S-FEED node; global + S pointer -> S-FEED; AE + P3 pointer -> P4-RULINGS; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-190."
+    },
+    {
+      "at": "2026-10-20T01:00:00.000Z",
+      "kind": "JF027_S_FEED_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-FEED brief, D-SFEED-SCOPE / D-SFEED-PROOF; 0 sub-agents)",
+      "reason": "JF027-S-FEED implemented at Mobile sfeed fdfccec2 (8 commits, 0 sub-agents): unit 32/32 (node 850/850), behaviour 44/44 (run 6), narrow 4/4 x 2 modes + CHIP-1, e2e 13/13 (run 9), tsc green, lint 0 new (20 = base), boot: no emulator, expo export android + ios EXIT 0; 10 declared deviations, OQ-SFEED-1..17; S-FEED node IMPLEMENTED · awaiting review 81; global + S pointer -> REVIEW-81; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-190."
     }
   ],
   "delegated_decision_policy": {
@@ -253495,12 +253604,24 @@
         "brief_state_20261019_jf027_p3r79_rulings": "ISSUED (P3-R1 brief issued: P3R79-RULINGS (C:/dev/jf-briefs/P3R79-RULINGS.md, SHA-256 6EA1E5436487926598CA8F0D14FD82BD62FDA4C16E209E436B8D416443C37A62; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md); scope D-P3-R1-SCOPE; specs D-187-SPEC-3A, D-190-SPEC-1A; proof D-P3-PROOF-2)"
       },
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sfeed-rulings-20261020/OWNER_DECISIONS_SFEED_RULINGS.md"
+    },
+    {
+      "at": "2026-10-20T01:00:00.000Z",
+      "previous": "JF027_SFEED_RULED_S_FEED_NEXT",
+      "current": "JF027_SFEED_IMPLEMENTED_REVIEW_81_NEXT",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "S-FEED implemented (Mobile sfeed fdfccec2, IMPLEMENTED · awaiting review 81); next REVIEW-81 (global, S)",
+      "previous_next_checkpoint": {
+        "task_id": "JF-CLOSE-027",
+        "check_id": "S-FEED",
+        "scope": "S-FEED: Mobile S-FEED packet on d1a-mobile from 5f269b42 per D-SFEED-SCOPE (order S-FEED-CHIP-1, D-FEED-1, D-VIEWER-1, D-UGC-REPORT-FLOW-DESIGN client side, D-EDITOR-REMOVAL, D-CITY-WALL-CLIENT, D-VIDEO-STATES, D-RELIC-NAMES), proof D-SFEED-PROOF, then review 81 (D-SFEED-REVIEW). Rulings: SFEED-RULINGS 2026-10-20 (11 ids). JF027-S-PW stays brief-pending (Owner). PRODUCTION NOT_APPLIED for migrations 121-190. AE: P4-RULINGS: Owner rulings for the P4-PLATFORM scope compiled at SFEED-RULINGS (16 rows: migration 191 backfilled-wall location, parity test, OQ-P3-5, content_reports target_kind / submit_report_v1 / ops_moderate_media_v1 / auto-resolve, event_media focal point, set_event_linked_venue_v1, OQ-P3-4 / OQ-R80-2 commerce mode, P0 retire migration) and OQ-P3-3/-6/-7/-9; OQ-R80-2 / OQ-R80-3 pending (Owner reads the text first). PRODUCTION NOT_APPLIED for migrations 121-190."
+      }
     }
   ],
   "next_checkpoint": {
     "task_id": "JF-CLOSE-027",
-    "check_id": "S-FEED",
-    "scope": "S-FEED: Mobile S-FEED packet on d1a-mobile from 5f269b42 per D-SFEED-SCOPE (order S-FEED-CHIP-1, D-FEED-1, D-VIEWER-1, D-UGC-REPORT-FLOW-DESIGN client side, D-EDITOR-REMOVAL, D-CITY-WALL-CLIENT, D-VIDEO-STATES, D-RELIC-NAMES), proof D-SFEED-PROOF, then review 81 (D-SFEED-REVIEW). Rulings: SFEED-RULINGS 2026-10-20 (11 ids). JF027-S-PW stays brief-pending (Owner). PRODUCTION NOT_APPLIED for migrations 121-190. AE: P4-RULINGS: Owner rulings for the P4-PLATFORM scope compiled at SFEED-RULINGS (16 rows: migration 191 backfilled-wall location, parity test, OQ-P3-5, content_reports target_kind / submit_report_v1 / ops_moderate_media_v1 / auto-resolve, event_media focal point, set_event_linked_venue_v1, OQ-P3-4 / OQ-R80-2 commerce mode, P0 retire migration) and OQ-P3-3/-6/-7/-9; OQ-R80-2 / OQ-R80-3 pending (Owner reads the text first). PRODUCTION NOT_APPLIED for migrations 121-190.",
+    "check_id": "REVIEW-81",
+    "scope": "REVIEW-81: independent review 81 of JF027-S-FEED (D-SFEED-REVIEW; fresh C:/dev/jf-review-81, CLEAN) at Mobile sfeed fdfccec2 (C:/dev/joinfolk-worktrees/sfeed-mobile, 5f269b42 + 8 commits S-FEED-1..8); record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-feed-20261020/TASK_RECORD_JF027_S_FEED.md (SHA-256 75C43E7D9A0D88160C3DCBE4FF780143CC2C49F7CA176645DEB1CD3895FC5F9C); stack sfeed-* on Platform 120409cc 10-skip (stopped, kept). Then the Owner. AE: P4-RULINGS unchanged. PRODUCTION NOT_APPLIED for migrations 121-190.",
     "decision_dependencies": [
       "D-027S-OQ-ALL",
       "D-027S-F031-FIRST",
@@ -253638,8 +253759,8 @@
       "D-OQ-R79-2",
       "D-OQ-R79-4"
     ],
-    "rederived_at": "2026-10-19T19:50:16.000Z",
-    "rederived_after": "JF027-SFEED-RULINGS (11 Owner decisions; S-FEED RULED · implementer next)",
+    "rederived_at": "2026-10-20T01:00:00.000Z",
+    "rederived_after": "JF027-S-FEED implemented (Mobile sfeed fdfccec2; IMPLEMENTED · awaiting review 81)",
     "task_id_before_20261009_p2_rpc_contract": "JF-CLOSE-022",
     "check_id_before_20261009_p2_rpc_contract": "JF-CLOSE-022-NEXT-TASK-SELECTION-PENDING-OWNER-AFTER-D022S8-REACCEPTANCE",
     "scope_before_20261009_p2_rpc_contract": "Selection only (NOT started, NOT chosen): the JF022 D-022S-8 security delta is Owner-reaccepted (D-022-SECURITY-DELTA-OWNER-REACCEPTANCE-D022S8, local only, PRODUCTION NOT_APPLIED for migrations 121-137); Owner selects the next task; recorded follow-ups R18-2..R18-4 (before release candidate), D-022S-OQ-P3-2 client retry (JF-CLOSE-027), R22S-2, R9-3.",
@@ -258446,7 +258567,7 @@
       },
       "S": {
         "task_id": "JF-CLOSE-027",
-        "check_id": "S-FEED",
+        "check_id": "REVIEW-81",
         "decision_dependencies": [
           "D-027S-OQ-ALL",
           "D-027S-ORDER",
@@ -258583,13 +258704,13 @@
           "D-SFEED-PROOF",
           "D-SFEED-REVIEW"
         ],
-        "scope": "S-FEED: Mobile S-FEED packet on d1a-mobile from 5f269b42 per D-SFEED-SCOPE (order S-FEED-CHIP-1, D-FEED-1, D-VIEWER-1, D-UGC-REPORT-FLOW-DESIGN client side, D-EDITOR-REMOVAL, D-CITY-WALL-CLIENT, D-VIDEO-STATES, D-RELIC-NAMES), proof D-SFEED-PROOF, then review 81 (D-SFEED-REVIEW). Rulings: SFEED-RULINGS 2026-10-20 (11 ids). JF027-S-PW stays brief-pending (Owner). PRODUCTION NOT_APPLIED for migrations 121-190.",
+        "scope": "REVIEW-81: independent review 81 of JF027-S-FEED (D-SFEED-REVIEW; fresh C:/dev/jf-review-81, CLEAN) at Mobile sfeed fdfccec2 (C:/dev/joinfolk-worktrees/sfeed-mobile, 5f269b42 + 8 commits S-FEED-1..8); record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-feed-20261020/TASK_RECORD_JF027_S_FEED.md (SHA-256 75C43E7D9A0D88160C3DCBE4FF780143CC2C49F7CA176645DEB1CD3895FC5F9C); stack sfeed-* on Platform 120409cc 10-skip (stopped, kept). Then the Owner. AE: P4-RULINGS unchanged. PRODUCTION NOT_APPLIED for migrations 121-190.",
         "scope_before_20261014_jf027_s_io_addendum": "Independent review of JF027-S-IO at Web 652e38fb / Mobile 7e67c669 (21 surfaces, F-024 / F-026 / F-029, CAP-01 / 17 / 19 / 20; checklist PASS 18, OQ 13; OQ-027S-IO-1..7); then S-WT per D-027S-ORDER.",
         "scope_before_20261014_jf027_s_io_addendum2": "Independent review of JF027-S-IO at Web 652e38fb / Mobile 7e67c669 (21 surfaces, F-024 / F-026 / F-029, CAP-01 / 17 / 19 / 20; checklist PASS 18, OQ 13; OQ-027S-IO-1..7); then S-WT per D-027S-ORDER. Includes the S-IO addendum at Platform 2aa4e718 (K-001 / K-010 / K-012 / K-014; marketing app files only).",
         "check_id_before_20261015_review49": "JF027-S-IO-INDEPENDENT-REVIEW",
         "scope_before_20261015_review49": "Independent review of JF027-S-IO at Web 652e38fb / Mobile 7e67c669 (21 surfaces, F-024 / F-026 / F-029, CAP-01 / 17 / 19 / 20; checklist PASS 18, OQ 13; OQ-027S-IO-1..7); then S-WT per D-027S-ORDER. Includes the S-IO addendum at Platform 2aa4e718 (K-001 / K-010 / K-012 / K-014; marketing app files only). Includes S-IO addendum 2 at Platform f2cfdb71 (F-024 / X-001 password-changed mail localized; supabase/functions only).",
-        "rederived_at": "2026-10-19T19:50:16.000Z",
-        "rederived_after": "JF027-SFEED-RULINGS (11 Owner decisions; S-FEED RULED · implementer next)",
+        "rederived_at": "2026-10-20T01:00:00.000Z",
+        "rederived_after": "JF027-S-FEED implemented (Mobile sfeed fdfccec2; IMPLEMENTED · awaiting review 81)",
         "check_id_before_20261015_s_io_r": "JF027-S-IO-R49-REPAIR-THEN-DELTA-REVIEW",
         "scope_before_20261015_s_io_r": "JF027-S-IO repair pass for review 49: R49-1 (Mobile transfer.transfer_not_ready missing in tr / en / de / es: the M-063 not-ready alert shows the raw key) and R49-2 (Mobile sign-in one language: events:deep_link.sign_in_context in tr / en / de / es; auth.forgot_password.* in tr / de / es and error_message in all four); the Owner rates R49-1..7 (R49-3..7 observations: Dashboard venueLayout keys en / de / es, document lang attribute, 5xx class on the Dashboard, du / Sie and Şifre / Parola register, marketing root layout + English reset-password titles); then a delta independent review of the repair; then Owner acceptance of S-IO (G6 client minimums proposed only on a CLOSED verdict); then S-WT per D-027S-ORDER. PRODUCTION NOT_APPLIED for migrations 121-181.",
         "rederived_at_before_20261015_s_io_r": "2026-10-14T22:57:22.000Z",
@@ -258942,7 +259063,11 @@
           "D-OQ-R71-4",
           "D-ACCEPTED-HEADS",
           "D-S-DB-OWNER-ACCEPTANCE"
-        ]
+        ],
+        "check_id_before_20261020_s_feed": "S-FEED",
+        "scope_before_20261020_s_feed": "S-FEED: Mobile S-FEED packet on d1a-mobile from 5f269b42 per D-SFEED-SCOPE (order S-FEED-CHIP-1, D-FEED-1, D-VIEWER-1, D-UGC-REPORT-FLOW-DESIGN client side, D-EDITOR-REMOVAL, D-CITY-WALL-CLIENT, D-VIDEO-STATES, D-RELIC-NAMES), proof D-SFEED-PROOF, then review 81 (D-SFEED-REVIEW). Rulings: SFEED-RULINGS 2026-10-20 (11 ids). JF027-S-PW stays brief-pending (Owner). PRODUCTION NOT_APPLIED for migrations 121-190.",
+        "rederived_at_before_20261020_s_feed": "2026-10-19T19:50:16.000Z",
+        "rederived_after_before_20261020_s_feed": "JF027-SFEED-RULINGS (11 Owner decisions; S-FEED RULED · implementer next)"
       },
       "D": {
         "task_id": "JF-CLOSE-027",
@@ -261003,7 +261128,11 @@
     "check_id_before_20261020_sfeed_rulings": "SFEED-RULINGS",
     "scope_before_20261020_sfeed_rulings": "SFEED-RULINGS: Owner rulings for S-FEED (OQ-R80-2 commerce mode single-key patches, OQ-R80-3 substitute-chain buckets; D-FEED-1, D-MEDIA-1, D-EDITOR-REMOVAL, D-VIEWER-1, D-UGC-REPORT-FLOW-DESIGN, D-CITY-WALL-CLIENT, D-VIDEO-STATES, D-RELIC-NAMES from the D-9 / D-4..D-7 design packages). P3 ACCEPTED_BY_OWNER at Platform 120409cc / Web 0a7a1206 (D-P3-OWNER-ACCEPTANCE); G6 Platform >= 120409cc, Web >= d0f8336d, Mobile >= 5f269b42 (D-G6-MINIMUMS-7), not reached while S-FEED-CHIP-1 is open. P4-PLATFORM carries migration 191 (R80-1), the 15-input parity test (R80-4), OQ-P3-4 / OQ-P3-5. PRODUCTION NOT_APPLIED for migrations 121-190.",
     "rederived_at_before_20261020_sfeed_rulings": "2026-10-19T19:30:16.000Z",
-    "rederived_after_before_20261020_sfeed_rulings": "JF027-P3-ACCEPT (P3 ACCEPTED_BY_OWNER at Platform 120409cc)"
+    "rederived_after_before_20261020_sfeed_rulings": "JF027-P3-ACCEPT (P3 ACCEPTED_BY_OWNER at Platform 120409cc)",
+    "check_id_before_20261020_s_feed": "S-FEED",
+    "scope_before_20261020_s_feed": "S-FEED: Mobile S-FEED packet on d1a-mobile from 5f269b42 per D-SFEED-SCOPE (order S-FEED-CHIP-1, D-FEED-1, D-VIEWER-1, D-UGC-REPORT-FLOW-DESIGN client side, D-EDITOR-REMOVAL, D-CITY-WALL-CLIENT, D-VIDEO-STATES, D-RELIC-NAMES), proof D-SFEED-PROOF, then review 81 (D-SFEED-REVIEW). Rulings: SFEED-RULINGS 2026-10-20 (11 ids). JF027-S-PW stays brief-pending (Owner). PRODUCTION NOT_APPLIED for migrations 121-190. AE: P4-RULINGS: Owner rulings for the P4-PLATFORM scope compiled at SFEED-RULINGS (16 rows: migration 191 backfilled-wall location, parity test, OQ-P3-5, content_reports target_kind / submit_report_v1 / ops_moderate_media_v1 / auto-resolve, event_media focal point, set_event_linked_venue_v1, OQ-P3-4 / OQ-R80-2 commerce mode, P0 retire migration) and OQ-P3-3/-6/-7/-9; OQ-R80-2 / OQ-R80-3 pending (Owner reads the text first). PRODUCTION NOT_APPLIED for migrations 121-190.",
+    "rederived_at_before_20261020_s_feed": "2026-10-19T19:50:16.000Z",
+    "rederived_after_before_20261020_s_feed": "JF027-SFEED-RULINGS (11 Owner decisions; S-FEED RULED · implementer next)"
   },
   "uiux_v02_integration": {
     "at": "2026-09-30T08:59:11.551268+00:00",
