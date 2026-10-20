@@ -4533,3 +4533,10 @@ P4-RULINGS recorded (2026-10-20): 13 ids (D-P4-SCOPE, D-P4-RETIRE, D-P4-PROOF, D
 - S-FEED -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; next S / global = S-FEED-ACCEPT. Report: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review82-20261020/INDEPENDENT_REVIEW_82.md (SHA-256 A2AF2632D30B11C2BA96F56BA58B256EEBABC8A5921B35E77EFBB104AFA49090). PRODUCTION NOT_APPLIED for migrations 121-196.
 
 S-FEED-ACCEPT recorded (2026-10-20): S-FEED ACCEPTED_BY_OWNER at Mobile sfeed 8a7c5d2d; S-FEED-CHIP-1 closed; G6 Mobile >= 8a7c5d2d, Web >= d0f8336d, Platform >= 120409cc (D-G6-MINIMUMS-8); 10 ids (D-SFEED-OWNER-ACCEPTANCE, D-G6-MINIMUMS-8, D-R81-RATINGS, D-R82-RATINGS, D-OQ-SFEED-R1-1, D-OQ-SFEED-R1-3, D-OQ-SFEED-R1-5, D-P4-PROOF-1A, D-OQ-SFEED-R1-6, D-P4-SCOPE-1B); R82-1 fix in D-2; next S / global D2-RULINGS (Owner-pending: OQ-SFEED-R1-2, OQ-SFEED-R1-4, OQ-R81-2, OQ-SFEED-1, OQ-SFEED-2, OQ-SFEED-3, OQ-SFEED-4, OQ-SFEED-5, OQ-SFEED-6, OQ-SFEED-8, OQ-SFEED-9, OQ-SFEED-10, OQ-SFEED-12, OQ-SFEED-13, DEV-SFEED-1, DEV-SFEED-5, DEV-SFEED-9). PRODUCTION NOT_APPLIED for migrations 121–196.
+
+# HANDOFF - JF-CLOSE-027 P4-PLATFORM implemented (AE track, 2026-10-20)
+
+- Platform p4 ea73673c = 120409cc + P4-191 / P4-192 / P4-PINS / P4-193 / P4-194 / P4-195 / P4-196 / P4-PARITY (0 sub-agents): migrations 191-196 (versions of D-P4-SCOPE), the parity test.
+- Both chains: rc 0 per step (substitute: verbatim PREIMAGE_DRIFT, neutralized copy applied); catalogue deltas identical; behaviour 0 regressions; timing 192 / 193 within budget; 028E [p4-*] 41/41 caught each chain; contracts as at 120409cc.
+- Owner answers in session: 193 seven reasons, report_count open only, 194 historical preflights not edited, 196 no new column. 11 declared deviations; OQ-P4-1..12.
+- P4-PLATFORM -> IMPLEMENTED · awaiting review 83; next AE = REVIEW-83; global / S / D unchanged. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p4-platform-20261020/TASK_RECORD_JF027_P4.md (SHA-256 5BF87840A3B58E3646606C3BC11B95D0ADBA879B714CD138E2255960C83D9BD4). PRODUCTION NOT_APPLIED for migrations 121-196.
