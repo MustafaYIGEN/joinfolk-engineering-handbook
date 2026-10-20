@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-20T16:24:57.000Z",
+  "updated_at": "2026-10-20T16:50:58.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33606,6 +33606,13 @@
           "status": "OPEN",
           "reason": "JF027-P4-ACCEPT recorded (7 Owner decisions: D-P4-OWNER-ACCEPTANCE, D-G6-MINIMUMS-9, D-P4-SCOPE-1A, D-R83-RATINGS, D-OQ-P4-2, D-OQ-P4-6, D-OQ-R83-4): P4-PLATFORM (191-196 + parity) ACCEPTED_BY_OWNER at Platform p4 ea73673c on the P4 record and review 83 PASS; G6 -> D-G6-MINIMUMS-9 (Platform >= ea73673c; Mobile 8a7c5d2d, Web d0f8336d unchanged; G6 NOT_DONE); R83-1..5 carried to P5, R83-6 recorded here; next AE = P5-RULINGS; global / S / D unchanged; task status unchanged; PRODUCTION NOT_APPLIED for migrations 121–196.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p4-accept-20261020/OWNER_DECISIONS_P4_ACCEPT.md"
+        },
+        {
+          "at": "2026-10-20T16:50:58.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 84 of JF027-D-2 (Mobile d2-mobile e28aea1c): REPAIR_REQUIRED. 1 P1 (R84-1, dossier hash mismatch, P1 by the brief's rule; D-2 code unaffected), 0 P2, 2 P3, 6 P4 (R84-1..R84-9); on Platform ea73673c: unit 38/38, suite 894/894, behaviour 12/12, e2e 11/11, narrow 8/8, export ok; OQ-D2-6 = 10-skip chain harness (production-order chain issues free and paid plan tickets) D-2 -> REPAIR_REQUIRED; S pointer -> D-2-R1; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-196.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review84-20261020/INDEPENDENT_REVIEW_84.md"
         }
       ],
       "execution_subgates": [
@@ -49101,9 +49108,9 @@
         "at": "2026-10-20T13:47:18.000Z",
         "date": "2026-10-20",
         "packet": "JF027-D-2 (D track): Mobile Event detail, purchase, seat map (v5), checkout, wallet, reservations, scan, venues",
-        "node": "+d-2",
-        "status": "IMPLEMENTED · awaiting review 84",
-        "pointer": "REVIEW-84",
+        "node": "+d-2 +review-84",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "D-2-R1",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/D-2.md (sha256 21F94F17423D0D9EABD888007C87D9B2490038FE67BFB2B2A069FEAEB5D33ACA)",
         "step0": "22/22 ruling ids present in DECISIONS.md; dossier D2_DOSSIER.md LF-normalised = 0780D071... (raw CRLF d9422326..., declared); spec CB0D35EA...69B8, D-9 1FE39B85...68D9 verified",
@@ -49204,7 +49211,139 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121-196"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-196",
+        "node_before_20261020_review84": "+d-2",
+        "status_before_20261020_review84": "IMPLEMENTED · awaiting review 84",
+        "pointer_before_20261020_review84": "REVIEW-84",
+        "reviewed_in_review84_20261020_review84": {
+          "at": "2026-10-20T16:50:58.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R84-1"
+          ],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review84-20261020/INDEPENDENT_REVIEW_84.md",
+          "report_sha256": "7A243D1572DFC12FF79BB11D8163FEE56DBA70A2C45B8D1AD8672BC6859A485F",
+          "next": "D-2-R1",
+          "see": "d_2_independent_review84_20261020_review84"
+        }
+      },
+      "d_2_independent_review84_20261020_review84": {
+        "at": "2026-10-20T16:50:58.000Z",
+        "date": "2026-10-20",
+        "packet": "JF027-REVIEW-84 (D track; independent review of JF027-D-2)",
+        "node": "+review-84",
+        "review": "independent review 84 of JF027-D-2 at Mobile d2-mobile e28aea1c (8a7c5d2d + 15 commits) on Platform p4-platform ea73673c (10-skip w196; production-order f196 for OQ-D2-6) against D-D2-V5, D-D2-PRICE-TIER, D-AREA-INV-1, D-186-SPEC, D-188-SPEC, D-189-SPEC, D-P4-SCOPE, D-P4-RETIRE, D-UGC-REPORT-FLOW-DESIGN, D-MEDIA-1, D-DESIGN-D4D7-1, D-DESIGN-D9, D-R82-RATINGS and the pending-record D-D2-* rulings of D-2.md",
+        "brief": "C:/dev/jf-briefs/REVIEW-84.md (sha256 BE4C776A2AA7930ED0FBBDB1709267D53AAF243FF734E49AD430F56B6F24D42B)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review84-20261020/INDEPENDENT_REVIEW_84.md",
+        "report_sha256": "7A243D1572DFC12FF79BB11D8163FEE56DBA70A2C45B8D1AD8672BC6859A485F",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review84-20261020/FINDINGS_84.md",
+        "findings_sha256": "D100914CF9694B5FF1C154A736DB2B3FA2259E0E2004CCEE2FD308AB5F7CE666",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review84-20261020",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of D-2, its dossier or reviews 81-83; 0 sub-agents (D-SUBAGENT-LIMIT); procedural AI-session independence, not an external professional audit",
+        "bound": "Mobile d2-mobile e28aea1cffbe3708685d46537f1028c264ff0121 = 8a7c5d2d + d13f509 ff04276 d8246b5 22f8f40 7763c06 bbde91e ef937e2 d7bf9b9 6ed7095 7eceda3 242c564 1e9446f 7208983 f3dd34c e28aea1; record TASK_RECORD_JF027_D2.md 2B3F8B8B...EE05; evidence SHA256_EVIDENCE.txt 00007E36...AFFD; snapshot a9014cd; stack Platform p4-platform ea73673c (10-skip w196 + production-order f196)",
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R84-1"
+        ],
+        "items": {
+          "scope": "75 files, items 1-10 + 4 fixes; no Platform / Web; no plant in app code; deps expo-calendar ~15.0.8 only (integrity = registry); i18n 137 keys x4; icons 12/12 spot-check, 66/66 glyph-weights byte-equal to Phosphor 2.1.1",
+          "map": "v5 for plan Events incl. exact seat; v3/v4 only for projection none (declared); null-safe; features drawn, unselectable; tiers + legend; hold from expires_at 15 min; expiry -> board 10",
+          "detail": "6/6 bar states (unit; buy/reserve on stack); CTA via public_cta with 192, fallback without 192; menu share/report event/block; 3 lines + Devamini oku; chips; calendar on tap; distance with granted permission; 813 ms",
+          "checkout": "gift args; terms key; checkout_url from the real Edge function (simulated provider); failures 3/3; success QR on a free order; paid success unproven (webhook)",
+          "wallet": "6/6",
+          "reservations": "4/4 states; no time param (both chains); manage tabs + 3 actions",
+          "scan": "3/5 (name/seat banner and role gate Platform-limited, OQ-D2-3)",
+          "venues": "get_public_venue_surface_v2",
+          "r82": "Oylama refresh yes; adopted 9/9 (+X7 10th fails on ea73673c, R84-3); R1 T1b by-design yes (T4 flips with 194)",
+          "oq_d2_6": "reproduced yes; 10-skip: create_commerce_order_v1_item07_legacy:146 (no plant) / _issue_tickets_from_order_v1_legacy_v4:142 (plant); production-order chain issues free and paid seated plan tickets; rating harness"
+        },
+        "findings": [
+          {
+            "id": "R84-1",
+            "proposed_rating": "P1",
+            "title": "Dossier input hash mismatch: D2_DOSSIER.md bytes D9422326 (CRLF) vs recorded 0780D071 (LF content); generate_dossier.py hashes the LF string, writes text mode; P1 by the brief's rule, D-2 code unaffected"
+          },
+          {
+            "id": "R84-2",
+            "proposed_rating": "P3",
+            "title": "Board Purchase 8 drawn only in its map: the v5 seat picker keeps the legacy chrome (Yer Seçimi header, indigo 1/1, A6 pills, EUR 35.00 dock, indigo '1 Bilet Satın Al' CTA); the record's 'only the v5 path follows the boards' is inaccurate for the seat picker"
+          },
+          {
+            "id": "R84-3",
+            "proposed_rating": "P3",
+            "title": "Adopted R82-3 X7 is gated on report_count in the RPC body, not on its precondition; on ea73673c (193) it runs in the no-plant world without a reported e2 item and fails: adopted set 9/10 on every stack >= the accepted Platform"
+          },
+          {
+            "id": "R84-4",
+            "proposed_rating": "P4",
+            "title": "buy-ticket calls get_event_seat_availability_v3 on every open and discards it for plan Events (undeclared); a refused call per plan purchase after P5-RETIRE"
+          },
+          {
+            "id": "R84-5",
+            "proposed_rating": "P4",
+            "title": "Three of four fix-commit regression tests are source-text regex pins (7208983, f3dd34c, e28aea1); only 1e9446f is behavioural"
+          },
+          {
+            "id": "R84-6",
+            "proposed_rating": "P4",
+            "title": "D-2 harness rows encode the 120409cc server: S-FEED pre B1/B2 and R1 T4 flip on ea73673c (193 widened enum, 194 focal columns); P4-aware expectations needed before Packet C reuse"
+          },
+          {
+            "id": "R84-7",
+            "proposed_rating": "P4",
+            "title": "Area price tier = lowest effective price over all area products, not the basket's: a Genel EUR 35 basket sees Parter A as EUR 25 in the legend / 'EUR 25den' in the dock"
+          },
+          {
+            "id": "R84-8",
+            "proposed_rating": "P4",
+            "title": "Platform (P5): get_my_ticket_by_id_v2 on the production-order chain returns empty section_label / section_type for a plan-seat ticket; wallet Koltuk row shows 'A1' without the area"
+          },
+          {
+            "id": "R84-9",
+            "proposed_rating": "P4",
+            "title": "Platform (P5): get_event_seat_availability_v5 takes 2.0 s server-side on a 2,000-seat / 50-area plan (389 KB); it dominates the map first render (client JS 92 ms)"
+          }
+        ],
+        "open_questions": [
+          "OQ-R84-1: dossier EOL hash (R84-1): re-emit / re-record the dossier evidence, or rule it down as an EOL-only record defect outside D-2?",
+          "OQ-R84-2: fix R84-2 (board-8 chrome) and R84-3 (X7 gate) in D-2-R1, or carry?",
+          "OQ-R84-3: Packet C proves the paid path end to end on the production-order chain (webhook -> payments_apply_confirmed_payment_v1 -> plan-seat ticket -> wallet QR); should the D-2 world run on that chain (no plants needed)?",
+          "OQ-R84-4: get_my_ticket_by_id_v2 to return the plan area name as section_label (P5)?",
+          "OQ-R84-5: a P5 budget for get_event_seat_availability_v5 on a 2,000-seat plan (2.0 s today), or areas-first / seats-per-area reads?"
+        ],
+        "answers_to_record_oqs": {
+          "answered": [
+            "OQ-D2-5",
+            "OQ-D2-6",
+            "OQ-D2-8"
+          ],
+          "needs_owner": [
+            "OQ-D2-1",
+            "OQ-D2-2",
+            "OQ-D2-3",
+            "OQ-D2-4",
+            "OQ-D2-7",
+            "OQ-D2-9",
+            "OQ-D2-10"
+          ]
+        },
+        "deviations_of_this_review": [
+          "stack = byte copy of review 83's chain volumes (not a fresh replay)",
+          "proofs on D-2's both-plant world + a no-plant run",
+          "OQ-D2-6 paid issuance via confirm_order_payment_v1 directly (not the webhook)",
+          "gateway on 54321 as D-2",
+          "p4-platform untracked deno.lock written by this review's deno run, removed at the end (HEAD / tracked files unchanged)",
+          "local stack JWT files not copied into evidence"
+        ],
+        "stacks": "r84-db / r84-auth / r84-storage / r84-rest (6484x) and r84-sub-db (64860) stopped, not removed",
+        "item_states": {
+          "D-2": "REPAIR_REQUIRED"
+        },
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-196",
+        "jf027_verified": false
       }
     },
     {
@@ -128671,7 +128810,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P4_ACCEPTED_BY_OWNER_P_ea73673c",
+  "execution_checkpoint": "JF027_D2_REVIEW84_REPAIR_REQUIRED_M_e28aea1c",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -132058,6 +132197,16 @@
       "change_request": "none",
       "authority": "OWNER_EXPLICIT_MESSAGE (P4-ACCEPT brief, RECORDS SESSION): D-P4-OWNER-ACCEPTANCE, D-G6-MINIMUMS-9, D-P4-SCOPE-1A, D-R83-RATINGS, D-OQ-P4-2, D-OQ-P4-6, D-OQ-R83-4",
       "reason": "P4-PLATFORM ACCEPTED_BY_OWNER at Platform ea73673c (new platform_accepted_head leaf in the P4-PLATFORM node, D-ACCEPTED-HEADS); G6 proof leaf Platform line -> ea73673c (D-G6-MINIMUMS-9, the only G6 gate change); AE pointer -> P5-RULINGS; review-83 rulings recorded; stale \"review 82\" text corrected by appended notes; no task status change; PRODUCTION NOT_APPLIED for migrations 121–196."
+    },
+    {
+      "at": "2026-10-20T16:50:58.000Z",
+      "kind": "JF027_D2_REVIEW84_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 84 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-84 verdict REPAIR_REQUIRED on JF027-D-2 (Mobile d2-mobile e28aea1c); the S pointer set by D-2 only (D-LEDGER-TRACKS), global / AE / D pointers kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-196."
     }
   ],
   "delegated_decision_policy": {
@@ -148706,6 +148855,61 @@
       "track": "AE",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p4-accept-20261020/OWNER_DECISIONS_P4_ACCEPT.md",
       "record_sha256": "F09C1B78925F6D8BA4B880B9ABD0C6C4AC43645686024C7A0AC1726292A78CE7"
+    },
+    {
+      "id": "D-027-D-2-REVIEW84",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-10-20T16:50:58.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "D (S pointer)",
+      "findings": [
+        {
+          "id": "R84-1",
+          "proposed_rating": "P1",
+          "title": "Dossier input hash mismatch: D2_DOSSIER.md bytes D9422326 (CRLF) vs recorded 0780D071 (LF content); generate_dossier.py hashes the LF string, writes text mode; P1 by the brief's rule, D-2 code unaffected"
+        },
+        {
+          "id": "R84-2",
+          "proposed_rating": "P3",
+          "title": "Board Purchase 8 drawn only in its map: the v5 seat picker keeps the legacy chrome (Yer Seçimi header, indigo 1/1, A6 pills, EUR 35.00 dock, indigo '1 Bilet Satın Al' CTA); the record's 'only the v5 path follows the boards' is inaccurate for the seat picker"
+        },
+        {
+          "id": "R84-3",
+          "proposed_rating": "P3",
+          "title": "Adopted R82-3 X7 is gated on report_count in the RPC body, not on its precondition; on ea73673c (193) it runs in the no-plant world without a reported e2 item and fails: adopted set 9/10 on every stack >= the accepted Platform"
+        },
+        {
+          "id": "R84-4",
+          "proposed_rating": "P4",
+          "title": "buy-ticket calls get_event_seat_availability_v3 on every open and discards it for plan Events (undeclared); a refused call per plan purchase after P5-RETIRE"
+        },
+        {
+          "id": "R84-5",
+          "proposed_rating": "P4",
+          "title": "Three of four fix-commit regression tests are source-text regex pins (7208983, f3dd34c, e28aea1); only 1e9446f is behavioural"
+        },
+        {
+          "id": "R84-6",
+          "proposed_rating": "P4",
+          "title": "D-2 harness rows encode the 120409cc server: S-FEED pre B1/B2 and R1 T4 flip on ea73673c (193 widened enum, 194 focal columns); P4-aware expectations needed before Packet C reuse"
+        },
+        {
+          "id": "R84-7",
+          "proposed_rating": "P4",
+          "title": "Area price tier = lowest effective price over all area products, not the basket's: a Genel EUR 35 basket sees Parter A as EUR 25 in the legend / 'EUR 25den' in the dock"
+        },
+        {
+          "id": "R84-8",
+          "proposed_rating": "P4",
+          "title": "Platform (P5): get_my_ticket_by_id_v2 on the production-order chain returns empty section_label / section_type for a plan-seat ticket; wallet Koltuk row shows 'A1' without the area"
+        },
+        {
+          "id": "R84-9",
+          "proposed_rating": "P4",
+          "title": "Platform (P5): get_event_seat_availability_v5 takes 2.0 s server-side on a 2,000-seat / 50-area plan (389 KB); it dominates the map first render (client JS 92 ms)"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review84-20261020/INDEPENDENT_REVIEW_84.md"
     }
   ],
   "scope_dispositions": [
@@ -148801,7 +149005,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p4-accept-20261020/OWNER_DECISIONS_P4_ACCEPT.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review84-20261020/INDEPENDENT_REVIEW_84.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -256639,6 +256843,168 @@
         "brief_state_20261019_jf027_p3r79_rulings": "ISSUED (P3-R1 brief issued: P3R79-RULINGS (C:/dev/jf-briefs/P3R79-RULINGS.md, SHA-256 6EA1E5436487926598CA8F0D14FD82BD62FDA4C16E209E436B8D416443C37A62; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md); scope D-P3-R1-SCOPE; specs D-187-SPEC-3A, D-190-SPEC-1A; proof D-P3-PROOF-2)"
       },
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p4-accept-20261020/OWNER_DECISIONS_P4_ACCEPT.md"
+    },
+    {
+      "at": "2026-10-20T16:50:58.000Z",
+      "previous": "JF027_P4_ACCEPTED_BY_OWNER_P_ea73673c",
+      "current": "JF027_D2_REVIEW84_REPAIR_REQUIRED_M_e28aea1c",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 84 of JF027-D-2 at Mobile d2-mobile e28aea1c: REPAIR_REQUIRED; next S D-2-R1; global / AE / D pointers unchanged",
+      "previous_next_checkpoint_s": {
+        "task_id": "JF-CLOSE-027",
+        "check_id": "REVIEW-84",
+        "decision_dependencies": [
+          "D-027S-OQ-ALL",
+          "D-027S-ORDER",
+          "D-LEDGER-TRACKS",
+          "D-027-TRACKS",
+          "D-R54",
+          "D-LANG-TEST",
+          "D-REVIEW-CLEAN-DIR",
+          "D-OQ027S-PM-R-1",
+          "D-OQ027S-PM-R-2",
+          "D-OQ027S-PM-R-3",
+          "D-OQ027S-PM-R-4",
+          "D-OQ027S-PM-R-5",
+          "D-R56-1",
+          "D-R56-RPC-DEFINED",
+          "D-CLAIM-BEFORE-RULING",
+          "D-429-BUDGET",
+          "D-R56-3-P3",
+          "D-R56-4-P3",
+          "D-R56-5",
+          "D-REPO-PATHS",
+          "D-OQ027S-PM-R2-1",
+          "D-OQ027S-PM-R2-2",
+          "D-OQ027S-PM-R2-3",
+          "D-OQ027S-PM-R2-4",
+          "D-OQ027S-PM-R2-5",
+          "D-SESSION-SETTLE",
+          "D-OQ027S-PM-R2-6",
+          "D-R57-1",
+          "D-R57-2",
+          "D-OQ-R57-2",
+          "D-R57-1-WIDEN",
+          "D-OQ027S-PM-R3-1",
+          "D-OQ027S-PM-R3-2",
+          "D-CLIENT-ERROR-CLASS-2",
+          "D-OQ027S-PM-R3-3",
+          "D-OQ027S-PM-R3-4",
+          "D-CLIENT-ERROR-CLASS-BAR",
+          "D-R58-1",
+          "D-R58-2",
+          "D-R58-3",
+          "D-R58-4",
+          "D-S-HM-SCOPE",
+          "D-OQ027S-PM-R4-1",
+          "D-OQ027S-PM-R4-2",
+          "D-OQ027S-PM-R4-3",
+          "D-OQ027S-PM-R4-4",
+          "D-R60-1",
+          "D-NO-BROWSER-GLOBALS",
+          "D-OQ-R60-2",
+          "D-OQ-R60-1",
+          "D-R60-4",
+          "D-REVIEW-METHODS-COMMITTED",
+          "D-OQ027S-PM-R5-1",
+          "D-OQ027S-PM-R5-2",
+          "D-OQ027S-PM-R5-3",
+          "D-OQ027S-PM-R5-4",
+          "D-S-PM-OWNER-ACCEPTANCE",
+          "D-G6-CLIENT-MINIMUMS-3",
+          "D-OQ027S-PM-R5-2-CORRECTED",
+          "D-STATUS-VOCAB",
+          "D-S-HM-SCOPE-2",
+          "D-S-HM-CATCH-REPLACE",
+          "D-S-HM-CONTROL-CARD",
+          "D-S-HM-REFERRAL",
+          "D-S-HM-LINKED-VENUE",
+          "D-OQ027S-HM-RULINGS-1",
+          "D-OQ027R62-1",
+          "D-OQ027R62-2",
+          "D-SCOPE-IN-BRIEF",
+          "D-MOBILE-WORKTREES-S",
+          "D-R62-1",
+          "D-R62-2",
+          "D-R62-3",
+          "D-R62-4",
+          "D-R62-5",
+          "D-OQ027S-HM-1",
+          "D-OQ027S-HM-2",
+          "D-DEVIATION-S-HM-R",
+          "D-OQ027S-HM-R-RULINGS",
+          "D-S-HM-OWNER-ACCEPTANCE",
+          "D-OQ027R65-1",
+          "D-OQ027R65-2",
+          "D-G6-CLIENT-MINIMUMS-4",
+          "D-WEB-WORKTREES",
+          "D-S-DB-SCOPE",
+          "D-R67-1",
+          "D-R67-2",
+          "D-R67-3",
+          "D-OQ-R67-3",
+          "D-R67-4",
+          "D-R67-5",
+          "D-OQ-R67-2",
+          "D-R67-P4",
+          "D-OQ-R67-1",
+          "D-OQ-R67-4",
+          "D-OQ-SDB-COLD-OFFLINE",
+          "D-DEVIATION-S-DB-SUBAGENTS",
+          "D-WEB-INTEGRATION-ORDER",
+          "D-P3-RENUMBER-6",
+          "D-OQ-SDB-1",
+          "D-OQ-SDB-2",
+          "D-OQ-SDB-3",
+          "D-HOST-PREFIX",
+          "D-OQ-SDB-5",
+          "D-OQ-SDB-6",
+          "D-OQ-SDB-7",
+          "D-OQ-SDB-8",
+          "D-OQ-SDB-9",
+          "D-OQ-SDB-10",
+          "D-OQ-SDB-11",
+          "D-OQ-SDB-12",
+          "D-OQ-SDB-13",
+          "D-OQ-SDBR-1",
+          "D-OQ-SDBR-2",
+          "D-OQ-SDBR-3",
+          "D-OQ-SDBR-4",
+          "D-OQ-SDBR-5",
+          "D-R71-1",
+          "D-R71-2",
+          "D-OQ-R71-2",
+          "D-OQ-R71-4",
+          "D-ACCEPTED-HEADS",
+          "D-S-DB-OWNER-ACCEPTANCE",
+          "D-FEED-1",
+          "D-MEDIA-1",
+          "D-EDITOR-REMOVAL",
+          "D-VIEWER-1",
+          "D-UGC-REPORT-FLOW-DESIGN",
+          "D-CITY-WALL-CLIENT",
+          "D-RELIC-NAMES",
+          "D-VIDEO-STATES",
+          "D-SFEED-SCOPE",
+          "D-SFEED-PROOF",
+          "D-SFEED-REVIEW",
+          "D-SFEED-OWNER-ACCEPTANCE",
+          "D-G6-MINIMUMS-8",
+          "D-R81-RATINGS",
+          "D-R82-RATINGS",
+          "D-OQ-SFEED-R1-1",
+          "D-OQ-SFEED-R1-3",
+          "D-OQ-SFEED-R1-5",
+          "D-P4-PROOF-1A",
+          "D-OQ-SFEED-R1-6",
+          "D-P4-SCOPE-1B"
+        ],
+        "scope": "REVIEW-84: independent review 84 of JF027-D-2 at Mobile d2 e28aea1c (= 8a7c5d2d + 15 commits, D2-1..D2-10 + 4 fixes found by the stack e2e); D2-RULINGS is folded into D-2-ACCEPT (the pending-record D-D2-* rulings are recorded at D-2 acceptance). Open: OQ-D2-1..10. PRODUCTION NOT_APPLIED for migrations 121-196.",
+        "rederived_at": "2026-10-20T13:47:18.000Z",
+        "rederived_after": "JF027-D-2 IMPLEMENTED (Mobile d2 e28aea1c)",
+        "brief_state_20261017_jf027_s_db_owner_acceptance": "PENDING_OWNER (S-PW brief not yet supplied)"
+      },
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review84-20261020/INDEPENDENT_REVIEW_84.md"
     }
   ],
   "next_checkpoint": {
@@ -261940,7 +262306,7 @@
       },
       "S": {
         "task_id": "JF-CLOSE-027",
-        "check_id": "REVIEW-84",
+        "check_id": "D-2-R1",
         "decision_dependencies": [
           "D-027S-OQ-ALL",
           "D-027S-ORDER",
@@ -262087,13 +262453,13 @@
           "D-OQ-SFEED-R1-6",
           "D-P4-SCOPE-1B"
         ],
-        "scope": "REVIEW-84: independent review 84 of JF027-D-2 at Mobile d2 e28aea1c (= 8a7c5d2d + 15 commits, D2-1..D2-10 + 4 fixes found by the stack e2e); D2-RULINGS is folded into D-2-ACCEPT (the pending-record D-D2-* rulings are recorded at D-2 acceptance). Open: OQ-D2-1..10. PRODUCTION NOT_APPLIED for migrations 121-196.",
+        "scope": "D-2-R1: repair / Owner ruling of JF027-D-2 at Mobile d2-mobile e28aea1c (review 84 REPAIR_REQUIRED: 1 P1 (R84-1, dossier hash mismatch, P1 by the brief's rule; D-2 code unaffected), 0 P2, 2 P3, 6 P4 (R84-1..R84-9); on Platform ea73673c: unit 38/38, suite 894/894, behaviour 12/12, e2e 11/11, narrow 8/8, export ok; OQ-D2-6 = 10-skip chain harness (production-order chain issues free and paid plan tickets)); the Owner rates R84-1..9 and records the folded D2-RULINGS (D-D2-*, D-OQ-R80-4-1A). PRODUCTION NOT_APPLIED for migrations 121-196.",
         "scope_before_20261014_jf027_s_io_addendum": "Independent review of JF027-S-IO at Web 652e38fb / Mobile 7e67c669 (21 surfaces, F-024 / F-026 / F-029, CAP-01 / 17 / 19 / 20; checklist PASS 18, OQ 13; OQ-027S-IO-1..7); then S-WT per D-027S-ORDER.",
         "scope_before_20261014_jf027_s_io_addendum2": "Independent review of JF027-S-IO at Web 652e38fb / Mobile 7e67c669 (21 surfaces, F-024 / F-026 / F-029, CAP-01 / 17 / 19 / 20; checklist PASS 18, OQ 13; OQ-027S-IO-1..7); then S-WT per D-027S-ORDER. Includes the S-IO addendum at Platform 2aa4e718 (K-001 / K-010 / K-012 / K-014; marketing app files only).",
         "check_id_before_20261015_review49": "JF027-S-IO-INDEPENDENT-REVIEW",
         "scope_before_20261015_review49": "Independent review of JF027-S-IO at Web 652e38fb / Mobile 7e67c669 (21 surfaces, F-024 / F-026 / F-029, CAP-01 / 17 / 19 / 20; checklist PASS 18, OQ 13; OQ-027S-IO-1..7); then S-WT per D-027S-ORDER. Includes the S-IO addendum at Platform 2aa4e718 (K-001 / K-010 / K-012 / K-014; marketing app files only). Includes S-IO addendum 2 at Platform f2cfdb71 (F-024 / X-001 password-changed mail localized; supabase/functions only).",
-        "rederived_at": "2026-10-20T13:47:18.000Z",
-        "rederived_after": "JF027-D-2 IMPLEMENTED (Mobile d2 e28aea1c)",
+        "rederived_at": "2026-10-20T16:50:58.000Z",
+        "rederived_after": "JF027-REVIEW-84 REPAIR_REQUIRED (D-2 at Mobile d2-mobile e28aea1c)",
         "check_id_before_20261015_s_io_r": "JF027-S-IO-R49-REPAIR-THEN-DELTA-REVIEW",
         "scope_before_20261015_s_io_r": "JF027-S-IO repair pass for review 49: R49-1 (Mobile transfer.transfer_not_ready missing in tr / en / de / es: the M-063 not-ready alert shows the raw key) and R49-2 (Mobile sign-in one language: events:deep_link.sign_in_context in tr / en / de / es; auth.forgot_password.* in tr / de / es and error_message in all four); the Owner rates R49-1..7 (R49-3..7 observations: Dashboard venueLayout keys en / de / es, document lang attribute, 5xx class on the Dashboard, du / Sie and Şifre / Parola register, marketing root layout + English reset-password titles); then a delta independent review of the repair; then Owner acceptance of S-IO (G6 client minimums proposed only on a CLOSED verdict); then S-WT per D-027S-ORDER. PRODUCTION NOT_APPLIED for migrations 121-181.",
         "rederived_at_before_20261015_s_io_r": "2026-10-14T22:57:22.000Z",
@@ -262606,7 +262972,11 @@
         "check_id_before_20261020_d2": "D2-RULINGS",
         "scope_before_20261020_d2": "D2-RULINGS: Owner rulings after the D-2 dossier (in flight). Owner-pending for these rulings: OQ-SFEED-R1-2, OQ-SFEED-R1-4, OQ-R81-2 and the S-FEED needs-Owner items (OQ-SFEED-1, OQ-SFEED-2, OQ-SFEED-3, OQ-SFEED-4, OQ-SFEED-5, OQ-SFEED-6, OQ-SFEED-8, OQ-SFEED-9, OQ-SFEED-10, OQ-SFEED-12, OQ-SFEED-13, DEV-SFEED-1, DEV-SFEED-5, DEV-SFEED-9). D-2 starts on Mobile sfeed 8a7c5d2d with R82-1 (mandatory, one-line notify) and R82-3 (adopt the reviewer's 9 checks) (D-R82-RATINGS). S-FEED ACCEPTED_BY_OWNER at Mobile sfeed 8a7c5d2d (D-SFEED-OWNER-ACCEPTANCE); S-FEED-CHIP-1 closed; G6 Mobile >= 8a7c5d2d, Web >= d0f8336d, Platform >= 120409cc (D-G6-MINIMUMS-8). AE: P4-PLATFORM unchanged (review 83 per D-P4-PROOF-1A). PRODUCTION NOT_APPLIED for migrations 121–196.",
         "rederived_at_before_20261020_d2": "2026-10-20T09:23:43.000Z",
-        "rederived_after_before_20261020_d2": "JF027-S-FEED-ACCEPT (S-FEED ACCEPTED_BY_OWNER at Mobile sfeed 8a7c5d2d)"
+        "rederived_after_before_20261020_d2": "JF027-S-FEED-ACCEPT (S-FEED ACCEPTED_BY_OWNER at Mobile sfeed 8a7c5d2d)",
+        "check_id_before_20261020_review84": "REVIEW-84",
+        "scope_before_20261020_review84": "REVIEW-84: independent review 84 of JF027-D-2 at Mobile d2 e28aea1c (= 8a7c5d2d + 15 commits, D2-1..D2-10 + 4 fixes found by the stack e2e); D2-RULINGS is folded into D-2-ACCEPT (the pending-record D-D2-* rulings are recorded at D-2 acceptance). Open: OQ-D2-1..10. PRODUCTION NOT_APPLIED for migrations 121-196.",
+        "rederived_at_before_20261020_review84": "2026-10-20T13:47:18.000Z",
+        "rederived_after_before_20261020_review84": "JF027-D-2 IMPLEMENTED (Mobile d2 e28aea1c)"
       },
       "D": {
         "task_id": "JF-CLOSE-027",
@@ -272180,5 +272550,8 @@
   "updated_at_before_20261020_d2": "2026-10-20T13:11:06.000Z",
   "execution_checkpoint_before_20261020_p4_accept": "JF027_D2_IMPLEMENTED_AWAITING_REVIEW84_M_e28aea1c",
   "checkpoint_evidence_before_20261020_p4_accept": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-2-20261020/TASK_RECORD_JF027_D2.md",
-  "updated_at_before_20261020_p4_accept": "2026-10-20T13:47:18.000Z"
+  "updated_at_before_20261020_p4_accept": "2026-10-20T13:47:18.000Z",
+  "execution_checkpoint_before_20261020_review84": "JF027_P4_ACCEPTED_BY_OWNER_P_ea73673c",
+  "checkpoint_evidence_before_20261020_review84": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p4-accept-20261020/OWNER_DECISIONS_P4_ACCEPT.md",
+  "updated_at_before_20261020_review84": "2026-10-20T16:24:57.000Z"
 }
