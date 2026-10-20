@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-20T16:50:58.000Z",
+  "updated_at": "2026-10-20T16:56:20.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33613,6 +33613,13 @@
           "status": "OPEN",
           "reason": "Independent review 84 of JF027-D-2 (Mobile d2-mobile e28aea1c): REPAIR_REQUIRED. 1 P1 (R84-1, dossier hash mismatch, P1 by the brief's rule; D-2 code unaffected), 0 P2, 2 P3, 6 P4 (R84-1..R84-9); on Platform ea73673c: unit 38/38, suite 894/894, behaviour 12/12, e2e 11/11, narrow 8/8, export ok; OQ-D2-6 = 10-skip chain harness (production-order chain issues free and paid plan tickets) D-2 -> REPAIR_REQUIRED; S pointer -> D-2-R1; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-196.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review84-20261020/INDEPENDENT_REVIEW_84.md"
+        },
+        {
+          "at": "2026-10-20T16:56:20.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-P5-RULINGS recorded (4 Owner decisions: D-P5-SCOPE, D-P4-RETIRE-1A, D-P5-PROOF, D-PROD-COMPUTE-1): P5 node RULED · implementer brief after review 84 (197-199 on p4 ea73673c + test-only + doc commits; review 85); retire -> P6-RETIRE; PC-IN-2, PC-OPS-1 recorded; OQ-P4-12, OQ-R83-2, OQ-R83-3 closed by D-P5-SCOPE; OQ-P4-4, OQ-P4-5, OQ-P4-7, OQ-P4-10, OQ-P4-11 Owner-pending (P5-ACCEPT); AE pointer -> P5; global check_id, S and D unchanged; task status unchanged; PRODUCTION NOT_APPLIED for migrations 121–199.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p5-rulings-20261020/OWNER_DECISIONS_P5_RULINGS.md"
         }
       ],
       "execution_subgates": [
@@ -48624,7 +48631,18 @@
           "production": "PRODUCTION NOT_APPLIED for migrations 121–196",
           "pass_is_not_closure": "implementer and reviewer PASS were not closure; D-P4-OWNER-ACCEPTANCE is",
           "task_status_note": "JF-CLOSE-027 stays OPEN"
-        }
+        },
+        "oq_p5_rulings_20261020_p5_rulings": {
+          "OQ-P4-4": "Owner-pending · P5-ACCEPT",
+          "OQ-P4-5": "Owner-pending · P5-ACCEPT",
+          "OQ-P4-7": "Owner-pending · P5-ACCEPT",
+          "OQ-P4-10": "Owner-pending · P5-ACCEPT",
+          "OQ-P4-11": "Owner-pending · P5-ACCEPT",
+          "OQ-P4-12": "closed by D-P5-SCOPE (P5-RULINGS 2026-10-20)",
+          "OQ-R83-2": "closed by D-P5-SCOPE (P5-RULINGS 2026-10-20)",
+          "OQ-R83-3": "closed by D-P5-SCOPE (P5-RULINGS 2026-10-20)"
+        },
+        "retire_note_20261020_p5_rulings": "D-P4-RETIRE-1A (P5-RULINGS 2026-10-20) amends D-P4-RETIRE: the retire packet named \"P5-RETIRE\" in retire_decision / scope_rows above is now P6-RETIRE, scheduled after D-2 and D-8 are accepted and before Packet C's frozen train is cut; content unchanged (P4-11..16 + the 195/196 direct-write grants). Leaves above not edited."
       },
       "jf027_s_feed_independent_review81_20261020_review81": {
         "at": "2026-10-20T05:32:00.000Z",
@@ -49343,6 +49361,124 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-196",
+        "jf027_verified": false
+      },
+      "p5_platform_20261020_p5_rulings": {
+        "at": "2026-10-20T16:56:20.000Z",
+        "date": "2026-10-20",
+        "node": "P5",
+        "packet": "JF027-P5 (AE track): three forward-only migrations 197-199 on Platform p4 ea73673c + a test-only commit (R83-1) + a doc commit (R83-3)",
+        "status": "RULED · implementer brief after review 84",
+        "ruled_by": "JF027-P5-RULINGS (records track)",
+        "scope_decision": "D-P5-SCOPE",
+        "proof_decision": "D-P5-PROOF",
+        "retire_decision": "D-P4-RETIRE-1A (retire migration -> P6-RETIRE; not part of P5)",
+        "compute_decision": "D-PROD-COMPUTE-1 (Packet C step PC-OPS-1)",
+        "decisions": [
+          "D-P5-SCOPE",
+          "D-P4-RETIRE-1A",
+          "D-P5-PROOF",
+          "D-PROD-COMPUTE-1"
+        ],
+        "platform": {
+          "base": "ea73673cfc9768d51760440f5184903fe4a2947b",
+          "base_branch": "p4 (platform_accepted_head, D-P4-OWNER-ACCEPTANCE)"
+        },
+        "migrations": {
+          "197": {
+            "version": "20270214120000",
+            "summary": "moderation follow-ups (review 83): event_media.hidden_by_ops; Ops hide/reject semantics; reads hide on hidden_by_host OR hidden_by_ops; ops_moderate_media_v1 OPS_REQUIRED -> P0001 (R83-4); soft-deleted Event reports auto-resolve resolved_target_deleted + ops_list_reports_v1 filter (R83-5)"
+          },
+          "198": {
+            "version": "20270215120000",
+            "summary": "scheduled-load reduction: cleanup_trashed_drafts_v1 daily 04:00 UTC; invoke_notification_push_dispatch_v1 every 5 minutes; net.ttl 1 hour if supported else documented; cleanup_trashed_drafts_v1 3.2 s worst case reviewed (index declared if missing)"
+          },
+          "199": {
+            "version": "20270216120000",
+            "summary": "events.poster_video_cover_time_ms integer null CHECK (>= 0), written by attach_poster_video_v1 (optional param, default null), returned by feed/detail reads without signature change (D-OQ-SFEED-R1-3)"
+          }
+        },
+        "test_only": "R83-1: deterministic ordering in R193_media_deleted_by_the_host_auto_resolves (order by a stable key); 8/8 runs on both chains",
+        "doc": "R83-3: runbook comment for mode 192 corrected; in-order application recorded as Packet C invariant PC-IN-2",
+        "out_of_scope": "the retire migration (D-P4-RETIRE-1A -> P6-RETIRE); anything review 84 may raise for OQ-D2-6 (a Platform need is added by a P5 addendum before the P5 brief is issued)",
+        "proof": "D-P4-PROOF unchanged (both chains, contracts, 028E, catalogues, timing rows for 197 reads and 198 job readback; pins as necessary consequents per D-P3-R1-PINS)",
+        "review": "independent review 85 (84 is D-2's)",
+        "next": "P5 implementer brief, issued after review 84 (Owner)",
+        "production_load_evidence": {
+          "folder": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/prod-load-20261020",
+          "files_sha256": {
+            "Screenshot 2026-10-20 124615.png": "BA807A3F7A74DE8CEBABD13410016A5BF5956A325415AECE064A347C34CEA50A",
+            "supabase_logs.csv": "0785EDABB0F4809FBCF75A892BB48D30EA4F06E0A5BE8C10766289D3E0C23EC6",
+            "supabase_logs.json": "97A57DF42874AC357981698FF8747117F258E436981B8C2FC3CB6C6B100B172A"
+          },
+          "collected_by": "Owner, 2026-10-20",
+          "facts": "cron cleanup_trashed_drafts_v1 + invoke_notification_push_dispatch_v1 every minute ~47 % of DB time (screenshot 30.1 % + 17.4 %); pg_net response cleanup ~22 % (21.7 %); cleanup worst case 3.2 s (3,196 ms); t4g.nano CPU pinned 13-18 Oct (Owner-reported, not in the folder)"
+        },
+        "environments": {
+          "staging": "jabnbubbtgizvelzgvzd (eu-north-1, Postgres 17.11): rehearsal and TestFlight-internal target",
+          "production": "nufwrcqjiwbtydgcsukv (Postgres 17.6): read-only until Packet C authorization"
+        },
+        "packet_c": {
+          "PC-IN-2": "D-P5-SCOPE (doc commit, R83-3): in-order application (191 before 192) is a Packet C invariant; the mode-192 guard re-asserts 191's invariant, it does not refuse a 190 chain",
+          "PC-OPS-1": "D-PROD-COMPUTE-1: production compute t4g.nano -> micro (within the Pro plan compute credit) during the Packet C apply window, before the train runs; not before",
+          "P6-RETIRE": "D-P4-RETIRE-1A: retire migration (P4-11..16 + the 195/196 direct-write grants) after D-2 and D-8 acceptance and before Packet C's frozen train is cut"
+        },
+        "oq_dispositions": {
+          "OQ-P4-4": {
+            "status": "Owner-pending · P5-ACCEPT",
+            "text": "- **OQ-P4-4:** the Ops queue reads were not changed. `ops_list_reports_v1` refuses the status `resolved_target_deleted` in its filter, and `ops_get_report_v1` does not return `target_media_id` / `target_event_id`. An Ops reader for media / Event targets (and for auto-resolved reports) is a follow-up (Dashboard §6g 4).",
+            "note": "partly answered: 197 makes ops_list_reports_v1 accept resolved_target_deleted (R83-5). Not answered: ops_get_report_v1 returning target_media_id / target_event_id and an Ops reader for media / Event targets"
+          },
+          "OQ-P4-5": {
+            "status": "Owner-pending · P5-ACCEPT",
+            "text": "- **OQ-P4-5:** `warn_uploader` is an audit record only (no warning delivery exists). Should a notification follow?",
+            "note": "not answered by D-P5-SCOPE"
+          },
+          "OQ-P4-7": {
+            "status": "Owner-pending · P5-ACCEPT",
+            "text": "- **OQ-P4-7:** auto-resolve covers row deletion, `events.deleted_at`, `dm_messages.is_deleted` and the auth.users cascade. An account deleted by pseudonymization (item10) keeps its rows, so its reports stay active. Should that path resolve them too?",
+            "note": "related: 197 auto-resolves reports whose Event is soft-deleted (R83-5). Not answered: the pseudonymization (item10) path"
+          },
+          "OQ-P4-10": {
+            "status": "Owner-pending · P5-ACCEPT",
+            "text": "- **OQ-P4-10:** `create_reservation_v2` has two overloads (one without `p_session_id`). The guard pin rule cannot pin it; retire the older overload in P5-RETIRE?",
+            "note": "not answered by D-P5-SCOPE; the retire packet is now P6-RETIRE (D-P4-RETIRE-1A), so the question reads \"in P6-RETIRE\""
+          },
+          "OQ-P4-11": {
+            "status": "Owner-pending · P5-ACCEPT",
+            "text": "- **OQ-P4-11:** 195's lock re-check uses the shared helper, which takes KEY SHARE locks. A concurrent, not yet committed status change of a member row does not block it (the helper's design, as in 189). Accept for 195?",
+            "note": "not answered by D-P5-SCOPE"
+          },
+          "OQ-P4-12": {
+            "status": "closed by D-P5-SCOPE (P5-RULINGS 2026-10-20)",
+            "text": "- **OQ-P4-12:** D-P4-SCOPE-1A is to be recorded at P4 acceptance (the brief's pending-record addendum).",
+            "note": "the asked-for record exists: D-P4-SCOPE-1A was recorded at P4-ACCEPT (2026-10-20) with its ruled text, and D-P5-SCOPE builds on ea73673c, the head accepted with it. Closed under D-P5-SCOPE as the brief expects"
+          },
+          "OQ-R83-2": {
+            "status": "closed by D-P5-SCOPE (P5-RULINGS 2026-10-20)",
+            "text": "- **OQ-R83-2 (R83-1).** Fix the nondeterministic 193 row in a P4-R1 / at P4-ACCEPT (test-only, one line), or carry it to Packet C? Until fixed, a single 193 run is not evidence of 45/45.",
+            "note": "answered: D-P5-SCOPE test-only commit (R83-1 deterministic ordering, 8/8 runs on both chains), in P5, not Packet C"
+          },
+          "OQ-R83-3": {
+            "status": "closed by D-P5-SCOPE (P5-RULINGS 2026-10-20)",
+            "text": "- **OQ-R83-3 (R83-3 / OQ-P4-1).** For Packet C: should the runbook procedure state that 191 is applied before 192 (and correct the mode-192 comment)? Or should 191 leave a pinned footprint the 192 guard reads? Needs the Owner.",
+            "note": "answered: D-P5-SCOPE doc commit corrects the mode-192 comment and records in-order application as Packet C invariant PC-IN-2 (runbook option); no 191 footprint"
+          }
+        },
+        "owner_pending_p5_accept": [
+          "OQ-P4-4",
+          "OQ-P4-5",
+          "OQ-P4-7",
+          "OQ-P4-10",
+          "OQ-P4-11"
+        ],
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p5-rulings-20261020/OWNER_DECISIONS_P5_RULINGS.md",
+        "record_sha256": "B289C892958F50A780F165D1C4029883BE2C44F059981EB1F8178F2CBF536E92",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p5-rulings-20261020",
+        "evidence_id": "EV-JF027-P5-RULINGS-20261020",
+        "brief": "C:/dev/jf-briefs/P5-RULINGS.md",
+        "brief_sha256": "5348879945A471E7681031CC98C38C3E214C5F5D52328A2176BF86DE4A952F7A",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–199",
         "jf027_verified": false
       }
     },
@@ -132207,6 +132343,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 84 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-84 verdict REPAIR_REQUIRED on JF027-D-2 (Mobile d2-mobile e28aea1c); the S pointer set by D-2 only (D-LEDGER-TRACKS), global / AE / D pointers kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-196."
+    },
+    {
+      "at": "2026-10-20T16:56:20.000Z",
+      "kind": "JF027_P5_RULINGS_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-RULINGS brief, RECORDS SESSION): D-P5-SCOPE, D-P4-RETIRE-1A, D-P5-PROOF, D-PROD-COMPUTE-1",
+      "reason": "P5 ruled (scope 197-199 + test-only + doc commits / proof / review 85); D-P4-RETIRE amended to P6-RETIRE; production compute step PC-OPS-1; new P5 node; AE pointer -> P5; global scope AE sentence refreshed (before-copy); no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121–199."
     }
   ],
   "delegated_decision_policy": {
@@ -148910,6 +149056,58 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review84-20261020/INDEPENDENT_REVIEW_84.md"
+    },
+    {
+      "id": "D-P5-SCOPE",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-20T16:56:20.000Z",
+      "date": "2026-10-20",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-RULINGS brief §2, verbatim)",
+      "decision": "**D-P5-SCOPE** — The P5 Platform packet builds on `ea73673c` (p4) and delivers three forward-only migrations, versions continuing D-P3-RENUMBER-7's daily pattern, plus two non-migration commits:\n- **197** `20270214120000` — moderation follow-ups (review 83): `event_media.hidden_by_ops boolean not null default false`; `ops_moderate_media_v1('hide')` sets it, `('reject')` clears it, `host_moderate_media_v1('unhide')` cannot clear it; every buyer/feed/gallery read treats `hidden_by_host OR hidden_by_ops` as hidden (list the read RPCs touched); `ops_moderate_media_v1` refuses OPS_REQUIRED with SQLSTATE **P0001** like the other Ops RPCs (R83-4); reports whose Event is soft-deleted auto-resolve `resolved_target_deleted` and `ops_list_reports_v1` accepts that status filter (R83-5).\n- **198** `20270215120000` — scheduled-load reduction (production evidence 2026-10-20: cron `cleanup_trashed_drafts_v1` + `invoke_notification_push_dispatch_v1` every minute = ~47 % of DB time; pg_net response cleanup ~22 %; t4g.nano CPU pinned 13–18 Oct): `cron.alter_job` → `cleanup_trashed_drafts_v1` daily at 04:00 UTC; `invoke_notification_push_dispatch_v1` every 5 minutes; `net.ttl` (pg_net response retention) set to 1 hour if the extension version supports it, else documented; `cleanup_trashed_drafts_v1` body reviewed for the 3.2 s worst case (index on the trashed-drafts predicate if missing — declare). Behaviour rows: job schedules read back from `cron.job`; dispatch latency test ≤ 5 min in the harness clock.\n- **199** `20270216120000` — `events.poster_video_cover_time_ms integer null CHECK (>= 0)` written by `attach_poster_video_v1` (new optional param, default null) and returned by the feed/detail read RPCs without signature change (D-OQ-SFEED-R1-3). D-8 adds the 0 ms \"ilk kare\" candidate on the client.\n- **Test-only commit** — R83-1: deterministic ordering in `R193_media_deleted_by_the_host_auto_resolves` (order by a stable key); 8/8 runs on both chains.\n- **Doc commit** — R83-3: runbook comment for mode 192 corrected (the guard re-asserts 191's invariant; it does not \"refuse a 190 chain\"); in-order application recorded as Packet C invariant PC-IN-2.\nOut of scope for P5: the retire migration (see D-P4-RETIRE-1A), anything review 84 may raise for OQ-D2-6 (if it needs Platform, it is added by a P5 addendum before the P5 brief is issued, not after).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p5-rulings-20261020/OWNER_DECISIONS_P5_RULINGS.md",
+      "record_sha256": "B289C892958F50A780F165D1C4029883BE2C44F059981EB1F8178F2CBF536E92"
+    },
+    {
+      "id": "D-P4-RETIRE-1A",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-20T16:56:20.000Z",
+      "date": "2026-10-20",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-RULINGS brief §2, verbatim)",
+      "decision": "**D-P4-RETIRE-1A** — amends D-P4-RETIRE: the retire migration becomes packet **P6-RETIRE**, scheduled after D-2 **and** D-8 are accepted (Mobile on v5 and on the 195/196 RPCs) and before Packet C's frozen train is cut. Its content is unchanged (P4-11..16 + the 195/196 direct-write grants).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p5-rulings-20261020/OWNER_DECISIONS_P5_RULINGS.md",
+      "record_sha256": "B289C892958F50A780F165D1C4029883BE2C44F059981EB1F8178F2CBF536E92"
+    },
+    {
+      "id": "D-P5-PROOF",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-20T16:56:20.000Z",
+      "date": "2026-10-20",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-RULINGS brief §2, verbatim)",
+      "decision": "**D-P5-PROOF** — D-P4-PROOF applies unchanged (both chains, contracts, 028E, catalogues, timing rows for 197 reads and 198 job readback; pins as necessary consequents per D-P3-R1-PINS). Independent review **85** follows P5 (84 is D-2's).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p5-rulings-20261020/OWNER_DECISIONS_P5_RULINGS.md",
+      "record_sha256": "B289C892958F50A780F165D1C4029883BE2C44F059981EB1F8178F2CBF536E92"
+    },
+    {
+      "id": "D-PROD-COMPUTE-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-20T16:56:20.000Z",
+      "date": "2026-10-20",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-RULINGS brief §2, verbatim)",
+      "decision": "**D-PROD-COMPUTE-1** — production compute moves t4g.nano → micro (within the Pro plan's compute credit) during the Packet C apply window, before the train runs; not before. Recorded as Packet C step PC-OPS-1. Staging project `jabnbubbtgizvelzgvzd` (eu-north-1, Postgres 17.11) is the rehearsal and TestFlight-internal target; production `nufwrcqjiwbtydgcsukv` (Postgres 17.6) is read-only until Packet C authorization.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p5-rulings-20261020/OWNER_DECISIONS_P5_RULINGS.md",
+      "record_sha256": "B289C892958F50A780F165D1C4029883BE2C44F059981EB1F8178F2CBF536E92"
     }
   ],
   "scope_dispositions": [
@@ -257010,7 +257208,7 @@
   "next_checkpoint": {
     "task_id": "JF-CLOSE-027",
     "check_id": "D2-RULINGS",
-    "scope": "D2-RULINGS: Owner rulings after the D-2 dossier (in flight). Owner-pending for these rulings: OQ-SFEED-R1-2, OQ-SFEED-R1-4, OQ-R81-2 and the S-FEED needs-Owner items (OQ-SFEED-1, OQ-SFEED-2, OQ-SFEED-3, OQ-SFEED-4, OQ-SFEED-5, OQ-SFEED-6, OQ-SFEED-8, OQ-SFEED-9, OQ-SFEED-10, OQ-SFEED-12, OQ-SFEED-13, DEV-SFEED-1, DEV-SFEED-5, DEV-SFEED-9). D-2 starts on Mobile sfeed 8a7c5d2d with R82-1 (mandatory, one-line notify) and R82-3 (adopt the reviewer's 9 checks) (D-R82-RATINGS). S-FEED ACCEPTED_BY_OWNER at Mobile sfeed 8a7c5d2d (D-SFEED-OWNER-ACCEPTANCE); S-FEED-CHIP-1 closed; G6 Mobile >= 8a7c5d2d, Web >= d0f8336d, Platform >= 120409cc (D-G6-MINIMUMS-8). AE: P4-PLATFORM unchanged (review 83 per D-P4-PROOF-1A). PRODUCTION NOT_APPLIED for migrations 121–196.",
+    "scope": "D2-RULINGS: Owner rulings after the D-2 dossier (in flight). Owner-pending for these rulings: OQ-SFEED-R1-2, OQ-SFEED-R1-4, OQ-R81-2 and the S-FEED needs-Owner items (OQ-SFEED-1, OQ-SFEED-2, OQ-SFEED-3, OQ-SFEED-4, OQ-SFEED-5, OQ-SFEED-6, OQ-SFEED-8, OQ-SFEED-9, OQ-SFEED-10, OQ-SFEED-12, OQ-SFEED-13, DEV-SFEED-1, DEV-SFEED-5, DEV-SFEED-9). D-2 starts on Mobile sfeed 8a7c5d2d with R82-1 (mandatory, one-line notify) and R82-3 (adopt the reviewer's 9 checks) (D-R82-RATINGS). S-FEED ACCEPTED_BY_OWNER at Mobile sfeed 8a7c5d2d (D-SFEED-OWNER-ACCEPTANCE); S-FEED-CHIP-1 closed; G6 Mobile >= 8a7c5d2d, Web >= d0f8336d, Platform >= 120409cc (D-G6-MINIMUMS-8). AE: P5 (P5-RULINGS recorded 2026-10-20; P4-PLATFORM ACCEPTED_BY_OWNER at ea73673c; P5 implementer brief after review 84). PRODUCTION NOT_APPLIED for migrations 121–196.",
     "decision_dependencies": [
       "D-027S-OQ-ALL",
       "D-027S-F031-FIRST",
@@ -260240,8 +260438,8 @@
     "next_checkpoint_by_track": {
       "AE": {
         "task_id": "JF-CLOSE-027",
-        "check_id": "P5-RULINGS",
-        "scope": "P5-RULINGS: Owner rulings for the next Platform packet P5 (brief pending). P5 carries review 83's findings (D-R83-RATINGS): R83-1 test-only fix of R193_media_deleted_by_the_host_auto_resolves (deterministic order); R83-2 hidden_by_ops flag (Ops hide holds against the Host; Ops reject clears it; reads treat hidden_by_host OR hidden_by_ops as hidden); R83-3 mode-192 runbook comment fix; R83-4 ops_moderate_media_v1 OPS_REQUIRED -> P0001; R83-5 auto-resolve on Event soft-delete + ops_list_reports_v1 accepts resolved_target_deleted. P5-RETIRE (P4-11..16, D-P4-RETIRE) stays. Owner-pending for these rulings: OQ-P4-4, OQ-P4-5, OQ-P4-7, OQ-P4-10, OQ-P4-11, OQ-P4-12, OQ-R83-2, OQ-R83-3. P4-PLATFORM ACCEPTED_BY_OWNER at Platform p4 ea73673c (D-P4-OWNER-ACCEPTANCE); G6 Platform >= ea73673c, Mobile >= 8a7c5d2d, Web >= d0f8336d (D-G6-MINIMUMS-9). Packet C inputs: PC-IN-1 (D-OQ-P4-6), 191 before 192 (D-R83-RATINGS R83-3), timing re-run on the restored clone (D-OQ-R83-4). PRODUCTION NOT_APPLIED for migrations 121–196.",
+        "check_id": "P5",
+        "scope": "P5: Platform packet on p4 ea73673c per D-P5-SCOPE (migrations 197 20270214120000 moderation follow-ups, 198 20270215120000 scheduled-load reduction, 199 20270216120000 poster_video_cover_time_ms; test-only commit R83-1; doc commit R83-3 / PC-IN-2), proof D-P5-PROOF (D-P4-PROOF unchanged), then independent review 85. Status RULED · implementer brief after review 84: the implementer brief is issued after review 84 (a Platform need from OQ-D2-6 joins by a P5 addendum before the brief). Retire migration -> P6-RETIRE after D-2 and D-8 acceptance (D-P4-RETIRE-1A). Packet C: PC-OPS-1 production compute t4g.nano -> micro in the apply window (D-PROD-COMPUTE-1). Owner-pending (P5-ACCEPT): OQ-P4-4, OQ-P4-5, OQ-P4-7, OQ-P4-10, OQ-P4-11. PRODUCTION NOT_APPLIED for migrations 121–199.",
         "decision_dependencies": [
           "D-027S-OQ-ALL",
           "D-027S-F031-FIRST",
@@ -260410,7 +260608,11 @@
           "D-R83-RATINGS",
           "D-OQ-P4-2",
           "D-OQ-P4-6",
-          "D-OQ-R83-4"
+          "D-OQ-R83-4",
+          "D-P5-SCOPE",
+          "D-P4-RETIRE-1A",
+          "D-P5-PROOF",
+          "D-PROD-COMPUTE-1"
         ],
         "check_id_before_20261016_jf027_p2a_start": "JF027-P1-R46-REPAIR-THEN-DELTA-REVIEW",
         "scope_before_20261016_jf027_p2a_start": "JF027-P1 repair pass for review 46: R46-1 (get_event_seat_availability_v5 returns the stored area / seat geometry unfiltered; on plans copied from a venue layout it carries the area capacity, the section key, layout_id and topology_meta: PP-4; build the buyer geometry from an allow-list; add a venue-sourced plan to the 180 proof V10 and the [p1b] plants); the Owner rates R46-1 / R46-2 (R46-2: the legacy upsert rewrites an archived product's keys, observation); then a delta independent review of the repair (174-180 with the repair), then Owner acceptance of P1a and P1b as one (D-P1-MERGED-REVIEW). Pre-rulings recorded: OQ-027-36 (modules: Owner + active Manager; at 180 Owner-only, to implement), OQ-027-37 known limit (P3 / 181), OQ-027-38 P4, OQ-027-39 P2 / P4. PRODUCTION NOT_APPLIED for migrations 121-180. Owner decisions on review 46 recorded (D-R46-1, D-R46-2, D-OQ027-36-IMPL, D-P1A-LOCK-WINDOWS-2, D-P3-RENUMBER): R46-1 / R46-2 rated P4, repaired in 181 with OQ-027-36 (Owner + active Manager modules); 178 lock window joins D-P1A-LOCK-WINDOWS; P3 Platform migrations renumbered 182 / 183.",
@@ -260558,8 +260760,8 @@
           "D-P1A-LOCK-WINDOWS-2",
           "D-P3-RENUMBER"
         ],
-        "rederived_at": "2026-10-20T16:24:57.000Z",
-        "rederived_after": "JF027-P4-ACCEPT (P4-PLATFORM ACCEPTED_BY_OWNER at Platform p4 ea73673c)",
+        "rederived_at": "2026-10-20T16:56:20.000Z",
+        "rederived_after": "JF027-P5-RULINGS (4 Owner decisions; P5 RULED · implementer brief after review 84)",
         "check_id_before_20261016_jf027_p2a": "JF027-P2A-WEB-EDITOR-1",
         "scope_before_20261016_jf027_p2a": "JF027-P2A-WEB-EDITOR-1: packet scope per the Owner's P2A brief (C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p2a-20261016/BRIEF_P2A.md, SHA-256 C62A2A79F9E7CB1A7C0C1F76B495E781F523B51A4E35FA0D39A6E11532C4BCBB). PRODUCTION NOT_APPLIED for migrations 121-185.",
         "rederived_at_before_20261016_jf027_p2a": "2026-10-16T00:40:50.000Z",
@@ -262302,7 +262504,181 @@
           "D-OQ-P3-7",
           "D-OQ-P3-9"
         ],
-        "review_number_note_20261020_p4_accept": "Correction note (P4-ACCEPT 2026-10-20, appended; history not edited): scope_before_20261020_p4_platform names \"independent review 82 (fresh C:/dev/jf-review-82)\" for P4-PLATFORM; per D-P4-PROOF-1A that review is review 83 (PASS, review83-20261020)."
+        "review_number_note_20261020_p4_accept": "Correction note (P4-ACCEPT 2026-10-20, appended; history not edited): scope_before_20261020_p4_platform names \"independent review 82 (fresh C:/dev/jf-review-82)\" for P4-PLATFORM; per D-P4-PROOF-1A that review is review 83 (PASS, review83-20261020).",
+        "check_id_before_20261020_p5_rulings": "P5-RULINGS",
+        "scope_before_20261020_p5_rulings": "P5-RULINGS: Owner rulings for the next Platform packet P5 (brief pending). P5 carries review 83's findings (D-R83-RATINGS): R83-1 test-only fix of R193_media_deleted_by_the_host_auto_resolves (deterministic order); R83-2 hidden_by_ops flag (Ops hide holds against the Host; Ops reject clears it; reads treat hidden_by_host OR hidden_by_ops as hidden); R83-3 mode-192 runbook comment fix; R83-4 ops_moderate_media_v1 OPS_REQUIRED -> P0001; R83-5 auto-resolve on Event soft-delete + ops_list_reports_v1 accepts resolved_target_deleted. P5-RETIRE (P4-11..16, D-P4-RETIRE) stays. Owner-pending for these rulings: OQ-P4-4, OQ-P4-5, OQ-P4-7, OQ-P4-10, OQ-P4-11, OQ-P4-12, OQ-R83-2, OQ-R83-3. P4-PLATFORM ACCEPTED_BY_OWNER at Platform p4 ea73673c (D-P4-OWNER-ACCEPTANCE); G6 Platform >= ea73673c, Mobile >= 8a7c5d2d, Web >= d0f8336d (D-G6-MINIMUMS-9). Packet C inputs: PC-IN-1 (D-OQ-P4-6), 191 before 192 (D-R83-RATINGS R83-3), timing re-run on the restored clone (D-OQ-R83-4). PRODUCTION NOT_APPLIED for migrations 121–196.",
+        "rederived_at_before_20261020_p5_rulings": "2026-10-20T16:24:57.000Z",
+        "rederived_after_before_20261020_p5_rulings": "JF027-P4-ACCEPT (P4-PLATFORM ACCEPTED_BY_OWNER at Platform p4 ea73673c)",
+        "decision_dependencies_before_20261020_p5_rulings": [
+          "D-027S-OQ-ALL",
+          "D-027S-F031-FIRST",
+          "D-027S-ORDER",
+          "D-LEDGER-TRACKS",
+          "D-027-TRACKS",
+          "D-R47-1",
+          "D-R47-2",
+          "D-R47-3",
+          "D-R47-4",
+          "D-R47-7",
+          "D-R47-5",
+          "D-P1A-LOCK-WINDOWS-3",
+          "D-P3-RENUMBER-2",
+          "D-R48-1",
+          "D-R48-2",
+          "D-R48-3",
+          "D-R48-4",
+          "D-OQ027-P1R3-1",
+          "D-OQ027-P1R3-2",
+          "D-P3-RENUMBER-3",
+          "D-R51-1",
+          "D-R51-2",
+          "D-R51-3",
+          "D-P3-RENUMBER-4",
+          "D-R55-1",
+          "D-R55-2",
+          "D-R55-3",
+          "D-R55-4",
+          "D-185-STAMP-INCREMENTAL",
+          "D-P3-RENUMBER-5",
+          "D-OQ027-P1R6-2",
+          "D-OQ027-P1R6-4",
+          "D-OQ-R59-1",
+          "D-OQ-R59-2",
+          "D-OQ-R59-3",
+          "D-OQ027-P1R6-3",
+          "D-OQ027-P1R6-5",
+          "D-OQ027-P1R6-6",
+          "D-OQ027-P1R6-7",
+          "D-OQ027-P1R6-8",
+          "D-P1-OWNER-ACCEPTANCE",
+          "D-P2A-START",
+          "D-P2A-SAVE-SHAPE",
+          "D-P2A-PREVIEW",
+          "D-P2A-OLD-TOOLS",
+          "D-P2A-BROWSER-RUNNER",
+          "D-P2A-MIDPASS-RATIFIED",
+          "D-OQ027-P2A-1",
+          "D-OQ027-P2A-2",
+          "D-OQ027-P2A-3",
+          "D-OQ027-P2A-4",
+          "D-OQ027-P2A-5",
+          "D-OQ027-P2A-6",
+          "D-R63-1",
+          "D-R63-2",
+          "D-R63-3",
+          "D-R63-4",
+          "D-R63-5",
+          "D-R63-6/7",
+          "D-OQ-R63-2",
+          "D-C02-P2B",
+          "D-DEVIATION-P2A-R1",
+          "D-P2A-CHUNK-200",
+          "D-187-SEAT-BATCH",
+          "D-OQ027-P2A-R1-3..8",
+          "D-OQ027-P2A-R2-1",
+          "D-OQ027-P2A-R2-2",
+          "D-OQ027-P2A-R2-5",
+          "D-R66-1",
+          "D-R66-5",
+          "D-R66-2",
+          "D-R66-3",
+          "D-R66-6",
+          "D-R66-4",
+          "D-R66-7",
+          "D-P2A-ATOMICITY-BAR",
+          "D-187-SCOPE",
+          "D-SUBAGENT-LIMIT",
+          "D-OQ-R3-1",
+          "D-R68-1",
+          "D-R68-2",
+          "D-OQ-R68-1",
+          "D-OQ-R68-4",
+          "D-REVIEW-METHODS-COMMITTED-R68",
+          "D-OQ-R4-1",
+          "D-OQ-R4-2",
+          "D-OQ-R4-3",
+          "D-OQ-R70-1",
+          "D-R70-1",
+          "D-R70-2",
+          "D-P2A-OWNER-ACCEPTANCE",
+          "D-P2B-SCOPE",
+          "D-P2B-OLD-EDITOR",
+          "D-RULINGS-RECORDED",
+          "D-PERF-BENCH",
+          "D-OQ-R73R2-2",
+          "D-R73-1",
+          "D-R73-3",
+          "D-R73-4",
+          "D-R73-5",
+          "D-R73-6",
+          "D-P2B-OWNER-ACCEPTANCE",
+          "D-P2A-CHUNK-100",
+          "D-P2C-SCOPE",
+          "D-G6-WEB-PROPOSAL",
+          "D-187-BEFORE-LAUNCH",
+          "D-PROD-KEY-ROTATION",
+          "D-OQ-R75-3",
+          "D-OQ-R75-5",
+          "D-R75-1",
+          "D-R75-2",
+          "D-G6-CLIENT-MINIMUMS-5",
+          "D-P2C-OWNER-ACCEPTANCE",
+          "D-P3-RENUMBER-7",
+          "D-186-SPEC",
+          "D-187-SPEC",
+          "D-187-CLIENT",
+          "D-188-SPEC",
+          "D-189-SPEC",
+          "D-190-SPEC",
+          "D-OQ-SDB-3-RULED",
+          "D-P3-PROOF",
+          "D-P3-ORDER",
+          "D-P3-OUT-OF-SCOPE",
+          "D-P3-GAP-CLOSE",
+          "D-P3-OWNER-GATE",
+          "D-R79-RATINGS",
+          "D-187-SPEC-3A",
+          "D-190-SPEC-1A",
+          "D-P3-PROOF-2",
+          "D-R79-CARRY",
+          "D-P3-R1-SCOPE",
+          "D-OQ-R79-1",
+          "D-OQ-R79-2",
+          "D-OQ-R79-4",
+          "D-P3-OWNER-ACCEPTANCE",
+          "D-G6-MINIMUMS-7",
+          "D-P3-R1-PINS",
+          "D-OQ-R80-1",
+          "D-OQ-R80-2",
+          "D-OQ-R80-3",
+          "D-OQ-R80-4",
+          "D-OQ-R80-5",
+          "D-OQ-P3R1-3",
+          "D-LEDGER-EOL-LEGACY-6",
+          "D-AREA-INV-1",
+          "D-D2-V5",
+          "D-D2-PRICE-TIER",
+          "D-D5-PHONE-PREVIEW",
+          "D-UNDERLAY-SDE",
+          "D-DESIGN-D9",
+          "D-DESIGN-D4D7",
+          "D-P4-SCOPE",
+          "D-P4-RETIRE",
+          "D-P4-PROOF",
+          "D-OQ-P3-4",
+          "D-OQ-R80-3-BUCKETS",
+          "D-OQ-P3-3",
+          "D-OQ-P3-6",
+          "D-OQ-P3-7",
+          "D-OQ-P3-9",
+          "D-P4-OWNER-ACCEPTANCE",
+          "D-G6-MINIMUMS-9",
+          "D-P4-SCOPE-1A",
+          "D-R83-RATINGS",
+          "D-OQ-P4-2",
+          "D-OQ-P4-6",
+          "D-OQ-R83-4"
+        ]
       },
       "S": {
         "task_id": "JF-CLOSE-027",
@@ -265058,7 +265434,8 @@
     "check_id_before_20261020_s_feed_accept": "S-FEED-ACCEPT",
     "scope_before_20261020_s_feed_accept": "S-FEED-ACCEPT: Owner acceptance of JF027-S-FEED at Mobile sfeed 8a7c5d2d (S-FEED + S-FEED-R1) after independent reviews 81 (REPAIR_REQUIRED) and 82 (PASS; R82-1 P3 fix-or-carry, R82-2 / R82-3 P4); record the pending rulings D-R81-RATINGS / D-R81-CARRY, review numbering (83 = P4-PLATFORM) and the focal write path (OQ-SFEED-R1-1). AE: P4-PLATFORM unchanged. PRODUCTION NOT_APPLIED for migrations 121-196.",
     "rederived_at_before_20261020_s_feed_accept": "2026-10-20T09:10:36.000Z",
-    "rederived_after_before_20261020_s_feed_accept": "JF027-REVIEW-82 PASS (Mobile sfeed 8a7c5d2d)"
+    "rederived_after_before_20261020_s_feed_accept": "JF027-REVIEW-82 PASS (Mobile sfeed 8a7c5d2d)",
+    "scope_before_20261020_p5_rulings": "D2-RULINGS: Owner rulings after the D-2 dossier (in flight). Owner-pending for these rulings: OQ-SFEED-R1-2, OQ-SFEED-R1-4, OQ-R81-2 and the S-FEED needs-Owner items (OQ-SFEED-1, OQ-SFEED-2, OQ-SFEED-3, OQ-SFEED-4, OQ-SFEED-5, OQ-SFEED-6, OQ-SFEED-8, OQ-SFEED-9, OQ-SFEED-10, OQ-SFEED-12, OQ-SFEED-13, DEV-SFEED-1, DEV-SFEED-5, DEV-SFEED-9). D-2 starts on Mobile sfeed 8a7c5d2d with R82-1 (mandatory, one-line notify) and R82-3 (adopt the reviewer's 9 checks) (D-R82-RATINGS). S-FEED ACCEPTED_BY_OWNER at Mobile sfeed 8a7c5d2d (D-SFEED-OWNER-ACCEPTANCE); S-FEED-CHIP-1 closed; G6 Mobile >= 8a7c5d2d, Web >= d0f8336d, Platform >= 120409cc (D-G6-MINIMUMS-8). AE: P4-PLATFORM unchanged (review 83 per D-P4-PROOF-1A). PRODUCTION NOT_APPLIED for migrations 121–196."
   },
   "uiux_v02_integration": {
     "at": "2026-09-30T08:59:11.551268+00:00",
@@ -272553,5 +272930,6 @@
   "updated_at_before_20261020_p4_accept": "2026-10-20T13:47:18.000Z",
   "execution_checkpoint_before_20261020_review84": "JF027_P4_ACCEPTED_BY_OWNER_P_ea73673c",
   "checkpoint_evidence_before_20261020_review84": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p4-accept-20261020/OWNER_DECISIONS_P4_ACCEPT.md",
-  "updated_at_before_20261020_review84": "2026-10-20T16:24:57.000Z"
+  "updated_at_before_20261020_review84": "2026-10-20T16:24:57.000Z",
+  "updated_at_before_20261020_p5_rulings": "2026-10-20T16:50:58.000Z"
 }
