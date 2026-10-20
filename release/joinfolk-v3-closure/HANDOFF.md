@@ -4627,3 +4627,10 @@ D8-RULINGS recorded (2026-10-20): 4 ids (D-OQ-SFEED-BATCH-1, D-OQ-D2-BATCH-1, D-
 - Proof: tsc 0, node 625/625, vitest 930+11, web 114/115, flows A-I 9/9, D-5-R1 flows 10/10 on the real P5. R87-3 count path is an OQ (P6 201); the suspended sign-in copy on the real stack awaits P5-R1 (OQ-R87-1).
 - 3 declared deviations; OQ-D5-R1-1..6; OQ-D5-2/4/11/14/16/20 need Owner at D-5-ACCEPT. Next for D-5: REVIEW-89. D / S / global pointers stay at D-8.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-5-r1-20261020/TASK_RECORD_JF027_D5R1.md (SHA-256 40899A89E442B8358D21FE211F6C4F8636245F7E985B949A484E9D2991633241). PRODUCTION NOT_APPLIED for migrations 121-200.
+
+# HANDOFF - JF-CLOSE-027 JF027-P5 implemented (AE track, 2026-10-20)
+
+- Platform p5 04aea419 = ea73673c + P5-197 / P5-198 / P5-199 / P5-200 / P5-PINS / P5-TEST / P5-DOC (0 sub-agents): migrations 197-200 (versions 20270214120000..20270217120000), the R83-1 test fix, the R83-3 doc fix + PC-IN-2.
+- Both chains: rc 0 per step (substitute: verbatim PREIMAGE_DRIFT, neutralized copy applied); catalogue deltas identical; behaviour 990 cells 0 regressions, P5 files 36/8/17/42 on both chains; v5 median 122 ms (w) / 123 ms (f) (byte-identical answers); 028E state rows w 78->82 / f 74->78, full battery 481/493 caught 0 missed 0 errors on each chain; contracts 1,298 pass (same 3 pre-existing failing files as ea73673c).
+- Owner answers in session: Q1 suspension = flag + GoTrue ban + PostgREST pre-request; Q2 unpublish = governed cancel + marker (removed_by_ops); Q3 warn_uploader = new type content_moderated. 17 declared deviations; OQ-P5-1..15.
+- P5 -> IMPLEMENTED · awaiting review 86; next AE = REVIEW-86; global / S / D unchanged. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-platform-20261020/TASK_RECORD_JF027_P5.md (SHA-256 AB91C8C0E34659C776DA618BE56F3920C29729DD6873D3CE488BB36C22078525). PRODUCTION NOT_APPLIED for migrations 121-200.
