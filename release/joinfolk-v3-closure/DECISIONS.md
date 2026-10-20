@@ -4430,3 +4430,69 @@ Effects: new P5 node RULED · implementer brief after review 84; AE pointer -> P
 - Findings: R85-1 (proposed P4): D2-R1d's v3/v4 inventory pin counts only inside named files: a new site in another file passes (probe), contrary to the record's 'a new v3/v4 site fails the test until it is declared'; the inventory itself is accurate (7 = 7); R85-2 (proposed P4): Two D-2 comments (lib/event-layout-seat-supabase-v2.ts:9, lib/seat-availability-v5.ts:12) still name the retire packet P5-RETIRE (now P6-RETIRE, D-P4-RETIRE-1A); comment-only, pre-existing at e28aea1, not an R1 defect
 - Open questions: OQ-R85-1: R85-1 (repo-wide v3/v4 inventory guard) and R85-2 (P6-RETIRE wording): in D-8, where these legacy paths move to v5, or at D-2-ACCEPT as carried notes?
 - D-2 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE (node +review-85). No Owner acceptance; task status, accepted heads and G6 unchanged; next S = D-2-ACCEPT (D2-RULINGS and the review-84 rulings recorded at D-2-ACCEPT); global / AE / D unchanged; PRODUCTION NOT_APPLIED for migrations 121-196.
+
+## 2026-10-20 · D-2-ACCEPT
+
+D track - OWNER_DECISION_RECORDED (Owner, 2026-10-20; brief C:/dev/jf-briefs/D-2-ACCEPT.md SHA-256 D73984B258ACE8968A4C205AC9E3863FA3CF40F169211F8E1ACBD1C86B863F54; recorded 2026-10-20T18:34:24.000Z). Sixteen ids, each with its full text verbatim from the brief §2-§3; the ten pending-record addenda carry their text verbatim from the D-2 brief (SHA-256 21F94F17423D0D9EABD888007C87D9B2490038FE67BFB2B2A069FEAEB5D33ACA), and D-R84-RATINGS also carries the D-2-R1 brief's pending-record block (SHA-256 BE2AF35E6C82846AEE908AB159FA3A53D03EE2D2E81A41E09ACBB0C0BC5B95FB). D2-RULINGS is folded into this acceptance: there is no separate D2-RULINGS session.
+
+### Acceptance (D-D2-OWNER-ACCEPTANCE, D-G6-MINIMUMS-10) and the D-2 pending-record addenda
+
+- D-D2-OWNER-ACCEPTANCE:
+  > **D-D2-OWNER-ACCEPTANCE** — D-2 (Mobile `5492b357`, branch d2) is ACCEPTED by the Owner on the basis of the D-2 record, review 84 (REPAIR_REQUIRED by R84-1 only, ruled down), D-2-R1 and review 85 (PASS, 0 P1/P2/P3, 2 P4). D-2 status → `ACCEPTED_BY_OWNER`. Mobile now reads `get_event_seat_availability_v5` on every plan Event (D-D2-V5 satisfied) with seven declared legacy v3/v4 sites remaining (listed in the D-2-R1 record) that D-8 moves before P6-RETIRE. The D-9 Mekanlar boards (10–12) are satisfied by this head.
+- D-G6-MINIMUMS-10:
+  > **D-G6-MINIMUMS-10** — supersedes D-G6-MINIMUMS-9 for the Mobile line: Mobile ≥ `5492b357` (d2 branch). Platform ≥ `ea73673c`, Web ≥ `d0f8336d` unchanged.
+- D-D2-SCOPE:
+  > Pending-record Owner ruling from the D-2 brief (C:/dev/jf-briefs/D-2.md line 10, SHA-256 21F94F17423D0D9EABD888007C87D9B2490038FE67BFB2B2A069FEAEB5D33ACA), recorded verbatim at D-2-ACCEPT (brief §2 "Pending-record addenda"):
+  > - **D-D2-SCOPE** — scope is spec v1.4.1 §6f boards 1–16 + D-9 §6i 10–12, limited to what Platform `120409cc` (+ nothing from P4 required) supports. **Dropped from D-2 (→ P5 / post-launch):** general ticket transfer (non-gift), waitlist ("Bekleme listesine yazıl" label is replaced by "Tükendi" only), venue follow, table assignment at approval, `p_staff_id`/`p_override_reason` on scan, Apple/Google Wallet passes, PDF download, native Stripe sheet.
+- D-D2-CTA:
+  > Pending-record Owner ruling from the D-2 brief (C:/dev/jf-briefs/D-2.md line 11, SHA-256 21F94F17423D0D9EABD888007C87D9B2490038FE67BFB2B2A069FEAEB5D33ACA), recorded verbatim at D-2-ACCEPT (brief §2 "Pending-record addenda"):
+  > - **D-D2-CTA** — the sticky bottom bar reads `get_event_share.public_cta` (188): tickets → "Bilet al", reservation → "Rezervasyon iste", none → no bar (personal invites: "Katıl" as today). Until 192 lands, a single-key module state falls back to `lib/commerceMode.ts` (`resolveCommerceMode`) — declared, with a test that the fallback disappears when `public_cta` is non-none.
+- D-D2-HOLD-15:
+  > Pending-record Owner ruling from the D-2 brief (C:/dev/jf-briefs/D-2.md line 12, SHA-256 21F94F17423D0D9EABD888007C87D9B2490038FE67BFB2B2A069FEAEB5D33ACA), recorded verbatim at D-2-ACCEPT (brief §2 "Pending-record addenda"):
+  > - **D-D2-HOLD-15** — the seat hold is the server's 15 minutes (`commerce_seat_holds.expires_at`); the board's "10 dakika" copy becomes "15 dakika"; the client shows a countdown from the order's `expires_at`, and `ORDER_EXPIRED` → board 10 "Koltukları yeniden seç".
+- D-D2-PAY-REDIRECT:
+  > Pending-record Owner ruling from the D-2 brief (C:/dev/jf-briefs/D-2.md line 13, SHA-256 21F94F17423D0D9EABD888007C87D9B2490038FE67BFB2B2A069FEAEB5D33ACA), recorded verbatim at D-2-ACCEPT (brief §2 "Pending-record addenda"):
+  > - **D-D2-PAY-REDIRECT** — payment stays the hosted Stripe checkout (`payments-checkout-create` → `checkout_url` via `WebBrowser.openAuthSessionAsync`). Board 9 = summary rows + "Hediye olarak gönder" toggle (`p_is_gift`, `p_for_user_id`) + terms line (key, four languages; text placeholder until legal texts land) + primary "Ödemeye geç"; board 10 states map to `ORDER_EXPIRED` / `ORDER_FAILED` / sold-out-meanwhile (`INVALID_SECTION_KEY` or capacity refusal from 186 → warn strip); board 11 success shows the real ticket QR (`get_my_ticket_by_id_v2`) immediately + Takvime ekle + Kapat.
+- D-D2-CALENDAR:
+  > Pending-record Owner ruling from the D-2 brief (C:/dev/jf-briefs/D-2.md line 14, SHA-256 21F94F17423D0D9EABD888007C87D9B2490038FE67BFB2B2A069FEAEB5D33ACA), recorded verbatim at D-2-ACCEPT (brief §2 "Pending-record addenda"):
+  > - **D-D2-CALENDAR** — "Takvime ekle" via `expo-calendar` (declared new dependency; permission prompt only on tap). Appears on detail, success and ticket detail.
+- D-D2-MODULES:
+  > Pending-record Owner ruling from the D-2 brief (C:/dev/jf-briefs/D-2.md line 15, SHA-256 21F94F17423D0D9EABD888007C87D9B2490038FE67BFB2B2A069FEAEB5D33ACA), recorded verbatim at D-2-ACCEPT (brief §2 "Pending-record addenda"):
+  > - **D-D2-MODULES** — module chips (Galeri · n, Katılanlar · n, Liste, Anket) are a horizontal row under the description that scroll-anchors to the existing module cards; cards are kept.
+- D-D2-RES-TIME:
+  > Pending-record Owner ruling from the D-2 brief (C:/dev/jf-briefs/D-2.md line 16, SHA-256 21F94F17423D0D9EABD888007C87D9B2490038FE67BFB2B2A069FEAEB5D33ACA), recorded verbatim at D-2-ACCEPT (brief §2 "Pending-record addenda"):
+  > - **D-D2-RES-TIME** — board 14's "Saat" field is shown only if `create_reservation_v3` accepts a time parameter; otherwise omitted and declared (do not add a param).
+- D-D2-VENUES:
+  > Pending-record Owner ruling from the D-2 brief (C:/dev/jf-briefs/D-2.md line 17, SHA-256 21F94F17423D0D9EABD888007C87D9B2490038FE67BFB2B2A069FEAEB5D33ACA), recorded verbatim at D-2-ACCEPT (brief §2 "Pending-record addenda"):
+  > - **D-D2-VENUES** — D-9 10/11: Keşfet Mekanlar rows = cover 56 · name · kind + "n yaklaşan etkinlik" · distance; venue page = cover 16:9, title line, address row → directions, hours row only if the venue payload has hours, "Yaklaşan etkinlikler" list **only if an existing RPC can list events by `venue_id`** (search `get_discover*`, `get_public_venue_detail_v2` payload); if none, omit and raise an OQ for P5. D-9 12 "Masa ayırt" → existing `getVenueAvailabilityV3` / `createVenueReservationV3` flow. No follow button.
+- D-D2-ICONS:
+  > Pending-record Owner ruling from the D-2 brief (C:/dev/jf-briefs/D-2.md line 18, SHA-256 21F94F17423D0D9EABD888007C87D9B2490038FE67BFB2B2A069FEAEB5D33ACA), recorded verbatim at D-2-ACCEPT (brief §2 "Pending-record addenda"):
+  > - **D-D2-ICONS** — D-9 §9 Phosphor map implemented with vendored SVG paths in `components/d0/phosphor/paths.ts` (no npm package).
+- D-OQ-R80-4-1A:
+  > Pending-record Owner ruling from the D-2 brief (C:/dev/jf-briefs/D-2.md line 19, SHA-256 21F94F17423D0D9EABD888007C87D9B2490038FE67BFB2B2A069FEAEB5D33ACA), recorded verbatim at D-2-ACCEPT (brief §2 "Pending-record addenda"):
+  > - **D-OQ-R80-4-1A** — the `model.ts` client test named in D-OQ-R80-4 is Web, not Mobile → moved to the D-5 packet.
+
+### Rulings on reviews 84 / 85
+
+- D-R84-RATINGS:
+  > **D-R84-RATINGS** — R84-1 P1 → P4 (dossier hash: LF-content `0780D071…`, CRLF bytes `D9422326…`; content identical; record hygiene; future dossier briefs require LF + bytes hash); R84-2/3/4 fixed in R1; R84-5..9 P4 carried to D-8 (quote each). OQ-D2-6 closed as harness (production-order chain issues tickets for editor-built areas, free and paid seated). v5 server time (~2.0 s / 2 000 seats) → P5 migration 200 (already in the P5 brief). Paid-path proof (webhook → paid success) → S-DE on staging with Stripe test mode.
+  > Pending-record text (D-2-R1 brief C:/dev/jf-briefs/D-2-R1.md lines 9-16, SHA-256 BE2AF35E6C82846AEE908AB159FA3A53D03EE2D2E81A41E09ACBB0C0BC5B95FB):
+  > Pending-record Owner rulings on review 84 (binding; recorded at D-2-ACCEPT as D-R84-RATINGS):
+  > - **R84-1 (P1 → P4, ruled down)**: the D-2 brief's dossier hash was the LF-content hash (`0780D071…`); the file on disk is CRLF (bytes `D9422326…`). Content identical; not a D-2 defect. D-2-ACCEPT records both hashes. No action here.
+  > - **R84-2 (P3) → fix**: seat-picker screen (board Purchase 8) — the old indigo chrome around the new map is replaced by the D-2 tokens (header, selected-seat chips, sticky total) per `d2\project\Purchase.dc.html`; narrow sample at 320×1.3 both modes.
+  > - **R84-3 (P3) → fix**: adopted review-82 check X7 runs only after its precondition (a reported photo exists) is created by the test itself.
+  > - **R84-4 (P4) → fix**: remove buy-ticket's extra `get_event_seat_availability_v3` read; the projection-none Event path's v3/v4 use stays declared (moves to v5 in D-8, before P6-RETIRE) — list every remaining v3/v4 call site in the record.
+  > - **R84-5..9 (P4) → carry** unless ≤10 lines inside files you touch (then fix and declare).
+  > - **OQ-D2-6** closed as harness (review 84: production-order chain issues tickets for editor-built areas, free and paid seated). **v5 2.0 s server time** → P5 addendum (Platform), not D-2. **Paid path** (webhook → paid success) → S-DE on staging with Stripe test mode.
+  > - **OQ-R84-1..5**: quote; answer if your change settles them, else `needs Owner`.
+- D-R85-RATINGS:
+  > **D-R85-RATINGS** — R85-1 P4: the D2-R1d guard test only counts named files → D-8 strengthens it to scan the whole tree for v3/v4 call sites; R85-2 P4: two stale "P5-RETIRE" comments → D-8.
+- D-OQ-D2-R1-3:
+  > **D-OQ-D2-R1-3** — the retire packet is P6-RETIRE (D-P4-RETIRE-1A); D-P4-RETIRE's "P5-RETIRE" wording is superseded.
+- D-OQ-D2-R1-1/-2:
+  > **D-OQ-D2-R1-1/-2** — TicketSalesModule.tsx:109 and seat-occupancy.tsx:89 move to v5 in D-8.
+
+Open questions closed by these rulings: OQ-D2-6 (closed as harness by D-R84-RATINGS), OQ-R84-1 (closed by D-R84-RATINGS), OQ-R84-2 (closed by D-R84-RATINGS), OQ-R84-5 (closed by D-R84-RATINGS), OQ-D2-R1-1 (closed by D-OQ-D2-R1-1/-2), OQ-D2-R1-2 (closed by D-OQ-D2-R1-1/-2), OQ-D2-R1-3 (closed by D-OQ-D2-R1-3).
+Compiled for D8-RULINGS (31, Owner-pending · D8-RULINGS; nothing closed by §4; quoted verbatim with source file:line in the record): OQ-SFEED-1, OQ-SFEED-2, OQ-SFEED-3, OQ-SFEED-4, OQ-SFEED-5, OQ-SFEED-6, OQ-SFEED-8, OQ-SFEED-9, OQ-SFEED-10, OQ-SFEED-12, OQ-SFEED-13, DEV-SFEED-1, DEV-SFEED-5, DEV-SFEED-9, OQ-SFEED-R1-2, OQ-SFEED-R1-4, OQ-R81-2, OQ-D2-1, OQ-D2-2, OQ-D2-3, OQ-D2-4, OQ-D2-5, OQ-D2-7, OQ-D2-8, OQ-D2-9, OQ-D2-10, OQ-R84-3, OQ-R84-4, OQ-D2-R1-4, OQ-D2-R1-5, OQ-R85-1.
+
+Effects: D-2 node ACCEPTED_BY_OWNER (mobile_accepted_head 5492b357); G6 proof leaf Mobile >= 5492b357 (D-G6-MINIMUMS-10; G6 NOT_DONE); S, D and global pointers -> D8-RULINGS (D2-RULINGS folded into D-2-ACCEPT); AE unchanged; task statuses unchanged. PRODUCTION NOT_APPLIED for migrations 121–200. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d2-accept-20261020/OWNER_DECISIONS_D2_ACCEPT.md (SHA-256 5E916E682565BAAB4829C3051BCF5CC7D46073D8A337EDBA36AF7D8E4265E425)

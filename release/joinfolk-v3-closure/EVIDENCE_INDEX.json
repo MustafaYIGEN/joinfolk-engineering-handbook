@@ -83080,6 +83080,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "Web export in headless Chrome (react-native-web), not a device; simulated payment provider; paid success screen and webhook path not exercised (S-DE); 10-skip chain needs D-2's plants for plan orders and the venue surface; no legacy-layout Event in the world (no-plan picker checked statically)"
+    },
+    {
+      "evidence_id": "EV-JF027-D-2-ACCEPT-20261020",
+      "class": "OWNER_DECISION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d2-accept-20261020/OWNER_DECISIONS_D2_ACCEPT.md",
+      "sha256": "5E916E682565BAAB4829C3051BCF5CC7D46073D8A337EDBA36AF7D8E4265E425",
+      "observed_at": "2026-10-20T18:34:24.000Z",
+      "status": "OWNER_DECISIONS_RECORDED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "owner-decisions-jf027-d2-accept-20261020/scripts/record_d2_accept.py (--dry-run first); render-checklist, evaluate-gates, evaluate-gates.test",
+      "exit_code": 0,
+      "scope": "JF-CLOSE-027 D-2 Owner acceptance at Mobile d2 5492b357 (after review 85 PASS), D-G6-MINIMUMS-10, D-2 pending-record addenda (D2-RULINGS folded), review-84/85 rulings, OQ compilation for D8-RULINGS",
+      "files": {
+        "OWNER_DECISIONS_D2_ACCEPT.md": "5E916E682565BAAB4829C3051BCF5CC7D46073D8A337EDBA36AF7D8E4265E425",
+        "brief D-2-ACCEPT.md": "D73984B258ACE8968A4C205AC9E3863FA3CF40F169211F8E1ACBD1C86B863F54",
+        "SHA256_EVIDENCE.txt": "written after this record"
+      },
+      "limitations": "records only; no repository other than the handbook ledger touched (d2-mobile rev-parse + log only); procedural AI-session independence, not an external audit; PRODUCTION NOT_APPLIED for migrations 121–200"
     }
   ],
   "source_references": [
@@ -83571,8 +83590,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_D2_REVIEW85_PASS_AWAITING_OWNER_ACCEPTANCE_M_5492b357",
-  "updated_at": "2026-10-20T18:16:33.000Z",
+  "execution_checkpoint": "JF027_D2_ACCEPTED_BY_OWNER_M_5492b357",
+  "updated_at": "2026-10-20T18:34:24.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -83770,5 +83789,7 @@
   "updated_at_before_20261020_d_2_r1": "2026-10-20T16:56:20.000Z",
   "execution_checkpoint_before_20261020_d_2_r1": "JF027_D2_REVIEW84_REPAIR_REQUIRED_M_e28aea1c",
   "updated_at_before_20261020_review85": "2026-10-20T17:35:05.000Z",
-  "execution_checkpoint_before_20261020_review85": "JF027_D2_R1_REPAIRED_REVIEW_85_NEXT_M_5492b357"
+  "execution_checkpoint_before_20261020_review85": "JF027_D2_R1_REPAIRED_REVIEW_85_NEXT_M_5492b357",
+  "updated_at_before_20261020_d2_accept": "2026-10-20T18:16:33.000Z",
+  "execution_checkpoint_before_20261020_d2_accept": "JF027_D2_REVIEW85_PASS_AWAITING_OWNER_ACCEPTANCE_M_5492b357"
 }
