@@ -4518,3 +4518,10 @@ P4-RULINGS recorded (2026-10-20): 13 ids (D-P4-SCOPE, D-P4-RETIRE, D-P4-PROOF, D
 - Open questions: OQ-R81-1: should P4 193 also return report_count / report_reasons for the organizer grid (R81-3)? | OQ-R81-2: P4 193 submit_report_v1 should keep the check order kind -> reason -> existence so the S-FEED nil-uuid probe reads REPORT_TARGET_UNAVAILABLE; add a P4 behaviour row? | OQ-R81-3: move the focal probe to the 194 param in S-FEED-R1 or at P4 integration (R81-2)? | OQ-R81-4: production line wording 121-190 (brief) vs 121-196 (P4-RULINGS) for later bridges?
 - Next: S-FEED-R1: repair of review-81 finding R81-1 (P2: D-VIEWER-1 own-media Gizle / Sil in the Event gallery and city wall viewers) on Mobile sfeed fdfccec2; the Owner rules R81-2..5 (P3) fix-or-carry and OQ-R81-1..4; then independent review. PRODUCTION NOT_APPLIED for migrations 121-190.
 - Report: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review81-20261020/INDEPENDENT_REVIEW_81.md (SHA-256 FE3630DA07A60A9F79BF6A604BC79B6C29780949024F8CBA2B9A1E7268686D21); evidence C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review81-20261020.
+
+# HANDOFF - JF-CLOSE-027 S-FEED-R1 repaired (S track, 2026-10-20)
+
+- Mobile sfeed 8a7c5d2d = fdfccec2 + S-FEED-R1-R81-1..6 (0 sub-agents): R81-1 / -2 / -4 / -5 / -6 fixed, R81-3 tolerated (carry to P4), R81-7..10 carried.
+- Proof: unit 38/38, node 856/856, behaviour 44/44 + R1 UI tap 7/7 + no plant 2/2, e2e 13/13, narrow 4/4 x 2 + CHIP-1, expo export android + ios EXIT 0.
+- 6 declared deviations; OQ-SFEED-R1-1..6 (OQ-SFEED-R1-5: review 82 number shared with D-P4-PROOF). OQ-R81-1 / -3 answered, OQ-R81-2 needs Owner.
+- S-FEED -> REPAIRED · awaiting review 82; next S / global = REVIEW-82. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-feed-r1-20261020/TASK_RECORD_JF027_S_FEED_R1.md (SHA-256 629ACF55BB27EA061CF3CEC7EF92DD3F6C478B7E6E87F0D6337C93F7071DF335). PRODUCTION NOT_APPLIED for migrations 121-196.

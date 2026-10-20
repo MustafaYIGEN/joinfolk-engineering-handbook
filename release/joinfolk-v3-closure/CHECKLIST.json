@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-20T05:32:00.000Z",
+  "updated_at": "2026-10-20T08:06:15.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33557,6 +33557,13 @@
           "status": "OPEN",
           "reason": "Independent review 81 of JF027-S-FEED (Mobile sfeed fdfccec2): REPAIR_REQUIRED. 0 P1, 1 P2 (R81-1 viewer own-media menu), 4 P3, 5 P4; all proofs re-ran green (unit 32/32, node 850/850, behaviour 44/44, e2e 13/13, narrow 4/4 x 2 + CHIP-1, expo export android + ios EXIT 0, lint 20 = base, i18n 322 new keys 4/4). S-FEED -> REPAIR_REQUIRED; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-190.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review81-20261020/INDEPENDENT_REVIEW_81.md"
+        },
+        {
+          "at": "2026-10-20T08:06:15.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-S-FEED-R1 repaired review-81 findings at Mobile sfeed 8a7c5d2d (6 commits, 0 sub-agents): R81-1 fixed (tap test gallery + wall 7/7), R81-2 fixed (probe event_media.focal_x/y, field test off->on), R81-3 tolerated (chip hidden when absent; carry to P4), R81-4 fixed (refusal), R81-5 fixed (old sheet deleted, 0 importers), R81-6 fixed; R81-7..10 carried; unit 38/38, node 856/856, behaviour 44/44, e2e 13/13, narrow 4/4 x 2 + CHIP-1, expo export android + ios EXIT 0; 6 declared deviations, OQ-SFEED-R1-1..6; S-FEED REPAIRED, pointer -> REVIEW-82; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-196.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-feed-r1-20261020/TASK_RECORD_JF027_S_FEED_R1.md"
         }
       ],
       "execution_subgates": [
@@ -48072,9 +48079,9 @@
         "at": "2026-10-20T01:00:00.000Z",
         "date": "2026-10-20",
         "packet": "JF027-S-FEED (S track)",
-        "node": "+s-feed +review-81",
-        "status": "REPAIR_REQUIRED",
-        "pointer": "S-FEED-R1",
+        "node": "+s-feed +review-81 +s-feed-r1",
+        "status": "REPAIRED · awaiting review 82",
+        "pointer": "REVIEW-82",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-FEED.md (sha256 566BA4265F9D59AB16E026659182AC817BE20FB1702D938FCE3479397D7069E3)",
         "step0": "21/21 ruling ids present; design zip 805216F1…ACD8, spec CB0D35EA…69B8, D-9 1FE39B85…68D9 verified",
@@ -48171,6 +48178,17 @@
           "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review81-20261020/INDEPENDENT_REVIEW_81.md",
           "report_sha256": "FE3630DA07A60A9F79BF6A604BC79B6C29780949024F8CBA2B9A1E7268686D21",
           "next": "S-FEED-R1"
+        },
+        "node_before_20261020_s_feed_r1": "+s-feed +review-81",
+        "status_before_20261020_s_feed_r1": "REPAIR_REQUIRED",
+        "pointer_before_20261020_s_feed_r1": "S-FEED-R1",
+        "repaired_in_s_feed_r1_20261020_s_feed_r1": {
+          "at": "2026-10-20T08:06:15.000Z",
+          "head": "8a7c5d2da675bb714c6687d601f8cce249a8d3aa",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-feed-r1-20261020/TASK_RECORD_JF027_S_FEED_R1.md",
+          "record_sha256": "629ACF55BB27EA061CF3CEC7EF92DD3F6C478B7E6E87F0D6337C93F7071DF335",
+          "next": "REVIEW-82",
+          "see": "s_feed_r1_20261020_s_feed_r1"
         }
       },
       "p4_platform_20261020_p4_rulings": {
@@ -48393,6 +48411,81 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-190",
         "jf027_verified": false
+      },
+      "s_feed_r1_20261020_s_feed_r1": {
+        "at": "2026-10-20T08:06:15.000Z",
+        "date": "2026-10-20",
+        "packet": "JF027-S-FEED-R1 (S track; repair after review 81)",
+        "node": "+s-feed-r1",
+        "status": "REPAIRED · awaiting review 82",
+        "pointer": "REVIEW-82",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/S-FEED-R1.md v2 (sha256 942C8098C1B674C0B89D314679B4C3AB0309C121D9B7BC184C104D41C1960F8D); v1 stopped at section 1 (FINDINGS_81 hash in the brief wrong; logs/stop_1.log)",
+        "step0": "16/16 ruling ids present; review-81 Owner rulings (pending record D-R81-RATINGS / D-R81-CARRY) applied as written; INDEPENDENT_REVIEW_81 FE3630DA..., FINDINGS_81 A7DA287C...BFB87 verified",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/sfeed-mobile",
+          "branch": "sfeed",
+          "base": "fdfccec2f4df93be2fb31d87bceeb75b53bdb45b",
+          "head": "8a7c5d2da675bb714c6687d601f8cce249a8d3aa",
+          "commits": [
+            "S-FEED-R1-R81-1 41a21a1f9c71abb9bd1b3c267a0815fc3cac2dfd own media Gizle / Sil in the Event gallery and city wall viewer",
+            "S-FEED-R1-R81-2 c0cd592fabc420c9313e6b9f30284dc6ebd863b7 focal probe asks event_media.focal_x / focal_y",
+            "S-FEED-R1-R81-3 9aa036edd10fb73f3150f6c1d4f4ab95c45b81ba Bildirilen chip hidden when report_count is absent (carry to P4 + tolerate)",
+            "S-FEED-R1-R81-4 d81eee45991f8ef5cf7e99ebc592fb0d1556dce9 video > 60 s refused at pick time; range picker removed",
+            "S-FEED-R1-R81-5 9fde9472b9ba438385b03aa9abb203fd2a63d554 profile Bildir + message long-press -> the one 7-reason sheet; old sheet deleted",
+            "S-FEED-R1-R81-6 8a7c5d2da675bb714c6687d601f8cce249a8d3aa cover cross-fade only when the cover is not the first frame"
+          ],
+          "pushed": false,
+          "note": "R81-5 fixup (locale-key-families + SFR1-5 git-free scan) autosquashed after suites run 1; counted runs at the head (DEV-SFEED-R1-6)"
+        },
+        "findings": {
+          "R81-1": "fixed; tap test yes (gallery + wall, 7/7)",
+          "R81-2": "fixed; probe event_media.focal_x/focal_y; field test off -> on",
+          "R81-3": "carried to P4 + tolerated; chip hidden when absent (stack N1)",
+          "R81-4": "fixed; refusal test yes",
+          "R81-5": "fixed; old sheet importers 0 yes",
+          "R81-6": "fixed",
+          "R81-7..10": "fixed 0 / carried 4"
+        },
+        "proof": {
+          "unit": "38/38 (s-feed 32 + s-feed-r1 6)",
+          "node_suite": "856/856 worktree; clean archive failing set identical to base (12 git-history calibration tests)",
+          "behaviour": "44/44 (run 3: pre 13/13, post 31/31); R1 UI tap 7/7 (run 3); R1 UI no plant 2/2 (run 3)",
+          "e2e": "13/13 (run 2)",
+          "narrow": "4/4 both modes + CHIP-1 (10 shots, proofs/narrow)",
+          "export": "expo export android + ios EXIT 0",
+          "tsc": "exit 0 / 0",
+          "lint": "20 errors = base, identical set; 0 new",
+          "timing_ms": {
+            "feed_first_render": 1453,
+            "viewer_open": 12
+          }
+        },
+        "oq_r81": {
+          "OQ-R81-1": "answered (Owner addendum D-P4-SCOPE-1A, pending record; client tolerates absence)",
+          "OQ-R81-2": "needs Owner",
+          "OQ-R81-3": "answered (moved in S-FEED-R1, c0cd592f)",
+          "OQ-R81-4": "ruled in the brief (footer 121-196)"
+        },
+        "open_questions": [
+          "OQ-SFEED-R1-1",
+          "OQ-SFEED-R1-2",
+          "OQ-SFEED-R1-3",
+          "OQ-SFEED-R1-4",
+          "OQ-SFEED-R1-5",
+          "OQ-SFEED-R1-6"
+        ],
+        "declared_deviations": 6,
+        "stack": "sfeed-* (P3-R1 volume copies) on Platform 120409cc 10-skip chain, world sfw from w190; gateway 127.0.0.1:54321; stopped, not removed",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-feed-r1-20261020/TASK_RECORD_JF027_S_FEED_R1.md",
+        "record_sha256": "629ACF55BB27EA061CF3CEC7EF92DD3F6C478B7E6E87F0D6337C93F7071DF335",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-feed-r1-20261020/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 82 next (OQ-SFEED-R1-5: number shared with D-P4-PROOF)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-196"
       }
     },
     {
@@ -127855,7 +127948,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_SFEED_REVIEW81_REPAIR_REQUIRED_M_fdfccec2",
+  "execution_checkpoint": "JF027_SFEED_R1_REPAIRED_REVIEW_82_NEXT_M_8a7c5d2d",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -131172,6 +131265,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 81 (review-only clean session)",
       "reason": "Record the review-81 verdict REPAIR_REQUIRED on JF027-S-FEED (Mobile sfeed fdfccec2); S track + global pointer, AE / D pointers kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-190."
+    },
+    {
+      "at": "2026-10-20T08:06:15.000Z",
+      "kind": "JF027_S_FEED_R1_REPAIRED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-FEED-R1 brief v2; review-81 Owner rulings as given; 0 sub-agents)",
+      "reason": "JF027-S-FEED-R1 repaired review-81 findings at Mobile sfeed 8a7c5d2d (6 commits, 0 sub-agents): R81-1 fixed (tap test gallery + wall 7/7), R81-2 fixed (probe event_media.focal_x/y, field test off->on), R81-3 tolerated (chip hidden when absent; carry to P4), R81-4 fixed (refusal), R81-5 fixed (old sheet deleted, 0 importers), R81-6 fixed; R81-7..10 carried; unit 38/38, node 856/856, behaviour 44/44, e2e 13/13, narrow 4/4 x 2 + CHIP-1, expo export android + ios EXIT 0; 6 declared deviations, OQ-SFEED-R1-1..6; S-FEED REPAIRED, pointer -> REVIEW-82; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-196."
     }
   ],
   "delegated_decision_policy": {
@@ -147654,7 +147757,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review81-20261020/INDEPENDENT_REVIEW_81.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-feed-r1-20261020/TASK_RECORD_JF027_S_FEED_R1.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -254295,12 +254398,174 @@
         "brief_state_20261019_jf027_p3r79_rulings": "ISSUED (P3-R1 brief issued: P3R79-RULINGS (C:/dev/jf-briefs/P3R79-RULINGS.md, SHA-256 6EA1E5436487926598CA8F0D14FD82BD62FDA4C16E209E436B8D416443C37A62; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md); scope D-P3-R1-SCOPE; specs D-187-SPEC-3A, D-190-SPEC-1A; proof D-P3-PROOF-2)"
       },
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review81-20261020/INDEPENDENT_REVIEW_81.md"
+    },
+    {
+      "at": "2026-10-20T08:06:15.000Z",
+      "previous": "JF027_SFEED_REVIEW81_REPAIR_REQUIRED_M_fdfccec2",
+      "current": "JF027_SFEED_R1_REPAIRED_REVIEW_82_NEXT_M_8a7c5d2d",
+      "kind": "REPAIR_RECORDED",
+      "detail": "S-FEED-R1 repaired review 81 (Mobile sfeed 8a7c5d2d, REPAIRED · awaiting review 82); next REVIEW-82 (global, S)",
+      "previous_next_checkpoint": {
+        "task_id": "JF-CLOSE-027",
+        "check_id": "S-FEED-R1",
+        "scope": "S-FEED-R1: repair of review-81 finding R81-1 (P2: D-VIEWER-1 own-media Gizle / Sil in the Event gallery and city wall viewers) on Mobile sfeed fdfccec2; the Owner rules R81-2..5 (P3) fix-or-carry and OQ-R81-1..4; then independent review. PRODUCTION NOT_APPLIED for migrations 121-190.",
+        "decision_dependencies": [
+          "D-027S-OQ-ALL",
+          "D-027S-F031-FIRST",
+          "D-027S-ORDER",
+          "D-LEDGER-TRACKS",
+          "D-027-TRACKS",
+          "D-R47-1",
+          "D-R47-2",
+          "D-R47-3",
+          "D-R47-4",
+          "D-R47-7",
+          "D-R47-5",
+          "D-P1A-LOCK-WINDOWS-3",
+          "D-P3-RENUMBER-2",
+          "D-R48-1",
+          "D-R48-2",
+          "D-R48-3",
+          "D-R48-4",
+          "D-OQ027-P1R3-1",
+          "D-OQ027-P1R3-2",
+          "D-P3-RENUMBER-3",
+          "D-R51-1",
+          "D-R51-2",
+          "D-R51-3",
+          "D-P3-RENUMBER-4",
+          "D-R55-1",
+          "D-R55-2",
+          "D-R55-3",
+          "D-R55-4",
+          "D-185-STAMP-INCREMENTAL",
+          "D-P3-RENUMBER-5",
+          "D-OQ027-P1R6-2",
+          "D-OQ027-P1R6-4",
+          "D-OQ-R59-1",
+          "D-OQ-R59-2",
+          "D-OQ-R59-3",
+          "D-OQ027-P1R6-3",
+          "D-OQ027-P1R6-5",
+          "D-OQ027-P1R6-6",
+          "D-OQ027-P1R6-7",
+          "D-OQ027-P1R6-8",
+          "D-P1-OWNER-ACCEPTANCE",
+          "D-P2A-START",
+          "D-P2A-SAVE-SHAPE",
+          "D-P2A-PREVIEW",
+          "D-P2A-OLD-TOOLS",
+          "D-P2A-BROWSER-RUNNER",
+          "D-P2A-MIDPASS-RATIFIED",
+          "D-OQ027-P2A-1",
+          "D-OQ027-P2A-2",
+          "D-OQ027-P2A-3",
+          "D-OQ027-P2A-4",
+          "D-OQ027-P2A-5",
+          "D-OQ027-P2A-6",
+          "D-R63-1",
+          "D-R63-2",
+          "D-R63-3",
+          "D-R63-4",
+          "D-R63-5",
+          "D-R63-6/7",
+          "D-OQ-R63-2",
+          "D-C02-P2B",
+          "D-DEVIATION-P2A-R1",
+          "D-P2A-CHUNK-200",
+          "D-187-SEAT-BATCH",
+          "D-OQ027-P2A-R1-3..8",
+          "D-OQ027-P2A-R2-1",
+          "D-OQ027-P2A-R2-2",
+          "D-OQ027-P2A-R2-5",
+          "D-R66-1",
+          "D-R66-5",
+          "D-R66-2",
+          "D-R66-3",
+          "D-R66-6",
+          "D-R66-4",
+          "D-R66-7",
+          "D-P2A-ATOMICITY-BAR",
+          "D-187-SCOPE",
+          "D-SUBAGENT-LIMIT",
+          "D-OQ-R3-1",
+          "D-R68-1",
+          "D-R68-2",
+          "D-OQ-R68-1",
+          "D-OQ-R68-4",
+          "D-REVIEW-METHODS-COMMITTED-R68",
+          "D-OQ-R4-1",
+          "D-OQ-R4-2",
+          "D-OQ-R4-3",
+          "D-OQ-R70-1",
+          "D-R70-1",
+          "D-R70-2",
+          "D-P2A-OWNER-ACCEPTANCE",
+          "D-P2B-SCOPE",
+          "D-P2B-OLD-EDITOR",
+          "D-RULINGS-RECORDED",
+          "D-PERF-BENCH",
+          "D-OQ-R73R2-2",
+          "D-R73-1",
+          "D-R73-3",
+          "D-R73-4",
+          "D-R73-5",
+          "D-R73-6",
+          "D-P2B-OWNER-ACCEPTANCE",
+          "D-P2A-CHUNK-100",
+          "D-P2C-SCOPE",
+          "D-G6-WEB-PROPOSAL",
+          "D-187-BEFORE-LAUNCH",
+          "D-PROD-KEY-ROTATION",
+          "D-OQ-R75-3",
+          "D-OQ-R75-5",
+          "D-R75-1",
+          "D-R75-2",
+          "D-G6-CLIENT-MINIMUMS-5",
+          "D-P2C-OWNER-ACCEPTANCE",
+          "D-P3-RENUMBER-7",
+          "D-186-SPEC",
+          "D-187-SPEC",
+          "D-187-CLIENT",
+          "D-188-SPEC",
+          "D-189-SPEC",
+          "D-190-SPEC",
+          "D-OQ-SDB-3-RULED",
+          "D-P3-PROOF",
+          "D-P3-ORDER",
+          "D-P3-OUT-OF-SCOPE",
+          "D-P3-GAP-CLOSE",
+          "D-P3-OWNER-GATE",
+          "D-R79-RATINGS",
+          "D-187-SPEC-3A",
+          "D-190-SPEC-1A",
+          "D-P3-PROOF-2",
+          "D-R79-CARRY",
+          "D-P3-R1-SCOPE",
+          "D-OQ-R79-1",
+          "D-OQ-R79-2",
+          "D-OQ-R79-4"
+        ],
+        "rederived_at": "2026-10-20T05:32:00.000Z",
+        "rederived_after": "JF027-S-FEED-REVIEW81-REPAIR_REQUIRED",
+        "restored_20261008_d022s8_pass2": {
+          "keys": [
+            "scope_before_20261007_f028_03_reacceptance",
+            "check_id_before_20261007_f028_03_reacceptance"
+          ],
+          "source": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-022/d022s8-physical-deletion-20261007/ledger-before/CHECKLIST.json",
+          "reason": "R13-4: dropped by the pass-1 write, not relocated; the review-13 before-copy (taken after pass 1) does not contain them"
+        },
+        "brief_state_20261018_jf027_p3_rulings": "ISSUED (P3 brief issued: P3-RULINGS (C:/dev/jf-briefs/P3-RULINGS.md, SHA-256 29126B9ACCF6743165BC2E714377001D759FBCE20D7C22C73957DAA495D71A26; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md); P3 = migrations 186-190 per D-P3-RENUMBER-7; implementation spec D-186-SPEC .. D-190-SPEC, D-187-CLIENT, D-P3-PROOF, D-P3-ORDER; acceptance gate D-P3-OWNER-GATE)",
+        "brief_state_20261019_jf027_p3r79_rulings": "ISSUED (P3-R1 brief issued: P3R79-RULINGS (C:/dev/jf-briefs/P3R79-RULINGS.md, SHA-256 6EA1E5436487926598CA8F0D14FD82BD62FDA4C16E209E436B8D416443C37A62; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md); scope D-P3-R1-SCOPE; specs D-187-SPEC-3A, D-190-SPEC-1A; proof D-P3-PROOF-2)"
+      },
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-feed-r1-20261020/TASK_RECORD_JF027_S_FEED_R1.md"
     }
   ],
   "next_checkpoint": {
     "task_id": "JF-CLOSE-027",
-    "check_id": "S-FEED-R1",
-    "scope": "S-FEED-R1: repair of review-81 finding R81-1 (P2: D-VIEWER-1 own-media Gizle / Sil in the Event gallery and city wall viewers) on Mobile sfeed fdfccec2; the Owner rules R81-2..5 (P3) fix-or-carry and OQ-R81-1..4; then independent review. PRODUCTION NOT_APPLIED for migrations 121-190.",
+    "check_id": "REVIEW-82",
+    "scope": "REVIEW-82: independent review of JF027-S-FEED-R1 (repair of review 81) at Mobile sfeed 8a7c5d2d (C:/dev/joinfolk-worktrees/sfeed-mobile, fdfccec2 + 6 commits S-FEED-R1-R81-1..6); record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-feed-r1-20261020/TASK_RECORD_JF027_S_FEED_R1.md (SHA-256 629ACF55BB27EA061CF3CEC7EF92DD3F6C478B7E6E87F0D6337C93F7071DF335); stack sfeed-* on Platform 120409cc 10-skip (stopped, kept). Review number shared with D-P4-PROOF (OQ-SFEED-R1-5, Owner). Then the Owner (S-FEED-ACCEPT). AE: P4-PLATFORM unchanged. PRODUCTION NOT_APPLIED for migrations 121-196.",
     "decision_dependencies": [
       "D-027S-OQ-ALL",
       "D-027S-F031-FIRST",
@@ -254438,8 +254703,8 @@
       "D-OQ-R79-2",
       "D-OQ-R79-4"
     ],
-    "rederived_at": "2026-10-20T05:32:00.000Z",
-    "rederived_after": "JF027-S-FEED-REVIEW81-REPAIR_REQUIRED",
+    "rederived_at": "2026-10-20T08:06:15.000Z",
+    "rederived_after": "JF027-S-FEED-R1 repaired (Mobile sfeed 8a7c5d2d; REPAIRED · awaiting review 82)",
     "task_id_before_20261009_p2_rpc_contract": "JF-CLOSE-022",
     "check_id_before_20261009_p2_rpc_contract": "JF-CLOSE-022-NEXT-TASK-SELECTION-PENDING-OWNER-AFTER-D022S8-REACCEPTANCE",
     "scope_before_20261009_p2_rpc_contract": "Selection only (NOT started, NOT chosen): the JF022 D-022S-8 security delta is Owner-reaccepted (D-022-SECURITY-DELTA-OWNER-REACCEPTANCE-D022S8, local only, PRODUCTION NOT_APPLIED for migrations 121-137); Owner selects the next task; recorded follow-ups R18-2..R18-4 (before release candidate), D-022S-OQ-P3-2 client retry (JF-CLOSE-027), R22S-2, R9-3.",
@@ -259413,7 +259678,7 @@
       },
       "S": {
         "task_id": "JF-CLOSE-027",
-        "check_id": "S-FEED-R1",
+        "check_id": "REVIEW-82",
         "decision_dependencies": [
           "D-027S-OQ-ALL",
           "D-027S-ORDER",
@@ -259550,13 +259815,13 @@
           "D-SFEED-PROOF",
           "D-SFEED-REVIEW"
         ],
-        "scope": "S-FEED-R1: repair of review-81 finding R81-1 (P2: D-VIEWER-1 own-media Gizle / Sil in the Event gallery and city wall viewers) on Mobile sfeed fdfccec2; the Owner rules R81-2..5 (P3) fix-or-carry and OQ-R81-1..4; then independent review. PRODUCTION NOT_APPLIED for migrations 121-190.",
+        "scope": "REVIEW-82: independent review of JF027-S-FEED-R1 (repair of review 81) at Mobile sfeed 8a7c5d2d (C:/dev/joinfolk-worktrees/sfeed-mobile, fdfccec2 + 6 commits S-FEED-R1-R81-1..6); record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-feed-r1-20261020/TASK_RECORD_JF027_S_FEED_R1.md (SHA-256 629ACF55BB27EA061CF3CEC7EF92DD3F6C478B7E6E87F0D6337C93F7071DF335); stack sfeed-* on Platform 120409cc 10-skip (stopped, kept). Review number shared with D-P4-PROOF (OQ-SFEED-R1-5, Owner). Then the Owner (S-FEED-ACCEPT). AE: P4-PLATFORM unchanged. PRODUCTION NOT_APPLIED for migrations 121-196.",
         "scope_before_20261014_jf027_s_io_addendum": "Independent review of JF027-S-IO at Web 652e38fb / Mobile 7e67c669 (21 surfaces, F-024 / F-026 / F-029, CAP-01 / 17 / 19 / 20; checklist PASS 18, OQ 13; OQ-027S-IO-1..7); then S-WT per D-027S-ORDER.",
         "scope_before_20261014_jf027_s_io_addendum2": "Independent review of JF027-S-IO at Web 652e38fb / Mobile 7e67c669 (21 surfaces, F-024 / F-026 / F-029, CAP-01 / 17 / 19 / 20; checklist PASS 18, OQ 13; OQ-027S-IO-1..7); then S-WT per D-027S-ORDER. Includes the S-IO addendum at Platform 2aa4e718 (K-001 / K-010 / K-012 / K-014; marketing app files only).",
         "check_id_before_20261015_review49": "JF027-S-IO-INDEPENDENT-REVIEW",
         "scope_before_20261015_review49": "Independent review of JF027-S-IO at Web 652e38fb / Mobile 7e67c669 (21 surfaces, F-024 / F-026 / F-029, CAP-01 / 17 / 19 / 20; checklist PASS 18, OQ 13; OQ-027S-IO-1..7); then S-WT per D-027S-ORDER. Includes the S-IO addendum at Platform 2aa4e718 (K-001 / K-010 / K-012 / K-014; marketing app files only). Includes S-IO addendum 2 at Platform f2cfdb71 (F-024 / X-001 password-changed mail localized; supabase/functions only).",
-        "rederived_at": "2026-10-20T05:32:00.000Z",
-        "rederived_after": "JF027-S-FEED-REVIEW81-REPAIR_REQUIRED",
+        "rederived_at": "2026-10-20T08:06:15.000Z",
+        "rederived_after": "JF027-S-FEED-R1 repaired (Mobile sfeed 8a7c5d2d; REPAIRED · awaiting review 82)",
         "check_id_before_20261015_s_io_r": "JF027-S-IO-R49-REPAIR-THEN-DELTA-REVIEW",
         "scope_before_20261015_s_io_r": "JF027-S-IO repair pass for review 49: R49-1 (Mobile transfer.transfer_not_ready missing in tr / en / de / es: the M-063 not-ready alert shows the raw key) and R49-2 (Mobile sign-in one language: events:deep_link.sign_in_context in tr / en / de / es; auth.forgot_password.* in tr / de / es and error_message in all four); the Owner rates R49-1..7 (R49-3..7 observations: Dashboard venueLayout keys en / de / es, document lang attribute, 5xx class on the Dashboard, du / Sie and Şifre / Parola register, marketing root layout + English reset-password titles); then a delta independent review of the repair; then Owner acceptance of S-IO (G6 client minimums proposed only on a CLOSED verdict); then S-WT per D-027S-ORDER. PRODUCTION NOT_APPLIED for migrations 121-181.",
         "rederived_at_before_20261015_s_io_r": "2026-10-14T22:57:22.000Z",
@@ -259917,7 +260182,11 @@
         "check_id_before_20261020_review81": "REVIEW-81",
         "scope_before_20261020_review81": "REVIEW-81: independent review 81 of JF027-S-FEED (D-SFEED-REVIEW; fresh C:/dev/jf-review-81, CLEAN) at Mobile sfeed fdfccec2 (C:/dev/joinfolk-worktrees/sfeed-mobile, 5f269b42 + 8 commits S-FEED-1..8); record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-feed-20261020/TASK_RECORD_JF027_S_FEED.md (SHA-256 75C43E7D9A0D88160C3DCBE4FF780143CC2C49F7CA176645DEB1CD3895FC5F9C); stack sfeed-* on Platform 120409cc 10-skip (stopped, kept). Then the Owner. AE: P4-RULINGS unchanged. PRODUCTION NOT_APPLIED for migrations 121-190.",
         "rederived_at_before_20261020_review81": "2026-10-20T01:00:00.000Z",
-        "rederived_after_before_20261020_review81": "JF027-S-FEED implemented (Mobile sfeed fdfccec2; IMPLEMENTED · awaiting review 81)"
+        "rederived_after_before_20261020_review81": "JF027-S-FEED implemented (Mobile sfeed fdfccec2; IMPLEMENTED · awaiting review 81)",
+        "check_id_before_20261020_s_feed_r1": "S-FEED-R1",
+        "scope_before_20261020_s_feed_r1": "S-FEED-R1: repair of review-81 finding R81-1 (P2: D-VIEWER-1 own-media Gizle / Sil in the Event gallery and city wall viewers) on Mobile sfeed fdfccec2; the Owner rules R81-2..5 (P3) fix-or-carry and OQ-R81-1..4; then independent review. PRODUCTION NOT_APPLIED for migrations 121-190.",
+        "rederived_at_before_20261020_s_feed_r1": "2026-10-20T05:32:00.000Z",
+        "rederived_after_before_20261020_s_feed_r1": "JF027-S-FEED-REVIEW81-REPAIR_REQUIRED"
       },
       "D": {
         "task_id": "JF-CLOSE-027",
@@ -261987,7 +262256,11 @@
     "check_id_before_20261020_review81": "REVIEW-81",
     "scope_before_20261020_review81": "REVIEW-81: independent review 81 of JF027-S-FEED (D-SFEED-REVIEW; fresh C:/dev/jf-review-81, CLEAN) at Mobile sfeed fdfccec2 (C:/dev/joinfolk-worktrees/sfeed-mobile, 5f269b42 + 8 commits S-FEED-1..8); record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-feed-20261020/TASK_RECORD_JF027_S_FEED.md (SHA-256 75C43E7D9A0D88160C3DCBE4FF780143CC2C49F7CA176645DEB1CD3895FC5F9C); stack sfeed-* on Platform 120409cc 10-skip (stopped, kept). Then the Owner. AE: P4-PLATFORM (P4-RULINGS recorded 2026-10-20). PRODUCTION NOT_APPLIED for migrations 121-190.",
     "rederived_at_before_20261020_review81": "2026-10-20T01:00:00.000Z",
-    "rederived_after_before_20261020_review81": "JF027-S-FEED implemented (Mobile sfeed fdfccec2; IMPLEMENTED · awaiting review 81)"
+    "rederived_after_before_20261020_review81": "JF027-S-FEED implemented (Mobile sfeed fdfccec2; IMPLEMENTED · awaiting review 81)",
+    "check_id_before_20261020_s_feed_r1": "S-FEED-R1",
+    "scope_before_20261020_s_feed_r1": "S-FEED-R1: repair of review-81 finding R81-1 (P2: D-VIEWER-1 own-media Gizle / Sil in the Event gallery and city wall viewers) on Mobile sfeed fdfccec2; the Owner rules R81-2..5 (P3) fix-or-carry and OQ-R81-1..4; then independent review. PRODUCTION NOT_APPLIED for migrations 121-190.",
+    "rederived_at_before_20261020_s_feed_r1": "2026-10-20T05:32:00.000Z",
+    "rederived_after_before_20261020_s_feed_r1": "JF027-S-FEED-REVIEW81-REPAIR_REQUIRED"
   },
   "uiux_v02_integration": {
     "at": "2026-09-30T08:59:11.551268+00:00",
@@ -269458,5 +269731,8 @@
   "updated_at_before_20261020_p4_rulings": "2026-10-20T01:00:00.000Z",
   "execution_checkpoint_before_20261020_review81": "JF027_SFEED_IMPLEMENTED_REVIEW_81_NEXT",
   "checkpoint_evidence_before_20261020_review81": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-sfeed-rulings-20261020/OWNER_DECISIONS_SFEED_RULINGS.md",
-  "updated_at_before_20261020_review81": "2026-10-20T04:56:58.000Z"
+  "updated_at_before_20261020_review81": "2026-10-20T04:56:58.000Z",
+  "execution_checkpoint_before_20261020_s_feed_r1": "JF027_SFEED_REVIEW81_REPAIR_REQUIRED_M_fdfccec2",
+  "checkpoint_evidence_before_20261020_s_feed_r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review81-20261020/INDEPENDENT_REVIEW_81.md",
+  "updated_at_before_20261020_s_feed_r1": "2026-10-20T05:32:00.000Z"
 }
