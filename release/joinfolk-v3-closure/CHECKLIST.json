@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-20T18:58:17.000Z",
+  "updated_at": "2026-10-20T19:28:49.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33648,6 +33648,13 @@
           "status": "OPEN",
           "reason": "JF027-D8-RULINGS recorded (4 Owner decisions: D-OQ-SFEED-BATCH-1, D-OQ-D2-BATCH-1, D-P6-SCOPE, D-D8-SCOPE): the 31 OQs compiled at D-2-ACCEPT disposed (closed 14, post-launch 4, routed P6 10, routed D-8 3); new nodes D-8 (RULED · implementer next) and P6 (RULED · after P5 acceptance and D-8 acceptance); S, D and global pointers -> D-8; AE unchanged (P5); task status unchanged; PRODUCTION NOT_APPLIED for migrations 121–200.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d8-rulings-20261020/OWNER_DECISIONS_D8_RULINGS.md"
+        },
+        {
+          "at": "2026-10-20T19:28:49.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-5 implemented the Web Dashboard D-5 packet at Web d5 07ce6313 (0a7a1206 + 11 commits, 0 sub-agents): tokens + dark mode, six Event tabs (Rezervasyonlar for Owner + Manager on 189), editor chrome + 390 px preview, Ops reports / account / audit (P5 probed, planted on the test stack), Rezervasyonlar / Ekip / Mesajlar / Ayarlar pages, model.test D-OQ-R80-4-1A; tsc 0, node 621/621, vitest 912+11, web 114/115 (0 fail), flows A-I 9/9, D-5 flows 9/9 + 1/1, on Platform ea73673c (d5-* stack, stopped); 9 declared deviations, OQ-D5-1..21; node D-5 IMPLEMENTED, node pointer REVIEW-87; D / S / global pointers unchanged at D-8 (Owner answer in session); no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-200.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-5-20261020/TASK_RECORD_JF027_D5.md"
         }
       ],
       "execution_subgates": [
@@ -50231,6 +50238,102 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d8-rulings-20261020",
         "evidence_id": "EV-JF027-D8-RULINGS-20261020",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–200"
+      },
+      "d_5_20261020_d_5": {
+        "at": "2026-10-20T19:28:49.000Z",
+        "date": "2026-10-20",
+        "packet": "JF027-D-5 (D track; Web Dashboard)",
+        "node": "D-5 +d-5",
+        "status": "IMPLEMENTED · awaiting review 87",
+        "pointer": "REVIEW-87",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-5.md (sha256 E189D3C6ECC94D0972C44809A16244644422B922B03B4D425B1908AE7195A518)",
+        "step0": "19/19 ruling ids present in DECISIONS.md (f37d27aa at start; re-checked at 900389db); pending-record addenda D-OQ-R80-4-1A, D-D5-SCOPE, D-D5-CORRECTIONS, D-D5-TABS, D-D5-SETTINGS applied as written; dossier 6DB67F3B...6073 match",
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/d5-web",
+          "branch": "d5",
+          "base": "0a7a1206be19d11eb0a70a7c7ec53ab829711669",
+          "head": "07ce6313bf4b3ca56342857490acf1fe5b8a761b",
+          "commits": [
+            "D5-1 18a5908117e57f87af6ad72703cc8d68d086c164",
+            "D5-2 abb4d5be83a74143ad2ae55db6555ef3186309be",
+            "D5-3 46abcff04e31da0e3d7292958c62da86e51fad47",
+            "D5-4 e5d6bcc1659cd5d3ab87a5f82bf9a9f148f46c92",
+            "D5-5 e83f977b7cebfb218ba6363cf94d87b1d0f0cd9d",
+            "D5-6 874e121e480ad6a1175b2775cf11d8e0d8c71bf5",
+            "D5-7 09e0f371efd1a73f16012a362e0eabb6409ebf93",
+            "D5-8 b34fac6b72264773501e59ab1f2a85f592de307c",
+            "D5-9 bc217b784a8713c7a7bcde8ad9b0d258daae2c69",
+            "D5-10 686689dd704edf5011cf393db0e8cd30a21bdbe7",
+            "D5-1-R 07ce6313bf4b3ca56342857490acf1fe5b8a761b"
+          ],
+          "pushed": false
+        },
+        "items": {
+          "1": "tokens v1.3 light + dark, toggle, shell, Etkinlikler; 27 W shots",
+          "2": "six tabs; Manager Rezervasyonlar tab on the 189 answer",
+          "3": "editor chrome, 390 px preview, buyer labels, single colour field",
+          "4": "reports media / Event / profile / message; media actions 4/4; unpublish (P5 probe)",
+          "5": "suspend / unsuspend / audit: done (planted P5), probe-hidden without P5; ACCOUNT_SUSPENDED copy",
+          "6": "Rezervasyonlar page /host/event-reservations (one Event at a time)",
+          "7": "Ekip; invite: rpc (create_host_member_invite_v5)",
+          "8": "Mesajlar three panes",
+          "9": "Ayarlar built (notification settings; profile / legal Yakında)",
+          "10": "model.test D-OQ-R80-4-1A yes (mutant killed); locale parity green"
+        },
+        "proof": {
+          "tsc": "exit 0",
+          "node": "621/621 (base 618/618)",
+          "vitest": "912 passed + 11 skipped (base 899 + 11)",
+          "web": "typecheck 0; suite 114 pass / 115, 0 fail (= base)",
+          "scanners": "0/0 (= base)",
+          "sweep": "T3 (= base)",
+          "fpguard": "as base",
+          "e2e_A_I": "9/9",
+          "e2e_d5": "p5 9/9, nop5 1/1",
+          "widths": "1280 / 1024 / 767 yes",
+          "dark": "yes",
+          "timing_ms": {
+            "first_paint_median": 292,
+            "editor_open_median": 991
+          }
+        },
+        "p5_plants": "scripts/plants/p5_ops_minimum_plant.sql on d5w only (197 report ids + list filter; 200 suspend / unsuspend + db-pre-request, unpublish, audit read)",
+        "open_questions": [
+          "OQ-D5-1",
+          "OQ-D5-2",
+          "OQ-D5-3",
+          "OQ-D5-4",
+          "OQ-D5-5",
+          "OQ-D5-6",
+          "OQ-D5-7",
+          "OQ-D5-8",
+          "OQ-D5-9",
+          "OQ-D5-10",
+          "OQ-D5-11",
+          "OQ-D5-12",
+          "OQ-D5-13",
+          "OQ-D5-14",
+          "OQ-D5-15",
+          "OQ-D5-16",
+          "OQ-D5-17",
+          "OQ-D5-18",
+          "OQ-D5-19",
+          "OQ-D5-20",
+          "OQ-D5-21"
+        ],
+        "declared_deviations": 9,
+        "pointer_note": "D / S / global pointers unchanged at D-8 (D8-RULINGS recorded after the brief; Owner answer in session, logs/OWNER_ANSWERS_IN_SESSION.txt)",
+        "stack": "d5-* (ports 6480x) on a byte copy of the stopped d2-db volume (10-skip chain w196 = Platform ea73673c); worlds d5wt / d5wt0 / d5wtp; stopped, volumes kept",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-5-20261020/TASK_RECORD_JF027_D5.md",
+        "record_sha256": "199E8F396E2FE3D7294BD8BB33B5F07011EFED1A2817F8AF8FBA96E363695417",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-5-20261020/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 87 next",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-200"
       }
     },
     {
@@ -133146,6 +133249,16 @@
       "change_request": "none",
       "authority": "OWNER_EXPLICIT_MESSAGE (D8-RULINGS brief, RECORDS SESSION): D-OQ-SFEED-BATCH-1, D-OQ-D2-BATCH-1, D-P6-SCOPE, D-D8-SCOPE",
       "reason": "D-8 and P6 scoped and RULED; 31 OQs disposed; S, D and global pointers -> D-8; no G6 or accepted-head change; no task status change; PRODUCTION NOT_APPLIED for migrations 121–200."
+    },
+    {
+      "at": "2026-10-20T19:28:49.000Z",
+      "kind": "JF027_D5_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-5 brief; Owner answer in session on the D pointer; 0 sub-agents)",
+      "reason": "JF027-D-5 implemented the Web Dashboard D-5 packet at Web d5 07ce6313 (0a7a1206 + 11 commits, 0 sub-agents): tokens + dark mode, six Event tabs (Rezervasyonlar for Owner + Manager on 189), editor chrome + 390 px preview, Ops reports / account / audit (P5 probed, planted on the test stack), Rezervasyonlar / Ekip / Mesajlar / Ayarlar pages, model.test D-OQ-R80-4-1A; tsc 0, node 621/621, vitest 912+11, web 114/115 (0 fail), flows A-I 9/9, D-5 flows 9/9 + 1/1, on Platform ea73673c (d5-* stack, stopped); 9 declared deviations, OQ-D5-1..21; node D-5 IMPLEMENTED, node pointer REVIEW-87; D / S / global pointers unchanged at D-8 (Owner answer in session); no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-200."
     }
   ],
   "delegated_decision_policy": {
@@ -258762,6 +258875,14 @@
         "brief_state_20261017_jf027_s_db_owner_acceptance": "PENDING_OWNER (S-PW brief not yet supplied)"
       },
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d2-accept-20261020/OWNER_DECISIONS_D2_ACCEPT.md"
+    },
+    {
+      "at": "2026-10-20T19:28:49.000Z",
+      "previous": "JF027_D2_ACCEPTED_BY_OWNER_M_5492b357",
+      "current": "JF027_D2_ACCEPTED_BY_OWNER_M_5492b357",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-5 implemented (Web d5 07ce6313, IMPLEMENTED · awaiting review 87; node pointer REVIEW-87); execution checkpoint and D / S / global pointers unchanged (D-8)",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-5-20261020/TASK_RECORD_JF027_D5.md"
     }
   ],
   "next_checkpoint": {
@@ -275358,5 +275479,6 @@
   "execution_checkpoint_before_20261020_d2_accept": "JF027_D2_REVIEW85_PASS_AWAITING_OWNER_ACCEPTANCE_M_5492b357",
   "checkpoint_evidence_before_20261020_d2_accept": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review85-20261020/INDEPENDENT_REVIEW_85.md",
   "updated_at_before_20261020_d2_accept": "2026-10-20T18:16:33.000Z",
-  "updated_at_before_20261020_d8_rulings": "2026-10-20T18:34:24.000Z"
+  "updated_at_before_20261020_d8_rulings": "2026-10-20T18:34:24.000Z",
+  "updated_at_before_20261020_d_5": "2026-10-20T18:58:17.000Z"
 }

@@ -4601,3 +4601,10 @@ P5-RULINGS recorded (2026-10-20): 4 ids (D-P5-SCOPE, D-P4-RETIRE-1A, D-P5-PROOF,
 D-2-ACCEPT recorded (2026-10-20): D-2 ACCEPTED_BY_OWNER at Mobile d2 5492b357; G6 Platform >= ea73673c, Web >= d0f8336d, Mobile >= 5492b357 (D-G6-MINIMUMS-10); 16 ids (D-D2-OWNER-ACCEPTANCE, D-G6-MINIMUMS-10, D-D2-SCOPE, D-D2-CTA, D-D2-HOLD-15, D-D2-PAY-REDIRECT, D-D2-CALENDAR, D-D2-MODULES, D-D2-RES-TIME, D-D2-VENUES, D-D2-ICONS, D-OQ-R80-4-1A, D-R84-RATINGS, D-R85-RATINGS, D-OQ-D2-R1-3, D-OQ-D2-R1-1/-2); D2-RULINGS folded into this acceptance; seven legacy v3/v4 sites, R84-5..9, R85-1/-2 -> D-8; S, D and global -> D8-RULINGS (31 OQs compiled). PRODUCTION NOT_APPLIED for migrations 121–200.
 
 D8-RULINGS recorded (2026-10-20): 4 ids (D-OQ-SFEED-BATCH-1, D-OQ-D2-BATCH-1, D-P6-SCOPE, D-D8-SCOPE); 31 OQs disposed (closed 14, post-launch 4, routed P6 10, routed D-8 3); D-8 node RULED · implementer next (Mobile base 5492b357); P6 node RULED · after P5 acceptance and D-8 acceptance (201 additive + 202 retire); S, D and global -> D-8; AE P5 unchanged. PRODUCTION NOT_APPLIED for migrations 121–200.
+
+# HANDOFF - JF-CLOSE-027 D-5 implemented (D track, Web, 2026-10-20)
+
+- Web d5 07ce6313 = 0a7a1206 + 11 commits D5-1..D5-10 + D5-1-R (0 sub-agents; not pushed): tokens + dark mode, six Event tabs, editor 390 px preview, Ops reports / account / audit, Rezervasyonlar / Ekip / Mesajlar / Ayarlar.
+- Proof on Platform ea73673c (d5-* stack, P5 Ops minimum planted on the test world only): tsc 0, node 621/621, vitest 912+11, web 114/115, flows A-I 9/9, D-5 flows 9/9 + no-P5 1/1.
+- 9 declared deviations; OQ-D5-1..21. Next for D-5: REVIEW-87 (independent review). D / S / global pointers stay at D-8 (Owner answer in session).
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-5-20261020/TASK_RECORD_JF027_D5.md (SHA-256 199E8F396E2FE3D7294BD8BB33B5F07011EFED1A2817F8AF8FBA96E363695417). PRODUCTION NOT_APPLIED for migrations 121-200.
