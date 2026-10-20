@@ -4501,3 +4501,20 @@ SFEED-RULINGS recorded (2026-10-20): 11 ids (D-FEED-1, D-MEDIA-1, D-EDITOR-REMOV
 S-FEED implemented (2026-10-20): Mobile sfeed fdfccec2 (5f269b42 + S-FEED-1..8, 0 sub-agents); unit 32/32, behaviour 44/44, narrow 4/4 x 2 + CHIP-1, e2e 13/13, tsc green, lint 0 new, expo export android + ios; 10 deviations, OQ-SFEED-1..17; IMPLEMENTED · awaiting review 81 (pointer REVIEW-81); record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-feed-20261020/TASK_RECORD_JF027_S_FEED.md. PRODUCTION NOT_APPLIED for migrations 121-190.
 
 P4-RULINGS recorded (2026-10-20): 13 ids (D-P4-SCOPE, D-P4-RETIRE, D-P4-PROOF, D-OQ-P3-4, D-OQ-R80-3-BUCKETS, D-OQ-P3-3, D-OQ-P3-6, D-OQ-P3-7, D-OQ-P3-9, D-RELIC-NAMES-1A, D-FEED-1A, D-FEED-1B, D-DESIGN-D4D7-1); P4-PLATFORM RULED · implementer next on p3-platform 120409cc (migrations 191-196 + parity test), then review 82; P4-11..16 -> P5-RETIRE; OQ-P3-3/4/6/7/9 and OQ-R80-2/3 closed; AE pointer P4-PLATFORM. PRODUCTION NOT_APPLIED for migrations 121–196.
+
+# HANDOFF - JF-CLOSE-027 independent review 81 of JF027-S-FEED (S track, 2026-10-20)
+
+- Verdict: REPAIR_REQUIRED. 0 P1, 1 P2 (R81-1 viewer own-media menu), 4 P3, 5 P4; all proofs re-ran green (unit 32/32, node 850/850, behaviour 44/44, e2e 13/13, narrow 4/4 x 2 + CHIP-1, expo export android + ios EXIT 0, lint 20 = base, i18n 322 new keys 4/4). S-FEED -> REPAIR_REQUIRED.
+- R81-1 (proposed P2): D-VIEWER-1 own media ⋯ (Gizle / Sil) not wired in the Event gallery and city wall viewers: the uploader's ⋯ shows only Vazgeç (X1a, X1c)
+- R81-2 (proposed P3): Focal probe selects events.cover_focal; D-P4-SCOPE 194 rules event_media.focal_x/focal_y via the media write RPC param, so the S-FEED probe never flips on
+- R81-3 (proposed P3): Organizer grid Bildirilen / Bildirimleri gör need report_count / report_reasons, supplied only by the plant's P3 extension; not at 120409cc and not in P4 193
+- R81-4 (proposed P3): Video > 60 s: range UI + 5 candidates, then only the still is published and the video is not uploaded (D-MEDIA-1: in-app range trim; DEV-SFEED-7)
+- R81-5 (proposed P3): Profile Bildir and message long-press still open the legacy 4-reason ReportSheet (D-UGC-REPORT-FLOW-DESIGN: one 7-reason sheet; DEV-SFEED-6)
+- R81-6 (proposed P4): D-FEED-1A cross-fade (150 ms) runs on every first frame, also when the cover is the first frame (visual no-op)
+- R81-7 (proposed P4): Two test edits beyond the sanctioned one: count pins 236/119 and 432 (declared DEV-SFEED-2 / -8; necessary consequents)
+- R81-8 (proposed P4): Feed first render ~1.4-1.6 s dominated by a ~0.93 s idle pre-existing boot gate (appDataReady) before the session + feed reads; feed RPC 17-21 ms
+- R81-9 (proposed P4): Unknown uploader name renders 'Birisi' in block copy ('Birisi kişisini engellemek ister misin?')
+- R81-10 (proposed P4): 8 host-scoped relics (165 in code) have no relic_name key; literal fallback (identical English)
+- Open questions: OQ-R81-1: should P4 193 also return report_count / report_reasons for the organizer grid (R81-3)? | OQ-R81-2: P4 193 submit_report_v1 should keep the check order kind -> reason -> existence so the S-FEED nil-uuid probe reads REPORT_TARGET_UNAVAILABLE; add a P4 behaviour row? | OQ-R81-3: move the focal probe to the 194 param in S-FEED-R1 or at P4 integration (R81-2)? | OQ-R81-4: production line wording 121-190 (brief) vs 121-196 (P4-RULINGS) for later bridges?
+- Next: S-FEED-R1: repair of review-81 finding R81-1 (P2: D-VIEWER-1 own-media Gizle / Sil in the Event gallery and city wall viewers) on Mobile sfeed fdfccec2; the Owner rules R81-2..5 (P3) fix-or-carry and OQ-R81-1..4; then independent review. PRODUCTION NOT_APPLIED for migrations 121-190.
+- Report: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review81-20261020/INDEPENDENT_REVIEW_81.md (SHA-256 FE3630DA07A60A9F79BF6A604BC79B6C29780949024F8CBA2B9A1E7268686D21); evidence C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review81-20261020.

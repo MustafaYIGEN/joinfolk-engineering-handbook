@@ -82850,6 +82850,23 @@
         "SHA256_EVIDENCE.txt": "written after this record"
       },
       "limitations": "records only; no repository other than the handbook ledger touched (p3-platform rev-parse only); procedural AI-session independence, not an external audit; PRODUCTION NOT_APPLIED for migrations 121–196"
+    },
+    {
+      "evidence_id": "EV-JF027-S-FEED-REVIEW81-20261020",
+      "class": "INDEPENDENT_REVIEW+OWN_STACK+BEHAVIOUR_BATTERY+NO_PLANT_CONTROL+E2E_WEB+NARROW_GATE+OWN_UI_PROBES+CLIENT_SUITES+NATIVE_EXPORT+PROFILE",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review81-20261020/INDEPENDENT_REVIEW_81.md",
+      "sha256": "FE3630DA07A60A9F79BF6A604BC79B6C29780949024F8CBA2B9A1E7268686D21",
+      "observed_at": "2026-10-20T05:32:00.000Z",
+      "command": "C:/dev/jf-review-81/scripts (copied to review81-20261020/scripts): suites/run_suites_r81.sh, behaviour/run_behaviour_r81.sh, e2e/e2e_r81.mjs, e2e/extras_r81.mjs, render/run_matrix_d3r1.sh + plan_sfeed.py, static/i18n_check.mjs; ledger_review81.py",
+      "exit_code": 0,
+      "scope": "JF027-S-FEED at Mobile sfeed-mobile fdfccec2 (5f269b42 + S-FEED-1..8); own clone + clone-base; own disposable stack r81-* (stopped, not removed); sfeed-mobile not changed",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_81.md": "A7DA287C8F1D5E3DEB0FD54530AA4AB2338222B64A0FD5D9B75F03F2D32BFB87",
+        "VERDICT_R81.json": "13318C5F7A3CF1E40ABE33C8F99DD8432844E1FAEB448EFD09105B4D354051BD",
+        "SHA256_EVIDENCE.txt": "written after this record (hash in the bridge)"
+      },
+      "limitations": "no device / emulator (expo export only); web-export renders (react-native-web); cross-fade timing from code; Şehir seç markers and the Step 1 picker not rendered; implementer fixtures / plant reused unchanged as inputs"
     }
   ],
   "source_references": [
@@ -83341,8 +83358,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_SFEED_IMPLEMENTED_REVIEW_81_NEXT",
-  "updated_at": "2026-10-20T04:56:58.000Z",
+  "execution_checkpoint": "JF027_SFEED_REVIEW81_REPAIR_REQUIRED_M_fdfccec2",
+  "updated_at": "2026-10-20T05:32:00.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -83517,5 +83534,7 @@
   "updated_at_before_20261020_jf027_p3_owner_acceptance": "2026-10-19T19:11:45.000Z",
   "updated_at_before_20261020_sfeed_rulings": "2026-10-19T19:30:16.000Z",
   "updated_at_before_20261020_s_feed": "2026-10-19T19:50:16.000Z",
-  "updated_at_before_20261020_p4_rulings": "2026-10-20T01:00:00.000Z"
+  "updated_at_before_20261020_p4_rulings": "2026-10-20T01:00:00.000Z",
+  "updated_at_before_20261020_review81": "2026-10-20T04:56:58.000Z",
+  "execution_checkpoint_before_20261020_review81": "JF027_SFEED_IMPLEMENTED_REVIEW_81_NEXT"
 }
