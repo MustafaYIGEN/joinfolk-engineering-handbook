@@ -83137,6 +83137,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; independent review 87 pending; P5 RPCs planted on the test stack (not the reviewed P5); dev-server timing; PRODUCTION NOT_APPLIED for migrations 121-200"
+    },
+    {
+      "evidence_id": "EV-JF027-D-5-REVIEW87-20261020",
+      "class": "INDEPENDENT_REVIEW+OWN_STACK_COPY+REAL_P5_197_200+E2E+SUITES+GATES+OWN_PROBES",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review87-20261020/INDEPENDENT_REVIEW_87.md",
+      "sha256": "DA52C2A1F8C7D242B8E822EB8FA2680726304F19C7E8C19715029FA9728B401E",
+      "observed_at": "2026-10-20T20:06:44.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review87-20261020/scripts (D-5 harness copied (SOURCES_FROM_D5_SHA256.txt) and ported to r87-*: stack/stack_up.sh, world/world_r87.sh (no plant; P5 197-200 committed files of p5-platform 8a2a9a82), world/world_r87_extra.sql, e2e/run_r87.sh, e2e/flows-r87.mjs, e2e/run_all.sh, e2e/clients_d5.sh, e2e/gates_web_d5.sh; ledger_review87.py --dry-run first); logs under C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review87-20261020/logs",
+      "exit_code": 0,
+      "scope": "JF027-D-5 at Web d5 07ce6313 (0a7a1206 + 11 commits) on Platform p5-platform 8a2a9a82 (P5 landed; real Ops RPCs); own disposable stack r87-* (stopped, not removed); d5-web, p4-platform and p5-platform worktrees not changed",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_87.md": "49B011CB29466EE7A85FB67F5FB82927B4ED90D87C3CC996E0A6A0534BDA9EF4",
+        "VERDICT_R87.json": "DB5BBC1AA5AA38B8E8AB94CE5C865F924B141D1DE33BE309706490B85320F720",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "local disposable stack; dev-server timing (432 / 1065 ms medians, not comparable to the record's 292 / 991 across runs); local GoTrue v2.196.0 (OQ-R87-1 may differ on hosted GoTrue); visual comparison with the boards by eye; pseudonymized-account auto-resolve and buyer-read removed_by_ops not exercised; P5 review 86 pending, so its contract may still change"
     }
   ],
   "source_references": [
@@ -83629,7 +83649,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_D2_ACCEPTED_BY_OWNER_M_5492b357",
-  "updated_at": "2026-10-20T19:28:49.000Z",
+  "updated_at": "2026-10-20T20:06:44.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -83831,5 +83851,6 @@
   "updated_at_before_20261020_d2_accept": "2026-10-20T18:16:33.000Z",
   "execution_checkpoint_before_20261020_d2_accept": "JF027_D2_REVIEW85_PASS_AWAITING_OWNER_ACCEPTANCE_M_5492b357",
   "updated_at_before_20261020_d8_rulings": "2026-10-20T18:34:24.000Z",
-  "updated_at_before_20261020_d_5": "2026-10-20T18:58:17.000Z"
+  "updated_at_before_20261020_d_5": "2026-10-20T18:58:17.000Z",
+  "updated_at_before_20261020_review87": "2026-10-20T19:28:49.000Z"
 }
