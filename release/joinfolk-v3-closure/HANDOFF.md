@@ -4561,3 +4561,5 @@ S-FEED-ACCEPT recorded (2026-10-20): S-FEED ACCEPTED_BY_OWNER at Mobile sfeed 8a
 - deps: expo-calendar ~15.0.8 only; 26 declared deviations; OQ-D2-1..10.
 - IMPLEMENTED · awaiting review 84; next S: REVIEW-84. D2-RULINGS is folded into D-2-ACCEPT. Record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-2-20261020/TASK_RECORD_JF027_D2.md (SHA-256 2B3F8B8B631406DFE6FC70AE72E2365FA33E121CE7F38812C8E25FF4C0F0EE05).
 - PRODUCTION NOT_APPLIED for migrations 121-196.
+
+P4-ACCEPT recorded (2026-10-20): P4-PLATFORM (191-196 + parity) ACCEPTED_BY_OWNER at Platform p4 ea73673c; G6 Platform >= ea73673c, Mobile >= 8a7c5d2d, Web >= d0f8336d (D-G6-MINIMUMS-9); 7 ids (D-P4-OWNER-ACCEPTANCE, D-G6-MINIMUMS-9, D-P4-SCOPE-1A, D-R83-RATINGS, D-OQ-P4-2, D-OQ-P4-6, D-OQ-R83-4); R83-1..5 carried to P5, R83-6 recorded here; next AE P5-RULINGS (Owner-pending: OQ-P4-4, OQ-P4-5, OQ-P4-7, OQ-P4-10, OQ-P4-11, OQ-P4-12, OQ-R83-2, OQ-R83-3). PRODUCTION NOT_APPLIED for migrations 121–196.

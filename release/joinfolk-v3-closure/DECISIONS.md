@@ -4352,3 +4352,41 @@ Effects: S-FEED node ACCEPTED_BY_OWNER (mobile_accepted_head 8a7c5d2d); S-FEED-C
 - Findings: R83-1 (proposed P3): 193 behaviour row R193_media_deleted_by_the_host_auto_resolves is nondeterministic (status order by created_at, id within one transaction); fails 3/8 (w196) and 4/8 (f196); behaviour correct; R83-2 (proposed P3): An Ops hide (ops_moderate_media_v1) sets hidden_by_host, which the Host undoes with host_moderate_media_v1 unhide; Ops takedown by hide not durable (needs Owner); R83-3 (proposed P4): OQ-P4-1: 192 commits on a 190 chain only where 191 is a no-op; 191 then refuses forever (ledger gap); runbook mode-192 comment overstates the guard; moot under ordered application; R83-4 (proposed P4): ops_moderate_media_v1 refuses OPS_REQUIRED with 42501 while the sibling report Ops RPCs use P0001 (same predicate and message); R83-5 (proposed P4): Media reports of a soft-deleted Event stay open; ops_list_reports_v1 refuses the resolved_target_deleted filter (OQ-P4-4 / -7 family); R83-6 (proposed P4): Ledger P4 node carries no snapshot hash; snapshot 1ef77ed0 identified from handbook history
 - Open questions: OQ-R83-1: Ops hide durable against the Host (separate flag) or Host-reversible? (R83-2) | OQ-R83-2: fix the nondeterministic 193 row at P4-ACCEPT / P4-R1 or carry to Packet C? (R83-1) | OQ-R83-3: Packet C runbook: state 191 before 192 (and correct the mode-192 comment) or give 191 a pinned footprint? (R83-3 / OQ-P4-1) | OQ-R83-4: accept the timing run on a bench with another session's d2-* stack up (CPU 8.8 %), or re-time at Packet C?
 - P4-PLATFORM -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE (node +review-83). No Owner acceptance; task status, accepted heads and G6 unchanged; next AE = P4-ACCEPT; global / S / D unchanged; PRODUCTION NOT_APPLIED for migrations 121-196.
+
+## 2026-10-20 · P4-ACCEPT
+
+AE track - OWNER_DECISION_RECORDED (Owner, 2026-10-20; brief C:/dev/jf-briefs/P4-ACCEPT.md SHA-256 45063BF119188709C41FAEC6581C5C65388916520EF5FF0977C152C23A75BB2A; recorded 2026-10-20T16:24:57.000Z). Seven ids, each with its full text verbatim from the brief §2-§3. D-P4-SCOPE-1A also carries its ruled text verbatim from the P4-PLATFORM brief.
+
+### Acceptance (D-P4-OWNER-ACCEPTANCE, D-G6-MINIMUMS-9, D-P4-SCOPE-1A)
+
+- D-P4-OWNER-ACCEPTANCE:
+  > **D-P4-OWNER-ACCEPTANCE** — P4-PLATFORM (migrations 191–196 at `20270208120000`…`20270213120000` + the parity test; Platform `ea73673c`, branch p4) is ACCEPTED by the Owner on the basis of the P4 record (5BF87840…9BD4) and review 83 (PASS, 0 P1, 0 P2, 2 P3, 4 P4; both chains per D-P4-PROOF). P4-PLATFORM status → `ACCEPTED_BY_OWNER`. P4's snapshot commit is `1ef77ed` (R83-6). PRODUCTION NOT_APPLIED for migrations 121–196 remains in force.
+- D-G6-MINIMUMS-9:
+  > **D-G6-MINIMUMS-9** — supersedes D-G6-MINIMUMS-8 for the Platform line: Platform ≥ `ea73673c` (p4 branch; integration into final-integrated-platform-v1 is a Packet C step). Mobile ≥ `8a7c5d2d`, Web ≥ `d0f8336d` unchanged.
+- D-P4-SCOPE-1A:
+  > **D-P4-SCOPE-1A** — recorded as ruled (text in the P4-PLATFORM brief: 193 extends `get_event_media_for_moderation_v1` with `report_count`, open reports only). Review 83 confirms `report_count open-only yes`.
+  > Ruled text (P4-PLATFORM brief C:/dev/jf-briefs/P4-PLATFORM.md, SHA-256 1E9EBC84D89206A20031D4A141951698E125C4D5474C5F357627C995F08795E3): - **D-P4-SCOPE-1A** — 193 also extends `get_event_media_for_moderation_v1` to return `report_count` (open reports per media item, `content_reports_v1` where `target_kind='media'` and status open) so the organizer grid's "Bildirilen" chip has a server source (review 81 R81-3). Same name, body replaced, output superset.
+
+### Rulings on review 83
+
+- D-R83-RATINGS:
+  > **D-R83-RATINGS** — all six findings are carried to the next Platform packet **P5** (none blocks acceptance; no P4-R1):
+  > - R83-1 (P3): the flaky 193 behaviour row (`R193_media_deleted_by_the_host_auto_resolves` ordering by `created_at, id` with equal timestamps) → test-only fix in P5 (order by a deterministic key); until then the row's 44/45 on one chain is accepted as harness noise, behaviour confirmed correct by review 83.
+  > - R83-2 (P3) → **ruled**: an Ops hide must hold against the Host. P5 migration: `ops_moderate_media_v1('hide')` sets a separate `hidden_by_ops` flag; `host_moderate_media_v1('unhide')` cannot clear it; buyer/feed reads treat `hidden_by_host OR hidden_by_ops` as hidden; Ops `reject` clears `hidden_by_ops`. Closes OQ-R83-1.
+  > - R83-3 (P4): runbook comment for mode 192 overstates the guard → P5 doc fix; applying in order is the only supported path (Packet C runner applies 191 before 192; recorded as a Packet C invariant).
+  > - R83-4 (P4): `ops_moderate_media_v1` refuses OPS_REQUIRED with 42501 while the other Ops RPCs use P0001 → P5 aligns to P0001.
+  > - R83-5 (P4): reports on media of a soft-deleted Event stay open; `ops_list_reports_v1` cannot filter `resolved_target_deleted` → P5: auto-resolve on Event soft-delete + filter value accepted.
+  > - R83-6 (P4): P4 snapshot hash recorded above.
+- D-OQ-P4-2:
+  > **D-OQ-P4-2** — `auth_is_ops()` is the Ops predicate (D-P4-SCOPE's `is_ops_v1` was a wrong name); accepted.
+- D-OQ-P4-6:
+  > **D-OQ-P4-6** — the hosted preflights that still name the 5-arg `create_event_media_v2` (017C_ACL, 022S6, 028L2/3/4, 028P, 20270115120000 D3b HOSTED_VARIANT) are historical artefacts; Packet C does **not** re-run them; Packet C's aggregate preflight is built fresh against the frozen train and asserts the 7-arg overload only. Recorded as Packet C input PC-IN-1.
+- D-OQ-R83-4:
+  > **D-OQ-R83-4** — timing batteries are re-run on the Packet C restored clone with no other stack running; local numbers stand for acceptance.
+
+Open questions closed: OQ-P4-2 (closed by D-OQ-P4-2), OQ-P4-6 (closed by D-OQ-P4-6), OQ-R83-1 (closed by D-R83-RATINGS), OQ-R83-4 (closed by D-OQ-R83-4).
+Owner-pending · P5-RULINGS (quoted in full in the record): OQ-P4-4, OQ-P4-5, OQ-P4-7, OQ-P4-10, OQ-P4-11, OQ-P4-12, OQ-R83-2, OQ-R83-3.
+Hygiene notes (no ruling) -> S-OPS-2 list: handbook 10_Status/* modified / untracked files; transient untracked supabase/functions/deno.lock in p4-platform.
+Correction: the P4-PLATFORM node `review` leaf and the AE pointer's scope_before_20261020_p4_platform say "review 82"; per D-P4-PROOF-1A it is review 83. Appended note leaves, history unchanged.
+
+Effects: P4-PLATFORM node ACCEPTED_BY_OWNER (platform_accepted_head ea73673c); G6 proof leaf Platform >= ea73673c (D-G6-MINIMUMS-9; G6 NOT_DONE); AE pointer -> P5-RULINGS; global, S and D pointers unchanged; task statuses unchanged. PRODUCTION NOT_APPLIED for migrations 121–196. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p4-accept-20261020/OWNER_DECISIONS_P4_ACCEPT.md (SHA-256 F09C1B78925F6D8BA4B880B9ABD0C6C4AC43645686024C7A0AC1726292A78CE7)
