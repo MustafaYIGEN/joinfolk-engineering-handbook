@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T14:21:43.000Z",
+  "updated_at": "2026-10-21T15:49:23.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33795,6 +33795,13 @@
           "status": "OPEN",
           "reason": "JF027-S-DE-B-R1 (0 sub-agents): staging clone restored to the pre-train state (D-SDE-B-RERUN) by a targeted logical restore from staging-pre-train-20261021T120234Z.dump (sha256 2B29C66F...68DA0 match; drop/recreate of public ruled out: 7 storage.objects policies and the auth.users trigger depend on public, postgres cannot re-create them): one transaction 12:42:43Z-12:42:53Z; post-restore dump = pre-train dump, 0 differences over 3,356 keys incl. all data; head 20260917120027, catalogue equal, logins 3/3, functions 13/13, cron 8 paused, pg_net.ttl unchanged. Pin inventory of the train #45-#201 (no apply, no fix): 6,953 pins in 115 migrations, 132 guard families, all stop; TRAIN 5,149 / INHERITED 1,784; 67 INHERITED mismatches = 46 normalized-equal (28 comments, 18 encoding) + 17 hash-environment (policies deparsed with auth on search_path) + 3 semantic (#87 get_event_reservations_v1 / update_reservation_status_v1; #142 trigger set of 20260917120006) + 1 unexplained (#144); hashing reproduced (297 passing pins, 34/34 printed md5). First stop #87; later stops if normalized #88 #94 #96 #100 #101 #102 #105 #108 #112 #138 #142 #144 #145 #148 #149 #179 (exact to #146). Node S-DE RESTORED 120027 · PIN INVENTORY 67 drift (46 normalized-equal + 17 hash-environment, 3 semantic, 1 unexplained) · awaiting P7-PREIMAGE, pointer S-DE-B-R2; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-b-r1-20261021/TASK_RECORD_JF027_SDE_B_R1.md"
+        },
+        {
+          "at": "2026-10-21T15:49:23.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 94 of JF027-D-8-R3 (Mobile d8 7238b028, on the final P5 p5-platform 04aea419): PASS. Session-picker is gated like the other buyer screens: the 6 x {ended, cancelled} x {holder, stranger} matrix passes 48/48 (in-app 24/24, cold deep link 24/24) with no forbidden copy on the whole page, sessions refusal 8/8, missing 6/6; offline on an on-sale Event the four buyer screens draw the shared error + retry + back in 5.05-5.15 s (never 'Etkinlik bulunamadi') and recover on reconnect + retry; 403 -> unavailable, 404 / 22P02 -> not found, loaders 6/6 with a back from the first frame; R92-2/3/4/5 done; every claimed proof reproduces. One P3 by the Owner's OQ-D8-R3-2 answer (401 -> retry only, R94-1, fix-or-carry to S-DE-C) and one P4 note (R94-2). D-8 node -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE, node pointer D-8-ACCEPT; track pointers unchanged (D-LEDGER-POINTERS-1); task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-201.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review94-20261021/INDEPENDENT_REVIEW_94.md"
         }
       ],
       "execution_subgates": [
@@ -50469,8 +50476,8 @@
         "jf027_verified": false
       },
       "d_8_20261020_d8_rulings": {
-        "node": "D-8 +d-8 +review-88 +d-8-r1 +review-88 +d-8-r2 +review-92 +d-8-r3",
-        "status": "REPAIRED · awaiting review 94",
+        "node": "D-8 +d-8 +review-88 +d-8-r1 +review-88 +d-8-r2 +review-92 +d-8-r3 +review-94",
+        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
         "at": "2026-10-20T18:58:17.000Z",
         "date": "2026-10-20",
         "ruled_by": "JF027-D8-RULINGS (records track)",
@@ -50517,7 +50524,7 @@
         "production": "PRODUCTION NOT_APPLIED for migrations 121–200",
         "node_before_20261021_d_8": "D-8",
         "status_before_20261021_d_8": "RULED · implementer next",
-        "pointer": "REVIEW-94",
+        "pointer": "D-8-ACCEPT",
         "implemented_in_d_8_20261021_d_8": {
           "at": "2026-10-21T06:18:06.000Z",
           "head": "27bae9eb625ea8934da75d4b1b201eb42b7a3343",
@@ -50602,6 +50609,18 @@
           "record_sha256": "C5D6257893589CFA5966ADA979BD8F1E781B846E097B99D1F97C078DC8B62B97",
           "next": "REVIEW-94",
           "see": "d_8_r3_20261021_d_8_r3"
+        },
+        "node_before_20261021_review94": "D-8 +d-8 +review-88 +d-8-r1 +review-88 +d-8-r2 +review-92 +d-8-r3",
+        "status_before_20261021_review94": "REPAIRED · awaiting review 94",
+        "pointer_before_20261021_review94": "REVIEW-94",
+        "reviewed_in_review94_20261021_review94": {
+          "at": "2026-10-21T15:49:23.000Z",
+          "verdict": "PASS",
+          "repair_items": [],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review94-20261021/INDEPENDENT_REVIEW_94.md",
+          "report_sha256": "79146CD5BAFAAB138EC665A3C8556A64BA6922E15681937439AB9D777A22F6A7",
+          "next": "D-8-ACCEPT",
+          "see": "d_8_independent_review94_20261021_review94"
         }
       },
       "p6_platform_20261020_d8_rulings": {
@@ -52703,6 +52722,96 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
+      },
+      "d_8_independent_review94_20261021_review94": {
+        "at": "2026-10-21T15:49:23.000Z",
+        "date": "2026-10-21",
+        "packet": "JF027-REVIEW-94 (D track; independent review of JF027-D-8-R3)",
+        "node": "+review-94",
+        "review": "JF027-REVIEW-94 (D track; independent review of JF027-D-8-R3)",
+        "brief": "C:/dev/jf-briefs/REVIEW-94.md (sha256 B2765688F672D3E4F57C6C29EF7DC2B2C37A05C7D45A1C9A383F6C272A0FFB69)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review94-20261021/INDEPENDENT_REVIEW_94.md",
+        "report_sha256": "79146CD5BAFAAB138EC665A3C8556A64BA6922E15681937439AB9D777A22F6A7",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review94-20261021/FINDINGS_94.md",
+        "findings_sha256": "D997609182AE7FFECB617333DD6A1C328A325A9F163A3C3DC7434000338BE746",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review94-20261021",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of D-8, D-8-R1, D-8-R2, D-8-R3 or reviews 88 / 91 / 92; 0 sub-agents (D-SUBAGENT-LIMIT); procedural AI-session independence, not an external professional audit",
+        "bound": {
+          "mobile": "d8-mobile branch d8 7238b028d2494f01d09a262a1b9ce449cead6c81 = 9c778dce + [d12426d1 0337c0cb 7708cdc4 fc10b4de e9177816 0e9d4076 289cc4e8 7238b028] (not pushed; worktree not changed)",
+          "platform": "p5-platform 04aea419 migrations 197-200 as git blobs (worktree HEAD 9f872e3a, 201 not applied); D-2 order-body plant removed before 197",
+          "stack": "own r94-* (volumes byte-copied from the stopped d8-db / d8-files; worlds r94wt0 no-P6, r94wtp P6 plants) stopped, not removed",
+          "record_sha256": "C5D6257893589CFA5966ADA979BD8F1E781B846E097B99D1F97C078DC8B62B97",
+          "record_evidence_sha256": "3FAE06242077344CC577EE84A1C631ADE37E7FAF82929DD60DDD8A01DF3041DE",
+          "review92_sha256": "6F2E468B8E5148ED1EF0B6CD948302F8CE5075AB0954EC07C596CE5D32E43AA2",
+          "findings92_sha256": "68DD5D4A64ACCFBEE8D1893D78FE0E7680D140D6418A0CCF05094E2D4B5BD2A4",
+          "ledger_snapshot_d8r3": "c64ccfa8415eb60777545105f1c290cd653d5d52"
+        },
+        "verdict": "PASS",
+        "repair_items": [],
+        "items": {
+          "step0": "15/15 ruling ids present in DECISIONS.md; D-CLOSED-SALE-1/1A/1B/1C and R92 dispositions read from the briefs (pending-record); OQ-D8-R3 answers from REVIEW-94",
+          "inputs": "HEAD and chain match; record, evidence, review 92 and findings 92 hashes match; platform blobs 04aea419; plant removed",
+          "scope": "14 files, R3 items only; no plant; package 0 lines; ESLint errors 20 = 20, warnings 688 -> 687 ([id].tsx import/first 77 -> 76)",
+          "matrix": "48/48 (in-app 24/24, deep 24/24); sessions refusal 8/8; missing 6/6; forbidden copy none; implementer ui_d8r3 70/70 on the review stack",
+          "unavailable": "offline 4/4 (5146 / 5075 / 5123 / 5052 ms to error + retry + back), reconnect 4/4; 404 2/2; 22P02 1/1; 403 3/3 (synthetic + real); 401 0/5 sign-in (R94-1); loaders 6/6 (0 back-less frames); web export, device-run pending (S-DE-C)",
+          "r92_2": "11/11 reviewer URLs refused (stream_refused, never sent), Cloudflare shapes accepted; implementer's 11 pass",
+          "r92_4": "U+00C2 2 -> 0 in 80 locale files; mutant in de/common fails D8-R2-6, restored passes",
+          "r92_5": "8/8: hidden for strangers on open / ended; shown to participant (open) and holder (ended, read-only)",
+          "proof": "unit 47/47; suite worktree 945/945, archive 933/945 (base 927/939, same 12); behaviour 22/24 (B2 only) + 10/10; e2e 10/10 x2; narrow 8/8 + 10/10; export ios/android EXIT 0",
+          "deviations": "17 reviewed, hiding failures none (DEV-16 rows re-run: ui_d8r2 24/24, ui_d8r1 5/5)",
+          "ledger": "+d-8-r3 correct; next_checkpoint unchanged 0256b7a = c64ccfa = cc1744e"
+        },
+        "findings": [
+          {
+            "id": "R94-1",
+            "proposed_rating": "P3",
+            "title": "401 on the buyer screens' detail read draws 'Sunucuya ulasilamiyor - Tekrar dene - Geri' (retry repeats, no sign-in on the screen); the app's signed_out path is reached only via Geri -> Home (OQ-D8-R3-2: P3, fix-or-carry to S-DE-C)",
+            "where": "lib/sale-state.ts:32-35; lib/sale-state-read.ts:33; components/event/ClosedSaleState.tsx:36-41"
+          },
+          {
+            "id": "R94-2",
+            "proposed_rating": "P4",
+            "title": "the 5 s budget covers three sequential round trips and an overrun is drawn as offline ('Cevrimdisisin'): at 2.0 s per-request latency an on-sale Event cannot be opened for purchase (1.5 s passes)",
+            "where": "lib/sale-state-read.ts:23, :50-58"
+          }
+        ],
+        "open_questions": [
+          "OQ-R94-1 (R94-1): fix the 401 path in a D-8-R4 (one classification + signInHref on ClosedSaleState) or carry to S-DE-C?",
+          "OQ-R94-2 (R94-2): keep the whole-read 5 s budget with the offline copy, budget the detail read only, or draw an overrun as 'Sunucuya ulasilamiyor'?",
+          "OQ-R94-3: the four airplane rows ran on the web export (no iOS simulator here): device-run pending (S-DE-C)"
+        ],
+        "answers_to_record_oqs": {
+          "OQ-D8-R3-1": "answered: 5 s accepted; error on screen 5.05-5.15 s on four screens; note R94-2",
+          "OQ-D8-R3-2": "answered: not_found set confirmed; 403 -> unavailable confirmed; 401 -> retry only -> R94-1 (P3)",
+          "OQ-D8-R3-3": "answered: shared copy on the four gated screens; bar / module keep the Event page's own view",
+          "OQ-D8-R3-4": "answered: hidden for non-participants; shown to participant / holder on open and ended (read-only)",
+          "OQ-D8-R3-5": "needs Owner (P6 202 server binding)",
+          "OQ-D8-R3-6": "needs Owner (design; open-Event list not exercised)",
+          "OQ-D8-R3-7": "answered: archive cannot run PV-1 (declared); worktree suite 945/945",
+          "pending": "25 ids: answered with evidence 8 (OQ-R92-1 moot, OQ-R92-3, OQ-D8-R2-1/-2/-3/-4/-6/-8) / needs Owner 17 (OQ-R92-2, OQ-D8-R2-5/-7, OQ-D8-R1-4/-5/-8, OQ-D8-2/-4/-5/-6/-7/-8/-9/-11/-12/-13/-15); all stay Owner-pending at D-8-ACCEPT"
+        },
+        "deviations_of_this_review": [
+          "H-R94-1 harness copied from D-8-R3 (COPIED_FROM_D8R3.sha256, 120 files) ported to r94-* by port_r94.py (39 files)",
+          "H-R94-2 own worlds r94wt0 / r94wtp from d8wt0 (world_r94.sh)",
+          "H-R94-3 seeds in r94w: Session on E3, checklist items on E1 / E3, d2-buyer participant of E1",
+          "H-R94-4 sessions refusal plant for E3, restored equal",
+          "H-R94-5 airplane = CDP offline on the web export; device-run pending (S-DE-C)",
+          "H-R94-6 reviewer scratch tests / probes (r94_helper.test.mjs, ledger_check_r94.py, R92-4 mutant in a scratch archive, slow_r94.mjs)",
+          "H-R94-7 status rows: CDP Fetch.fulfillRequest on the detail read; real 401 wrong-signature JWT; real 403 revoke/grant select (ACL equal)",
+          "H-R94-8 inputs copied from D-8-R3 (COPIED_INPUTS_FROM_D8R3.sha256)",
+          "H-R94-9 cross-check runs of the implementer's runners (ui_d8r3, airplane_d8r3, ui_d8r2, ui_d8r1); no run discarded or repeated",
+          "H-R94-10 web export of HEAD 7238b028; no device / emulator; native proof = expo export"
+        ],
+        "stacks": "r94-db / r94-auth / r94-storage / r94-rest (6495x; network r94-net 10.249.94.0/24; volumes r94-db / r94-files) stopped, not removed; the gateway node process (54321) and the local functions (64981 / 64982) stopped",
+        "item_states": {
+          "D-8": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE"
+        },
+        "pointer_note": "track pointers unchanged per D-LEDGER-POINTERS-1 (global / D / S read D-8; AE as left); this review moves the D-8 node pointer only",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201",
+        "jf027_verified": false
       }
     },
     {
@@ -135834,6 +135943,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-DE-B-R1 brief; pending-record Owner rulings D-SDE-B-RESULT / -RERUN / -TRAIN-1 / D-PREIMAGE-1 as given; 0 sub-agents)",
       "reason": "JF027-S-DE-B-R1 (0 sub-agents): staging clone restored to the pre-train state (D-SDE-B-RERUN) by a targeted logical restore from staging-pre-train-20261021T120234Z.dump (sha256 2B29C66F...68DA0 match; drop/recreate of public ruled out: 7 storage.objects policies and the auth.users trigger depend on public, postgres cannot re-create them): one transaction 12:42:43Z-12:42:53Z; post-restore dump = pre-train dump, 0 differences over 3,356 keys incl. all data; head 20260917120027, catalogue equal, logins 3/3, functions 13/13, cron 8 paused, pg_net.ttl unchanged. Pin inventory of the train #45-#201 (no apply, no fix): 6,953 pins in 115 migrations, 132 guard families, all stop; TRAIN 5,149 / INHERITED 1,784; 67 INHERITED mismatches = 46 normalized-equal (28 comments, 18 encoding) + 17 hash-environment (policies deparsed with auth on search_path) + 3 semantic (#87 get_event_reservations_v1 / update_reservation_status_v1; #142 trigger set of 20260917120006) + 1 unexplained (#144); hashing reproduced (297 passing pins, 34/34 printed md5). First stop #87; later stops if normalized #88 #94 #96 #100 #101 #102 #105 #108 #112 #138 #142 #144 #145 #148 #149 #179 (exact to #146). Node S-DE RESTORED 120027 · PIN INVENTORY 67 drift (46 normalized-equal + 17 hash-environment, 3 semantic, 1 unexplained) · awaiting P7-PREIMAGE, pointer S-DE-B-R2; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201."
+    },
+    {
+      "at": "2026-10-21T15:49:23.000Z",
+      "kind": "JF027_D8_REVIEW94_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 94 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-94 verdict PASS on JF027-D-8-R3 (Mobile d8 7238b028): the D-8 node only (+review-94, pointer D-8-ACCEPT); track pointers unchanged (D-LEDGER-POINTERS-1); records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-201."
     }
   ],
   "delegated_decision_policy": {
@@ -153585,6 +153704,26 @@
       "track": "AE",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-rulings-20261021/OWNER_DECISIONS_P6_RULINGS.md",
       "record_sha256": "AB0959CDB0BEDF3E96FEA14270FCCC0D46E129B7A90227C7C0C48A67C1E18E31"
+    },
+    {
+      "id": "D-027-D-8-REVIEW94",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "at": "2026-10-21T15:49:23.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "D (D-8 node pointer)",
+      "findings": [
+        {
+          "id": "R94-1",
+          "proposed_rating": "P3",
+          "title": "401 on the buyer screens' detail read draws 'Sunucuya ulasilamiyor - Tekrar dene - Geri' (retry repeats, no sign-in on the screen); the app's signed_out path is reached only via Geri -> Home (OQ-D8-R3-2: P3, fix-or-carry to S-DE-C)"
+        },
+        {
+          "id": "R94-2",
+          "proposed_rating": "P4",
+          "title": "the 5 s budget covers three sequential round trips and an overrun is drawn as offline ('Cevrimdisisin'): at 2.0 s per-request latency an on-sale Event cannot be opened for purchase (1.5 s passes)"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review94-20261021/INDEPENDENT_REVIEW_94.md"
     }
   ],
   "scope_dispositions": [
@@ -263068,6 +263207,14 @@
       "kind": "STAGING_RECORDED",
       "detail": "S-DE-B-R1 RESTORED 120027 + PIN INVENTORY; node S-DE pointer S-DE-B-R2; track pointers and execution checkpoint unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-b-r1-20261021/TASK_RECORD_JF027_SDE_B_R1.md"
+    },
+    {
+      "at": "2026-10-21T15:49:23.000Z",
+      "previous": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
+      "current": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 94 of JF027-D-8-R3 at Mobile d8 7238b028: PASS; D-8 node pointer D-8-ACCEPT; execution checkpoint and track pointers unchanged (D-LEDGER-POINTERS-1)",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review94-20261021/INDEPENDENT_REVIEW_94.md"
     }
   ],
   "next_checkpoint": {
@@ -279756,5 +279903,6 @@
   "updated_at_before_20261021_s_de_b": "2026-10-21T12:15:57.000Z",
   "updated_at_before_20261021_p6_rulings": "2026-10-21T12:16:08.000Z",
   "updated_at_before_20261021_d_8_r3": "2026-10-21T12:17:09.000Z",
-  "updated_at_before_20261021_s_de_b_r1": "2026-10-21T14:20:29.000Z"
+  "updated_at_before_20261021_s_de_b_r1": "2026-10-21T14:20:29.000Z",
+  "updated_at_before_20261021_review94": "2026-10-21T14:21:43.000Z"
 }
