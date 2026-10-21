@@ -4661,3 +4661,10 @@ D8-RULINGS recorded (2026-10-20): 4 ids (D-OQ-SFEED-BATCH-1, D-OQ-D2-BATCH-1, D-
 - Report: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review86-20261020/INDEPENDENT_REVIEW_86.md (SHA-256 0108FF19D8D1BD0B6691A3D1EC6BB429A9074D196D2F77AA7E8C1F58549C20F5); evidence C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review86-20261020.
 
 D-5-ACCEPT recorded (2026-10-21): D-5 ACCEPTED_BY_OWNER at Web d5 5e255284; G6 Web >= 5e255284, Mobile >= 5492b357, Platform >= ea73673c (D-G6-MINIMUMS-11; D-5 needs Platform >= 04aea419, pending P5-ACCEPT); 11 ids (D-D5-OWNER-ACCEPTANCE, D-G6-MINIMUMS-11, D-D5-SCOPE, D-D5-CORRECTIONS, D-D5-TABS, D-D5-SETTINGS, D-D5-P5-REAL, D-LEDGER-POINTERS-1, D-R87-RATINGS, D-P6-SCOPE-1A, D-R89-RATINGS); R89-1/-2/-3 -> first commits of S-PW, R89-4 -> S-OPS-2; OQ-R87-1..3 closed; 13 OQs compiled; D-5 node pointer -> SPW-RULINGS; track pointers unchanged (D-8; AE P5-R1). PRODUCTION NOT_APPLIED for migrations 121–200.
+
+# HANDOFF - JF-CLOSE-027 D-8 implemented (D track, Mobile, 2026-10-21)
+
+- Mobile d8 27bae9eb = 5492b357 + D8-1..10 + 3 declared fixes (0 sub-agents; not pushed): D-FEED-1C, D-EC Step 1 + cover as event_media, Bildirimler, Mesajlar, v5 completion, 195/196, Keşfet scheme, P6 consumers 6/6 behind probes, locale cleanup, D-3 carried.
+- Proof on Platform ea73673c (d8-* stack; P5 not applied; P6 shapes planted on the test world only): unit 27/27, node 925/925 worktree (archive failing set = base), behaviour 12/12 (P6) + 12/12 (no P6), e2e 10/10, narrow 8/8, expo export EXIT 0 (android 2887 / ios 2884 modules); Step 1 open 304 ms, feed first render 1574 ms (S-FEED 1613).
+- 13 declared deviations (incl. H-D8-CLOCK world clock shift, one hung e2e attempt kept); OQ-D8-1..17. Relic subtitles carried (CSV absent).
+- D-8 -> IMPLEMENTED · awaiting review 88; next global / D / S = REVIEW-88 (AE unchanged). Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-20261020/TASK_RECORD_JF027_D8.md (SHA-256 138E8EFB86E557AF940827A2CD89E9FF55DB2C83CCFC372CBC886A814B0531E6). PRODUCTION NOT_APPLIED for migrations 121-200.

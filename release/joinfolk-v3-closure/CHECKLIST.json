@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T06:11:45.000Z",
+  "updated_at": "2026-10-21T06:18:06.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33697,6 +33697,13 @@
           "status": "OPEN",
           "reason": "JF027-D-5-ACCEPT recorded (11 Owner decisions: D-D5-OWNER-ACCEPTANCE, D-G6-MINIMUMS-11, D-D5-SCOPE, D-D5-CORRECTIONS, D-D5-TABS, D-D5-SETTINGS, D-D5-P5-REAL, D-LEDGER-POINTERS-1, D-R87-RATINGS, D-P6-SCOPE-1A, D-R89-RATINGS): D-5 ACCEPTED_BY_OWNER at Web d5 5e255284 on the D-5 record, review 87 (REPAIR_REQUIRED, 2 P2), D-5-R1 and review 89 PASS on P5 04aea419; G6 -> D-G6-MINIMUMS-11 (Web >= 5e255284; Mobile 5492b357, Platform ea73673c unchanged; G6 NOT_DONE) + P5 dependency note; OQ-R87-1..3 closed; 13 OQs compiled for SPW-RULINGS; D-5 node pointer -> SPW-RULINGS; track pointers unchanged (D-LEDGER-POINTERS-1); task status unchanged; PRODUCTION NOT_APPLIED for migrations 121–200.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d5-accept-20261021/OWNER_DECISIONS_D5_ACCEPT.md"
+        },
+        {
+          "at": "2026-10-21T06:18:06.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-8 implemented at Mobile d8 27bae9eb (5492b357 + 13 commits: D8-1..10 + 3 declared fix commits, 0 sub-agents): D-FEED-1C (feed card = video from the first paint, Stream time=0 frame, no cover, no cross-fade), D-EC create Step 1 + cover as event_media (focal probe on, cover_time probe off on ea73673c), Bildirimler, Mesajlar (list / thread / request / empty; reported messages hidden; context ids behind the P6 probe), v5 completion (v3/v4 calls 0, repo-wide guard), 195/196 (direct writes 0), Keşfet scheme, P6 consumers 6/6 behind probes, locale cleanup (relic subtitles carried: CSV absent), D-3 carried; unit 27/27, node 925/925 worktree (archive failing set = base), behaviour 12/12 + 12/12, e2e 10/10, narrow 8/8, expo export EXIT 0 (android 2887 / ios 2884 modules); 13 declared deviations, OQ-D8-1..17; D-8 IMPLEMENTED, pointers (node, global, D, S) -> REVIEW-88; AE unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-200.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-20261020/TASK_RECORD_JF027_D8.md"
         }
       ],
       "execution_subgates": [
@@ -50215,8 +50222,8 @@
         "jf027_verified": false
       },
       "d_8_20261020_d8_rulings": {
-        "node": "D-8",
-        "status": "RULED · implementer next",
+        "node": "D-8 +d-8",
+        "status": "IMPLEMENTED · awaiting review 88",
         "at": "2026-10-20T18:58:17.000Z",
         "date": "2026-10-20",
         "ruled_by": "JF027-D8-RULINGS (records track)",
@@ -50260,7 +50267,18 @@
         "record_sha256": "CF2D7C71488C63E24A901CD93ED0C2E34155BB95C9ED748F0BB5340641D92383",
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d8-rulings-20261020",
         "evidence_id": "EV-JF027-D8-RULINGS-20261020",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121–200"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–200",
+        "node_before_20261021_d_8": "D-8",
+        "status_before_20261021_d_8": "RULED · implementer next",
+        "pointer": "REVIEW-88",
+        "implemented_in_d_8_20261021_d_8": {
+          "at": "2026-10-21T06:18:06.000Z",
+          "head": "27bae9eb625ea8934da75d4b1b201eb42b7a3343",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-20261020/TASK_RECORD_JF027_D8.md",
+          "record_sha256": "138E8EFB86E557AF940827A2CD89E9FF55DB2C83CCFC372CBC886A814B0531E6",
+          "next": "REVIEW-88",
+          "see": "d_8_20261021_d_8"
+        }
       },
       "p6_platform_20261020_d8_rulings": {
         "node": "P6",
@@ -51124,6 +51142,103 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-200",
         "jf027_verified": false
+      },
+      "d_8_20261021_d_8": {
+        "at": "2026-10-21T06:18:06.000Z",
+        "date": "2026-10-21",
+        "packet": "JF027-D-8 (D track; Mobile packet per D-D8-SCOPE + D-FEED-1C)",
+        "node": "+d-8",
+        "status": "IMPLEMENTED · awaiting review 88",
+        "pointer": "REVIEW-88",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-8.md (sha256 BA1FBDC006D0FCC17BE04F01A8ADF58EAC5251CF2FDF7EDA419821501734DF63)",
+        "step0": "32/32 ruling ids present in DECISIONS.md (start and ledger time); pending-record Owner addendum D-FEED-1C applied as written (recorded at D-8 acceptance)",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d8-mobile",
+          "branch": "d8",
+          "base": "5492b3576dea0961655c5b5aaae5b0c2653b625f",
+          "head": "27bae9eb625ea8934da75d4b1b201eb42b7a3343",
+          "commits": [
+            "D8-1 af81479b689b29b2bd7e1d3fdcb1586db9b47bd5",
+            "D8-2 08c497322c3e84f15706284a4bd122a30523656d",
+            "D8-3 b613697937d5e9f71efb8c91bf3d7f389d7af920",
+            "D8-4 4f1dca681ac738b549a737dc8f4ed0bff3c0366d",
+            "D8-5 0baab3b1ee6b45ea7f15c7ae32b1f6cf83f4c25c",
+            "D8-6 90c48c27f52759b947ff963db476c6c1c1932bfe",
+            "D8-7 384c6ff35152d0d295e48e515c5d46c8b2e2ebe8",
+            "D8-8 4bb5caba2c669614b81f14cc2697c0952c80e4a0",
+            "D8-9 a17fbadf20b791fbed5e17bd2866416b0057754d",
+            "D8-10 f47168793a4209890f3138b37258de7fabe783b5",
+            "D8-2 (fix) be97202fe4567bca94f35f3952c12d479d633d93",
+            "D8-4 (fix) 3cb0772e7fcf5474db1bbc4b12a8e6b11b77b675",
+            "D8-9 (fix) 27bae9eb625ea8934da75d4b1b201eb42b7a3343"
+          ],
+          "pushed": false,
+          "note": "three declared fix commits beyond one-per-item: D8-2 (fix) onLayout on web, D8-4 (fix) request-row name width, D8-9 (fix) JF-CLOSE-007 test edit; runtime proofs on a 3cb0772e web build (27bae9e differs by one test file)"
+        },
+        "platform": "p4-platform ea73673c (191-196); P5 197-200 not applied (no landed P5 bridge; review 86 REPAIR_REQUIRED at ledger time)",
+        "items": {
+          "1_feed_1c": "done; cover never drawn yes (unit D8-1a..c, e2e X2: 0 cover requests)",
+          "2_create": "done; cover = event_media yes; focal probe on (194); cover_time probe off (199 absent on ea73673c)",
+          "3_bildirimler": "done",
+          "4_mesajlar": "done; hide filter yes; context ids planted (p6 world) / absent (nop6 world)",
+          "5_v5": "done; v3/v4 calls 0 yes; guard repo-wide yes",
+          "6_195_196": "done; direct writes 0 yes",
+          "7_kesfet_scheme": "done",
+          "8_p6_consumers": "6/6 behind probes",
+          "9_locale": "done; relic subtitles carried (CSV absent)",
+          "10_d3_carried": "done"
+        },
+        "proof": {
+          "unit": "27/27",
+          "node_suite": "925/925 worktree; clean archive 913/925 with the same 12 git-history failures as base (886/898)",
+          "tsc": "exit 0 / 0",
+          "lint": "20 errors = base, identical multiset; 0 new",
+          "cjs": "41/43 = base",
+          "deno": "272/282 = base",
+          "scanners": "0",
+          "behaviour": "12/12 (P6 plants) + 12/12 (no P6)",
+          "e2e": "10/10",
+          "narrow": "8/8, overflow 0, clipped 0",
+          "export": "expo export android + ios EXIT 0 (2887 / 2884 modules)",
+          "timing_ms": {
+            "step1_open": 304,
+            "feed_first_render": 1574,
+            "sfeed_feed_first_render": 1613
+          }
+        },
+        "p6_plants": "test world only (scripts/world/d8_p6_plants.sql, P6-1..7; world d8wtp); world d8wt0 has none",
+        "dependencies_added": "none",
+        "open_questions": [
+          "OQ-D8-1",
+          "OQ-D8-2",
+          "OQ-D8-3",
+          "OQ-D8-4",
+          "OQ-D8-5",
+          "OQ-D8-6",
+          "OQ-D8-7",
+          "OQ-D8-8",
+          "OQ-D8-9",
+          "OQ-D8-10",
+          "OQ-D8-11",
+          "OQ-D8-12",
+          "OQ-D8-13",
+          "OQ-D8-14",
+          "OQ-D8-15",
+          "OQ-D8-16",
+          "OQ-D8-17"
+        ],
+        "declared_deviations": 13,
+        "stack": "d8-* (6496x) on byte copies of d2-db / d2-files; worlds d8wt0 / d8wtp; reset_world.sh shifts seeded times by (now - seed) (H-D8-CLOCK); stopped, volumes kept",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-20261020/TASK_RECORD_JF027_D8.md",
+        "record_sha256": "138E8EFB86E557AF940827A2CD89E9FF55DB2C83CCFC372CBC886A814B0531E6",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-20261020/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 88 next",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-200"
       }
     },
     {
@@ -134112,6 +134227,16 @@
       "change_request": "none",
       "authority": "OWNER_EXPLICIT_MESSAGE (D-5-ACCEPT brief, RECORDS SESSION): D-D5-OWNER-ACCEPTANCE, D-G6-MINIMUMS-11, D-D5-SCOPE, D-D5-CORRECTIONS, D-D5-TABS, D-D5-SETTINGS, D-D5-P5-REAL, D-LEDGER-POINTERS-1, D-R87-RATINGS, D-P6-SCOPE-1A, D-R89-RATINGS",
       "reason": "D-5 ACCEPTED_BY_OWNER at Web 5e255284 (new web_accepted_head leaf in the D-5 node, D-ACCEPTED-HEADS); G6 proof leaf Web line -> 5e255284 (D-G6-MINIMUMS-11, the only G6 proof change) + P5 dependency note leaf; D-5 node pointer -> SPW-RULINGS; track pointers and execution_checkpoint unchanged; review-87/89 rulings recorded; no task status change; PRODUCTION NOT_APPLIED for migrations 121–200."
+    },
+    {
+      "at": "2026-10-21T06:18:06.000Z",
+      "kind": "JF027_D8_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-8 brief; D-FEED-1C addendum as given; 0 sub-agents)",
+      "reason": "JF027-D-8 implemented at Mobile d8 27bae9eb (5492b357 + 13 commits: D8-1..10 + 3 declared fix commits, 0 sub-agents): D-FEED-1C (feed card = video from the first paint, Stream time=0 frame, no cover, no cross-fade), D-EC create Step 1 + cover as event_media (focal probe on, cover_time probe off on ea73673c), Bildirimler, Mesajlar (list / thread / request / empty; reported messages hidden; context ids behind the P6 probe), v5 completion (v3/v4 calls 0, repo-wide guard), 195/196 (direct writes 0), Keşfet scheme, P6 consumers 6/6 behind probes, locale cleanup (relic subtitles carried: CSV absent), D-3 carried; unit 27/27, node 925/925 worktree (archive failing set = base), behaviour 12/12 + 12/12, e2e 10/10, narrow 8/8, expo export EXIT 0 (android 2887 / ios 2884 modules); 13 declared deviations, OQ-D8-1..17; D-8 IMPLEMENTED, pointers (node, global, D, S) -> REVIEW-88; AE unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-200."
     }
   ],
   "delegated_decision_policy": {
@@ -260413,12 +260538,25 @@
         "review_number_note_20261020_p4_accept": "Correction note (P4-ACCEPT 2026-10-20, appended; history not edited): scope_before_20261020_p4_platform names \"independent review 82 (fresh C:/dev/jf-review-82)\" for P4-PLATFORM; per D-P4-PROOF-1A that review is review 83 (PASS, review83-20261020)."
       },
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review86-20261020/INDEPENDENT_REVIEW_86.md"
+    },
+    {
+      "at": "2026-10-21T06:18:06.000Z",
+      "previous": "JF027_P5_REVIEW86_REPAIR_REQUIRED_P_04aea419",
+      "current": "JF027_P5_REVIEW86_REPAIR_REQUIRED_P_04aea419",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-8 implemented (Mobile d8 27bae9eb, IMPLEMENTED · awaiting review 88); global / D / S pointers D-8 -> REVIEW-88; execution checkpoint and AE pointer unchanged",
+      "previous_next_checkpoint_global_d_s": {
+        "global": "D-8",
+        "D": "D-8",
+        "S": "D-8"
+      },
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-20261020/TASK_RECORD_JF027_D8.md"
     }
   ],
   "next_checkpoint": {
     "task_id": "JF-CLOSE-027",
-    "check_id": "D-8",
-    "scope": "D-8: Mobile packet on base 5492b357 per D-D8-SCOPE (D-EC create flow with cover as event_media via create_event_media_v2 + focal + cover_time_ms probe; Bildirimler; Mesajlar list / thread / request / empty + reporter-side hidden messages; seven legacy v3/v4 sites -> v5 + repo-wide guard (R85-1) + stale comments (R85-2); 195/196 client moves; Keşfet scheme; P6-contract consumers behind probes; locale cleanup; D-3 carried items; R84-5..9 client-side). Implementer brief next; review after implementation; then S-DE (staging + TestFlight). P6 (D-P6-SCOPE: 201 additive + 202 retire) RULED, after P5 and D-8 acceptance. D8-RULINGS: 31 OQs disposed (closed 14, post-launch 4, routed P6 10, routed D-8 3). AE: P5 (unchanged). PRODUCTION NOT_APPLIED for migrations 121–200.",
+    "check_id": "REVIEW-88",
+    "scope": "REVIEW-88: independent review of JF027-D-8 (Mobile packet per D-D8-SCOPE + D-FEED-1C addendum) at Mobile d8 27bae9eb (C:/dev/joinfolk-worktrees/d8-mobile, 5492b357 + 13 commits D8-1..10 + 3 declared fixes); first check: the cover frame is never drawn in a feed card; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-20261020/TASK_RECORD_JF027_D8.md (SHA-256 138E8EFB86E557AF940827A2CD89E9FF55DB2C83CCFC372CBC886A814B0531E6); stack d8-* on Platform ea73673c (P5 not applied; P6 shapes planted on the test world only; stopped, kept). 86 = P5, 87 = D-5, 89 = D-5-R1. Then the Owner (D-8-ACCEPT, records D-FEED-1C). PRODUCTION NOT_APPLIED for migrations 121-200.",
     "decision_dependencies": [
       "D-027S-OQ-ALL",
       "D-027S-F031-FIRST",
@@ -260576,8 +260714,8 @@
       "D-P6-SCOPE",
       "D-D8-SCOPE"
     ],
-    "rederived_at": "2026-10-20T18:58:17.000Z",
-    "rederived_after": "JF027-D8-RULINGS (4 Owner decisions; D-8 and P6 nodes RULED)",
+    "rederived_at": "2026-10-21T06:18:06.000Z",
+    "rederived_after": "JF027-D-8 implemented (Mobile d8 27bae9eb; IMPLEMENTED · awaiting review 88)",
     "task_id_before_20261009_p2_rpc_contract": "JF-CLOSE-022",
     "check_id_before_20261009_p2_rpc_contract": "JF-CLOSE-022-NEXT-TASK-SELECTION-PENDING-OWNER-AFTER-D022S8-REACCEPTANCE",
     "scope_before_20261009_p2_rpc_contract": "Selection only (NOT started, NOT chosen): the JF022 D-022S-8 security delta is Owner-reaccepted (D-022-SECURITY-DELTA-OWNER-REACCEPTANCE-D022S8, local only, PRODUCTION NOT_APPLIED for migrations 121-137); Owner selects the next task; recorded follow-ups R18-2..R18-4 (before release candidate), D-022S-OQ-P3-2 client retry (JF-CLOSE-027), R22S-2, R9-3.",
@@ -265920,7 +266058,7 @@
       },
       "S": {
         "task_id": "JF-CLOSE-027",
-        "check_id": "D-8",
+        "check_id": "REVIEW-88",
         "decision_dependencies": [
           "D-027S-OQ-ALL",
           "D-027S-ORDER",
@@ -266087,13 +266225,13 @@
           "D-P6-SCOPE",
           "D-D8-SCOPE"
         ],
-        "scope": "D-8: Mobile packet on base 5492b357 per D-D8-SCOPE (D-EC create flow with cover as event_media via create_event_media_v2 + focal + cover_time_ms probe; Bildirimler; Mesajlar list / thread / request / empty + reporter-side hidden messages; seven legacy v3/v4 sites -> v5 + repo-wide guard (R85-1) + stale comments (R85-2); 195/196 client moves; Keşfet scheme; P6-contract consumers behind probes; locale cleanup; D-3 carried items; R84-5..9 client-side). Implementer brief next; review after implementation; then S-DE (staging + TestFlight). P6 (D-P6-SCOPE: 201 additive + 202 retire) RULED, after P5 and D-8 acceptance. D8-RULINGS: 31 OQs disposed (closed 14, post-launch 4, routed P6 10, routed D-8 3). AE: P5 (unchanged). PRODUCTION NOT_APPLIED for migrations 121–200.",
+        "scope": "REVIEW-88: independent review of JF027-D-8 (Mobile packet per D-D8-SCOPE + D-FEED-1C addendum) at Mobile d8 27bae9eb (C:/dev/joinfolk-worktrees/d8-mobile, 5492b357 + 13 commits D8-1..10 + 3 declared fixes); first check: the cover frame is never drawn in a feed card; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-20261020/TASK_RECORD_JF027_D8.md (SHA-256 138E8EFB86E557AF940827A2CD89E9FF55DB2C83CCFC372CBC886A814B0531E6); stack d8-* on Platform ea73673c (P5 not applied; P6 shapes planted on the test world only; stopped, kept). 86 = P5, 87 = D-5, 89 = D-5-R1. Then the Owner (D-8-ACCEPT, records D-FEED-1C). PRODUCTION NOT_APPLIED for migrations 121-200.",
         "scope_before_20261014_jf027_s_io_addendum": "Independent review of JF027-S-IO at Web 652e38fb / Mobile 7e67c669 (21 surfaces, F-024 / F-026 / F-029, CAP-01 / 17 / 19 / 20; checklist PASS 18, OQ 13; OQ-027S-IO-1..7); then S-WT per D-027S-ORDER.",
         "scope_before_20261014_jf027_s_io_addendum2": "Independent review of JF027-S-IO at Web 652e38fb / Mobile 7e67c669 (21 surfaces, F-024 / F-026 / F-029, CAP-01 / 17 / 19 / 20; checklist PASS 18, OQ 13; OQ-027S-IO-1..7); then S-WT per D-027S-ORDER. Includes the S-IO addendum at Platform 2aa4e718 (K-001 / K-010 / K-012 / K-014; marketing app files only).",
         "check_id_before_20261015_review49": "JF027-S-IO-INDEPENDENT-REVIEW",
         "scope_before_20261015_review49": "Independent review of JF027-S-IO at Web 652e38fb / Mobile 7e67c669 (21 surfaces, F-024 / F-026 / F-029, CAP-01 / 17 / 19 / 20; checklist PASS 18, OQ 13; OQ-027S-IO-1..7); then S-WT per D-027S-ORDER. Includes the S-IO addendum at Platform 2aa4e718 (K-001 / K-010 / K-012 / K-014; marketing app files only). Includes S-IO addendum 2 at Platform f2cfdb71 (F-024 / X-001 password-changed mail localized; supabase/functions only).",
-        "rederived_at": "2026-10-20T18:58:17.000Z",
-        "rederived_after": "JF027-D8-RULINGS (4 Owner decisions; D-8 and P6 nodes RULED)",
+        "rederived_at": "2026-10-21T06:18:06.000Z",
+        "rederived_after": "JF027-D-8 implemented (Mobile d8 27bae9eb; IMPLEMENTED · awaiting review 88)",
         "check_id_before_20261015_s_io_r": "JF027-S-IO-R49-REPAIR-THEN-DELTA-REVIEW",
         "scope_before_20261015_s_io_r": "JF027-S-IO repair pass for review 49: R49-1 (Mobile transfer.transfer_not_ready missing in tr / en / de / es: the M-063 not-ready alert shows the raw key) and R49-2 (Mobile sign-in one language: events:deep_link.sign_in_context in tr / en / de / es; auth.forgot_password.* in tr / de / es and error_message in all four); the Owner rates R49-1..7 (R49-3..7 observations: Dashboard venueLayout keys en / de / es, document lang attribute, 5xx class on the Dashboard, du / Sie and Şifre / Parola register, marketing root layout + English reset-password titles); then a delta independent review of the repair; then Owner acceptance of S-IO (G6 client minimums proposed only on a CLOSED verdict); then S-WT per D-027S-ORDER. PRODUCTION NOT_APPLIED for migrations 121-181.",
         "rederived_at_before_20261015_s_io_r": "2026-10-14T22:57:22.000Z",
@@ -266934,12 +267072,16 @@
           "D-R85-RATINGS",
           "D-OQ-D2-R1-3",
           "D-OQ-D2-R1-1/-2"
-        ]
+        ],
+        "check_id_before_20261021_d_8": "D-8",
+        "scope_before_20261021_d_8": "D-8: Mobile packet on base 5492b357 per D-D8-SCOPE (D-EC create flow with cover as event_media via create_event_media_v2 + focal + cover_time_ms probe; Bildirimler; Mesajlar list / thread / request / empty + reporter-side hidden messages; seven legacy v3/v4 sites -> v5 + repo-wide guard (R85-1) + stale comments (R85-2); 195/196 client moves; Keşfet scheme; P6-contract consumers behind probes; locale cleanup; D-3 carried items; R84-5..9 client-side). Implementer brief next; review after implementation; then S-DE (staging + TestFlight). P6 (D-P6-SCOPE: 201 additive + 202 retire) RULED, after P5 and D-8 acceptance. D8-RULINGS: 31 OQs disposed (closed 14, post-launch 4, routed P6 10, routed D-8 3). AE: P5 (unchanged). PRODUCTION NOT_APPLIED for migrations 121–200.",
+        "rederived_at_before_20261021_d_8": "2026-10-20T18:58:17.000Z",
+        "rederived_after_before_20261021_d_8": "JF027-D8-RULINGS (4 Owner decisions; D-8 and P6 nodes RULED)"
       },
       "D": {
         "task_id": "JF-CLOSE-027",
-        "check_id": "D-8",
-        "scope": "D-8: Mobile packet on base 5492b357 per D-D8-SCOPE (D-EC create flow with cover as event_media via create_event_media_v2 + focal + cover_time_ms probe; Bildirimler; Mesajlar list / thread / request / empty + reporter-side hidden messages; seven legacy v3/v4 sites -> v5 + repo-wide guard (R85-1) + stale comments (R85-2); 195/196 client moves; Keşfet scheme; P6-contract consumers behind probes; locale cleanup; D-3 carried items; R84-5..9 client-side). Implementer brief next; review after implementation; then S-DE (staging + TestFlight). P6 (D-P6-SCOPE: 201 additive + 202 retire) RULED, after P5 and D-8 acceptance. D8-RULINGS: 31 OQs disposed (closed 14, post-launch 4, routed P6 10, routed D-8 3). AE: P5 (unchanged). PRODUCTION NOT_APPLIED for migrations 121–200.",
+        "check_id": "REVIEW-88",
+        "scope": "REVIEW-88: independent review of JF027-D-8 (Mobile packet per D-D8-SCOPE + D-FEED-1C addendum) at Mobile d8 27bae9eb (C:/dev/joinfolk-worktrees/d8-mobile, 5492b357 + 13 commits D8-1..10 + 3 declared fixes); first check: the cover frame is never drawn in a feed card; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-20261020/TASK_RECORD_JF027_D8.md (SHA-256 138E8EFB86E557AF940827A2CD89E9FF55DB2C83CCFC372CBC886A814B0531E6); stack d8-* on Platform ea73673c (P5 not applied; P6 shapes planted on the test world only; stopped, kept). 86 = P5, 87 = D-5, 89 = D-5-R1. Then the Owner (D-8-ACCEPT, records D-FEED-1C). PRODUCTION NOT_APPLIED for migrations 121-200.",
         "decision_dependencies": [
           "D-LEDGER-TRACKS",
           "D-027-TRACKS",
@@ -267036,8 +267178,8 @@
           "D-P6-SCOPE",
           "D-D8-SCOPE"
         ],
-        "rederived_at": "2026-10-20T18:58:17.000Z",
-        "rederived_after": "JF027-D8-RULINGS (4 Owner decisions; D-8 and P6 nodes RULED)",
+        "rederived_at": "2026-10-21T06:18:06.000Z",
+        "rederived_after": "JF027-D-8 implemented (Mobile d8 27bae9eb; IMPLEMENTED · awaiting review 88)",
         "decision_dependencies_before_20261016_jf027_d01a_addendum_worktrees": [
           "D-LEDGER-TRACKS",
           "D-027-TRACKS",
@@ -267668,7 +267810,11 @@
           "D-R85-RATINGS",
           "D-OQ-D2-R1-3",
           "D-OQ-D2-R1-1/-2"
-        ]
+        ],
+        "check_id_before_20261021_d_8": "D-8",
+        "scope_before_20261021_d_8": "D-8: Mobile packet on base 5492b357 per D-D8-SCOPE (D-EC create flow with cover as event_media via create_event_media_v2 + focal + cover_time_ms probe; Bildirimler; Mesajlar list / thread / request / empty + reporter-side hidden messages; seven legacy v3/v4 sites -> v5 + repo-wide guard (R85-1) + stale comments (R85-2); 195/196 client moves; Keşfet scheme; P6-contract consumers behind probes; locale cleanup; D-3 carried items; R84-5..9 client-side). Implementer brief next; review after implementation; then S-DE (staging + TestFlight). P6 (D-P6-SCOPE: 201 additive + 202 retire) RULED, after P5 and D-8 acceptance. D8-RULINGS: 31 OQs disposed (closed 14, post-launch 4, routed P6 10, routed D-8 3). AE: P5 (unchanged). PRODUCTION NOT_APPLIED for migrations 121–200.",
+        "rederived_at_before_20261021_d_8": "2026-10-20T18:58:17.000Z",
+        "rederived_after_before_20261021_d_8": "JF027-D8-RULINGS (4 Owner decisions; D-8 and P6 nodes RULED)"
       },
       "rule": "D-LEDGER-TRACKS: tracks may run in parallel on different repositories; ledger writes serialized",
       "S_before_20261014_jf027_s_f031_proof": {
@@ -269511,7 +269657,11 @@
       "D-R85-RATINGS",
       "D-OQ-D2-R1-3",
       "D-OQ-D2-R1-1/-2"
-    ]
+    ],
+    "check_id_before_20261021_d_8": "D-8",
+    "scope_before_20261021_d_8": "D-8: Mobile packet on base 5492b357 per D-D8-SCOPE (D-EC create flow with cover as event_media via create_event_media_v2 + focal + cover_time_ms probe; Bildirimler; Mesajlar list / thread / request / empty + reporter-side hidden messages; seven legacy v3/v4 sites -> v5 + repo-wide guard (R85-1) + stale comments (R85-2); 195/196 client moves; Keşfet scheme; P6-contract consumers behind probes; locale cleanup; D-3 carried items; R84-5..9 client-side). Implementer brief next; review after implementation; then S-DE (staging + TestFlight). P6 (D-P6-SCOPE: 201 additive + 202 retire) RULED, after P5 and D-8 acceptance. D8-RULINGS: 31 OQs disposed (closed 14, post-launch 4, routed P6 10, routed D-8 3). AE: P5 (unchanged). PRODUCTION NOT_APPLIED for migrations 121–200.",
+    "rederived_at_before_20261021_d_8": "2026-10-20T18:58:17.000Z",
+    "rederived_after_before_20261021_d_8": "JF027-D8-RULINGS (4 Owner decisions; D-8 and P6 nodes RULED)"
   },
   "uiux_v02_integration": {
     "at": "2026-09-30T08:59:11.551268+00:00",
@@ -277028,5 +277178,6 @@
   "execution_checkpoint_before_20261021_review86": "JF027_P5_IMPLEMENTED_REVIEW_86_NEXT_P_04aea419",
   "checkpoint_evidence_before_20261021_review86": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-platform-20261020/TASK_RECORD_JF027_P5.md",
   "updated_at_before_20261021_review86": "2026-10-21T00:26:47.000Z",
-  "updated_at_before_20261021_d5_accept": "2026-10-21T02:06:45.000Z"
+  "updated_at_before_20261021_d5_accept": "2026-10-21T02:06:45.000Z",
+  "updated_at_before_20261021_d_8": "2026-10-21T06:11:45.000Z"
 }
