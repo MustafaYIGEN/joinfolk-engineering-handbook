@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T08:48:05.000Z",
+  "updated_at": "2026-10-21T09:35:02.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33725,6 +33725,13 @@
           "status": "OPEN",
           "reason": "JF027-P5-R1 repaired at Platform p5 9f872e3a (3 commits on 04aea419, 0 sub-agents): migration 201 \"P5 hardening\" (rc 0 on both chains; the verbatim file refuses PREIMAGE_DRIFT on the substitute chain, the neutralized copy applies): R86-1 marker writable only by ops_unpublish_event_v1 (erase / forge refused 42501, other paths OPS_MARKER_PROTECTED P0001, Ops write ok, republish refused 4/4), R86-2 suspended token refused by the storage policies (suspended token refused at the Storage API (upload 403 RLS, private download 404) and allowed after unsuspend; predicate 0.01 ms), R86-3 reporter deletion keeps the report open, R86-4 actor / reason kept from holders; P5-R1-PINS (2 pin files), P5-R1-DOC (PC-OPS-2 pg_net.ttl); behaviour 1,036 cells, 0 regressions 200 -> 201, the 201 file 46/46 on both chains; 028E state rows PASS to w201 83 / f201 79, [p5r1-201] 18/18 both, full 511 plants 499 caught 0 missed 11 n/a 0 errors both; contracts 157 files / 1,308 pass (same 3 pre-existing failing files as 04aea419); catalogue deltas identical on both chains; 9 declared deviations, OQ-P5-R1-1..10; P5 REPAIRED, AE pointer -> REVIEW-90; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-r1-20261021/TASK_RECORD_JF027_P5_R1.md"
+        },
+        {
+          "at": "2026-10-21T09:35:02.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 91 of JF027-D-8-R1 (Mobile d8 04d8ad2c, on the final P5 p5-platform 04aea419): REPAIR_REQUIRED. The six commits are in scope and every claimed proof reproduces (unit 33/33, archive suite 919/931 = base set, behaviour 22/24 with B2 failing as declared, new rows 10/10, rendered 5/5, e2e 10/10 x2, narrow 8/8); R88-2 / R88-3 / R88-4 (code) / R88-6 / R88-7 hold. The Owner-intent check fails: buy-ticket, area-select and seat-picker show an error + retry on an Event no longer on sale (R91-1), the Event page's ticket bar offers a live 'Bilet al' on an ended Event (R91-2), and the holder of a cancelled Event still meets R88-1's exact error (R91-3, get_event_sessions_v3 EVENT_ACCESS_DENIED) - three P2. D-8 node -> REPAIR_REQUIRED, node pointer D-8-R2; track pointers unchanged (D-LEDGER-POINTERS-1); task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-201.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review91-20261021/INDEPENDENT_REVIEW_91.md"
         }
       ],
       "execution_subgates": [
@@ -50254,8 +50261,8 @@
         "jf027_verified": false
       },
       "d_8_20261020_d8_rulings": {
-        "node": "D-8 +d-8 +review-88 +d-8-r1",
-        "status": "REPAIRED · awaiting review 91",
+        "node": "D-8 +d-8 +review-88 +d-8-r1 +review-88",
+        "status": "REPAIR_REQUIRED",
         "at": "2026-10-20T18:58:17.000Z",
         "date": "2026-10-20",
         "ruled_by": "JF027-D8-RULINGS (records track)",
@@ -50302,7 +50309,7 @@
         "production": "PRODUCTION NOT_APPLIED for migrations 121–200",
         "node_before_20261021_d_8": "D-8",
         "status_before_20261021_d_8": "RULED · implementer next",
-        "pointer": "REVIEW-91",
+        "pointer": "D-8-R2",
         "implemented_in_d_8_20261021_d_8": {
           "at": "2026-10-21T06:18:06.000Z",
           "head": "27bae9eb625ea8934da75d4b1b201eb42b7a3343",
@@ -50335,6 +50342,22 @@
           "record_sha256": "FA364F48A07ACC2665D9FF32ED7B5598BA68593C2FE5611686DFEDBEDB32B1A0",
           "next": "REVIEW-91",
           "see": "d_8_r1_20261021_d_8_r1"
+        },
+        "node_before_20261021_review91": "D-8 +d-8 +review-88 +d-8-r1",
+        "status_before_20261021_review91": "REPAIRED · awaiting review 91",
+        "pointer_before_20261021_review91": "REVIEW-91",
+        "reviewed_in_review91_20261021_review91": {
+          "at": "2026-10-21T09:35:02.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R91-1",
+            "R91-2",
+            "R91-3"
+          ],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review91-20261021/INDEPENDENT_REVIEW_91.md",
+          "report_sha256": "B17F692A60B0458D4A3181F69EC09616C5011D8C6ED613489767F5C23D55C317",
+          "next": "D-8-R2",
+          "see": "d_8_independent_review91_20261021_review91"
         }
       },
       "p6_platform_20261020_d8_rulings": {
@@ -51593,6 +51616,106 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
+      },
+      "d_8_independent_review91_20261021_review91": {
+        "at": "2026-10-21T09:35:02.000Z",
+        "date": "2026-10-21",
+        "packet": "JF027-REVIEW-91 (D track; independent review of JF027-D-8-R1)",
+        "node": "+review-91",
+        "review": "JF027-REVIEW-91 (independent review of JF027-D-8-R1)",
+        "brief": "C:/dev/jf-briefs/REVIEW-91.md (sha256 F459AF3C99D8A8E55A127DFE7E929C701C8C0718405FD0D881C7AA1BBED8BCDF)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review91-20261021/INDEPENDENT_REVIEW_91.md",
+        "report_sha256": "B17F692A60B0458D4A3181F69EC09616C5011D8C6ED613489767F5C23D55C317",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review91-20261021/FINDINGS_91.md",
+        "findings_sha256": "A65652F7BA032EBD054C15589FCC84735797FCBDEFA841E4E1E9D1001321DF12",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review91-20261021",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of D-8, D-8-R1 or review 88; 0 sub-agents (D-SUBAGENT-LIMIT); procedural AI-session independence, not an external professional audit",
+        "bound": "Mobile d8 04d8ad2cf6627bc06e34f1e4fe3e28964d80851d (27bae9eb + ead384db e9f8551e 4f56484e cde3c7ea ab6af985 04d8ad2c) on Platform p5-platform 04aea419 (197-200); own r91-* stack; worlds r91wt0 (no P6) / r91wtp (P6 plants) from D-8 d8wt0 with the D-2 order-body plant removed",
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R91-1",
+          "R91-2",
+          "R91-3"
+        ],
+        "items": {
+          "step0": "14/14 ruling ids present",
+          "inputs": "mobile HEAD, record, evidence and FINDINGS_88 hashes match",
+          "scope": "R1 files only yes; plants in app no",
+          "r88_1": "holder / stranger / missing yes (ended); cancelled holder NO (R91-3); buy-ticket error, area-select error, seat-picker error (R91-1); ticket bar live Bilet al (R91-2)",
+          "r88_2": "carried as declared yes (stream_refused, row unchanged, no user-visible error)",
+          "r88_3": "4/4 yes",
+          "r88_4": "icons 15/15, emoji in code 0, lint test catches a planted glyph yes, board copy lost none; locale-value glyphs remain (R91-4)",
+          "r88_6": "global / D / S track pointers D-8 yes",
+          "r88_7": "X3 stable yes (469 / 483 ms)",
+          "proof": "see INDEPENDENT_REVIEW_91.md section 2.7"
+        },
+        "findings": [
+          {
+            "id": "R91-1",
+            "proposed_rating": "P2",
+            "title": "buy-ticket, area-select and seat-picker show an error + retry on an Event no longer on sale (ended; cancelled for its holder): they read v5 directly, not through R88-1's closed-sale answer (OQ-D8-R1-1 confirmed)"
+          },
+          {
+            "id": "R91-2",
+            "proposed_rating": "P2",
+            "title": "The Event page's bottom ticket bar offers a live 'Bilet al' on an ended Event (over keyed on events.status only); pressing it lands on R91-1's error (OQ-D8-R1-2 confirmed)"
+          },
+          {
+            "id": "R91-3",
+            "proposed_rating": "P2",
+            "title": "R88-1 not closed for a cancelled Event: its holder still gets 'Geçici olarak kullanılamıyor · Tekrar dene' in Bilet Satışı (get_event_sessions_v3 EVENT_ACCESS_DENIED treated as a read failure)"
+          },
+          {
+            "id": "R91-4",
+            "proposed_rating": "P3",
+            "title": "Pictographs still drawn on the 31 R88-4 screens through locale values (14 keys tr/en/de, 15 es); the code lint cannot see them (OQ-D8-R1-6)"
+          },
+          {
+            "id": "R91-5",
+            "proposed_rating": "P4",
+            "title": "D-8-R1's proof could not catch R91-2 / R91-3: UR2's buy check is case-sensitive and no row opens a cancelled Event"
+          },
+          {
+            "id": "R91-6",
+            "proposed_rating": "P4",
+            "title": "Pre-existing: 16 mojibake strings in locales/es/feed.json drawn on share-photo / Fotoğraflar"
+          }
+        ],
+        "open_questions": [
+          "OQ-R91-1: the stream reference form P6 202 must accept (client sends stream:event:<event id>; D-P6-SCOPE-1D text says stream:<uid>)",
+          "OQ-R91-2: one closed-sale rule for every buyer entry point (hide the buy path vs a closed state inside buy-ticket / area-select / seat-picker)",
+          "OQ-R91-3: get_event_sessions_v3 refuses the holder of a cancelled Event (EVENT_ACCESS_DENIED): client tolerance only, or P6 answers it as data"
+        ],
+        "answers_to_record_oqs": {
+          "OQ-D8-R1-1": "answered: confirmed (+ seat-picker) -> R91-1",
+          "OQ-D8-R1-2": "answered: confirmed -> R91-2",
+          "OQ-D8-R1-3": "answered: get_my_event_ticket_v1 answers {ticket, hasTicket} without ticketCount (probe); client fix or P6 count is the Owner's",
+          "OQ-D8-R1-4": "needs Owner (design)",
+          "OQ-D8-R1-5": "needs Owner (design)",
+          "OQ-D8-R1-6": "answered: 14 / 15 locale keys with pictographs reach the 31 screens -> R91-4",
+          "OQ-D8-R1-7": "answered: feed first render 1756 / 1703 ms, Step 1 304 / 298 ms (not a criterion)",
+          "OQ-D8-R1-8": "needs Owner (S-OPS housekeeping)",
+          "OQ-D8 Owner-pending (11)": "needs Owner (0 answered / 11), carried to D-8-ACCEPT; OQ-D8-7's R88-1 part incomplete (R91-3)"
+        },
+        "deviations_of_this_review": [
+          "H-R91-1 harness copied from D-8-R1 and ported to r91-*",
+          "H-R91-2 own worlds from d8wt0",
+          "H-R91-3 own rendered rows (run 1 HARNESS_NOT_COUNTED, run 2 SUPERSEDED_BY_RUN3, run 3 counted)",
+          "H-R91-4 cancellation through control_cancel_event's body as the owner (no authenticated grant)",
+          "H-R91-5 read-only probes",
+          "H-R91-6 own icon / locale scanners",
+          "H-R91-7 emoji-lint mutant in a scratch archive"
+        ],
+        "stacks": "r91-db / r91-auth / r91-storage / r91-rest (6491x; network r91-net 10.249.91.0/24; volumes r91-db / r91-files) stopped, not removed; the gateway node process (54321) and the local functions (64921 / 64922) stopped",
+        "item_states": {
+          "D-8": "REPAIR_REQUIRED"
+        },
+        "pointer_note": "track pointers unchanged per D-LEDGER-POINTERS-1 (global / D / S read D-8, restored by D-8-R1 for R88-6; AE as P5-R1 left it); this review moves the D-8 node pointer only",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201",
+        "jf027_verified": false
       }
     },
     {
@@ -134621,6 +134744,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (P5-R1 brief; the pending-record Owner rulings on review 86; 0 sub-agents)",
       "reason": "JF027-P5-R1 repaired at Platform p5 9f872e3a (3 commits on 04aea419, 0 sub-agents): migration 201 \"P5 hardening\" (rc 0 on both chains; the verbatim file refuses PREIMAGE_DRIFT on the substitute chain, the neutralized copy applies): R86-1 marker writable only by ops_unpublish_event_v1 (erase / forge refused 42501, other paths OPS_MARKER_PROTECTED P0001, Ops write ok, republish refused 4/4), R86-2 suspended token refused by the storage policies (suspended token refused at the Storage API (upload 403 RLS, private download 404) and allowed after unsuspend; predicate 0.01 ms), R86-3 reporter deletion keeps the report open, R86-4 actor / reason kept from holders; P5-R1-PINS (2 pin files), P5-R1-DOC (PC-OPS-2 pg_net.ttl); behaviour 1,036 cells, 0 regressions 200 -> 201, the 201 file 46/46 on both chains; 028E state rows PASS to w201 83 / f201 79, [p5r1-201] 18/18 both, full 511 plants 499 caught 0 missed 11 n/a 0 errors both; contracts 157 files / 1,308 pass (same 3 pre-existing failing files as 04aea419); catalogue deltas identical on both chains; 9 declared deviations, OQ-P5-R1-1..10; P5 REPAIRED, AE pointer -> REVIEW-90; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201."
+    },
+    {
+      "at": "2026-10-21T09:35:02.000Z",
+      "kind": "JF027_D8_REVIEW91_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 91 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-91 verdict REPAIR_REQUIRED on JF027-D-8-R1 (Mobile d8 04d8ad2c): the D-8 node only (+review-91, pointer D-8-R2); track pointers unchanged (D-LEDGER-POINTERS-1); records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-201."
     }
   ],
   "delegated_decision_policy": {
@@ -151964,6 +152097,46 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review88-20261021/INDEPENDENT_REVIEW_88.md"
+    },
+    {
+      "id": "D-027-D-8-REVIEW91",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-10-21T09:35:02.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "D (D-8 node pointer)",
+      "findings": [
+        {
+          "id": "R91-1",
+          "proposed_rating": "P2",
+          "title": "buy-ticket, area-select and seat-picker show an error + retry on an Event no longer on sale (ended; cancelled for its holder): they read v5 directly, not through R88-1's closed-sale answer (OQ-D8-R1-1 confirmed)"
+        },
+        {
+          "id": "R91-2",
+          "proposed_rating": "P2",
+          "title": "The Event page's bottom ticket bar offers a live 'Bilet al' on an ended Event (over keyed on events.status only); pressing it lands on R91-1's error (OQ-D8-R1-2 confirmed)"
+        },
+        {
+          "id": "R91-3",
+          "proposed_rating": "P2",
+          "title": "R88-1 not closed for a cancelled Event: its holder still gets 'Geçici olarak kullanılamıyor · Tekrar dene' in Bilet Satışı (get_event_sessions_v3 EVENT_ACCESS_DENIED treated as a read failure)"
+        },
+        {
+          "id": "R91-4",
+          "proposed_rating": "P3",
+          "title": "Pictographs still drawn on the 31 R88-4 screens through locale values (14 keys tr/en/de, 15 es); the code lint cannot see them (OQ-D8-R1-6)"
+        },
+        {
+          "id": "R91-5",
+          "proposed_rating": "P4",
+          "title": "D-8-R1's proof could not catch R91-2 / R91-3: UR2's buy check is case-sensitive and no row opens a cancelled Event"
+        },
+        {
+          "id": "R91-6",
+          "proposed_rating": "P4",
+          "title": "Pre-existing: 16 mojibake strings in locales/es/feed.json drawn on share-photo / Fotoğraflar"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review91-20261021/INDEPENDENT_REVIEW_91.md"
     }
   ],
   "scope_dispositions": [
@@ -261196,6 +261369,14 @@
         "review_number_note_20261020_p4_accept": "Correction note (P4-ACCEPT 2026-10-20, appended; history not edited): scope_before_20261020_p4_platform names \"independent review 82 (fresh C:/dev/jf-review-82)\" for P4-PLATFORM; per D-P4-PROOF-1A that review is review 83 (PASS, review83-20261020)."
       },
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-r1-20261021/TASK_RECORD_JF027_P5_R1.md"
+    },
+    {
+      "at": "2026-10-21T09:35:02.000Z",
+      "previous": "JF027_P5_R1_REPAIRED_REVIEW_90_NEXT_P_9f872e3a",
+      "current": "JF027_P5_R1_REPAIRED_REVIEW_90_NEXT_P_9f872e3a",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 91 of JF027-D-8-R1 at Mobile d8 04d8ad2c: REPAIR_REQUIRED; D-8 node pointer D-8-R2; execution checkpoint and track pointers unchanged (D-LEDGER-POINTERS-1)",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review91-20261021/INDEPENDENT_REVIEW_91.md"
     }
   ],
   "next_checkpoint": {
@@ -277863,5 +278044,6 @@
   "updated_at_before_20261021_d_8_r1": "2026-10-21T07:00:13.000Z",
   "execution_checkpoint_before_20261021_p5r1": "JF027_P5_REVIEW86_REPAIR_REQUIRED_P_04aea419",
   "checkpoint_evidence_before_20261021_p5r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review86-20261020/INDEPENDENT_REVIEW_86.md",
-  "updated_at_before_20261021_p5r1": "2026-10-21T08:23:11.000Z"
+  "updated_at_before_20261021_p5r1": "2026-10-21T08:23:11.000Z",
+  "updated_at_before_20261021_review91": "2026-10-21T08:48:05.000Z"
 }
