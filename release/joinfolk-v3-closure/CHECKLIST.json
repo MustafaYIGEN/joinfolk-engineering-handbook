@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T11:55:22.000Z",
+  "updated_at": "2026-10-21T12:15:57.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33760,6 +33760,13 @@
           "status": "OPEN",
           "reason": "JF027-P5-ACCEPT recorded (18 Owner decisions: D-P5-OWNER-ACCEPTANCE, D-R86-RATINGS, D-R90-RATINGS, D-P6-SCOPE-1F, D-EVENTS-GRANT-1, PC-IN-3, D-P5-SCOPE-1A, D-P5-SCOPE-1B, D-P6-SCOPE-1B, D-P6-SCOPE-1E, D-SDE-A-READY, D-SDE-STAGING, D-SDE-PII, D-SDE-SECRETS, PC-OPS-3, PC-OPS-4, D-G6-MINIMUMS-12, D-OQ-P5-BATCH): P5 + P5-R1 ACCEPTED (Owner) at Platform p5 9f872e3a (migrations 197-201) on the P5 / P5-R1 records, review 86 (REPAIR_REQUIRED) and review 90 PASS; G6 -> D-G6-MINIMUMS-12 (Platform >= 9f872e3a; Mobile 5492b357, Web 5e255284 unchanged; G6 NOT_DONE); 19 OQs queued for D-OQ-P5-BATCH-1; P5 node pointer and AE pointer -> P6; global / S / D unchanged; task status unchanged; PRODUCTION NOT_APPLIED for migrations 121–201.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md"
+        },
+        {
+          "at": "2026-10-21T12:15:57.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 92 of JF027-D-8-R2 (Mobile d8 9c778dce, on the final P5 p5-platform 04aea419): REPAIR_REQUIRED. The five ruled entry points (bar, module, buy-ticket, area-select, seat-picker) draw the closed / cancelled / not-found state in every state both ways in (20/20 cells, cold deep links 5/5), the helper semantics hold, R91-4/5/6 and OQ-R91-1 are done and every claimed proof reproduces; but session-picker, the sixth entry point named by D-CLOSED-SALE-1A, is not gated: a cancelled Event (holder and stranger) and a refused sessions lookup draw an error with Tekrar dene, an ended Event draws the Session list (R92-1, P2 by the Owner's answer). D-8 node -> REPAIR_REQUIRED, node pointer D-8-R3; track pointers unchanged (D-LEDGER-POINTERS-1); task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-201.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review92-20261021/INDEPENDENT_REVIEW_92.md"
         }
       ],
       "execution_subgates": [
@@ -50400,8 +50407,8 @@
         "jf027_verified": false
       },
       "d_8_20261020_d8_rulings": {
-        "node": "D-8 +d-8 +review-88 +d-8-r1 +review-88 +d-8-r2",
-        "status": "REPAIRED · awaiting review 92",
+        "node": "D-8 +d-8 +review-88 +d-8-r1 +review-88 +d-8-r2 +review-92",
+        "status": "REPAIR_REQUIRED",
         "at": "2026-10-20T18:58:17.000Z",
         "date": "2026-10-20",
         "ruled_by": "JF027-D8-RULINGS (records track)",
@@ -50448,7 +50455,7 @@
         "production": "PRODUCTION NOT_APPLIED for migrations 121–200",
         "node_before_20261021_d_8": "D-8",
         "status_before_20261021_d_8": "RULED · implementer next",
-        "pointer": "REVIEW-92",
+        "pointer": "D-8-R3",
         "implemented_in_d_8_20261021_d_8": {
           "at": "2026-10-21T06:18:06.000Z",
           "head": "27bae9eb625ea8934da75d4b1b201eb42b7a3343",
@@ -50508,6 +50515,20 @@
           "record_sha256": "D872F2E47976CBD2C527F1B4F7701E26DD58D5DB85CA2BE381E25AC30BC06817",
           "next": "REVIEW-92",
           "see": "d_8_r2_20261021_d_8_r2"
+        },
+        "node_before_20261021_review92": "D-8 +d-8 +review-88 +d-8-r1 +review-88 +d-8-r2",
+        "status_before_20261021_review92": "REPAIRED · awaiting review 92",
+        "pointer_before_20261021_review92": "REVIEW-92",
+        "reviewed_in_review92_20261021_review92": {
+          "at": "2026-10-21T12:15:57.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R92-1"
+          ],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review92-20261021/INDEPENDENT_REVIEW_92.md",
+          "report_sha256": "6F2E468B8E5148ED1EF0B6CD948302F8CE5075AB0954EC07C596CE5D32E43AA2",
+          "next": "D-8-R3",
+          "see": "d_8_independent_review92_20261021_review92"
         }
       },
       "p6_platform_20261020_d8_rulings": {
@@ -52120,6 +52141,117 @@
         "item_states": {
           "P5": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE"
         },
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201",
+        "jf027_verified": false
+      },
+      "d_8_independent_review92_20261021_review92": {
+        "at": "2026-10-21T12:15:57.000Z",
+        "date": "2026-10-21",
+        "packet": "JF027-REVIEW-92 (D track; independent review of JF027-D-8-R2)",
+        "node": "+review-92",
+        "review": "JF027-REVIEW-92 (D track; independent review of JF027-D-8-R2)",
+        "brief": "C:/dev/jf-briefs/REVIEW-92.md (sha256 924139791CDF0CAD6202D0506FDC7A239CC3D21BF57B083FC0C04FFD0944FCB1)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review92-20261021/INDEPENDENT_REVIEW_92.md",
+        "report_sha256": "6F2E468B8E5148ED1EF0B6CD948302F8CE5075AB0954EC07C596CE5D32E43AA2",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review92-20261021/FINDINGS_92.md",
+        "findings_sha256": "68DD5D4A64ACCFBEE8D1893D78FE0E7680D140D6418A0CCF05094E2D4B5BD2A4",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review92-20261021",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of D-8, D-8-R1, D-8-R2 or reviews 88 / 91; 0 sub-agents (D-SUBAGENT-LIMIT); procedural AI-session independence, not an external professional audit",
+        "bound": {
+          "mobile": "d8-mobile branch d8 9c778dcedbf9e773ad1c584af272b79c8b8b4b28 = 04d8ad2c + [b5debd4f 633a3e28 75d3ecc6 87325c47 9e70fe19 9c778dce] (not pushed; worktree not changed)",
+          "platform": "p5-platform 04aea419 migrations 197-200 as git blobs (HEAD of the worktree is 9f872e3a; supabase/functions 0-line diff 04aea419..HEAD)",
+          "stack": "own r92-* (volumes = byte copies of the stopped d8-db / d8-files); worlds r92wt0 (no P6) / r92wtp (P6 plants) built from d8wt0 with the D-2 order-body plant removed before 197; DB at 200 before PostgREST",
+          "record_sha256": "D872F2E47976CBD2C527F1B4F7701E26DD58D5DB85CA2BE381E25AC30BC06817",
+          "d8r2_evidence_sha256": "89108A38C9B807ED4D02AC191BB825F8CA24F159B1D7B6F249767F4E618672BC",
+          "findings91_sha256": "A65652F7BA032EBD054C15589FCC84735797FCBDEFA841E4E1E9D1001321DF12",
+          "ledger_snapshot_d8r2": "e57730bc8156198ce5723189a6a9e5e935ea3805 (handbook HEAD a13c3ef at the start, 7473a9d at the ledger write: S-DE-A, review 90 and P5-ACCEPT on top; D-8 node and global / D / S pointers unchanged by them, AE -> P6)"
+        },
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R92-1"
+        ],
+        "items": {
+          "step0": "15/15 ruling ids present in DECISIONS.md; D-CLOSED-SALE-1 / -1A / -1B and the OQ-D8-R2 answers read from the brief (pending-record)",
+          "scope": "29 files, each mapped to its commit; helper (3) + six-entry-point code (bar 2, module 2, buy-ticket, area-select, seat-picker; session-picker absent) + locales 14 keys x 4 (+ declared new key cancelled_refund x 4) + es/feed 16 + tests (d2, d8, area-network-redbox = 9c778dc) + stream uid (3); no package / Platform path; no plant; one new direct read events select *; ESLint import/first app/(tabs)/event/[id].tsx:96",
+          "helper": "cancelled / closed / missing / open semantics yes (10/10 reviewer rows incl. ended-while-published -> closed, ends_at null + duration, precedence)",
+          "matrix": "20/24 cells (session-picker 0/4); cold deep links 5/6 screens x 4 states; in-app 5/6; missing id 5/6 (session-picker refused + retry)",
+          "sessions_refusal": "module closed state, no error (holder and stranger); session-picker error + retry (R92-1)",
+          "r91_4": "glyph values on the scoped screens 0 (except the allowed Biletin var check mark), independent key extraction 673 keys / 2380 values + 11 dynamic families 0; mutants (es tickets:buy.header_ticket emoji; check mark outside badge_owned) fail D8-R2-4, restored passes",
+          "r91_5": "D8-R2-5 case-insensitive BUY_LABEL, cancelled rows holder / stranger / guest: yes",
+          "r91_6": "16/16 readable, each = cp1252 re-decode of base, meaning = EN / DE; two Â· values left in en/es feed (R92-4)",
+          "oq_r91_1": "stream:<uid> from the upload URL, anchored on the 32-hex last segment (scheme / host not checked, R92-2); 04aea419 refuses -> stream_refused, row unchanged, no user error; B2 fails for that reason only",
+          "proof": "unit 41/41; suite worktree 939/939 (git status 0 before / after), clean archive 927/939 vs base 919/931 with the same 12 failures; LANG 23/23, S-FEED 38/38, D-2 42/42, tsc 0 x2, CJS / Deno = base, ESLint errors 20 = 20, warnings 687 -> 688, scanners 0, RPC surface identical; behaviour 22/24 (B2 only) + 10/10; e2e 10/10 x2; narrow 8/8 + 6/6; implementer rows 24/24 + 5/5; expo export android 2891 / ios 2888 modules, EXIT 0",
+          "deviations": "15 reviewed; none hides a failing row",
+          "ledger": "+d-8-r2 entry correct; track pointers unchanged (462f1ec = e57730b = a13c3ef); review 91's +review-88 mislabel confirmed (its writer line 102), nothing else in that entry wrong; not edited"
+        },
+        "findings": [
+          {
+            "id": "R92-1",
+            "proposed_rating": "P2",
+            "title": "session-picker (sixth buyer entry point, D-CLOSED-SALE-1A) is not gated by resolveSaleState: cancelled Event (holder and stranger, in-app and cold deep link) and a refused sessions lookup draw 'Buna erişimin yok · Tekrar dene'; an ended Event draws the Session list ('Açık', disabled 'Devam et') instead of 'Satış kapalı'"
+          },
+          {
+            "id": "R92-6",
+            "proposed_rating": "P3",
+            "title": "API unreachable on a buyer screen: a back-less spinner for >= 6 s, then 'Etkinlik bulunamadı' even for an open Event (OQ-D8-R2-6; base drew the screen's own load error with a retry)"
+          },
+          {
+            "id": "R92-2",
+            "proposed_rating": "P4",
+            "title": "streamCoverRef anchors the 32-hex last path segment but not the scheme or host (foo:<uid>, https://example.com/<uid> yield stream:<uid>)"
+          },
+          {
+            "id": "R92-3",
+            "proposed_rating": "P4",
+            "title": "One new ESLint import/first warning at app/(tabs)/event/[id].tsx:96 (DEV-D8R2-15)"
+          },
+          {
+            "id": "R92-4",
+            "proposed_rating": "P4",
+            "title": "D8-R2-6's pattern misses the Â· mojibake: feed:memory_meta_loc_time still garbled in en/es feed.json:35 (OQ-D8-R2-3)"
+          },
+          {
+            "id": "R92-5",
+            "proposed_rating": "P4",
+            "title": "Pre-existing, outside D-8-R2: the Checklist module draws 'Buna erişimin yok · Tekrar dene' to a stranger on an ended Event's page"
+          }
+        ],
+        "open_questions": [
+          "OQ-R92-1 (R92-1): if session-picker keeps a list on a closed sale, hide the per-Session 'Açık' badge when purchase_open is false?",
+          "OQ-R92-2 (R92-2 / OQ-D8-R2-4): tighten streamCoverRef to the Cloudflare upload host now, or let P6 202 bind the UID to the Event's Stream asset?",
+          "OQ-R92-3 (R92-5): the Checklist module's refusal for a non-participant - D-next, or out of JF-CLOSE-027?"
+        ],
+        "answers_to_record_oqs": {
+          "OQ-D8-R2-1": "answered (D-CLOSED-SALE-1A): reachable by a cold deep link and in-app; shows an error + retry on a cancelled Event -> R92-1 P2 (D-8-R3)",
+          "OQ-D8-R2-2": "answered (D-CLOSED-SALE-1B): holder sees 'Etkinlik iptal edildi' + 'Biletin iade edilir.' on the module and the three gated screens (no bar); stranger 'Etkinlik bulunamadı' accepted; note for P6 202 sale_state only",
+          "OQ-D8-R2-3": "needs Owner (locale pass); measured: 2 values left (en / es feed:memory_meta_loc_time), R92-4",
+          "OQ-D8-R2-4": "answered (Owner accepted the upload-URL source): parse anchored on the segment, refusal recorded stream_refused, no user error; host / scheme note R92-2",
+          "OQ-D8-R2-5": "needs Owner (design: 'Satış kapalı.' vs 'Etkinlik sona erdi.' for an ended Event's holder)",
+          "OQ-D8-R2-6": "needs Owner; measured R92-6 (P3): open Event offline -> 'Etkinlik bulunamadı' after a back-less spinner",
+          "OQ-D8-R2-7": "needs Owner / D-next; reproduced: Home after DL1's back press 'Hiç Etkinlik Yok … Tekrar dene' on a successful empty answer (outside D-8-R2)",
+          "OQ-D8-R2-8": "answered: confirmed (review 91's writer appended the unported ' +review-88'); not edited; every other leaf of review 91's entry checked correct",
+          "pending_14": "needs Owner (14/14), ids only: OQ-D8-R1-4, OQ-D8-R1-5, OQ-D8-R1-8; OQ-D8-2, OQ-D8-4, OQ-D8-5, OQ-D8-6, OQ-D8-7, OQ-D8-8, OQ-D8-9, OQ-D8-11, OQ-D8-12, OQ-D8-13, OQ-D8-15"
+        },
+        "deviations_of_this_review": [
+          "H-R92-1 harness copied from D-8-R2 (COPIED_FROM_D8R2.sha256, 104 files) + review 91's world_r91.sh (COPIED_FROM_R91.sha256), ported to r92-* by port_r92.py (+2 comment fixes, logs/harness_port.log)",
+          "H-R92-2 own worlds r92wt0 / r92wtp from d8wt0 (world_r92.sh), not D-8-R2's d8r1t0 / d8r1tp",
+          "H-R92-3 one Session seeded on E3 for the matrix (session-picker has a list to draw)",
+          "H-R92-4 check 4: get_event_sessions_v3 planted to refuse E3 in the disposable r92w only, restored and verified equal",
+          "H-R92-5 matrix run 1 SCOPE_CRITERION_NOT_COUNTED (page-wide error scan caught the Checklist module); run 2 counted with bar / module cells scoped to the bar and the Bilet Satışı module (page errors recorded, R92-5)",
+          "H-R92-6 behaviour run 1 HARNESS_INPUT_NOT_COUNTED (cover.jpg input not copied); rerun counted",
+          "H-R92-7 inputs USERS.txt / D8_WORLD.json / cover.jpg copied from D-8-R2 (out/COPIED_INPUTS_FROM_D8R2.sha256)",
+          "H-R92-8 cancellation through control_cancel_event's own body as the owner (H-R91-4)",
+          "H-R92-9 reviewer scratch tests / probes: r92_helper.test.mjs, r92_stream_probe.mjs, screen_keys_r92.py, locale_glyphs_r92.py, the R91-4 mutant in a scratch archive, probe_transport_r92.mjs (run 1 6-s sample kept)",
+          "H-R92-10 web export of HEAD 9c778dce (D-8-R2's runtime build was 9e70fe19); web-export e2e, no device / emulator; native proof = expo export"
+        ],
+        "stacks": "r92-db / r92-auth / r92-storage / r92-rest (6493x; network r92-net 10.249.92.0/24; volumes r92-db / r92-files) stopped, not removed; the gateway node process (54321) and the local functions (64941 / 64942) stopped",
+        "item_states": {
+          "D-8": "REPAIR_REQUIRED"
+        },
+        "pointer_note": "track pointers unchanged per D-LEDGER-POINTERS-1 (global / D / S read D-8; AE as left); this review moves the D-8 node pointer only",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -135206,6 +135338,16 @@
       "change_request": "none",
       "authority": "OWNER_EXPLICIT_MESSAGE (P5-ACCEPT brief, RECORDS SESSION): D-P5-OWNER-ACCEPTANCE, D-R86-RATINGS, D-R90-RATINGS, D-P6-SCOPE-1F, D-EVENTS-GRANT-1, PC-IN-3, D-P5-SCOPE-1A, D-P5-SCOPE-1B, D-P6-SCOPE-1B, D-P6-SCOPE-1E, D-SDE-A-READY, D-SDE-STAGING, D-SDE-PII, D-SDE-SECRETS, PC-OPS-3, PC-OPS-4, D-G6-MINIMUMS-12, D-OQ-P5-BATCH",
       "reason": "P5 + P5-R1 ACCEPTED (Owner) at Platform 9f872e3a (new platform_accepted_head leaf in the P5 node, D-ACCEPTED-HEADS); G6 proof leaf Platform line -> 9f872e3a (D-G6-MINIMUMS-12, the only G6 proof change) + amendment and dependency-met note leaves; P5 node pointer and AE pointer -> P6; global / S / D pointers and execution_checkpoint unchanged; review-86/90 rulings, S-DE rulings and Packet C steps recorded; no task status change; PRODUCTION NOT_APPLIED for migrations 121–201."
+    },
+    {
+      "at": "2026-10-21T12:15:57.000Z",
+      "kind": "JF027_D8_REVIEW92_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 92 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-92 verdict REPAIR_REQUIRED on JF027-D-8-R2 (Mobile d8 9c778dce): the D-8 node only (+review-92, pointer D-8-R3); track pointers unchanged (D-LEDGER-POINTERS-1); records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-201."
     }
   ],
   "delegated_decision_policy": {
@@ -152863,6 +153005,46 @@
       "track": "AE",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md",
       "record_sha256": "9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2"
+    },
+    {
+      "id": "D-027-D-8-REVIEW92",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-10-21T12:15:57.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "D (D-8 node pointer)",
+      "findings": [
+        {
+          "id": "R92-1",
+          "proposed_rating": "P2",
+          "title": "session-picker (sixth buyer entry point, D-CLOSED-SALE-1A) is not gated by resolveSaleState: cancelled Event (holder and stranger, in-app and cold deep link) and a refused sessions lookup draw 'Buna erişimin yok · Tekrar dene'; an ended Event draws the Session list ('Açık', disabled 'Devam et') instead of 'Satış kapalı'"
+        },
+        {
+          "id": "R92-6",
+          "proposed_rating": "P3",
+          "title": "API unreachable on a buyer screen: a back-less spinner for >= 6 s, then 'Etkinlik bulunamadı' even for an open Event (OQ-D8-R2-6; base drew the screen's own load error with a retry)"
+        },
+        {
+          "id": "R92-2",
+          "proposed_rating": "P4",
+          "title": "streamCoverRef anchors the 32-hex last path segment but not the scheme or host (foo:<uid>, https://example.com/<uid> yield stream:<uid>)"
+        },
+        {
+          "id": "R92-3",
+          "proposed_rating": "P4",
+          "title": "One new ESLint import/first warning at app/(tabs)/event/[id].tsx:96 (DEV-D8R2-15)"
+        },
+        {
+          "id": "R92-4",
+          "proposed_rating": "P4",
+          "title": "D8-R2-6's pattern misses the Â· mojibake: feed:memory_meta_loc_time still garbled in en/es feed.json:35 (OQ-D8-R2-3)"
+        },
+        {
+          "id": "R92-5",
+          "proposed_rating": "P4",
+          "title": "Pre-existing, outside D-8-R2: the Checklist module draws 'Buna erişimin yok · Tekrar dene' to a stranger on an ended Event's page"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review92-20261021/INDEPENDENT_REVIEW_92.md"
     }
   ],
   "scope_dispositions": [
@@ -262314,6 +262496,14 @@
         "review_number_note_20261020_p4_accept": "Correction note (P4-ACCEPT 2026-10-20, appended; history not edited): scope_before_20261020_p4_platform names \"independent review 82 (fresh C:/dev/jf-review-82)\" for P4-PLATFORM; per D-P4-PROOF-1A that review is review 83 (PASS, review83-20261020)."
       },
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review90-20261021/INDEPENDENT_REVIEW_90.md"
+    },
+    {
+      "at": "2026-10-21T12:15:57.000Z",
+      "previous": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
+      "current": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 92 of JF027-D-8-R2 at Mobile d8 9c778dce: REPAIR_REQUIRED; D-8 node pointer D-8-R3; execution checkpoint and track pointers unchanged (D-LEDGER-POINTERS-1)",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review92-20261021/INDEPENDENT_REVIEW_92.md"
     }
   ],
   "next_checkpoint": {
@@ -278996,5 +279186,6 @@
   "execution_checkpoint_before_20261021_review90": "JF027_P5_R1_REPAIRED_REVIEW_90_NEXT_P_9f872e3a",
   "checkpoint_evidence_before_20261021_review90": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-r1-20261021/TASK_RECORD_JF027_P5_R1.md",
   "updated_at_before_20261021_review90": "2026-10-21T11:10:47.000Z",
-  "updated_at_before_20261021_p5_accept": "2026-10-21T11:42:04.000Z"
+  "updated_at_before_20261021_p5_accept": "2026-10-21T11:42:04.000Z",
+  "updated_at_before_20261021_review92": "2026-10-21T11:55:22.000Z"
 }
