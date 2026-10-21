@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T11:06:28.000Z",
+  "updated_at": "2026-10-21T11:10:47.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33739,6 +33739,13 @@
           "status": "OPEN",
           "reason": "JF027-D-8-R2 repaired at Mobile d8 9c778dce (04d8ad2c + 6 commits, 0 sub-agents): D-CLOSED-SALE-1 resolveSaleState (open | closed | cancelled | missing) consumed by every buyer entry point (bottom bar, ticket sales module, buy-ticket, area-select, seat-picker, their deep links; R91-1/2/3), sessions refusal on a closed / cancelled Event is data (OQ-R91-3), R91-4 locale glyphs 0 on the D-8 screens (+ lint), R91-5 journey rows + case-insensitive buy check, R91-6 16 Spanish strings re-decoded, OQ-R91-1 stream:<uid>; unit 41/41, suite 939/939, behaviour 22/24, closed-sale rows 20/20 (deep link yes, missing yes), e2e 10/10 x2, narrow 8/8 (+6/6), expo export ok; 15 declared deviations, OQ-D8-R2-1..8; D-8 REPAIRED, node pointer REVIEW-92; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-r2-20261021/TASK_RECORD_JF027_D8_R2.md"
+        },
+        {
+          "at": "2026-10-21T11:10:47.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-S-DE-A (v2) phase A complete on steps 1-5, 8, 9 (Owner ruling D-SDE-A-READY, option b; 0 sub-agents): staging = Dashboard clone joinfolk-staging of the 2026-10-21 02:32 UTC production backup, ledger head 20260917120027, PG 17.11; pseudonymized per D-SDE-PII (scan 0 e-mails / 0 phones / 0 push tokens; 48 users on the staging password); Auth site URL + 4 redirects, providers email only, built-in mailer; 13/13 Edge functions from 04aea419 + 11 secrets (Stripe test, staging Cloudflare Stream, worker secrets); buckets 8 / storage policies 20 match; pg_net -> push-dispatch ok; client env files outside the repos, 4 hard-coded production-ref sites listed. Steps 6 (signed playback) and 7 (paid path) move to S-DE-B right after migrations 121-201 (the 04aea419 functions need 33 RPCs + signed_access_state from them). Clone-originated contact: cron job 8 called production push-dispatch 95x (all processed 0) until paused 08:59:51Z; job 8 paused until phase B; production dispatch secret rotation = PC-OPS-3. Node S-DE STAGING_READY (phase A), pointer S-DE-B; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-a-20261021/TASK_RECORD_JF027_SDE_A.md"
         }
       ],
       "execution_subgates": [
@@ -51822,6 +51829,69 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-r2-20261021/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "review": "independent review 92 next",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
+      },
+      "s_de_20261021_s_de_a": {
+        "at": "2026-10-21T11:10:47.000Z",
+        "date": "2026-10-21",
+        "packet": "JF027-S-DE-A (S track; staging environment phase A, brief v2)",
+        "node": "S-DE +s-de-a",
+        "status": "STAGING_READY (phase A) · phase B after P5-ACCEPT · playback + paid path in B",
+        "pointer": "S-DE-B",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT); staging-only credentials",
+        "brief": "C:/dev/jf-briefs/S-DE-A.md (v2, sha256 635D2DD1DD4A1D83E0FA806CBA98CDE38969FD1316985D75BE86FC28B0BE7923)",
+        "step0": "12/12 ruling ids present in DECISIONS.md (start and ledger time); pending-record Owner addenda D-SDE-STAGING (v2) / D-SDE-PII / D-SDE-SECRETS / D-SDE-A-READY applied as written (recorded at S-DE acceptance)",
+        "owner_ruling": "D-SDE-A-READY (pending-record): option (b). Phase A is complete on steps 1-5, 8, 9; steps 6 (signed playback) and 7 (paid path) move to S-DE-B, to be run immediately after migrations 121-201 are applied there. OQ-SDE-A-20 resolved by this ruling.",
+        "staging": {
+          "project": "joinfolk-staging (Dashboard \"Restore to new project\" clone; ref in C:/dev/.secrets/staging.env STAGING_PROJECT_REF)",
+          "region": "eu-north-1",
+          "source_backup": "production daily 2026-10-21 02:32 UTC",
+          "ledger_head": "20260917120027 (= expected)",
+          "postgres": "17.11",
+          "compute": "t3.micro (D-PROD-COMPUTE-1; no action)"
+        },
+        "steps": {
+          "1_clone": "ledger head 20260917120027, 81 rows, 0 later; catalogue 172 tables / 6 views / 555 indexes / 718 functions / 253 policies / 310 MB (proofs/clone_catalogue.txt)",
+          "2_pii": "D-SDE-PII applied (scripts/pseudonymize.sql + set_staging_password.sql): 48 users -> user+<n>@staging.join-folk.invalid, phones / payment ids / push tokens nulled, sessions + tokens removed, 48/48 on STAGING_USER_PASSWORD; scan 0 / 0 / 0 (proofs/pii_scan.txt)",
+          "3_auth": "site_url http://localhost:5173, 4 redirects (localhost:5173/auth/reset-password, /auth/verified, joinfolk://reset-password, joinfolk:///*), providers email only (no Apple/Google), Supabase built-in mailer (SMTP_* empty) (proofs/auth.txt)",
+          "4_functions": "13/13 deployed v1 from p5-platform 04aea419 (git archive); 2 with --import-map supabase/functions/deno.json (PC-OPS-4); secrets JOINFOLK_PAYMENT_ENVIRONMENT=test, JOINFOLK_PAYMENT_RETURN_BASE_URL, STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET, PAYMENTS_RECONCILE_SECRET, PUSH_DISPATCH_SECRET, SHARED_MEDIA_DELETION_WORKER_SECRET, TRANSACTIONAL_EMAIL_WEBHOOK_SECRET, CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_STREAM_API_TOKEN, CLOUDFLARE_STREAM_WEBHOOK_SECRET (proofs/functions.txt)",
+          "5_storage": "8 buckets + 20 storage policies match production (clone rows); object files not carried (OQ-SDE-A-13) (proofs/buckets.txt)",
+          "6_stream": "MOVED TO S-DE-B (D-SDE-A-READY): staging Cloudflare account separate (webhook -> staging), upload ok + provider ready, signed playback blocked by schema (event_video_apply_stream_projection_v2 / signed_access_state from 121-201); 60 s cap: function 400 VIDEO_DURATION_INVALID > 60000 ms, provider ERR_DURATION_EXCEED_CONSTRAINT; probe leftovers deleted (proofs/stream_probe.txt, logs/42)",
+          "7_stripe": "MOVED TO S-DE-B (D-SDE-A-READY): test webhook endpoint we_1USwlOLmP3cG9gHzS1x0wVwP registered -> staging payments-stripe-webhook; checkout / paid path need the 19 payments_* RPCs from 121-201 (proofs/paid_path.txt, proofs/schema_gap.txt)",
+          "8_cron_pgnet": "3 jobs as restored (pre-198); job 8 inactive until phase B (Owner); vault repointed to staging; pg_net -> push-dispatch 503 DELIVERY_MODE_NOT_CONFIGURED (auth passed, fail-closed) (proofs/cron_pgnet.txt, logs/41)",
+          "9_client_env": "C:/dev/.secrets/mobile.env.staging + web.env.staging (outside the repos); hard-coded production refs 4 sites (Mobile supabase/.temp/phase2_classify.mjs:4, tests/relic-remote-assets.test.ts:191/:198; DB public.item10_storage_path_v1); repos not edited (proofs/hardcoded_refs.txt)",
+          "10_compute": "no action (D-PROD-COMPUTE-1)"
+        },
+        "clone_production_contact": "the clone carried live pg_cron + production vault values: job 8 called production push-dispatch 95x 07:25:01Z-08:59:00Z, all HTTP 200 processed 0; paused 08:59:51Z (staging only); no command of this session targeted production; production dispatch secret rotation = Packet C PC-OPS-3 (Owner ruling)",
+        "routed": {
+          "OQ-SDE-A-21": "P6 code fix (D-P6-SCOPE-1E pending): supabase/functions/_shared/cloudflare-stream.ts:25 and :75 read errReasonCode/errReasonText; Cloudflare returns errorReasonCode/errorReasonText",
+          "OQ-SDE-A-19": "Packet C runbook PC-OPS-4: deploy with --import-map supabase/functions/deno.json (no source change)",
+          "OQ-SDE-A-7": "Packet C PC-OPS-3 (production dispatch secret rotation)",
+          "OQ-SDE-A-8, OQ-SDE-A-9": "phase C (https staging web origin; Mobile \"staging\" environment value)",
+          "OQ-SDE-A-22": "Owner adds analytics_logs_read later (non-blocking)",
+          "OQ-SDE-A-20": "resolved by D-SDE-A-READY"
+        },
+        "open_questions": [
+          "OQ-SDE-A-10",
+          "OQ-SDE-A-11",
+          "OQ-SDE-A-12",
+          "OQ-SDE-A-13",
+          "OQ-SDE-A-14",
+          "OQ-SDE-A-15",
+          "OQ-SDE-A-16",
+          "OQ-SDE-A-18"
+        ],
+        "dependencies_added": "none",
+        "repos_edited": "none",
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-a-20261021/TASK_RECORD_JF027_SDE_A.md",
+        "record_sha256": "CCC34DF1D1D80B356BC2758E59001F3071B72FB511654F5FA377468B0BA8632E",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-a-20261021/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "next": "S-DE-B after P5-ACCEPT: migrations 121-201 on staging, then steps 6 + 7 first",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -134874,6 +134944,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-8-R2 brief; pending-record Owner rulings D-R91-RATINGS / D-CLOSED-SALE-1 as given; 0 sub-agents)",
       "reason": "JF027-D-8-R2 repaired at Mobile d8 9c778dce (04d8ad2c + 6 commits, 0 sub-agents): D-CLOSED-SALE-1 resolveSaleState (open | closed | cancelled | missing) consumed by every buyer entry point (bottom bar, ticket sales module, buy-ticket, area-select, seat-picker, their deep links; R91-1/2/3), sessions refusal on a closed / cancelled Event is data (OQ-R91-3), R91-4 locale glyphs 0 on the D-8 screens (+ lint), R91-5 journey rows + case-insensitive buy check, R91-6 16 Spanish strings re-decoded, OQ-R91-1 stream:<uid>; unit 41/41, suite 939/939, behaviour 22/24, closed-sale rows 20/20 (deep link yes, missing yes), e2e 10/10 x2, narrow 8/8 (+6/6), expo export ok; 15 declared deviations, OQ-D8-R2-1..8; D-8 REPAIRED, node pointer REVIEW-92; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201."
+    },
+    {
+      "at": "2026-10-21T11:10:47.000Z",
+      "kind": "JF027_S_DE_A_STAGING_READY",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-DE-A v2 brief; pending-record Owner rulings D-SDE-STAGING (v2) / D-SDE-PII / D-SDE-SECRETS / D-SDE-A-READY as given; 0 sub-agents)",
+      "reason": "JF027-S-DE-A (v2) phase A complete on steps 1-5, 8, 9 (Owner ruling D-SDE-A-READY, option b; 0 sub-agents): staging = Dashboard clone joinfolk-staging of the 2026-10-21 02:32 UTC production backup, ledger head 20260917120027, PG 17.11; pseudonymized per D-SDE-PII (scan 0 e-mails / 0 phones / 0 push tokens; 48 users on the staging password); Auth site URL + 4 redirects, providers email only, built-in mailer; 13/13 Edge functions from 04aea419 + 11 secrets (Stripe test, staging Cloudflare Stream, worker secrets); buckets 8 / storage policies 20 match; pg_net -> push-dispatch ok; client env files outside the repos, 4 hard-coded production-ref sites listed. Steps 6 (signed playback) and 7 (paid path) move to S-DE-B right after migrations 121-201 (the 04aea419 functions need 33 RPCs + signed_access_state from them). Clone-originated contact: cron job 8 called production push-dispatch 95x (all processed 0) until paused 08:59:51Z; job 8 paused until phase B; production dispatch secret rotation = PC-OPS-3. Node S-DE STAGING_READY (phase A), pointer S-DE-B; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201."
     }
   ],
   "delegated_decision_policy": {
@@ -261505,6 +261585,14 @@
       "kind": "REPAIR_RECORDED",
       "detail": "D-8-R2 repaired (Mobile d8 9c778dce, REPAIRED · awaiting review 92); D-8 node pointer REVIEW-92; track pointers and execution checkpoint unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-r2-20261021/TASK_RECORD_JF027_D8_R2.md"
+    },
+    {
+      "at": "2026-10-21T11:10:47.000Z",
+      "previous": "JF027_P5_R1_REPAIRED_REVIEW_90_NEXT_P_9f872e3a",
+      "current": "JF027_P5_R1_REPAIRED_REVIEW_90_NEXT_P_9f872e3a",
+      "kind": "STAGING_RECORDED",
+      "detail": "S-DE-A phase A STAGING_READY (D-SDE-A-READY); node S-DE pointer S-DE-B; track pointers and execution checkpoint unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-a-20261021/TASK_RECORD_JF027_SDE_A.md"
     }
   ],
   "next_checkpoint": {
@@ -278174,5 +278262,6 @@
   "checkpoint_evidence_before_20261021_p5r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review86-20261020/INDEPENDENT_REVIEW_86.md",
   "updated_at_before_20261021_p5r1": "2026-10-21T08:23:11.000Z",
   "updated_at_before_20261021_review91": "2026-10-21T08:48:05.000Z",
-  "updated_at_before_20261021_d_8_r2": "2026-10-21T09:35:02.000Z"
+  "updated_at_before_20261021_d_8_r2": "2026-10-21T09:35:02.000Z",
+  "updated_at_before_20261021_s_de_a": "2026-10-21T11:06:28.000Z"
 }

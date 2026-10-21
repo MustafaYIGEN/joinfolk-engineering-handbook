@@ -83370,6 +83370,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; independent review 92 pending; behaviour B2 declared FAIL on 04aea419 (passes after P6 202 with stream:<uid>); P6 shapes planted on the test world only; web-export e2e, no device / emulator (expo export only); PRODUCTION NOT_APPLIED for migrations 121-201"
+    },
+    {
+      "evidence_id": "EV-JF027-S-DE-A-20261021",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-a-20261021/TASK_RECORD_JF027_SDE_A.md",
+      "sha256": "CCC34DF1D1D80B356BC2758E59001F3071B72FB511654F5FA377468B0BA8632E",
+      "observed_at": "2026-10-21T11:10:47.000Z",
+      "status": "STAGING_READY_PHASE_A",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "s-de-a-20261021/scripts: clone_catalogue.sql, pii_scan.sql, pseudonymize.sql (dry run first), set_staging_password.sql, auth_patch.json, probe_cleanup.sql, ledger_sdea.py (--dry-run first); Supabase Management API + CLI 2.116.0 functions deploy --use-api, Cloudflare Stream API, Stripe test API, psql 17 (docker); render-checklist, evaluate-gates, evaluate-gates.test",
+      "exit_code": 0,
+      "scope": "JF027-S-DE-A v2 phase A (staging clone joinfolk-staging; functions p5-platform 04aea419)",
+      "verdict": "STAGING_READY_PHASE_A",
+      "files": {
+        "TASK_RECORD_JF027_SDE_A.md": "CCC34DF1D1D80B356BC2758E59001F3071B72FB511654F5FA377468B0BA8632E",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; steps 6 (signed playback) and 7 (paid path) moved to S-DE-B by D-SDE-A-READY; Storage object files not carried; SMTP built-in mailer; https staging origin + Mobile staging env value are phase C; PRODUCTION NOT_APPLIED for migrations 121-201"
     }
   ],
   "source_references": [
@@ -83862,7 +83881,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P5_R1_REPAIRED_REVIEW_90_NEXT_P_9f872e3a",
-  "updated_at": "2026-10-21T11:06:28.000Z",
+  "updated_at": "2026-10-21T11:10:47.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -84079,5 +84098,6 @@
   "updated_at_before_20261021_p5r1": "2026-10-21T08:23:11.000Z",
   "execution_checkpoint_before_20261021_p5r1": "JF027_P5_REVIEW86_REPAIR_REQUIRED_P_04aea419",
   "updated_at_before_20261021_review91": "2026-10-21T08:48:05.000Z",
-  "updated_at_before_20261021_d_8_r2": "2026-10-21T09:35:02.000Z"
+  "updated_at_before_20261021_d_8_r2": "2026-10-21T09:35:02.000Z",
+  "updated_at_before_20261021_s_de_a": "2026-10-21T11:06:28.000Z"
 }

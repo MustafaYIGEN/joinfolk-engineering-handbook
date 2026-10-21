@@ -4716,3 +4716,11 @@ D-5-ACCEPT recorded (2026-10-21): D-5 ACCEPTED_BY_OWNER at Web d5 5e255284; G6 W
 - Proof on Platform p5-platform 04aea419 (d8-* stack): unit 41/41, suite 939/939, behaviour 22/24, closed-sale rows 20/20 (deep link yes, missing yes), e2e 10/10 x2, narrow 8/8 (+6/6), expo export ok.
 - 15 declared deviations; OQ-D8-R2-1..8; 14 Owner-pending OQs quoted for D-8-ACCEPT.
 - D-8 -> REPAIRED · awaiting review 92, node pointer REVIEW-92; track pointers unchanged. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-r2-20261021/TASK_RECORD_JF027_D8_R2.md (SHA-256 D872F2E47976CBD2C527F1B4F7701E26DD58D5DB85CA2BE381E25AC30BC06817). PRODUCTION NOT_APPLIED for migrations 121-201.
+
+# HANDOFF - JF-CLOSE-027 S-DE-A staging phase A ready (S track, 2026-10-21)
+
+- Staging = Dashboard clone joinfolk-staging of the 2026-10-21 02:32 UTC production backup (ref in C:/dev/.secrets/staging.env); ledger head 20260917120027, PG 17.11.
+- Done (D-SDE-A-READY, option b): steps 1-5, 8, 9 - pseudonymized (scan 0/0/0, 48 users on the staging password), Auth (localhost:5173 + joinfolk:// redirects, email only, built-in mailer), 13/13 functions from 04aea419 + 11 secrets, buckets 8 match, pg_net ok, client env files in C:/dev/.secrets, 4 hard-coded production-ref sites listed.
+- S-DE-B (after P5-ACCEPT): apply migrations 121-201 to staging, then run step 6 (Stream signed playback) and step 7 (Stripe paid path) first; cron job 8 stays paused until then.
+- Clone contact: job 8 called production push-dispatch 95x (all processed 0) before it was paused; rotation = PC-OPS-3. PC-OPS-4: deploy functions with --import-map supabase/functions/deno.json. OQ-SDE-A-21 (errorReasonCode) -> P6 fix.
+- S-DE -> STAGING_READY (phase A) · phase B after P5-ACCEPT · playback + paid path in B, node pointer S-DE-B; track pointers unchanged. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-a-20261021/TASK_RECORD_JF027_SDE_A.md (SHA-256 CCC34DF1D1D80B356BC2758E59001F3071B72FB511654F5FA377468B0BA8632E). PRODUCTION NOT_APPLIED for migrations 121-201.
