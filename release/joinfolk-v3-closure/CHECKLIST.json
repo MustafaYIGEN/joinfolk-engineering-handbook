@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T22:22:44.000Z",
+  "updated_at": "2026-10-21T23:44:27.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33879,6 +33879,13 @@
           "status": "OPEN",
           "reason": "Independent review 93 of JF027-P6 (Platform p6 46d02a6c): REPAIR_REQUIRED. P1 0 / P2 1 / P3 4 / P4 5: R93-1 (P2) the home-feed keyset cursor skips and repeats Events on equal starts_at (page 1 and the cursor pages use different orders); R93-2..5 (P3, Owner answers) get_event_ticket_products_v1 without sale_state, refusals carry sale_state in DETAIL, ops_unsuspend_user_v1 without p_reason, deno.lock uncommitted; both chains, catalogues, contracts, behaviour (0 regressions), 028E (529 / 517 / 0 / 11 / 0 both chains) and timing as the record P6 -> REPAIR_REQUIRED; P6 node pointer -> P6-R1; AE pointer unchanged (the brief); task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-202.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review93-20261021/INDEPENDENT_REVIEW_93.md"
+        },
+        {
+          "at": "2026-10-21T23:44:27.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-P7-R3 (0 sub-agents, repair after review 95): Platform p7 53a8d79a = 910ea88a + 5 commits (R95-1 the 26 literals via repin_apply.mjs with the source-position guard, fresh V4 re-derivation of all 1,731 class (a) rows: 0 further mismatches; R95-2 chain.sh --reapply over #45..#201, 55 / 56 verified present; R95-3 gate 2 Packet C copy, request_ticket_v2 pre-image re-pinned; R95-4/5/6 fingerprint at every position, measured server messages + #164 policy plant, loader binds the restored copy; runbook text). Proof (V4, postgres, fresh): full 157/157, 0 stops, 0 warnings (measured), reapply 157/157, 0 refusals, 23:08; drift #87 JF010_AUTHORITY_PREIMAGE_DRIFT and #164 JF028D3BE_PREIMAGE_DRIFT, exit 2, catalogue unchanged, unplanted 0; gate 2 no DRIFT_STOP, gates 1/3/4 as review 95; loader mismatch refused; refusals 4/4; 028E 81/97 = MERGE_ITEMS (+R95-12); plants 4/4; contracts 1,316 / 1,308 / 3. Node P7 REPAIRED · awaiting review 98, pointer REVIEW-98; AE pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-201.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-r3-20261022/TASK_RECORD_JF027_P7_R3.md"
         }
       ],
       "execution_subgates": [
@@ -53737,6 +53744,44 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-202",
         "jf027_verified": false
+      },
+      "p7_platform_20261022_p7_r3": {
+        "at": "2026-10-21T23:44:27.000Z",
+        "date": "2026-10-22",
+        "packet": "JF027-P7-R3 (AE track; repair after review 95: 26 stale literals, reapply proof over all 157, gate 2 re-pin, harness honesty fixes)",
+        "node": "P7 +p7-r3",
+        "status": "REPAIRED · awaiting review 98",
+        "pointer": "REVIEW-98",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/P7-R3.md (sha256 A825C1ACA449EA6CFAAD96B2F8829CEA0E01686229BE207E67F1BE725C887E87)",
+        "step0": "P7-R1 record F98D993D... and P7-R2 record FD4809D9... match; 20/20 ruling ids present; pending-record Owner rulings on review 95 (D-R95-RATINGS) applied as written (recorded at P7-ACCEPT)",
+        "platform": "p7-platform 53a8d79a = 910ea88a + [0b701065 STALE-26, 31657d7b REAPPLY-ALL, 52816fb1 GATES-REPIN, c8c4ff76 HARNESS, 53a8d79a DOC]",
+        "files_edited": "11 migration files (#87, #88, #102, #103, #109, #112, #162-#166: the 26 literals only); #1-#44 none; P6 files none",
+        "r95_1": "26 fixed (21 re-run / post-image + 5 state labels); fresh V4 re-derivation REPIN_AUDIT_R3.csv 1,731 rows, MISMATCH 0, further edits 0; walk: 0 guard warnings in 157 first applies + 157 re-runs; guard: repin_apply.mjs refuses source position != target position (self-test + the real P7-R1 defect row refused)",
+        "r95_2": "chain.sh --reapply over #45..#201: 157/157, 0 refusals (55 / 56 verified present: own *_ALREADY_PRESENT + unchanged fingerprint + pinned post-image; negative control exit 2); P7-R1 deviation 9 withdrawn",
+        "r95_3": "gate pins scanned (gate 2: 22, gate 3: 12 comment values, gates 1 / 4: none); 1 re-pinned in the Packet C copy tools/jf027-train-chain/gates/RELEASE_PREFLIGHT_014S_P7.sql; gate 2 before #121 no DRIFT_STOP, after #123 all POST; gates 1 / 3 / 4 as review 95",
+        "harness": "R95-4 fingerprint 32 hex at every position (477/477 in the proof chains); R95-5 server messages measured (warnings 0, 25001 documented 150, notices 654); R95-6 loader hashes and restores the copy inside the container (substituted file refused, nothing dropped)",
+        "chains_v4": "full 157/157, stops 0, warnings 0 (measured), reapply 157/157, 23:08; drift-substitute #87 JF010_AUTHORITY_PREIMAGE_DRIFT + #164 JF028D3BE_PREIMAGE_DRIFT, exit 2, catalogue unchanged, unplanted 157 applied 0 stops, 14:11; refusals 4/4",
+        "final_state_201": "028E 81 PASS / 13 FAIL / 3 other = MERGE_ITEMS.md rows 1-13 (+ R95-12 row 14, R95-10 row 15); RELEASE_PREFLIGHT_P7 PASS; plants 4/4; backup 280 rows",
+        "contracts": "1,316 tests, 1,308 pass, the same 3 fail",
+        "r95_notes": "R95-7 ORGANIZER_NOTICE_137.md (10 events, 2 archived flagged); R95-8 accepted; R95-9 wording fixed; R95-10 / R95-12 -> MERGE_ITEMS; R95-11 / R95-13 recorded",
+        "open_questions": [
+          "OQ-P7-R3-1",
+          "OQ-P7-R3-2",
+          "OQ-P7-R3-3"
+        ],
+        "oq_r95_answered": "OQ-R95-1..4 answered 4 (R95-10 part -> P67-MERGE)",
+        "declared_deviations": 6,
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1); AE pointer unchanged",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-r3-20261022/TASK_RECORD_JF027_P7_R3.md",
+        "record_sha256": "0EB9811F123AF8B049D56ADBE6A9BCC5B972D5BBE49EAD93BA748E9AD3607312",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-r3-20261022/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "next": "REVIEW-98 (independent review of P7-R3); P6 / P7 merge (MERGE_ITEMS.md) after reviews 93 and 98",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
       }
     },
     {
@@ -136980,6 +137025,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 93 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-93 verdict REPAIR_REQUIRED on JF027-P6 (Platform p6 46d02a6c); the P6 node only (D-LEDGER-POINTERS-1), AE / global / S / D pointers kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-202."
+    },
+    {
+      "at": "2026-10-21T23:44:27.000Z",
+      "kind": "JF027_P7_R3_REPAIRED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (P7-R3 brief; pending-record Owner rulings on review 95 as given; 0 sub-agents)",
+      "reason": "JF027-P7-R3 (0 sub-agents, repair after review 95): Platform p7 53a8d79a = 910ea88a + 5 commits (R95-1 the 26 literals via repin_apply.mjs with the source-position guard, fresh V4 re-derivation of all 1,731 class (a) rows: 0 further mismatches; R95-2 chain.sh --reapply over #45..#201, 55 / 56 verified present; R95-3 gate 2 Packet C copy, request_ticket_v2 pre-image re-pinned; R95-4/5/6 fingerprint at every position, measured server messages + #164 policy plant, loader binds the restored copy; runbook text). Proof (V4, postgres, fresh): full 157/157, 0 stops, 0 warnings (measured), reapply 157/157, 0 refusals, 23:08; drift #87 JF010_AUTHORITY_PREIMAGE_DRIFT and #164 JF028D3BE_PREIMAGE_DRIFT, exit 2, catalogue unchanged, unplanted 0; gate 2 no DRIFT_STOP, gates 1/3/4 as review 95; loader mismatch refused; refusals 4/4; 028E 81/97 = MERGE_ITEMS (+R95-12); plants 4/4; contracts 1,316 / 1,308 / 3. Node P7 REPAIRED · awaiting review 98, pointer REVIEW-98; AE pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-201."
     }
   ],
   "delegated_decision_policy": {
@@ -264581,6 +264636,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 93 of JF027-P6 at Platform p6 46d02a6c: REPAIR_REQUIRED; P6 node pointer P6-R1; AE / global / S / D pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review93-20261021/INDEPENDENT_REVIEW_93.md"
+    },
+    {
+      "at": "2026-10-21T23:44:27.000Z",
+      "previous": "JF027_P6_REVIEW93_REPAIR_REQUIRED_P_46d02a6c",
+      "current": "JF027_P6_REVIEW93_REPAIR_REQUIRED_P_46d02a6c",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "P7 +p7-r3 REPAIRED · awaiting review 98; node pointer REVIEW-98; track pointers and execution checkpoint unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-r3-20261022/TASK_RECORD_JF027_P7_R3.md"
     }
   ],
   "next_checkpoint": {
@@ -281285,5 +281348,6 @@
   "updated_at_before_20261021_d_10_p2": "2026-10-21T21:26:11.000Z",
   "execution_checkpoint_before_20261022_review93": "JF027_P6_IMPLEMENTED_REVIEW_93_NEXT_P_46d02a6c",
   "checkpoint_evidence_before_20261022_review93": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-platform-20261021/TASK_RECORD_JF027_P6.md",
-  "updated_at_before_20261022_review93": "2026-10-21T22:02:04.000Z"
+  "updated_at_before_20261022_review93": "2026-10-21T22:02:04.000Z",
+  "updated_at_before_20261022_p7_r3": "2026-10-21T22:22:44.000Z"
 }
