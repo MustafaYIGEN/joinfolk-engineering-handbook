@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T12:15:57.000Z",
+  "updated_at": "2026-10-21T12:16:08.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33767,6 +33767,13 @@
           "status": "OPEN",
           "reason": "Independent review 92 of JF027-D-8-R2 (Mobile d8 9c778dce, on the final P5 p5-platform 04aea419): REPAIR_REQUIRED. The five ruled entry points (bar, module, buy-ticket, area-select, seat-picker) draw the closed / cancelled / not-found state in every state both ways in (20/20 cells, cold deep links 5/5), the helper semantics hold, R91-4/5/6 and OQ-R91-1 are done and every claimed proof reproduces; but session-picker, the sixth entry point named by D-CLOSED-SALE-1A, is not gated: a cancelled Event (holder and stranger) and a refused sessions lookup draw an error with Tekrar dene, an ended Event draws the Session list (R92-1, P2 by the Owner's answer). D-8 node -> REPAIR_REQUIRED, node pointer D-8-R3; track pointers unchanged (D-LEDGER-POINTERS-1); task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-201.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review92-20261021/INDEPENDENT_REVIEW_92.md"
+        },
+        {
+          "at": "2026-10-21T12:16:08.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-S-DE-B (0 sub-agents): rehearsal of Packet C PC-IN-2 on the staging clone (D-SDE-B-TRAIN). Pre-train dump 35,732,740 B (sha256 2B29C66F...68DA0, outside the evidence). The train from head 20260917120027 is manifest #45-#201 (157 migrations, pins match). #45-#86 applied in 1:10.29 (psql per file + ledger row; the runbook has no mode below 129). #87 20261103150000 refused: JF010_AUTHORITY_PREIMAGE_DRIFT public._is_event_participant_or_host(uuid,uuid) 4e629863 (the pin 00bc09c1 is the Baseline V3 mojibake body; production has the correct UTF-8 body; 21 function + 16 policy pins of #87 differ). STOP, database kept at head 20261103140000, no repair. Operator steps, gate positions, post-train proof, playback, paid path and Ops smoke not reached; gates run read-only at the stop as inventory (gate 2: DRIFT_STOP on 3 ticket functions). Functions 13/13 active, RPCs 20/53. Node S-DE TRAIN_FAILED at 20261103150000 (#87) · 42/157 applied · playback + paid path not run, pointer S-DE-C (brief; OQ-SDE-B-6); track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-b-20261021/TASK_RECORD_JF027_SDE_B.md"
         }
       ],
       "execution_subgates": [
@@ -52257,6 +52264,67 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-201",
         "jf027_verified": false
+      },
+      "s_de_20261021_s_de_b": {
+        "at": "2026-10-21T12:16:08.000Z",
+        "date": "2026-10-21",
+        "packet": "JF027-S-DE-B (S track; staging phase B, Packet C PC-IN-2 rehearsal)",
+        "node": "S-DE +s-de-b",
+        "status": "TRAIN_FAILED at 20261103150000 (#87) · 42/157 applied · playback + paid path not run",
+        "pointer": "S-DE-C",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT); staging-only credentials",
+        "brief": "C:/dev/jf-briefs/S-DE-B.md (sha256 AAFCC31BA03017F96F141AF80D33C240E7B124F2C6A173D13C2C67D0AD8270D6)",
+        "step0": "19/19 ruling ids present in DECISIONS.md (start and ledger time); P5 ACCEPTED at 9f872e3a (P5-ACCEPT); pending-record Owner addenda D-SDE-B-TRAIN / D-SDE-B-GATES / D-SDE-B-OPS applied as written (recorded at S-DE acceptance)",
+        "staging": {
+          "ledger_head_before": "20260917120027 (= expected; 81 rows)",
+          "ledger_head_after": "20261103140000 (123 rows; 42 train rows)",
+          "postgres": "PostgreSQL 17.11",
+          "apply_role": "postgres (not superuser), session pooler",
+          "pre_train_dump": "C:/dev/staging-backups/staging-pre-train-20261021T120234Z.dump 35,732,740 B sha256 2B29C66FC817CE7643083A550AF4337E4FA865769D928C0E4DD4D964CEC68DA0 (outside the evidence)"
+        },
+        "train": {
+          "manifest": "post-r2-platform-migration-authority-v1.json #45-#201 = 157 migrations after head #44 (all LF pins match)",
+          "command": "#45-#128: psql -X -v ON_ERROR_STOP=1 -f <file> (+ --single-transaction for the 7 files without BEGIN/COMMIT) then the apply script's ledger-row INSERT; #129-#201: apply_022s_migration.sh <n> (HOSTED=1 162-168, 134-prebuild) - not reached",
+          "applied": "42 / 157 (#45 20260917120028 .. #86 20261103140000)",
+          "total": "1:10.29 (12:07:35.998Z-12:08:46.287Z)",
+          "slowest": "#56 20261011120000 2.652 s",
+          "failure": "#87 20261103150000_host_transfer_event_authority_current_owner_v1.sql psql rc 3: JF010_AUTHORITY_PREIMAGE_DRIFT: public._is_event_participant_or_host(uuid,uuid) 4e6298630c73a9223847440c611bde5c; rolled back; STOP, no repair",
+          "diagnosis": "pin 00bc09c1 = md5 of the Baseline V3 body (mojibake comments); clone/production body = correct UTF-8 (4e629863); #87 pins: 107 functions 86 PRE_OK / 21 DRIFT (20 non-ASCII bodies), 16 policies all differ"
+        },
+        "gates": "positions not in the PC-IN-2 runbook; derived from HANDOFF (015 #110/#114, 012S #118, 014S #121/#123, 009S3 #124/#126); none reached; run read-only at the stop as inventory (proofs/gate_1..4.txt): sections need objects of #87+; gate 2 FN_STATE DRIFT_STOP request_ticket_v2 / claim_ticket_v1 / transfer_gift_ticket_v1_legacy_v4",
+        "operator_steps": "not reached (PC-OPS-2 after 198; job 8 unpause after 198): pg_net.ttl 6 hours (default), cron job 8 inactive, jobs 1 / 4 active",
+        "preflight": "before: 028E cannot run at 120027 (notification_intent_outcomes_v1 from #101; no pre-train mode); after state:201: not run",
+        "post_train": "not run (head != 201); catalogue at the stop +115 / -14 identities (logs/31-33)",
+        "functions": "13/13 ACTIVE v1; 04aea419..9f872e3a functions diff empty (no redeploy); RPCs present 20/53",
+        "stream_paid_ops": "not run (need #101-#201 objects); no test residue created",
+        "client_env": "unchanged since S-DE-A; the same 4 hard-coded production-ref sites",
+        "secret_scan": "CLEAN (79 files, 0 hits)",
+        "residue": "staging at head 20261103140000 (partially migrated, required by D-SDE-B-TRAIN); pre-train dump in C:/dev/staging-backups; no test data",
+        "open_questions": [
+          "OQ-SDE-B-1",
+          "OQ-SDE-B-2",
+          "OQ-SDE-B-3",
+          "OQ-SDE-B-4",
+          "OQ-SDE-B-5",
+          "OQ-SDE-B-6",
+          "OQ-SDE-B-7",
+          "OQ-SDE-B-8",
+          "OQ-SDE-B-9",
+          "OQ-SDE-B-10",
+          "OQ-SDE-B-11"
+        ],
+        "dependencies_added": "none",
+        "repos_edited": "none",
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-b-20261021/TASK_RECORD_JF027_SDE_B.md",
+        "record_sha256": "B4942F8A8AE792BE118CC95B413D902B8855C83310DC0A478BCC4B64E8BA46F6",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-b-20261021/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "next": "S-DE-C per the brief; the train needs the OQ-SDE-B-1 decision (#87 pre-image pins) and a re-run first (OQ-SDE-B-6 / -7)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
       }
     },
     {
@@ -135348,6 +135416,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 92 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-92 verdict REPAIR_REQUIRED on JF027-D-8-R2 (Mobile d8 9c778dce): the D-8 node only (+review-92, pointer D-8-R3); track pointers unchanged (D-LEDGER-POINTERS-1); records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-201."
+    },
+    {
+      "at": "2026-10-21T12:16:08.000Z",
+      "kind": "JF027_S_DE_B_TRAIN_FAILED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-DE-B brief; pending-record Owner rulings D-SDE-B-TRAIN / D-SDE-B-GATES / D-SDE-B-OPS as given; 0 sub-agents)",
+      "reason": "JF027-S-DE-B (0 sub-agents): rehearsal of Packet C PC-IN-2 on the staging clone (D-SDE-B-TRAIN). Pre-train dump 35,732,740 B (sha256 2B29C66F...68DA0, outside the evidence). The train from head 20260917120027 is manifest #45-#201 (157 migrations, pins match). #45-#86 applied in 1:10.29 (psql per file + ledger row; the runbook has no mode below 129). #87 20261103150000 refused: JF010_AUTHORITY_PREIMAGE_DRIFT public._is_event_participant_or_host(uuid,uuid) 4e629863 (the pin 00bc09c1 is the Baseline V3 mojibake body; production has the correct UTF-8 body; 21 function + 16 policy pins of #87 differ). STOP, database kept at head 20261103140000, no repair. Operator steps, gate positions, post-train proof, playback, paid path and Ops smoke not reached; gates run read-only at the stop as inventory (gate 2: DRIFT_STOP on 3 ticket functions). Functions 13/13 active, RPCs 20/53. Node S-DE TRAIN_FAILED at 20261103150000 (#87) · 42/157 applied · playback + paid path not run, pointer S-DE-C (brief; OQ-SDE-B-6); track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201."
     }
   ],
   "delegated_decision_policy": {
@@ -262504,6 +262582,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 92 of JF027-D-8-R2 at Mobile d8 9c778dce: REPAIR_REQUIRED; D-8 node pointer D-8-R3; execution checkpoint and track pointers unchanged (D-LEDGER-POINTERS-1)",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review92-20261021/INDEPENDENT_REVIEW_92.md"
+    },
+    {
+      "at": "2026-10-21T12:16:08.000Z",
+      "previous": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
+      "current": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
+      "kind": "STAGING_RECORDED",
+      "detail": "S-DE-B TRAIN_FAILED at 20261103150000 (#87); node S-DE pointer S-DE-C; track pointers and execution checkpoint unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-b-20261021/TASK_RECORD_JF027_SDE_B.md"
     }
   ],
   "next_checkpoint": {
@@ -279187,5 +279273,6 @@
   "checkpoint_evidence_before_20261021_review90": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-r1-20261021/TASK_RECORD_JF027_P5_R1.md",
   "updated_at_before_20261021_review90": "2026-10-21T11:10:47.000Z",
   "updated_at_before_20261021_p5_accept": "2026-10-21T11:42:04.000Z",
-  "updated_at_before_20261021_review92": "2026-10-21T11:55:22.000Z"
+  "updated_at_before_20261021_review92": "2026-10-21T11:55:22.000Z",
+  "updated_at_before_20261021_s_de_b": "2026-10-21T12:15:57.000Z"
 }
