@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T15:49:23.000Z",
+  "updated_at": "2026-10-21T16:07:58.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33802,6 +33802,13 @@
           "status": "OPEN",
           "reason": "Independent review 94 of JF027-D-8-R3 (Mobile d8 7238b028, on the final P5 p5-platform 04aea419): PASS. Session-picker is gated like the other buyer screens: the 6 x {ended, cancelled} x {holder, stranger} matrix passes 48/48 (in-app 24/24, cold deep link 24/24) with no forbidden copy on the whole page, sessions refusal 8/8, missing 6/6; offline on an on-sale Event the four buyer screens draw the shared error + retry + back in 5.05-5.15 s (never 'Etkinlik bulunamadi') and recover on reconnect + retry; 403 -> unavailable, 404 / 22P02 -> not found, loaders 6/6 with a back from the first frame; R92-2/3/4/5 done; every claimed proof reproduces. One P3 by the Owner's OQ-D8-R3-2 answer (401 -> retry only, R94-1, fix-or-carry to S-DE-C) and one P4 note (R94-2). D-8 node -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE, node pointer D-8-ACCEPT; track pointers unchanged (D-LEDGER-POINTERS-1); task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-201.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review94-20261021/INDEPENDENT_REVIEW_94.md"
+        },
+        {
+          "at": "2026-10-21T16:07:58.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-8-ACCEPT recorded (14 Owner decisions: D-8-OWNER-ACCEPTANCE, D-R88-RATINGS, D-R91-RATINGS, D-R92-RATINGS, D-R94-RATINGS, D-CLOSED-SALE-1, D-CLOSED-SALE-1A, D-CLOSED-SALE-1B, D-CLOSED-SALE-1C, D-FEED-1C, D-OQ-D8-ANSWERS-1, D-OQ-D8-BATCH, D-G6-MINIMUMS-13, D-P6-B-GO): D-8 ACCEPTED (Owner) at Mobile d8 7238b028 (D-8 + R1 + R2 + R3) on the D-8 / R1 / R2 / R3 records and reviews 88 / 91 / 92 (REPAIR_REQUIRED) and 94 PASS; R94-1 (P3) / R94-2 (P4) carried into D-8-R4 before the TestFlight internal build; G6 -> D-G6-MINIMUMS-13 (Mobile >= 7238b028; Platform 9f872e3a, Web 5e255284 unchanged; G6 NOT_DONE); D-P6-B-GO; 19 OQs queued for D-OQ-D8-BATCH (S-DE-C rulings); D-8 node pointer -> D-8-R4; D / global / S / AE pointers unchanged; task status unchanged; PRODUCTION NOT_APPLIED for migrations 121–201.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_DECISIONS_D8_ACCEPT.md"
         }
       ],
       "execution_subgates": [
@@ -50476,8 +50483,8 @@
         "jf027_verified": false
       },
       "d_8_20261020_d8_rulings": {
-        "node": "D-8 +d-8 +review-88 +d-8-r1 +review-88 +d-8-r2 +review-92 +d-8-r3 +review-94",
-        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "node": "D-8 +d-8 +review-88 +d-8-r1 +review-88 +d-8-r2 +review-92 +d-8-r3 +review-94 +note-review-91-label +d-8-accept",
+        "status": "ACCEPTED (Owner) · 7238b028 · R4 pending (R94-1/2)",
         "at": "2026-10-20T18:58:17.000Z",
         "date": "2026-10-20",
         "ruled_by": "JF027-D8-RULINGS (records track)",
@@ -50524,7 +50531,7 @@
         "production": "PRODUCTION NOT_APPLIED for migrations 121–200",
         "node_before_20261021_d_8": "D-8",
         "status_before_20261021_d_8": "RULED · implementer next",
-        "pointer": "D-8-ACCEPT",
+        "pointer": "D-8-R4",
         "implemented_in_d_8_20261021_d_8": {
           "at": "2026-10-21T06:18:06.000Z",
           "head": "27bae9eb625ea8934da75d4b1b201eb42b7a3343",
@@ -50621,6 +50628,123 @@
           "report_sha256": "79146CD5BAFAAB138EC665A3C8556A64BA6922E15681937439AB9D777A22F6A7",
           "next": "D-8-ACCEPT",
           "see": "d_8_independent_review94_20261021_review94"
+        },
+        "node_before_20261021_d_8_accept": "D-8 +d-8 +review-88 +d-8-r1 +review-88 +d-8-r2 +review-92 +d-8-r3 +review-94",
+        "status_before_20261021_d_8_accept": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer_before_20261021_d_8_accept": "D-8-ACCEPT",
+        "note-review-91-label": {
+          "at": "2026-10-21T16:07:58.000Z",
+          "date": "2026-10-21",
+          "kind": "correction note (append-only; the original token is not edited)",
+          "token": "the fifth token of this node's `node` leaf, `+review-88` (after `+d-8-r1`), was written by review 91 and should read `+review-91`",
+          "source": "OQ-D8-R2-8 (D-OQ-D8-ANSWERS-1); review 92 confirmed it (its writer line 102 appended the unported \" +review-88\") and found nothing else wrong in that entry",
+          "see": "d_8_independent_review91_20261021_review91",
+          "brief": "D-8-ACCEPT §2 check 3"
+        },
+        "owner_acceptance": "ACCEPTED_BY_OWNER (D-8-OWNER-ACCEPTANCE, 2026-10-21)",
+        "accepted_date": "2026-10-21",
+        "mobile_accepted_head": "7238b028d2494f01d09a262a1b9ce449cead6c81",
+        "mobile_accepted_head_before_note_20261021_d_8_accept": "no mobile_accepted_head leaf existed on the D-8 node; the prior Mobile accepted-head leaf is 5492b357 (d_2_20261020_d_2.mobile_accepted_head, D-D2-OWNER-ACCEPTANCE, left unchanged)",
+        "pointer_rule_20261021_d_8_accept": "node pointer -> D-8-R4 (D-LEDGER-POINTERS-1: acceptances move the node pointer only); D track pointer stays D-8 (the last RULED packet on D); global pointer unchanged (D-8 is not the last RULED packet overall: P6 was ruled after it, P6-RULINGS 2026-10-21); S / AE unchanged; execution_checkpoint left as written",
+        "d-8-accept": {
+          "at": "2026-10-21T16:07:58.000Z",
+          "date": "2026-10-21",
+          "packet": "JF027-D-8-ACCEPT (D track, records session)",
+          "status": "ACCEPTED (Owner) · 7238b028 · R4 pending (R94-1/2)",
+          "decision": "D-8-OWNER-ACCEPTANCE",
+          "decisions": [
+            "D-8-OWNER-ACCEPTANCE",
+            "D-R88-RATINGS",
+            "D-R91-RATINGS",
+            "D-R92-RATINGS",
+            "D-R94-RATINGS",
+            "D-CLOSED-SALE-1",
+            "D-CLOSED-SALE-1A",
+            "D-CLOSED-SALE-1B",
+            "D-CLOSED-SALE-1C",
+            "D-FEED-1C",
+            "D-OQ-D8-ANSWERS-1",
+            "D-OQ-D8-BATCH",
+            "D-G6-MINIMUMS-13",
+            "D-P6-B-GO"
+          ],
+          "brief": "C:/dev/jf-briefs/D-8-ACCEPT.md",
+          "brief_sha256": "A90F42CEEAFE103CF55CB68A7E8AA125EC09DA309138C8051C25BA946856DB98",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_DECISIONS_D8_ACCEPT.md",
+          "record_sha256": "8207A3F74DF0748D11DAC9D8CF89F698E66CC0181D89B6C46A11E5616BBE08A9",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021",
+          "evidence_id": "EV-JF027-D-8-ACCEPT-20261021",
+          "mobile": {
+            "worktree": "C:/dev/joinfolk-worktrees/d8-mobile",
+            "branch": "d8",
+            "head": "7238b028d2494f01d09a262a1b9ce449cead6c81",
+            "d8_head": "27bae9eb (D-8)",
+            "commits_since_d8": 20,
+            "r1_r2_r3": [
+              6,
+              6,
+              8
+            ],
+            "pushed": false,
+            "final_integrated_mobile_v1": "not touched (integration is a Packet C step)"
+          },
+          "basis": {
+            "records": {
+              "D-8": "138E8EFB86E557AF940827A2CD89E9FF55DB2C83CCFC372CBC886A814B0531E6",
+              "D-8-R1": "FA364F48A07ACC2665D9FF32ED7B5598BA68593C2FE5611686DFEDBEDB32B1A0",
+              "D-8-R2": "D872F2E47976CBD2C527F1B4F7701E26DD58D5DB85CA2BE381E25AC30BC06817",
+              "D-8-R3": "C5D6257893589CFA5966ADA979BD8F1E781B846E097B99D1F97C078DC8B62B97"
+            },
+            "reviews": {
+              "88": "REPAIR_REQUIRED (R88-1 P2)",
+              "91": "REPAIR_REQUIRED (R91-1/2/3 P2)",
+              "92": "REPAIR_REQUIRED (R92-1 P2)",
+              "94": "PASS, P1 0 / P2 0 / P3 1 (R94-1) / P4 1 (R94-2)"
+            },
+            "review94_findings_sha256": "D997609182AE7FFECB617333DD6A1C328A325A9F163A3C3DC7434000338BE746",
+            "review94_report_sha256": "79146CD5BAFAAB138EC665A3C8556A64BA6922E15681937439AB9D777A22F6A7",
+            "review94_verdict_sha256": "1497785B64DFD212ADA4B3A8082D73C50BC535E53363ECCD07A461EEEEBA7A0C",
+            "review94_evidence_sha256": "F13FE2C68847AF5E50C775DA542E3E14AD5703ED89D40A5C68720F6A53996F83"
+          },
+          "p2_chain": {
+            "R88-1": "D-8-R1 (ead384d, ab6af98); review 91: \"holder / stranger / missing yes (ended); cancelled holder NO (R91-3); buy-ticket error, area-select error, seat-picker error (R91-1); ticket bar live Bilet al (R91-2)\" -> the remaining parts became R91-1 / R91-2 / R91-3",
+            "R91-1 / R91-2 / R91-3": "D-8-R2 (b5debd4, 9c778dc; D-CLOSED-SALE-1); review 92: matrix \"20/24 cells (session-picker 0/4); cold deep links 5/6 screens x 4 states; in-app 5/6; missing id 5/6 (session-picker refused + retry)\" -> only session-picker left = R92-1",
+            "R92-1": "D-8-R3 (d12426d, D-CLOSED-SALE-1A); review 94: matrix \"48/48 (in-app 24/24, deep 24/24); sessions refusal 8/8; missing 6/6; forbidden copy none; implementer ui_d8r3 70/70 on the review stack\"; sessions refusal 8/8"
+          },
+          "open_p2": "none",
+          "carried_to_d_8_r4": {
+            "R94-1 (P3)": "401 / invalid session -> session-refresh, then a sign-in prompt (sheet or redirect with return-to); never a retry loop",
+            "R94-2 (P4)": "5 s budget on the detail read only; follow-up reads 5 s each; overrun -> \"Sunucuya ulaşılamıyor · Tekrar dene · Geri\"; \"Çevrimdışısın\" only when the OS reports offline",
+            "when": "before the TestFlight internal build"
+          },
+          "s_de_c": "device run of the four airplane rows (OQ-R94-3); OWNER_QUEUE_D8.md ruled in batch at the S-DE-C rulings",
+          "known_declared_failures": [
+            {
+              "row": "behaviour B2 (cover time on a managed Stream video)",
+              "state": "fails as declared on 04aea419 / 9f872e3a (199 refuses `stream:` references -> stream_refused, no user error)",
+              "declared_since": "D-8-R1 (R88-2, D-P6-SCOPE-1D; OQ-R91-1 `stream:<uid>`)",
+              "cleared_at": "P6-ACCEPT (202 makes 199's function accept `stream:<uid>`)"
+            }
+          ],
+          "owner_queue": {
+            "file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_QUEUE_D8.md",
+            "rows": 19,
+            "decision": "D-OQ-D8-BATCH (pending) -> ruled in batch at the S-DE-C rulings"
+          },
+          "g6": {
+            "decision": "D-G6-MINIMUMS-13",
+            "supersedes": "D-G6-MINIMUMS-12 (Mobile line)",
+            "mobile_minimum": "7238b028d2494f01d09a262a1b9ce449cead6c81",
+            "platform_minimum": "9f872e3a (unchanged)",
+            "web_minimum": "5e255284 (unchanged)",
+            "leaf": "/tasks[27]/production_gates_121_173_consolidated_20261013_ring3_owner_acceptance[5]/proof",
+            "reached": "no (G6 NOT_DONE)"
+          },
+          "p6_b": "D-P6-B-GO: migration 203 (retire) may now be implemented (P6-B) against Mobile 7238b028 / Web 5e255284",
+          "pointer": "node pointer -> D-8-R4; D track pointer D-8 (unchanged); global unchanged (D-8 not the last RULED overall); S / AE unchanged",
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–201",
+          "pass_is_not_closure": "implementer and reviewer PASS were not closure; D-8-OWNER-ACCEPTANCE is",
+          "task_status_note": "JF-CLOSE-027 stays OPEN"
         }
       },
       "p6_platform_20261020_d8_rulings": {
@@ -51984,7 +52108,8 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-201",
-        "jf027_verified": false
+        "jf027_verified": false,
+        "label_correction_20261021_d_8_accept": "D-8-ACCEPT: the D-8 node token this review wrote reads `+review-88`; it should read `+review-91`. Correction note d_8_20261020_d8_rulings/note-review-91-label (append-only; nothing in this entry edited)"
       },
       "d_8_r2_20261021_d_8_r2": {
         "at": "2026-10-21T11:06:28.000Z",
@@ -52586,7 +52711,8 @@
         "evidence_id": "EV-JF027-P6-RULINGS-20261021",
         "sde_b_state": "S-DE-B (handbook def64b71, written after P5-ACCEPT) ended TRAIN_FAILED at #87 `20261103150000` (JF010_AUTHORITY_PREIMAGE_DRIFT, 42/157 applied); the train did not reach 200 / 201, so the privilege proofs of item 8 (OQ-P5-R1-10 + OQ-P5-2) and the vault rehearsal of item 10 are still pending the S-DE-B re-run. Item 8 is recorded verbatim; its \"TRAIN_FAILED at 200/201 for a privilege reason -> P6 fix\" condition has not been reached either way.",
         "supersedes_node": "p6_platform_20261020_d8_rulings (its status / migrations leaves are history; numbering per D-P6-SCOPE-1B)",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121–201"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–201",
+        "d_8_accept_20261021_d_8_accept": "D-8-ACCEPT: D-P6-B-GO recorded: migration 203 (retire) may now be implemented (P6-B) against Mobile minimum 7238b028; the retired functions are those no client at 7238b028 / 5e255284 calls (P6-B proves by grep + behaviour). B2 (cover time on a managed Stream video) is a known declared failure on the client at 7238b028 until 202 accepts `stream:<uid>`; cleared at P6-ACCEPT. P6 status unchanged."
       },
       "d_8_r3_20261021_d_8_r3": {
         "at": "2026-10-21T14:20:29.000Z",
@@ -52667,7 +52793,8 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201",
+        "accepted_in_20261021_d_8_accept": "ACCEPTED (Owner) at Mobile 7238b028 (D-8-OWNER-ACCEPTANCE); see d_8_20261020_d8_rulings/d-8-accept; this node's status leaf is history (left as written)"
       },
       "s_de_20261021_s_de_b_r1": {
         "at": "2026-10-21T14:21:43.000Z",
@@ -101646,7 +101773,7 @@
         {
           "gate": "G6",
           "migrations": "client minimums; every earlier gate for 121-159",
-          "proof": "Platform >= 9f872e3a (p5 branch, migrations 121-201; integration into final-integrated-platform-v1 is a Packet C step), Web >= 5e255284 (d5 branch; integration into final-integrated-web-v1 is a Packet C step), Mobile >= 5492b357 (d2 branch; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
+          "proof": "Platform >= 9f872e3a (p5 branch, migrations 121-201; integration into final-integrated-platform-v1 is a Packet C step), Web >= 5e255284 (d5 branch; integration into final-integrated-web-v1 is a Packet C step), Mobile >= 7238b028 (d8 branch, D-8 + R1 + R2 + R3; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
           "owner_amendment_d3b": "D-D3B-REACCEPTANCE-SCOPE-NOTE: minimums unchanged; F027-WEB-P1 (EventDetailPage.tsx:298) is not part of this reacceptance, routed to a separate Web pass before Ring 3",
           "owner_amendment_ring3": "D-G6-CLIENT-MINIMUMS-2: minimums move from Web ab3ee1c2 / Mobile cf257dc6 to Web 51a05cc0 / Mobile ae43f377 (F027-WEB-P1 fix + Packet A2 included)",
           "status": "NOT_DONE",
@@ -101675,7 +101802,9 @@
           "note_d5_platform_dependency_20261021_d5_accept": "D-D5-OWNER-ACCEPTANCE platform dependency: D-5 (Web 5e255284) requires Platform >= 04aea419 (P5). Recorded as a G6 note pending P5-ACCEPT; the Platform line of the proof stays ea73673c until P5 is accepted (at D-5-ACCEPT the P5 node is REPAIR_REQUIRED after review 86, pointer P5-R1).",
           "proof_before_20261021_p5_accept": "Platform >= ea73673c (p4 branch; integration into final-integrated-platform-v1 is a Packet C step), Web >= 5e255284 (d5 branch; integration into final-integrated-web-v1 is a Packet C step), Mobile >= 5492b357 (d2 branch; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
           "owner_amendment_p5_accept": "D-G6-MINIMUMS-12 (with D-P5-OWNER-ACCEPTANCE; supersedes D-G6-MINIMUMS-11 for the Platform line): Platform >= 9f872e3a (P5-R1, migrations 121-201; p5 branch; integration into final-integrated-platform-v1 is a Packet C step); Mobile >= 5492b357, Web >= 5e255284 unchanged.",
-          "note_d5_platform_dependency_met_20261021_p5_accept": "P5-ACCEPT: the D-5 platform dependency (D-5 requires Platform >= 04aea419, note_d5_platform_dependency_20261021_d5_accept) is met: Platform minimum 9f872e3a = 04aea419 + P5-R1 (8bb97f82, b4641471, 9f872e3a)."
+          "note_d5_platform_dependency_met_20261021_p5_accept": "P5-ACCEPT: the D-5 platform dependency (D-5 requires Platform >= 04aea419, note_d5_platform_dependency_20261021_d5_accept) is met: Platform minimum 9f872e3a = 04aea419 + P5-R1 (8bb97f82, b4641471, 9f872e3a).",
+          "proof_before_20261021_d_8_accept": "Platform >= 9f872e3a (p5 branch, migrations 121-201; integration into final-integrated-platform-v1 is a Packet C step), Web >= 5e255284 (d5 branch; integration into final-integrated-web-v1 is a Packet C step), Mobile >= 5492b357 (d2 branch; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
+          "owner_amendment_d8_accept": "D-G6-MINIMUMS-13 (with D-8-OWNER-ACCEPTANCE; supersedes D-G6-MINIMUMS-12 for the Mobile line): Mobile >= 7238b028 (d8 branch, D-8 + R1 + R2 + R3; integration into final-integrated-mobile-v1 is a Packet C step); Platform >= 9f872e3a, Web >= 5e255284 unchanged. D-8-R4 (R94-1 / R94-2) lands before the TestFlight internal build and will move this line again at its acceptance."
         },
         {
           "gate": "G7",
@@ -135953,6 +136082,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 94 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-94 verdict PASS on JF027-D-8-R3 (Mobile d8 7238b028): the D-8 node only (+review-94, pointer D-8-ACCEPT); track pointers unchanged (D-LEDGER-POINTERS-1); records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-201."
+    },
+    {
+      "at": "2026-10-21T16:07:58.000Z",
+      "kind": "JF027_D8_OWNER_ACCEPTANCE_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-8-ACCEPT brief, RECORDS SESSION): D-8-OWNER-ACCEPTANCE, D-R88-RATINGS, D-R91-RATINGS, D-R92-RATINGS, D-R94-RATINGS, D-CLOSED-SALE-1, D-CLOSED-SALE-1A, D-CLOSED-SALE-1B, D-CLOSED-SALE-1C, D-FEED-1C, D-OQ-D8-ANSWERS-1, D-OQ-D8-BATCH, D-G6-MINIMUMS-13, D-P6-B-GO",
+      "reason": "D-8 ACCEPTED (Owner) at Mobile 7238b028 (new mobile_accepted_head leaf in the D-8 node, D-ACCEPTED-HEADS); G6 proof leaf Mobile line -> 7238b028 (D-G6-MINIMUMS-13, the only G6 proof change) + amendment leaf; D-8 node +note-review-91-label (correction of review 91's token) +d-8-accept, pointer -> D-8-R4; P6 node D-P6-B-GO note; track pointers, global pointer and execution_checkpoint unchanged; no task status change; PRODUCTION NOT_APPLIED for migrations 121–201."
     }
   ],
   "delegated_decision_policy": {
@@ -153724,6 +153863,188 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review94-20261021/INDEPENDENT_REVIEW_94.md"
+    },
+    {
+      "id": "D-8-OWNER-ACCEPTANCE",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T16:07:58.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-8-ACCEPT brief §3 line 24 + title line 1 + §4 line 34, verbatim)",
+      "decision": "- **D-8-OWNER-ACCEPTANCE** — D-8 accepted at Mobile `7238b028` (D-8 + R1 + R2 + R3), with two P3 carried into **D-8-R4** (below) before the TestFlight internal build.\nRecorded with the brief title and §4 status line, verbatim:\n# JF027-D-8-ACCEPT — Owner acceptance of D-8 (+R1, R2, R3) at Mobile `7238b028` and recording session\nLedger: D-8 `+d-8-accept`, status `ACCEPTED (Owner) · 7238b028 · R4 pending (R94-1/2)`, node pointer → `D-8-R4`; D track pointer → D-8 (last RULED on D); global pointer per D-LEDGER-POINTERS-1 (unchanged unless D-8 is the last RULED overall — state what you did). CHECKLIST.json: D-8 accepted, head, date; G6 Mobile → 7238b028. HANDOFF.md paragraph (closed-sale rule, unavailable state, what R4 fixes, device runs pending S-DE-C). Before-copies; LF; snapshot `release/ snapshot — D-8-ACCEPT (JF027)`; no push; hashes on separate lines.",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_DECISIONS_D8_ACCEPT.md",
+      "record_sha256": "8207A3F74DF0748D11DAC9D8CF89F698E66CC0181D89B6C46A11E5616BBE08A9"
+    },
+    {
+      "id": "D-R88-RATINGS",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T16:07:58.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-8-ACCEPT brief §3 line 25 + D-8-R1.md lines 9-16, verbatim)",
+      "decision": "Named in the brief (D-8-ACCEPT brief §3 line 25), verbatim:\n- **D-R88-RATINGS** (text: `D-8-R1.md` §Step 0), **D-R91-RATINGS** (`D-8-R2.md` §Step 0, incl. OQ-R91-1 `stream:<uid>`), **D-R92-RATINGS** (`D-8-R3.md` §Step 0), **D-R94-RATINGS**: R94-1 (P3) → **fix in D-8-R4**: a 401/invalid session on any buyer screen goes to the app's session-refresh; if refresh fails, a sign-in prompt (sheet or redirect with return-to) — never a retry loop; R94-2 (P4) → **fix in D-8-R4**: the 5 s budget times **only the detail read**; follow-up reads (availability, sessions) get their own 5 s each; a budget overrun shows \"Sunucuya ulaşılamıyor · Tekrar dene · Geri\", and \"Çevrimdışısın\" only when the OS reports offline; OQ-R94-3 → device run of the airplane rows in S-DE-C.\nPending-record text (D-8-R1 brief C:/dev/jf-briefs/D-8-R1.md lines 9-16, SHA-256 CD70D9DB42873D995324FA99AE01E9CB5A8C64E8B9599B91B5274073F3041A15):\nPending-record Owner rulings on review 88 (binding; recorded at D-8-ACCEPT as D-R88-RATINGS):\n- **R88-1 (P2) → fix** in `lib/seat-availability-read.ts`: v5's `EVENT_NOT_FOUND` for an Event that is **not on sale** (ended, cancelled, sales closed, draft the viewer may still see) is a **closed-sale state**, not an error: the ticket module renders \"Satış kapandı\" (or the held-ticket view for holders) with no retry; a genuine missing Event (detail read also fails) stays an error. Rows: holder opens an ended Event → module normal, no error; stranger opens ended Event → \"Satış kapandı\"; nonexistent id → error. **D-P6-SCOPE-1C**: P6 202 gives v5 an explicit `sale_state` (`open | closed | not_found`) so the client stops inferring; the client reads it when present (probe).\n- **R88-2 (P3) → carry to P6 + declare**: `attach_poster_video_v1` (199) refuses `stream:` references, which is the only form our videos have. **D-P6-SCOPE-1D**: P6 202 makes 199's function accept `stream:<uid>` without touching duration/thumbnail (R88-5). The client keeps its call behind the 199/202 probe; B2 row expected to fail on 04aea419 and pass after 202 (declared).\n- **R88-3 (P3) → fix**: client copy keys for the `content_moderated` notification title/body in tr/en/de/es (server text is the fallback only).\n- **R88-4 (P3) → fix**: complete the D-9 §9 icon map on every screen D-8 touched and the 15 reviewer sites (incl. \"Mevcut konumumu kullan\" → `Crosshair`); add a lint-style test that fails on emoji glyphs in these screens' JSX.\n- **R88-5 (P4)**: note only (guarded by D-P6-SCOPE-1D). **R88-6 (P4) → fix in this packet's ledger write**: restore the global/D/S track pointers to `D-8` (D-LEDGER-POINTERS-1), with before-copies. **R88-7 (P4)**: record notes; the flaky e2e tap → make the tap wait on the element's stable position (declare).\n- **OQ-R88-3**: a Host's own media can be warned like any uploader's (no exemption). **OQ-R88-4**: worlds descended from D-2 need the order-body plant removed before P5 applies — owner of that step is the **harness** (S-DE-B / each review's stack build), not app code; record. **OQ-R88-5**: numbering settled — 201 = P5-R1 hardening; P6 = 202 (additive) + 203 (retire) (D-P6-SCOPE-1B).\n- OQ-D8 \"needs Owner\" (12) and OQ-R88-1/2: quote; -1/-2 answered above; the rest `Owner-pending · D-8-ACCEPT`.",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_DECISIONS_D8_ACCEPT.md",
+      "record_sha256": "8207A3F74DF0748D11DAC9D8CF89F698E66CC0181D89B6C46A11E5616BBE08A9"
+    },
+    {
+      "id": "D-R91-RATINGS",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T16:07:58.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-8-ACCEPT brief §3 line 25 + D-8-R2.md lines 9-19, verbatim)",
+      "decision": "Named in the brief (D-8-ACCEPT brief §3 line 25), verbatim:\n- **D-R88-RATINGS** (text: `D-8-R1.md` §Step 0), **D-R91-RATINGS** (`D-8-R2.md` §Step 0, incl. OQ-R91-1 `stream:<uid>`), **D-R92-RATINGS** (`D-8-R3.md` §Step 0), **D-R94-RATINGS**: R94-1 (P3) → **fix in D-8-R4**: a 401/invalid session on any buyer screen goes to the app's session-refresh; if refresh fails, a sign-in prompt (sheet or redirect with return-to) — never a retry loop; R94-2 (P4) → **fix in D-8-R4**: the 5 s budget times **only the detail read**; follow-up reads (availability, sessions) get their own 5 s each; a budget overrun shows \"Sunucuya ulaşılamıyor · Tekrar dene · Geri\", and \"Çevrimdışısın\" only when the OS reports offline; OQ-R94-3 → device run of the airplane rows in S-DE-C.\nPending-record text (D-8-R2 brief C:/dev/jf-briefs/D-8-R2.md lines 9-19, SHA-256 FD630107307E9062691CC4C86D60932B3AB1E1F815F19E4ECA05B09D3ADC75F9), incl. OQ-R91-1 `stream:<uid>` (line 18):\nPending-record Owner rulings (binding; recorded at D-8-ACCEPT as D-R91-RATINGS and D-CLOSED-SALE-1):\n- **D-CLOSED-SALE-1 (OQ-R91-2)** — one client helper `resolveSaleState(eventDetail, availabilityResult?)` → `open | closed | cancelled | missing`:\n  - `cancelled` when `cancelled_at` / status cancelled / `removed_by_ops`; `closed` when the Event has ended (`ends_at` or `starts_at + duration` < now, **regardless of the status field**), sales window closed, no sellable products, or v5 answers EVENT_NOT_FOUND while the detail read succeeds; `missing` only when the detail read itself fails; else `open`.\n  - **Every** buyer entry point consumes it and nothing else: Event detail bottom bar (D-D2-CTA: no \"Bilet al\" unless `open`), ticket-sales module, buy-ticket, area-select, seat-picker, any deep link into those screens (they render the closed state with a back action, never a loader/error/retry).\n  - Copy: `closed` → \"Satış kapalı\" (holder: \"Biletin var ✓ · Satış kapalı\"); `cancelled` → \"Etkinlik iptal edildi\" (holder: \"Biletin iade edilir\" line per the existing refund path); `missing` → existing not-found error.\n  - **Sessions refusal (OQ-R91-3)**: a refused sessions lookup on a `closed`/`cancelled` Event is not an error — the helper decides first; client fix now, P6 202's `sale_state` later replaces the inference.\n- **R91-1/2/3 (P2) → fix** via the helper; rows: ended + cancelled × holder + stranger × five entry points (20 rows) + deep-link entry + missing id.\n- **R91-4 (P3) → fix**: strip emoji from locale values on the D-8 screens in tr/en/de/es (\"🎫 Bilet Al\" → \"Bilet al\" etc.; keep \"✓\" only in \"Biletin var ✓\"); extend the emoji test to the four locale files for those namespaces.\n- **R91-5 (P4) → fix the test** (case-insensitive \"Bilet al\", cancelled rows). **R91-6 (P4) → fix**: the 16 garbled Spanish photo-screen strings (UTF-8 re-encode; cross-check against the DE/EN values).\n- **OQ-R91-1 (202 link format)**: the client passes **`stream:<uid>`** (the Cloudflare Stream UID); `stream:event:<id>` is dropped. D-P6-SCOPE-1D is read with that form. Client change here (string only; still refused on 04aea419, declared).\n- The 14 Owner-pending OQs stay pending (quote ids only).",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_DECISIONS_D8_ACCEPT.md",
+      "record_sha256": "8207A3F74DF0748D11DAC9D8CF89F698E66CC0181D89B6C46A11E5616BBE08A9"
+    },
+    {
+      "id": "D-R92-RATINGS",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T16:07:58.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-8-ACCEPT brief §3 line 25 + D-8-R3.md lines 9-15, verbatim)",
+      "decision": "Named in the brief (D-8-ACCEPT brief §3 line 25), verbatim:\n- **D-R88-RATINGS** (text: `D-8-R1.md` §Step 0), **D-R91-RATINGS** (`D-8-R2.md` §Step 0, incl. OQ-R91-1 `stream:<uid>`), **D-R92-RATINGS** (`D-8-R3.md` §Step 0), **D-R94-RATINGS**: R94-1 (P3) → **fix in D-8-R4**: a 401/invalid session on any buyer screen goes to the app's session-refresh; if refresh fails, a sign-in prompt (sheet or redirect with return-to) — never a retry loop; R94-2 (P4) → **fix in D-8-R4**: the 5 s budget times **only the detail read**; follow-up reads (availability, sessions) get their own 5 s each; a budget overrun shows \"Sunucuya ulaşılamıyor · Tekrar dene · Geri\", and \"Çevrimdışısın\" only when the OS reports offline; OQ-R94-3 → device run of the airplane rows in S-DE-C.\nPending-record text (D-8-R3 brief C:/dev/jf-briefs/D-8-R3.md lines 9-15, SHA-256 3972D10E081475EAF15A15193DAD157B746B8DA456B75C07D5253B3BAA801E81):\nPending-record Owner rulings (binding; recorded at D-8-ACCEPT as D-R92-RATINGS; D-CLOSED-SALE-1/1A/1B text in `C:\\dev\\jf-briefs\\D-8-R2.md` and `REVIEW-92.md`):\n- **R92-1 (P2) → fix**: `session-picker` consumes `resolveSaleState` exactly like buy-ticket / area-select / seat-picker: `closed` → \"Satış kapalı\" (holder: \"Biletin var ✓ · Satış kapalı\"), `cancelled` → holder \"Etkinlik iptal edildi\" + refund line, stranger per D-CLOSED-SALE-1B (\"Etkinlik bulunamadı\"), back action, never \"Buna erişimin yok\", never \"Tekrar dene\", no session list and no \"Devam et\" on a non-open Event; cold deep link `/event/<id>/session-picker` included. Rows: ended + cancelled × holder + stranger + deep link (5 rows) + sessions refusal on a closed Event.\n- **R92-6 (P3) → fix, D-CLOSED-SALE-1C**: a transport failure (API unreachable, timeout, 5xx) is **not** `missing`. The helper gains `unavailable` (detail read failed for a non-404 reason). Screens render their own error with **retry and a back action**; `missing` only on a 404/not-found answer. Every loader on the six buyer screens shows a back action from the first frame; the detail read times out at ≤ 6 s and falls to `unavailable`. Rows: airplane mode on an on-sale Event → buy-ticket and seat-picker show error+retry+back within 6 s, never \"Etkinlik bulunamadı\"; reconnect + retry → normal screen.\n- **R92-2 (P4) → fix**: the `stream:<uid>` parse checks scheme `https`, the Cloudflare upload host, and a 32-hex last segment; anything else → `stream_refused` (no user error). Test with 4 malformed URLs.\n- **R92-3 (P4) → fix** the ESLint import-placement warning at `app/(tabs)/event/[id].tsx:96`. **R92-4 (P4) → fix** the two `Â·` strings in EN and ES `feed.json`; extend the R91-6 test to fail on `Â` (U+00C2) in all four locale files, all namespaces.\n- **R92-5 (P4, older bug, stranger on an ended Event sees a \"Check…\" element)**: quote the reviewer's file:line; if the fix is ≤ 10 lines inside D-8's screens, fix it (`D8-R3-R92-5`); otherwise declare and carry to S-DE-C device runs (`OQ-D8-R3-n`).\n- OQ-R92-1..3 and the pending OQ-D8-R2/OQ-D8: quote ids; `Owner-pending · D-8-ACCEPT`.",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_DECISIONS_D8_ACCEPT.md",
+      "record_sha256": "8207A3F74DF0748D11DAC9D8CF89F698E66CC0181D89B6C46A11E5616BBE08A9"
+    },
+    {
+      "id": "D-R94-RATINGS",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T16:07:58.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-8-ACCEPT brief §3 line 25, verbatim)",
+      "decision": "Ruled in the brief (D-8-ACCEPT brief §3 line 25), verbatim:\n- **D-R88-RATINGS** (text: `D-8-R1.md` §Step 0), **D-R91-RATINGS** (`D-8-R2.md` §Step 0, incl. OQ-R91-1 `stream:<uid>`), **D-R92-RATINGS** (`D-8-R3.md` §Step 0), **D-R94-RATINGS**: R94-1 (P3) → **fix in D-8-R4**: a 401/invalid session on any buyer screen goes to the app's session-refresh; if refresh fails, a sign-in prompt (sheet or redirect with return-to) — never a retry loop; R94-2 (P4) → **fix in D-8-R4**: the 5 s budget times **only the detail read**; follow-up reads (availability, sessions) get their own 5 s each; a budget overrun shows \"Sunucuya ulaşılamıyor · Tekrar dene · Geri\", and \"Çevrimdışısın\" only when the OS reports offline; OQ-R94-3 → device run of the airplane rows in S-DE-C.",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_DECISIONS_D8_ACCEPT.md",
+      "record_sha256": "8207A3F74DF0748D11DAC9D8CF89F698E66CC0181D89B6C46A11E5616BBE08A9"
+    },
+    {
+      "id": "D-CLOSED-SALE-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T16:07:58.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-8-ACCEPT brief §3 line 26 + D-8-R2.md lines 10-14, verbatim)",
+      "decision": "Named in the brief (D-8-ACCEPT brief §3 line 26): - **D-CLOSED-SALE-1, -1A, -1B, -1C** (texts: `D-8-R2.md`, `REVIEW-92.md`, `D-8-R3.md`).\nText (D-8-R2 brief C:/dev/jf-briefs/D-8-R2.md lines 10-14, SHA-256 FD630107307E9062691CC4C86D60932B3AB1E1F815F19E4ECA05B09D3ADC75F9), verbatim:\n- **D-CLOSED-SALE-1 (OQ-R91-2)** — one client helper `resolveSaleState(eventDetail, availabilityResult?)` → `open | closed | cancelled | missing`:\n  - `cancelled` when `cancelled_at` / status cancelled / `removed_by_ops`; `closed` when the Event has ended (`ends_at` or `starts_at + duration` < now, **regardless of the status field**), sales window closed, no sellable products, or v5 answers EVENT_NOT_FOUND while the detail read succeeds; `missing` only when the detail read itself fails; else `open`.\n  - **Every** buyer entry point consumes it and nothing else: Event detail bottom bar (D-D2-CTA: no \"Bilet al\" unless `open`), ticket-sales module, buy-ticket, area-select, seat-picker, any deep link into those screens (they render the closed state with a back action, never a loader/error/retry).\n  - Copy: `closed` → \"Satış kapalı\" (holder: \"Biletin var ✓ · Satış kapalı\"); `cancelled` → \"Etkinlik iptal edildi\" (holder: \"Biletin iade edilir\" line per the existing refund path); `missing` → existing not-found error.\n  - **Sessions refusal (OQ-R91-3)**: a refused sessions lookup on a `closed`/`cancelled` Event is not an error — the helper decides first; client fix now, P6 202's `sale_state` later replaces the inference.",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_DECISIONS_D8_ACCEPT.md",
+      "record_sha256": "8207A3F74DF0748D11DAC9D8CF89F698E66CC0181D89B6C46A11E5616BBE08A9"
+    },
+    {
+      "id": "D-CLOSED-SALE-1A",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T16:07:58.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-8-ACCEPT brief §3 line 26 + REVIEW-92.md line 12, verbatim)",
+      "decision": "Named in the brief (D-8-ACCEPT brief §3 line 26): - **D-CLOSED-SALE-1, -1A, -1B, -1C** (texts: `D-8-R2.md`, `REVIEW-92.md`, `D-8-R3.md`).\nText (REVIEW-92 brief C:/dev/jf-briefs/REVIEW-92.md line 12, SHA-256 924139791CDF0CAD6202D0506FDC7A239CC3D21BF57B083FC0C04FFD0944FCB1), verbatim:\n- **OQ-D8-R2-1 → D-CLOSED-SALE-1A**: `session-picker` **is** a buyer entry point (sixth). Check it like the other five; if a closed/cancelled Event reaches it and it shows an error, a retry, or a live \"Bilet al\" → **P2** (D-8-R3, small). If it is unreachable for a non-open Event by construction (every path into it already passes the helper) → P4 note with the proof.",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_DECISIONS_D8_ACCEPT.md",
+      "record_sha256": "8207A3F74DF0748D11DAC9D8CF89F698E66CC0181D89B6C46A11E5616BBE08A9"
+    },
+    {
+      "id": "D-CLOSED-SALE-1B",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T16:07:58.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-8-ACCEPT brief §3 line 26 + REVIEW-92.md line 13, verbatim)",
+      "decision": "Named in the brief (D-8-ACCEPT brief §3 line 26): - **D-CLOSED-SALE-1, -1A, -1B, -1C** (texts: `D-8-R2.md`, `REVIEW-92.md`, `D-8-R3.md`).\nText (REVIEW-92 brief C:/dev/jf-briefs/REVIEW-92.md line 13, SHA-256 924139791CDF0CAD6202D0506FDC7A239CC3D21BF57B083FC0C04FFD0944FCB1), verbatim:\n- **OQ-D8-R2-2 → D-CLOSED-SALE-1B**: a stranger seeing \"Etkinlik bulunamadı\" on a cancelled Event is acceptable (server hides cancelled Events from non-holders). Confirm the holder sees \"Etkinlik iptal edildi\" + refund line. Note for P6 202 (`sale_state`) only.",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_DECISIONS_D8_ACCEPT.md",
+      "record_sha256": "8207A3F74DF0748D11DAC9D8CF89F698E66CC0181D89B6C46A11E5616BBE08A9"
+    },
+    {
+      "id": "D-CLOSED-SALE-1C",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T16:07:58.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-8-ACCEPT brief §3 line 26 + D-8-R3.md line 11, verbatim)",
+      "decision": "Named in the brief (D-8-ACCEPT brief §3 line 26): - **D-CLOSED-SALE-1, -1A, -1B, -1C** (texts: `D-8-R2.md`, `REVIEW-92.md`, `D-8-R3.md`).\nText (D-8-R3 brief C:/dev/jf-briefs/D-8-R3.md line 11, SHA-256 3972D10E081475EAF15A15193DAD157B746B8DA456B75C07D5253B3BAA801E81), verbatim:\n- **R92-6 (P3) → fix, D-CLOSED-SALE-1C**: a transport failure (API unreachable, timeout, 5xx) is **not** `missing`. The helper gains `unavailable` (detail read failed for a non-404 reason). Screens render their own error with **retry and a back action**; `missing` only on a 404/not-found answer. Every loader on the six buyer screens shows a back action from the first frame; the detail read times out at ≤ 6 s and falls to `unavailable`. Rows: airplane mode on an on-sale Event → buy-ticket and seat-picker show error+retry+back within 6 s, never \"Etkinlik bulunamadı\"; reconnect + retry → normal screen.",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_DECISIONS_D8_ACCEPT.md",
+      "record_sha256": "8207A3F74DF0748D11DAC9D8CF89F698E66CC0181D89B6C46A11E5616BBE08A9"
+    },
+    {
+      "id": "D-FEED-1C",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T16:07:58.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-8-ACCEPT brief §3 line 27 + D-8.md line 10, verbatim)",
+      "decision": "Named in the brief (D-8-ACCEPT brief §3 line 27): - **D-FEED-1C** (text: `D-8.md` / `D8-RULINGS.md`), if not yet recorded.\nText (D-8 brief C:/dev/jf-briefs/D-8.md line 10, SHA-256 BA1FBDC006D0FCC17BE04F01A8ADF58EAC5251CF2FDF7EDA419821501734DF63), verbatim (D8-RULINGS.md, SHA-256 E3B3115DAF0D2D4C0E83BD0896EF58976B9933F1B059AEA2A7EE2F9B2D35A346, does not contain it):\n- **D-FEED-1C** — In the feed a video card is the video element from the first paint. The only thing visible before the first frame is the video's **own first frame** (the Stream thumbnail at `time=0`, derived from the playback URL; no new data). The organizer's cover frame is **never drawn in the feed**; it is for stills elsewhere (tickets, detail header, lists, share). No cross-fade of any kind; the cross-fade path from S-FEED / S-FEED-R1 is removed. 199's `cover_time_ms` is not consumed by the feed. Review 88's first check: \"the cover frame is never drawn in a feed card\".",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_DECISIONS_D8_ACCEPT.md",
+      "record_sha256": "8207A3F74DF0748D11DAC9D8CF89F698E66CC0181D89B6C46A11E5616BBE08A9"
+    },
+    {
+      "id": "D-OQ-D8-ANSWERS-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T16:07:58.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-8-ACCEPT brief §3 line 28 + D-8-R1.md line 15, REVIEW-92.md lines 12-15, REVIEW-94.md lines 12-16, verbatim)",
+      "decision": "Named in the brief (D-8-ACCEPT brief §3 line 28), verbatim:\n- **OQ answers**: OQ-R88-3/4/5 (`D-8-R1.md`), OQ-D8-R2-1/2/4/8 (`REVIEW-92.md`), OQ-D8-R3-1/2/3/4/7 (`REVIEW-94.md`) — record each as `D-OQ-D8-<id>` one-liners or as one `D-OQ-D8-ANSWERS-1` block.\nOne block (the brief's second option). Answers, verbatim:\nOQ-R88-3 / -4 / -5 (D-8-R1 brief C:/dev/jf-briefs/D-8-R1.md line 15, SHA-256 CD70D9DB42873D995324FA99AE01E9CB5A8C64E8B9599B91B5274073F3041A15):\n- **OQ-R88-3**: a Host's own media can be warned like any uploader's (no exemption). **OQ-R88-4**: worlds descended from D-2 need the order-body plant removed before P5 applies — owner of that step is the **harness** (S-DE-B / each review's stack build), not app code; record. **OQ-R88-5**: numbering settled — 201 = P5-R1 hardening; P6 = 202 (additive) + 203 (retire) (D-P6-SCOPE-1B).\nOQ-D8-R2-1 / -2 / -4 / -8 (REVIEW-92 brief C:/dev/jf-briefs/REVIEW-92.md lines 12-15, SHA-256 924139791CDF0CAD6202D0506FDC7A239CC3D21BF57B083FC0C04FFD0944FCB1):\n- **OQ-D8-R2-1 → D-CLOSED-SALE-1A**: `session-picker` **is** a buyer entry point (sixth). Check it like the other five; if a closed/cancelled Event reaches it and it shows an error, a retry, or a live \"Bilet al\" → **P2** (D-8-R3, small). If it is unreachable for a non-open Event by construction (every path into it already passes the helper) → P4 note with the proof.\n- **OQ-D8-R2-2 → D-CLOSED-SALE-1B**: a stranger seeing \"Etkinlik bulunamadı\" on a cancelled Event is acceptable (server hides cancelled Events from non-holders). Confirm the holder sees \"Etkinlik iptal edildi\" + refund line. Note for P6 202 (`sale_state`) only.\n- **OQ-D8-R2-4**: reading the Stream UID from the one-time upload URL is accepted; confirm the parse is anchored (no UID from a malformed URL; refusal recorded as `stream_refused`, no user error).\n- **OQ-D8-R2-8**: review 91's ledger entry is labelled `+review-88` on the D-8 node; do not edit it (append-only). D-8-ACCEPT appends a correction note. Confirm nothing else in that entry is wrong.\nOQ-D8-R3-1 / -2 / -3 / -4 / -7 (REVIEW-94 brief C:/dev/jf-briefs/REVIEW-94.md lines 12-16, SHA-256 B2765688F672D3E4F57C6C29EF7DC2B2C37A05C7D45A1C9A383F6C272A0FFB69):\n- **OQ-D8-R3-1** → 5 s read budget accepted (error on screen ≤ 6 s is the rule; 5.1 s satisfies it).\n- **OQ-D8-R3-2** → `not_found` = no row / 404 / PGRST116 / 22P02 accepted. **403** → `unavailable` with retry accepted. **401** (expired/invalid session) must go to the app's existing session-refresh / sign-in path, **not** an endless retry: check it; if 401 lands on \"Sunucuya ulaşılamıyor · Tekrar dene\" with no way to re-authenticate → **P3** (fix-or-carry to S-DE-C).\n- **OQ-D8-R3-3** → shared offline/unreachable copy accepted on all six screens.\n- **OQ-D8-R3-4** → R92-5 fix accepted (non-participant never sees the Checklist module); confirm a participant/holder still sees it on an open Event and on an ended Event (read-only).\n- **OQ-D8-R3-7** → accepted; note that the clean archive cannot run PV-1 (declare in your record).",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_DECISIONS_D8_ACCEPT.md",
+      "record_sha256": "8207A3F74DF0748D11DAC9D8CF89F698E66CC0181D89B6C46A11E5616BBE08A9"
+    },
+    {
+      "id": "D-OQ-D8-BATCH",
+      "status": "OWNER_QUESTIONS_OPEN",
+      "at": "2026-10-21T16:07:58.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-8-ACCEPT brief §3 line 29, verbatim)",
+      "decision": "- **D-OQ-D8-BATCH** (pending) — the Owner-pending set (the 14 OQ-D8, OQ-D8-R1 pending, OQ-R92-1..3 minus answered, review 94's 19 \"needs Owner\") → `OWNER_QUEUE_D8.md` (id · one-sentence question · reviewer suggestion · affected packet); ruled in batch at S-DE-C rulings.\nQueue: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_QUEUE_D8.md (19 rows).",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_DECISIONS_D8_ACCEPT.md",
+      "record_sha256": "8207A3F74DF0748D11DAC9D8CF89F698E66CC0181D89B6C46A11E5616BBE08A9"
+    },
+    {
+      "id": "D-G6-MINIMUMS-13",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T16:07:58.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-8-ACCEPT brief §3 line 30, verbatim)",
+      "decision": "- **D-G6-MINIMUMS-13** — accepted Mobile minimum = `7238b028`; Platform `9f872e3a`; Web `5e255284`.",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_DECISIONS_D8_ACCEPT.md",
+      "record_sha256": "8207A3F74DF0748D11DAC9D8CF89F698E66CC0181D89B6C46A11E5616BBE08A9"
+    },
+    {
+      "id": "D-P6-B-GO",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T16:07:58.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-8-ACCEPT brief §3 line 31, verbatim)",
+      "decision": "- **D-P6-B-GO** — migration 203 (retire) may now be implemented (P6-B) against the Mobile minimum `7238b028`: the retired functions are those no client at `7238b028` / `5e255284` calls (P6-B proves by grep + behaviour).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_DECISIONS_D8_ACCEPT.md",
+      "record_sha256": "8207A3F74DF0748D11DAC9D8CF89F698E66CC0181D89B6C46A11E5616BBE08A9"
     }
   ],
   "scope_dispositions": [
@@ -270511,7 +270832,8 @@
           "by": "JF027-D-8-R1 (R88-6 repair, D-LEDGER-POINTERS-1)",
           "restored_from": "<leaf>_before_20261021_d_8",
           "replaced_kept_as": "<leaf>_before_20261021_d_8_r1"
-        }
+        },
+        "note_20261021_d_8_accept": "D-8-ACCEPT: D-8 ACCEPTED (Owner) at Mobile 7238b028; the D-8 node pointer is D-8-R4 (R94-1 / R94-2 before the TestFlight internal build). D track pointer stays D-8, the last RULED packet on D (D-LEDGER-POINTERS-1); check_id / scope left as written."
       },
       "rule": "D-LEDGER-TRACKS: tracks may run in parallel on different repositories; ledger writes serialized",
       "S_before_20261014_jf027_s_f031_proof": {
@@ -279904,5 +280226,6 @@
   "updated_at_before_20261021_p6_rulings": "2026-10-21T12:16:08.000Z",
   "updated_at_before_20261021_d_8_r3": "2026-10-21T12:17:09.000Z",
   "updated_at_before_20261021_s_de_b_r1": "2026-10-21T14:20:29.000Z",
-  "updated_at_before_20261021_review94": "2026-10-21T14:21:43.000Z"
+  "updated_at_before_20261021_review94": "2026-10-21T14:21:43.000Z",
+  "updated_at_before_20261021_d_8_accept": "2026-10-21T15:49:23.000Z"
 }

@@ -4822,3 +4822,122 @@ Effects: new P6 node p6_platform_20261021_p6_rulings "RULED · awaiting P6 brief
 - Findings: R94-1 (proposed P3): 401 on the buyer screens' detail read draws 'Sunucuya ulasilamiyor - Tekrar dene - Geri' (retry repeats, no sign-in on the screen); the app's signed_out path is reached only via Geri -> Home (OQ-D8-R3-2: P3, fix-or-carry to S-DE-C); R94-2 (proposed P4): the 5 s budget covers three sequential round trips and an overrun is drawn as offline ('Cevrimdisisin'): at 2.0 s per-request latency an on-sale Event cannot be opened for purchase (1.5 s passes)
 - Open questions: OQ-R94-1 (R94-1): fix the 401 path in a D-8-R4 (one classification + signInHref on ClosedSaleState) or carry to S-DE-C? | OQ-R94-2 (R94-2): keep the whole-read 5 s budget with the offline copy, budget the detail read only, or draw an overrun as 'Sunucuya ulasilamiyor'? | OQ-R94-3: the four airplane rows ran on the web export (no iOS simulator here): device-run pending (S-DE-C)
 - D-8 node -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE (+review-94), node pointer D-8-ACCEPT. Track pointers unchanged (D-LEDGER-POINTERS-1). No Owner acceptance; task status, accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-201.
+
+## 2026-10-21 · D-8-ACCEPT
+
+D track - OWNER_DECISION_RECORDED (Owner, 2026-10-21; brief C:/dev/jf-briefs/D-8-ACCEPT.md SHA-256 A90F42CEEAFE103CF55CB68A7E8AA125EC09DA309138C8051C25BA946856DB98; recorded 2026-10-21T16:07:58.000Z). 14 ids, each with its text verbatim from the brief §3 and, where the brief names one, the pending-record text verbatim from the D-8 brief (SHA-256 BA1FBDC006D0FCC17BE04F01A8ADF58EAC5251CF2FDF7EDA419821501734DF63), the D-8-R1 brief (SHA-256 CD70D9DB42873D995324FA99AE01E9CB5A8C64E8B9599B91B5274073F3041A15), the D-8-R2 brief (SHA-256 FD630107307E9062691CC4C86D60932B3AB1E1F815F19E4ECA05B09D3ADC75F9), the D-8-R3 brief (SHA-256 3972D10E081475EAF15A15193DAD157B746B8DA456B75C07D5253B3BAA801E81), the REVIEW-92 brief (SHA-256 924139791CDF0CAD6202D0506FDC7A239CC3D21BF57B083FC0C04FFD0944FCB1) and the REVIEW-94 brief (SHA-256 B2765688F672D3E4F57C6C29EF7DC2B2C37A05C7D45A1C9A383F6C272A0FFB69); the briefs are CRLF on disk and are quoted per line without the CR. D-OQ-D8-BATCH is recorded as pending (OWNER_QUESTIONS_OPEN). D-P6-B-GO is on the AE track. Already recorded: none.
+
+### Acceptance and G6 (D-8-OWNER-ACCEPTANCE, D-G6-MINIMUMS-13)
+
+- D-8-OWNER-ACCEPTANCE:
+  > - **D-8-OWNER-ACCEPTANCE** — D-8 accepted at Mobile `7238b028` (D-8 + R1 + R2 + R3), with two P3 carried into **D-8-R4** (below) before the TestFlight internal build.
+  > Recorded with the brief title and §4 status line, verbatim:
+  > # JF027-D-8-ACCEPT — Owner acceptance of D-8 (+R1, R2, R3) at Mobile `7238b028` and recording session
+  > Ledger: D-8 `+d-8-accept`, status `ACCEPTED (Owner) · 7238b028 · R4 pending (R94-1/2)`, node pointer → `D-8-R4`; D track pointer → D-8 (last RULED on D); global pointer per D-LEDGER-POINTERS-1 (unchanged unless D-8 is the last RULED overall — state what you did). CHECKLIST.json: D-8 accepted, head, date; G6 Mobile → 7238b028. HANDOFF.md paragraph (closed-sale rule, unavailable state, what R4 fixes, device runs pending S-DE-C). Before-copies; LF; snapshot `release/ snapshot — D-8-ACCEPT (JF027)`; no push; hashes on separate lines.
+- D-G6-MINIMUMS-13:
+  > - **D-G6-MINIMUMS-13** — accepted Mobile minimum = `7238b028`; Platform `9f872e3a`; Web `5e255284`.
+
+### Rulings on reviews 88 / 91 / 92 / 94
+
+- D-R88-RATINGS:
+  > Named in the brief (D-8-ACCEPT brief §3 line 25), verbatim:
+  > - **D-R88-RATINGS** (text: `D-8-R1.md` §Step 0), **D-R91-RATINGS** (`D-8-R2.md` §Step 0, incl. OQ-R91-1 `stream:<uid>`), **D-R92-RATINGS** (`D-8-R3.md` §Step 0), **D-R94-RATINGS**: R94-1 (P3) → **fix in D-8-R4**: a 401/invalid session on any buyer screen goes to the app's session-refresh; if refresh fails, a sign-in prompt (sheet or redirect with return-to) — never a retry loop; R94-2 (P4) → **fix in D-8-R4**: the 5 s budget times **only the detail read**; follow-up reads (availability, sessions) get their own 5 s each; a budget overrun shows "Sunucuya ulaşılamıyor · Tekrar dene · Geri", and "Çevrimdışısın" only when the OS reports offline; OQ-R94-3 → device run of the airplane rows in S-DE-C.
+  > Pending-record text (D-8-R1 brief C:/dev/jf-briefs/D-8-R1.md lines 9-16, SHA-256 CD70D9DB42873D995324FA99AE01E9CB5A8C64E8B9599B91B5274073F3041A15):
+  > Pending-record Owner rulings on review 88 (binding; recorded at D-8-ACCEPT as D-R88-RATINGS):
+  > - **R88-1 (P2) → fix** in `lib/seat-availability-read.ts`: v5's `EVENT_NOT_FOUND` for an Event that is **not on sale** (ended, cancelled, sales closed, draft the viewer may still see) is a **closed-sale state**, not an error: the ticket module renders "Satış kapandı" (or the held-ticket view for holders) with no retry; a genuine missing Event (detail read also fails) stays an error. Rows: holder opens an ended Event → module normal, no error; stranger opens ended Event → "Satış kapandı"; nonexistent id → error. **D-P6-SCOPE-1C**: P6 202 gives v5 an explicit `sale_state` (`open | closed | not_found`) so the client stops inferring; the client reads it when present (probe).
+  > - **R88-2 (P3) → carry to P6 + declare**: `attach_poster_video_v1` (199) refuses `stream:` references, which is the only form our videos have. **D-P6-SCOPE-1D**: P6 202 makes 199's function accept `stream:<uid>` without touching duration/thumbnail (R88-5). The client keeps its call behind the 199/202 probe; B2 row expected to fail on 04aea419 and pass after 202 (declared).
+  > - **R88-3 (P3) → fix**: client copy keys for the `content_moderated` notification title/body in tr/en/de/es (server text is the fallback only).
+  > - **R88-4 (P3) → fix**: complete the D-9 §9 icon map on every screen D-8 touched and the 15 reviewer sites (incl. "Mevcut konumumu kullan" → `Crosshair`); add a lint-style test that fails on emoji glyphs in these screens' JSX.
+  > - **R88-5 (P4)**: note only (guarded by D-P6-SCOPE-1D). **R88-6 (P4) → fix in this packet's ledger write**: restore the global/D/S track pointers to `D-8` (D-LEDGER-POINTERS-1), with before-copies. **R88-7 (P4)**: record notes; the flaky e2e tap → make the tap wait on the element's stable position (declare).
+  > - **OQ-R88-3**: a Host's own media can be warned like any uploader's (no exemption). **OQ-R88-4**: worlds descended from D-2 need the order-body plant removed before P5 applies — owner of that step is the **harness** (S-DE-B / each review's stack build), not app code; record. **OQ-R88-5**: numbering settled — 201 = P5-R1 hardening; P6 = 202 (additive) + 203 (retire) (D-P6-SCOPE-1B).
+  > - OQ-D8 "needs Owner" (12) and OQ-R88-1/2: quote; -1/-2 answered above; the rest `Owner-pending · D-8-ACCEPT`.
+- D-R91-RATINGS:
+  > Named in the brief (D-8-ACCEPT brief §3 line 25), verbatim:
+  > - **D-R88-RATINGS** (text: `D-8-R1.md` §Step 0), **D-R91-RATINGS** (`D-8-R2.md` §Step 0, incl. OQ-R91-1 `stream:<uid>`), **D-R92-RATINGS** (`D-8-R3.md` §Step 0), **D-R94-RATINGS**: R94-1 (P3) → **fix in D-8-R4**: a 401/invalid session on any buyer screen goes to the app's session-refresh; if refresh fails, a sign-in prompt (sheet or redirect with return-to) — never a retry loop; R94-2 (P4) → **fix in D-8-R4**: the 5 s budget times **only the detail read**; follow-up reads (availability, sessions) get their own 5 s each; a budget overrun shows "Sunucuya ulaşılamıyor · Tekrar dene · Geri", and "Çevrimdışısın" only when the OS reports offline; OQ-R94-3 → device run of the airplane rows in S-DE-C.
+  > Pending-record text (D-8-R2 brief C:/dev/jf-briefs/D-8-R2.md lines 9-19, SHA-256 FD630107307E9062691CC4C86D60932B3AB1E1F815F19E4ECA05B09D3ADC75F9), incl. OQ-R91-1 `stream:<uid>` (line 18):
+  > Pending-record Owner rulings (binding; recorded at D-8-ACCEPT as D-R91-RATINGS and D-CLOSED-SALE-1):
+  > - **D-CLOSED-SALE-1 (OQ-R91-2)** — one client helper `resolveSaleState(eventDetail, availabilityResult?)` → `open | closed | cancelled | missing`:
+  >   - `cancelled` when `cancelled_at` / status cancelled / `removed_by_ops`; `closed` when the Event has ended (`ends_at` or `starts_at + duration` < now, **regardless of the status field**), sales window closed, no sellable products, or v5 answers EVENT_NOT_FOUND while the detail read succeeds; `missing` only when the detail read itself fails; else `open`.
+  >   - **Every** buyer entry point consumes it and nothing else: Event detail bottom bar (D-D2-CTA: no "Bilet al" unless `open`), ticket-sales module, buy-ticket, area-select, seat-picker, any deep link into those screens (they render the closed state with a back action, never a loader/error/retry).
+  >   - Copy: `closed` → "Satış kapalı" (holder: "Biletin var ✓ · Satış kapalı"); `cancelled` → "Etkinlik iptal edildi" (holder: "Biletin iade edilir" line per the existing refund path); `missing` → existing not-found error.
+  >   - **Sessions refusal (OQ-R91-3)**: a refused sessions lookup on a `closed`/`cancelled` Event is not an error — the helper decides first; client fix now, P6 202's `sale_state` later replaces the inference.
+  > - **R91-1/2/3 (P2) → fix** via the helper; rows: ended + cancelled × holder + stranger × five entry points (20 rows) + deep-link entry + missing id.
+  > - **R91-4 (P3) → fix**: strip emoji from locale values on the D-8 screens in tr/en/de/es ("🎫 Bilet Al" → "Bilet al" etc.; keep "✓" only in "Biletin var ✓"); extend the emoji test to the four locale files for those namespaces.
+  > - **R91-5 (P4) → fix the test** (case-insensitive "Bilet al", cancelled rows). **R91-6 (P4) → fix**: the 16 garbled Spanish photo-screen strings (UTF-8 re-encode; cross-check against the DE/EN values).
+  > - **OQ-R91-1 (202 link format)**: the client passes **`stream:<uid>`** (the Cloudflare Stream UID); `stream:event:<id>` is dropped. D-P6-SCOPE-1D is read with that form. Client change here (string only; still refused on 04aea419, declared).
+  > - The 14 Owner-pending OQs stay pending (quote ids only).
+- D-R92-RATINGS:
+  > Named in the brief (D-8-ACCEPT brief §3 line 25), verbatim:
+  > - **D-R88-RATINGS** (text: `D-8-R1.md` §Step 0), **D-R91-RATINGS** (`D-8-R2.md` §Step 0, incl. OQ-R91-1 `stream:<uid>`), **D-R92-RATINGS** (`D-8-R3.md` §Step 0), **D-R94-RATINGS**: R94-1 (P3) → **fix in D-8-R4**: a 401/invalid session on any buyer screen goes to the app's session-refresh; if refresh fails, a sign-in prompt (sheet or redirect with return-to) — never a retry loop; R94-2 (P4) → **fix in D-8-R4**: the 5 s budget times **only the detail read**; follow-up reads (availability, sessions) get their own 5 s each; a budget overrun shows "Sunucuya ulaşılamıyor · Tekrar dene · Geri", and "Çevrimdışısın" only when the OS reports offline; OQ-R94-3 → device run of the airplane rows in S-DE-C.
+  > Pending-record text (D-8-R3 brief C:/dev/jf-briefs/D-8-R3.md lines 9-15, SHA-256 3972D10E081475EAF15A15193DAD157B746B8DA456B75C07D5253B3BAA801E81):
+  > Pending-record Owner rulings (binding; recorded at D-8-ACCEPT as D-R92-RATINGS; D-CLOSED-SALE-1/1A/1B text in `C:\dev\jf-briefs\D-8-R2.md` and `REVIEW-92.md`):
+  > - **R92-1 (P2) → fix**: `session-picker` consumes `resolveSaleState` exactly like buy-ticket / area-select / seat-picker: `closed` → "Satış kapalı" (holder: "Biletin var ✓ · Satış kapalı"), `cancelled` → holder "Etkinlik iptal edildi" + refund line, stranger per D-CLOSED-SALE-1B ("Etkinlik bulunamadı"), back action, never "Buna erişimin yok", never "Tekrar dene", no session list and no "Devam et" on a non-open Event; cold deep link `/event/<id>/session-picker` included. Rows: ended + cancelled × holder + stranger + deep link (5 rows) + sessions refusal on a closed Event.
+  > - **R92-6 (P3) → fix, D-CLOSED-SALE-1C**: a transport failure (API unreachable, timeout, 5xx) is **not** `missing`. The helper gains `unavailable` (detail read failed for a non-404 reason). Screens render their own error with **retry and a back action**; `missing` only on a 404/not-found answer. Every loader on the six buyer screens shows a back action from the first frame; the detail read times out at ≤ 6 s and falls to `unavailable`. Rows: airplane mode on an on-sale Event → buy-ticket and seat-picker show error+retry+back within 6 s, never "Etkinlik bulunamadı"; reconnect + retry → normal screen.
+  > - **R92-2 (P4) → fix**: the `stream:<uid>` parse checks scheme `https`, the Cloudflare upload host, and a 32-hex last segment; anything else → `stream_refused` (no user error). Test with 4 malformed URLs.
+  > - **R92-3 (P4) → fix** the ESLint import-placement warning at `app/(tabs)/event/[id].tsx:96`. **R92-4 (P4) → fix** the two `Â·` strings in EN and ES `feed.json`; extend the R91-6 test to fail on `Â` (U+00C2) in all four locale files, all namespaces.
+  > - **R92-5 (P4, older bug, stranger on an ended Event sees a "Check…" element)**: quote the reviewer's file:line; if the fix is ≤ 10 lines inside D-8's screens, fix it (`D8-R3-R92-5`); otherwise declare and carry to S-DE-C device runs (`OQ-D8-R3-n`).
+  > - OQ-R92-1..3 and the pending OQ-D8-R2/OQ-D8: quote ids; `Owner-pending · D-8-ACCEPT`.
+- D-R94-RATINGS:
+  > Ruled in the brief (D-8-ACCEPT brief §3 line 25), verbatim:
+  > - **D-R88-RATINGS** (text: `D-8-R1.md` §Step 0), **D-R91-RATINGS** (`D-8-R2.md` §Step 0, incl. OQ-R91-1 `stream:<uid>`), **D-R92-RATINGS** (`D-8-R3.md` §Step 0), **D-R94-RATINGS**: R94-1 (P3) → **fix in D-8-R4**: a 401/invalid session on any buyer screen goes to the app's session-refresh; if refresh fails, a sign-in prompt (sheet or redirect with return-to) — never a retry loop; R94-2 (P4) → **fix in D-8-R4**: the 5 s budget times **only the detail read**; follow-up reads (availability, sessions) get their own 5 s each; a budget overrun shows "Sunucuya ulaşılamıyor · Tekrar dene · Geri", and "Çevrimdışısın" only when the OS reports offline; OQ-R94-3 → device run of the airplane rows in S-DE-C.
+
+### Closed-sale rule and feed
+
+- D-CLOSED-SALE-1:
+  > Named in the brief (D-8-ACCEPT brief §3 line 26): - **D-CLOSED-SALE-1, -1A, -1B, -1C** (texts: `D-8-R2.md`, `REVIEW-92.md`, `D-8-R3.md`).
+  > Text (D-8-R2 brief C:/dev/jf-briefs/D-8-R2.md lines 10-14, SHA-256 FD630107307E9062691CC4C86D60932B3AB1E1F815F19E4ECA05B09D3ADC75F9), verbatim:
+  > - **D-CLOSED-SALE-1 (OQ-R91-2)** — one client helper `resolveSaleState(eventDetail, availabilityResult?)` → `open | closed | cancelled | missing`:
+  >   - `cancelled` when `cancelled_at` / status cancelled / `removed_by_ops`; `closed` when the Event has ended (`ends_at` or `starts_at + duration` < now, **regardless of the status field**), sales window closed, no sellable products, or v5 answers EVENT_NOT_FOUND while the detail read succeeds; `missing` only when the detail read itself fails; else `open`.
+  >   - **Every** buyer entry point consumes it and nothing else: Event detail bottom bar (D-D2-CTA: no "Bilet al" unless `open`), ticket-sales module, buy-ticket, area-select, seat-picker, any deep link into those screens (they render the closed state with a back action, never a loader/error/retry).
+  >   - Copy: `closed` → "Satış kapalı" (holder: "Biletin var ✓ · Satış kapalı"); `cancelled` → "Etkinlik iptal edildi" (holder: "Biletin iade edilir" line per the existing refund path); `missing` → existing not-found error.
+  >   - **Sessions refusal (OQ-R91-3)**: a refused sessions lookup on a `closed`/`cancelled` Event is not an error — the helper decides first; client fix now, P6 202's `sale_state` later replaces the inference.
+- D-CLOSED-SALE-1A:
+  > Named in the brief (D-8-ACCEPT brief §3 line 26): - **D-CLOSED-SALE-1, -1A, -1B, -1C** (texts: `D-8-R2.md`, `REVIEW-92.md`, `D-8-R3.md`).
+  > Text (REVIEW-92 brief C:/dev/jf-briefs/REVIEW-92.md line 12, SHA-256 924139791CDF0CAD6202D0506FDC7A239CC3D21BF57B083FC0C04FFD0944FCB1), verbatim:
+  > - **OQ-D8-R2-1 → D-CLOSED-SALE-1A**: `session-picker` **is** a buyer entry point (sixth). Check it like the other five; if a closed/cancelled Event reaches it and it shows an error, a retry, or a live "Bilet al" → **P2** (D-8-R3, small). If it is unreachable for a non-open Event by construction (every path into it already passes the helper) → P4 note with the proof.
+- D-CLOSED-SALE-1B:
+  > Named in the brief (D-8-ACCEPT brief §3 line 26): - **D-CLOSED-SALE-1, -1A, -1B, -1C** (texts: `D-8-R2.md`, `REVIEW-92.md`, `D-8-R3.md`).
+  > Text (REVIEW-92 brief C:/dev/jf-briefs/REVIEW-92.md line 13, SHA-256 924139791CDF0CAD6202D0506FDC7A239CC3D21BF57B083FC0C04FFD0944FCB1), verbatim:
+  > - **OQ-D8-R2-2 → D-CLOSED-SALE-1B**: a stranger seeing "Etkinlik bulunamadı" on a cancelled Event is acceptable (server hides cancelled Events from non-holders). Confirm the holder sees "Etkinlik iptal edildi" + refund line. Note for P6 202 (`sale_state`) only.
+- D-CLOSED-SALE-1C:
+  > Named in the brief (D-8-ACCEPT brief §3 line 26): - **D-CLOSED-SALE-1, -1A, -1B, -1C** (texts: `D-8-R2.md`, `REVIEW-92.md`, `D-8-R3.md`).
+  > Text (D-8-R3 brief C:/dev/jf-briefs/D-8-R3.md line 11, SHA-256 3972D10E081475EAF15A15193DAD157B746B8DA456B75C07D5253B3BAA801E81), verbatim:
+  > - **R92-6 (P3) → fix, D-CLOSED-SALE-1C**: a transport failure (API unreachable, timeout, 5xx) is **not** `missing`. The helper gains `unavailable` (detail read failed for a non-404 reason). Screens render their own error with **retry and a back action**; `missing` only on a 404/not-found answer. Every loader on the six buyer screens shows a back action from the first frame; the detail read times out at ≤ 6 s and falls to `unavailable`. Rows: airplane mode on an on-sale Event → buy-ticket and seat-picker show error+retry+back within 6 s, never "Etkinlik bulunamadı"; reconnect + retry → normal screen.
+- D-FEED-1C:
+  > Named in the brief (D-8-ACCEPT brief §3 line 27): - **D-FEED-1C** (text: `D-8.md` / `D8-RULINGS.md`), if not yet recorded.
+  > Text (D-8 brief C:/dev/jf-briefs/D-8.md line 10, SHA-256 BA1FBDC006D0FCC17BE04F01A8ADF58EAC5251CF2FDF7EDA419821501734DF63), verbatim (D8-RULINGS.md, SHA-256 E3B3115DAF0D2D4C0E83BD0896EF58976B9933F1B059AEA2A7EE2F9B2D35A346, does not contain it):
+  > - **D-FEED-1C** — In the feed a video card is the video element from the first paint. The only thing visible before the first frame is the video's **own first frame** (the Stream thumbnail at `time=0`, derived from the playback URL; no new data). The organizer's cover frame is **never drawn in the feed**; it is for stills elsewhere (tickets, detail header, lists, share). No cross-fade of any kind; the cross-fade path from S-FEED / S-FEED-R1 is removed. 199's `cover_time_ms` is not consumed by the feed. Review 88's first check: "the cover frame is never drawn in a feed card".
+
+### Open questions
+
+- D-OQ-D8-ANSWERS-1:
+  > Named in the brief (D-8-ACCEPT brief §3 line 28), verbatim:
+  > - **OQ answers**: OQ-R88-3/4/5 (`D-8-R1.md`), OQ-D8-R2-1/2/4/8 (`REVIEW-92.md`), OQ-D8-R3-1/2/3/4/7 (`REVIEW-94.md`) — record each as `D-OQ-D8-<id>` one-liners or as one `D-OQ-D8-ANSWERS-1` block.
+  > One block (the brief's second option). Answers, verbatim:
+  > OQ-R88-3 / -4 / -5 (D-8-R1 brief C:/dev/jf-briefs/D-8-R1.md line 15, SHA-256 CD70D9DB42873D995324FA99AE01E9CB5A8C64E8B9599B91B5274073F3041A15):
+  > - **OQ-R88-3**: a Host's own media can be warned like any uploader's (no exemption). **OQ-R88-4**: worlds descended from D-2 need the order-body plant removed before P5 applies — owner of that step is the **harness** (S-DE-B / each review's stack build), not app code; record. **OQ-R88-5**: numbering settled — 201 = P5-R1 hardening; P6 = 202 (additive) + 203 (retire) (D-P6-SCOPE-1B).
+  > OQ-D8-R2-1 / -2 / -4 / -8 (REVIEW-92 brief C:/dev/jf-briefs/REVIEW-92.md lines 12-15, SHA-256 924139791CDF0CAD6202D0506FDC7A239CC3D21BF57B083FC0C04FFD0944FCB1):
+  > - **OQ-D8-R2-1 → D-CLOSED-SALE-1A**: `session-picker` **is** a buyer entry point (sixth). Check it like the other five; if a closed/cancelled Event reaches it and it shows an error, a retry, or a live "Bilet al" → **P2** (D-8-R3, small). If it is unreachable for a non-open Event by construction (every path into it already passes the helper) → P4 note with the proof.
+  > - **OQ-D8-R2-2 → D-CLOSED-SALE-1B**: a stranger seeing "Etkinlik bulunamadı" on a cancelled Event is acceptable (server hides cancelled Events from non-holders). Confirm the holder sees "Etkinlik iptal edildi" + refund line. Note for P6 202 (`sale_state`) only.
+  > - **OQ-D8-R2-4**: reading the Stream UID from the one-time upload URL is accepted; confirm the parse is anchored (no UID from a malformed URL; refusal recorded as `stream_refused`, no user error).
+  > - **OQ-D8-R2-8**: review 91's ledger entry is labelled `+review-88` on the D-8 node; do not edit it (append-only). D-8-ACCEPT appends a correction note. Confirm nothing else in that entry is wrong.
+  > OQ-D8-R3-1 / -2 / -3 / -4 / -7 (REVIEW-94 brief C:/dev/jf-briefs/REVIEW-94.md lines 12-16, SHA-256 B2765688F672D3E4F57C6C29EF7DC2B2C37A05C7D45A1C9A383F6C272A0FFB69):
+  > - **OQ-D8-R3-1** → 5 s read budget accepted (error on screen ≤ 6 s is the rule; 5.1 s satisfies it).
+  > - **OQ-D8-R3-2** → `not_found` = no row / 404 / PGRST116 / 22P02 accepted. **403** → `unavailable` with retry accepted. **401** (expired/invalid session) must go to the app's existing session-refresh / sign-in path, **not** an endless retry: check it; if 401 lands on "Sunucuya ulaşılamıyor · Tekrar dene" with no way to re-authenticate → **P3** (fix-or-carry to S-DE-C).
+  > - **OQ-D8-R3-3** → shared offline/unreachable copy accepted on all six screens.
+  > - **OQ-D8-R3-4** → R92-5 fix accepted (non-participant never sees the Checklist module); confirm a participant/holder still sees it on an open Event and on an ended Event (read-only).
+  > - **OQ-D8-R3-7** → accepted; note that the clean archive cannot run PV-1 (declare in your record).
+- D-OQ-D8-BATCH:
+  > - **D-OQ-D8-BATCH** (pending) — the Owner-pending set (the 14 OQ-D8, OQ-D8-R1 pending, OQ-R92-1..3 minus answered, review 94's 19 "needs Owner") → `OWNER_QUEUE_D8.md` (id · one-sentence question · reviewer suggestion · affected packet); ruled in batch at S-DE-C rulings.
+  > Queue: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_QUEUE_D8.md (19 rows).
+
+### P6-B (AE track)
+
+- D-P6-B-GO:
+  > - **D-P6-B-GO** — migration 203 (retire) may now be implemented (P6-B) against the Mobile minimum `7238b028`: the retired functions are those no client at `7238b028` / `5e255284` calls (P6-B proves by grep + behaviour).
+
+Correction note: on the D-8 node the token `+review-88` after `+d-8-r1` was written by review 91 and should read `+review-91` (OQ-D8-R2-8); the node gains `+note-review-91-label` and a note leaf; the original token is not edited.
+
+Known declared failure: behaviour B2 (cover time on a managed Stream video) fails on 04aea419 / 9f872e3a as declared since D-8-R1 (199 refuses `stream:` references); cleared at P6-ACCEPT (202 accepts `stream:<uid>`).
+
+Effects: D-8 node ACCEPTED (Owner) · 7238b028 · R4 pending (R94-1/2) (mobile_accepted_head 7238b028), node pointer -> D-8-R4; G6 proof leaf Mobile >= 7238b028 (D-G6-MINIMUMS-13; G6 NOT_DONE); D track pointer D-8 (unchanged, last RULED on D); global / S / AE pointers unchanged (D-LEDGER-POINTERS-1); task statuses unchanged. Owner queue: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_QUEUE_D8.md (19 rows, ruled in batch at the S-DE-C rulings). PRODUCTION NOT_APPLIED for migrations 121–201. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_DECISIONS_D8_ACCEPT.md (SHA-256 8207A3F74DF0748D11DAC9D8CF89F698E66CC0181D89B6C46A11E5616BBE08A9)
