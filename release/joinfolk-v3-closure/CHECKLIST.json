@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T18:02:35.000Z",
+  "updated_at": "2026-10-21T18:38:24.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33830,6 +33830,13 @@
           "status": "OPEN",
           "reason": "JF027-D-8-R4 repaired at Mobile d8 eacef31d (7238b028 + 2 commits, 0 sub-agents; D-R94-RATINGS): R94-1 a 401 / invalid session on the buyer screens and the Event detail read refreshes the session once (single flight), refreshed -> the read re-runs silently, refused -> the sign-in prompt with return-to the same route (typed intent buyer_return; Event detail event_link), never a retry loop; R94-2 one 5 s budget per read (detail, availability, sessions), overrun -> Sunucuya ulaşılamıyor, Çevrimdışısın only when NetInfo reports offline (new dependency @react-native-community/netinfo 11.4.1); R94-1 rows 5/5 (34 cells: faked 401 7/7, real 401 expired JWT 5/5, refresh succeeds 7/7, refresh fails -> sign-in 6/6, after sign-in -> same route 4/4), R94-2 rows 3/3 (11 cells: 2 s/request opens 4/4, one read 6 s -> unreachable not offline 5/5, OS offline -> offline 2/2), matrix 48/48 (24/24 in-app + 24/24 deep link), offline 4/4; unit 54/54, suite worktree 952/952 (archive 940/952 = base set, same 12), behaviour 22/24 (B2 declared) + 10/10, e2e 10/10 x2, narrow 8/8 (+10/10 closed-sale + session-picker), expo export ios/android EXIT 0; 17 declared deviations, OQ-D8-R4-1..6; D-8 REPAIRED, node pointer REVIEW-96; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-r4-20261021/TASK_RECORD_JF027_D8_R4.md"
+        },
+        {
+          "at": "2026-10-21T18:38:24.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-10 phase 1 (pre-rebase) implemented at Mobile d10 b0dcef63 (7238b028 + 8 commits, 0 sub-agents; parallel with D-8-R4, rule D-10-PARALLEL: lib/sale-state-read.ts and the 401 / budget paths untouched): closed reason (D-CLOSED-SALE-1D) yes (matrix 52/52: 48 cells + 4 sales-closed rows = 24 cells), Home empty feed yes (H1), session badge yes (SB1), bell fill yes in code (unit D10-4; rendered row BF1 not reachable, OQ-D10-1), DM slot none (DM1), R84 P3 0 done, P4 listed 4 (R84-6, R84-7, R84-8, R84-9), free-tier pin yes (D2-2f behaviour + mutant); matrix 52/52, new rows H1 / SB1 / DM1 3/3 reachable (BF1 declared not reachable); unit D-10 6/6, D-8 47/47, D-2 42/42, suite worktree 951/951, archive 939/951 = base set (12), behaviour 22/24 (B2 declared) + 10/10, e2e 10/10 x2, narrow 8/8 + 10/10, expo export android + ios EXIT 0; 16 declared deviations, OQ-D10-1..5; new node D-10 (+d-10), node pointer \"D-10 (phase 2)\" (rebase onto the D-8-R4 head after review 96); track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-10-20261021/TASK_RECORD_JF027_D10.md"
         }
       ],
       "execution_subgates": [
@@ -53104,6 +53111,80 @@
         "review": "independent review 96 next",
         "g6": "unchanged (Mobile >= 7238b028)",
         "accepted_heads": "unchanged (mobile_accepted_head 7238b028)",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
+      },
+      "d_10_20261021_d_10": {
+        "node": "+d-10",
+        "status": "IMPLEMENTED (phase 1, pre-rebase) · awaiting D-8-R4 head",
+        "pointer": "D-10 (phase 2)",
+        "at": "2026-10-21T18:38:24.000Z",
+        "date": "2026-10-21",
+        "packet": "JF027-D-10 (D track; Mobile pre-TestFlight leftovers) - PHASE 1 (pre-rebase)",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-10.md (sha256 D2E2ACBF118E0028D2318F73A5FB333E7E77842B331E0D298B8D44F0F9E4A411)",
+        "step0": "18/18 ruling ids present in DECISIONS.md (start and ledger time); pending-record Owner rulings D-OQ-D8-BATCH-1 (OWNER_QUEUE_D8 items 2 / 11 / 12 / 15 / 16 / 19), D-CLOSED-SALE-1D and D-10-PARALLEL applied as written (recorded at the S-DE-C rulings session)",
+        "parallel_rule": "D-10-PARALLEL: runs beside D-8-R4 (d8-mobile, same base 7238b028); lib/sale-state-read.ts and the 401 / budget paths untouched; touched R4-scope files: none of R4's scope (lib/sale-state-read.ts, 401 / budget paths); shared files also changed by R4: app/(tabs)/event/[id].tsx, app/event/[id]/session-picker.tsx, components/event/ClosedSaleState.tsx, components/d0/d8.test.mjs (additive)",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d10-mobile",
+          "branch": "d10",
+          "base": "7238b028d2494f01d09a262a1b9ce449cead6c81",
+          "head": "b0dcef63fd10998b1c769c9d04e0d3ba95ec5f76",
+          "commits": [
+            "D10-CLOSED-REASON 646ed37e3317641cc1ab6bef3026e0930f8df674",
+            "D10-HOME-EMPTY 2f453f36fb2fa93efc2a3f96efac7e8d47518508",
+            "D10-SESSION-BADGE 11783671e284d1a887854c963beb5c8e8a98ae15",
+            "D10-BELL-FILL 13ba8fed505774bb1bba6e1626a358e4e83bef1c",
+            "D10-FREE-TIER-PIN 4c6aadb5cbf0402dc880d4135baaa08f8fb9e04c",
+            "D10-HOME-EMPTY (fix) af4e2efcfda8bcc4c612a128d1ad3b46968ded65",
+            "D10-CLOSED-REASON (fix) a31f2f9b7777f7714694624a674341fd3284b29a",
+            "D10-SESSION-BADGE (fix) b0dcef63fd10998b1c769c9d04e0d3ba95ec5f76"
+          ],
+          "pushed": false
+        },
+        "platform": "p5-platform 04aea419 (197-200) on the own d10-* stack (volumes byte-copied from the stopped d8-* volumes; worlds d8r1t0 / d8r1tp, D-2 plant removed)",
+        "items": {
+          "15_closed_reason": "lib/sale-closed-reason.ts + lib/sale-closed-reason-read.ts; ClosedSaleState (4 screens) + TicketSalesModule :292 / :321; render props event + ends_at / event_state (a31f2f9b)",
+          "16_home_empty": "screens/home/HomeScreen.tsx empty branch: retry -> discover:state.refresh 'Yenile'; colours -> tokens (af4e2efc)",
+          "19_session_badge": "lib/session-badge.ts; session-picker.tsx:265-267; key modules:session_picker.badge_closed x4; contract test (b0dcef63)",
+          "12_bell_fill": "phosphor paths bell fill (2.1.1, byte for byte); PosterFeedActionRibbonRow weight fill when active",
+          "2_dm_slot": "none: ConversationScreen draws the receipt only when readAt is named",
+          "11_r84": "free-tier pin -> lib/bar-price-line.ts + D2-2f behaviour; R84-6..9 all P4 -> post-launch register list in the record"
+        },
+        "proof": {
+          "matrix": "52/52 (in-app 24/24, deep 24/24, sales-closed rows 4/4 = 24 cells)",
+          "session_picker_rows": "5/5",
+          "s_rows": "9/9",
+          "x_rows": "6/6",
+          "new_rows": "H1 yes, SB1 yes, DM1 yes, BF1 not reachable (declared)",
+          "unit": "D10 6/6, D8 47/47, D2 42/42, SFEED 38/38, LANG 23/23",
+          "suite": "worktree 951/951; archive 939/951 = base 933/945 same 12",
+          "eslint": "errors 20 = 20, warnings 687 = 687",
+          "behaviour": "22/24 + 10/10",
+          "e2e": "10/10 x2",
+          "narrow": "8/8 + 10/10",
+          "export": "EXIT 0 android 2895 / ios 2876",
+          "browser_build": "a31f2f9b export = b0dcef63 export (197/197 identical)"
+        },
+        "dependencies_added": "none",
+        "open_questions": [
+          "OQ-D10-1",
+          "OQ-D10-2",
+          "OQ-D10-3",
+          "OQ-D10-4",
+          "OQ-D10-5"
+        ],
+        "declared_deviations": 16,
+        "d8_node_at_write": "+d-8-r4 | REPAIRED · awaiting review 96 | pointer REVIEW-96 (D-8-R4 head eacef31d on d8-mobile; phase 2 waits for the Owner's message after review 96)",
+        "phase2": "after review 96 passes and the D-8-R4 head is known: git rebase onto it (R4 lines win in its scope), full proof again, then +d-10-p2 \"REBASED on <R4 head> · awaiting review 97\", node pointer REVIEW-97",
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-10-20261021/TASK_RECORD_JF027_D10.md",
+        "record_sha256": "5EFE0E5761104F208DBBDF757D1EF27E03D2C728633C0AD595BF00D789380EFE",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-10-20261021/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 97 after phase 2",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
       }
@@ -136279,6 +136360,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-8-R4 brief; D-R94-RATINGS as recorded; 0 sub-agents)",
       "reason": "JF027-D-8-R4 repaired at Mobile d8 eacef31d (7238b028 + 2 commits, 0 sub-agents; D-R94-RATINGS): R94-1 a 401 / invalid session on the buyer screens and the Event detail read refreshes the session once (single flight), refreshed -> the read re-runs silently, refused -> the sign-in prompt with return-to the same route (typed intent buyer_return; Event detail event_link), never a retry loop; R94-2 one 5 s budget per read (detail, availability, sessions), overrun -> Sunucuya ulaşılamıyor, Çevrimdışısın only when NetInfo reports offline (new dependency @react-native-community/netinfo 11.4.1); R94-1 rows 5/5 (34 cells: faked 401 7/7, real 401 expired JWT 5/5, refresh succeeds 7/7, refresh fails -> sign-in 6/6, after sign-in -> same route 4/4), R94-2 rows 3/3 (11 cells: 2 s/request opens 4/4, one read 6 s -> unreachable not offline 5/5, OS offline -> offline 2/2), matrix 48/48 (24/24 in-app + 24/24 deep link), offline 4/4; unit 54/54, suite worktree 952/952 (archive 940/952 = base set, same 12), behaviour 22/24 (B2 declared) + 10/10, e2e 10/10 x2, narrow 8/8 (+10/10 closed-sale + session-picker), expo export ios/android EXIT 0; 17 declared deviations, OQ-D8-R4-1..6; D-8 REPAIRED, node pointer REVIEW-96; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201."
+    },
+    {
+      "at": "2026-10-21T18:38:24.000Z",
+      "kind": "JF027_D10_PHASE1_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-10 brief; pending-record Owner rulings D-OQ-D8-BATCH-1 / D-CLOSED-SALE-1D / D-10-PARALLEL as given; 0 sub-agents)",
+      "reason": "JF027-D-10 phase 1 (pre-rebase) implemented at Mobile d10 b0dcef63 (7238b028 + 8 commits, 0 sub-agents; parallel with D-8-R4, rule D-10-PARALLEL: lib/sale-state-read.ts and the 401 / budget paths untouched): closed reason (D-CLOSED-SALE-1D) yes (matrix 52/52: 48 cells + 4 sales-closed rows = 24 cells), Home empty feed yes (H1), session badge yes (SB1), bell fill yes in code (unit D10-4; rendered row BF1 not reachable, OQ-D10-1), DM slot none (DM1), R84 P3 0 done, P4 listed 4 (R84-6, R84-7, R84-8, R84-9), free-tier pin yes (D2-2f behaviour + mutant); matrix 52/52, new rows H1 / SB1 / DM1 3/3 reachable (BF1 declared not reachable); unit D-10 6/6, D-8 47/47, D-2 42/42, suite worktree 951/951, archive 939/951 = base set (12), behaviour 22/24 (B2 declared) + 10/10, e2e 10/10 x2, narrow 8/8 + 10/10, expo export android + ios EXIT 0; 16 declared deviations, OQ-D10-1..5; new node D-10 (+d-10), node pointer \"D-10 (phase 2)\" (rebase onto the D-8-R4 head after review 96); track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201."
     }
   ],
   "delegated_decision_policy": {
@@ -263739,6 +263830,14 @@
       "kind": "REPAIR_RECORDED",
       "detail": "D-8-R4 repaired (Mobile d8 eacef31d, REPAIRED · awaiting review 96); D-8 node pointer REVIEW-96; track pointers and execution checkpoint unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-r4-20261021/TASK_RECORD_JF027_D8_R4.md"
+    },
+    {
+      "at": "2026-10-21T18:38:24.000Z",
+      "previous": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
+      "current": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-10 phase 1 implemented (Mobile d10 b0dcef63, IMPLEMENTED (phase 1, pre-rebase) · awaiting D-8-R4 head); new node D-10, node pointer D-10 (phase 2); track pointers and execution checkpoint unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-10-20261021/TASK_RECORD_JF027_D10.md"
     }
   ],
   "next_checkpoint": {
@@ -280432,5 +280531,6 @@
   "updated_at_before_20261021_review94": "2026-10-21T14:21:43.000Z",
   "updated_at_before_20261021_d_8_accept": "2026-10-21T15:49:23.000Z",
   "updated_at_before_20261021_p7_r1": "2026-10-21T16:07:58.000Z",
-  "updated_at_before_20261021_d_8_r4": "2026-10-21T17:51:57.000Z"
+  "updated_at_before_20261021_d_8_r4": "2026-10-21T17:51:57.000Z",
+  "updated_at_before_20261021_d_10": "2026-10-21T18:02:35.000Z"
 }
