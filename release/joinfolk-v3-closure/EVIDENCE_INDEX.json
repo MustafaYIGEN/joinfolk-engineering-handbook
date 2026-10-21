@@ -83389,6 +83389,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; steps 6 (signed playback) and 7 (paid path) moved to S-DE-B by D-SDE-A-READY; Storage object files not carried; SMTP built-in mailer; https staging origin + Mobile staging env value are phase C; PRODUCTION NOT_APPLIED for migrations 121-201"
+    },
+    {
+      "evidence_id": "EV-JF027-P5R1-REVIEW90-20261021",
+      "class": "INDEPENDENT_REVIEW+OWN_CHAIN_BOTH+TEST_ONLY_SUBSTITUTE_CHAIN+OWN_PROBES+HTTP_PROBES+BEHAVIOUR_BATTERY_BOTH+TIMING_BOTH+028E_BATTERY_BOTH+CONTRACTS+CLIENT_GREP",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review90-20261021/INDEPENDENT_REVIEW_90.md",
+      "sha256": "E715640EBA31E56C3541B250483C549348AB5B8C2493F9881A9A592FE4A63810",
+      "observed_at": "2026-10-21T11:42:04.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review90-20261021/scripts (P5-R1 harness ported by port_r90.py + edit_stack_up_r90.py + edit_port_fixes_r90.py: run_skip_r90.sh, run_sub_r90.sh, battery_behaviour_p5r1.sh, battery_timing_p5r1.sh, battery_028e_p5r1.sh, contracts_p5r1.sh, locksets_p5r1.sh, catalog_chains_p5r1.py, behaviour_cells_p5r1.py, p201/storage_suspension_http_proof.sh; own: r90/probe_201_r90.sql, r90/http_extra_r90.sh, r90/strip169_plants_r90.sh, client_event_writes_r90.py, widen_check_r90.py, widen_semantic_r90.py; ledger_review90.py --dry-run first); logs under C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review90-20261021/logs",
+      "exit_code": 0,
+      "scope": "JF027-P5-R1 at Platform p5 9f872e3a (04aea419 + 3 commits); own disposable stacks r90-skip-* / r90-sub-* / r90-hx-* / r90-hy-* (stopped, not removed); p5-platform worktree, Mobile d8-mobile 04d8ad2c and Web d5-web 5e255284 read only; the P5 stacks not touched",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_90.md": "E87675B6E075E89D9901B48F85441677ADA6A8180F6B7CA211E81D3293E73F38",
+        "VERDICT_R90.json": "36192092D3882C3A8EDF21EC057EA853E22012BDF131D4B6A5B0FC53B8D86F5A",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "local disposable stacks (PostgreSQL 17.6.1.167, GoTrue v2.196.0, PostgREST v16.2, Storage API v1.77.0); hosted Supabase not touched; Realtime and Edge Functions not probed; clients read by git grep at the pinned commits, not run"
     }
   ],
   "source_references": [
@@ -83880,8 +83900,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P5_R1_REPAIRED_REVIEW_90_NEXT_P_9f872e3a",
-  "updated_at": "2026-10-21T11:10:47.000Z",
+  "execution_checkpoint": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
+  "updated_at": "2026-10-21T11:42:04.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -84099,5 +84119,7 @@
   "execution_checkpoint_before_20261021_p5r1": "JF027_P5_REVIEW86_REPAIR_REQUIRED_P_04aea419",
   "updated_at_before_20261021_review91": "2026-10-21T08:48:05.000Z",
   "updated_at_before_20261021_d_8_r2": "2026-10-21T09:35:02.000Z",
-  "updated_at_before_20261021_s_de_a": "2026-10-21T11:06:28.000Z"
+  "updated_at_before_20261021_s_de_a": "2026-10-21T11:06:28.000Z",
+  "updated_at_before_20261021_review90": "2026-10-21T11:10:47.000Z",
+  "execution_checkpoint_before_20261021_review90": "JF027_P5_R1_REPAIRED_REVIEW_90_NEXT_P_9f872e3a"
 }
