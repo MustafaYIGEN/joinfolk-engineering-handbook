@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T12:16:08.000Z",
+  "updated_at": "2026-10-21T12:17:09.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33774,6 +33774,13 @@
           "status": "OPEN",
           "reason": "JF027-S-DE-B (0 sub-agents): rehearsal of Packet C PC-IN-2 on the staging clone (D-SDE-B-TRAIN). Pre-train dump 35,732,740 B (sha256 2B29C66F...68DA0, outside the evidence). The train from head 20260917120027 is manifest #45-#201 (157 migrations, pins match). #45-#86 applied in 1:10.29 (psql per file + ledger row; the runbook has no mode below 129). #87 20261103150000 refused: JF010_AUTHORITY_PREIMAGE_DRIFT public._is_event_participant_or_host(uuid,uuid) 4e629863 (the pin 00bc09c1 is the Baseline V3 mojibake body; production has the correct UTF-8 body; 21 function + 16 policy pins of #87 differ). STOP, database kept at head 20261103140000, no repair. Operator steps, gate positions, post-train proof, playback, paid path and Ops smoke not reached; gates run read-only at the stop as inventory (gate 2: DRIFT_STOP on 3 ticket functions). Functions 13/13 active, RPCs 20/53. Node S-DE TRAIN_FAILED at 20261103150000 (#87) · 42/157 applied · playback + paid path not run, pointer S-DE-C (brief; OQ-SDE-B-6); track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-b-20261021/TASK_RECORD_JF027_SDE_B.md"
+        },
+        {
+          "at": "2026-10-21T12:17:09.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-P6-RULINGS recorded (4 Owner decisions: D-OQ-P5-BATCH-1, D-P6-SCOPE-1C, D-P6-SCOPE-1D, D-P6-SCOPE-2): D-OQ-P5-BATCH-1 disposes the 19 OQs of OWNER_QUEUE_P5.md (closed 4, P6 6, S-DE-B 2, S-PW 1, Packet C 2, post-launch 4); D-P6-SCOPE-2 consolidates P6 (202 additive; 203 retire = P6-B after D-8-ACCEPT); new P6 node p6_platform_20261021_p6_rulings \"RULED · awaiting P6 brief\", node pointer P6; P5 node +p6-rulings (status unchanged); AE / S / D / global pointers unchanged; POST_LAUNCH.md created with 4 items; task status unchanged; PRODUCTION NOT_APPLIED for migrations 121–201.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-rulings-20261021/OWNER_DECISIONS_P6_RULINGS.md"
         }
       ],
       "execution_subgates": [
@@ -49991,7 +49998,7 @@
       "p5_platform_20261020_p5_rulings": {
         "at": "2026-10-20T16:56:20.000Z",
         "date": "2026-10-20",
-        "node": "P5 +p5 +review-86 +p5-r1 +review-90 +p5-accept",
+        "node": "P5 +p5 +review-86 +p5-r1 +review-90 +p5-accept +p6-rulings",
         "packet": "JF027-P5 (AE track): three forward-only migrations 197-199 on Platform p4 ea73673c + a test-only commit (R83-1) + a doc commit (R83-3)",
         "status": "ACCEPTED (Owner) · 9f872e3a · migrations 197–201",
         "ruled_by": "JF027-P5-RULINGS (records track)",
@@ -50252,6 +50259,40 @@
           "production": "PRODUCTION NOT_APPLIED for migrations 121–201",
           "pass_is_not_closure": "implementer and reviewer PASS were not closure; D-P5-OWNER-ACCEPTANCE is",
           "task_status_note": "JF-CLOSE-027 stays OPEN"
+        },
+        "node_before_20261021_p6_rulings": "P5 +p5 +review-86 +p5-r1 +review-90 +p5-accept",
+        "p6-rulings": {
+          "at": "2026-10-21T12:17:09.000Z",
+          "date": "2026-10-21",
+          "packet": "JF027-P6-RULINGS (AE track, records session)",
+          "decisions": [
+            "D-OQ-P5-BATCH-1",
+            "D-P6-SCOPE-1C",
+            "D-P6-SCOPE-1D",
+            "D-P6-SCOPE-2"
+          ],
+          "brief": "C:/dev/jf-briefs/P6-RULINGS.md",
+          "brief_sha256": "EE06DEC6A196C03ACB4CCC7DE5B944A3DD7EB4965ACCB760E577F7B678F52AB4",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-rulings-20261021/OWNER_DECISIONS_P6_RULINGS.md",
+          "record_sha256": "AB0959CDB0BEDF3E96FEA14270FCCC0D46E129B7A90227C7C0C48A67C1E18E31",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-rulings-20261021",
+          "evidence_id": "EV-JF027-P6-RULINGS-20261021",
+          "owner_queue": {
+            "file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_QUEUE_P5.md",
+            "sha256": "721D124CA5ADDA5CF75DCAFB18A41701501F16C9A8F9FF4A347141502669E4A8",
+            "rows": 19
+          },
+          "dispositions_count": {
+            "closed": 4,
+            "P6": 6,
+            "S-DE-B": 2,
+            "S-PW": 1,
+            "Packet C": 2,
+            "post-launch": 4
+          },
+          "status_note": "P5 status unchanged (ACCEPTED (Owner) · 9f872e3a · migrations 197–201)",
+          "next": "P6 node p6_platform_20261021_p6_rulings",
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–201"
         }
       },
       "d_2_r1_20261020_d_2_r1": {
@@ -50582,7 +50623,8 @@
         "evidence_id": "EV-JF027-D8-RULINGS-20261020",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–200",
         "scope_1a_20261021_d5_accept": "D-P6-SCOPE-1A (D-5-ACCEPT, inside D-R87-RATINGS): migration 201 also adds target_media_id to ops_list_reports_v1, so the Ops media report count (R87-3 / OQ-D5-R1-1) can show. P6 status unchanged.",
-        "scope_1b_1e_1f_20261021_p5_accept": "P5-ACCEPT: D-P6-SCOPE-1B (P6 additive = 202 `20270219120000`, retire = 203 `20270220120000`; the 201 / 202 numbers in this node's migrations leaf read 202 / 203), D-P6-SCOPE-1E (cloudflare-stream.ts:25 / :75 errReasonCode -> errorReasonCode), D-P6-SCOPE-1F (state:169 strip only on authenticated-role policies + [r90-1] plant), D-EVENTS-GRANT-1 (202 grants its new client-written events columns + state:202 pin of the events UPDATE column list; PC-IN-3). Base = accepted P5 head 9f872e3a. P6 status unchanged."
+        "scope_1b_1e_1f_20261021_p5_accept": "P5-ACCEPT: D-P6-SCOPE-1B (P6 additive = 202 `20270219120000`, retire = 203 `20270220120000`; the 201 / 202 numbers in this node's migrations leaf read 202 / 203), D-P6-SCOPE-1E (cloudflare-stream.ts:25 / :75 errReasonCode -> errorReasonCode), D-P6-SCOPE-1F (state:169 strip only on authenticated-role policies + [r90-1] plant), D-EVENTS-GRANT-1 (202 grants its new client-written events columns + state:202 pin of the events UPDATE column list; PC-IN-3). Base = accepted P5 head 9f872e3a. P6 status unchanged.",
+        "superseded_by_20261021_p6_rulings": "P6-RULINGS: the live P6 node is p6_platform_20261021_p6_rulings (status \"RULED · awaiting P6 brief\", D-P6-SCOPE-2 consolidated scope; 202 = additive P6, 203 = retire P6-B after D-8-ACCEPT). This node's status and migrations leaves are left as written (history)."
       },
       "d_5_20261020_d_5": {
         "at": "2026-10-20T19:28:49.000Z",
@@ -52325,6 +52367,182 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
+      },
+      "p6_platform_20261021_p6_rulings": {
+        "node": "P6",
+        "status": "RULED · awaiting P6 brief",
+        "pointer": "P6",
+        "at": "2026-10-21T12:17:09.000Z",
+        "date": "2026-10-21",
+        "ruled_by": "JF027-P6-RULINGS (records track)",
+        "packet": "JF027-P6 (AE track): migration 202 `20270219120000` (additive) on the accepted P5 head 9f872e3a; 203 `20270220120000` (retire) is P6-B, a separate implementer brief, implemented and applied only after D-8-ACCEPT",
+        "scope_decision": "D-P6-SCOPE-2",
+        "scope_text": "**D-P6-SCOPE-2** — consolidated P6 scope (supersedes nothing; collects D-P6-SCOPE, -1A..-1F, D-EVENTS-GRANT-1, D-OQ-P5-BATCH-1 items 6, 9, 11, 14, 16, 17):\n- **Migration 202 `20270219120000` (additive)**: the D-P6-SCOPE list (feed price/cursor, report context ids, city counts, uploader identity, venue count, scan role + check-in fields, v5 `section_key` + `sale_state`, ticket `section_label`, 199 accepts `stream:<uid>`, `target_media_id` in `ops_list_reports_v1`, grants for every new `events` column) + batch items 6 (audit `reason`), 9 (notice class), 11 (cover-time range), 16 (prior `banned_until`), 17 (`gotrue_banned_until`).\n- **Pins / preflight**: D-P6-SCOPE-1F (state:169 strip only for `authenticated` policies + `[r90-1]` plant); D-EVENTS-GRANT-1 pin (events UPDATE column list, state:202); batch item 14 (`ops_required` class).\n- **Functions**: D-P6-SCOPE-1E (`cloudflare-stream.ts:25/:75`).\n- **Runbook**: PC-IN-3 (grant rule), PC-IN-2 notes (201 prelude lock; vault precondition before 198), PC-OPS-4 already recorded.\n- **Migration 203 `20270220120000` (retire)**: as D-P6-SCOPE defines; **implemented and applied only after D-8-ACCEPT** (Mobile no longer calls the retired functions). P6 delivers 202 first (`P6` packet); 203 is `P6-B`, a separate implementer brief.\n- Out of scope: OPS-REALTIME-1, OPS-ITEM10-1, OPS-NOTICE-1, PERF-FEED-1 (post-launch register `POST_LAUNCH.md` in the handbook release folder — create it if absent, one line each).",
+        "decisions": [
+          "D-P6-SCOPE",
+          "D-P6-SCOPE-1A",
+          "D-P6-SCOPE-1B",
+          "D-P6-SCOPE-1C",
+          "D-P6-SCOPE-1D",
+          "D-P6-SCOPE-1E",
+          "D-P6-SCOPE-1F",
+          "D-EVENTS-GRANT-1",
+          "D-OQ-P5-BATCH-1",
+          "D-P6-SCOPE-2"
+        ],
+        "base": "Platform p5 9f872e3a (accepted P5 head, D-P5-OWNER-ACCEPTANCE)",
+        "migrations": {
+          "202": "20270219120000 additive: the D-P6-SCOPE list + D-OQ-P5-BATCH-1 items 6 (audit reason), 9 (notice class), 11 (cover-time range), 16 (prior banned_until), 17 (gotrue_banned_until); -1C sale_state, -1D stream:<uid>",
+          "203": "20270220120000 retire (D-P6-SCOPE / D-P4-RETIRE-1A): P6-B, separate implementer brief, after D-8-ACCEPT"
+        },
+        "pins_preflight": [
+          "D-P6-SCOPE-1F (state:169 strip only for authenticated policies + [r90-1] plant)",
+          "D-EVENTS-GRANT-1 pin (events UPDATE column list, state:202)",
+          "D-OQ-P5-BATCH-1 item 14: 028E class ops_required (OPS_REQUIRED P0001) for the six P5 Ops RPCs; ops_mfa_only stays for the MFA-gated set"
+        ],
+        "functions": "D-P6-SCOPE-1E (cloudflare-stream.ts:25 / :75)",
+        "runbook": "PC-IN-3 (grant rule); PC-IN-2 notes (201 prelude lock, expected <= 10 s; vault entries of 20260711154500 before 198); PC-OPS-4 already recorded",
+        "oq_routed_p6": [
+          "OQ-P5-R1-8",
+          "OQ-P5-1",
+          "OQ-P5-5",
+          "OQ-P5-11",
+          "OQ-P5-14",
+          "OQ-P5-15"
+        ],
+        "oq_dispositions": {
+          "OQ-P5-R1-1": {
+            "row": 1,
+            "item": 1,
+            "bucket": "closed",
+            "note": "accepted as built. Closed"
+          },
+          "OQ-P5-R1-2": {
+            "row": 2,
+            "item": 2,
+            "bucket": "closed",
+            "note": "covered by D-EVENTS-GRANT-1 / PC-IN-3. Closed"
+          },
+          "OQ-P5-R1-5": {
+            "row": 3,
+            "item": 3,
+            "bucket": "post-launch",
+            "note": "accepted and documented; post-launch OPS-REALTIME-1; no P6 work"
+          },
+          "OQ-P5-R1-6": {
+            "row": 4,
+            "item": 4,
+            "bucket": "S-PW",
+            "note": "covered by D-R90-RATINGS R90-3; the work is S-PW (Web). Closed"
+          },
+          "OQ-P5-R1-7": {
+            "row": 5,
+            "item": 5,
+            "bucket": "closed",
+            "note": "policy confirmed (pseudonymization removes the reporter in every status, intended); no item10 change"
+          },
+          "OQ-P5-R1-8": {
+            "row": 6,
+            "item": 6,
+            "bucket": "P6",
+            "note": "P6 202 audit reason"
+          },
+          "OQ-P5-R1-9": {
+            "row": 7,
+            "item": 7,
+            "bucket": "Packet C",
+            "note": "accepted for the Packet C window; PC-IN-2 note"
+          },
+          "OQ-P5-R1-10": {
+            "row": 8,
+            "item": 8,
+            "bucket": "S-DE-B",
+            "note": "settled by S-DE-B (TRAIN_FAILED for privilege -> P6 fix)"
+          },
+          "OQ-P5-1": {
+            "row": 9,
+            "item": 9,
+            "bucket": "P6",
+            "note": "P6 202 non-optional notice class"
+          },
+          "OQ-P5-2": {
+            "row": 10,
+            "item": 8,
+            "bucket": "S-DE-B",
+            "note": "settled by S-DE-B (with OQ-P5-R1-10)"
+          },
+          "OQ-P5-4": {
+            "row": 11,
+            "item": 10,
+            "bucket": "Packet C",
+            "note": "keep; Packet C vault precondition (PC-IN-2), rehearsed in S-DE-B"
+          },
+          "OQ-P5-5": {
+            "row": 12,
+            "item": 11,
+            "bucket": "P6",
+            "note": "P6 202 COVER_TIME_OUT_OF_RANGE"
+          },
+          "OQ-P5-6": {
+            "row": 13,
+            "item": 5,
+            "bucket": "post-launch",
+            "note": "Ops actors not pseudonymized; post-launch OPS-ITEM10-1"
+          },
+          "OQ-P5-7": {
+            "row": 14,
+            "item": 12,
+            "bucket": "post-launch",
+            "note": "no distinct type before launch; post-launch OPS-NOTICE-1"
+          },
+          "OQ-P5-10": {
+            "row": 15,
+            "item": 13,
+            "bucket": "post-launch",
+            "note": "post-launch PERF-FEED-1"
+          },
+          "OQ-P5-11": {
+            "row": 16,
+            "item": 14,
+            "bucket": "P6",
+            "note": "P6 202 + pins (ops_required class)"
+          },
+          "OQ-P5-12": {
+            "row": 17,
+            "item": 15,
+            "bucket": "closed",
+            "note": "intended. Closed"
+          },
+          "OQ-P5-14": {
+            "row": 18,
+            "item": 16,
+            "bucket": "P6",
+            "note": "P6 202 prior banned_until"
+          },
+          "OQ-P5-15": {
+            "row": 19,
+            "item": 17,
+            "bucket": "P6",
+            "note": "row authoritative; P6 202 gotrue_banned_until (console S-PW)"
+          }
+        },
+        "out_of_scope_post_launch": [
+          "OPS-REALTIME-1",
+          "OPS-ITEM10-1",
+          "OPS-NOTICE-1",
+          "PERF-FEED-1"
+        ],
+        "post_launch_register": "C:/dev/joinfolk-engineering-handbook/release/joinfolk-v3-closure/POST_LAUNCH.md",
+        "next": "P6 implementer brief (Owner)",
+        "brief": "C:/dev/jf-briefs/P6-RULINGS.md",
+        "brief_sha256": "EE06DEC6A196C03ACB4CCC7DE5B944A3DD7EB4965ACCB760E577F7B678F52AB4",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-rulings-20261021/OWNER_DECISIONS_P6_RULINGS.md",
+        "record_sha256": "AB0959CDB0BEDF3E96FEA14270FCCC0D46E129B7A90227C7C0C48A67C1E18E31",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-rulings-20261021",
+        "evidence_id": "EV-JF027-P6-RULINGS-20261021",
+        "sde_b_state": "S-DE-B (handbook def64b71, written after P5-ACCEPT) ended TRAIN_FAILED at #87 `20261103150000` (JF010_AUTHORITY_PREIMAGE_DRIFT, 42/157 applied); the train did not reach 200 / 201, so the privilege proofs of item 8 (OQ-P5-R1-10 + OQ-P5-2) and the vault rehearsal of item 10 are still pending the S-DE-B re-run. Item 8 is recorded verbatim; its \"TRAIN_FAILED at 200/201 for a privilege reason -> P6 fix\" condition has not been reached either way.",
+        "supersedes_node": "p6_platform_20261020_d8_rulings (its status / migrations leaves are history; numbering per D-P6-SCOPE-1B)",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–201"
       }
     },
     {
@@ -135426,6 +135644,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-DE-B brief; pending-record Owner rulings D-SDE-B-TRAIN / D-SDE-B-GATES / D-SDE-B-OPS as given; 0 sub-agents)",
       "reason": "JF027-S-DE-B (0 sub-agents): rehearsal of Packet C PC-IN-2 on the staging clone (D-SDE-B-TRAIN). Pre-train dump 35,732,740 B (sha256 2B29C66F...68DA0, outside the evidence). The train from head 20260917120027 is manifest #45-#201 (157 migrations, pins match). #45-#86 applied in 1:10.29 (psql per file + ledger row; the runbook has no mode below 129). #87 20261103150000 refused: JF010_AUTHORITY_PREIMAGE_DRIFT public._is_event_participant_or_host(uuid,uuid) 4e629863 (the pin 00bc09c1 is the Baseline V3 mojibake body; production has the correct UTF-8 body; 21 function + 16 policy pins of #87 differ). STOP, database kept at head 20261103140000, no repair. Operator steps, gate positions, post-train proof, playback, paid path and Ops smoke not reached; gates run read-only at the stop as inventory (gate 2: DRIFT_STOP on 3 ticket functions). Functions 13/13 active, RPCs 20/53. Node S-DE TRAIN_FAILED at 20261103150000 (#87) · 42/157 applied · playback + paid path not run, pointer S-DE-C (brief; OQ-SDE-B-6); track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201."
+    },
+    {
+      "at": "2026-10-21T12:17:09.000Z",
+      "kind": "JF027_P6_RULINGS_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P6-RULINGS brief, RECORDS SESSION): D-OQ-P5-BATCH-1, D-P6-SCOPE-1C, D-P6-SCOPE-1D, D-P6-SCOPE-2",
+      "reason": "D-OQ-P5-BATCH-1 (19 dispositions), D-P6-SCOPE-1C / -1D (from the D-8-R1 / D-8-R2 Step 0 blocks), D-P6-SCOPE-2 recorded; D-OQ-P5-BATCH OWNER_QUESTIONS_OPEN -> OWNER_DECISION_RECORDED (before-copy); new P6 node; P5 node +p6-rulings; no pointer, G6, accepted-head or task status change; PRODUCTION NOT_APPLIED for migrations 121–201."
     }
   ],
   "delegated_decision_policy": {
@@ -153073,7 +153301,7 @@
     },
     {
       "id": "D-OQ-P5-BATCH",
-      "status": "OWNER_QUESTIONS_OPEN",
+      "status": "OWNER_DECISION_RECORDED",
       "at": "2026-10-21T11:55:22.000Z",
       "date": "2026-10-21",
       "author": "Owner",
@@ -153082,7 +153310,9 @@
       "task": "JF-CLOSE-027",
       "track": "AE",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md",
-      "record_sha256": "9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2"
+      "record_sha256": "9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2",
+      "status_before_20261021_p6_rulings": "OWNER_QUESTIONS_OPEN",
+      "ruled_by_20261021_p6_rulings": "D-OQ-P5-BATCH-1 (P6-RULINGS, 2026-10-21): all 19 queued questions disposed (closed 4, P6 6, S-DE-B 2, S-PW 1, Packet C 2, post-launch 4); record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-rulings-20261021/OWNER_DECISIONS_P6_RULINGS.md"
     },
     {
       "id": "D-027-D-8-REVIEW92",
@@ -153123,6 +153353,58 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review92-20261021/INDEPENDENT_REVIEW_92.md"
+    },
+    {
+      "id": "D-OQ-P5-BATCH-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T12:17:09.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P6-RULINGS brief §2 lines 16-34, verbatim)",
+      "decision": "**D-OQ-P5-BATCH-1** — dispositions of the 19 queued questions:\n1. OQ-P5-R1-1 → **accepted as built**: actor + reason live in `event_ops_unpublish_v1`; `events.ops_unpublished_at` stays a timestamp; no boolean; clients derive `removed_by_ops` from it. Closed.\n2. OQ-P5-R1-2 → covered by D-EVENTS-GRANT-1 / PC-IN-3. Closed.\n3. OQ-P5-R1-5 → **accepted and documented**: a suspended user's live token is refused by PostgREST (`db_pre_request`) and therefore by every Edge function that reads as the user; a Realtime `postgres_changes` subscription opened before suspension may stay alive ≤ 1 h. Post-launch item `OPS-REALTIME-1` (Realtime authorization check on suspension). No P6 work.\n4. OQ-P5-R1-6 → covered by D-R90-RATINGS R90-3 (S-PW). Closed.\n5. OQ-P5-R1-7 + OQ-P5-6 → **policy**: item10 pseudonymization of a deleted *user* removes that user as reporter on all its reports in every status (intended). Ops actor columns (`event_ops_unpublish_v1.unpublished_by`, `auth_user_suspensions_v1.suspended_by / lifted_by`) are an audit trail of staff accounts and are **not** pseudonymized by item10. No item10 change before launch; post-launch item `OPS-ITEM10-1` (what happens when a staff account itself is deleted).\n6. OQ-P5-R1-8 → **P6 202**: `ops_audit_log_v1` returns a `reason` column (from `event_ops_unpublish_v1` for unpublish rows, from the suspension row for suspend rows, NULL otherwise). Ops-only.\n7. OQ-P5-R1-9 → **accepted for Packet C**: 201's `storage.objects` ACCESS EXCLUSIVE prelude (≤ 10 s under load) is run inside the Packet C window; PC-IN-2 gains the note \"Storage API requests wait during 201's prelude; expected ≤ 10 s\". No code change.\n8. OQ-P5-R1-10 + OQ-P5-2 → **settled by S-DE-B**: the staging train uses the same hosted apply role and command as Packet C; `ALTER POLICY` on `storage.objects`, the `events` column grants, `ALTER ROLE authenticator SET pgrst.db_pre_request`, and the Ops RPCs' `auth.users.banned_until` updates are proven there. S-DE-B result `TRAIN_FAILED` at 200/201 for a privilege reason → P6 fix; otherwise closed.\n9. OQ-P5-1 → **yes, bypass**: `content_moderated` is an account/safety notice, not social. **P6 202** classes it with the existing non-optional notice class (the one account/security notices use); if no such class exists, 202 adds `push_account` which the user's social toggle does not silence. Mobile copy unchanged.\n10. OQ-P5-4 → **keep**: 198 schedules missing jobs (idempotent apply). Precondition for Packet C: the vault entries of `20260711154500` exist and point at production URLs/secrets **before** 198 runs (PC-IN-2 precondition check, rehearsed in S-DE-B with staging values).\n11. OQ-P5-5 → **yes**: **P6 202** makes 199's function refuse a cover time greater than the stored duration when the duration is known (`P0001 COVER_TIME_OUT_OF_RANGE`); accepts any value when duration is NULL.\n12. OQ-P5-7 → **no distinct type before launch**: holders of an Ops-unpublished Event get the existing `event_cancelled` notice and copy. Post-launch item `OPS-NOTICE-1`.\n13. OQ-P5-10 → post-launch performance item `PERF-FEED-1` (`get_participant_photos_feed_v3`, 2 000-media Event). Not P6.\n14. OQ-P5-11 → **P6 202 + pins**: 028E gains class `ops_required` (asserts `OPS_REQUIRED` P0001 for a non-Ops caller) and the P5 Ops RPCs (`ops_suspend_user_v1`, `ops_unsuspend_user_v1`, `ops_unpublish_event_v1`, `ops_audit_log_v1`, `ops_list_reports_v1`, `ops_moderate_media_v1`) are assigned to it; `no_protected_output` is **not** acceptable for RPCs that return events data. `ops_mfa_only` stays for the MFA-gated set.\n15. OQ-P5-12 → **intended**: one `content_moderated` notice per media item, every `warn_uploader` audited. Closed.\n16. OQ-P5-14 → **P6 202** (reviewer's suggestion adopted): the suspension row stores the prior `auth.users.banned_until`; `ops_unsuspend_user_v1` restores it if still in the future, else clears it.\n17. OQ-P5-15 → **row authoritative**: a GoTrue admin unban that clears the sentinel while the suspension row is active does not lift the suspension (`db_pre_request` reads the row). **P6 202**: the Ops suspension read returns `gotrue_banned_until` next to the row so the console can show the mismatch; the console rendering is S-PW.\n(Rows 18–19 of the queue are OQ-P5-14 and OQ-P5-15 above; the queue's row 5 and row 13 are ruled together in item 5.)\nQueue: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_QUEUE_P5.md SHA-256 721D124CA5ADDA5CF75DCAFB18A41701501F16C9A8F9FF4A347141502669E4A8 (19 rows). Dispositions by row (one primary bucket per row; the record states the rule): closed 4, P6 6, S-DE-B 2, S-PW 1, Packet C 2, post-launch 4.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-rulings-20261021/OWNER_DECISIONS_P6_RULINGS.md",
+      "record_sha256": "AB0959CDB0BEDF3E96FEA14270FCCC0D46E129B7A90227C7C0C48A67C1E18E31"
+    },
+    {
+      "id": "D-P6-SCOPE-1C",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T12:17:09.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P6-RULINGS brief §2 line 36, verbatim)",
+      "decision": "**D-P6-SCOPE-1C** (record from D-8-R1 §Step 0): P6 202 gives `get_seat_availability_v5` (and its ticket-sales siblings) an explicit `sale_state` (`open | closed | cancelled | not_found`); clients read it when present and keep `resolveSaleState` (D-CLOSED-SALE-1) as the fallback.\nSource (D-8-R1 brief line 10, SHA-256 CD70D9DB42873D995324FA99AE01E9CB5A8C64E8B9599B91B5274073F3041A15), verbatim:\n- **R88-1 (P2) → fix** in `lib/seat-availability-read.ts`: v5's `EVENT_NOT_FOUND` for an Event that is **not on sale** (ended, cancelled, sales closed, draft the viewer may still see) is a **closed-sale state**, not an error: the ticket module renders \"Satış kapandı\" (or the held-ticket view for holders) with no retry; a genuine missing Event (detail read also fails) stays an error. Rows: holder opens an ended Event → module normal, no error; stranger opens ended Event → \"Satış kapandı\"; nonexistent id → error. **D-P6-SCOPE-1C**: P6 202 gives v5 an explicit `sale_state` (`open | closed | not_found`) so the client stops inferring; the client reads it when present (probe).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-rulings-20261021/OWNER_DECISIONS_P6_RULINGS.md",
+      "record_sha256": "AB0959CDB0BEDF3E96FEA14270FCCC0D46E129B7A90227C7C0C48A67C1E18E31"
+    },
+    {
+      "id": "D-P6-SCOPE-1D",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T12:17:09.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P6-RULINGS brief §2 line 37, verbatim)",
+      "decision": "**D-P6-SCOPE-1D** (record from D-8-R1 §Step 0, form per OQ-R91-1): P6 202 makes `attach_poster_video_v1` (199) accept `stream:<uid>` references without touching duration/thumbnail.\nSource (D-8-R1 brief line 11, SHA-256 CD70D9DB42873D995324FA99AE01E9CB5A8C64E8B9599B91B5274073F3041A15), verbatim:\n- **R88-2 (P3) → carry to P6 + declare**: `attach_poster_video_v1` (199) refuses `stream:` references, which is the only form our videos have. **D-P6-SCOPE-1D**: P6 202 makes 199's function accept `stream:<uid>` without touching duration/thumbnail (R88-5). The client keeps its call behind the 199/202 probe; B2 row expected to fail on 04aea419 and pass after 202 (declared).\nForm (OQ-R91-1, D-8-R2 brief line 18, SHA-256 FD630107307E9062691CC4C86D60932B3AB1E1F815F19E4ECA05B09D3ADC75F9), verbatim:\n- **OQ-R91-1 (202 link format)**: the client passes **`stream:<uid>`** (the Cloudflare Stream UID); `stream:event:<id>` is dropped. D-P6-SCOPE-1D is read with that form. Client change here (string only; still refused on 04aea419, declared).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-rulings-20261021/OWNER_DECISIONS_P6_RULINGS.md",
+      "record_sha256": "AB0959CDB0BEDF3E96FEA14270FCCC0D46E129B7A90227C7C0C48A67C1E18E31"
+    },
+    {
+      "id": "D-P6-SCOPE-2",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T12:17:09.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P6-RULINGS brief §2 lines 39-45, verbatim)",
+      "decision": "**D-P6-SCOPE-2** — consolidated P6 scope (supersedes nothing; collects D-P6-SCOPE, -1A..-1F, D-EVENTS-GRANT-1, D-OQ-P5-BATCH-1 items 6, 9, 11, 14, 16, 17):\n- **Migration 202 `20270219120000` (additive)**: the D-P6-SCOPE list (feed price/cursor, report context ids, city counts, uploader identity, venue count, scan role + check-in fields, v5 `section_key` + `sale_state`, ticket `section_label`, 199 accepts `stream:<uid>`, `target_media_id` in `ops_list_reports_v1`, grants for every new `events` column) + batch items 6 (audit `reason`), 9 (notice class), 11 (cover-time range), 16 (prior `banned_until`), 17 (`gotrue_banned_until`).\n- **Pins / preflight**: D-P6-SCOPE-1F (state:169 strip only for `authenticated` policies + `[r90-1]` plant); D-EVENTS-GRANT-1 pin (events UPDATE column list, state:202); batch item 14 (`ops_required` class).\n- **Functions**: D-P6-SCOPE-1E (`cloudflare-stream.ts:25/:75`).\n- **Runbook**: PC-IN-3 (grant rule), PC-IN-2 notes (201 prelude lock; vault precondition before 198), PC-OPS-4 already recorded.\n- **Migration 203 `20270220120000` (retire)**: as D-P6-SCOPE defines; **implemented and applied only after D-8-ACCEPT** (Mobile no longer calls the retired functions). P6 delivers 202 first (`P6` packet); 203 is `P6-B`, a separate implementer brief.\n- Out of scope: OPS-REALTIME-1, OPS-ITEM10-1, OPS-NOTICE-1, PERF-FEED-1 (post-launch register `POST_LAUNCH.md` in the handbook release folder — create it if absent, one line each).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-rulings-20261021/OWNER_DECISIONS_P6_RULINGS.md",
+      "record_sha256": "AB0959CDB0BEDF3E96FEA14270FCCC0D46E129B7A90227C7C0C48A67C1E18E31"
     }
   ],
   "scope_dispositions": [
@@ -268105,7 +268387,8 @@
         "check_id_before_20261021_p5_accept": "P5-ACCEPT",
         "scope_before_20261021_p5_accept": "P5-ACCEPT: Owner acceptance of JF027-P5 (+ P5-R1) at Platform p5 9f872e3a (review 90 PASS: no P1 / P2; P3 3 (R90-1 state:169 strip admits a public-role policy with 201's clause that breaks anon reads, undetected by 028E; R90-2 the events column-grant side effect not recorded as a P6 / Packet C invariant and unguarded; R90-3 'Bildiren: silinmiş hesap' not shown by the Web Ops console), P4 3; every R86-1..4 row re-derived on own chains and over HTTP; client writes lost: none); the Owner rates R90-1..6 and records D-P5-SCOPE-1A, D-R86-RATINGS and D-P6-SCOPE-1B at P5-ACCEPT. PRODUCTION NOT_APPLIED for migrations 121-201.",
         "rederived_at_before_20261021_p5_accept": "2026-10-21T11:42:04.000Z",
-        "rederived_after_before_20261021_p5_accept": "JF027-REVIEW-90 PASS (P5-R1 at Platform p5 9f872e3a)"
+        "rederived_after_before_20261021_p5_accept": "JF027-REVIEW-90 PASS (P5-R1 at Platform p5 9f872e3a)",
+        "note_20261021_p6_rulings": "P6-RULINGS done (D-OQ-P5-BATCH-1, D-P6-SCOPE-1C, -1D, -2); AE pointer stays P6, now p6_platform_20261021_p6_rulings \"RULED · awaiting P6 brief\": the next AE step is the P6 implementer brief (202); 203 is P6-B after D-8-ACCEPT. check_id / scope left as written by P5-ACCEPT."
       },
       "S": {
         "task_id": "JF-CLOSE-027",
@@ -279274,5 +279557,6 @@
   "updated_at_before_20261021_review90": "2026-10-21T11:10:47.000Z",
   "updated_at_before_20261021_p5_accept": "2026-10-21T11:42:04.000Z",
   "updated_at_before_20261021_review92": "2026-10-21T11:55:22.000Z",
-  "updated_at_before_20261021_s_de_b": "2026-10-21T12:15:57.000Z"
+  "updated_at_before_20261021_s_de_b": "2026-10-21T12:15:57.000Z",
+  "updated_at_before_20261021_p6_rulings": "2026-10-21T12:16:08.000Z"
 }
