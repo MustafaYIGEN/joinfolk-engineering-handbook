@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T06:18:06.000Z",
+  "updated_at": "2026-10-21T07:00:13.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33704,6 +33704,13 @@
           "status": "OPEN",
           "reason": "JF027-D-8 implemented at Mobile d8 27bae9eb (5492b357 + 13 commits: D8-1..10 + 3 declared fix commits, 0 sub-agents): D-FEED-1C (feed card = video from the first paint, Stream time=0 frame, no cover, no cross-fade), D-EC create Step 1 + cover as event_media (focal probe on, cover_time probe off on ea73673c), Bildirimler, Mesajlar (list / thread / request / empty; reported messages hidden; context ids behind the P6 probe), v5 completion (v3/v4 calls 0, repo-wide guard), 195/196 (direct writes 0), Keşfet scheme, P6 consumers 6/6 behind probes, locale cleanup (relic subtitles carried: CSV absent), D-3 carried; unit 27/27, node 925/925 worktree (archive failing set = base), behaviour 12/12 + 12/12, e2e 10/10, narrow 8/8, expo export EXIT 0 (android 2887 / ios 2884 modules); 13 declared deviations, OQ-D8-1..17; D-8 IMPLEMENTED, pointers (node, global, D, S) -> REVIEW-88; AE unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-200.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-20261020/TASK_RECORD_JF027_D8.md"
+        },
+        {
+          "at": "2026-10-21T07:00:13.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 88 of JF027-D-8 (Mobile d8 27bae9eb, on the final P5 p5-platform 04aea419): REPAIR_REQUIRED. 0 P1, 1 P2 (R88-1: an ended Event's detail shows the ticket holder a permanent ticket-module read failure, v5 raises EVENT_NOT_FOUND where v3 answered data), 3 P3 (R88-2 cover_time never written by the create flow; R88-3 content_moderated copy Turkish in every language; R88-4 D-9 section 9 icons 7/15), 3 P4. Scope, RPC delta, D8-9 test, parity, D-FEED-1C / 1A / 1B, P6 consumers 6/6 (hidden on no-P6), v5 guard, 195/196, Keşfet scheme, contrast hold; suites equal the record; behaviour 22/24 on 04aea419 (B2 probe-off row only), e2e 10/10 x3 + 8/10 x1 (harness tap flake), hangs 0/4, narrow 8/8. D-8 node -> REPAIR_REQUIRED, node pointer D-8-R1; track pointers unchanged (D-LEDGER-POINTERS-1); task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-201.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review88-20261021/INDEPENDENT_REVIEW_88.md"
         }
       ],
       "execution_subgates": [
@@ -50222,8 +50229,8 @@
         "jf027_verified": false
       },
       "d_8_20261020_d8_rulings": {
-        "node": "D-8 +d-8",
-        "status": "IMPLEMENTED · awaiting review 88",
+        "node": "D-8 +d-8 +review-88",
+        "status": "REPAIR_REQUIRED",
         "at": "2026-10-20T18:58:17.000Z",
         "date": "2026-10-20",
         "ruled_by": "JF027-D8-RULINGS (records track)",
@@ -50270,7 +50277,7 @@
         "production": "PRODUCTION NOT_APPLIED for migrations 121–200",
         "node_before_20261021_d_8": "D-8",
         "status_before_20261021_d_8": "RULED · implementer next",
-        "pointer": "REVIEW-88",
+        "pointer": "D-8-R1",
         "implemented_in_d_8_20261021_d_8": {
           "at": "2026-10-21T06:18:06.000Z",
           "head": "27bae9eb625ea8934da75d4b1b201eb42b7a3343",
@@ -50278,6 +50285,20 @@
           "record_sha256": "138E8EFB86E557AF940827A2CD89E9FF55DB2C83CCFC372CBC886A814B0531E6",
           "next": "REVIEW-88",
           "see": "d_8_20261021_d_8"
+        },
+        "node_before_20261021_review88": "D-8 +d-8",
+        "status_before_20261021_review88": "IMPLEMENTED · awaiting review 88",
+        "pointer_before_20261021_review88": "REVIEW-88",
+        "reviewed_in_review88_20261021_review88": {
+          "at": "2026-10-21T07:00:13.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R88-1"
+          ],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review88-20261021/INDEPENDENT_REVIEW_88.md",
+          "report_sha256": "BDB4F01542777D10537B3068665F45DC86EA375705F0E7D18B8E1FDA511148AD",
+          "next": "D-8-R1",
+          "see": "d_8_independent_review88_20261021_review88"
         }
       },
       "p6_platform_20261020_d8_rulings": {
@@ -51239,6 +51260,119 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-200"
+      },
+      "d_8_independent_review88_20261021_review88": {
+        "at": "2026-10-21T07:00:13.000Z",
+        "date": "2026-10-21",
+        "packet": "JF027-REVIEW-88 (D track; independent review of JF027-D-8)",
+        "node": "+review-88",
+        "review": "JF027-REVIEW-88: independent review of JF027-D-8 (Mobile d8 27bae9eb = 5492b357 + 13 commits) on Platform p5-platform 04aea419 (final P5, 197-200), own r88-* stack, P6 world (plants) and no-P6 world",
+        "brief": "C:/dev/jf-briefs/REVIEW-88.md (sha256 1C9EB1DE39734565156DE569D727D141D3A67BDFBB4666ADC0CF84C8B93471CF)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review88-20261021/INDEPENDENT_REVIEW_88.md",
+        "report_sha256": "BDB4F01542777D10537B3068665F45DC86EA375705F0E7D18B8E1FDA511148AD",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review88-20261021/FINDINGS_88.md",
+        "findings_sha256": "F791D4661C5305CE3411C10626592ED298DC6F30B6C57B215BE13A1108B3E527",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review88-20261021",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of D-8, D8-RULINGS or reviews 81-85; 0 sub-agents (D-SUBAGENT-LIMIT); procedural AI-session independence, not an external professional audit",
+        "bound": "Review of the D-8 diff 5492b357..27bae9eb and its behaviour on the final P5 04aea419 (own stack, D-8 worlds rebuilt with real 197-200; P6 shapes planted on the review world only); web export + expo export, no device / emulator; Stream first-frame path not provable locally",
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R88-1"
+        ],
+        "items": {
+          "inputs": "mobile 27bae9eb = 5492b357 + 13 yes; record sha match yes; evidence sha match yes; stack platform 04aea419",
+          "scope": "items + 3 fixes only yes; plants in app no; deps none yes; rpc delta exact yes; D8-9 test not weakened yes; parity yes (4 x 4499)",
+          "feed_1c": "cover never requested yes (X2 x4: 0 requests); cross-fade code gone yes; 1A / 1B hold yes (390x488, radius 0, no still)",
+          "create": "step1 fields yes; focal persisted (194) yes; cover_time (199) no (probe on, never sent: R88-2); >60 s refused yes (code + unit); legacy posters yes",
+          "bildirimler": "kinds 5/5; content_moderated renders yes (moderation kind; copy Turkish in en: R88-3)",
+          "mesajlar": "list / thread / request / empty yes; 320 names visible yes; hidden filter yes; context ids p6 sent / nop6 omitted yes",
+          "v5": "call sites 0 yes; guard catches new file yes (4/4 mutants); 195/196 direct writes 0 yes; keşfet scheme yes; ended Event error R88-1",
+          "p6_consumers": "6/6 present on the P6 world, hidden (no error) on the no-P6 world yes",
+          "locale_d3": "orphans gone yes; contrast min 4.87:1 computed (rendered 5.05-7.03); icons 7/15 (R88-4)",
+          "proof_rerun": "unit 27/27; suite 925/925 clone with history (archive 913/925, base 886/898, same 12 yes); behaviour 22/24 on 04aea419 (B2 x2); e2e 10/10 runs 1,3,4 and 8/10 run 2, hangs 0/4; narrow 8/8; export ok (android 2887 / ios 2884 modules, EXIT 0); step1 198-290 ms; feed 1458-1542 ms"
+        },
+        "findings": [
+          {
+            "id": "R88-1",
+            "proposed_rating": "P2",
+            "title": "Ended Event detail: the ticket holder sees a permanent 'Bilet ayrıntıları yenilenemedi · Tekrar dene' error; D8-5's v5 read raises EVENT_NOT_FOUND for Events not open for ticket sales, where base v3 answered it as data (seat-availability-read.ts:12-17 -> TicketSalesModule.tsx:105-121; also EventVenuePreview)"
+          },
+          {
+            "id": "R88-2",
+            "proposed_rating": "P3",
+            "title": "cover_time_ms is never written for any create-flow video on 04aea419 (probe ON): the only call site (CreateEventScreen.tsx:2508) passes stream:event:<id>, which 199 refuses; D-8 B2 fails on the final P5 (OQ-D8-1)"
+          },
+          {
+            "id": "R88-3",
+            "proposed_rating": "P3",
+            "title": "content_moderated (real P5 warn) renders as the moderation kind but its title/body are the server's Turkish strings in every language: not a template type, no notifications:type.content_moderated keys (197 names them D-8's)"
+          },
+          {
+            "id": "R88-4",
+            "proposed_rating": "P3",
+            "title": "D-9 section 9 icons not completed app-wide (D-D8-SCOPE 9): 7/15 spot-checked sites; 8 still MaterialIcons / IconSymbol / emoji, incl. Step 1 'Mevcut konumumu kullan' (emoji) that D8-2 moved"
+          },
+          {
+            "id": "R88-5",
+            "proposed_rating": "P4",
+            "title": "Latent: coverTimePlan sends p_thumb_url / p_duration_ms null, so a file-path cover-time write clears the stored thumb and duration (RC4: duration 10041 -> NULL)"
+          },
+          {
+            "id": "R88-6",
+            "proposed_rating": "P4",
+            "title": "D-8 ledger write moved the global / D / S track pointers D-8 -> REVIEW-88 against D-LEDGER-POINTERS-1 (in force at its ledger time); left unchanged by this review"
+          },
+          {
+            "id": "R88-7",
+            "proposed_rating": "P4",
+            "title": "Records / harness precision: relayed bridge line truncated (files on disk complete); D-2 order-body plant blocks 197 on the D-8 world (H-R88-3); e2e X3 photo tap flaky 1/4"
+          }
+        ],
+        "open_questions": [
+          "OQ-R88-1 (R88-1): fix shape for ended Events - client maps v5 EVENT_NOT_FOUND on a visible Event to 'sales closed', or P6 gives v5 a closed answer (as v3 did)? Packet D-8-R1",
+          "OQ-R88-2 (R88-2 = OQ-D8-1): cover time for managed Stream videos - 199 / P5-R1 accepts stream paths, P6 adds a stream write, or D-D8-SCOPE drops cover_time_ms?",
+          "OQ-R88-3: 197 writes content_moderated with target persona personal; a Host-mode inbox never lists a warning on the Host's own gallery photo - intended, or follow the media's persona (P6)?",
+          "OQ-R88-4 (R88-7): D-2-lineage worlds (S-DE / Packet C) need the order-body plant removed before P5 197 applies - who owns that step?",
+          "OQ-R88-5 (records): P5-R1 committed 20270218120000 (the 201st migration, p5 8bb97f82) during this review while D-P6-SCOPE / D-P6-SCOPE-1A name P6's migrations 201 / 202; D-8 probes by presence (unaffected); the P6 numbering needs stating",
+          "OQ-D8-1..17: answered 5 (OQ-D8-3, -10, -14, -16, -17) / needs Owner 12"
+        ],
+        "answers_to_record_oqs": {
+          "OQ-D8-1": "confirmed on the real 199 (stream paths refused, RC3); create flow never writes the time (R88-2) - needs Owner",
+          "OQ-D8-2": "not provable locally - needs Owner (S-DE)",
+          "OQ-D8-3": "answered: content_moderated written by ops_moderate_media_v1 on 04aea419 and rendered (RN1 / U1); relic_earned has no server writer",
+          "OQ-D8-4": "dm_get_messages_v1 on 04aea419 still has no read field - needs Owner",
+          "OQ-D8-5": "needs Owner",
+          "OQ-D8-6": "needs Owner (P6)",
+          "OQ-D8-7": "confirmed and wider (R88-1) - needs Owner",
+          "OQ-D8-8": "needs Owner (P6)",
+          "OQ-D8-9": "needs Owner",
+          "OQ-D8-10": "answered: 16 messages:report.* keys existed, all 16 deleted",
+          "OQ-D8-11": "confirmed (no client DML at base or head; create_event_media_v2 writes it) - needs Owner",
+          "OQ-D8-12": "reproduced - needs Owner (S-DE / post-launch)",
+          "OQ-D8-13": "reproduced - needs Owner (post-launch)",
+          "OQ-D8-14": "answered: rail / chip icons not in the section 9 table (other section 9 sites: R88-4)",
+          "OQ-D8-15": "needs Owner",
+          "OQ-D8-16": "answered: rerun on real 197-200 - B6 unchanged; B2 probe ON, plan managed_stream (R88-2)",
+          "OQ-D8-17": "answered: not reproduced, 0/4 under a 900 s timeout; keep a hard timeout (harness)"
+        },
+        "deviations_of_this_review": [
+          "H-R88-1 harness port of D-8's scripts to r88-* (port_r88.py; names / ports / paths only)",
+          "H-R88-2 worlds: D-8's no-P6 template + real P5 197-200; P6 plants re-applied after 200 on r88wtp only",
+          "H-R88-3 D-2 order-body plant swapped out for 197's pre-image guard and put back verbatim after 200",
+          "H-R88-4 Ops identity for the content_moderated warn: ops_identities_v1 row (admin SQL) + an aal2 Ops token minted with the stack's disposable JWT secret",
+          "H-R88-5 a second listener of the same gateway on 54321 during the UI rows (absolute legacy poster URLs in the copied world)",
+          "harness attempts kept as NOT_COUNTED: review rows x3, UI run 1, feed-edge attempt 1, world build attempts 1-2; base 5492b357 web export built for the R88-1 comparison"
+        ],
+        "stacks": "r88-db / r88-auth / r88-storage / r88-rest (6488x; network r88-net 10.249.88.0/24; volumes r88-db / r88-files) stopped, not removed; the two gateway node processes (54388, 54321 alias) stopped",
+        "item_states": {
+          "D-8": "REPAIR_REQUIRED"
+        },
+        "pointer_note": "track pointers unchanged per D-LEDGER-POINTERS-1 (global / D / S read REVIEW-88 since the D-8 ledger write moved them, finding R88-6; AE P5-R1); this review moves the D-8 node pointer only",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201",
+        "jf027_verified": false
       }
     },
     {
@@ -134237,6 +134371,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-8 brief; D-FEED-1C addendum as given; 0 sub-agents)",
       "reason": "JF027-D-8 implemented at Mobile d8 27bae9eb (5492b357 + 13 commits: D8-1..10 + 3 declared fix commits, 0 sub-agents): D-FEED-1C (feed card = video from the first paint, Stream time=0 frame, no cover, no cross-fade), D-EC create Step 1 + cover as event_media (focal probe on, cover_time probe off on ea73673c), Bildirimler, Mesajlar (list / thread / request / empty; reported messages hidden; context ids behind the P6 probe), v5 completion (v3/v4 calls 0, repo-wide guard), 195/196 (direct writes 0), Keşfet scheme, P6 consumers 6/6 behind probes, locale cleanup (relic subtitles carried: CSV absent), D-3 carried; unit 27/27, node 925/925 worktree (archive failing set = base), behaviour 12/12 + 12/12, e2e 10/10, narrow 8/8, expo export EXIT 0 (android 2887 / ios 2884 modules); 13 declared deviations, OQ-D8-1..17; D-8 IMPLEMENTED, pointers (node, global, D, S) -> REVIEW-88; AE unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-200."
+    },
+    {
+      "at": "2026-10-21T07:00:13.000Z",
+      "kind": "JF027_D8_REVIEW88_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 88 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-88 verdict REPAIR_REQUIRED on JF027-D-8 (Mobile d8 27bae9eb): the D-8 node only (+review-88, pointer D-8-R1); track pointers unchanged (D-LEDGER-POINTERS-1); records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-201."
     }
   ],
   "delegated_decision_policy": {
@@ -151535,6 +151679,51 @@
       "track": "D",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d5-accept-20261021/OWNER_DECISIONS_D5_ACCEPT.md",
       "record_sha256": "86AC8724952A5D9F6013B1DB79F92C86640B4164E558EF30609F9764AF461852"
+    },
+    {
+      "id": "D-027-D-8-REVIEW88",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-10-21T07:00:13.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "D (D-8 node pointer)",
+      "findings": [
+        {
+          "id": "R88-1",
+          "proposed_rating": "P2",
+          "title": "Ended Event detail: the ticket holder sees a permanent 'Bilet ayrıntıları yenilenemedi · Tekrar dene' error; D8-5's v5 read raises EVENT_NOT_FOUND for Events not open for ticket sales, where base v3 answered it as data (seat-availability-read.ts:12-17 -> TicketSalesModule.tsx:105-121; also EventVenuePreview)"
+        },
+        {
+          "id": "R88-2",
+          "proposed_rating": "P3",
+          "title": "cover_time_ms is never written for any create-flow video on 04aea419 (probe ON): the only call site (CreateEventScreen.tsx:2508) passes stream:event:<id>, which 199 refuses; D-8 B2 fails on the final P5 (OQ-D8-1)"
+        },
+        {
+          "id": "R88-3",
+          "proposed_rating": "P3",
+          "title": "content_moderated (real P5 warn) renders as the moderation kind but its title/body are the server's Turkish strings in every language: not a template type, no notifications:type.content_moderated keys (197 names them D-8's)"
+        },
+        {
+          "id": "R88-4",
+          "proposed_rating": "P3",
+          "title": "D-9 section 9 icons not completed app-wide (D-D8-SCOPE 9): 7/15 spot-checked sites; 8 still MaterialIcons / IconSymbol / emoji, incl. Step 1 'Mevcut konumumu kullan' (emoji) that D8-2 moved"
+        },
+        {
+          "id": "R88-5",
+          "proposed_rating": "P4",
+          "title": "Latent: coverTimePlan sends p_thumb_url / p_duration_ms null, so a file-path cover-time write clears the stored thumb and duration (RC4: duration 10041 -> NULL)"
+        },
+        {
+          "id": "R88-6",
+          "proposed_rating": "P4",
+          "title": "D-8 ledger write moved the global / D / S track pointers D-8 -> REVIEW-88 against D-LEDGER-POINTERS-1 (in force at its ledger time); left unchanged by this review"
+        },
+        {
+          "id": "R88-7",
+          "proposed_rating": "P4",
+          "title": "Records / harness precision: relayed bridge line truncated (files on disk complete); D-2 order-body plant blocks 197 on the D-8 world (H-R88-3); e2e X3 photo tap flaky 1/4"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review88-20261021/INDEPENDENT_REVIEW_88.md"
     }
   ],
   "scope_dispositions": [
@@ -260551,6 +260740,14 @@
         "S": "D-8"
       },
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-20261020/TASK_RECORD_JF027_D8.md"
+    },
+    {
+      "at": "2026-10-21T07:00:13.000Z",
+      "previous": "JF027_P5_REVIEW86_REPAIR_REQUIRED_P_04aea419",
+      "current": "JF027_P5_REVIEW86_REPAIR_REQUIRED_P_04aea419",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 88 of JF027-D-8 at Mobile d8 27bae9eb: REPAIR_REQUIRED; D-8 node pointer D-8-R1; execution checkpoint and track pointers unchanged (D-LEDGER-POINTERS-1)",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review88-20261021/INDEPENDENT_REVIEW_88.md"
     }
   ],
   "next_checkpoint": {
@@ -277179,5 +277376,6 @@
   "checkpoint_evidence_before_20261021_review86": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-platform-20261020/TASK_RECORD_JF027_P5.md",
   "updated_at_before_20261021_review86": "2026-10-21T00:26:47.000Z",
   "updated_at_before_20261021_d5_accept": "2026-10-21T02:06:45.000Z",
-  "updated_at_before_20261021_d_8": "2026-10-21T06:11:45.000Z"
+  "updated_at_before_20261021_d_8": "2026-10-21T06:11:45.000Z",
+  "updated_at_before_20261021_review88": "2026-10-21T06:18:06.000Z"
 }

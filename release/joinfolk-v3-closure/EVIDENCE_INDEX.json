@@ -83273,6 +83273,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; independent review 88 pending; Platform ea73673c (P5 not applied; cover_time probe off); P6 shapes planted on the test world only; web-export e2e, no device / emulator (expo export only); Stream first-frame path unit-only; PRODUCTION NOT_APPLIED for migrations 121-200"
+    },
+    {
+      "evidence_id": "EV-JF027-D-8-REVIEW88-20261021",
+      "class": "INDEPENDENT_REVIEW+OWN_STACK_COPY+FINAL_P5_04AEA419+P6_AND_NOP6_WORLDS+BEHAVIOUR+E2E_X4+NARROW+UI+SUITES+GUARD_MUTANTS+NATIVE_EXPORT",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review88-20261021/INDEPENDENT_REVIEW_88.md",
+      "sha256": "BDB4F01542777D10537B3068665F45DC86EA375705F0E7D18B8E1FDA511148AD",
+      "observed_at": "2026-10-21T07:00:13.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review88-20261021/scripts (D-8 harness copied (COPIED_FROM_D8.sha256) and ported by port_r88.py to r88-*: stack/stack_up.sh + gateway.mjs, world/world_r88.sh (P5 197-200 raw blobs of p5-platform 04aea419 on D-8 d8wt0; D-2 order-body plant swapped out / back for the 197 guard, H-R88-3; P6 plants on r88wtp only; DB built to 200 before PostgREST), world/reset_world.sh, behaviour/behaviour_d8.mjs + behaviour_r88.mjs, e2e/run_e2e_r88.sh (e2e_d8.mjs x4), e2e/narrow_d8.mjs, e2e/ui_r88.mjs, e2e/feed_edge_r88.mjs, guard_mutation_r88.sh, run_suite_clone_r88.sh, run_suites_d8.sh, native_export_d2.sh; ledger_review88.py --dry-run first); logs under C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review88-20261021/logs",
+      "exit_code": 0,
+      "scope": "JF027-D-8 at Mobile d8 27bae9eb (5492b357 + 13 commits) on Platform p5-platform 04aea419 (final P5); own disposable stack r88-* (stopped, not removed); d8-mobile and p5-platform worktrees not changed",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_88.md": "F791D4661C5305CE3411C10626592ED298DC6F30B6C57B215BE13A1108B3E527",
+        "VERDICT_R88.json": "F258BC6AC30012DAF6F9C8E55130327FD00C96D8E79258F0C8890FE11A667EAC",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "AI-session review; web export + expo export only (no device / emulator); Stream first-frame path unit-only (no local Stream); P6 checked against D-8's plant shapes, not the real 201; Ops token minted locally (no MFA); PRODUCTION NOT_APPLIED for migrations 121-201"
     }
   ],
   "source_references": [
@@ -83765,7 +83785,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P5_REVIEW86_REPAIR_REQUIRED_P_04aea419",
-  "updated_at": "2026-10-21T06:18:06.000Z",
+  "updated_at": "2026-10-21T07:00:13.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -83976,5 +83996,6 @@
   "updated_at_before_20261021_review86": "2026-10-21T00:26:47.000Z",
   "execution_checkpoint_before_20261021_review86": "JF027_P5_IMPLEMENTED_REVIEW_86_NEXT_P_04aea419",
   "updated_at_before_20261021_d5_accept": "2026-10-21T02:06:45.000Z",
-  "updated_at_before_20261021_d_8": "2026-10-21T06:11:45.000Z"
+  "updated_at_before_20261021_d_8": "2026-10-21T06:11:45.000Z",
+  "updated_at_before_20261021_review88": "2026-10-21T06:18:06.000Z"
 }
