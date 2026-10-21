@@ -4689,3 +4689,10 @@ D-5-ACCEPT recorded (2026-10-21): D-5 ACCEPTED_BY_OWNER at Web d5 5e255284; G6 W
 - Proof on Platform p5-platform 04aea419 (d8-* stack; D-2 order-body plant removed; P6 shapes planted on the test world only): unit 33/33, suite 931/931, behaviour 22/24, new rows 15/15, e2e 10/10 x2, narrow 8/8, expo export ok.
 - 12 declared deviations; OQ-D8-R1-1..8; OQ-D8 / OQ-R88 Owner-pending items quoted for D-8-ACCEPT.
 - D-8 -> REPAIRED · awaiting review 91, node pointer REVIEW-91; global / D / S track pointers restored to D-8 (R88-6; AE unchanged). Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-r1-20261021/TASK_RECORD_JF027_D8_R1.md (SHA-256 FA364F48A07ACC2665D9FF32ED7B5598BA68593C2FE5611686DFEDBEDB32B1A0). PRODUCTION NOT_APPLIED for migrations 121-201.
+
+# HANDOFF - JF-CLOSE-027 JF027-P5-R1 repaired (AE track, 2026-10-21)
+
+- Platform p5 9f872e3a = 04aea419 + P5-R1-201 / P5-R1-PINS / P5-R1-DOC (0 sub-agents): migration 201 20270218120000 "P5 hardening" (review 86 R86-1..R86-4 fixed as the brief rules; R86-5..8 carried).
+- Both chains: rc 0 (substitute: verbatim PREIMAGE_DRIFT, neutralized copy applied); catalogue deltas identical; behaviour 1,036 cells, 0 regressions 200 -> 201, the 201 file 46/46 on both chains; 028E state rows PASS to w201 83 / f201 79, [p5r1-201] 18/18 both, full 511 plants 499 caught 0 missed 11 n/a 0 errors both; contracts 157 files / 1,308 pass (same 3 pre-existing failing files as 04aea419); suspended token refused at the Storage API (upload 403 RLS, private download 404) and allowed after unsuspend; predicate 0.01 ms.
+- 9 declared deviations; OQ-P5-R1-1..10; OQ-R86-1..5 answered by the rulings; OQ-P5 needs-Owner (11) Owner-pending at P5-ACCEPT.
+- P5 -> REPAIRED · awaiting review 90; next AE = REVIEW-90; global / S / D unchanged. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-r1-20261021/TASK_RECORD_JF027_P5_R1.md (SHA-256 E5168BC6E8A4C081DF48F053D7D15CE54AEEC7345DC19E2B4919B8FFA1E4000B). PRODUCTION NOT_APPLIED for migrations 121-201.
