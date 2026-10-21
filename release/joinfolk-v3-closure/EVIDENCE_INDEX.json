@@ -83664,6 +83664,27 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; independent review 93 pending; local disposable stacks only; 203 not implemented (P6-B); PRODUCTION NOT_APPLIED for migrations 121-202"
+    },
+    {
+      "evidence_id": "EV-JF027-P7-R2-20261021",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-r2-20261021/TASK_RECORD_JF027_P7_R2.md",
+      "sha256": "FD4809D9C66A5AECA6E1BC5FC1C2FFEF61A57BFCC6667903CE5F84B4EA463316",
+      "observed_at": "2026-10-21T19:20:34.000Z",
+      "status": "IMPLEMENTED",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "p7-r2-20261021/scripts: realtime_add.py, hardened2.py, runbook_137_cleanup.py, runbook_doc2.py, remove_assume.py, preflight_p7_edits.py, v4refwalk.py, repin_walk2.py, apply_testpins.py, testpins_from_failures.py, gen_logs2.py, rebuild_commits2.sh, ledger_p7r2.py (--dry-run first); Platform tools/jf027-train-chain/chain.sh (full --reapply, drift-substitute), RELEASE_PREFLIGHT_P7.sql, plants_p7.sh, scripts/check_mojibake.mjs; node --test; local supabase/postgres:17.6.1.167",
+      "exit_code": 0,
+      "scope": "JF027-P7-R2 (Platform p7 910ea88a)",
+      "verdict": "IMPLEMENTED_AWAITING_REVIEW_95",
+      "files": {
+        "TASK_RECORD_JF027_P7_R2.md": "FD4809D9C66A5AECA6E1BC5FC1C2FFEF61A57BFCC6667903CE5F84B4EA463316",
+        "REPIN_LOG.md": "EB3FB770491C7A9B16C2AA4B219C0379370ED22D95112F62C21C36D4FBA55419",
+        "MERGE_ITEMS.md": "FACF3BC8A28847EE0B273F8CB6D421D61A866315E696240C2C7638D4DBBF5DD5",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; proof chains on 4d237830 (final HEAD 910ea88a differs by 2 runbook prose lines); 028E fails are P6 / P7 merge items; PRODUCTION NOT_APPLIED for migrations 121-201"
     }
   ],
   "source_references": [
@@ -84156,7 +84177,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P6_IMPLEMENTED_REVIEW_93_NEXT_P_46d02a6c",
-  "updated_at": "2026-10-21T18:46:03.000Z",
+  "updated_at": "2026-10-21T19:20:34.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -84389,5 +84410,6 @@
   "updated_at_before_20261021_d_8_r4": "2026-10-21T17:51:57.000Z",
   "updated_at_before_20261021_d_10": "2026-10-21T18:02:35.000Z",
   "updated_at_before_20261021_p6": "2026-10-21T18:38:24.000Z",
-  "execution_checkpoint_before_20261021_p6": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a"
+  "execution_checkpoint_before_20261021_p6": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
+  "updated_at_before_20261021_p7_r2": "2026-10-21T18:46:03.000Z"
 }

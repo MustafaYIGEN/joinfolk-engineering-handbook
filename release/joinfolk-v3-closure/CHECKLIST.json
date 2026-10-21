@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T18:46:03.000Z",
+  "updated_at": "2026-10-21T19:20:34.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33844,6 +33844,13 @@
           "status": "OPEN",
           "reason": "JF027-P6 implemented at Platform p6 46d02a6c (7 commits on the accepted P5 head 9f872e3a, 0 sub-agents): migration 202 20270219120000 \"P6 additive\" (D-P6-SCOPE-2 minus 203; rc 0 on both chains, the verbatim file refuses PREIMAGE_DRIFT on the substitute chain, the neutralized copy applies): D-P6-SCOPE-2 minus 203, events columns added 0, sale_state, stream:<uid>, cover-time range, audit reason, prior banned_until, gotrue_banned_until, push_account; P6-PINS (028E state:202 with the events client UPDATE column pin, class ops_required + section 11, state:169 authenticated-only strip, [r90-1] / [grant] plants), P6-FN-STREAM (errorReasonCode), P6-DOC (PC-IN-2 notes, PC-IN-3, PC-OPS-4); behaviour 1119 cells, 0 regressions 201->202, 202 file 83/83 both chains; 028E full battery 529 plants: caught 517 / missed 0 / not applicable 11 / errors 0 both chains; [r90-1] 2, [grant] 1, [p6-202] 15 caught; contracts 158 files, 1345 tests, 3 pre-existing failures identical; catalogue deltas identical on both chains; 25 declared deviations, OQ-P6-1..15; P6 IMPLEMENTED, node pointer -> REVIEW-93; AE pointer unchanged (P6); 203 is P6-B (after D-8-ACCEPT); no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-202.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-platform-20261021/TASK_RECORD_JF027_P6.md"
+        },
+        {
+          "at": "2026-10-21T19:20:34.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-P7-R2 (0 sub-agents): Platform p7 910ea88a = 6f052898 + 6 commits (realtime allow 9 names x 22 allow-lists + 3 preflight copies, local revoke step removed; class c update_reservation_status_v2 / _v3; #137 clean-up as a train step with backup table; chains full / drift-substitute, 10-skip retired; re-pin 193 literals in 55 files #142-#201 + identity / test pins; runbook reference to MERGE_ITEMS.md). Proof (V4, postgres, no test-only step): full 157/157, 0 stops, 0 warnings, 73/73 reapply, 15:41; drift-substitute plant before #87 refused JF010_AUTHORITY_PREIMAGE_DRIFT exit 2, catalogue unchanged, unplanted 0 stops; reader flags 0; 4 reservation functions pg_catalog; mojibake train-written 0; backup 280 rows; 028E 81 PASS / 13 FAIL = MERGE_ITEMS.md; plants 4/4; contracts 1,308 / same 3. Node P7 IMPLEMENTED (re-pinned, no test-only steps) · awaiting review 95, pointer REVIEW-95; AE pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-201.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-r2-20261021/TASK_RECORD_JF027_P7_R2.md"
         }
       ],
       "execution_subgates": [
@@ -53281,6 +53288,43 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-202"
+      },
+      "p7_platform_20261021_p7_r2": {
+        "at": "2026-10-21T19:20:34.000Z",
+        "date": "2026-10-21",
+        "packet": "JF027-P7-R2 (AE track; Owner rulings on OQ-P7-R1-1..7 implemented on the re-pinned train)",
+        "node": "P7 +p7-r2",
+        "status": "IMPLEMENTED (re-pinned, no test-only steps) · awaiting review 95",
+        "pointer": "REVIEW-95",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/P7-R2.md (sha256 3685431912DC6AC214F04CEFA296CFD98F9AD33B8980248B5B785D57D97E31CD)",
+        "step0": "P7-R1 record F98D993D... match; 20/20 ruling ids present; pending-record Owner rulings D-REPIN-1b / D-PROOF-V4-CHAINS (D-P3-PROOF-2 amended) / D-137-CLEANUP-3 / OQ-P7-R1-3 -> P6-B / OQ-P7-R1-5 class c / OQ-P7-R1-6 P67-MERGE / OQ-P7-R1-7 applied as written (recorded at P7-ACCEPT)",
+        "platform": "p7-platform 910ea88a = 6f052898 + [43ba9560 REALTIME-ALLOW, 95879edc HARDEN-V2, 780a588f 137, ea10c67b CHAINS, 4d237830 REPIN, 910ea88a MERGE-ITEMS]",
+        "files_edited": "55 migration files, all #142-#201; #1-#44 none; P6 files none; REPIN_LOG.md (P7-R2 continuation) 420 edits (a 193 / b 225 / c 2) + 59 identity / test pins",
+        "realtime": "9 names in 22/22 allow-list files (+3 preflight copies): realtime.\"cast\"(text,regtype), apply_rls(jsonb,integer), check_equality_op x2, list_changes, list_changes_sync, send, send_binary, subscription_check_filters(); local revoke step removed; nothing revoked from realtime",
+        "hardened": "update_reservation_status_v2 (#142) and _v3 (#189, last definition) search_path=pg_catalog; at #201 get_event_reservations_v1 / update_reservation_status_v1 / _v2 / _v3 all pg_catalog",
+        "item_137": "approved train step (runbook 137-cleanup): backup table jf_poster_config_backup_v1 280 rows (kept), 254 canonicalise / 26 clear (10 events, ids in the record), 0 left; idempotent (second run 0 places)",
+        "chains_v4": "full (postgres, --reapply): 157 applied, 0 stops, 0 warnings, 0 test-only steps, 73/73 reapply, 15:41; drift-substitute: plant before #87 -> JF010_AUTHORITY_PREIMAGE_DRIFT exit 2, catalogue unchanged; unplanted 157 applied 0 stops, 10:28; 10-skip / substitute / V3 / --assume refused",
+        "final_state_201": "reader audit flags 0 (v6), 9 realtime names listed; mojibake train-written 0 (inherited checkin_ticket_v2_unsafe comment -> P6-B); 028E 81 PASS / 13 FAIL / 3 other, same failing set as P7-R1, MERGE_ITEMS.md 13 rows = failing set",
+        "plants": "4/4 caught",
+        "contracts": "1,316 tests, 1,308 pass, the same 3 fail",
+        "open_questions": [
+          "OQ-P7-R2-1",
+          "OQ-P7-R2-2",
+          "OQ-P7-R2-3",
+          "OQ-P7-R2-4"
+        ],
+        "declared_deviations": 6,
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1); AE pointer unchanged",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-r2-20261021/TASK_RECORD_JF027_P7_R2.md",
+        "record_sha256": "FD4809D9C66A5AECA6E1BC5FC1C2FFEF61A57BFCC6667903CE5F84B4EA463316",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-r2-20261021/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "next": "REVIEW-95 (independent review of P7-R1 + P7-R2); P6 / P7 merge (MERGE_ITEMS.md) after reviews 93 and 95",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
       }
     },
     {
@@ -136474,6 +136518,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (P6 brief; the P6 rulings D-P6-SCOPE-2 / D-OQ-P5-BATCH-1; 0 sub-agents)",
       "reason": "JF027-P6 implemented at Platform p6 46d02a6c (7 commits on the accepted P5 head 9f872e3a, 0 sub-agents): migration 202 20270219120000 \"P6 additive\" (D-P6-SCOPE-2 minus 203; rc 0 on both chains, the verbatim file refuses PREIMAGE_DRIFT on the substitute chain, the neutralized copy applies): D-P6-SCOPE-2 minus 203, events columns added 0, sale_state, stream:<uid>, cover-time range, audit reason, prior banned_until, gotrue_banned_until, push_account; P6-PINS (028E state:202 with the events client UPDATE column pin, class ops_required + section 11, state:169 authenticated-only strip, [r90-1] / [grant] plants), P6-FN-STREAM (errorReasonCode), P6-DOC (PC-IN-2 notes, PC-IN-3, PC-OPS-4); behaviour 1119 cells, 0 regressions 201->202, 202 file 83/83 both chains; 028E full battery 529 plants: caught 517 / missed 0 / not applicable 11 / errors 0 both chains; [r90-1] 2, [grant] 1, [p6-202] 15 caught; contracts 158 files, 1345 tests, 3 pre-existing failures identical; catalogue deltas identical on both chains; 25 declared deviations, OQ-P6-1..15; P6 IMPLEMENTED, node pointer -> REVIEW-93; AE pointer unchanged (P6); 203 is P6-B (after D-8-ACCEPT); no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-202."
+    },
+    {
+      "at": "2026-10-21T19:20:34.000Z",
+      "kind": "JF027_P7_R2_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (P7-R2 brief; pending-record Owner rulings on OQ-P7-R1-1..7 as given; 0 sub-agents)",
+      "reason": "JF027-P7-R2 (0 sub-agents): Platform p7 910ea88a = 6f052898 + 6 commits (realtime allow 9 names x 22 allow-lists + 3 preflight copies, local revoke step removed; class c update_reservation_status_v2 / _v3; #137 clean-up as a train step with backup table; chains full / drift-substitute, 10-skip retired; re-pin 193 literals in 55 files #142-#201 + identity / test pins; runbook reference to MERGE_ITEMS.md). Proof (V4, postgres, no test-only step): full 157/157, 0 stops, 0 warnings, 73/73 reapply, 15:41; drift-substitute plant before #87 refused JF010_AUTHORITY_PREIMAGE_DRIFT exit 2, catalogue unchanged, unplanted 0 stops; reader flags 0; 4 reservation functions pg_catalog; mojibake train-written 0; backup 280 rows; 028E 81 PASS / 13 FAIL = MERGE_ITEMS.md; plants 4/4; contracts 1,308 / same 3. Node P7 IMPLEMENTED (re-pinned, no test-only steps) · awaiting review 95, pointer REVIEW-95; AE pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-201."
     }
   ],
   "delegated_decision_policy": {
@@ -263950,6 +264004,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "P6 implemented (Platform p6 46d02a6c; IMPLEMENTED · awaiting review 93); node pointer REVIEW-93; AE / global / S / D pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-platform-20261021/TASK_RECORD_JF027_P6.md"
+    },
+    {
+      "at": "2026-10-21T19:20:34.000Z",
+      "previous": "JF027_P6_IMPLEMENTED_REVIEW_93_NEXT_P_46d02a6c",
+      "current": "JF027_P6_IMPLEMENTED_REVIEW_93_NEXT_P_46d02a6c",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "P7 +p7-r2 IMPLEMENTED (re-pinned, no test-only steps) · awaiting review 95; node pointer REVIEW-95; track pointers and execution checkpoint unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-r2-20261021/TASK_RECORD_JF027_P7_R2.md"
     }
   ],
   "next_checkpoint": {
@@ -280647,5 +280709,6 @@
   "updated_at_before_20261021_d_10": "2026-10-21T18:02:35.000Z",
   "execution_checkpoint_before_20261021_p6": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
   "checkpoint_evidence_before_20261021_p6": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review90-20261021/INDEPENDENT_REVIEW_90.md",
-  "updated_at_before_20261021_p6": "2026-10-21T18:38:24.000Z"
+  "updated_at_before_20261021_p6": "2026-10-21T18:38:24.000Z",
+  "updated_at_before_20261021_p7_r2": "2026-10-21T18:46:03.000Z"
 }
