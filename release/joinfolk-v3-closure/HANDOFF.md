@@ -4813,3 +4813,10 @@ D-8 ACCEPTED (Owner) at Mobile d8 7238b028 (D-8 + R1 + R2 + R3; D-8-OWNER-ACCEPT
 - Proof on Platform p5-platform 04aea419 (own d10-* stack): matrix 52/52, new rows H1 / SB1 / DM1 3/3 reachable (BF1 declared not reachable); unit D-10 6/6, D-8 47/47, D-2 42/42, suite worktree 951/951, archive 939/951 = base set (12), behaviour 22/24 (B2 declared) + 10/10, e2e 10/10 x2, narrow 8/8 + 10/10, expo export android + ios EXIT 0.
 - 16 declared deviations; OQ-D10-1..5. Phase 2 waits for the Owner's message with the D-8-R4 head (after review 96).
 - New node D-10 (+d-10) IMPLEMENTED (phase 1, pre-rebase) · awaiting D-8-R4 head, node pointer D-10 (phase 2); track pointers unchanged. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-10-20261021/TASK_RECORD_JF027_D10.md (SHA-256 5EFE0E5761104F208DBBDF757D1EF27E03D2C728633C0AD595BF00D789380EFE). PRODUCTION NOT_APPLIED for migrations 121-201.
+
+# HANDOFF - JF-CLOSE-027 JF027-P6 implemented (AE track, 2026-10-21)
+
+- Platform p6 46d02a6c = 9f872e3a + P6-202-SCHEMA / -SALESTATE / -STREAM-UID / -OPS / P6-PINS / P6-FN-STREAM / P6-DOC (0 sub-agents): migration 202 20270219120000 "P6 additive" (D-P6-SCOPE-2 minus 203; 203 is P6-B after D-8-ACCEPT).
+- Both chains: rc 0 (substitute: verbatim PREIMAGE_DRIFT, neutralized copy applied); catalogue deltas identical; behaviour 1119 cells, 0 regressions 201->202, 202 file 83/83 both chains; 028E full battery 529 plants: caught 517 / missed 0 / not applicable 11 / errors 0 both chains; [r90-1] 2, [grant] 1, [p6-202] 15 caught; contracts 158 files, 1345 tests, 3 pre-existing failures identical.
+- 25 declared deviations; OQ-P6-1..15.
+- P6 -> IMPLEMENTED · awaiting review 93; node pointer REVIEW-93; AE pointer unchanged (P6); global / S / D unchanged. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-platform-20261021/TASK_RECORD_JF027_P6.md (SHA-256 D00D1A7D26929E3CE217451926F267BF2471662D95F15C4E3197297043ECBC13). PRODUCTION NOT_APPLIED for migrations 121-202.

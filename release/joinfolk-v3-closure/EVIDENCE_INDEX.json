@@ -83645,6 +83645,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check, phase 1 before the rebase onto D-8-R4; independent review 97 after phase 2; behaviour B2 declared FAIL on 04aea419 (as D-8-R3); P6 shapes planted on the test world only; web-export e2e, no device / emulator (expo export only); PRODUCTION NOT_APPLIED for migrations 121-201"
+    },
+    {
+      "evidence_id": "EV-JF027-P6-20261021",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-platform-20261021/TASK_RECORD_JF027_P6.md",
+      "sha256": "D00D1A7D26929E3CE217451926F267BF2471662D95F15C4E3197297043ECBC13",
+      "observed_at": "2026-10-21T18:46:03.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "p6-platform-20261021/scripts: P5-R1 scripts ported (port_p6.py), gen/mk_ddl202*.py, gen/mk_header202.py, gen/p6_config.py, gen/mk_p6_tools.py (gen_p6.py, widen_p6.py, mk_contract_test_p6.py, build_behavior_p6.py, patch_028e_p6.py, patch_negctl_p6.py), gen/patch_manifest_runbook_p6.py, gen/mk_beh202.py, gen/edit_pins_p6*.py, gen/edit_negctl_*_p6*.py, gen/edit_doc_p6.py, commit_202_part.sh, h/build_n_p6.sh, full/build_f_n_p6.sh, battery_behaviour_p6.sh, battery_timing_p6.sh, timing_ab_v5_p6.sh, battery_028e_p6.sh, contracts_p6.sh, locksets_p6.sh, catalog_chains_p6.py, r90/strip169_p6.sh, ledger_p6.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-P6 (Platform p6 46d02a6c = 9f872e3a + 7 commits; migration 202 + pins / function / doc commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_P6.md": "D00D1A7D26929E3CE217451926F267BF2471662D95F15C4E3197297043ECBC13",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; independent review 93 pending; local disposable stacks only; 203 not implemented (P6-B); PRODUCTION NOT_APPLIED for migrations 121-202"
     }
   ],
   "source_references": [
@@ -84136,8 +84155,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
-  "updated_at": "2026-10-21T18:38:24.000Z",
+  "execution_checkpoint": "JF027_P6_IMPLEMENTED_REVIEW_93_NEXT_P_46d02a6c",
+  "updated_at": "2026-10-21T18:46:03.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -84368,5 +84387,7 @@
   "updated_at_before_20261021_d_8_accept": "2026-10-21T15:49:23.000Z",
   "updated_at_before_20261021_p7_r1": "2026-10-21T16:07:58.000Z",
   "updated_at_before_20261021_d_8_r4": "2026-10-21T17:51:57.000Z",
-  "updated_at_before_20261021_d_10": "2026-10-21T18:02:35.000Z"
+  "updated_at_before_20261021_d_10": "2026-10-21T18:02:35.000Z",
+  "updated_at_before_20261021_p6": "2026-10-21T18:38:24.000Z",
+  "execution_checkpoint_before_20261021_p6": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a"
 }

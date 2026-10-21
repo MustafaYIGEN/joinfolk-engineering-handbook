@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T18:38:24.000Z",
+  "updated_at": "2026-10-21T18:46:03.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33837,6 +33837,13 @@
           "status": "OPEN",
           "reason": "JF027-D-10 phase 1 (pre-rebase) implemented at Mobile d10 b0dcef63 (7238b028 + 8 commits, 0 sub-agents; parallel with D-8-R4, rule D-10-PARALLEL: lib/sale-state-read.ts and the 401 / budget paths untouched): closed reason (D-CLOSED-SALE-1D) yes (matrix 52/52: 48 cells + 4 sales-closed rows = 24 cells), Home empty feed yes (H1), session badge yes (SB1), bell fill yes in code (unit D10-4; rendered row BF1 not reachable, OQ-D10-1), DM slot none (DM1), R84 P3 0 done, P4 listed 4 (R84-6, R84-7, R84-8, R84-9), free-tier pin yes (D2-2f behaviour + mutant); matrix 52/52, new rows H1 / SB1 / DM1 3/3 reachable (BF1 declared not reachable); unit D-10 6/6, D-8 47/47, D-2 42/42, suite worktree 951/951, archive 939/951 = base set (12), behaviour 22/24 (B2 declared) + 10/10, e2e 10/10 x2, narrow 8/8 + 10/10, expo export android + ios EXIT 0; 16 declared deviations, OQ-D10-1..5; new node D-10 (+d-10), node pointer \"D-10 (phase 2)\" (rebase onto the D-8-R4 head after review 96); track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-10-20261021/TASK_RECORD_JF027_D10.md"
+        },
+        {
+          "at": "2026-10-21T18:46:03.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-P6 implemented at Platform p6 46d02a6c (7 commits on the accepted P5 head 9f872e3a, 0 sub-agents): migration 202 20270219120000 \"P6 additive\" (D-P6-SCOPE-2 minus 203; rc 0 on both chains, the verbatim file refuses PREIMAGE_DRIFT on the substitute chain, the neutralized copy applies): D-P6-SCOPE-2 minus 203, events columns added 0, sale_state, stream:<uid>, cover-time range, audit reason, prior banned_until, gotrue_banned_until, push_account; P6-PINS (028E state:202 with the events client UPDATE column pin, class ops_required + section 11, state:169 authenticated-only strip, [r90-1] / [grant] plants), P6-FN-STREAM (errorReasonCode), P6-DOC (PC-IN-2 notes, PC-IN-3, PC-OPS-4); behaviour 1119 cells, 0 regressions 201->202, 202 file 83/83 both chains; 028E full battery 529 plants: caught 517 / missed 0 / not applicable 11 / errors 0 both chains; [r90-1] 2, [grant] 1, [p6-202] 15 caught; contracts 158 files, 1345 tests, 3 pre-existing failures identical; catalogue deltas identical on both chains; 25 declared deviations, OQ-P6-1..15; P6 IMPLEMENTED, node pointer -> REVIEW-93; AE pointer unchanged (P6); 203 is P6-B (after D-8-ACCEPT); no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-202.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-platform-20261021/TASK_RECORD_JF027_P6.md"
         }
       ],
       "execution_subgates": [
@@ -52577,9 +52584,9 @@
         "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
       },
       "p6_platform_20261021_p6_rulings": {
-        "node": "P6",
-        "status": "RULED · awaiting P6 brief",
-        "pointer": "P6",
+        "node": "P6 +p6",
+        "status": "IMPLEMENTED · awaiting review 93",
+        "pointer": "REVIEW-93",
         "at": "2026-10-21T12:17:09.000Z",
         "date": "2026-10-21",
         "ruled_by": "JF027-P6-RULINGS (records track)",
@@ -52751,7 +52758,19 @@
         "sde_b_state": "S-DE-B (handbook def64b71, written after P5-ACCEPT) ended TRAIN_FAILED at #87 `20261103150000` (JF010_AUTHORITY_PREIMAGE_DRIFT, 42/157 applied); the train did not reach 200 / 201, so the privilege proofs of item 8 (OQ-P5-R1-10 + OQ-P5-2) and the vault rehearsal of item 10 are still pending the S-DE-B re-run. Item 8 is recorded verbatim; its \"TRAIN_FAILED at 200/201 for a privilege reason -> P6 fix\" condition has not been reached either way.",
         "supersedes_node": "p6_platform_20261020_d8_rulings (its status / migrations leaves are history; numbering per D-P6-SCOPE-1B)",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–201",
-        "d_8_accept_20261021_d_8_accept": "D-8-ACCEPT: D-P6-B-GO recorded: migration 203 (retire) may now be implemented (P6-B) against Mobile minimum 7238b028; the retired functions are those no client at 7238b028 / 5e255284 calls (P6-B proves by grep + behaviour). B2 (cover time on a managed Stream video) is a known declared failure on the client at 7238b028 until 202 accepts `stream:<uid>`; cleared at P6-ACCEPT. P6 status unchanged."
+        "d_8_accept_20261021_d_8_accept": "D-8-ACCEPT: D-P6-B-GO recorded: migration 203 (retire) may now be implemented (P6-B) against Mobile minimum 7238b028; the retired functions are those no client at 7238b028 / 5e255284 calls (P6-B proves by grep + behaviour). B2 (cover time on a managed Stream video) is a known declared failure on the client at 7238b028 until 202 accepts `stream:<uid>`; cleared at P6-ACCEPT. P6 status unchanged.",
+        "node_before_20261021_p6": "P6",
+        "status_before_20261021_p6": "RULED · awaiting P6 brief",
+        "pointer_before_20261021_p6": "P6",
+        "implemented_in_p6_20261021_p6": {
+          "at": "2026-10-21T18:46:03.000Z",
+          "head": "46d02a6c0757a2bfb4e3d17b7b620b7017c71c1d",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-platform-20261021/TASK_RECORD_JF027_P6.md",
+          "record_sha256": "D00D1A7D26929E3CE217451926F267BF2471662D95F15C4E3197297043ECBC13",
+          "next": "REVIEW-93",
+          "see": "p6_implemented_20261021_p6",
+          "ae_pointer": "unchanged (P6; the brief: P6 is the RULED packet on AE, so the AE pointer stays P6)"
+        }
       },
       "d_8_r3_20261021_d_8_r3": {
         "at": "2026-10-21T14:20:29.000Z",
@@ -53187,6 +53206,81 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
+      },
+      "p6_implemented_20261021_p6": {
+        "at": "2026-10-21T18:46:03.000Z",
+        "date": "2026-10-21",
+        "packet": "JF027-P6 (AE track; implementer: migration 202 additive, pins, Stream function fix, runbook; 203 is P6-B)",
+        "node": "+p6",
+        "status": "IMPLEMENTED · awaiting review 93",
+        "pointer": "REVIEW-93",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/P6.md (sha256 FC1F8A130C1E9176376845AD1753214B2805648D34381960680EC048B678515E)",
+        "step0": "28/28 ruling ids defined in DECISIONS.md; the P6 node RULED (p6_platform_20261021_p6_rulings)",
+        "platform": {
+          "worktree": "C:/dev/joinfolk-worktrees/p6-platform",
+          "branch": "p6",
+          "base": "9f872e3a78c07519dda147ffd3ddaa9e27b99f4d",
+          "head": "46d02a6c0757a2bfb4e3d17b7b620b7017c71c1d",
+          "commits": [
+            "3c854692bf991322c26575eacfbd4946d675bb5c P6-202-SCHEMA",
+            "02634cbfbb3afa40d9379c98aa6a475ab74563a0 P6-202-SALESTATE",
+            "da46071b5d9116a3afe3df067ea1ca404523c8b3 P6-202-STREAM-UID",
+            "91f48a285be787f9198edc3051f16a6c948bbd94 P6-202-OPS",
+            "cb859e2b550b6803f1fa059d6b2af8c1091c6471 P6-PINS",
+            "96ef4f73437456bc5caf5a4639e197e89245df7d P6-FN-STREAM",
+            "46d02a6c0757a2bfb4e3d17b7b620b7017c71c1d P6-DOC"
+          ],
+          "pushed": false,
+          "superseded_branch": "p6-superseded-pins-8debb3b2 (f8a3f9c8), p6-superseded-behaviour-39c0c5d2, p6-superseded-negctl-990a441e (earlier lines, kept)"
+        },
+        "migrations": {
+          "202": {
+            "file": "20270219120000_p6_additive.sql",
+            "lf_sha256": "E4785D4E924E573F2BC66B220A7F6978D02EBFF8380271F295ADE8E56E5654BA",
+            "bytes": 340948
+          }
+        },
+        "scope": "D-P6-SCOPE-2 minus 203: feed price + home cursor, report context ids, city counts, uploader identity, venue count, scan role + check-in fields, plan ticket section, ops list target_media_id; sale_state + section_key (v5, get_event_sessions_v3); stream:<uid> cover time + COVER_TIME_OUT_OF_RANGE; audit reason, prior banned_until, Ops suspension read, content_moderated push_account; 028E pins; Stream errorReasonCode; runbook PC-IN-2/-3, PC-OPS-4. events columns added 0.",
+        "proof": {
+          "10skip": "mode 202 rc 0, reapply rc 0, two-back refused exit 2; EQUAL 9850",
+          "substitute": "verbatim PREIMAGE_DRIFT exit 2, neutralized rc 0; EQUAL 10007",
+          "catalogues": "delta 48 lines IDENTICAL both chains; EQUAL except the skip-set (29/186)",
+          "contracts": "158 files, 1345 pass, 3 pre-existing failing files identical; validator 0",
+          "behaviour": "1119 cells, 201->202 regressions 0 both chains; 202 file 83/83 w202 + f202",
+          "028e": "state rows w202 PASS 86 FAIL 6 (local), f202 PASS 82 FAIL 10 (local + substitute set); [p6-202]+[grant]+[r90-1] 25/25 both; full battery 529: caught 517, missed 0, NA 11, errors 0, silence 1, both chains (merged, declared)",
+          "lockset": "82 rows; ACCESS EXCLUSIVE public.content_reports_v1, public.auth_user_suspensions_v1 only",
+          "timing": "timing battery 112 t / 1 f (w201 T185, re-run passes); v5 A/B f -5.5 %, w +26.0 % / -1.5 % / -0.8 % (3 runs); is_user_suspended_v1 unchanged",
+          "git_status": "clean except ?? supabase/functions/deno.lock"
+        },
+        "open_questions": [
+          "OQ-P6-1",
+          "OQ-P6-2",
+          "OQ-P6-3",
+          "OQ-P6-4",
+          "OQ-P6-5",
+          "OQ-P6-6",
+          "OQ-P6-7",
+          "OQ-P6-8",
+          "OQ-P6-9",
+          "OQ-P6-10",
+          "OQ-P6-11",
+          "OQ-P6-12",
+          "OQ-P6-13",
+          "OQ-P6-14",
+          "OQ-P6-15"
+        ],
+        "declared_deviations": 25,
+        "stacks": "p5-skip-* / p5-sub-* databases (reused; w202 / f202 built at the final head), stopped at the end, not removed; their GoTrue / Storage / PostgREST not started",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-platform-20261021/TASK_RECORD_JF027_P6.md",
+        "record_sha256": "D00D1A7D26929E3CE217451926F267BF2471662D95F15C4E3197297043ECBC13",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-platform-20261021/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 93 next",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-202"
       }
     },
     {
@@ -132663,7 +132757,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
+  "execution_checkpoint": "JF027_P6_IMPLEMENTED_REVIEW_93_NEXT_P_46d02a6c",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -136370,6 +136464,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-10 brief; pending-record Owner rulings D-OQ-D8-BATCH-1 / D-CLOSED-SALE-1D / D-10-PARALLEL as given; 0 sub-agents)",
       "reason": "JF027-D-10 phase 1 (pre-rebase) implemented at Mobile d10 b0dcef63 (7238b028 + 8 commits, 0 sub-agents; parallel with D-8-R4, rule D-10-PARALLEL: lib/sale-state-read.ts and the 401 / budget paths untouched): closed reason (D-CLOSED-SALE-1D) yes (matrix 52/52: 48 cells + 4 sales-closed rows = 24 cells), Home empty feed yes (H1), session badge yes (SB1), bell fill yes in code (unit D10-4; rendered row BF1 not reachable, OQ-D10-1), DM slot none (DM1), R84 P3 0 done, P4 listed 4 (R84-6, R84-7, R84-8, R84-9), free-tier pin yes (D2-2f behaviour + mutant); matrix 52/52, new rows H1 / SB1 / DM1 3/3 reachable (BF1 declared not reachable); unit D-10 6/6, D-8 47/47, D-2 42/42, suite worktree 951/951, archive 939/951 = base set (12), behaviour 22/24 (B2 declared) + 10/10, e2e 10/10 x2, narrow 8/8 + 10/10, expo export android + ios EXIT 0; 16 declared deviations, OQ-D10-1..5; new node D-10 (+d-10), node pointer \"D-10 (phase 2)\" (rebase onto the D-8-R4 head after review 96); track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201."
+    },
+    {
+      "at": "2026-10-21T18:46:03.000Z",
+      "kind": "JF027_P6_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (P6 brief; the P6 rulings D-P6-SCOPE-2 / D-OQ-P5-BATCH-1; 0 sub-agents)",
+      "reason": "JF027-P6 implemented at Platform p6 46d02a6c (7 commits on the accepted P5 head 9f872e3a, 0 sub-agents): migration 202 20270219120000 \"P6 additive\" (D-P6-SCOPE-2 minus 203; rc 0 on both chains, the verbatim file refuses PREIMAGE_DRIFT on the substitute chain, the neutralized copy applies): D-P6-SCOPE-2 minus 203, events columns added 0, sale_state, stream:<uid>, cover-time range, audit reason, prior banned_until, gotrue_banned_until, push_account; P6-PINS (028E state:202 with the events client UPDATE column pin, class ops_required + section 11, state:169 authenticated-only strip, [r90-1] / [grant] plants), P6-FN-STREAM (errorReasonCode), P6-DOC (PC-IN-2 notes, PC-IN-3, PC-OPS-4); behaviour 1119 cells, 0 regressions 201->202, 202 file 83/83 both chains; 028E full battery 529 plants: caught 517 / missed 0 / not applicable 11 / errors 0 both chains; [r90-1] 2, [grant] 1, [p6-202] 15 caught; contracts 158 files, 1345 tests, 3 pre-existing failures identical; catalogue deltas identical on both chains; 25 declared deviations, OQ-P6-1..15; P6 IMPLEMENTED, node pointer -> REVIEW-93; AE pointer unchanged (P6); 203 is P6-B (after D-8-ACCEPT); no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-202."
     }
   ],
   "delegated_decision_policy": {
@@ -154418,7 +154522,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review90-20261021/INDEPENDENT_REVIEW_90.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-platform-20261021/TASK_RECORD_JF027_P6.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -263838,6 +263942,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "D-10 phase 1 implemented (Mobile d10 b0dcef63, IMPLEMENTED (phase 1, pre-rebase) · awaiting D-8-R4 head); new node D-10, node pointer D-10 (phase 2); track pointers and execution checkpoint unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-10-20261021/TASK_RECORD_JF027_D10.md"
+    },
+    {
+      "at": "2026-10-21T18:46:03.000Z",
+      "previous": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
+      "current": "JF027_P6_IMPLEMENTED_REVIEW_93_NEXT_P_46d02a6c",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "P6 implemented (Platform p6 46d02a6c; IMPLEMENTED · awaiting review 93); node pointer REVIEW-93; AE / global / S / D pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-platform-20261021/TASK_RECORD_JF027_P6.md"
     }
   ],
   "next_checkpoint": {
@@ -280532,5 +280644,8 @@
   "updated_at_before_20261021_d_8_accept": "2026-10-21T15:49:23.000Z",
   "updated_at_before_20261021_p7_r1": "2026-10-21T16:07:58.000Z",
   "updated_at_before_20261021_d_8_r4": "2026-10-21T17:51:57.000Z",
-  "updated_at_before_20261021_d_10": "2026-10-21T18:02:35.000Z"
+  "updated_at_before_20261021_d_10": "2026-10-21T18:02:35.000Z",
+  "execution_checkpoint_before_20261021_p6": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
+  "checkpoint_evidence_before_20261021_p6": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review90-20261021/INDEPENDENT_REVIEW_90.md",
+  "updated_at_before_20261021_p6": "2026-10-21T18:38:24.000Z"
 }
