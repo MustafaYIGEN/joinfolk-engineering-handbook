@@ -83607,6 +83607,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; local TEST_ONLY assumption A1 (realtime readers, OQ-P7-R1-1) in the proof chains; the 10-skip chain refuses at #142 (OQ-P7-R1-2); 028E fails are P6 / P7 merge items; PRODUCTION NOT_APPLIED for migrations 121-201"
+    },
+    {
+      "evidence_id": "EV-JF027-D-8-R4-20261021",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-r4-20261021/TASK_RECORD_JF027_D8_R4.md",
+      "sha256": "80A5B2731668121353F3FD35D282576CA8E5EE002D54E9991A11BAA239EEE253",
+      "observed_at": "2026-10-21T18:02:35.000Z",
+      "status": "REPAIRED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "d-8-r4-20261021/scripts: world/reset_world.sh, stack/stack_up.sh + gateway.mjs + fn_up.sh, render/build_web_r69.sh, e2e/run_ui_d8r3.sh (auth_d8r4.mjs, budget_d8r4.mjs, ui_d8r3.mjs, airplane_d8r3.mjs, narrow_d8r3.mjs), behaviour/run_behaviour_d8r1.sh, e2e/run_e2e_d8r1.sh (e2e_d8.mjs x2 + narrow_d8.mjs), run_proof_chain_d8r4.sh, run_suites_d8.sh, native_export_d2.sh, ledger_d8r4.py (--dry-run first); render-checklist, evaluate-gates, evaluate-gates.test",
+      "exit_code": 0,
+      "scope": "JF027-D-8-R4 (Mobile d8 eacef31d = 7238b028 + 2 commits)",
+      "verdict": "REPAIRED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_D8_R4.md": "80A5B2731668121353F3FD35D282576CA8E5EE002D54E9991A11BAA239EEE253",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; independent review 96 pending; behaviour B2 declared FAIL on 04aea419 (passes after P6 202 with stream:<uid>); P6 shapes planted on the test world only; web-export e2e, no device / emulator (expo export only; the NetInfo native module needs the next native build); PRODUCTION NOT_APPLIED for migrations 121-201"
     }
   ],
   "source_references": [
@@ -84099,7 +84118,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
-  "updated_at": "2026-10-21T17:51:57.000Z",
+  "updated_at": "2026-10-21T18:02:35.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -84328,5 +84347,6 @@
   "updated_at_before_20261021_s_de_b_r1": "2026-10-21T14:20:29.000Z",
   "updated_at_before_20261021_review94": "2026-10-21T14:21:43.000Z",
   "updated_at_before_20261021_d_8_accept": "2026-10-21T15:49:23.000Z",
-  "updated_at_before_20261021_p7_r1": "2026-10-21T16:07:58.000Z"
+  "updated_at_before_20261021_p7_r1": "2026-10-21T16:07:58.000Z",
+  "updated_at_before_20261021_d_8_r4": "2026-10-21T17:51:57.000Z"
 }

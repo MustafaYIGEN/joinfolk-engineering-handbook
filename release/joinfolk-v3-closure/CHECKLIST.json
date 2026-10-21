@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T17:51:57.000Z",
+  "updated_at": "2026-10-21T18:02:35.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33823,6 +33823,13 @@
           "status": "OPEN",
           "reason": "JF027-P7-R1 (0 sub-agents): Platform p7 6f052898 = 5a4bb23f + 8 commits (harness postgres, d mojibake 294 runs / 20 files, b readers 66 rows / 22 audits, c hardened 2 functions, e hosted storage #129-#137 + PC-OPS-5, a re-pin 1,512 literals, runbook one apply path #45-#201, plants); 88 migration files of #45-#201 edited in classes a-e only, #1-#44 none, P6 files none. Proof (V4, postgres): substitute chain 157 applied, 0 neutralized, 0 refused, 0 warnings, 73/73 REAPPLY exit 0 (local TEST_ONLY assumption A1 before #146, OQ-P7-R1-1: 9 realtime functions); 10-skip refuses at #142 (OQ-P7-R1-2); V3 retired; 028E 81 PASS / 13 FAIL explained (merge items); gates at positions; plants 4/4; contracts 1,308 pass / same 3 fail; #137 rehearsal reported (Owner, review 95). Node P7 IMPLEMENTED (re-pinned) · awaiting review 95, pointer REVIEW-95; AE pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-201.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-r1-20261021/TASK_RECORD_JF027_P7_R1.md"
+        },
+        {
+          "at": "2026-10-21T18:02:35.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-8-R4 repaired at Mobile d8 eacef31d (7238b028 + 2 commits, 0 sub-agents; D-R94-RATINGS): R94-1 a 401 / invalid session on the buyer screens and the Event detail read refreshes the session once (single flight), refreshed -> the read re-runs silently, refused -> the sign-in prompt with return-to the same route (typed intent buyer_return; Event detail event_link), never a retry loop; R94-2 one 5 s budget per read (detail, availability, sessions), overrun -> Sunucuya ulaşılamıyor, Çevrimdışısın only when NetInfo reports offline (new dependency @react-native-community/netinfo 11.4.1); R94-1 rows 5/5 (34 cells: faked 401 7/7, real 401 expired JWT 5/5, refresh succeeds 7/7, refresh fails -> sign-in 6/6, after sign-in -> same route 4/4), R94-2 rows 3/3 (11 cells: 2 s/request opens 4/4, one read 6 s -> unreachable not offline 5/5, OS offline -> offline 2/2), matrix 48/48 (24/24 in-app + 24/24 deep link), offline 4/4; unit 54/54, suite worktree 952/952 (archive 940/952 = base set, same 12), behaviour 22/24 (B2 declared) + 10/10, e2e 10/10 x2, narrow 8/8 (+10/10 closed-sale + session-picker), expo export ios/android EXIT 0; 17 declared deviations, OQ-D8-R4-1..6; D-8 REPAIRED, node pointer REVIEW-96; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-r4-20261021/TASK_RECORD_JF027_D8_R4.md"
         }
       ],
       "execution_subgates": [
@@ -50497,8 +50504,8 @@
         "jf027_verified": false
       },
       "d_8_20261020_d8_rulings": {
-        "node": "D-8 +d-8 +review-88 +d-8-r1 +review-88 +d-8-r2 +review-92 +d-8-r3 +review-94 +note-review-91-label +d-8-accept",
-        "status": "ACCEPTED (Owner) · 7238b028 · R4 pending (R94-1/2)",
+        "node": "D-8 +d-8 +review-88 +d-8-r1 +review-88 +d-8-r2 +review-92 +d-8-r3 +review-94 +note-review-91-label +d-8-accept +d-8-r4",
+        "status": "REPAIRED · awaiting review 96",
         "at": "2026-10-20T18:58:17.000Z",
         "date": "2026-10-20",
         "ruled_by": "JF027-D8-RULINGS (records track)",
@@ -50545,7 +50552,7 @@
         "production": "PRODUCTION NOT_APPLIED for migrations 121–200",
         "node_before_20261021_d_8": "D-8",
         "status_before_20261021_d_8": "RULED · implementer next",
-        "pointer": "D-8-R4",
+        "pointer": "REVIEW-96",
         "implemented_in_d_8_20261021_d_8": {
           "at": "2026-10-21T06:18:06.000Z",
           "head": "27bae9eb625ea8934da75d4b1b201eb42b7a3343",
@@ -50759,6 +50766,17 @@
           "production": "PRODUCTION NOT_APPLIED for migrations 121–201",
           "pass_is_not_closure": "implementer and reviewer PASS were not closure; D-8-OWNER-ACCEPTANCE is",
           "task_status_note": "JF-CLOSE-027 stays OPEN"
+        },
+        "node_before_20261021_d_8_r4": "D-8 +d-8 +review-88 +d-8-r1 +review-88 +d-8-r2 +review-92 +d-8-r3 +review-94 +note-review-91-label +d-8-accept",
+        "status_before_20261021_d_8_r4": "ACCEPTED (Owner) · 7238b028 · R4 pending (R94-1/2)",
+        "pointer_before_20261021_d_8_r4": "D-8-R4",
+        "repaired_in_d_8_r4_20261021_d_8_r4": {
+          "at": "2026-10-21T18:02:35.000Z",
+          "head": "eacef31d78937a81c7aa453567a2b1b15970dbae",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-r4-20261021/TASK_RECORD_JF027_D8_R4.md",
+          "record_sha256": "80A5B2731668121353F3FD35D282576CA8E5EE002D54E9991A11BAA239EEE253",
+          "next": "REVIEW-96",
+          "see": "d_8_r4_20261021_d_8_r4"
         }
       },
       "p6_platform_20261020_d8_rulings": {
@@ -53019,6 +53037,73 @@
         "next": "REVIEW-95 (independent review of P7-R1); Owner rulings OQ-P7-R1-1 (realtime readers at #146), OQ-P7-R1-4 (#137 clean-up); P6 / P7 merge (028E)",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
+      },
+      "d_8_r4_20261021_d_8_r4": {
+        "at": "2026-10-21T18:02:35.000Z",
+        "date": "2026-10-21",
+        "packet": "JF027-D-8-R4 (D track; repair R94-1 / R94-2 before the TestFlight build)",
+        "node": "+d-8-r4",
+        "status": "REPAIRED · awaiting review 96",
+        "pointer": "REVIEW-96",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-8-R4.md (sha256 3BCB3FC5C2642C883DA3C18777291E2FCEED9B1F228892C91E428DD7612C9188)",
+        "step0": "14/14 ruling ids present in DECISIONS.md (start and ledger time); D-8-ACCEPT in the ledger; scope D-R94-RATINGS only",
+        "review94": "review94-20261021: FINDINGS_94.md D997609182AE7FFECB617333DD6A1C328A325A9F163A3C3DC7434000338BE746, INDEPENDENT_REVIEW_94.md 79146CD5BAFAAB138EC665A3C8556A64BA6922E15681937439AB9D777A22F6A7 (PASS; R94-1 P3, R94-2 P4; D-R94-RATINGS: both fix in D-8-R4)",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d8-mobile",
+          "branch": "d8",
+          "base": "7238b028d2494f01d09a262a1b9ce449cead6c81",
+          "head": "eacef31d78937a81c7aa453567a2b1b15970dbae",
+          "commits": [
+            "D8-R4-R94-1 f1e5d1e32b36f01f40871eb2ff1b46e379811787",
+            "D8-R4-R94-2 eacef31d78937a81c7aa453567a2b1b15970dbae"
+          ],
+          "pushed": false
+        },
+        "platform": "p5-platform 04aea419 (197-200) on the d8-* stack; worlds d8r1tp (P6 plants) / d8r1t0 (no P6), as D-8-R3",
+        "findings": {
+          "R94-1": "fixed f1e5d1e3: lib/session-refresh.ts (single-flight refreshSession, one more read, no loop); sale-state detail read -> signed_out on a refused refresh; ClosedSaleState sign-in prompt + back, no retry; typed intent buyer_return (param buyer_screen) back to the same buyer screen with its own params; Event detail catch refreshes once and re-runs loadEvent once (R58-1 shape kept)",
+          "R94-2": "fixed eacef31d: lib/read-budget.ts withinBudget 5 s per read (detail; availability reads together; Sessions); overrun -> Sunucuya ulasilamiyor + retry + back; offline copy only when NetInfo isConnected === false (lib/device-online.ts, reachability probe off); new dependency @react-native-community/netinfo 11.4.1"
+        },
+        "proof": {
+          "r94_1_rows": "5/5 (34 cells)",
+          "r94_2_rows": "3/3 (11 cells; B2 error at 5038-5252 ms, never offline; B3 offline at 5129 / 5146 ms)",
+          "unit": "54/54",
+          "suite_worktree": "952/952",
+          "suite_archive": "940/952 head vs 933/945 base, same 12",
+          "lang_sfeed_d2": "23/23, 38/38, 42/42",
+          "tsc": "0 x2",
+          "eslint": "errors 20 = 20 identical multiset; warnings 687 -> 688 (unused eslint-disable, DEV-D8R4-10)",
+          "scanners": "0; RPC surface identical",
+          "matrix": "24/24 in-app, 24/24 cold deep link, session-picker rows 5/5",
+          "offline": "4/4 + back-on-loader 6/6",
+          "behaviour": "22/24 (B2 declared) + 10/10",
+          "e2e": "10/10 x2",
+          "narrow": "8/8 + 10/10",
+          "export": "android 2903 / ios 2900 modules, EXIT 0, archive unchanged",
+          "build": "web export of eacef31d: 1023 tracked files, 0 differing"
+        },
+        "dependencies_added": "@react-native-community/netinfo 11.4.1 (native module; DEV-D8R4-1)",
+        "open_questions": [
+          "OQ-D8-R4-1",
+          "OQ-D8-R4-2",
+          "OQ-D8-R4-3",
+          "OQ-D8-R4-4",
+          "OQ-D8-R4-5",
+          "OQ-D8-R4-6"
+        ],
+        "declared_deviations": 17,
+        "owner_pending_quoted": "OQ-D8-R4-1..6 (new); review 94's OQ-R94-1/-2 answered by D-R94-RATINGS, OQ-R94-3 routed to S-DE-C (device run)",
+        "track_pointers": "unchanged (global / D / S D-8; AE P6; D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-r4-20261021/TASK_RECORD_JF027_D8_R4.md",
+        "record_sha256": "80A5B2731668121353F3FD35D282576CA8E5EE002D54E9991A11BAA239EEE253",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-r4-20261021/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 96 next",
+        "g6": "unchanged (Mobile >= 7238b028)",
+        "accepted_heads": "unchanged (mobile_accepted_head 7238b028)",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
       }
@@ -136184,6 +136269,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (P7-R1 brief; pending-record Owner rulings D-REPIN-1 / D-CHAIN-ROLE-1 / D-FILE-IDENTITY-2 / D-137-CLEANUP-2 as given; 0 sub-agents)",
       "reason": "JF027-P7-R1 (0 sub-agents): Platform p7 6f052898 = 5a4bb23f + 8 commits (harness postgres, d mojibake 294 runs / 20 files, b readers 66 rows / 22 audits, c hardened 2 functions, e hosted storage #129-#137 + PC-OPS-5, a re-pin 1,512 literals, runbook one apply path #45-#201, plants); 88 migration files of #45-#201 edited in classes a-e only, #1-#44 none, P6 files none. Proof (V4, postgres): substitute chain 157 applied, 0 neutralized, 0 refused, 0 warnings, 73/73 REAPPLY exit 0 (local TEST_ONLY assumption A1 before #146, OQ-P7-R1-1: 9 realtime functions); 10-skip refuses at #142 (OQ-P7-R1-2); V3 retired; 028E 81 PASS / 13 FAIL explained (merge items); gates at positions; plants 4/4; contracts 1,308 pass / same 3 fail; #137 rehearsal reported (Owner, review 95). Node P7 IMPLEMENTED (re-pinned) · awaiting review 95, pointer REVIEW-95; AE pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-201."
+    },
+    {
+      "at": "2026-10-21T18:02:35.000Z",
+      "kind": "JF027_D8_R4_REPAIRED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-8-R4 brief; D-R94-RATINGS as recorded; 0 sub-agents)",
+      "reason": "JF027-D-8-R4 repaired at Mobile d8 eacef31d (7238b028 + 2 commits, 0 sub-agents; D-R94-RATINGS): R94-1 a 401 / invalid session on the buyer screens and the Event detail read refreshes the session once (single flight), refreshed -> the read re-runs silently, refused -> the sign-in prompt with return-to the same route (typed intent buyer_return; Event detail event_link), never a retry loop; R94-2 one 5 s budget per read (detail, availability, sessions), overrun -> Sunucuya ulaşılamıyor, Çevrimdışısın only when NetInfo reports offline (new dependency @react-native-community/netinfo 11.4.1); R94-1 rows 5/5 (34 cells: faked 401 7/7, real 401 expired JWT 5/5, refresh succeeds 7/7, refresh fails -> sign-in 6/6, after sign-in -> same route 4/4), R94-2 rows 3/3 (11 cells: 2 s/request opens 4/4, one read 6 s -> unreachable not offline 5/5, OS offline -> offline 2/2), matrix 48/48 (24/24 in-app + 24/24 deep link), offline 4/4; unit 54/54, suite worktree 952/952 (archive 940/952 = base set, same 12), behaviour 22/24 (B2 declared) + 10/10, e2e 10/10 x2, narrow 8/8 (+10/10 closed-sale + session-picker), expo export ios/android EXIT 0; 17 declared deviations, OQ-D8-R4-1..6; D-8 REPAIRED, node pointer REVIEW-96; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201."
     }
   ],
   "delegated_decision_policy": {
@@ -263636,6 +263731,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "P7 +p7 STOPPED (D-REPIN-1 ruled) and +p7-r1 IMPLEMENTED (re-pinned) · awaiting review 95; node pointer REVIEW-95; track pointers and execution checkpoint unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-r1-20261021/TASK_RECORD_JF027_P7_R1.md"
+    },
+    {
+      "at": "2026-10-21T18:02:35.000Z",
+      "previous": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
+      "current": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
+      "kind": "REPAIR_RECORDED",
+      "detail": "D-8-R4 repaired (Mobile d8 eacef31d, REPAIRED · awaiting review 96); D-8 node pointer REVIEW-96; track pointers and execution checkpoint unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-r4-20261021/TASK_RECORD_JF027_D8_R4.md"
     }
   ],
   "next_checkpoint": {
@@ -280328,5 +280431,6 @@
   "updated_at_before_20261021_s_de_b_r1": "2026-10-21T14:20:29.000Z",
   "updated_at_before_20261021_review94": "2026-10-21T14:21:43.000Z",
   "updated_at_before_20261021_d_8_accept": "2026-10-21T15:49:23.000Z",
-  "updated_at_before_20261021_p7_r1": "2026-10-21T16:07:58.000Z"
+  "updated_at_before_20261021_p7_r1": "2026-10-21T16:07:58.000Z",
+  "updated_at_before_20261021_d_8_r4": "2026-10-21T17:51:57.000Z"
 }
