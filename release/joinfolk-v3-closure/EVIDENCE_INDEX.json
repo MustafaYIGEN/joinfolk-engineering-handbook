@@ -83705,6 +83705,28 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "web export in headless Chrome + expo export only; no device / simulator (OQ-R94-3, OQ-R96-3); D-11 zip not present at the named path (spec hash equal)"
+    },
+    {
+      "evidence_id": "EV-JF027-P7-REVIEW95-20261021",
+      "class": "INDEPENDENT_REVIEW+OWN_STACKS_R95+V4_AND_V3_WALKS+OWN_MD5_CALL_SITE_TRACE+REPIN_AUDIT_ALL_ROWS+SOFT_RERUN_45_128+FULL_AND_DRIFT_CHAINS+OWN_POLICY_DRIFT_164+CLASS_E_END_STATE+GATES+028E+PLANTS+CONTRACTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review95-20261021/INDEPENDENT_REVIEW_95.md",
+      "sha256": "641E961295A1C647F5B5463A5B95B357D4577459BB05A459BE14B6A2CD754BAC",
+      "observed_at": "2026-10-21T21:26:11.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review95-20261021/scripts (r95trace.py, walk.py v3 / v4, walk_soft.py, repin_audit.py, provenance.py, classify_hunks.py, log_vs_files.py, moji.py, v3_up.sh, v3_base.sh, etest.sh, etest3.sh, contracts.sh, ledger_r95.py --dry-run first); Platform 910ea88a tools/jf027-train-chain/chain.sh (full --reapply, drift-substitute, refusals), load_baseline.sh, RELEASE_PREFLIGHT_P7.sql, plants_p7.sh, scripts/check_mojibake.mjs, tools/jf028e-edge/RELEASE_PREFLIGHT_028E.sql, the four gate files; node --test; local supabase/postgres:17.6.1.167",
+      "exit_code": 0,
+      "scope": "JF027-P7-R1 + P7-R2 at Platform p7 910ea88a; own disposable stacks r95-* (stopped, not removed); worktrees not changed",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_95.md": "29EEBAC95ECCB2A278218018928A9808A26B7475BAF4E3A7DD2A47F2645B9798",
+        "VERDICT_R95.json": "6BE976A351536C86C963E62F6DD847DEA302DE19CDC7562C14418163F956D43E",
+        "REPIN_AUDIT.csv": "F8D96C2CBF36AEDC7DDB8DF3C2E8EF8C9ABD062A6445EB4CF81AB41FCE8A4C91",
+        "STALE_LITERALS.csv": "069B546EEE2A05FB854169CE5C64F8E5E00A4D3433D2D2B899DE2457D095032C",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "local containers only (no staging / production); V3 reference derived as P5 / P7-R1 did (120006 forced skip, R95-13); app-side rendering of the poster snapshot not re-tested (DB level); PRODUCTION NOT_APPLIED for migrations 121-201"
     }
   ],
   "source_references": [
@@ -84197,7 +84219,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P6_IMPLEMENTED_REVIEW_93_NEXT_P_46d02a6c",
-  "updated_at": "2026-10-21T19:58:03.000Z",
+  "updated_at": "2026-10-21T21:26:11.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -84432,5 +84454,6 @@
   "updated_at_before_20261021_p6": "2026-10-21T18:38:24.000Z",
   "execution_checkpoint_before_20261021_p6": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
   "updated_at_before_20261021_p7_r2": "2026-10-21T18:46:03.000Z",
-  "updated_at_before_20261021_review96": "2026-10-21T19:20:34.000Z"
+  "updated_at_before_20261021_review96": "2026-10-21T19:20:34.000Z",
+  "updated_at_before_20261021_review95": "2026-10-21T19:58:03.000Z"
 }

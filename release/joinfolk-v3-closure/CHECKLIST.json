@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T19:58:03.000Z",
+  "updated_at": "2026-10-21T21:26:11.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33858,6 +33858,13 @@
           "status": "OPEN",
           "reason": "Independent review 96 of JF027-D-8-R4 (Mobile d8 eacef31d, on the final P5 p5-platform 04aea419): PASS. R94-1 and R94-2 are fixed on the review's own stack: a 401 refreshes once (faked 10/10, real expired JWT 10/10, wrong-signature 10/10), a refused refresh draws the sign-in prompt with no retry, a working back and no loop (10/10), and sign-in returns to the same route with its params (7/7); the guest CTA returns to the Event (2/2, OQ-D8-R4-1); per-read budgets: 2 s/request opens for purchase (4/4), one read held 6 s -> 'Sunucuya ulasilamiyor' at about 5 s from that read (8/8), OS offline -> 'Cevrimdisisin' (4/4); NetInfo reproducible (frozen yarn install exit 0, integrity equal, autolinked, in both export graphs); matrix 48/48, offline 4/4, refusal 8/8, missing 6/6; every proof reproduces. One P3: on Event detail the silent refresh does not re-run the modules read, so the ticket-sales module is replaced by 'erisim yetkin yok - Tekrar dene' until tapped (R96-1). Two P4 (R96-2 D-11 sheet vs screen, R96-3 unused eslint-disable). D-8 node -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE, node pointer D-8-R4-ACCEPT; track pointers unchanged (D-LEDGER-POINTERS-1); task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-201.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review96-20261021/INDEPENDENT_REVIEW_96.md"
+        },
+        {
+          "at": "2026-10-21T21:26:11.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 95 of JF027-P7-R1 + P7-R2 (Platform p7 910ea88a = 9f872e3a + 15; own r95-* stacks, V4 and V3 walks with own md5 call-site tracing, 0 sub-agents): REPAIR_REQUIRED (P1 1 R95-1, P2 2 R95-2 / R95-3, P3 3, P4 7). Class a audit 1,705 rows: old 1,703 / new 1,696 reproduced, 344 equal normalized, 1,348 known semantic, other semantic none, unnecessary 0; 26 literals not the V4 values (re-run of #87 / #88 / #102 / #103 / #109 / #112 refuses on V4). Full chain V4 postgres 157/157, 0 stops, 73/73 reapply, 21:38; drift #87 and own policy drift #164 refused exit 2, catalogue unchanged; refusals 4/4; b 22/22, c 4/4, d 294/294, e same end state except PC-OPS-5 TRUNCATE; #137 280 / 20/20 / idempotent; 028E 81 / 13 = MERGE_ITEMS; plants 4/4; contracts 1,308 / same 3. Node P7 +review-95, pointer P7-R3; AE pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-201.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review95-20261021/INDEPENDENT_REVIEW_95.md"
         }
       ],
       "execution_subgates": [
@@ -53429,6 +53436,61 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-201",
         "jf027_verified": false
+      },
+      "p7_platform_20261021_review95": {
+        "at": "2026-10-21T21:26:11.000Z",
+        "date": "2026-10-21",
+        "packet": "JF027-REVIEW-95 (AE track; independent review of P7-R1 + P7-R2)",
+        "node": "P7 +review-95",
+        "status": "REPAIR_REQUIRED (review 95: P1 1, P2 2, P3 3, P4 7)",
+        "pointer": "P7-R3",
+        "reviewer": "one AI session, clean (no part in S-DE-B / S-DE-B-R1 / P7 / P7-R1 / P7-R2), 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/REVIEW-95.md (sha256 75E186FA541D2A9552A0D09F903AC7E5BD93E7306BF56742C5721C2F1F5F5751)",
+        "step0": "16/16 ruling ids present in DECISIONS.md; P7-R1 record F98D993D... and P7-R2 record FD4809D9... match; P7 411FDC5B..., S-DE-B-R1 9C07082A..., S-DE-B B4942F8A... match; 8,485 input evidence entries re-hashed, 0 mismatches; V4 dump 2b29c66f... match",
+        "reviewed_head": "p7-platform 910ea88a = 9f872e3a + 15 (5a4bb23f + 8 P7-R1 + 6 P7-R2)",
+        "scope": "#1..#44 identical 44/44; P6 files untouched; every changed segment of #45..#201 classified a 1215 / b 22 / c 15 / d 254 / e 14, none outside; REPIN_LOG rows = committed bytes",
+        "repin_audit": "1,705 rows (P7-R1 1,512 + P7-R2 193; REPIN_AUDIT.csv): old reproduced on V3 1,703, new reproduced on V4 1,696; EQUAL_NORMALIZED 344; known semantic 1,348 (87 hardened 3, hand-set 3, owner / permission 257, pre-train skipped files 245, V3-skipped train writers 409, P7 own b/c/d/e edits 431); other semantic none; unnecessary 0; 26 literals not the V4 values (R95-1, STALE_LITERALS.csv)",
+        "classes": "b +3 +9 in 22/22 (+3 copies), none removed, realtime schema, v6 flags 0, no local revoke; c 4/4 pg_catalog, plpgsql_check clean, hardening carried; d 294/294 mojibake -> valid, sample 40 ok, train-written 0; e #129..#137 same end state except the PC-OPS-5 TRUNCATE bit, anon / authenticated no TRUNCATE",
+        "item_137": "backup 280 rows; sample 20/20 = the event snapshot the viewer renders; 26 places / 10 events (8 drafts without snapshot, 2 archived with snapshot: overlay images, R95-7); second run no-op",
+        "chains_v4": "full postgres --reapply 157/157, 0 stops, 0 warnings (counter vacuous, R95-5; own trace 0), 73/73, 21:38; drift #87 JF010_AUTHORITY_PREIMAGE_DRIFT exit 2 unchanged; own policy drift before #164 JF028D3BE_PREIMAGE_DRIFT exit 2 unchanged; unplanted 0 stops; refusals 4/4",
+        "gates": "gate 4 after #114 42 / 6 / 35, consistency 0; gate 1 36 C5; gate 2 before #121 DRIFT_STOP request_ticket_v2 (R95-3), after #123 POST_REPAIR, T1 0, P2D 0; gate 3 after #126 O2 1 chain, 0 active staff",
+        "028e_state201": "81 PASS / 13 FAIL / 3 MANUAL; failing = MERGE_ITEMS.md 13/13",
+        "plants": "4/4 caught",
+        "contracts": "1,316 tests, 1,308 pass, the same 3 fail as 5a4bb23f",
+        "runbook": "one apply path #45..#201 (157 modes = manifest = real LF sha256); 4 gate positions; 137-prebuild -> 137-cleanup -> 137; PC-OPS-5; vault note before 198 yes; 201 prelude note no (P6-DOC, R95-12)",
+        "deviations_reviewed": "20 (P7 4 + P7-R1 10 + P7-R2 6); hiding a failing check: P7-R1 deviation 9 (R95-2)",
+        "findings": [
+          "R95-1 (proposed P1): 26 pin literals are not the V4 values: 21 post-image (re-run) literals in #87 x14 / #88 x3 / #102 / #103 / #109 / #112 (4 re-pinned to a wrong value through the global old -> new map, 17 never recomputed) and 5 state labels at #162..#166; a re-run (REAPPLY) of those six files on the train's own state refuses *_PREIMAGE_DRIFT; first apply unaffected (STALE_LITERALS.csv)",
+          "R95-2 (proposed P2): P7-R1 deviation 9 (\"#45..#128 have none\") kept the #45..#128 re-run path out of the proof, hiding R95-1",
+          "R95-3 (proposed P2): gate 2 (RELEASE_PREFLIGHT_014S) before #121 reports FN_STATE request_ticket_v2 8106517a DRIFT_STOP (P7 class d edit of #108); the gate's rule says stop; omitted from the records and the runbook",
+          "R95-4 (proposed P3): the runbook fingerprint is an error message for #45..#131 (tombstone table referenced before it exists): \"database unchanged\" / exit 4 cannot fire there",
+          "R95-5 (proposed P3): chain.sh counts WARNING lines in a log that never receives psql output (own trace: 0 real warnings)",
+          "R95-6 (proposed P3): load_baseline.sh hashes the host file but restores the container mount (demonstrated)",
+          "R95-7..R95-13 (proposed P4): #137 two cleared events have a snapshot (overlay images; viewers unchanged); update_reservation_status_v1 keeps owner-only authority (inert at #201); 137-cleanup is three sessions; role check only in chain.sh; log / record accuracy; the 201 prelude note (P6-DOC); 120006 applies on the V3 replay"
+        ],
+        "open_questions": [
+          "OQ-R95-1",
+          "OQ-R95-2",
+          "OQ-R95-3",
+          "OQ-R95-4"
+        ],
+        "earlier_open_questions": "OQ-P7-1..8 answered 8; OQ-P7-R1-1..7 answered 7; OQ-P7-R2-1..4 answered 4 (Owner); needs Owner 0",
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1); AE pointer unchanged",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review95-20261021/INDEPENDENT_REVIEW_95.md",
+        "report_sha256": "641E961295A1C647F5B5463A5B95B357D4577459BB05A459BE14B6A2CD754BAC",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review95-20261021/FINDINGS_95.md",
+        "findings_sha256": "29EEBAC95ECCB2A278218018928A9808A26B7475BAF4E3A7DD2A47F2645B9798",
+        "verdict_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review95-20261021/VERDICT_R95.json",
+        "verdict_sha256": "6BE976A351536C86C963E62F6DD847DEA302DE19CDC7562C14418163F956D43E",
+        "repin_audit_csv_sha256": "F8D96C2CBF36AEDC7DDB8DF3C2E8EF8C9ABD062A6445EB4CF81AB41FCE8A4C91",
+        "stale_literals_csv_sha256": "069B546EEE2A05FB854169CE5C64F8E5E00A4D3433D2D2B899DE2457D095032C",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review95-20261021/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "next": "P7-R3 (repair R95-1 / R95-2 / R95-3; R95-4..6 in P7-R3 or carried, OQ-R95-3), then an independent review; P7-ACCEPT only after a PASS",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
       }
     },
     {
@@ -136642,6 +136704,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 96 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-96 verdict PASS on JF027-D-8-R4 (Mobile d8 eacef31d): the D-8 node only (+review-96, pointer D-8-R4-ACCEPT); track pointers unchanged (D-LEDGER-POINTERS-1); records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-201."
+    },
+    {
+      "at": "2026-10-21T21:26:11.000Z",
+      "kind": "JF027_P7_REVIEW95_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "INDEPENDENT REVIEWER (REVIEW-95 brief; 0 sub-agents); ratings proposed, the Owner rules",
+      "reason": "Independent review 95 of JF027-P7-R1 + P7-R2 (Platform p7 910ea88a = 9f872e3a + 15; own r95-* stacks, V4 and V3 walks with own md5 call-site tracing, 0 sub-agents): REPAIR_REQUIRED (P1 1 R95-1, P2 2 R95-2 / R95-3, P3 3, P4 7). Class a audit 1,705 rows: old 1,703 / new 1,696 reproduced, 344 equal normalized, 1,348 known semantic, other semantic none, unnecessary 0; 26 literals not the V4 values (re-run of #87 / #88 / #102 / #103 / #109 / #112 refuses on V4). Full chain V4 postgres 157/157, 0 stops, 73/73 reapply, 21:38; drift #87 and own policy drift #164 refused exit 2, catalogue unchanged; refusals 4/4; b 22/22, c 4/4, d 294/294, e same end state except PC-OPS-5 TRUNCATE; #137 280 / 20/20 / idempotent; 028E 81 / 13 = MERGE_ITEMS; plants 4/4; contracts 1,308 / same 3. Node P7 +review-95, pointer P7-R3; AE pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-201."
     }
   ],
   "delegated_decision_policy": {
@@ -264159,6 +264231,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 96 of JF027-D-8-R4 at Mobile d8 eacef31d: PASS; D-8 node pointer D-8-R4-ACCEPT; execution checkpoint and track pointers unchanged (D-LEDGER-POINTERS-1)",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review96-20261021/INDEPENDENT_REVIEW_96.md"
+    },
+    {
+      "at": "2026-10-21T21:26:11.000Z",
+      "previous": "JF027_P6_IMPLEMENTED_REVIEW_93_NEXT_P_46d02a6c",
+      "current": "JF027_P6_IMPLEMENTED_REVIEW_93_NEXT_P_46d02a6c",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "P7 +review-95 REPAIR_REQUIRED (P1 1, P2 2, P3 3, P4 7); node pointer P7-R3; track pointers and execution checkpoint unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review95-20261021/INDEPENDENT_REVIEW_95.md"
     }
   ],
   "next_checkpoint": {
@@ -280858,5 +280938,6 @@
   "checkpoint_evidence_before_20261021_p6": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review90-20261021/INDEPENDENT_REVIEW_90.md",
   "updated_at_before_20261021_p6": "2026-10-21T18:38:24.000Z",
   "updated_at_before_20261021_p7_r2": "2026-10-21T18:46:03.000Z",
-  "updated_at_before_20261021_review96": "2026-10-21T19:20:34.000Z"
+  "updated_at_before_20261021_review96": "2026-10-21T19:20:34.000Z",
+  "updated_at_before_20261021_review95": "2026-10-21T19:58:03.000Z"
 }
