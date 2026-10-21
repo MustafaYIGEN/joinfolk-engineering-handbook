@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T19:20:34.000Z",
+  "updated_at": "2026-10-21T19:58:03.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33851,6 +33851,13 @@
           "status": "OPEN",
           "reason": "JF027-P7-R2 (0 sub-agents): Platform p7 910ea88a = 6f052898 + 6 commits (realtime allow 9 names x 22 allow-lists + 3 preflight copies, local revoke step removed; class c update_reservation_status_v2 / _v3; #137 clean-up as a train step with backup table; chains full / drift-substitute, 10-skip retired; re-pin 193 literals in 55 files #142-#201 + identity / test pins; runbook reference to MERGE_ITEMS.md). Proof (V4, postgres, no test-only step): full 157/157, 0 stops, 0 warnings, 73/73 reapply, 15:41; drift-substitute plant before #87 refused JF010_AUTHORITY_PREIMAGE_DRIFT exit 2, catalogue unchanged, unplanted 0 stops; reader flags 0; 4 reservation functions pg_catalog; mojibake train-written 0; backup 280 rows; 028E 81 PASS / 13 FAIL = MERGE_ITEMS.md; plants 4/4; contracts 1,308 / same 3. Node P7 IMPLEMENTED (re-pinned, no test-only steps) · awaiting review 95, pointer REVIEW-95; AE pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-201.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-r2-20261021/TASK_RECORD_JF027_P7_R2.md"
+        },
+        {
+          "at": "2026-10-21T19:58:03.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 96 of JF027-D-8-R4 (Mobile d8 eacef31d, on the final P5 p5-platform 04aea419): PASS. R94-1 and R94-2 are fixed on the review's own stack: a 401 refreshes once (faked 10/10, real expired JWT 10/10, wrong-signature 10/10), a refused refresh draws the sign-in prompt with no retry, a working back and no loop (10/10), and sign-in returns to the same route with its params (7/7); the guest CTA returns to the Event (2/2, OQ-D8-R4-1); per-read budgets: 2 s/request opens for purchase (4/4), one read held 6 s -> 'Sunucuya ulasilamiyor' at about 5 s from that read (8/8), OS offline -> 'Cevrimdisisin' (4/4); NetInfo reproducible (frozen yarn install exit 0, integrity equal, autolinked, in both export graphs); matrix 48/48, offline 4/4, refusal 8/8, missing 6/6; every proof reproduces. One P3: on Event detail the silent refresh does not re-run the modules read, so the ticket-sales module is replaced by 'erisim yetkin yok - Tekrar dene' until tapped (R96-1). Two P4 (R96-2 D-11 sheet vs screen, R96-3 unused eslint-disable). D-8 node -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE, node pointer D-8-R4-ACCEPT; track pointers unchanged (D-LEDGER-POINTERS-1); task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-201.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review96-20261021/INDEPENDENT_REVIEW_96.md"
         }
       ],
       "execution_subgates": [
@@ -50525,8 +50532,8 @@
         "jf027_verified": false
       },
       "d_8_20261020_d8_rulings": {
-        "node": "D-8 +d-8 +review-88 +d-8-r1 +review-88 +d-8-r2 +review-92 +d-8-r3 +review-94 +note-review-91-label +d-8-accept +d-8-r4",
-        "status": "REPAIRED · awaiting review 96",
+        "node": "D-8 +d-8 +review-88 +d-8-r1 +review-88 +d-8-r2 +review-92 +d-8-r3 +review-94 +note-review-91-label +d-8-accept +d-8-r4 +review-96",
+        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
         "at": "2026-10-20T18:58:17.000Z",
         "date": "2026-10-20",
         "ruled_by": "JF027-D8-RULINGS (records track)",
@@ -50573,7 +50580,7 @@
         "production": "PRODUCTION NOT_APPLIED for migrations 121–200",
         "node_before_20261021_d_8": "D-8",
         "status_before_20261021_d_8": "RULED · implementer next",
-        "pointer": "REVIEW-96",
+        "pointer": "D-8-R4-ACCEPT",
         "implemented_in_d_8_20261021_d_8": {
           "at": "2026-10-21T06:18:06.000Z",
           "head": "27bae9eb625ea8934da75d4b1b201eb42b7a3343",
@@ -50798,6 +50805,18 @@
           "record_sha256": "80A5B2731668121353F3FD35D282576CA8E5EE002D54E9991A11BAA239EEE253",
           "next": "REVIEW-96",
           "see": "d_8_r4_20261021_d_8_r4"
+        },
+        "node_before_20261021_review96": "D-8 +d-8 +review-88 +d-8-r1 +review-88 +d-8-r2 +review-92 +d-8-r3 +review-94 +note-review-91-label +d-8-accept +d-8-r4",
+        "status_before_20261021_review96": "REPAIRED · awaiting review 96",
+        "pointer_before_20261021_review96": "REVIEW-96",
+        "reviewed_in_review96_20261021_review96": {
+          "at": "2026-10-21T19:58:03.000Z",
+          "verdict": "PASS",
+          "repair_items": [],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review96-20261021/INDEPENDENT_REVIEW_96.md",
+          "report_sha256": "5D334041AD121FEDC0BD303F17F4EFB655C0DC359DB024F9E76DC82F4AD4BD4B",
+          "next": "D-8-R4-ACCEPT",
+          "see": "d_8_independent_review96_20261021_review96"
         }
       },
       "p6_platform_20261020_d8_rulings": {
@@ -53325,6 +53344,91 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
+      },
+      "d_8_independent_review96_20261021_review96": {
+        "at": "2026-10-21T19:58:03.000Z",
+        "date": "2026-10-21",
+        "packet": "JF027-REVIEW-96 (D track; independent review of JF027-D-8-R4)",
+        "node": "+review-96",
+        "review": "JF027-REVIEW-96 (D track; independent review of JF027-D-8-R4)",
+        "brief": "C:/dev/jf-briefs/REVIEW-96.md (sha256 516024828F232CB25F4341AC00D1406A1F3E7F7FD9BA496EC11746BEE6349C73)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review96-20261021/INDEPENDENT_REVIEW_96.md",
+        "report_sha256": "5D334041AD121FEDC0BD303F17F4EFB655C0DC359DB024F9E76DC82F4AD4BD4B",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review96-20261021/FINDINGS_96.md",
+        "findings_sha256": "177BBD83C31AA5DAA36BDEA7BB18234C0BA4761C7423318F2B9B5EF21864A468",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review96-20261021",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of D-8-R4 or review 94; 0 sub-agents (D-SUBAGENT-LIMIT); procedural AI-session independence, not an external professional audit",
+        "bound": {
+          "mobile": "d8-mobile branch d8 eacef31d78937a81c7aa453567a2b1b15970dbae = 7238b028 + [f1e5d1e3 D8-R4-R94-1, eacef31d D8-R4-R94-2] (not pushed; worktree not changed)",
+          "platform": "p5-platform 04aea419 migrations 197-200 as git blobs (worktree HEAD 9f872e3a, 201 not applied); D-2 order-body plant removed before 197; DB at 200 before PostgREST",
+          "stack": "own r96-* (volumes byte-copied from the stopped d8-db / d8-files; worlds r96wt0 no-P6, r96wtp P6 plants) stopped, not removed",
+          "record_sha256": "80A5B2731668121353F3FD35D282576CA8E5EE002D54E9991A11BAA239EEE253",
+          "record_evidence_sha256": "4C8BE5630793D55C0C266D3485EAA7270834E954BF2B9A7E72DD3C624DF11D2B",
+          "findings94_sha256": "D997609182AE7FFECB617333DD6A1C328A325A9F163A3C3DC7434000338BE746",
+          "ledger_snapshot_d8r4": "6f2d33748455c751e29d875bbe6090f7489fc46e"
+        },
+        "verdict": "PASS",
+        "repair_items": [],
+        "items": {
+          "step0": "14/14 ruling ids present in DECISIONS.md; D-DESIGN-D11 pending-record (brief Owner note)",
+          "inputs": "HEAD eacef31d = 7238b028 + 2 yes; record / evidence (530 entries verified) / findings94 hashes match; platform blobs 04aea419; earlier local hashes listed and present",
+          "scope": "16 files, R4 items only; package.json +1 / yarn.lock +5; ESLint errors 20 = 20 identical, warnings 687 -> 688 (unused directive, R96-3)",
+          "r94_1": "faked 10/10; real 401 expired 10/10; refresh ok 10/10 (buyer screens silent; Event detail modules -> R96-1); refused -> sign-in no retry, back works, no loop 10/10; return-to 7/7 with params; guest CTA 2/2 to the Event; screen_return keeps `screen` (2/2, informational)",
+          "r94_2": "B1 2 s/request 4/4 (bar 8.2 s, products 16.1 s after the press, next purchase step reached); B2 6 s single read 8/8 (unreachable 4982-5082 ms after the read starts; never offline; retry recovers); B3 OS offline 4/4 (5023-5132 ms); no third-party requests",
+          "regression": "ui_d8r3 matrix 48/48 (70/70); airplane 4/4 + loaders 6/6; ui_r94 48/48, refusal 8/8, missing 6/6, R92-5 8/8",
+          "netinfo": "corepack yarn@1.22.22 install --frozen-lockfile in a clean clone with an empty cache: exit 0, lockfile unchanged; integrity sha512-B0BYAkgh...uaHYg== = lock = registry; autolinked android NetInfoPackage / ios podspec; 8 netinfo sources in each .hbc.map; export exit 0",
+          "proof_rerun": "unit 54/54; suite worktree 952/952, archive 940/952 = base 933/945 same 12 by name; behaviour 22/24 (B2) + 10/10; e2e 10/10 x2; narrow 8/8 + 10/10; export ios/android exit 0",
+          "deviations": "17 reviewed, hiding failures none (DEV-4 harness gap -> R96-1)",
+          "ledger": "D-8 +d-8-r4 correct; next_checkpoint and track pointers unchanged; mobile_accepted_head 7238b028 unchanged"
+        },
+        "findings": [
+          {
+            "id": "R96-1",
+            "proposed_rating": "P3",
+            "title": "Event detail: after a real 401 and a successful refresh only the detail read re-runs; the modules read stays 'denied', so 'Bu etkinlik ozelliklerine erisim yetkin yok - Tekrar dene' replaces the ticket-sales module until tapped (app/(tabs)/event/[id].tsx:636-640, 798-834, 1276-1290)"
+          },
+          {
+            "id": "R96-2",
+            "proposed_rating": "P4",
+            "title": "401 sign-in prompt is a screen + redirect, D-11 M-003b/c targets a sheet with prefilled e-mail and a return toast (allowed by the D-8-R4 brief; later polish packet)"
+          },
+          {
+            "id": "R96-3",
+            "proposed_rating": "P4",
+            "title": "Unused eslint-disable-next-line no-control-regex at lib/buyer-return-auth-intent.ts:26 (warnings 687 -> 688; errors unchanged)"
+          }
+        ],
+        "open_questions": [
+          "OQ-R96-1: fix R96-1 (re-run the modules read after a successful refresh) in a small D-8-R5 / the S-DE-C batch, or carry it to S-DE-C device runs?",
+          "OQ-R96-2: schedule the D-11 MobileReauth sheet (prefilled e-mail, return toast) for the buyer-screen and Event detail signed_out views",
+          "OQ-R96-3: native NetInfo and the 401 rows on a device / simulator in S-DE-C (with OQ-R94-3)"
+        ],
+        "answers_to_record_oqs": {
+          "OQ-D8-R4-1": "answered: guest CTA uses event_link and returns to the Event 2/2; screen_return keeps `screen` and returns 2/2 on the web export",
+          "OQ-D8-R4-2": "answered: autolinked both platforms, no config plugin, in both bundle graphs; fresh native build required; device rows -> S-DE-C",
+          "OQ-D8-R4-3": "needs Owner (design); measured products 16.1 s after the bar press at 2 s/request, no error copy",
+          "OQ-D8-R4-4": "needs Owner (design); the Sessions overrun draws 'Sunucuya ulasilamiyor' (B2)",
+          "OQ-D8-R4-5": "answered -> R96-3 (P4), remove in the next Mobile pass",
+          "OQ-D8-R4-6": "answered by D-DESIGN-D11 (Owner note) -> R96-2 (P4), later polish packet"
+        },
+        "deviations_of_this_review": [
+          "H-R96-1 harness port (port_r96.py)",
+          "H-R96-2 volume copy",
+          "H-R96-3 NetInfo native check on a clean clone",
+          "H-R96-4 budget_r96 rev 2 after run 1 (kept, not counted)",
+          "H-R96-5 row criteria (module area judged by probes)",
+          "H-R96-6 return-to 7 targets"
+        ],
+        "stacks": "r96-db / r96-auth / r96-storage / r96-rest (6493x; network r96-net 10.249.96.0/24; volumes r96-db / r96-files) stopped, not removed; the gateway node process (54321) and the local functions (64991 / 64992) stopped",
+        "item_states": {
+          "D-8": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE"
+        },
+        "pointer_note": "track pointers unchanged per D-LEDGER-POINTERS-1 (global / D / S read D-8; AE as left); this review moves the D-8 node pointer only",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201",
+        "jf027_verified": false
       }
     },
     {
@@ -136528,6 +136632,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (P7-R2 brief; pending-record Owner rulings on OQ-P7-R1-1..7 as given; 0 sub-agents)",
       "reason": "JF027-P7-R2 (0 sub-agents): Platform p7 910ea88a = 6f052898 + 6 commits (realtime allow 9 names x 22 allow-lists + 3 preflight copies, local revoke step removed; class c update_reservation_status_v2 / _v3; #137 clean-up as a train step with backup table; chains full / drift-substitute, 10-skip retired; re-pin 193 literals in 55 files #142-#201 + identity / test pins; runbook reference to MERGE_ITEMS.md). Proof (V4, postgres, no test-only step): full 157/157, 0 stops, 0 warnings, 73/73 reapply, 15:41; drift-substitute plant before #87 refused JF010_AUTHORITY_PREIMAGE_DRIFT exit 2, catalogue unchanged, unplanted 0 stops; reader flags 0; 4 reservation functions pg_catalog; mojibake train-written 0; backup 280 rows; 028E 81 PASS / 13 FAIL = MERGE_ITEMS.md; plants 4/4; contracts 1,308 / same 3. Node P7 IMPLEMENTED (re-pinned, no test-only steps) · awaiting review 95, pointer REVIEW-95; AE pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-201."
+    },
+    {
+      "at": "2026-10-21T19:58:03.000Z",
+      "kind": "JF027_D8_REVIEW96_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 96 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-96 verdict PASS on JF027-D-8-R4 (Mobile d8 eacef31d): the D-8 node only (+review-96, pointer D-8-R4-ACCEPT); track pointers unchanged (D-LEDGER-POINTERS-1); records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-201."
     }
   ],
   "delegated_decision_policy": {
@@ -154481,6 +154595,31 @@
       "track": "AE",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_DECISIONS_D8_ACCEPT.md",
       "record_sha256": "8207A3F74DF0748D11DAC9D8CF89F698E66CC0181D89B6C46A11E5616BBE08A9"
+    },
+    {
+      "id": "D-027-D-8-REVIEW96",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "at": "2026-10-21T19:58:03.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "D (D-8 node pointer)",
+      "findings": [
+        {
+          "id": "R96-1",
+          "proposed_rating": "P3",
+          "title": "Event detail: after a real 401 and a successful refresh only the detail read re-runs; the modules read stays 'denied', so 'Bu etkinlik ozelliklerine erisim yetkin yok - Tekrar dene' replaces the ticket-sales module until tapped (app/(tabs)/event/[id].tsx:636-640, 798-834, 1276-1290)"
+        },
+        {
+          "id": "R96-2",
+          "proposed_rating": "P4",
+          "title": "401 sign-in prompt is a screen + redirect, D-11 M-003b/c targets a sheet with prefilled e-mail and a return toast (allowed by the D-8-R4 brief; later polish packet)"
+        },
+        {
+          "id": "R96-3",
+          "proposed_rating": "P4",
+          "title": "Unused eslint-disable-next-line no-control-regex at lib/buyer-return-auth-intent.ts:26 (warnings 687 -> 688; errors unchanged)"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review96-20261021/INDEPENDENT_REVIEW_96.md"
     }
   ],
   "scope_dispositions": [
@@ -264012,6 +264151,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "P7 +p7-r2 IMPLEMENTED (re-pinned, no test-only steps) · awaiting review 95; node pointer REVIEW-95; track pointers and execution checkpoint unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-r2-20261021/TASK_RECORD_JF027_P7_R2.md"
+    },
+    {
+      "at": "2026-10-21T19:58:03.000Z",
+      "previous": "JF027_P6_IMPLEMENTED_REVIEW_93_NEXT_P_46d02a6c",
+      "current": "JF027_P6_IMPLEMENTED_REVIEW_93_NEXT_P_46d02a6c",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 96 of JF027-D-8-R4 at Mobile d8 eacef31d: PASS; D-8 node pointer D-8-R4-ACCEPT; execution checkpoint and track pointers unchanged (D-LEDGER-POINTERS-1)",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review96-20261021/INDEPENDENT_REVIEW_96.md"
     }
   ],
   "next_checkpoint": {
@@ -280710,5 +280857,6 @@
   "execution_checkpoint_before_20261021_p6": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
   "checkpoint_evidence_before_20261021_p6": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review90-20261021/INDEPENDENT_REVIEW_90.md",
   "updated_at_before_20261021_p6": "2026-10-21T18:38:24.000Z",
-  "updated_at_before_20261021_p7_r2": "2026-10-21T18:46:03.000Z"
+  "updated_at_before_20261021_p7_r2": "2026-10-21T18:46:03.000Z",
+  "updated_at_before_20261021_review96": "2026-10-21T19:20:34.000Z"
 }
