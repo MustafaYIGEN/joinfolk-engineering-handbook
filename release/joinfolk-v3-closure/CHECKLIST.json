@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T21:26:11.000Z",
+  "updated_at": "2026-10-21T22:02:04.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33865,6 +33865,13 @@
           "status": "OPEN",
           "reason": "Independent review 95 of JF027-P7-R1 + P7-R2 (Platform p7 910ea88a = 9f872e3a + 15; own r95-* stacks, V4 and V3 walks with own md5 call-site tracing, 0 sub-agents): REPAIR_REQUIRED (P1 1 R95-1, P2 2 R95-2 / R95-3, P3 3, P4 7). Class a audit 1,705 rows: old 1,703 / new 1,696 reproduced, 344 equal normalized, 1,348 known semantic, other semantic none, unnecessary 0; 26 literals not the V4 values (re-run of #87 / #88 / #102 / #103 / #109 / #112 refuses on V4). Full chain V4 postgres 157/157, 0 stops, 73/73 reapply, 21:38; drift #87 and own policy drift #164 refused exit 2, catalogue unchanged; refusals 4/4; b 22/22, c 4/4, d 294/294, e same end state except PC-OPS-5 TRUNCATE; #137 280 / 20/20 / idempotent; 028E 81 / 13 = MERGE_ITEMS; plants 4/4; contracts 1,308 / same 3. Node P7 +review-95, pointer P7-R3; AE pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-201.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review95-20261021/INDEPENDENT_REVIEW_95.md"
+        },
+        {
+          "at": "2026-10-21T22:02:04.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-10 phase 2: rebased onto the D-8-R4 head eacef31d (review 96 PASS) at Mobile d10 5d781858 (eacef31d + 14 commits: the 8 phase-1 commits replayed + 6 phase-2 commits, 0 sub-agents). Owner rulings: OQ-D10-1 FeedPosterArea deleted, item 12 moot (Bell fill vendoring reverted); OQ-D10-2 the closed reason folded into the sale read (one request); OQ-D10-3 sold out = Tükendi; R96-1 fixed (Event detail re-runs the module read after a silent refresh); R96-3 fixed. Proof: matrix 52/52, session rows SP 5/5, R4 rows R94-1 5/5 + R94-2 3/3 (+ offline 4/4, loaders 6/6), new rows H1 / SB1 / SB2 / BF0 / DM1 5/5 + R96-1 1/1 (4 cells; pre-fix 0/4); unit D-10 7/7, D-8 54/54, D-2 42/42, suite worktree 959/959, archive 947/959 = base set (12), behaviour 22/24 (B2 declared) + 10/10, e2e 10/10 x2, narrow 8/8 + 10/10 (final2; final 9/10 declared), expo export android + ios EXIT 0; 12 declared deviations, OQ-D10-P2-1..2; D-10 +d-10-p2, node pointer REVIEW-97; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-10-20261021/phase2/TASK_RECORD_JF027_D10_P2.md"
         }
       ],
       "execution_subgates": [
@@ -53167,9 +53174,9 @@
         "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
       },
       "d_10_20261021_d_10": {
-        "node": "+d-10",
-        "status": "IMPLEMENTED (phase 1, pre-rebase) · awaiting D-8-R4 head",
-        "pointer": "D-10 (phase 2)",
+        "node": "+d-10 +d-10-p2",
+        "status": "REBASED on eacef31d · awaiting review 97",
+        "pointer": "REVIEW-97",
         "at": "2026-10-21T18:38:24.000Z",
         "date": "2026-10-21",
         "packet": "JF027-D-10 (D track; Mobile pre-TestFlight leftovers) - PHASE 1 (pre-rebase)",
@@ -53238,7 +53245,19 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201",
+        "node_before_20261021_d_10_p2": "+d-10",
+        "status_before_20261021_d_10_p2": "IMPLEMENTED (phase 1, pre-rebase) · awaiting D-8-R4 head",
+        "pointer_before_20261021_d_10_p2": "D-10 (phase 2)",
+        "rebased_in_d_10_p2_20261021_d_10_p2": {
+          "at": "2026-10-21T22:02:04.000Z",
+          "head": "5d7818584e845a10a848b52a420ad9378d22143b",
+          "base": "eacef31d78937a81c7aa453567a2b1b15970dbae",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-10-20261021/phase2/TASK_RECORD_JF027_D10_P2.md",
+          "record_sha256": "8917A66BC1D6389DF31F13F3016BD9CC549BA679DFAF42E9D28877A057BAA9E8",
+          "next": "REVIEW-97",
+          "see": "d_10_p2_20261021_d_10_p2"
+        }
       },
       "p6_implemented_20261021_p6": {
         "at": "2026-10-21T18:46:03.000Z",
@@ -53487,6 +53506,81 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review95-20261021/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "next": "P7-R3 (repair R95-1 / R95-2 / R95-3; R95-4..6 in P7-R3 or carried, OQ-R95-3), then an independent review; P7-ACCEPT only after a PASS",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
+      },
+      "d_10_p2_20261021_d_10_p2": {
+        "at": "2026-10-21T22:02:04.000Z",
+        "date": "2026-10-21",
+        "packet": "JF027-D-10 (D track) - PHASE 2 (rebased on the D-8-R4 head)",
+        "node": "+d-10-p2",
+        "status": "REBASED on eacef31d · awaiting review 97",
+        "pointer": "REVIEW-97",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-10.md (sha256 D2E2ACBF118E0028D2318F73A5FB333E7E77842B331E0D298B8D44F0F9E4A411) + the Owner phase-2 message (review 96 PASSED; R4 head eacef31d; rulings on OQ-D10-1..5; R96-1, R96-3 added)",
+        "owner_rulings_phase2": "OQ-D10-1 FeedPosterArea deleted, item 12 moot (Bell fill vendoring reverted); OQ-D10-2 reason folded into the sale read (one request); OQ-D10-3 sold out = Tükendi, Kapalı with capacity left; R96-1 fixed (module read repeats after a silent refresh); R96-3 fixed",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d10-mobile",
+          "branch": "d10",
+          "base": "eacef31d78937a81c7aa453567a2b1b15970dbae",
+          "head": "5d7818584e845a10a848b52a420ad9378d22143b",
+          "commits": [
+            "D10-CLOSED-REASON f4c022367708faec86401a71cef0238e2bdc7f42",
+            "D10-HOME-EMPTY e5188e6c1bc9f1cedb89a8737280dcb3c289213a",
+            "D10-SESSION-BADGE b26aefc9ac6027dc8dca3955379b0c7a2e1e5368",
+            "D10-BELL-FILL 2674e66a50f637d11ae8e6f7501fd8cc7b97356f",
+            "D10-FREE-TIER-PIN 75a43082516e87cf5f60d31b99b6a0a76ce86186",
+            "D10-HOME-EMPTY (fix) a0e1c61c6e19a4443755ae79e9df7a860f2f6359",
+            "D10-CLOSED-REASON (fix) a7a7eb730227137f8e751bb2b962f83886b0c67a",
+            "D10-SESSION-BADGE (fix) cffb738919fdca49495c11715080fa9293993e66",
+            "D10-P2-REASON-FOLD e9e2de9f9e0883a4685187db08a28d19326d5950",
+            "D10-P2-SOLD-OUT de7c8b4c4600399e219c40af3a7dce99fac93171",
+            "D10-P2-FEED-REMINDER e4a186d82b0ac8075baac88483f77cb29e898ae5",
+            "D10-P2-BELL-REVERT d3b555a30166e38eefc64f7c26416f47a35ed456",
+            "D10-P2-R96-1 34a4e432aabc633773a984e614c4db8489830390",
+            "D10-P2-R96-3 5d7818584e845a10a848b52a420ad9378d22143b"
+          ],
+          "phase1_head": "b0dcef63fd10998b1c769c9d04e0d3ba95ec5f76 (kept as branch d10-phase1-b0dcef63)",
+          "pushed": false
+        },
+        "platform": "p5-platform 04aea419 (197-200) on the own d10-* stack (as phase 1)",
+        "items": {
+          "reason_fold": "lib/sale-state-read.ts closedReason; ClosedSaleState prop; sale-closed-reason-read.ts deleted",
+          "sold_out": "lib/session-badge.ts: remaining 0 -> Tükendi",
+          "feed_reminder": "FeedPosterArea deleted (+ key-family entry)",
+          "bell": "item 12 moot: paths.ts + ribbon back to eacef31d",
+          "r96_1": "[id].tsx: bump eventDetailRefreshKey on rerunAfterRefresh",
+          "r96_3": "lib/buyer-return-auth-intent.ts unused eslint-disable removed (warnings 688 -> 687)"
+        },
+        "proof": {
+          "matrix": "52/52",
+          "ui_d10": "103/103",
+          "r96_1": "1/1 (4/4 cells); sensitivity d3b555a 0/4",
+          "auth_d8r4": "5/5",
+          "budget_d8r4": "3/3",
+          "airplane": "4/4 + 6/6",
+          "behaviour": "22/24 + 10/10",
+          "e2e": "10/10 x2",
+          "narrow": "8/8 + 10/10",
+          "suite": "959/959; archive 947/959 = base 12",
+          "eslint": "errors 20 = 20, warnings 688 -> 687",
+          "export": "EXIT 0"
+        },
+        "dependencies_added": "none beyond D-8-R4 (NetInfo)",
+        "open_questions": [
+          "OQ-D10-P2-1",
+          "OQ-D10-P2-2"
+        ],
+        "declared_deviations": 12,
+        "d8_node_at_write": "+review-96 | VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE | pointer D-8-R4-ACCEPT",
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-10-20261021/phase2/TASK_RECORD_JF027_D10_P2.md",
+        "record_sha256": "8917A66BC1D6389DF31F13F3016BD9CC549BA679DFAF42E9D28877A057BAA9E8",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-10-20261021/phase2/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 97 next",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -136714,6 +136808,16 @@
       "change_request": "none",
       "authority": "INDEPENDENT REVIEWER (REVIEW-95 brief; 0 sub-agents); ratings proposed, the Owner rules",
       "reason": "Independent review 95 of JF027-P7-R1 + P7-R2 (Platform p7 910ea88a = 9f872e3a + 15; own r95-* stacks, V4 and V3 walks with own md5 call-site tracing, 0 sub-agents): REPAIR_REQUIRED (P1 1 R95-1, P2 2 R95-2 / R95-3, P3 3, P4 7). Class a audit 1,705 rows: old 1,703 / new 1,696 reproduced, 344 equal normalized, 1,348 known semantic, other semantic none, unnecessary 0; 26 literals not the V4 values (re-run of #87 / #88 / #102 / #103 / #109 / #112 refuses on V4). Full chain V4 postgres 157/157, 0 stops, 73/73 reapply, 21:38; drift #87 and own policy drift #164 refused exit 2, catalogue unchanged; refusals 4/4; b 22/22, c 4/4, d 294/294, e same end state except PC-OPS-5 TRUNCATE; #137 280 / 20/20 / idempotent; 028E 81 / 13 = MERGE_ITEMS; plants 4/4; contracts 1,308 / same 3. Node P7 +review-95, pointer P7-R3; AE pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-201."
+    },
+    {
+      "at": "2026-10-21T22:02:04.000Z",
+      "kind": "JF027_D10_PHASE2_REBASED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-10 brief phase 2 + the Owner phase-2 message: rulings on OQ-D10-1..5, R96-1 / R96-3 added; 0 sub-agents)",
+      "reason": "JF027-D-10 phase 2: rebased onto the D-8-R4 head eacef31d (review 96 PASS) at Mobile d10 5d781858 (eacef31d + 14 commits: the 8 phase-1 commits replayed + 6 phase-2 commits, 0 sub-agents). Owner rulings: OQ-D10-1 FeedPosterArea deleted, item 12 moot (Bell fill vendoring reverted); OQ-D10-2 the closed reason folded into the sale read (one request); OQ-D10-3 sold out = Tükendi; R96-1 fixed (Event detail re-runs the module read after a silent refresh); R96-3 fixed. Proof: matrix 52/52, session rows SP 5/5, R4 rows R94-1 5/5 + R94-2 3/3 (+ offline 4/4, loaders 6/6), new rows H1 / SB1 / SB2 / BF0 / DM1 5/5 + R96-1 1/1 (4 cells; pre-fix 0/4); unit D-10 7/7, D-8 54/54, D-2 42/42, suite worktree 959/959, archive 947/959 = base set (12), behaviour 22/24 (B2 declared) + 10/10, e2e 10/10 x2, narrow 8/8 + 10/10 (final2; final 9/10 declared), expo export android + ios EXIT 0; 12 declared deviations, OQ-D10-P2-1..2; D-10 +d-10-p2, node pointer REVIEW-97; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201."
     }
   ],
   "delegated_decision_policy": {
@@ -264239,6 +264343,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "P7 +review-95 REPAIR_REQUIRED (P1 1, P2 2, P3 3, P4 7); node pointer P7-R3; track pointers and execution checkpoint unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review95-20261021/INDEPENDENT_REVIEW_95.md"
+    },
+    {
+      "at": "2026-10-21T22:02:04.000Z",
+      "previous": "JF027_P6_IMPLEMENTED_REVIEW_93_NEXT_P_46d02a6c",
+      "current": "JF027_P6_IMPLEMENTED_REVIEW_93_NEXT_P_46d02a6c",
+      "kind": "REBASE_RECORDED",
+      "detail": "D-10 phase 2 rebased on eacef31d (Mobile d10 5d781858, REBASED on eacef31d · awaiting review 97); D-10 node pointer REVIEW-97; track pointers and execution checkpoint unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-10-20261021/phase2/TASK_RECORD_JF027_D10_P2.md"
     }
   ],
   "next_checkpoint": {
@@ -280939,5 +281051,6 @@
   "updated_at_before_20261021_p6": "2026-10-21T18:38:24.000Z",
   "updated_at_before_20261021_p7_r2": "2026-10-21T18:46:03.000Z",
   "updated_at_before_20261021_review96": "2026-10-21T19:20:34.000Z",
-  "updated_at_before_20261021_review95": "2026-10-21T19:58:03.000Z"
+  "updated_at_before_20261021_review95": "2026-10-21T19:58:03.000Z",
+  "updated_at_before_20261021_d_10_p2": "2026-10-21T21:26:11.000Z"
 }
