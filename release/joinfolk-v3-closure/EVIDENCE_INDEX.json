@@ -83235,6 +83235,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "local disposable stacks (Postgres 17.6.1.167, GoTrue v2.196.0, PostgREST v16.2, Storage v1.77.0); push dispatch proven to the cron run, not to a device; timing bench shared with another session's d8-* stack; hosted apply-role privileges not tested; PRODUCTION NOT_APPLIED for migrations 121-200"
+    },
+    {
+      "evidence_id": "EV-JF027-D-5-ACCEPT-20261021",
+      "class": "OWNER_DECISION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d5-accept-20261021/OWNER_DECISIONS_D5_ACCEPT.md",
+      "sha256": "86AC8724952A5D9F6013B1DB79F92C86640B4164E558EF30609F9764AF461852",
+      "observed_at": "2026-10-21T06:11:45.000Z",
+      "status": "OWNER_DECISIONS_RECORDED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "owner-decisions-jf027-d5-accept-20261021/scripts/record_d5_accept.py (--dry-run first); render-checklist, evaluate-gates, evaluate-gates.test",
+      "exit_code": 0,
+      "scope": "JF-CLOSE-027 D-5 Owner acceptance at Web d5 5e255284 (after review 89 PASS), D-G6-MINIMUMS-11, D-5 / D-5-R1 pending-record addenda, D-LEDGER-POINTERS-1, review-87/89 rulings, OQ compilation for SPW-RULINGS",
+      "files": {
+        "OWNER_DECISIONS_D5_ACCEPT.md": "86AC8724952A5D9F6013B1DB79F92C86640B4164E558EF30609F9764AF461852",
+        "brief D-5-ACCEPT.md": "3DEAEF78CCEF865AC99B681E1506ADDC12C6A1EA3462A81EC2B7B122EB945E88",
+        "SHA256_EVIDENCE.txt": "written after this record"
+      },
+      "limitations": "records only; no repository other than the handbook ledger touched (d5-web rev-parse + log only); procedural AI-session independence, not an external audit; PRODUCTION NOT_APPLIED for migrations 121–200"
     }
   ],
   "source_references": [
@@ -83727,7 +83746,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P5_REVIEW86_REPAIR_REQUIRED_P_04aea419",
-  "updated_at": "2026-10-21T02:06:45.000Z",
+  "updated_at": "2026-10-21T06:11:45.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -83936,5 +83955,6 @@
   "execution_checkpoint_before_20261020_p5": "JF027_D2_ACCEPTED_BY_OWNER_M_5492b357",
   "updated_at_before_20261021_review89": "2026-10-20T23:08:03.000Z",
   "updated_at_before_20261021_review86": "2026-10-21T00:26:47.000Z",
-  "execution_checkpoint_before_20261021_review86": "JF027_P5_IMPLEMENTED_REVIEW_86_NEXT_P_04aea419"
+  "execution_checkpoint_before_20261021_review86": "JF027_P5_IMPLEMENTED_REVIEW_86_NEXT_P_04aea419",
+  "updated_at_before_20261021_d5_accept": "2026-10-21T02:06:45.000Z"
 }

@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T02:06:45.000Z",
+  "updated_at": "2026-10-21T06:11:45.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33690,6 +33690,13 @@
           "status": "OPEN",
           "reason": "Independent review 86 of JF027-P5 (Platform p5 04aea419): REPAIR_REQUIRED. 0 P1, 1 P2, 3 P3, 4 P4 (R86-1..R86-8); both chains from scratch on r86-skip / r86-sub: rc 0 per step 197-200 (substitute: verbatim PREIMAGE_DRIFT, neutralized applied), catalogues EQUAL except the skip-set 29/186, deltas 50/1/6/56 identical on both chains; behaviour 990 cells 0 regressions; contracts 156 files 1,298 tests, P5 28/28, runbook 36/36, negctl 35/35, 3 pre-existing failures identical at ea73673c; 028E 493/481/0 missed/11 n.a./0 errors both, [p5-N] 37/37; v5 byte-identical on E4 + 2 own plans, median 106 / 105 ms (baseline 1,415 / 1,401 ms); suspension HTTP 13/13; cron 0 4 * * * / */5, latency 120 / 121 s; R193 45/45 x8 both. Repair: R86-1 (the Ops unpublish marker is Host-writable) P5 -> REPAIR_REQUIRED; AE pointer -> P5-R1; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-200.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review86-20261020/INDEPENDENT_REVIEW_86.md"
+        },
+        {
+          "at": "2026-10-21T06:11:45.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-5-ACCEPT recorded (11 Owner decisions: D-D5-OWNER-ACCEPTANCE, D-G6-MINIMUMS-11, D-D5-SCOPE, D-D5-CORRECTIONS, D-D5-TABS, D-D5-SETTINGS, D-D5-P5-REAL, D-LEDGER-POINTERS-1, D-R87-RATINGS, D-P6-SCOPE-1A, D-R89-RATINGS): D-5 ACCEPTED_BY_OWNER at Web d5 5e255284 on the D-5 record, review 87 (REPAIR_REQUIRED, 2 P2), D-5-R1 and review 89 PASS on P5 04aea419; G6 -> D-G6-MINIMUMS-11 (Web >= 5e255284; Mobile 5492b357, Platform ea73673c unchanged; G6 NOT_DONE) + P5 dependency note; OQ-R87-1..3 closed; 13 OQs compiled for SPW-RULINGS; D-5 node pointer -> SPW-RULINGS; track pointers unchanged (D-LEDGER-POINTERS-1); task status unchanged; PRODUCTION NOT_APPLIED for migrations 121–200.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d5-accept-20261021/OWNER_DECISIONS_D5_ACCEPT.md"
         }
       ],
       "execution_subgates": [
@@ -50297,15 +50304,16 @@
         "record_sha256": "CF2D7C71488C63E24A901CD93ED0C2E34155BB95C9ED748F0BB5340641D92383",
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d8-rulings-20261020",
         "evidence_id": "EV-JF027-D8-RULINGS-20261020",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121–200"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–200",
+        "scope_1a_20261021_d5_accept": "D-P6-SCOPE-1A (D-5-ACCEPT, inside D-R87-RATINGS): migration 201 also adds target_media_id to ops_list_reports_v1, so the Ops media report count (R87-3 / OQ-D5-R1-1) can show. P6 status unchanged."
       },
       "d_5_20261020_d_5": {
         "at": "2026-10-20T19:28:49.000Z",
         "date": "2026-10-20",
         "packet": "JF027-D-5 (D track; Web Dashboard)",
-        "node": "D-5 +d-5 +review-87 +d-5-r1 +review-89",
-        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
-        "pointer": "D-5-ACCEPT",
+        "node": "D-5 +d-5 +review-87 +d-5-r1 +review-89 +d-5-accept",
+        "status": "ACCEPTED_BY_OWNER",
+        "pointer": "SPW-RULINGS",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/D-5.md (sha256 E189D3C6ECC94D0972C44809A16244644422B922B03B4D425B1908AE7195A518)",
         "step0": "19/19 ruling ids present in DECISIONS.md (f37d27aa at start; re-checked at 900389db); pending-record addenda D-OQ-R80-4-1A, D-D5-SCOPE, D-D5-CORRECTIONS, D-D5-TABS, D-D5-SETTINGS applied as written; dossier 6DB67F3B...6073 match",
@@ -50390,9 +50398,9 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-5-20261020/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "review": "independent review 87 next",
-        "g6": "unchanged",
-        "accepted_heads": "unchanged",
-        "owner_acceptance": "NOT_RECORDED",
+        "g6": "D-G6-MINIMUMS-11: Web >= 5e255284; Mobile >= 5492b357, Platform >= ea73673c unchanged (-> 04aea419 at P5-ACCEPT); D-5 requires Platform >= 04aea419 (G6 note pending P5-ACCEPT)",
+        "accepted_heads": "web_accepted_head = 5e255284 (this node, D-ACCEPTED-HEADS; latest Web acceptance entry); final-integrated-web-v1 not touched",
+        "owner_acceptance": "ACCEPTED_BY_OWNER (D-D5-OWNER-ACCEPTANCE, 2026-10-21)",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-200",
         "node_before_20261020_review87": "D-5 +d-5",
         "status_before_20261020_review87": "IMPLEMENTED · awaiting review 87",
@@ -50428,6 +50436,161 @@
           "report_sha256": "940EEB145AAE04ADC5F9332CEB8711CBE8418A87B55CA37580180578A4480D61",
           "next": "D-5-ACCEPT",
           "see": "d_5_independent_review89_20261021_review89"
+        },
+        "node_before_20261021_d5_accept": "D-5 +d-5 +review-87 +d-5-r1 +review-89",
+        "status_before_20261021_d5_accept": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer_before_20261021_d5_accept": "D-5-ACCEPT",
+        "owner_acceptance_before_20261021_d5_accept": "NOT_RECORDED",
+        "g6_before_20261021_d5_accept": "unchanged",
+        "accepted_heads_before_20261021_d5_accept": "unchanged",
+        "web_accepted_head": "5e25528441e9df14eb0d0b32abb707aa84fefa02",
+        "web_accepted_head_before_note_20261021_d5_accept": "no web_accepted_head leaf existed on the D-5 node; the prior Web accepted-head leaf is d0f8336d (P2c, D-P2C-OWNER-ACCEPTANCE: jf027_p2c_20261017_jf027_p2c.web_accepted_head, left unchanged); P3 accepted Web 0a7a1206 (p3-web, the D-5 base; jf027_p3_20261018_jf027_p3.accepted_heads_and_g6, not a G6 minimum). Recorded here as the before-copy (D-ACCEPTED-HEADS)",
+        "pointer_rule_20261021_d5_accept": "D-LEDGER-POINTERS-1: this acceptance moves the node pointer only (-> SPW-RULINGS); track pointers stay at the most recently RULED packet (global / S / D = D-8, AE = P5-R1)",
+        "d-5-accept": {
+          "at": "2026-10-21T06:11:45.000Z",
+          "date": "2026-10-21",
+          "packet": "JF027-D-5-ACCEPT (records track)",
+          "status": "ACCEPTED_BY_OWNER",
+          "decision": "D-D5-OWNER-ACCEPTANCE",
+          "decision_text": "**D-D5-OWNER-ACCEPTANCE** — D-5 (Web `dashboard/` at `5e255284`, branch d5) is ACCEPTED by the Owner on the basis of the D-5 record, review 87 (REPAIR_REQUIRED, 2 P2), D-5-R1 and review 89 (PASS, 0 P1/P2, 1 P3, 3 P4, on the final P5 head `04aea419`). D-5 status → `ACCEPTED_BY_OWNER`. Platform dependency: D-5 requires Platform ≥ `04aea419` (P5), recorded as a G6 note pending P5-ACCEPT.",
+          "decisions": [
+            "D-D5-OWNER-ACCEPTANCE",
+            "D-G6-MINIMUMS-11",
+            "D-D5-SCOPE",
+            "D-D5-CORRECTIONS",
+            "D-D5-TABS",
+            "D-D5-SETTINGS",
+            "D-D5-P5-REAL",
+            "D-LEDGER-POINTERS-1",
+            "D-R87-RATINGS",
+            "D-P6-SCOPE-1A",
+            "D-R89-RATINGS"
+          ],
+          "brief": "C:/dev/jf-briefs/D-5-ACCEPT.md",
+          "brief_sha256": "3DEAEF78CCEF865AC99B681E1506ADDC12C6A1EA3462A81EC2B7B122EB945E88",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d5-accept-20261021/OWNER_DECISIONS_D5_ACCEPT.md",
+          "record_sha256": "86AC8724952A5D9F6013B1DB79F92C86640B4164E558EF30609F9764AF461852",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d5-accept-20261021",
+          "evidence_id": "EV-JF027-D-5-ACCEPT-20261021",
+          "web": {
+            "worktree": "C:/dev/joinfolk-worktrees/d5-web",
+            "branch": "d5",
+            "head": "5e25528441e9df14eb0d0b32abb707aa84fefa02",
+            "base": "0a7a1206be19d11eb0a70a7c7ec53ab829711669",
+            "r1_base": "07ce6313bf4b3ca56342857490acf1fe5b8a761b",
+            "commits": [
+              "18a5908 D5-1: Dashboard tokens + dark mode, shell and Etkinlikler on the board (spec v1.4.1 §6g D-5 1 / 5; v1.3 §2)",
+              "abb4d5b D5-2: Event page on six tabs, Reservations for Owner and Manager on the server's answer (D-5 2, D-D5-TABS, D-D5-CORRECTIONS)",
+              "46abcff D5-3: area editor chrome on the tokens, 390 px buyer preview with area headers, single-selection colour (D-5 3, D-D5-PHONE-PREVIEW)",
+              "e5d6bcc D5-4: Ops reports queue for media / Event / profile / message targets with the content decisions (D-5 4)",
+              "e83f977 D5-5: Ops account (suspend / unsuspend) and audit log screens, ACCOUNT_SUSPENDED copy, transfer screen token pass (D-5 item 5, D-D5-SCOPE)",
+              "874e121 D5-6: Rezervasyonlar page for Owner and Manager on the 189 RPCs, one Event at a time (D-9 13, D-D5-SCOPE)",
+              "09e0f37 D5-7: Ekip page on the board: role badges, events / permissions columns, invite panel, Daveti yinele (D-9 14)",
+              "b34fac6 D5-8: Mesajlar in three panes with inbox chips, thread menu and static quick replies (D-9 15)",
+              "bc217b7 D5-9: Ayarlar page from the settings RPCs that exist (D-D5-SETTINGS)",
+              "686689d D5-10: model.test.ts case for D-OQ-R80-4-1A; theme preference test; locale parity",
+              "07ce631 D5-1-R: the rail body collapses behind the menu toggle below 1024 px again (fix of D5-1)",
+              "19246db D5-R1-REAL: remove the P5 presence probes; the Ops actions and the audit nav are always offered (D-D5-P5-REAL)",
+              "09a9ca2 D5-R1-R87-1: the audit page filters by the real ops_audit_log_v1 contract (action-name prefix, 93-day window, presets)",
+              "d31a570 D5-R1-R87-2: no read of ops_audit_log_v1 outside the audit page; the audit read is a write in the timeout table",
+              "570a1f4 D5-R1-R87-3: the media report count is counted only from a list that carries target_media_id; otherwise it is not shown",
+              "d18f640 D5-R1-R87-4: the sign-in pages map GoTrue's banned answer to the suspension copy",
+              "216138a D5-R1-R87-5: repeated suspend / unsuspend are named \"zaten askıda\" / \"askıda değil\"; the unsuspend reason is sent when accepted",
+              "5e25528 D5-R1-R87-4: the e2e gateway exposes X-Supabase-Api-Version, as GoTrue does (proof tool; found by the R1 flow)"
+            ],
+            "pushed": false,
+            "final_integrated_web_v1": "not touched (integration is a Packet C step)"
+          },
+          "basis": {
+            "d5_record_sha256": "199E8F396E2FE3D7294BD8BB33B5F07011EFED1A2817F8AF8FBA96E363695417",
+            "review87": "REPAIR_REQUIRED, 2 P2 (R87-1, R87-2)",
+            "review87_findings_sha256": "49B011CB29466EE7A85FB67F5FB82927B4ED90D87C3CC996E0A6A0534BDA9EF4",
+            "d5_r1_record_sha256": "40899A89E442B8358D21FE211F6C4F8636245F7E985B949A484E9D2991633241",
+            "review89": "PASS, 0 P1, 0 P2, 1 P3 (R89-1), 3 P4 (R89-2..4), on the final P5 head 04aea419",
+            "review89_report_sha256": "940EEB145AAE04ADC5F9332CEB8711CBE8418A87B55CA37580180578A4480D61",
+            "review89_findings_sha256": "D42764076561FC30B7BE2DC998F459F2FA6F256B7FE2D13D2CF6C45F72B8BAC9",
+            "review89_evidence_sha256": "C3F728C563CB37489EB6529EE8E93A913CD54594905E5D7DB4CED7E90442503E (from the file; = BRIDGE_R89.txt evidence_sha256)"
+          },
+          "platform_dependency": "Platform >= 04aea419 (P5); G6 note pending P5-ACCEPT (P5 node REPAIR_REQUIRED, pointer P5-R1 at this record)",
+          "carried_to_s_pw": {
+            "R89-1": "P3: dead \"Hesaplar\" link -> /ops/accounts (OpsLayout.tsx:53); first commits of S-PW (D-R89-RATINGS)",
+            "R89-2": "P4: suspension copy Turkish on every surface, support address in the logged-in message; first commits of S-PW (D-R89-RATINGS)",
+            "R89-3": "P4: DST-crossing 93-day window -> S-PW, audit window computed in UTC days (D-R89-RATINGS)",
+            "R89-4": "P4 noted: record wording superseded; proxies left on ports -> S-OPS-2 hygiene (D-R89-RATINGS)"
+          },
+          "p6": "D-P6-SCOPE-1A: P6 201 adds target_media_id to ops_list_reports_v1 (R87-3 count shows then)",
+          "oq_closed": {
+            "OQ-R87-1": "closed by P5 (04aea419) (D-R87-RATINGS)",
+            "OQ-R87-2": "closed (P3 accepted) (D-R87-RATINGS)",
+            "OQ-R87-3": "closed by D-D5-P5-REAL (D-R87-RATINGS)"
+          },
+          "oq_compiled_for_spw_rulings": {
+            "OQ-R89-1": {
+              "source": "review89-20261021/FINDINGS_89.md:49",
+              "status": "Owner-pending · SPW-RULINGS"
+            },
+            "OQ-D5-R1-1": {
+              "source": "d-5-r1-20261020/TASK_RECORD_JF027_D5R1.md:128",
+              "status": "Owner-pending · SPW-RULINGS"
+            },
+            "OQ-D5-R1-2": {
+              "source": "d-5-r1-20261020/TASK_RECORD_JF027_D5R1.md:130",
+              "status": "Owner-pending · SPW-RULINGS"
+            },
+            "OQ-D5-R1-3": {
+              "source": "d-5-r1-20261020/TASK_RECORD_JF027_D5R1.md:131",
+              "status": "Owner-pending · SPW-RULINGS"
+            },
+            "OQ-D5-R1-4": {
+              "source": "d-5-r1-20261020/TASK_RECORD_JF027_D5R1.md:132",
+              "status": "Owner-pending · SPW-RULINGS"
+            },
+            "OQ-D5-R1-5": {
+              "source": "d-5-r1-20261020/TASK_RECORD_JF027_D5R1.md:134",
+              "status": "Owner-pending · SPW-RULINGS"
+            },
+            "OQ-D5-R1-6": {
+              "source": "d-5-r1-20261020/TASK_RECORD_JF027_D5R1.md:136",
+              "status": "Owner-pending · SPW-RULINGS"
+            },
+            "OQ-D5-2": {
+              "source": "d-5-20261020/TASK_RECORD_JF027_D5.md:126",
+              "status": "Owner-pending · SPW-RULINGS"
+            },
+            "OQ-D5-4": {
+              "source": "d-5-20261020/TASK_RECORD_JF027_D5.md:128",
+              "status": "Owner-pending · SPW-RULINGS"
+            },
+            "OQ-D5-11": {
+              "source": "d-5-20261020/TASK_RECORD_JF027_D5.md:135",
+              "status": "Owner-pending · SPW-RULINGS"
+            },
+            "OQ-D5-14": {
+              "source": "d-5-20261020/TASK_RECORD_JF027_D5.md:138",
+              "status": "Owner-pending · SPW-RULINGS"
+            },
+            "OQ-D5-16": {
+              "source": "d-5-20261020/TASK_RECORD_JF027_D5.md:140",
+              "status": "Owner-pending · SPW-RULINGS"
+            },
+            "OQ-D5-20": {
+              "source": "d-5-20261020/TASK_RECORD_JF027_D5.md:144",
+              "status": "Owner-pending · SPW-RULINGS"
+            }
+          },
+          "g6": {
+            "decision": "D-G6-MINIMUMS-11",
+            "supersedes": "D-G6-MINIMUMS-10 (Web line)",
+            "web_minimum": "5e25528441e9df14eb0d0b32abb707aa84fefa02",
+            "mobile_minimum": "5492b357 (unchanged)",
+            "platform_minimum": "ea73673c (unchanged; -> 04aea419 at P5-ACCEPT)",
+            "leaf": "/tasks[27]/production_gates_121_173_consolidated_20261013_ring3_owner_acceptance[5]/proof",
+            "reached": "no (G6 NOT_DONE)"
+          },
+          "pointer": "node pointer -> SPW-RULINGS (D-LEDGER-POINTERS-1); track pointers unchanged (global / S / D D-8, AE P5-R1)",
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–200",
+          "pass_is_not_closure": "implementer and reviewer PASS were not closure; D-D5-OWNER-ACCEPTANCE is",
+          "task_status_note": "JF-CLOSE-027 stays OPEN"
         }
       },
       "d_5_independent_review87_20261020_review87": {
@@ -50642,7 +50805,8 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121-200"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-200",
+        "accepted_in_20261021_d5_accept": "ACCEPTED_BY_OWNER (D-D5-OWNER-ACCEPTANCE) at Web 5e255284; see d_5_20261020_d_5/d-5-accept; this node's status leaf is history (left as written)"
       },
       "p5_implemented_20261020_p5": {
         "at": "2026-10-20T23:08:03.000Z",
@@ -99794,7 +99958,7 @@
         {
           "gate": "G6",
           "migrations": "client minimums; every earlier gate for 121-159",
-          "proof": "Platform >= ea73673c (p4 branch; integration into final-integrated-platform-v1 is a Packet C step), Web >= d0f8336d, Mobile >= 5492b357 (d2 branch; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
+          "proof": "Platform >= ea73673c (p4 branch; integration into final-integrated-platform-v1 is a Packet C step), Web >= 5e255284 (d5 branch; integration into final-integrated-web-v1 is a Packet C step), Mobile >= 5492b357 (d2 branch; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
           "owner_amendment_d3b": "D-D3B-REACCEPTANCE-SCOPE-NOTE: minimums unchanged; F027-WEB-P1 (EventDetailPage.tsx:298) is not part of this reacceptance, routed to a separate Web pass before Ring 3",
           "owner_amendment_ring3": "D-G6-CLIENT-MINIMUMS-2: minimums move from Web ab3ee1c2 / Mobile cf257dc6 to Web 51a05cc0 / Mobile ae43f377 (F027-WEB-P1 fix + Packet A2 included)",
           "status": "NOT_DONE",
@@ -99817,7 +99981,10 @@
           "proof_before_20261020_p4_accept": "Platform >= 120409cc (p3-platform head; final-integrated-platform-v1 integration is a Packet C step), Web >= d0f8336d, Mobile >= 8a7c5d2d (sfeed branch; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
           "owner_amendment_p4_accept": "D-G6-MINIMUMS-9 (with D-P4-OWNER-ACCEPTANCE; supersedes D-G6-MINIMUMS-8 for the Platform line): Platform >= ea73673c (p4 branch; integration into final-integrated-platform-v1 is a Packet C step); Mobile >= 8a7c5d2d, Web >= d0f8336d unchanged.",
           "proof_before_20261020_d2_accept": "Platform >= ea73673c (p4 branch; integration into final-integrated-platform-v1 is a Packet C step), Web >= d0f8336d, Mobile >= 8a7c5d2d (sfeed branch; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
-          "owner_amendment_d2_accept": "D-G6-MINIMUMS-10 (with D-D2-OWNER-ACCEPTANCE; supersedes D-G6-MINIMUMS-9 for the Mobile line): Mobile >= 5492b357 (d2 branch; integration into final-integrated-mobile-v1 is a Packet C step); Platform >= ea73673c, Web >= d0f8336d unchanged."
+          "owner_amendment_d2_accept": "D-G6-MINIMUMS-10 (with D-D2-OWNER-ACCEPTANCE; supersedes D-G6-MINIMUMS-9 for the Mobile line): Mobile >= 5492b357 (d2 branch; integration into final-integrated-mobile-v1 is a Packet C step); Platform >= ea73673c, Web >= d0f8336d unchanged.",
+          "proof_before_20261021_d5_accept": "Platform >= ea73673c (p4 branch; integration into final-integrated-platform-v1 is a Packet C step), Web >= d0f8336d, Mobile >= 5492b357 (d2 branch; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
+          "owner_amendment_d5_accept": "D-G6-MINIMUMS-11 (with D-D5-OWNER-ACCEPTANCE; supersedes D-G6-MINIMUMS-10 for the Web line): Web >= 5e255284 (d5 branch; integration into final-integrated-web-v1 is a Packet C step); Mobile >= 5492b357, Platform >= ea73673c (-> 04aea419 at P5-ACCEPT) unchanged.",
+          "note_d5_platform_dependency_20261021_d5_accept": "D-D5-OWNER-ACCEPTANCE platform dependency: D-5 (Web 5e255284) requires Platform >= 04aea419 (P5). Recorded as a G6 note pending P5-ACCEPT; the Platform line of the proof stays ea73673c until P5 is accepted (at D-5-ACCEPT the P5 node is REPAIR_REQUIRED after review 86, pointer P5-R1)."
         },
         {
           "gate": "G7",
@@ -133935,6 +134102,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 86 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-86 verdict REPAIR_REQUIRED on JF027-P5 (Platform p5 04aea419); AE track only (D-LEDGER-TRACKS), global / S / D pointers kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-200."
+    },
+    {
+      "at": "2026-10-21T06:11:45.000Z",
+      "kind": "JF027_D5_OWNER_ACCEPTANCE_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-5-ACCEPT brief, RECORDS SESSION): D-D5-OWNER-ACCEPTANCE, D-G6-MINIMUMS-11, D-D5-SCOPE, D-D5-CORRECTIONS, D-D5-TABS, D-D5-SETTINGS, D-D5-P5-REAL, D-LEDGER-POINTERS-1, D-R87-RATINGS, D-P6-SCOPE-1A, D-R89-RATINGS",
+      "reason": "D-5 ACCEPTED_BY_OWNER at Web 5e255284 (new web_accepted_head leaf in the D-5 node, D-ACCEPTED-HEADS); G6 proof leaf Web line -> 5e255284 (D-G6-MINIMUMS-11, the only G6 proof change) + P5 dependency note leaf; D-5 node pointer -> SPW-RULINGS; track pointers and execution_checkpoint unchanged; review-87/89 rulings recorded; no task status change; PRODUCTION NOT_APPLIED for migrations 121–200."
     }
   ],
   "delegated_decision_policy": {
@@ -151090,6 +151267,149 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review86-20261020/INDEPENDENT_REVIEW_86.md"
+    },
+    {
+      "id": "D-D5-OWNER-ACCEPTANCE",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T06:11:45.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-5-ACCEPT brief §2 line 18, verbatim)",
+      "decision": "**D-D5-OWNER-ACCEPTANCE** — D-5 (Web `dashboard/` at `5e255284`, branch d5) is ACCEPTED by the Owner on the basis of the D-5 record, review 87 (REPAIR_REQUIRED, 2 P2), D-5-R1 and review 89 (PASS, 0 P1/P2, 1 P3, 3 P4, on the final P5 head `04aea419`). D-5 status → `ACCEPTED_BY_OWNER`. Platform dependency: D-5 requires Platform ≥ `04aea419` (P5), recorded as a G6 note pending P5-ACCEPT.",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d5-accept-20261021/OWNER_DECISIONS_D5_ACCEPT.md",
+      "record_sha256": "86AC8724952A5D9F6013B1DB79F92C86640B4164E558EF30609F9764AF461852"
+    },
+    {
+      "id": "D-G6-MINIMUMS-11",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T06:11:45.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-5-ACCEPT brief §2 line 19, verbatim)",
+      "decision": "**D-G6-MINIMUMS-11** — supersedes D-G6-MINIMUMS-10 for the Web line: Web ≥ `5e255284` (d5 branch; integration into final-integrated-web-v1 is a Packet C step). Mobile ≥ `5492b357`, Platform ≥ `ea73673c` (→ `04aea419` at P5-ACCEPT) unchanged.",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d5-accept-20261021/OWNER_DECISIONS_D5_ACCEPT.md",
+      "record_sha256": "86AC8724952A5D9F6013B1DB79F92C86640B4164E558EF30609F9764AF461852"
+    },
+    {
+      "id": "D-D5-SCOPE",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T06:11:45.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-5-ACCEPT brief §2 line 20, verbatim)",
+      "decision": "Pending-record Owner ruling from the D-5 brief (C:/dev/jf-briefs/D-5.md line 11, SHA-256 E189D3C6ECC94D0972C44809A16244644422B922B03B4D425B1908AE7195A518), recorded verbatim at D-5-ACCEPT (brief §2 \"Pending-record addenda\"):\n- **D-D5-SCOPE** — scope = spec v1.4.1 §6g boards D-5 1–5 + D-9 §6i 13–15 + the Ops screens for the P4/P5 Ops RPCs. Platform dependencies: `ea73673c` for everything except the P5 Ops minimum (`ops_suspend_user_v1`, `ops_unsuspend_user_v1`, `ops_unpublish_event_v1`, `ops_audit_log_v1`, `warn_uploader` notification, `removed_by_ops` marker) — code against the P5 brief's contract (`C:\\dev\\jf-briefs\\P5.md`), probe by RPC presence, plant on your test stack (declared harness step); a missing RPC hides its button, never errors. Dossier gaps G1–G9 are **P6** (no cross-event Manager reservation list → the Rezervasyonlar page filters by one Event at a time; no \"no-show\" status; DM threads without reservation context line; public page items → S-PW).",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d5-accept-20261021/OWNER_DECISIONS_D5_ACCEPT.md",
+      "record_sha256": "86AC8724952A5D9F6013B1DB79F92C86640B4164E558EF30609F9764AF461852"
+    },
+    {
+      "id": "D-D5-CORRECTIONS",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T06:11:45.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-5-ACCEPT brief §2 line 20, verbatim)",
+      "decision": "Pending-record Owner ruling from the D-5 brief (C:/dev/jf-briefs/D-5.md line 12, SHA-256 E189D3C6ECC94D0972C44809A16244644422B922B03B4D425B1908AE7195A518), recorded verbatim at D-5-ACCEPT (brief §2 \"Pending-record addenda\"):\n- **D-D5-CORRECTIONS** — spec §6g's reference to v1.3 §6c is wrong: Dashboard tokens are v1.3 §2. The D-9 board's `host_can_manage_reservations_v1` does not exist; 189's own functions carry the permission — the client asks the server and shows the tab on success.",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d5-accept-20261021/OWNER_DECISIONS_D5_ACCEPT.md",
+      "record_sha256": "86AC8724952A5D9F6013B1DB79F92C86640B4164E558EF30609F9764AF461852"
+    },
+    {
+      "id": "D-D5-TABS",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T06:11:45.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-5-ACCEPT brief §2 line 20, verbatim)",
+      "decision": "Pending-record Owner ruling from the D-5 brief (C:/dev/jf-briefs/D-5.md line 13, SHA-256 E189D3C6ECC94D0972C44809A16244644422B922B03B4D425B1908AE7195A518), recorded verbatim at D-5-ACCEPT (brief §2 \"Pending-record addenda\"):\n- **D-D5-TABS** — the Event page's 15 tabs / 5 groups collapse to the six of §6g (Genel · Biletler · Rezervasyonlar · Koltuk düzeni · Galeri · Ekip); existing sub-pages become sections or sub-tabs inside those six; behaviour unchanged.",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d5-accept-20261021/OWNER_DECISIONS_D5_ACCEPT.md",
+      "record_sha256": "86AC8724952A5D9F6013B1DB79F92C86640B4164E558EF30609F9764AF461852"
+    },
+    {
+      "id": "D-D5-SETTINGS",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T06:11:45.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-5-ACCEPT brief §2 line 20, verbatim)",
+      "decision": "Pending-record Owner ruling from the D-5 brief (C:/dev/jf-briefs/D-5.md line 14, SHA-256 E189D3C6ECC94D0972C44809A16244644422B922B03B4D425B1908AE7195A518), recorded verbatim at D-5-ACCEPT (brief §2 \"Pending-record addenda\"):\n- **D-D5-SETTINGS** — Ayarlar nav item exists in the board but no page exists: build it only from settings RPCs that exist today (organisation profile, notification preferences, legal entity fields if present); if none exist, the item shows a single \"Yakında\" state and an OQ names the missing RPCs (P6).",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d5-accept-20261021/OWNER_DECISIONS_D5_ACCEPT.md",
+      "record_sha256": "86AC8724952A5D9F6013B1DB79F92C86640B4164E558EF30609F9764AF461852"
+    },
+    {
+      "id": "D-D5-P5-REAL",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T06:11:45.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-5-ACCEPT brief §2 line 20, verbatim)",
+      "decision": "Pending-record Owner ruling from the D-5-R1 brief (C:/dev/jf-briefs/D-5-R1.md line 10, SHA-256 0719927406C75449FCDD0D93A04DFFE621887C9C3B30D33B78D2479336FA8BFB), recorded verbatim at D-5-ACCEPT (brief §2 \"Pending-record addenda\"):\n- **D-D5-P5-REAL (OQ-R87-3)** — P5 has landed (`p5-platform` `8a2a9a82`, migrations 197–200). D-5 now targets Platform ≥ that head: **remove the P5-existence probes and the plants**; the Ops buttons are always present; an RPC error is shown as an error, never hidden. (This removes R87-2's cause.)",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d5-accept-20261021/OWNER_DECISIONS_D5_ACCEPT.md",
+      "record_sha256": "86AC8724952A5D9F6013B1DB79F92C86640B4164E558EF30609F9764AF461852"
+    },
+    {
+      "id": "D-LEDGER-POINTERS-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T06:11:45.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-5-ACCEPT brief §2 line 21, verbatim)",
+      "decision": "**D-LEDGER-POINTERS-1** — with parallel packets, a track pointer stays at the most recently RULED packet; every packet node carries its own `pointer` leaf for its next step. Reviews and acceptances move the node pointer only; rulings sessions move the track pointer. (Owner answer in session, 2026-10-20.)",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d5-accept-20261021/OWNER_DECISIONS_D5_ACCEPT.md",
+      "record_sha256": "86AC8724952A5D9F6013B1DB79F92C86640B4164E558EF30609F9764AF461852"
+    },
+    {
+      "id": "D-R87-RATINGS",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T06:11:45.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-5-ACCEPT brief §3 line 24, verbatim)",
+      "decision": "**D-R87-RATINGS** — R87-1/2 P2 fixed (R1); R87-3 P3 fixed on the client (count hidden until P6 201 adds `target_media_id` to `ops_list_reports_v1` — **D-P6-SCOPE-1A**: added to 201); R87-4 P3 fixed (client) with the server defect resolved in P5 itself (sentinel ban); R87-5/6 P4 fixed; OQ-R87-1 closed by P5 (04aea419), OQ-R87-2 closed (P3 accepted), OQ-R87-3 closed by D-D5-P5-REAL.\nPending-record text (D-5-R1 brief C:/dev/jf-briefs/D-5-R1.md lines 9-17, SHA-256 0719927406C75449FCDD0D93A04DFFE621887C9C3B30D33B78D2479336FA8BFB):\nPending-record Owner rulings on review 87 (binding; recorded at D-5-ACCEPT as D-R87-RATINGS):\n- **D-D5-P5-REAL (OQ-R87-3)** — P5 has landed (`p5-platform` `8a2a9a82`, migrations 197–200). D-5 now targets Platform ≥ that head: **remove the P5-existence probes and the plants**; the Ops buttons are always present; an RPC error is shown as an error, never hidden. (This removes R87-2's cause.)\n- **R87-1 (P2) → fix**: the audit page filters by the real `ops_audit_log_v1` contract (`p_kind` = action-name prefix; date window ≤ 93 days, the UI enforces the window and offers presets 7/30/90 days); kind list derived from the real action names.\n- **R87-2 (P2) → fix** by D-D5-P5-REAL: no read of `ops_audit_log_v1` outside the audit page; the audit page's own read is the only \"audit.read\" row.\n- **R87-3 (P3) → fix**: the media report detail shows the real open-report count: if the list RPC carries `target_media_id`, count via `get_event_media_for_moderation_v1.report_count`; if the list lacks the id, call `ops_get_report_v1` for the selected row (it returns the target ids, 197) and count from there. If neither path yields a count without N+1 reads, say so (OQ) — P6 201 then adds `target_media_id` to the list RPC (Owner addendum D-P6-SCOPE-1A).\n- **R87-4 (P3, rating accepted — OQ-R87-2)**: the sign-in page maps GoTrue's banned answer to \"Hesabın askıya alındı · <reason if provided> · destek@join-folk.com\" instead of \"Bağlantı yok\". The server-side 500 on `banned_until = infinity` (OQ-R87-1) is a **P5 defect**, routed to review 86 / P5-R1; D-5-R1 codes against the fixed behaviour (a finite `banned_until`, GoTrue `user_banned`) and declares that the proof awaits P5-R1 if the stack still 500s.\n- **R87-5 (P4) → fix cheap**: the unsuspend reason is sent only if P5-R1 adds `p_reason` (probe by signature? no — send it when the function accepts it, else drop the field); repeated suspend/unsuspend show \"zaten askıda\" / \"askıda değil\" when the server answers idempotently.\n- **R87-6 (P4)**: record/test-script inaccuracies corrected in the R1 record.\n- **OQ-D5-2, 4, 11, 14, 16, 20**: quote verbatim in the record; answer only if your change settles them, else `needs Owner · D-5-ACCEPT`.",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d5-accept-20261021/OWNER_DECISIONS_D5_ACCEPT.md",
+      "record_sha256": "86AC8724952A5D9F6013B1DB79F92C86640B4164E558EF30609F9764AF461852"
+    },
+    {
+      "id": "D-P6-SCOPE-1A",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T06:11:45.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-5-ACCEPT brief §3 line 24, verbatim)",
+      "decision": "Ruled inside D-R87-RATINGS (D-5-ACCEPT brief §3 line 24); the clause, verbatim: \"R87-3 P3 fixed on the client (count hidden until P6 201 adds `target_media_id` to `ops_list_reports_v1` — **D-P6-SCOPE-1A**: added to 201)\". Effect: P6 migration 201 adds `target_media_id` to `ops_list_reports_v1` (the Ops media report count of R87-3 / OQ-D5-R1-1).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d5-accept-20261021/OWNER_DECISIONS_D5_ACCEPT.md",
+      "record_sha256": "86AC8724952A5D9F6013B1DB79F92C86640B4164E558EF30609F9764AF461852"
+    },
+    {
+      "id": "D-R89-RATINGS",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T06:11:45.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (D-5-ACCEPT brief §3 line 25, verbatim)",
+      "decision": "**D-R89-RATINGS** — R89-1 P3 (dead \"Hesaplar\" link → `/ops/accounts`, OpsLayout.tsx:53) and R89-2 P4 (suspension copy: Turkish on every surface, support address in the logged-in message) → **first commits of the S-PW packet** (same Web repo); R89-3 P4 (DST-crossing 93-day window) → S-PW with the audit window computed in UTC days; R89-4 P4 noted (record wording superseded; proxies left on ports → S-OPS-2 hygiene).",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d5-accept-20261021/OWNER_DECISIONS_D5_ACCEPT.md",
+      "record_sha256": "86AC8724952A5D9F6013B1DB79F92C86640B4164E558EF30609F9764AF461852"
     }
   ],
   "scope_dispositions": [
@@ -276707,5 +277027,6 @@
   "updated_at_before_20261021_review89": "2026-10-20T23:08:03.000Z",
   "execution_checkpoint_before_20261021_review86": "JF027_P5_IMPLEMENTED_REVIEW_86_NEXT_P_04aea419",
   "checkpoint_evidence_before_20261021_review86": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-platform-20261020/TASK_RECORD_JF027_P5.md",
-  "updated_at_before_20261021_review86": "2026-10-21T00:26:47.000Z"
+  "updated_at_before_20261021_review86": "2026-10-21T00:26:47.000Z",
+  "updated_at_before_20261021_d5_accept": "2026-10-21T02:06:45.000Z"
 }
