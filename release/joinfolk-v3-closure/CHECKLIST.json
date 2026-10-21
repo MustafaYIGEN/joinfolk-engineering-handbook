@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T14:20:29.000Z",
+  "updated_at": "2026-10-21T14:21:43.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33788,6 +33788,13 @@
           "status": "OPEN",
           "reason": "JF027-D-8-R3 repaired at Mobile d8 7238b028 (9c778dce + 8 commits, 0 sub-agents): R92-1 session-picker consumes resolveSaleState like the other buyer screens (D-CLOSED-SALE-1A; in-app and cold deep link), R92-6 a transport failure is unavailable (retry + back) and never missing, the detail read settles within 6 s, every buyer loader carries a back (D-CLOSED-SALE-1C), R92-2 Stream UID only from the https Cloudflare upload host, R92-3 import/first, R92-4 the two Â· strings + U+00C2 test, R92-5 fixed (ChecklistModuleV2.tsx:156, 3 lines); matrix 24/24 in-app / 24/24 deep link, session-picker rows 5/5, airplane rows 4/4, back-on-loader 6/6; unit 47/47, suite worktree 945/945 (archive 933/945 = base set, same 12), behaviour 22/24 (B2 declared) + 10/10, e2e 10/10 x2, narrow 8/8 (+10/10 closed-sale + session-picker), expo export ios/android EXIT 0; 17 declared deviations, OQ-D8-R3-1..7; D-8 REPAIRED, node pointer REVIEW-94; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-r3-20261021/TASK_RECORD_JF027_D8_R3.md"
+        },
+        {
+          "at": "2026-10-21T14:21:43.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-S-DE-B-R1 (0 sub-agents): staging clone restored to the pre-train state (D-SDE-B-RERUN) by a targeted logical restore from staging-pre-train-20261021T120234Z.dump (sha256 2B29C66F...68DA0 match; drop/recreate of public ruled out: 7 storage.objects policies and the auth.users trigger depend on public, postgres cannot re-create them): one transaction 12:42:43Z-12:42:53Z; post-restore dump = pre-train dump, 0 differences over 3,356 keys incl. all data; head 20260917120027, catalogue equal, logins 3/3, functions 13/13, cron 8 paused, pg_net.ttl unchanged. Pin inventory of the train #45-#201 (no apply, no fix): 6,953 pins in 115 migrations, 132 guard families, all stop; TRAIN 5,149 / INHERITED 1,784; 67 INHERITED mismatches = 46 normalized-equal (28 comments, 18 encoding) + 17 hash-environment (policies deparsed with auth on search_path) + 3 semantic (#87 get_event_reservations_v1 / update_reservation_status_v1; #142 trigger set of 20260917120006) + 1 unexplained (#144); hashing reproduced (297 passing pins, 34/34 printed md5). First stop #87; later stops if normalized #88 #94 #96 #100 #101 #102 #105 #108 #112 #138 #142 #144 #145 #148 #149 #179 (exact to #146). Node S-DE RESTORED 120027 · PIN INVENTORY 67 drift (46 normalized-equal + 17 hash-environment, 3 semantic, 1 unexplained) · awaiting P7-PREIMAGE, pointer S-DE-B-R2; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-b-r1-20261021/TASK_RECORD_JF027_SDE_B_R1.md"
         }
       ],
       "execution_subgates": [
@@ -52638,6 +52645,60 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-r3-20261021/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "review": "independent review 94 next (93 = P6)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
+      },
+      "s_de_20261021_s_de_b_r1": {
+        "at": "2026-10-21T14:21:43.000Z",
+        "date": "2026-10-21",
+        "packet": "JF027-S-DE-B-R1 (S track; staging restore + preimage pin inventory, input for P7-PREIMAGE)",
+        "node": "S-DE +s-de-b-r1",
+        "status": "RESTORED 120027 · PIN INVENTORY 67 drift (46 normalized-equal + 17 hash-environment, 3 semantic, 1 unexplained) · awaiting P7-PREIMAGE",
+        "pointer": "S-DE-B-R2",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT); staging-only credentials",
+        "brief": "C:/dev/jf-briefs/S-DE-B-R1.md (sha256 0759ABA3AA8C4E694676962411C82875B08E2125E66BF0033F81BC6EDD5C7D33)",
+        "step0": "13/13 ruling ids present in DECISIONS.md; pending-record Owner rulings D-SDE-B-RESULT / D-SDE-B-RERUN / D-SDE-B-TRAIN-1 / D-PREIMAGE-1 applied as written (recorded at S-DE acceptance as D-SDE-B-RATINGS); the brief input hash B4942F8A... is the S-DE-B record (its SHA256_EVIDENCE.txt is 1DBFB528...), OQ-SDE-B-R1-10",
+        "restore": {
+          "dump_sha_match": "yes (2B29C66FC817CE7643083A550AF4337E4FA865769D928C0E4DD4D964CEC68DA0)",
+          "method": "targeted logical restore from the dump in one transaction (scripts/revert_to_pretrain.sql, generated from the dump by gen_revert.py, rehearsed 3x to 0 differences); drop/recreate of public ruled out (cross-schema dependents owned by other roles)",
+          "applied": "2026-10-21T12:42:43.722Z-12:42:53.833Z rc 0 COMMIT",
+          "verify": "post-restore dump vs pre-train dump 0 differences / 3,356 keys incl. data of 124 tables; head 20260917120027 (81 rows); catalogue equal; 4,055 identities equal; logins 3/3 (48/48 hashes; 1 user has no identity, OQ-5); functions 13/13 ACTIVE; cron job 8 inactive; pg_net.ttl 6 hours unchanged",
+          "left_at": "20260917120027, cron 8 paused (final read-only check 14:17Z: fingerprint unchanged)"
+        },
+        "pins": "6,953 pins in 115 migrations (fn 5,790 / policy 238 / other 925); 132 guard families; stops 6,953, warns 0; proofs/pins_manifest.csv",
+        "classes": "TRAIN 5,149 / INHERITED 1,784 / UNKNOWN 20",
+        "drift": "67 INHERITED mismatches: EQUAL_NORMALIZED 46 (28 comments-whitespace, 18 encoding incl. string literals) + 17 hash-environment (policy deparse with auth on search_path) + SEMANTIC_DIFF 3 + PIN_FROM_NEITHER 1; hashing reproduced on 297 passing pins, 34/34 guard-printed md5",
+        "first_stop": "#87 20261103150000",
+        "later_stops_if_normalized": "#88 #94 #96 #100 #101 #102 #105 #108 #112 #138 #142 #144 #145 #148 #149 #179 (exact in order to #146; #146 boundary)",
+        "semantic_diffs": "#87 get_event_reservations_v1(uuid), update_reservation_status_v1(uuid,text) (production hardened; #87 would regress search_path); #142 pinned trigger set lacks commerce_snapshot_area_authority_v2 of 20260917120006 (the proof chain skipped 120006)",
+        "policies": "hashed: md5(qual|with_check) of pg_policies (deparsed text); the 16 differ because the proof chain session had auth on search_path (uid() vs auth.uid()): 0/17 match on the production path, 16/17 with auth",
+        "gate_2": "ticket functions TRAIN (rewritten by #107/#108); at the gate 2 position PRE_REPAIR, after #123 POST_REPAIR; the S-DE-B DRIFT_STOP was positional",
+        "non_pin_blockers": "#129 storage.objects owner membership; #135 grantor revoke; #137 poster_config data gate; #146 post-image audit (production-only objects)",
+        "secret_scan": "CLEAN (3,642 files, 0 hits)",
+        "residue": "none on staging beyond the restore; dumps staging-at-stop / staging-after-restore in C:/dev/staging-backups; local containers removed",
+        "open_questions": [
+          "OQ-SDE-B-R1-1",
+          "OQ-SDE-B-R1-2",
+          "OQ-SDE-B-R1-3",
+          "OQ-SDE-B-R1-4",
+          "OQ-SDE-B-R1-5",
+          "OQ-SDE-B-R1-6",
+          "OQ-SDE-B-R1-7",
+          "OQ-SDE-B-R1-8",
+          "OQ-SDE-B-R1-9",
+          "OQ-SDE-B-R1-10",
+          "OQ-SDE-B-R1-11"
+        ],
+        "dependencies_added": "none",
+        "repos_edited": "none",
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-b-r1-20261021/TASK_RECORD_JF027_SDE_B_R1.md",
+        "record_sha256": "9C07082AF1D96853FD8953FAD5A4D384ADF412BD4FCB6516B0D6518D01E1DBFA",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-b-r1-20261021/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "next": "S-DE-B-R2: the re-run from the pre-train state after P7-PREIMAGE (normalization migrations; OQ-SDE-B-R1-1..4 / -6 / -7 / -9)",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -135763,6 +135824,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-8-R3 brief; pending-record Owner rulings D-R92-RATINGS / D-CLOSED-SALE-1A / -1B / -1C as given; 0 sub-agents)",
       "reason": "JF027-D-8-R3 repaired at Mobile d8 7238b028 (9c778dce + 8 commits, 0 sub-agents): R92-1 session-picker consumes resolveSaleState like the other buyer screens (D-CLOSED-SALE-1A; in-app and cold deep link), R92-6 a transport failure is unavailable (retry + back) and never missing, the detail read settles within 6 s, every buyer loader carries a back (D-CLOSED-SALE-1C), R92-2 Stream UID only from the https Cloudflare upload host, R92-3 import/first, R92-4 the two Â· strings + U+00C2 test, R92-5 fixed (ChecklistModuleV2.tsx:156, 3 lines); matrix 24/24 in-app / 24/24 deep link, session-picker rows 5/5, airplane rows 4/4, back-on-loader 6/6; unit 47/47, suite worktree 945/945 (archive 933/945 = base set, same 12), behaviour 22/24 (B2 declared) + 10/10, e2e 10/10 x2, narrow 8/8 (+10/10 closed-sale + session-picker), expo export ios/android EXIT 0; 17 declared deviations, OQ-D8-R3-1..7; D-8 REPAIRED, node pointer REVIEW-94; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201."
+    },
+    {
+      "at": "2026-10-21T14:21:43.000Z",
+      "kind": "JF027_S_DE_B_R1_RESTORED_PIN_INVENTORY",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-DE-B-R1 brief; pending-record Owner rulings D-SDE-B-RESULT / -RERUN / -TRAIN-1 / D-PREIMAGE-1 as given; 0 sub-agents)",
+      "reason": "JF027-S-DE-B-R1 (0 sub-agents): staging clone restored to the pre-train state (D-SDE-B-RERUN) by a targeted logical restore from staging-pre-train-20261021T120234Z.dump (sha256 2B29C66F...68DA0 match; drop/recreate of public ruled out: 7 storage.objects policies and the auth.users trigger depend on public, postgres cannot re-create them): one transaction 12:42:43Z-12:42:53Z; post-restore dump = pre-train dump, 0 differences over 3,356 keys incl. all data; head 20260917120027, catalogue equal, logins 3/3, functions 13/13, cron 8 paused, pg_net.ttl unchanged. Pin inventory of the train #45-#201 (no apply, no fix): 6,953 pins in 115 migrations, 132 guard families, all stop; TRAIN 5,149 / INHERITED 1,784; 67 INHERITED mismatches = 46 normalized-equal (28 comments, 18 encoding) + 17 hash-environment (policies deparsed with auth on search_path) + 3 semantic (#87 get_event_reservations_v1 / update_reservation_status_v1; #142 trigger set of 20260917120006) + 1 unexplained (#144); hashing reproduced (297 passing pins, 34/34 printed md5). First stop #87; later stops if normalized #88 #94 #96 #100 #101 #102 #105 #108 #112 #138 #142 #144 #145 #148 #149 #179 (exact to #146). Node S-DE RESTORED 120027 · PIN INVENTORY 67 drift (46 normalized-equal + 17 hash-environment, 3 semantic, 1 unexplained) · awaiting P7-PREIMAGE, pointer S-DE-B-R2; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201."
     }
   ],
   "delegated_decision_policy": {
@@ -262989,6 +263060,14 @@
       "kind": "REPAIR_RECORDED",
       "detail": "D-8-R3 repaired (Mobile d8 7238b028, REPAIRED · awaiting review 94); D-8 node pointer REVIEW-94; track pointers and execution checkpoint unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-r3-20261021/TASK_RECORD_JF027_D8_R3.md"
+    },
+    {
+      "at": "2026-10-21T14:21:43.000Z",
+      "previous": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
+      "current": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
+      "kind": "STAGING_RECORDED",
+      "detail": "S-DE-B-R1 RESTORED 120027 + PIN INVENTORY; node S-DE pointer S-DE-B-R2; track pointers and execution checkpoint unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-b-r1-20261021/TASK_RECORD_JF027_SDE_B_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -279676,5 +279755,6 @@
   "updated_at_before_20261021_review92": "2026-10-21T11:55:22.000Z",
   "updated_at_before_20261021_s_de_b": "2026-10-21T12:15:57.000Z",
   "updated_at_before_20261021_p6_rulings": "2026-10-21T12:16:08.000Z",
-  "updated_at_before_20261021_d_8_r3": "2026-10-21T12:17:09.000Z"
+  "updated_at_before_20261021_d_8_r3": "2026-10-21T12:17:09.000Z",
+  "updated_at_before_20261021_s_de_b_r1": "2026-10-21T14:20:29.000Z"
 }
