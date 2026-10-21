@@ -83567,6 +83567,46 @@
         "SHA256_EVIDENCE.txt": "written after this record"
       },
       "limitations": "records only; no repository other than the handbook ledger touched (d8-mobile rev-parse + log only); procedural AI-session independence, not an external audit; PRODUCTION NOT_APPLIED for migrations 121–201"
+    },
+    {
+      "evidence_id": "EV-JF027-P7-20261021",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-platform-20261021/TASK_RECORD_JF027_P7.md",
+      "sha256": "411FDC5BCB3402B577A406960A6568875BCBC73B67F663548546FEF084D642CC",
+      "observed_at": "2026-10-21T17:51:56.000Z",
+      "status": "STOPPED",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "p7-platform-20261021/scripts: p7_project.py, a3_clear_poster_config.sql; local supabase/postgres:17.6.1.167",
+      "exit_code": 0,
+      "scope": "JF027-P7-PREIMAGE (Platform p7 5a4bb23f)",
+      "verdict": "STOPPED_AT_ITEM_2",
+      "files": {
+        "TASK_RECORD_JF027_P7.md": "411FDC5BCB3402B577A406960A6568875BCBC73B67F663548546FEF084D642CC",
+        "SHA256_EVIDENCE.txt": "723F07181291C633F51EF0FF83D2B0E1D6243177E278B6CD1D0164BCEA2612BE"
+      },
+      "limitations": "implementer self-check; projection with local assumptions P-A2 / P-A3; PRODUCTION NOT_APPLIED for migrations 121-201"
+    },
+    {
+      "evidence_id": "EV-JF027-P7-R1-20261021",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-r1-20261021/TASK_RECORD_JF027_P7_R1.md",
+      "sha256": "F98D993D0C7D96D7229AC2D1AC2CD156C03906EA1B1C2C4E4C4EE9F09D12EED0",
+      "observed_at": "2026-10-21T17:51:57.000Z",
+      "status": "IMPLEMENTED",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "p7-r1-20261021/scripts: v3ref_up.sh, v3ref_base.sh, v3walk.py, repinlib.py, repin_walk.py, reapply_walk.py, manual_repin.py, mojibake_fix.py, readers_add.py, hardened.py, hosted_e.py, pcops5_doc.py, gen_runbook_45_128.py, runbook_doc.py, sync_pins.py, apply_testpins.py, testpins_from_failures.py, gates_run.sh, explain_028e.py, gen_logs.py, rebuild_commits.sh, ledger_p7r1.py (--dry-run first); Platform tools/jf027-train-chain/chain.sh, load_baseline.sh, RELEASE_PREFLIGHT_P7.sql, plants_p7.sh; node --test; local supabase/postgres:17.6.1.167 (+ GoTrue / storage-api for the V3 reference schemas)",
+      "exit_code": 0,
+      "scope": "JF027-P7-R1 (Platform p7 6f052898)",
+      "verdict": "IMPLEMENTED_AWAITING_REVIEW_95",
+      "files": {
+        "TASK_RECORD_JF027_P7_R1.md": "F98D993D0C7D96D7229AC2D1AC2CD156C03906EA1B1C2C4E4C4EE9F09D12EED0",
+        "REPIN_LOG.md": "5B6DF12701DC627C737FB530C4F267038C3CE0172673C555B899E147F300C3F9",
+        "MOJIBAKE_LOG.md": "5D5591117449D99888D2566DBB6D81BD1BE5B36DC685C687B0D93732F20CBC4F",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; local TEST_ONLY assumption A1 (realtime readers, OQ-P7-R1-1) in the proof chains; the 10-skip chain refuses at #142 (OQ-P7-R1-2); 028E fails are P6 / P7 merge items; PRODUCTION NOT_APPLIED for migrations 121-201"
     }
   ],
   "source_references": [
@@ -84059,7 +84099,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
-  "updated_at": "2026-10-21T16:07:58.000Z",
+  "updated_at": "2026-10-21T17:51:57.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -84287,5 +84327,6 @@
   "updated_at_before_20261021_d_8_r3": "2026-10-21T12:17:09.000Z",
   "updated_at_before_20261021_s_de_b_r1": "2026-10-21T14:20:29.000Z",
   "updated_at_before_20261021_review94": "2026-10-21T14:21:43.000Z",
-  "updated_at_before_20261021_d_8_accept": "2026-10-21T15:49:23.000Z"
+  "updated_at_before_20261021_d_8_accept": "2026-10-21T15:49:23.000Z",
+  "updated_at_before_20261021_p7_r1": "2026-10-21T16:07:58.000Z"
 }

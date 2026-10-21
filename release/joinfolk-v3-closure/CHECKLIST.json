@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T16:07:58.000Z",
+  "updated_at": "2026-10-21T17:51:57.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33809,6 +33809,20 @@
           "status": "OPEN",
           "reason": "JF027-D-8-ACCEPT recorded (14 Owner decisions: D-8-OWNER-ACCEPTANCE, D-R88-RATINGS, D-R91-RATINGS, D-R92-RATINGS, D-R94-RATINGS, D-CLOSED-SALE-1, D-CLOSED-SALE-1A, D-CLOSED-SALE-1B, D-CLOSED-SALE-1C, D-FEED-1C, D-OQ-D8-ANSWERS-1, D-OQ-D8-BATCH, D-G6-MINIMUMS-13, D-P6-B-GO): D-8 ACCEPTED (Owner) at Mobile d8 7238b028 (D-8 + R1 + R2 + R3) on the D-8 / R1 / R2 / R3 records and reviews 88 / 91 / 92 (REPAIR_REQUIRED) and 94 PASS; R94-1 (P3) / R94-2 (P4) carried into D-8-R4 before the TestFlight internal build; G6 -> D-G6-MINIMUMS-13 (Mobile >= 7238b028; Platform 9f872e3a, Web 5e255284 unchanged; G6 NOT_DONE); D-P6-B-GO; 19 OQs queued for D-OQ-D8-BATCH (S-DE-C rulings); D-8 node pointer -> D-8-R4; D / global / S / AE pointers unchanged; task status unchanged; PRODUCTION NOT_APPLIED for migrations 121–201.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-accept-20261021/OWNER_DECISIONS_D8_ACCEPT.md"
+        },
+        {
+          "at": "2026-10-21T17:51:56.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-P7-PREIMAGE (0 sub-agents) STOPPED at work item 2 (record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-platform-20261021/TASK_RECORD_JF027_P7.md, SHA-256 411FDC5BCB3402B577A406960A6568875BCBC73B67F663548546FEF084D642CC): no hosted-compatible accept-list mechanism exists without editing migrations 1-201 (guards inline and pg_catalog-qualified); V4 projection 76 of 157 positions stop (owner role supabase_admin vs postgres in the V3 pins, the 4 skipped pre-train files, production-only readers); only P7-BASELINE-V4 5a4bb23f committed. Owner ruled D-REPIN-1 (P7-R1 brief). PRODUCTION NOT_APPLIED for migrations 121-201.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-platform-20261021/TASK_RECORD_JF027_P7.md"
+        },
+        {
+          "at": "2026-10-21T17:51:57.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-P7-R1 (0 sub-agents): Platform p7 6f052898 = 5a4bb23f + 8 commits (harness postgres, d mojibake 294 runs / 20 files, b readers 66 rows / 22 audits, c hardened 2 functions, e hosted storage #129-#137 + PC-OPS-5, a re-pin 1,512 literals, runbook one apply path #45-#201, plants); 88 migration files of #45-#201 edited in classes a-e only, #1-#44 none, P6 files none. Proof (V4, postgres): substitute chain 157 applied, 0 neutralized, 0 refused, 0 warnings, 73/73 REAPPLY exit 0 (local TEST_ONLY assumption A1 before #146, OQ-P7-R1-1: 9 realtime functions); 10-skip refuses at #142 (OQ-P7-R1-2); V3 retired; 028E 81 PASS / 13 FAIL explained (merge items); gates at positions; plants 4/4; contracts 1,308 pass / same 3 fail; #137 rehearsal reported (Owner, review 95). Node P7 IMPLEMENTED (re-pinned) · awaiting review 95, pointer REVIEW-95; AE pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-201.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-r1-20261021/TASK_RECORD_JF027_P7_R1.md"
         }
       ],
       "execution_subgates": [
@@ -52939,6 +52953,74 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-201",
         "jf027_verified": false
+      },
+      "p7_platform_20261021_p7": {
+        "at": "2026-10-21T17:51:56.000Z",
+        "date": "2026-10-21",
+        "packet": "JF027-P7-PREIMAGE (AE track; the run that stopped)",
+        "node": "P7 +p7",
+        "status": "STOPPED at item 2 · D-REPIN-1 ruled",
+        "pointer": "P7-R1",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/P7.md (sha256 BE443E81BE5D7A4AFFF2E4894FA3BFF544109E6EFCBFE3984C4F00161C10537B)",
+        "outcome": "STOPPED at work item 2: no hosted-compatible accept-list mechanism without editing migrations 1-201 (guards inline, pg_catalog-qualified); V4 projection 76 of 157 positions stop; root causes owner role (supabase_admin pins vs postgres), the 4 skipped pre-train files, production-only readers",
+        "platform": "p7 5a4bb23f (P7-BASELINE-V4 only)",
+        "ruled_next": "D-REPIN-1 (P7-R1 brief): one-time mechanical re-pin of the never-applied train",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-platform-20261021/TASK_RECORD_JF027_P7.md",
+        "record_sha256": "411FDC5BCB3402B577A406960A6568875BCBC73B67F663548546FEF084D642CC",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-platform-20261021/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "723F07181291C633F51EF0FF83D2B0E1D6243177E278B6CD1D0164BCEA2612BE",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
+      },
+      "p7_platform_20261021_p7_r1": {
+        "at": "2026-10-21T17:51:57.000Z",
+        "date": "2026-10-21",
+        "packet": "JF027-P7-R1 (AE track; one-time mechanical re-pin of the never-applied train #45-#201 on Baseline V4 as postgres)",
+        "node": "P7 +p7-r1",
+        "status": "IMPLEMENTED (re-pinned) · awaiting review 95",
+        "pointer": "REVIEW-95",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/P7-R1.md (sha256 33AA5122103723DB106C09A852E009B18B378A7A0774389B2A3B5D57E50008D1)",
+        "step0": "20/20 ruling ids of P7.md Step 0 present; P7 record 411FDC5B... match; pending-record Owner rulings D-REPIN-1 / D-CHAIN-ROLE-1 / D-FILE-IDENTITY-2 / D-137-CLEANUP-2 applied as written (recorded at P7-ACCEPT)",
+        "platform": "p7-platform 6f052898 = 5a4bb23f + [8265d2ee, a0967d84, c396eeed, ac9be361, 1b6ab92a, 20dff881, ab84367c, 6f052898]",
+        "files_edited": "88 migration files of #45-#201 (classes a 83, b 22, c 2, d 20, e 9); #1-#44 none; P6 files none; REPIN_LOG.md 1,899 edits (a 1,512 / b 66 / c 13 / d 294 / e 14)",
+        "repin": "1,455 md5 literals by md5 call-site tracing (V3 reference trace = old literal, V4 trace as postgres = new) + 2 runbook PRECHECK + 50 reapply literals + 1 found by the REAPPLY walk + 4 manual (#88 policy text, #108 / #121 skip-set rows); stops after re-pin 0 with local assumption A1, 1 without (#146, OQ-P7-R1-1)",
+        "mojibake": "294 runs in 20 files reversed; detector 296 -> 0 on the train files; end state: 0 train-written, 1 production-inherited body (OQ-P7-R1-3)",
+        "readers": "+3 rows in 22 allow-list definitions; at #201 3/3 LISTED_HIT, 0 unlisted / failed",
+        "hardened": "get_event_reservations_v1 (#189) md5 b3e72f81bfef91627d9cac7c586f2d91 and update_reservation_status_v1 (#87, its last definition) md5 5624717969a5bd4dcd6743e8e7965e12, both search_path=pg_catalog at #201; ERRCODEs and qualified relations ported",
+        "hosted": "#129-#137 owner-membership prerequisite -> TRIGGER + supautils.policy_grants (9 statements); #135 R14-2 TRUNCATE revoke dropped (+ re-checks in #136 / #137) -> PC-OPS-5; 1 operator step",
+        "item_137": "rehearsal (tool v4 default mode): 137 events, 280 places, 254 canonicalise / 26 clear, 0 left; visible poster changes for viewers 0/137 (snapshot unchanged), on the poster renderer 137/137; Owner decision pending (review 95)",
+        "runbook": "PC-IN-2 #45-#201 one apply path (runbook modes 45-128); gates positioned 4/4; 028E only after #101; PC-OPS-5",
+        "chains_v4": "substitute (postgres, --reapply, 137 rehearsal, A1): 157 applied, 0 neutralized, 0 refused, 0 warnings, 73/73 REAPPLY exit 0, 25:27 (first apply 16:36); 10-skip: refused at #142 (OQ-P7-R1-2); V3 retired (chain.sh refuses --baseline v3 for #45+)",
+        "catalogue_201": "proofs/catalogue_v4_201.txt (9,410 rows) recorded as the new reference",
+        "028e_state201": "81 PASS / 13 FAIL / 3 other, each FAIL explained (P7-R1 edits or environment / production facts; P6 / P7 merge items)",
+        "gates_v4": "gate 1: 36 C5_OWNER_OWN_EVENT rows; gate 2 after #123: 0 / POST_REPAIR; gate 3 after #126: 1 host chain unreconciled; gate 4 after #114: 42 / 6 / 35 informational, consistency 0",
+        "plants": "RELEASE_PREFLIGHT_P7.sql + plants_p7.sh: 4/4 caught",
+        "contracts": "1,316 tests, 1,308 pass, the same 3 fail as at 5a4bb23f",
+        "open_questions": [
+          "OQ-P7-R1-1",
+          "OQ-P7-R1-2",
+          "OQ-P7-R1-3",
+          "OQ-P7-R1-4",
+          "OQ-P7-R1-5",
+          "OQ-P7-R1-6",
+          "OQ-P7-R1-7"
+        ],
+        "oq_p7_1_8": "answered 7, Owner-pending 1 (OQ-P7-4)",
+        "declared_deviations": 10,
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1); AE pointer unchanged",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-r1-20261021/TASK_RECORD_JF027_P7_R1.md",
+        "record_sha256": "F98D993D0C7D96D7229AC2D1AC2CD156C03906EA1B1C2C4E4C4EE9F09D12EED0",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-r1-20261021/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "next": "REVIEW-95 (independent review of P7-R1); Owner rulings OQ-P7-R1-1 (realtime readers at #146), OQ-P7-R1-4 (#137 clean-up); P6 / P7 merge (028E)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
       }
     },
     {
@@ -136092,6 +136174,16 @@
       "change_request": "none",
       "authority": "OWNER_EXPLICIT_MESSAGE (D-8-ACCEPT brief, RECORDS SESSION): D-8-OWNER-ACCEPTANCE, D-R88-RATINGS, D-R91-RATINGS, D-R92-RATINGS, D-R94-RATINGS, D-CLOSED-SALE-1, D-CLOSED-SALE-1A, D-CLOSED-SALE-1B, D-CLOSED-SALE-1C, D-FEED-1C, D-OQ-D8-ANSWERS-1, D-OQ-D8-BATCH, D-G6-MINIMUMS-13, D-P6-B-GO",
       "reason": "D-8 ACCEPTED (Owner) at Mobile 7238b028 (new mobile_accepted_head leaf in the D-8 node, D-ACCEPTED-HEADS); G6 proof leaf Mobile line -> 7238b028 (D-G6-MINIMUMS-13, the only G6 proof change) + amendment leaf; D-8 node +note-review-91-label (correction of review 91's token) +d-8-accept, pointer -> D-8-R4; P6 node D-P6-B-GO note; track pointers, global pointer and execution_checkpoint unchanged; no task status change; PRODUCTION NOT_APPLIED for migrations 121–201."
+    },
+    {
+      "at": "2026-10-21T17:51:57.000Z",
+      "kind": "JF027_P7_STOPPED_P7_R1_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (P7-R1 brief; pending-record Owner rulings D-REPIN-1 / D-CHAIN-ROLE-1 / D-FILE-IDENTITY-2 / D-137-CLEANUP-2 as given; 0 sub-agents)",
+      "reason": "JF027-P7-R1 (0 sub-agents): Platform p7 6f052898 = 5a4bb23f + 8 commits (harness postgres, d mojibake 294 runs / 20 files, b readers 66 rows / 22 audits, c hardened 2 functions, e hosted storage #129-#137 + PC-OPS-5, a re-pin 1,512 literals, runbook one apply path #45-#201, plants); 88 migration files of #45-#201 edited in classes a-e only, #1-#44 none, P6 files none. Proof (V4, postgres): substitute chain 157 applied, 0 neutralized, 0 refused, 0 warnings, 73/73 REAPPLY exit 0 (local TEST_ONLY assumption A1 before #146, OQ-P7-R1-1: 9 realtime functions); 10-skip refuses at #142 (OQ-P7-R1-2); V3 retired; 028E 81 PASS / 13 FAIL explained (merge items); gates at positions; plants 4/4; contracts 1,308 pass / same 3 fail; #137 rehearsal reported (Owner, review 95). Node P7 IMPLEMENTED (re-pinned) · awaiting review 95, pointer REVIEW-95; AE pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-201."
     }
   ],
   "delegated_decision_policy": {
@@ -263536,6 +263628,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 94 of JF027-D-8-R3 at Mobile d8 7238b028: PASS; D-8 node pointer D-8-ACCEPT; execution checkpoint and track pointers unchanged (D-LEDGER-POINTERS-1)",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review94-20261021/INDEPENDENT_REVIEW_94.md"
+    },
+    {
+      "at": "2026-10-21T17:51:57.000Z",
+      "previous": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
+      "current": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "P7 +p7 STOPPED (D-REPIN-1 ruled) and +p7-r1 IMPLEMENTED (re-pinned) · awaiting review 95; node pointer REVIEW-95; track pointers and execution checkpoint unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-r1-20261021/TASK_RECORD_JF027_P7_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -280227,5 +280327,6 @@
   "updated_at_before_20261021_d_8_r3": "2026-10-21T12:17:09.000Z",
   "updated_at_before_20261021_s_de_b_r1": "2026-10-21T14:20:29.000Z",
   "updated_at_before_20261021_review94": "2026-10-21T14:21:43.000Z",
-  "updated_at_before_20261021_d_8_accept": "2026-10-21T15:49:23.000Z"
+  "updated_at_before_20261021_d_8_accept": "2026-10-21T15:49:23.000Z",
+  "updated_at_before_20261021_p7_r1": "2026-10-21T16:07:58.000Z"
 }
