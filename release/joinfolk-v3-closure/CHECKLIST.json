@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T12:17:09.000Z",
+  "updated_at": "2026-10-21T14:20:29.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33781,6 +33781,13 @@
           "status": "OPEN",
           "reason": "JF027-P6-RULINGS recorded (4 Owner decisions: D-OQ-P5-BATCH-1, D-P6-SCOPE-1C, D-P6-SCOPE-1D, D-P6-SCOPE-2): D-OQ-P5-BATCH-1 disposes the 19 OQs of OWNER_QUEUE_P5.md (closed 4, P6 6, S-DE-B 2, S-PW 1, Packet C 2, post-launch 4); D-P6-SCOPE-2 consolidates P6 (202 additive; 203 retire = P6-B after D-8-ACCEPT); new P6 node p6_platform_20261021_p6_rulings \"RULED · awaiting P6 brief\", node pointer P6; P5 node +p6-rulings (status unchanged); AE / S / D / global pointers unchanged; POST_LAUNCH.md created with 4 items; task status unchanged; PRODUCTION NOT_APPLIED for migrations 121–201.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-rulings-20261021/OWNER_DECISIONS_P6_RULINGS.md"
+        },
+        {
+          "at": "2026-10-21T14:20:29.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-8-R3 repaired at Mobile d8 7238b028 (9c778dce + 8 commits, 0 sub-agents): R92-1 session-picker consumes resolveSaleState like the other buyer screens (D-CLOSED-SALE-1A; in-app and cold deep link), R92-6 a transport failure is unavailable (retry + back) and never missing, the detail read settles within 6 s, every buyer loader carries a back (D-CLOSED-SALE-1C), R92-2 Stream UID only from the https Cloudflare upload host, R92-3 import/first, R92-4 the two Â· strings + U+00C2 test, R92-5 fixed (ChecklistModuleV2.tsx:156, 3 lines); matrix 24/24 in-app / 24/24 deep link, session-picker rows 5/5, airplane rows 4/4, back-on-loader 6/6; unit 47/47, suite worktree 945/945 (archive 933/945 = base set, same 12), behaviour 22/24 (B2 declared) + 10/10, e2e 10/10 x2, narrow 8/8 (+10/10 closed-sale + session-picker), expo export ios/android EXIT 0; 17 declared deviations, OQ-D8-R3-1..7; D-8 REPAIRED, node pointer REVIEW-94; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-r3-20261021/TASK_RECORD_JF027_D8_R3.md"
         }
       ],
       "execution_subgates": [
@@ -50455,8 +50462,8 @@
         "jf027_verified": false
       },
       "d_8_20261020_d8_rulings": {
-        "node": "D-8 +d-8 +review-88 +d-8-r1 +review-88 +d-8-r2 +review-92",
-        "status": "REPAIR_REQUIRED",
+        "node": "D-8 +d-8 +review-88 +d-8-r1 +review-88 +d-8-r2 +review-92 +d-8-r3",
+        "status": "REPAIRED · awaiting review 94",
         "at": "2026-10-20T18:58:17.000Z",
         "date": "2026-10-20",
         "ruled_by": "JF027-D8-RULINGS (records track)",
@@ -50503,7 +50510,7 @@
         "production": "PRODUCTION NOT_APPLIED for migrations 121–200",
         "node_before_20261021_d_8": "D-8",
         "status_before_20261021_d_8": "RULED · implementer next",
-        "pointer": "D-8-R3",
+        "pointer": "REVIEW-94",
         "implemented_in_d_8_20261021_d_8": {
           "at": "2026-10-21T06:18:06.000Z",
           "head": "27bae9eb625ea8934da75d4b1b201eb42b7a3343",
@@ -50577,6 +50584,17 @@
           "report_sha256": "6F2E468B8E5148ED1EF0B6CD948302F8CE5075AB0954EC07C596CE5D32E43AA2",
           "next": "D-8-R3",
           "see": "d_8_independent_review92_20261021_review92"
+        },
+        "node_before_20261021_d_8_r3": "D-8 +d-8 +review-88 +d-8-r1 +review-88 +d-8-r2 +review-92",
+        "status_before_20261021_d_8_r3": "REPAIR_REQUIRED",
+        "pointer_before_20261021_d_8_r3": "D-8-R3",
+        "repaired_in_d_8_r3_20261021_d_8_r3": {
+          "at": "2026-10-21T14:20:29.000Z",
+          "head": "7238b028d2494f01d09a262a1b9ce449cead6c81",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-r3-20261021/TASK_RECORD_JF027_D8_R3.md",
+          "record_sha256": "C5D6257893589CFA5966ADA979BD8F1E781B846E097B99D1F97C078DC8B62B97",
+          "next": "REVIEW-94",
+          "see": "d_8_r3_20261021_d_8_r3"
         }
       },
       "p6_platform_20261020_d8_rulings": {
@@ -52543,6 +52561,87 @@
         "sde_b_state": "S-DE-B (handbook def64b71, written after P5-ACCEPT) ended TRAIN_FAILED at #87 `20261103150000` (JF010_AUTHORITY_PREIMAGE_DRIFT, 42/157 applied); the train did not reach 200 / 201, so the privilege proofs of item 8 (OQ-P5-R1-10 + OQ-P5-2) and the vault rehearsal of item 10 are still pending the S-DE-B re-run. Item 8 is recorded verbatim; its \"TRAIN_FAILED at 200/201 for a privilege reason -> P6 fix\" condition has not been reached either way.",
         "supersedes_node": "p6_platform_20261020_d8_rulings (its status / migrations leaves are history; numbering per D-P6-SCOPE-1B)",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–201"
+      },
+      "d_8_r3_20261021_d_8_r3": {
+        "at": "2026-10-21T14:20:29.000Z",
+        "date": "2026-10-21",
+        "packet": "JF027-D-8-R3 (D track; repair after review 92)",
+        "node": "+d-8-r3",
+        "status": "REPAIRED · awaiting review 94",
+        "pointer": "REVIEW-94",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-8-R3.md (sha256 3972D10E081475EAF15A15193DAD157B746B8DA456B75C07D5253B3BAA801E81)",
+        "step0": "14/14 ruling ids present in DECISIONS.md (start and ledger time); pending-record Owner rulings D-R92-RATINGS / D-CLOSED-SALE-1A / -1B / -1C applied as written (recorded at D-8-ACCEPT)",
+        "review92": "review92-20261021: FINDINGS_92.md 68DD5D4A64ACCFBEE8D1893D78FE0E7680D140D6418A0CCF05094E2D4B5BD2A4, INDEPENDENT_REVIEW_92.md 6F2E468B8E5148ED1EF0B6CD948302F8CE5075AB0954EC07C596CE5D32E43AA2, VERDICT_R92.json E3DCC61581EAD45632CBACFFEBADAD2667367A90DEFCFA68F619207A36CE0123 (REPAIR_REQUIRED)",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d8-mobile",
+          "branch": "d8",
+          "base": "9c778dcedbf9e773ad1c584af272b79c8b8b4b28",
+          "head": "7238b028d2494f01d09a262a1b9ce449cead6c81",
+          "commits": [
+            "D8-R3-SESSIONPICKER d12426d12efdae24713d917a6e17bc0bd3da493c",
+            "D8-R3-UNAVAILABLE 0337c0cb8f7a70784171222fe4b9ff666cf55bb2",
+            "D8-R3-R92-2 7708cdc4472b65bfb0c0fe466a5e17f50f37c9b1",
+            "D8-R3-R92-3 fc10b4de7bac18e2c9a326ba277bc594f5b00d80",
+            "D8-R3-R92-4 e91778160987ee30ad72b70b378d1622910a80eb",
+            "D8-R3-R92-5 0e9d4076d5d7631098fb0414afead3bacc18d1dc",
+            "D8-R3-UNAVAILABLE (fix) 289cc4e85b5f254caaa7ce237c821d81737a78d3",
+            "D8-R3-UNAVAILABLE (fix 2) 7238b028d2494f01d09a262a1b9ce449cead6c81"
+          ],
+          "pushed": false
+        },
+        "platform": "p5-platform 04aea419 (197-200) on the d8-* stack; worlds d8r1t0 (no P6) / d8r1tp (P6 plants), as D-8-R1 / D-8-R2",
+        "findings": {
+          "R92-1": "fixed d12426d1: session-picker gated by useBuyerSaleState / ClosedSaleState (D-CLOSED-SALE-1A); SP rows 5/5, deep link yes",
+          "R92-6": "fixed 0337c0cb + 289cc4e8 + 7238b028: SaleState unavailable (missing only on a not-found answer), 5 s budget (error on screen ~5.1 s), retry + back, back on every buyer loader (D-CLOSED-SALE-1C); airplane 4/4, back-on-loader 6/6",
+          "R92-2": "fixed 7708cdc4: https + Cloudflare Stream upload host + 32-hex segment, else stream_refused (never sent); 11 malformed refused",
+          "R92-3": "fixed fc10b4de: import/first warning gone (repo warnings 688 -> 687)",
+          "R92-4": "fixed e9177816: en / es feed:memory_meta_loc_time; D8-R2-6 fails on U+00C2 in all four locales (mutant checked)",
+          "R92-5": "fixed 0e9d4076: ChecklistModuleV2.tsx:156 - no module for a non-participant's NOT_AUTHORIZED"
+        },
+        "proof": {
+          "unit": "47/47",
+          "suite_worktree": "945/945",
+          "suite_archive": "933/945 head vs 927/939 base, same 12",
+          "lang_sfeed_d2": "23/23, 38/38, 42/42",
+          "tsc": "0 x2",
+          "eslint": "errors 20 = 20 identical multiset; warnings 688 -> 687",
+          "scanners": "0; RPC surface identical",
+          "matrix": "24/24 in-app, 24/24 cold deep link",
+          "session_picker_rows": "5/5",
+          "sessions_refusal": "8/8",
+          "missing": "6/6",
+          "r92_5_row": "yes",
+          "airplane": "4/4 (error + retry + back at 5079 / 5103 ms, never not-found; reconnect + retry normal)",
+          "back_on_loader": "6/6",
+          "behaviour": "22/24 (B2 declared) + 10/10",
+          "e2e": "10/10 x2",
+          "narrow": "8/8 + 10/10",
+          "export": "android 2891 / ios 2888 modules, EXIT 0, archive unchanged",
+          "build": "web export of 7238b028: 1019 tracked files, 0 differing"
+        },
+        "dependencies_added": "none",
+        "open_questions": [
+          "OQ-D8-R3-1",
+          "OQ-D8-R3-2",
+          "OQ-D8-R3-3",
+          "OQ-D8-R3-4",
+          "OQ-D8-R3-5",
+          "OQ-D8-R3-6",
+          "OQ-D8-R3-7"
+        ],
+        "declared_deviations": 17,
+        "owner_pending_quoted": "OQ-R92-1..3; OQ-D8-R2-1..8; OQ-D8-R1-4, -5, -8; OQ-D8-2, -4, -5, -6, -7, -8, -9, -11, -12, -13, -15 (Owner-pending · D-8-ACCEPT)",
+        "track_pointers": "unchanged (global / D / S D-8; AE unchanged; D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-r3-20261021/TASK_RECORD_JF027_D8_R3.md",
+        "record_sha256": "C5D6257893589CFA5966ADA979BD8F1E781B846E097B99D1F97C078DC8B62B97",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-r3-20261021/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 94 next (93 = P6)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
       }
     },
     {
@@ -135654,6 +135753,16 @@
       "change_request": "none",
       "authority": "OWNER_EXPLICIT_MESSAGE (P6-RULINGS brief, RECORDS SESSION): D-OQ-P5-BATCH-1, D-P6-SCOPE-1C, D-P6-SCOPE-1D, D-P6-SCOPE-2",
       "reason": "D-OQ-P5-BATCH-1 (19 dispositions), D-P6-SCOPE-1C / -1D (from the D-8-R1 / D-8-R2 Step 0 blocks), D-P6-SCOPE-2 recorded; D-OQ-P5-BATCH OWNER_QUESTIONS_OPEN -> OWNER_DECISION_RECORDED (before-copy); new P6 node; P5 node +p6-rulings; no pointer, G6, accepted-head or task status change; PRODUCTION NOT_APPLIED for migrations 121–201."
+    },
+    {
+      "at": "2026-10-21T14:20:29.000Z",
+      "kind": "JF027_D8_R3_REPAIRED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-8-R3 brief; pending-record Owner rulings D-R92-RATINGS / D-CLOSED-SALE-1A / -1B / -1C as given; 0 sub-agents)",
+      "reason": "JF027-D-8-R3 repaired at Mobile d8 7238b028 (9c778dce + 8 commits, 0 sub-agents): R92-1 session-picker consumes resolveSaleState like the other buyer screens (D-CLOSED-SALE-1A; in-app and cold deep link), R92-6 a transport failure is unavailable (retry + back) and never missing, the detail read settles within 6 s, every buyer loader carries a back (D-CLOSED-SALE-1C), R92-2 Stream UID only from the https Cloudflare upload host, R92-3 import/first, R92-4 the two Â· strings + U+00C2 test, R92-5 fixed (ChecklistModuleV2.tsx:156, 3 lines); matrix 24/24 in-app / 24/24 deep link, session-picker rows 5/5, airplane rows 4/4, back-on-loader 6/6; unit 47/47, suite worktree 945/945 (archive 933/945 = base set, same 12), behaviour 22/24 (B2 declared) + 10/10, e2e 10/10 x2, narrow 8/8 (+10/10 closed-sale + session-picker), expo export ios/android EXIT 0; 17 declared deviations, OQ-D8-R3-1..7; D-8 REPAIRED, node pointer REVIEW-94; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201."
     }
   ],
   "delegated_decision_policy": {
@@ -262872,6 +262981,14 @@
       "kind": "STAGING_RECORDED",
       "detail": "S-DE-B TRAIN_FAILED at 20261103150000 (#87); node S-DE pointer S-DE-C; track pointers and execution checkpoint unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-b-20261021/TASK_RECORD_JF027_SDE_B.md"
+    },
+    {
+      "at": "2026-10-21T14:20:29.000Z",
+      "previous": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
+      "current": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
+      "kind": "REPAIR_RECORDED",
+      "detail": "D-8-R3 repaired (Mobile d8 7238b028, REPAIRED · awaiting review 94); D-8 node pointer REVIEW-94; track pointers and execution checkpoint unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-r3-20261021/TASK_RECORD_JF027_D8_R3.md"
     }
   ],
   "next_checkpoint": {
@@ -279558,5 +279675,6 @@
   "updated_at_before_20261021_p5_accept": "2026-10-21T11:42:04.000Z",
   "updated_at_before_20261021_review92": "2026-10-21T11:55:22.000Z",
   "updated_at_before_20261021_s_de_b": "2026-10-21T12:15:57.000Z",
-  "updated_at_before_20261021_p6_rulings": "2026-10-21T12:16:08.000Z"
+  "updated_at_before_20261021_p6_rulings": "2026-10-21T12:16:08.000Z",
+  "updated_at_before_20261021_d_8_r3": "2026-10-21T12:17:09.000Z"
 }

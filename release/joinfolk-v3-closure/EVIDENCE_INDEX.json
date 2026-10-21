@@ -83488,6 +83488,25 @@
         "SHA256_EVIDENCE.txt": "written after this record"
       },
       "limitations": "records only; no repository other than the handbook ledger touched; procedural AI-session independence, not an external audit; PRODUCTION NOT_APPLIED for migrations 121–201"
+    },
+    {
+      "evidence_id": "EV-JF027-D-8-R3-20261021",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-8-r3-20261021/TASK_RECORD_JF027_D8_R3.md",
+      "sha256": "C5D6257893589CFA5966ADA979BD8F1E781B846E097B99D1F97C078DC8B62B97",
+      "observed_at": "2026-10-21T14:20:29.000Z",
+      "status": "REPAIRED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "d-8-r3-20261021/scripts: world/reset_world.sh, stack/stack_up.sh + gateway.mjs + fn_up.sh, render/build_web_r69.sh, behaviour/run_behaviour_d8r1.sh (behaviour_d8.mjs + behaviour_d8r1.mjs), e2e/run_ui_d8r3.sh (ui_d8r3.mjs + airplane_d8r3.mjs + narrow_d8r3.mjs), e2e/run_e2e_d8r1.sh (e2e_d8.mjs x2 + narrow_d8.mjs), run_suites_d8.sh, native_export_d2.sh, ledger_d8r3.py (--dry-run first); render-checklist, evaluate-gates, evaluate-gates.test",
+      "exit_code": 0,
+      "scope": "JF027-D-8-R3 (Mobile d8 7238b028 = 9c778dce + 8 commits)",
+      "verdict": "REPAIRED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_D8_R3.md": "C5D6257893589CFA5966ADA979BD8F1E781B846E097B99D1F97C078DC8B62B97",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; independent review 94 pending; behaviour B2 declared FAIL on 04aea419 (passes after P6 202 with stream:<uid>); P6 shapes planted on the test world only; web-export e2e, no device / emulator (expo export only); PRODUCTION NOT_APPLIED for migrations 121-201"
     }
   ],
   "source_references": [
@@ -83980,7 +83999,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P5R1_REVIEW90_PASS_AWAITING_OWNER_ACCEPTANCE_P_9f872e3a",
-  "updated_at": "2026-10-21T12:17:09.000Z",
+  "updated_at": "2026-10-21T14:20:29.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -84204,5 +84223,6 @@
   "updated_at_before_20261021_p5_accept": "2026-10-21T11:42:04.000Z",
   "updated_at_before_20261021_review92": "2026-10-21T11:55:22.000Z",
   "updated_at_before_20261021_s_de_b": "2026-10-21T12:15:57.000Z",
-  "updated_at_before_20261021_p6_rulings": "2026-10-21T12:16:08.000Z"
+  "updated_at_before_20261021_p6_rulings": "2026-10-21T12:16:08.000Z",
+  "updated_at_before_20261021_d_8_r3": "2026-10-21T12:17:09.000Z"
 }
