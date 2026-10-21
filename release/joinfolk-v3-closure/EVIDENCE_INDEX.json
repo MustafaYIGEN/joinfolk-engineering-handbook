@@ -83746,6 +83746,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; independent review 97 pending; behaviour B2 declared FAIL on 04aea419 (as D-8-R3); P6 shapes planted on the test world only; web-export e2e, no device / emulator (expo export only); PRODUCTION NOT_APPLIED for migrations 121-201"
+    },
+    {
+      "evidence_id": "EV-JF027-P6-REVIEW93-20261021",
+      "class": "INDEPENDENT_REVIEW+OWN_CHAIN_BOTH+TEST_ONLY_SUBSTITUTE_CHAIN+OWN_PROBES+BEHAVIOUR_BATTERY_BOTH+TIMING_BOTH+028E_BATTERY_BOTH+CONTRACTS+FUNCTION_TESTS+CLIENT_GREP",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review93-20261021/INDEPENDENT_REVIEW_93.md",
+      "sha256": "29FA1F8C6A618825EBCAF207965B16A0ED6C1A6EF2F71C8557B65184B1A54F50",
+      "observed_at": "2026-10-21T22:22:44.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review93-20261021/scripts (P6 harness ported by port_r93.py + edit_stack_up_r93.py + edit_lib_p_r93.py + edit_bench_r93.py + mirror_p6_r93.py: run_skip_r93.sh (run 3), run_sub_r93.sh, battery_behaviour_p6.sh, battery_timing_p6.sh, timing_ab_v5_p6.sh x3, battery_028e_p6.sh, battery_028e_full_r93.sh, contracts_r93.sh, catalog_chains_r93.py, behaviour_cells_p6.py, scope_widen_r93.py; own: r93/probe_202_r93_body.sql, r93/probe_cursor_r93_body.sql, r93/run_probe_r93.sh, r93/strip169_r93.sh, r93/dev14_plants_r93.sh, r93/dev13_rows_r93.sh; deno tests on exports; ledger_review93.py --dry-run first); logs under C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review93-20261021/logs",
+      "exit_code": 0,
+      "scope": "JF027-P6 at Platform p6 46d02a6c (9f872e3a + 7 commits); own disposable stacks r93-skip-* / r93-sub-* (stopped, not removed); p6-platform / p5-platform worktrees, Mobile d8-mobile eacef31d and Web d5-web 5e255284 read only; the P5 stacks not touched",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_93.md": "3B086BFCCDAD0D1F462280986024DAC89B10AF68A96E6B8F8F44845DDF233258",
+        "VERDICT_R93.json": "052157D5D7E3CA853C05742500F314699DA5AEAFE06E64FDEE6D6D1A0905FEF0",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Procedural AI-session independence, 0 sub-agents; local disposable stacks only; no PostgREST / HTTP proofs in this review (not required by the brief); Cloudflare / Supabase stubbed in the function test; another session's stack (review 95) ran during part of the batteries, the timing ran alone (bench recorded)"
     }
   ],
   "source_references": [
@@ -84237,8 +84257,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P6_IMPLEMENTED_REVIEW_93_NEXT_P_46d02a6c",
-  "updated_at": "2026-10-21T22:02:04.000Z",
+  "execution_checkpoint": "JF027_P6_REVIEW93_REPAIR_REQUIRED_P_46d02a6c",
+  "updated_at": "2026-10-21T22:22:44.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -84475,5 +84495,7 @@
   "updated_at_before_20261021_p7_r2": "2026-10-21T18:46:03.000Z",
   "updated_at_before_20261021_review96": "2026-10-21T19:20:34.000Z",
   "updated_at_before_20261021_review95": "2026-10-21T19:58:03.000Z",
-  "updated_at_before_20261021_d_10_p2": "2026-10-21T21:26:11.000Z"
+  "updated_at_before_20261021_d_10_p2": "2026-10-21T21:26:11.000Z",
+  "updated_at_before_20261022_review93": "2026-10-21T22:02:04.000Z",
+  "execution_checkpoint_before_20261022_review93": "JF027_P6_IMPLEMENTED_REVIEW_93_NEXT_P_46d02a6c"
 }

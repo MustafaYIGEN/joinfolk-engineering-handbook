@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T22:02:04.000Z",
+  "updated_at": "2026-10-21T22:22:44.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33872,6 +33872,13 @@
           "status": "OPEN",
           "reason": "JF027-D-10 phase 2: rebased onto the D-8-R4 head eacef31d (review 96 PASS) at Mobile d10 5d781858 (eacef31d + 14 commits: the 8 phase-1 commits replayed + 6 phase-2 commits, 0 sub-agents). Owner rulings: OQ-D10-1 FeedPosterArea deleted, item 12 moot (Bell fill vendoring reverted); OQ-D10-2 the closed reason folded into the sale read (one request); OQ-D10-3 sold out = Tükendi; R96-1 fixed (Event detail re-runs the module read after a silent refresh); R96-3 fixed. Proof: matrix 52/52, session rows SP 5/5, R4 rows R94-1 5/5 + R94-2 3/3 (+ offline 4/4, loaders 6/6), new rows H1 / SB1 / SB2 / BF0 / DM1 5/5 + R96-1 1/1 (4 cells; pre-fix 0/4); unit D-10 7/7, D-8 54/54, D-2 42/42, suite worktree 959/959, archive 947/959 = base set (12), behaviour 22/24 (B2 declared) + 10/10, e2e 10/10 x2, narrow 8/8 + 10/10 (final2; final 9/10 declared), expo export android + ios EXIT 0; 12 declared deviations, OQ-D10-P2-1..2; D-10 +d-10-p2, node pointer REVIEW-97; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-10-20261021/phase2/TASK_RECORD_JF027_D10_P2.md"
+        },
+        {
+          "at": "2026-10-21T22:22:44.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 93 of JF027-P6 (Platform p6 46d02a6c): REPAIR_REQUIRED. P1 0 / P2 1 / P3 4 / P4 5: R93-1 (P2) the home-feed keyset cursor skips and repeats Events on equal starts_at (page 1 and the cursor pages use different orders); R93-2..5 (P3, Owner answers) get_event_ticket_products_v1 without sale_state, refusals carry sale_state in DETAIL, ops_unsuspend_user_v1 without p_reason, deno.lock uncommitted; both chains, catalogues, contracts, behaviour (0 regressions), 028E (529 / 517 / 0 / 11 / 0 both chains) and timing as the record P6 -> REPAIR_REQUIRED; P6 node pointer -> P6-R1; AE pointer unchanged (the brief); task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-202.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review93-20261021/INDEPENDENT_REVIEW_93.md"
         }
       ],
       "execution_subgates": [
@@ -52624,9 +52631,9 @@
         "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
       },
       "p6_platform_20261021_p6_rulings": {
-        "node": "P6 +p6",
-        "status": "IMPLEMENTED · awaiting review 93",
-        "pointer": "REVIEW-93",
+        "node": "P6 +p6 +review-93",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "P6-R1",
         "at": "2026-10-21T12:17:09.000Z",
         "date": "2026-10-21",
         "ruled_by": "JF027-P6-RULINGS (records track)",
@@ -52810,6 +52817,20 @@
           "next": "REVIEW-93",
           "see": "p6_implemented_20261021_p6",
           "ae_pointer": "unchanged (P6; the brief: P6 is the RULED packet on AE, so the AE pointer stays P6)"
+        },
+        "node_before_20261022_review93": "P6 +p6",
+        "status_before_20261022_review93": "IMPLEMENTED · awaiting review 93",
+        "pointer_before_20261022_review93": "REVIEW-93",
+        "reviewed_in_review93_20261022_review93": {
+          "at": "2026-10-21T22:22:44.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R93-1"
+          ],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review93-20261021/INDEPENDENT_REVIEW_93.md",
+          "report_sha256": "29FA1F8C6A618825EBCAF207965B16A0ED6C1A6EF2F71C8557B65184B1A54F50",
+          "next": "P6-R1",
+          "see": "p6_independent_review93_20261022_review93"
         }
       },
       "d_8_r3_20261021_d_8_r3": {
@@ -53264,8 +53285,8 @@
         "date": "2026-10-21",
         "packet": "JF027-P6 (AE track; implementer: migration 202 additive, pins, Stream function fix, runbook; 203 is P6-B)",
         "node": "+p6",
-        "status": "IMPLEMENTED · awaiting review 93",
-        "pointer": "REVIEW-93",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "P6-R1",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/P6.md (sha256 FC1F8A130C1E9176376845AD1753214B2805648D34381960680EC048B678515E)",
         "step0": "28/28 ruling ids defined in DECISIONS.md; the P6 node RULED (p6_platform_20261021_p6_rulings)",
@@ -53332,7 +53353,9 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121-202"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-202",
+        "status_before_20261022_review93": "IMPLEMENTED · awaiting review 93",
+        "pointer_before_20261022_review93": "REVIEW-93"
       },
       "p7_platform_20261021_p7_r2": {
         "at": "2026-10-21T19:20:34.000Z",
@@ -53585,6 +53608,135 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
+      },
+      "p6_independent_review93_20261022_review93": {
+        "at": "2026-10-21T22:22:44.000Z",
+        "date": "2026-10-21",
+        "packet": "JF027-REVIEW-93 (AE track; independent review of JF027-P6)",
+        "node": "+review-93",
+        "review": "independent review 93 of JF027-P6 at Platform p6 46d02a6c (9f872e3a + 3c854692 / 02634cbf / da46071b / 91f48a28 / cb859e2b / 96ef4f73 / 46d02a6c; migration 202 20270219120000) against D-P6-SCOPE / -1C / -1D / -1E / -1F / -2, D-EVENTS-GRANT-1, D-OQ-P5-BATCH-1, PC-IN-3, D-R90-RATINGS, D-P3-PROOF-2, D-P5-OWNER-ACCEPTANCE, D-G6-MINIMUMS-12, D-OQ-P4-2 and the Owner answers of the REVIEW-93 brief (to be recorded as D-R93-RATINGS / D-OQ-P6-ANSWERS-1)",
+        "brief": "C:/dev/jf-briefs/REVIEW-93.md (sha256 A4828795D41A975DE160DC4B2F5B93E38A7BF7976AEAB0E0F33EF00EADEB3050)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-platform-20261021/TASK_RECORD_JF027_P6.md (sha256 D00D1A7D26929E3CE217451926F267BF2471662D95F15C4E3197297043ECBC13)",
+        "record_evidence_sha256": "CDE76EB73C8A3409C0CD45035DD7290B76D3D49787ECE81E69CE1910E60E2DCE (p6-platform-20261021/SHA256_EVIDENCE.txt)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review93-20261021/INDEPENDENT_REVIEW_93.md",
+        "report_sha256": "29FA1F8C6A618825EBCAF207965B16A0ED6C1A6EF2F71C8557B65184B1A54F50",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review93-20261021/FINDINGS_93.md",
+        "findings_sha256": "3B086BFCCDAD0D1F462280986024DAC89B10AF68A96E6B8F8F44845DDF233258",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review93-20261021",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of P6, P6-RULINGS or reviews 86 / 90; 0 sub-agents (D-SUBAGENT-LIMIT); procedural AI-session independence, not an external professional audit",
+        "bound": "Independent review of P6 on its own base 9f872e3a with the V3 chains of D-P3-PROOF-2; own stacks r93-skip-* / r93-sub-* from scratch (no PostgREST; both DBs at 202 before any PostgREST); P7 not an input",
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R93-1"
+        ],
+        "items": {
+          "inputs": "HEAD 46d02a6c = 9f872e3a + 7 (first 3c854692): yes; record sha match yes; evidence sha match yes; FINDINGS_90 match",
+          "scope": "202 + tests / plants / catalogues + preflight / lock_check + fn + doc + dev13/14 edits only: yes (68 contract tests: superset widenings); 121-201 byte-identical: yes",
+          "chains": "10-skip mode 202 rc 0, reapply rc 0, two-back exit 2 unchanged, EQUAL 9850; substitute verbatim PREIMAGE_DRIFT exit 2 unchanged, neutralized rc 0, reapply rc 0, EQUAL 10007; catalogues EQUAL except the skip-set (delta 48 identical; = P6 / P5-R1 catalogues)",
+          "028e": "state rows w196..w202 PASS 78..86 / FAIL 6, f196..f202 74..82 / FAIL 10 (known); [p6-202]+[grant]+[r90-1] 25/25 both; full 529 / 517 / 0 / 11 / 0 both chains, per-plant identical to P6's merged run",
+          "contracts": "158 files, 1,345 pass; 3 pre-existing failing files identical to 9f872e3a; validator exit 0",
+          "behaviour": "1,119 cells, 0 regressions 201 -> 202 both chains, 202 file 83/83 both, CELLS.txt byte-identical to P6's",
+          "timing": "v5 A/B median of 3: w 101.7 vs 102.9 ms (-1.2 %), f 99.1 vs 100.3 ms (-1.2 %); T185 max 85.2 ms; timing battery no failing row",
+          "scope_2_items": "16/16 located and proven (R93-1 is a defect of the cursor item); events client-written columns added 0; grant pin yes",
+          "sale_state": "semantics = helper yes (R93-7 edges); siblings 2/3 (ticket_products no -> R93-2); refusal leaks yes -> R93-3",
+          "stream_uid": "6 forms yes (+2 more refused); cover range yes; own-asset check yes -> R93-9 note",
+          "ops": "reason yes; prior banned_until restore / clear yes; gotrue_banned_until yes; push_account not silenced by toggles yes; ops_required 6/6 yes (+ the 7th read); unsuspend p_reason missing -> R93-4",
+          "pins": "R90-1 before / after yes (both chains, 201 and 202); [r90-1] on 169 + 201 yes; [grant] yes; dev14 plants still fail pre-202 yes; dev13 rows not weakened yes",
+          "fn": "errorReasonCode yes; test yes (fails before, passes after); deno.lock uncommitted -> R93-5"
+        },
+        "findings": [
+          {
+            "id": "R93-1",
+            "proposed_rating": "P2",
+            "title": "The home-feed keyset cursor skips and repeats Events: page 1 orders live-first / starts_at / updated_at desc, the cursor pages (starts_at, id); with equal starts_at the next page drops or repeats rows (probe_cursor_{w,f}202)"
+          },
+          {
+            "id": "R93-2",
+            "proposed_rating": "P3",
+            "title": "get_event_ticket_products_v1 does not return sale_state (deviation 1; siblings 2/3); Owner answer: P3, P6-R1"
+          },
+          {
+            "id": "R93-3",
+            "proposed_rating": "P3",
+            "title": "Refused v5 / get_event_sessions_v3 calls (P0001 EVENT_NOT_FOUND / EVENT_ACCESS_DENIED) carry DETAIL {sale_state} (closed / cancelled to in-audience callers, not_found otherwise); Owner answer: a refusal carries no state -> P3"
+          },
+          {
+            "id": "R93-4",
+            "proposed_rating": "P3",
+            "title": "ops_unsuspend_user_v1 takes no p_reason; the unsuspend audit row has no reason; Owner answer: P3, P6-R1 adds it"
+          },
+          {
+            "id": "R93-5",
+            "proposed_rating": "P3",
+            "title": "supabase/functions/deno.lock changed by the new test and left untracked; the test is deterministic with the lock (frozen runs, lock unchanged); Owner answer: P3, P6-R1 commits it"
+          },
+          {
+            "id": "R93-6",
+            "proposed_rating": "P4",
+            "title": "The 10-skip chain cannot be rebuilt from the p6 worktree (CRLF checkout: 13 skips; LF clone: 3); the review rebuilt it from a byte mirror (p5 bytes + P6 blobs: 10 skips, references EQUAL); the record is unaffected (P5 DBs reused)"
+          },
+          {
+            "id": "R93-7",
+            "proposed_rating": "P4",
+            "title": "sale_state vs the Mobile helper evaluated as the caller: equal except an invite-only holder (server open / helper missing), a soft-deleted Event's owner (not_found / closed), ended_at set with ends_at ahead (helper reaches closed only via v5); the implementer's client-rule row reads events as the admin"
+          },
+          {
+            "id": "R93-8",
+            "proposed_rating": "P4",
+            "title": "content_moderated in push_account: no toggle silences it; actor / host / event mutes and blocks still do (event_muted row)"
+          },
+          {
+            "id": "R93-9",
+            "proposed_rating": "P4",
+            "title": "stream:<uid> is bound to the Event's own Stream asset (another Event's UID refused); the refusal is PRESENTATION_MODE_CONFLICT (Mobile maps it), not STREAM_UID_MISMATCH (D-OQ-D8-BATCH-1 not in DECISIONS.md); no security finding"
+          },
+          {
+            "id": "R93-10",
+            "proposed_rating": "P4",
+            "title": "Record / naming notes: [r90-1] plants are two AND plants (not OR + AND); C197 row name; errReasonText left; 202 contract test 11 tests (node pass 34)"
+          }
+        ],
+        "open_questions": [
+          "OQ-R93-1 (R93-1): cursor fix shape: one total order for every page (live-first, starts_at, id) with the cursor carrying every key, or the first page's order kept and the cursor encoding it?",
+          "OQ-R93-2 (R93-3): with no state on a refusal, should v5 / get_event_sessions_v3 answer a visible Event that is not on sale on the success path (ok, sale_state closed / cancelled, as the manager path already does) so the clients need no refusal parsing?",
+          "OQ-R93-3 (R93-6): pin the 10-skip chain's byte set (an archived mirror) for P6-R1 and P67-MERGE, so D-TESTCHAIN-SKIP10 is reproducible from git alone (OQ-R79-3)?",
+          "OQ-R93-4 (R93-8): should account / safety notices (push_account) also pass actor / host / event mutes and blocks?"
+        ],
+        "answers_to_record_oqs": {
+          "OQ-P6-1": "Owner answered (brief): yes -> R93-2 (P3)",
+          "OQ-P6-2": "Owner answered (brief): a refusal carries no state -> R93-3 (P3); see OQ-R93-2",
+          "OQ-P6-3": "needs Owner (reviewer: yes; ops_get_user_suspension_v1 already refuses OPS_REQUIRED P0001 to non-Ops callers, row Q_seven_ops_rpcs_refuse_non_ops)",
+          "OQ-P6-4": "Owner answered (brief): commit it -> R93-5 (P3)",
+          "OQ-P6-5": "needs Owner (PC-OPS-3 is ruled; its runbook text is in no brief yet)",
+          "OQ-P6-6": "answered with evidence: the mixed order loses and repeats rows -> R93-1 (P2)",
+          "OQ-P6-7": "needs Owner (names / rule; behaviour: D_city_counts c1 2 / has_wall c2 true)",
+          "OQ-P6-8": "needs Owner (price semantics; note: the price ignores the sales window, as implemented)",
+          "OQ-P6-9": "needs Owner",
+          "OQ-P6-10": "needs Owner (R93-9: accepted in upload_pending / processing / ready)",
+          "OQ-P6-11": "Owner answered (brief): add p_reason -> R93-4 (P3)",
+          "OQ-P6-12": "answered with evidence: pre-existing; the same 5 failing function tests at 9f872e3a and 46d02a6c (out/fn/failing_{base,head}.txt); carry",
+          "OQ-P6-13": "answered with evidence: R90-5 unchanged by P6 (an 11th authenticated policy with or without the clause is caught by state:169, variants F / G); review 90's P4 note stands",
+          "OQ-P6-14": "needs Owner (reviewer: acceptable; the run-time cases are behaviour rows run on both chains, 83 / 83)",
+          "OQ-P6-15": "Owner answered (brief): push_account accepted"
+        },
+        "deviations_of_this_review": [
+          "Skip-chain runs 1 (p6 worktree, CRLF: 13 skips) and 2 (LF clone: 3 skips) NOT_COUNTED; run 3 from the byte mirror C:/dev/jf-review-93/p6mx (R93-6); h/lib.sh's Platform path made overridable (P93_PLATFORM, edit_lib_p_r93.py); the failed skip stack of run 1 / 2 was removed (own, minutes old) and rebuilt",
+          "strip169 first f runs used a relative preflight path (no rows; kept in out/strip169_r93/NOT_COUNTED_relpath)",
+          "dev13 summary run 1 had a regex error (kept, DEV13_run1_NOT_COUNTED_regex.txt); rows recomputed from the same outputs",
+          "own probe: run 1-4 on f202 stopped at fixture errors (kept, probe_f202*.out); run 5 counted; the audit-log rows need p_to past now() inside one transaction",
+          "contracts on a short export path (contracts_r93.sh); bench_p6.sh exclusion pattern fixed (edit_bench_r93.py)",
+          "the 202 behaviour file's fixture head (lines 1-131) reused for the own probes; every assertion is the reviewer's"
+        ],
+        "stacks": "r93-skip-* (6450x) / r93-sub-* (6451x) stopped, not removed (no PostgREST ever created)",
+        "item_states": {
+          "P6": "REPAIR_REQUIRED"
+        },
+        "ae_pointer": "unchanged (the brief)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-202",
+        "jf027_verified": false
       }
     },
     {
@@ -133061,7 +133213,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P6_IMPLEMENTED_REVIEW_93_NEXT_P_46d02a6c",
+  "execution_checkpoint": "JF027_P6_REVIEW93_REPAIR_REQUIRED_P_46d02a6c",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -136818,6 +136970,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-10 brief phase 2 + the Owner phase-2 message: rulings on OQ-D10-1..5, R96-1 / R96-3 added; 0 sub-agents)",
       "reason": "JF027-D-10 phase 2: rebased onto the D-8-R4 head eacef31d (review 96 PASS) at Mobile d10 5d781858 (eacef31d + 14 commits: the 8 phase-1 commits replayed + 6 phase-2 commits, 0 sub-agents). Owner rulings: OQ-D10-1 FeedPosterArea deleted, item 12 moot (Bell fill vendoring reverted); OQ-D10-2 the closed reason folded into the sale read (one request); OQ-D10-3 sold out = Tükendi; R96-1 fixed (Event detail re-runs the module read after a silent refresh); R96-3 fixed. Proof: matrix 52/52, session rows SP 5/5, R4 rows R94-1 5/5 + R94-2 3/3 (+ offline 4/4, loaders 6/6), new rows H1 / SB1 / SB2 / BF0 / DM1 5/5 + R96-1 1/1 (4 cells; pre-fix 0/4); unit D-10 7/7, D-8 54/54, D-2 42/42, suite worktree 959/959, archive 947/959 = base set (12), behaviour 22/24 (B2 declared) + 10/10, e2e 10/10 x2, narrow 8/8 + 10/10 (final2; final 9/10 declared), expo export android + ios EXIT 0; 12 declared deviations, OQ-D10-P2-1..2; D-10 +d-10-p2, node pointer REVIEW-97; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201."
+    },
+    {
+      "at": "2026-10-21T22:22:44.000Z",
+      "kind": "JF027_P6_REVIEW93_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 93 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-93 verdict REPAIR_REQUIRED on JF027-P6 (Platform p6 46d02a6c); the P6 node only (D-LEDGER-POINTERS-1), AE / global / S / D pointers kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-202."
     }
   ],
   "delegated_decision_policy": {
@@ -154796,6 +154958,66 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review96-20261021/INDEPENDENT_REVIEW_96.md"
+    },
+    {
+      "id": "D-027-P6-REVIEW93",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-10-21T22:22:44.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "AE",
+      "findings": [
+        {
+          "id": "R93-1",
+          "proposed_rating": "P2",
+          "title": "The home-feed keyset cursor skips and repeats Events: page 1 orders live-first / starts_at / updated_at desc, the cursor pages (starts_at, id); with equal starts_at the next page drops or repeats rows (probe_cursor_{w,f}202)"
+        },
+        {
+          "id": "R93-2",
+          "proposed_rating": "P3",
+          "title": "get_event_ticket_products_v1 does not return sale_state (deviation 1; siblings 2/3); Owner answer: P3, P6-R1"
+        },
+        {
+          "id": "R93-3",
+          "proposed_rating": "P3",
+          "title": "Refused v5 / get_event_sessions_v3 calls (P0001 EVENT_NOT_FOUND / EVENT_ACCESS_DENIED) carry DETAIL {sale_state} (closed / cancelled to in-audience callers, not_found otherwise); Owner answer: a refusal carries no state -> P3"
+        },
+        {
+          "id": "R93-4",
+          "proposed_rating": "P3",
+          "title": "ops_unsuspend_user_v1 takes no p_reason; the unsuspend audit row has no reason; Owner answer: P3, P6-R1 adds it"
+        },
+        {
+          "id": "R93-5",
+          "proposed_rating": "P3",
+          "title": "supabase/functions/deno.lock changed by the new test and left untracked; the test is deterministic with the lock (frozen runs, lock unchanged); Owner answer: P3, P6-R1 commits it"
+        },
+        {
+          "id": "R93-6",
+          "proposed_rating": "P4",
+          "title": "The 10-skip chain cannot be rebuilt from the p6 worktree (CRLF checkout: 13 skips; LF clone: 3); the review rebuilt it from a byte mirror (p5 bytes + P6 blobs: 10 skips, references EQUAL); the record is unaffected (P5 DBs reused)"
+        },
+        {
+          "id": "R93-7",
+          "proposed_rating": "P4",
+          "title": "sale_state vs the Mobile helper evaluated as the caller: equal except an invite-only holder (server open / helper missing), a soft-deleted Event's owner (not_found / closed), ended_at set with ends_at ahead (helper reaches closed only via v5); the implementer's client-rule row reads events as the admin"
+        },
+        {
+          "id": "R93-8",
+          "proposed_rating": "P4",
+          "title": "content_moderated in push_account: no toggle silences it; actor / host / event mutes and blocks still do (event_muted row)"
+        },
+        {
+          "id": "R93-9",
+          "proposed_rating": "P4",
+          "title": "stream:<uid> is bound to the Event's own Stream asset (another Event's UID refused); the refusal is PRESENTATION_MODE_CONFLICT (Mobile maps it), not STREAM_UID_MISMATCH (D-OQ-D8-BATCH-1 not in DECISIONS.md); no security finding"
+        },
+        {
+          "id": "R93-10",
+          "proposed_rating": "P4",
+          "title": "Record / naming notes: [r90-1] plants are two AND plants (not OR + AND); C197 row name; errReasonText left; 202 contract test 11 tests (node pass 34)"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review93-20261021/INDEPENDENT_REVIEW_93.md"
     }
   ],
   "scope_dispositions": [
@@ -154891,7 +155113,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-platform-20261021/TASK_RECORD_JF027_P6.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review93-20261021/INDEPENDENT_REVIEW_93.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -264351,6 +264573,14 @@
       "kind": "REBASE_RECORDED",
       "detail": "D-10 phase 2 rebased on eacef31d (Mobile d10 5d781858, REBASED on eacef31d · awaiting review 97); D-10 node pointer REVIEW-97; track pointers and execution checkpoint unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-10-20261021/phase2/TASK_RECORD_JF027_D10_P2.md"
+    },
+    {
+      "at": "2026-10-21T22:22:44.000Z",
+      "previous": "JF027_P6_IMPLEMENTED_REVIEW_93_NEXT_P_46d02a6c",
+      "current": "JF027_P6_REVIEW93_REPAIR_REQUIRED_P_46d02a6c",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 93 of JF027-P6 at Platform p6 46d02a6c: REPAIR_REQUIRED; P6 node pointer P6-R1; AE / global / S / D pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review93-20261021/INDEPENDENT_REVIEW_93.md"
     }
   ],
   "next_checkpoint": {
@@ -281052,5 +281282,8 @@
   "updated_at_before_20261021_p7_r2": "2026-10-21T18:46:03.000Z",
   "updated_at_before_20261021_review96": "2026-10-21T19:20:34.000Z",
   "updated_at_before_20261021_review95": "2026-10-21T19:58:03.000Z",
-  "updated_at_before_20261021_d_10_p2": "2026-10-21T21:26:11.000Z"
+  "updated_at_before_20261021_d_10_p2": "2026-10-21T21:26:11.000Z",
+  "execution_checkpoint_before_20261022_review93": "JF027_P6_IMPLEMENTED_REVIEW_93_NEXT_P_46d02a6c",
+  "checkpoint_evidence_before_20261022_review93": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-platform-20261021/TASK_RECORD_JF027_P6.md",
+  "updated_at_before_20261022_review93": "2026-10-21T22:02:04.000Z"
 }
