@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T00:26:47.000Z",
+  "updated_at": "2026-10-21T02:06:45.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33683,6 +33683,13 @@
           "status": "OPEN",
           "reason": "Independent review 89 of JF027-D-5-R1 (Web d5 5e255284, on the final P5 p5-platform 04aea419): PASS. Every R87 item fixed and holding on the final P5 04aea419 (real suspension: GoTrue 400 user_banned, no 500); scope dashboard-only, proxy fix header-only; proof = record (tsc 0, node 625/625, vitest 930+11, web 114/115, flows A-I 9/9, D-5-R1 flows 10/10, mutants 6/6); P1 0 P2 0 P3 1 P4 3. D-5 node -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE, node pointer D-5-ACCEPT; D / S / global pointers unchanged at D-8; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-200.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review89-20261021/INDEPENDENT_REVIEW_89.md"
+        },
+        {
+          "at": "2026-10-21T02:06:45.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 86 of JF027-P5 (Platform p5 04aea419): REPAIR_REQUIRED. 0 P1, 1 P2, 3 P3, 4 P4 (R86-1..R86-8); both chains from scratch on r86-skip / r86-sub: rc 0 per step 197-200 (substitute: verbatim PREIMAGE_DRIFT, neutralized applied), catalogues EQUAL except the skip-set 29/186, deltas 50/1/6/56 identical on both chains; behaviour 990 cells 0 regressions; contracts 156 files 1,298 tests, P5 28/28, runbook 36/36, negctl 35/35, 3 pre-existing failures identical at ea73673c; 028E 493/481/0 missed/11 n.a./0 errors both, [p5-N] 37/37; v5 byte-identical on E4 + 2 own plans, median 106 / 105 ms (baseline 1,415 / 1,401 ms); suspension HTTP 13/13; cron 0 4 * * * / */5, latency 120 / 121 s; R193 45/45 x8 both. Repair: R86-1 (the Ops unpublish marker is Host-writable) P5 -> REPAIR_REQUIRED; AE pointer -> P5-R1; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-200.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review86-20261020/INDEPENDENT_REVIEW_86.md"
         }
       ],
       "execution_subgates": [
@@ -49900,9 +49907,9 @@
       "p5_platform_20261020_p5_rulings": {
         "at": "2026-10-20T16:56:20.000Z",
         "date": "2026-10-20",
-        "node": "P5 +p5",
+        "node": "P5 +p5 +review-86",
         "packet": "JF027-P5 (AE track): three forward-only migrations 197-199 on Platform p4 ea73673c + a test-only commit (R83-1) + a doc commit (R83-3)",
-        "status": "IMPLEMENTED · awaiting review 86",
+        "status": "REPAIR_REQUIRED",
         "ruled_by": "JF027-P5-RULINGS (records track)",
         "scope_decision": "D-P5-SCOPE",
         "proof_decision": "D-P5-PROOF",
@@ -50017,7 +50024,7 @@
         "p6_note_20261020_d8_rulings": "D-P6-SCOPE (D8-RULINGS): P6 on the accepted P5 head = migration 201 (additive follow-ups) + 202 (the D-P4-RETIRE-1A retire migration, applied only after D-8 acceptance); P6 review after D-8 acceptance. P5 itself is unchanged.",
         "node_before_20261020_p5": "P5",
         "status_before_20261020_p5": "RULED · implementer brief after review 84",
-        "pointer": "REVIEW-86",
+        "pointer": "P5-R1",
         "implemented_in_p5_20261020_p5": {
           "at": "2026-10-20T23:08:03.000Z",
           "head": "04aea419836155d74bed27eed4204c12b4ed394f",
@@ -50025,6 +50032,20 @@
           "record_sha256": "AB91C8C0E34659C776DA618BE56F3920C29729DD6873D3CE488BB36C22078525",
           "next": "REVIEW-86",
           "see": "p5_implemented_20261020_p5"
+        },
+        "node_before_20261021_review86": "P5 +p5",
+        "status_before_20261021_review86": "IMPLEMENTED · awaiting review 86",
+        "pointer_before_20261021_review86": "REVIEW-86",
+        "reviewed_in_review86_20261021_review86": {
+          "at": "2026-10-21T02:06:45.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R86-1"
+          ],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review86-20261020/INDEPENDENT_REVIEW_86.md",
+          "report_sha256": "0108FF19D8D1BD0B6691A3D1EC6BB429A9074D196D2F77AA7E8C1F58549C20F5",
+          "next": "P5-R1",
+          "see": "p5_independent_review86_20261021_review86"
         }
       },
       "d_2_r1_20261020_d_2_r1": {
@@ -50628,8 +50649,8 @@
         "date": "2026-10-20",
         "packet": "JF027-P5 (AE track; implementer)",
         "node": "+p5",
-        "status": "IMPLEMENTED · awaiting review 86",
-        "pointer": "REVIEW-86",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "P5-R1",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/P5.md (sha256 AE46B5B3D30B9BB76CACAF8A23F1BFAD344C1AC702E6C2CD97B27358B9D9AFBC)",
         "step0": "27/27 ruling ids present in DECISIONS.md; the brief's pending-record Owner addenda (D-P5-SCOPE-1A at P5-ACCEPT) applied as written",
@@ -50739,7 +50760,9 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121-200"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-200",
+        "status_before_20261021_review86": "IMPLEMENTED · awaiting review 86",
+        "pointer_before_20261021_review86": "REVIEW-86"
       },
       "d_5_independent_review89_20261021_review89": {
         "at": "2026-10-21T00:26:47.000Z",
@@ -50818,6 +50841,120 @@
           "D-5": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE"
         },
         "pointer_note": "D / S / global pointers unchanged at D-8 (D-5 in-session Owner answer); the D-5 node carries its own pointer",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-200",
+        "jf027_verified": false
+      },
+      "p5_independent_review86_20261021_review86": {
+        "at": "2026-10-21T02:06:45.000Z",
+        "date": "2026-10-21",
+        "packet": "JF027-REVIEW-86 (AE track; independent review of JF027-P5)",
+        "node": "+review-86",
+        "review": "independent review 86 of JF027-P5 at Platform p5 04aea419 (ea73673c + P5-197 / P5-198 / P5-199 / P5-200 / P5-PINS / P5-TEST / P5-DOC) against D-P5-SCOPE, the pending-record addenda (D-P5-SCOPE-1A: review numbering, OQ-P4-4/5/7, OQ-P4-10/11, 200, Owner answers Q1-Q3), D-P5-PROOF = D-P4-PROOF, D-P3-PROOF-2, D-OQ-SDB-3-RULED, D-P3-R1-PINS, D-R83-RATINGS, D-OQ-SFEED-R1-3, D-OQ-P4-2, D-UGC-REPORT-FLOW-DESIGN, D-PROD-COMPUTE-1",
+        "brief": "C:/dev/jf-briefs/REVIEW-86.md (sha256 D17C8E98A0F2E9E1864F79D52B6B2EEC73808C7D498CE170F77F5225FD045714)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-platform-20261020/TASK_RECORD_JF027_P5.md (sha256 AB91C8C0E34659C776DA618BE56F3920C29729DD6873D3CE488BB36C22078525)",
+        "record_evidence_sha256": "BB5A3AF4A818042453B007099089A79556CC6C3A9025C95E462AE2AB75BD1987 (p5-platform-20261020/SHA256_EVIDENCE.txt, 3,496 lines verified)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review86-20261020/INDEPENDENT_REVIEW_86.md",
+        "report_sha256": "0108FF19D8D1BD0B6691A3D1EC6BB429A9074D196D2F77AA7E8C1F58549C20F5",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review86-20261020/FINDINGS_86.md",
+        "findings_sha256": "8C7FAA62455B76710D9EF52F4998CBE4784255AF134C897C0CF98383D266701E",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review86-20261020",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of P5, P5-RULINGS, review 83 or review 87; 0 sub-agents (D-SUBAGENT-LIMIT); procedural AI-session independence, not an external professional audit",
+        "bound": "Platform p5-platform 04aea419836155d74bed27eed4204c12b4ed394f = ea73673c + 38bc7334, 0b1a6df0, c6367a11, bfedff98, 750a61d4, 591b8f45, 04aea419; record TASK_RECORD_JF027_P5.md AB91C8C0...8525; evidence SHA256_EVIDENCE.txt BB5A3AF4...1987; snapshot 02bda950",
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R86-1"
+        ],
+        "items": {
+          "197": "hidden_by_ops holds against host unhide, reject clears; reads on either flag 18/18, misses none; OPS_REQUIRED P0001 8/8 Ops RPCs; soft delete -> resolved_target_deleted + list filter; target ids; warn notice content_moderated + pending push delivery, dispatched by cron in 120/121 s; pseudonymized target resolves (reporter side R86-3)",
+          "198": "cron.job 0 4 * * * / */5 * * * * after apply and reapply both chains; latency 119.6 / 121.2 s; pg_net.ttl operator step (ALTER SYSTEM refused in a function 25001; ALTER DATABASE 55P02) -> accept; idx_events_trashed_drafts_v1 Index Scan at 50,000",
+          "199": "round trip 1500 through attach, events row (owner, anon), discover feed; -1 refused COVER_TIME_INVALID; 4-arg call stores NULL",
+          "200": "v5 identical E4 + F + O (swap 22/22 incl. E4 6, cross 6/6), median 106.0 / 104.5 ms vs 1,414.8 / 1,401.4; pre-request 23.6 us/call, anon and plain service_role skipped; HTTP 13/13; unsuspend clears only the sentinel; OQ-P5-14 dated ban lost; OQ-P5-15 row authoritative; unpublish cancel + refund obligation + fan-out + marker, republish blocked; audit read prefix / 93 days / one audit.read row per call",
+          "pins": "P5-PINS files RELEASE_PREFLIGHT_028E.sql, lock_check_pins_028e.mjs, NEGATIVE_CONTROLS_028E.sh; 4 re-targeted plants additive, caught at 196 and 200 both chains"
+        },
+        "findings": [
+          {
+            "id": "R86-1",
+            "proposed_rating": "P2",
+            "title": "The Ops unpublish marker (events.ops_unpublished_at / _by / _reason) is writable by the Host through the events table UPDATE grant and events_update_policy_v1: erased after an Ops unpublish (holders read removed_by_ops false) and forged on a published Event (holders read removed_by_ops true); republish itself stays blocked"
+          },
+          {
+            "id": "R86-2",
+            "proposed_rating": "P3",
+            "title": "A suspended user's live access token still uploads / downloads at the Storage API (HTTP 200) until it expires (<= JWT exp, 1 h here); the db_pre_request covers PostgREST only (Owner Q1 wording: every request)"
+          },
+          {
+            "id": "R86-3",
+            "proposed_rating": "P3",
+            "title": "197's pseudonymization trigger closes the pseudonymized REPORTER's reports on live content as resolved_target_deleted, while 193 keeps a deleted reporter's report open (addendum: 'like deleted accounts'); needs Owner"
+          },
+          {
+            "id": "R86-4",
+            "proposed_rating": "P3",
+            "title": "The Ops actor's user id (ops_unpublished_by) and the free-text unpublish note are readable by ticket holders through the events row"
+          },
+          {
+            "id": "R86-5",
+            "proposed_rating": "P4",
+            "title": "get_my_tickets_v3 keeps the 'Genel Giri┼ƒ' mojibake fallback title (pre-existing since 144 / 20261223120000; 200 re-creates the body verbatim)"
+          },
+          {
+            "id": "R86-6",
+            "proposed_rating": "P4",
+            "title": "auth_request_authority_v1 refuses a service_role JWT carrying a suspended user's sub (keys on auth.uid(), not the role); standard keys pass"
+          },
+          {
+            "id": "R86-7",
+            "proposed_rating": "P4",
+            "title": "v5's unstamped path answers 485 / 494 ms median on the 2,000-seat plan (budget edge; the budget is ruled for the stamped plan)"
+          },
+          {
+            "id": "R86-8",
+            "proposed_rating": "P4",
+            "title": "Record precision: deviation 15's branch wording (p5-superseded-pins-d426f7ed holds 8a2a9a82); the evidence-file hash only in the truncated bridge; a four-argument attach re-attach clears the cover time"
+          }
+        ],
+        "open_questions": [
+          "OQ-R86-1: R86-1 fix shape (column-list UPDATE grant without the three marker columns, or a guard trigger) and its packet (P5-R1)",
+          "OQ-R86-2: suspension vs Storage / Realtime: accept and document the <= access-token-lifetime window, or add NOT auth_user_suspended(auth.uid()) to the storage.objects write policies (R86-2)",
+          "OQ-R86-3: OQ-P4-7 on the reporter side: should a pseudonymized reporter's reports on live content stay open (as a deleted reporter's) (R86-3)",
+          "OQ-R86-4: pg_net.ttl on hosted Supabase (ALTER SYSTEM needs the platform superuser): who runs it, and its Packet C step id next to PC-OPS-1 (OQ-P5-3)",
+          "OQ-R86-5: may buyers see the Ops unpublish reason (copy)? the Ops actor id should not reach them (R86-4)"
+        ],
+        "answers_to_record_oqs": {
+          "answered": [
+            "OQ-P5-3",
+            "OQ-P5-8",
+            "OQ-P5-9",
+            "OQ-P5-13"
+          ],
+          "needs_owner": [
+            "OQ-P5-1",
+            "OQ-P5-2",
+            "OQ-P5-4",
+            "OQ-P5-5",
+            "OQ-P5-6",
+            "OQ-P5-7",
+            "OQ-P5-10",
+            "OQ-P5-11",
+            "OQ-P5-12",
+            "OQ-P5-14",
+            "OQ-P5-15"
+          ]
+        },
+        "deviations_of_this_review": [
+          "harness port gaps fixed before use (cron_proof PFX, bench pattern); stack-up without PostgREST",
+          "028E run 1 stopped (state reads terminated by the behaviour battery's mkclone), kept; counted runs alone / per chain",
+          "probe iterations kept (own SQL errors; 199 path fix; X3 text/plain -> PNG)",
+          "own-plan v5 swap times taken under load (identity counted, times not)",
+          "DECISIONS.md changed during the review (review 89 snapshot by another session)"
+        ],
+        "stacks": "r86-skip-* (6492x) / r86-sub-* (6493x) / r86-px-* stopped, not removed",
+        "item_states": {
+          "P5": "REPAIR_REQUIRED"
+        },
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -130291,7 +130428,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P5_IMPLEMENTED_REVIEW_86_NEXT_P_04aea419",
+  "execution_checkpoint": "JF027_P5_REVIEW86_REPAIR_REQUIRED_P_04aea419",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -133788,6 +133925,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 89 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-89 verdict PASS on JF027-D-5-R1 (Web d5 5e255284): the D-5 node only (+review-89, pointer D-5-ACCEPT); D / S / global pointers kept at D-8; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-200."
+    },
+    {
+      "at": "2026-10-21T02:06:45.000Z",
+      "kind": "JF027_P5_REVIEW86_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 86 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-86 verdict REPAIR_REQUIRED on JF027-P5 (Platform p5 04aea419); AE track only (D-LEDGER-TRACKS), global / S / D pointers kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-200."
     }
   ],
   "delegated_decision_policy": {
@@ -150893,6 +151040,56 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review89-20261021/INDEPENDENT_REVIEW_89.md"
+    },
+    {
+      "id": "D-027-P5-REVIEW86",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-10-21T02:06:45.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "AE",
+      "findings": [
+        {
+          "id": "R86-1",
+          "proposed_rating": "P2",
+          "title": "The Ops unpublish marker (events.ops_unpublished_at / _by / _reason) is writable by the Host through the events table UPDATE grant and events_update_policy_v1: erased after an Ops unpublish (holders read removed_by_ops false) and forged on a published Event (holders read removed_by_ops true); republish itself stays blocked"
+        },
+        {
+          "id": "R86-2",
+          "proposed_rating": "P3",
+          "title": "A suspended user's live access token still uploads / downloads at the Storage API (HTTP 200) until it expires (<= JWT exp, 1 h here); the db_pre_request covers PostgREST only (Owner Q1 wording: every request)"
+        },
+        {
+          "id": "R86-3",
+          "proposed_rating": "P3",
+          "title": "197's pseudonymization trigger closes the pseudonymized REPORTER's reports on live content as resolved_target_deleted, while 193 keeps a deleted reporter's report open (addendum: 'like deleted accounts'); needs Owner"
+        },
+        {
+          "id": "R86-4",
+          "proposed_rating": "P3",
+          "title": "The Ops actor's user id (ops_unpublished_by) and the free-text unpublish note are readable by ticket holders through the events row"
+        },
+        {
+          "id": "R86-5",
+          "proposed_rating": "P4",
+          "title": "get_my_tickets_v3 keeps the 'Genel Giri┼ƒ' mojibake fallback title (pre-existing since 144 / 20261223120000; 200 re-creates the body verbatim)"
+        },
+        {
+          "id": "R86-6",
+          "proposed_rating": "P4",
+          "title": "auth_request_authority_v1 refuses a service_role JWT carrying a suspended user's sub (keys on auth.uid(), not the role); standard keys pass"
+        },
+        {
+          "id": "R86-7",
+          "proposed_rating": "P4",
+          "title": "v5's unstamped path answers 485 / 494 ms median on the 2,000-seat plan (budget edge; the budget is ruled for the stamped plan)"
+        },
+        {
+          "id": "R86-8",
+          "proposed_rating": "P4",
+          "title": "Record precision: deviation 15's branch wording (p5-superseded-pins-d426f7ed holds 8a2a9a82); the evidence-file hash only in the truncated bridge; a four-argument attach re-attach clears the cover time"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review86-20261020/INDEPENDENT_REVIEW_86.md"
     }
   ],
   "scope_dispositions": [
@@ -150988,7 +151185,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-platform-20261020/TASK_RECORD_JF027_P5.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review86-20261020/INDEPENDENT_REVIEW_86.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -259701,6 +259898,201 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 89 of JF027-D-5-R1 at Web d5 5e255284: PASS; D-5 node pointer D-5-ACCEPT; execution checkpoint and D / S / global pointers unchanged (D-8)",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review89-20261021/INDEPENDENT_REVIEW_89.md"
+    },
+    {
+      "at": "2026-10-21T02:06:45.000Z",
+      "previous": "JF027_P5_IMPLEMENTED_REVIEW_86_NEXT_P_04aea419",
+      "current": "JF027_P5_REVIEW86_REPAIR_REQUIRED_P_04aea419",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 86 of JF027-P5 at Platform p5 04aea419: REPAIR_REQUIRED; next AE P5-R1; global / S / D pointers unchanged",
+      "previous_next_checkpoint_ae": {
+        "task_id": "JF-CLOSE-027",
+        "check_id": "REVIEW-86",
+        "scope": "REVIEW-86: independent review of JF027-P5 at Platform p5 04aea419 (C:/dev/joinfolk-worktrees/p5-platform, ea73673c + P5-197 / P5-198 / P5-199 / P5-200 / P5-PINS / P5-TEST / P5-DOC); record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-platform-20261020/TASK_RECORD_JF027_P5.md (SHA-256 AB91C8C0E34659C776DA618BE56F3920C29729DD6873D3CE488BB36C22078525); stacks p5-skip-* / p5-sub-* (stopped, kept). Then the Owner (P5-ACCEPT, which records D-P5-SCOPE-1A). PRODUCTION NOT_APPLIED for migrations 121-200.",
+        "decision_dependencies": [
+          "D-027S-OQ-ALL",
+          "D-027S-F031-FIRST",
+          "D-027S-ORDER",
+          "D-LEDGER-TRACKS",
+          "D-027-TRACKS",
+          "D-R47-1",
+          "D-R47-2",
+          "D-R47-3",
+          "D-R47-4",
+          "D-R47-7",
+          "D-R47-5",
+          "D-P1A-LOCK-WINDOWS-3",
+          "D-P3-RENUMBER-2",
+          "D-R48-1",
+          "D-R48-2",
+          "D-R48-3",
+          "D-R48-4",
+          "D-OQ027-P1R3-1",
+          "D-OQ027-P1R3-2",
+          "D-P3-RENUMBER-3",
+          "D-R51-1",
+          "D-R51-2",
+          "D-R51-3",
+          "D-P3-RENUMBER-4",
+          "D-R55-1",
+          "D-R55-2",
+          "D-R55-3",
+          "D-R55-4",
+          "D-185-STAMP-INCREMENTAL",
+          "D-P3-RENUMBER-5",
+          "D-OQ027-P1R6-2",
+          "D-OQ027-P1R6-4",
+          "D-OQ-R59-1",
+          "D-OQ-R59-2",
+          "D-OQ-R59-3",
+          "D-OQ027-P1R6-3",
+          "D-OQ027-P1R6-5",
+          "D-OQ027-P1R6-6",
+          "D-OQ027-P1R6-7",
+          "D-OQ027-P1R6-8",
+          "D-P1-OWNER-ACCEPTANCE",
+          "D-P2A-START",
+          "D-P2A-SAVE-SHAPE",
+          "D-P2A-PREVIEW",
+          "D-P2A-OLD-TOOLS",
+          "D-P2A-BROWSER-RUNNER",
+          "D-P2A-MIDPASS-RATIFIED",
+          "D-OQ027-P2A-1",
+          "D-OQ027-P2A-2",
+          "D-OQ027-P2A-3",
+          "D-OQ027-P2A-4",
+          "D-OQ027-P2A-5",
+          "D-OQ027-P2A-6",
+          "D-R63-1",
+          "D-R63-2",
+          "D-R63-3",
+          "D-R63-4",
+          "D-R63-5",
+          "D-R63-6/7",
+          "D-OQ-R63-2",
+          "D-C02-P2B",
+          "D-DEVIATION-P2A-R1",
+          "D-P2A-CHUNK-200",
+          "D-187-SEAT-BATCH",
+          "D-OQ027-P2A-R1-3..8",
+          "D-OQ027-P2A-R2-1",
+          "D-OQ027-P2A-R2-2",
+          "D-OQ027-P2A-R2-5",
+          "D-R66-1",
+          "D-R66-5",
+          "D-R66-2",
+          "D-R66-3",
+          "D-R66-6",
+          "D-R66-4",
+          "D-R66-7",
+          "D-P2A-ATOMICITY-BAR",
+          "D-187-SCOPE",
+          "D-SUBAGENT-LIMIT",
+          "D-OQ-R3-1",
+          "D-R68-1",
+          "D-R68-2",
+          "D-OQ-R68-1",
+          "D-OQ-R68-4",
+          "D-REVIEW-METHODS-COMMITTED-R68",
+          "D-OQ-R4-1",
+          "D-OQ-R4-2",
+          "D-OQ-R4-3",
+          "D-OQ-R70-1",
+          "D-R70-1",
+          "D-R70-2",
+          "D-P2A-OWNER-ACCEPTANCE",
+          "D-P2B-SCOPE",
+          "D-P2B-OLD-EDITOR",
+          "D-RULINGS-RECORDED",
+          "D-PERF-BENCH",
+          "D-OQ-R73R2-2",
+          "D-R73-1",
+          "D-R73-3",
+          "D-R73-4",
+          "D-R73-5",
+          "D-R73-6",
+          "D-P2B-OWNER-ACCEPTANCE",
+          "D-P2A-CHUNK-100",
+          "D-P2C-SCOPE",
+          "D-G6-WEB-PROPOSAL",
+          "D-187-BEFORE-LAUNCH",
+          "D-PROD-KEY-ROTATION",
+          "D-OQ-R75-3",
+          "D-OQ-R75-5",
+          "D-R75-1",
+          "D-R75-2",
+          "D-G6-CLIENT-MINIMUMS-5",
+          "D-P2C-OWNER-ACCEPTANCE",
+          "D-P3-RENUMBER-7",
+          "D-186-SPEC",
+          "D-187-SPEC",
+          "D-187-CLIENT",
+          "D-188-SPEC",
+          "D-189-SPEC",
+          "D-190-SPEC",
+          "D-OQ-SDB-3-RULED",
+          "D-P3-PROOF",
+          "D-P3-ORDER",
+          "D-P3-OUT-OF-SCOPE",
+          "D-P3-GAP-CLOSE",
+          "D-P3-OWNER-GATE",
+          "D-R79-RATINGS",
+          "D-187-SPEC-3A",
+          "D-190-SPEC-1A",
+          "D-P3-PROOF-2",
+          "D-R79-CARRY",
+          "D-P3-R1-SCOPE",
+          "D-OQ-R79-1",
+          "D-OQ-R79-2",
+          "D-OQ-R79-4",
+          "D-P3-OWNER-ACCEPTANCE",
+          "D-G6-MINIMUMS-7",
+          "D-P3-R1-PINS",
+          "D-OQ-R80-1",
+          "D-OQ-R80-2",
+          "D-OQ-R80-3",
+          "D-OQ-R80-4",
+          "D-OQ-R80-5",
+          "D-OQ-P3R1-3",
+          "D-LEDGER-EOL-LEGACY-6",
+          "D-AREA-INV-1",
+          "D-D2-V5",
+          "D-D2-PRICE-TIER",
+          "D-D5-PHONE-PREVIEW",
+          "D-UNDERLAY-SDE",
+          "D-DESIGN-D9",
+          "D-DESIGN-D4D7",
+          "D-P4-SCOPE",
+          "D-P4-RETIRE",
+          "D-P4-PROOF",
+          "D-OQ-P3-4",
+          "D-OQ-R80-3-BUCKETS",
+          "D-OQ-P3-3",
+          "D-OQ-P3-6",
+          "D-OQ-P3-7",
+          "D-OQ-P3-9",
+          "D-P4-OWNER-ACCEPTANCE",
+          "D-G6-MINIMUMS-9",
+          "D-P4-SCOPE-1A",
+          "D-R83-RATINGS",
+          "D-OQ-P4-2",
+          "D-OQ-P4-6",
+          "D-OQ-R83-4",
+          "D-P5-SCOPE",
+          "D-P4-RETIRE-1A",
+          "D-P5-PROOF",
+          "D-PROD-COMPUTE-1"
+        ],
+        "rederived_at": "2026-10-20T23:08:03.000Z",
+        "rederived_after": "JF027-P5 implemented (Platform p5 04aea419; IMPLEMENTED · awaiting review 86)",
+        "brief_state_20261017_jf027_p2a_owner_acceptance": "PENDING_OWNER (P2b brief not yet supplied)",
+        "brief_state_20261017_jf027_p2b_owner_acceptance": "PENDING_OWNER (P2c brief not yet supplied)",
+        "brief_state_20261017_jf027_p2c_owner_acceptance": "PENDING_OWNER (P3 brief not yet supplied; migrations 186-190)",
+        "brief_state_20261018_jf027_p3_rulings": "ISSUED (P3 brief issued: P3-RULINGS (C:/dev/jf-briefs/P3-RULINGS.md, SHA-256 29126B9ACCF6743165BC2E714377001D759FBCE20D7C22C73957DAA495D71A26; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3-rulings-20261018/OWNER_RULINGS_P3.md); P3 = migrations 186-190 per D-P3-RENUMBER-7; implementation spec D-186-SPEC .. D-190-SPEC, D-187-CLIENT, D-P3-PROOF, D-P3-ORDER; acceptance gate D-P3-OWNER-GATE)",
+        "brief_state_20261019_jf027_p3r79_rulings": "ISSUED (P3-R1 brief issued: P3R79-RULINGS (C:/dev/jf-briefs/P3R79-RULINGS.md, SHA-256 6EA1E5436487926598CA8F0D14FD82BD62FDA4C16E209E436B8D416443C37A62; record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-p3r79-rulings-20261019/OWNER_RULINGS_P3R79.md); scope D-P3-R1-SCOPE; specs D-187-SPEC-3A, D-190-SPEC-1A; proof D-P3-PROOF-2)",
+        "review_number_note_20261020_p4_accept": "Correction note (P4-ACCEPT 2026-10-20, appended; history not edited): scope_before_20261020_p4_platform names \"independent review 82 (fresh C:/dev/jf-review-82)\" for P4-PLATFORM; per D-P4-PROOF-1A that review is review 83 (PASS, review83-20261020)."
+      },
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review86-20261020/INDEPENDENT_REVIEW_86.md"
     }
   ],
   "next_checkpoint": {
@@ -262956,8 +263348,8 @@
     "next_checkpoint_by_track": {
       "AE": {
         "task_id": "JF-CLOSE-027",
-        "check_id": "REVIEW-86",
-        "scope": "REVIEW-86: independent review of JF027-P5 at Platform p5 04aea419 (C:/dev/joinfolk-worktrees/p5-platform, ea73673c + P5-197 / P5-198 / P5-199 / P5-200 / P5-PINS / P5-TEST / P5-DOC); record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-platform-20261020/TASK_RECORD_JF027_P5.md (SHA-256 AB91C8C0E34659C776DA618BE56F3920C29729DD6873D3CE488BB36C22078525); stacks p5-skip-* / p5-sub-* (stopped, kept). Then the Owner (P5-ACCEPT, which records D-P5-SCOPE-1A). PRODUCTION NOT_APPLIED for migrations 121-200.",
+        "check_id": "P5-R1",
+        "scope": "P5-R1: repair of JF027-P5 at Platform p5 04aea419 (review 86 REPAIR_REQUIRED: 0 P1, 1 P2, 3 P3, 4 P4 (R86-1..R86-8); both chains from scratch on r86-skip / r86-sub: rc 0 per step 197-200 (substitute: verbatim PREIMAGE_DRIFT, neutralized applied), catalogues EQUAL except the skip-set 29/186, deltas 50/1/6/56 identical on both chains; behaviour 990 cells 0 regressions; contracts 156 files 1,298 tests, P5 28/28, runbook 36/36, negctl 35/35, 3 pre-existing failures identical at ea73673c; 028E 493/481/0 missed/11 n.a./0 errors both, [p5-N] 37/37; v5 byte-identical on E4 + 2 own plans, median 106 / 105 ms (baseline 1,415 / 1,401 ms); suspension HTTP 13/13; cron 0 4 * * * / */5, latency 120 / 121 s; R193 45/45 x8 both. Repair: R86-1 (the Ops unpublish marker is Host-writable)); the Owner rates R86-1..8 and records D-P5-SCOPE-1A at P5-ACCEPT. PRODUCTION NOT_APPLIED for migrations 121-200.",
         "decision_dependencies": [
           "D-027S-OQ-ALL",
           "D-027S-F031-FIRST",
@@ -263278,8 +263670,8 @@
           "D-P1A-LOCK-WINDOWS-2",
           "D-P3-RENUMBER"
         ],
-        "rederived_at": "2026-10-20T23:08:03.000Z",
-        "rederived_after": "JF027-P5 implemented (Platform p5 04aea419; IMPLEMENTED · awaiting review 86)",
+        "rederived_at": "2026-10-21T02:06:45.000Z",
+        "rederived_after": "JF027-REVIEW-86 REPAIR_REQUIRED (P5 at Platform p5 04aea419)",
         "check_id_before_20261016_jf027_p2a": "JF027-P2A-WEB-EDITOR-1",
         "scope_before_20261016_jf027_p2a": "JF027-P2A-WEB-EDITOR-1: packet scope per the Owner's P2A brief (C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p2a-20261016/BRIEF_P2A.md, SHA-256 C62A2A79F9E7CB1A7C0C1F76B495E781F523B51A4E35FA0D39A6E11532C4BCBB). PRODUCTION NOT_APPLIED for migrations 121-185.",
         "rederived_at_before_20261016_jf027_p2a": "2026-10-16T00:40:50.000Z",
@@ -265200,7 +265592,11 @@
         "check_id_before_20261020_p5": "P5",
         "scope_before_20261020_p5": "P5: Platform packet on p4 ea73673c per D-P5-SCOPE (migrations 197 20270214120000 moderation follow-ups, 198 20270215120000 scheduled-load reduction, 199 20270216120000 poster_video_cover_time_ms; test-only commit R83-1; doc commit R83-3 / PC-IN-2), proof D-P5-PROOF (D-P4-PROOF unchanged), then independent review 85. Status RULED · implementer brief after review 84: the implementer brief is issued after review 84 (a Platform need from OQ-D2-6 joins by a P5 addendum before the brief). Retire migration -> P6-RETIRE after D-2 and D-8 acceptance (D-P4-RETIRE-1A). Packet C: PC-OPS-1 production compute t4g.nano -> micro in the apply window (D-PROD-COMPUTE-1). Owner-pending (P5-ACCEPT): OQ-P4-4, OQ-P4-5, OQ-P4-7, OQ-P4-10, OQ-P4-11. PRODUCTION NOT_APPLIED for migrations 121–199.",
         "rederived_at_before_20261020_p5": "2026-10-20T16:56:20.000Z",
-        "rederived_after_before_20261020_p5": "JF027-P5-RULINGS (4 Owner decisions; P5 RULED · implementer brief after review 84)"
+        "rederived_after_before_20261020_p5": "JF027-P5-RULINGS (4 Owner decisions; P5 RULED · implementer brief after review 84)",
+        "check_id_before_20261021_review86": "REVIEW-86",
+        "scope_before_20261021_review86": "REVIEW-86: independent review of JF027-P5 at Platform p5 04aea419 (C:/dev/joinfolk-worktrees/p5-platform, ea73673c + P5-197 / P5-198 / P5-199 / P5-200 / P5-PINS / P5-TEST / P5-DOC); record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-platform-20261020/TASK_RECORD_JF027_P5.md (SHA-256 AB91C8C0E34659C776DA618BE56F3920C29729DD6873D3CE488BB36C22078525); stacks p5-skip-* / p5-sub-* (stopped, kept). Then the Owner (P5-ACCEPT, which records D-P5-SCOPE-1A). PRODUCTION NOT_APPLIED for migrations 121-200.",
+        "rederived_at_before_20261021_review86": "2026-10-20T23:08:03.000Z",
+        "rederived_after_before_20261021_review86": "JF027-P5 implemented (Platform p5 04aea419; IMPLEMENTED · awaiting review 86)"
       },
       "S": {
         "task_id": "JF-CLOSE-027",
@@ -276308,5 +276704,8 @@
   "execution_checkpoint_before_20261020_p5": "JF027_D2_ACCEPTED_BY_OWNER_M_5492b357",
   "checkpoint_evidence_before_20261020_p5": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d2-accept-20261020/OWNER_DECISIONS_D2_ACCEPT.md",
   "updated_at_before_20261020_p5": "2026-10-20T21:47:21.000Z",
-  "updated_at_before_20261021_review89": "2026-10-20T23:08:03.000Z"
+  "updated_at_before_20261021_review89": "2026-10-20T23:08:03.000Z",
+  "execution_checkpoint_before_20261021_review86": "JF027_P5_IMPLEMENTED_REVIEW_86_NEXT_P_04aea419",
+  "checkpoint_evidence_before_20261021_review86": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-platform-20261020/TASK_RECORD_JF027_P5.md",
+  "updated_at_before_20261021_review86": "2026-10-21T00:26:47.000Z"
 }

@@ -83215,6 +83215,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "local disposable stack r89-* (GoTrue v2.196.0; hosted GoTrue / Kong may differ); dev-server timing; StrictMode doubles detail reads in dev; 20261207-baseline chain lacks professional-application functions; PRODUCTION NOT_APPLIED for migrations 121-200"
+    },
+    {
+      "evidence_id": "EV-JF027-P5-REVIEW86-20261021",
+      "class": "INDEPENDENT_REVIEW+OWN_CHAIN_BOTH+TEST_ONLY_SUBSTITUTE_CHAIN+OWN_PROBES+BEHAVIOUR_BATTERY_BOTH+TIMING_BOTH+028E_BATTERY_BOTH+CONTRACTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review86-20261020/INDEPENDENT_REVIEW_86.md",
+      "sha256": "0108FF19D8D1BD0B6691A3D1EC6BB429A9074D196D2F77AA7E8C1F58549C20F5",
+      "observed_at": "2026-10-21T02:06:45.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review86-20261020/scripts (P5 harness ported by port_r86.py + edit_stack_up_r86.py + edit_port_fixes_r86.py: run_skip_r86.sh, run_sub_r86.sh, battery_behaviour_p5.sh, battery_timing_p5.sh, battery_028e_p5.sh, contracts_p4.sh, p198/cron_proof.sh, p200/suspend_http_proof.sh, v5/v5_proof_r86.sh; own: r86/*.sql probes, r86/http_extra_r86.sh, r86/http_x3b_r86.sh, r86/v5_mine_r86.sh, r86/r83_1_runs_r86.sh, r86/catalog_chains_r86.sh, widen_check_r86.py, widen_semantic_r86.py; ledger_review86.py --dry-run first); logs under C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review86-20261020/logs",
+      "exit_code": 0,
+      "scope": "JF027-P5 at Platform p5 04aea419 (ea73673c + 7 commits); own disposable stacks r86-skip-* / r86-sub-* / r86-px-* (stopped, not removed); p5-platform worktree and the P5 stacks not changed",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_86.md": "8C7FAA62455B76710D9EF52F4998CBE4784255AF134C897C0CF98383D266701E",
+        "VERDICT_R86.json": "3CB2011815DC9D651E11D904611042D8D5EA6B42261DFA0DAA5C8A431D0E0832",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "local disposable stacks (Postgres 17.6.1.167, GoTrue v2.196.0, PostgREST v16.2, Storage v1.77.0); push dispatch proven to the cron run, not to a device; timing bench shared with another session's d8-* stack; hosted apply-role privileges not tested; PRODUCTION NOT_APPLIED for migrations 121-200"
     }
   ],
   "source_references": [
@@ -83706,8 +83726,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P5_IMPLEMENTED_REVIEW_86_NEXT_P_04aea419",
-  "updated_at": "2026-10-21T00:26:47.000Z",
+  "execution_checkpoint": "JF027_P5_REVIEW86_REPAIR_REQUIRED_P_04aea419",
+  "updated_at": "2026-10-21T02:06:45.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -83914,5 +83934,7 @@
   "updated_at_before_20261020_d_5_r1": "2026-10-20T20:06:44.000Z",
   "updated_at_before_20261020_p5": "2026-10-20T21:47:21.000Z",
   "execution_checkpoint_before_20261020_p5": "JF027_D2_ACCEPTED_BY_OWNER_M_5492b357",
-  "updated_at_before_20261021_review89": "2026-10-20T23:08:03.000Z"
+  "updated_at_before_20261021_review89": "2026-10-20T23:08:03.000Z",
+  "updated_at_before_20261021_review86": "2026-10-21T00:26:47.000Z",
+  "execution_checkpoint_before_20261021_review86": "JF027_P5_IMPLEMENTED_REVIEW_86_NEXT_P_04aea419"
 }
