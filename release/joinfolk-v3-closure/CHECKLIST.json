@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-21T11:42:04.000Z",
+  "updated_at": "2026-10-21T11:55:22.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33753,6 +33753,13 @@
           "status": "OPEN",
           "reason": "Independent review 90 of JF027-P5-R1 (Platform p5 9f872e3a): PASS. no P1 / P2; P3 3 (R90-1 state:169 strip admits a public-role policy with 201's clause that breaks anon reads, undetected by 028E; R90-2 the events column-grant side effect not recorded as a P6 / Packet C invariant and unguarded; R90-3 'Bildiren: silinmiş hesap' not shown by the Web Ops console), P4 3; every R86-1..4 row re-derived on own chains and over HTTP; client writes lost: none P5 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; P5 node pointer and AE pointer -> P5-ACCEPT; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-201.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review90-20261021/INDEPENDENT_REVIEW_90.md"
+        },
+        {
+          "at": "2026-10-21T11:55:22.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-P5-ACCEPT recorded (18 Owner decisions: D-P5-OWNER-ACCEPTANCE, D-R86-RATINGS, D-R90-RATINGS, D-P6-SCOPE-1F, D-EVENTS-GRANT-1, PC-IN-3, D-P5-SCOPE-1A, D-P5-SCOPE-1B, D-P6-SCOPE-1B, D-P6-SCOPE-1E, D-SDE-A-READY, D-SDE-STAGING, D-SDE-PII, D-SDE-SECRETS, PC-OPS-3, PC-OPS-4, D-G6-MINIMUMS-12, D-OQ-P5-BATCH): P5 + P5-R1 ACCEPTED (Owner) at Platform p5 9f872e3a (migrations 197-201) on the P5 / P5-R1 records, review 86 (REPAIR_REQUIRED) and review 90 PASS; G6 -> D-G6-MINIMUMS-12 (Platform >= 9f872e3a; Mobile 5492b357, Web 5e255284 unchanged; G6 NOT_DONE); 19 OQs queued for D-OQ-P5-BATCH-1; P5 node pointer and AE pointer -> P6; global / S / D unchanged; task status unchanged; PRODUCTION NOT_APPLIED for migrations 121–201.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md"
         }
       ],
       "execution_subgates": [
@@ -49970,9 +49977,9 @@
       "p5_platform_20261020_p5_rulings": {
         "at": "2026-10-20T16:56:20.000Z",
         "date": "2026-10-20",
-        "node": "P5 +p5 +review-86 +p5-r1 +review-90",
+        "node": "P5 +p5 +review-86 +p5-r1 +review-90 +p5-accept",
         "packet": "JF027-P5 (AE track): three forward-only migrations 197-199 on Platform p4 ea73673c + a test-only commit (R83-1) + a doc commit (R83-3)",
-        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "status": "ACCEPTED (Owner) · 9f872e3a · migrations 197–201",
         "ruled_by": "JF027-P5-RULINGS (records track)",
         "scope_decision": "D-P5-SCOPE",
         "proof_decision": "D-P5-PROOF",
@@ -50087,7 +50094,7 @@
         "p6_note_20261020_d8_rulings": "D-P6-SCOPE (D8-RULINGS): P6 on the accepted P5 head = migration 201 (additive follow-ups) + 202 (the D-P4-RETIRE-1A retire migration, applied only after D-8 acceptance); P6 review after D-8 acceptance. P5 itself is unchanged.",
         "node_before_20261020_p5": "P5",
         "status_before_20261020_p5": "RULED · implementer brief after review 84",
-        "pointer": "P5-ACCEPT",
+        "pointer": "P6",
         "implemented_in_p5_20261020_p5": {
           "at": "2026-10-20T23:08:03.000Z",
           "head": "04aea419836155d74bed27eed4204c12b4ed394f",
@@ -50132,6 +50139,105 @@
           "report_sha256": "E715640EBA31E56C3541B250483C549348AB5B8C2493F9881A9A592FE4A63810",
           "next": "P5-ACCEPT",
           "see": "p5_independent_review90_20261021_review90"
+        },
+        "node_before_20261021_p5_accept": "P5 +p5 +review-86 +p5-r1 +review-90",
+        "status_before_20261021_p5_accept": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer_before_20261021_p5_accept": "P5-ACCEPT",
+        "owner_acceptance": "ACCEPTED_BY_OWNER (D-P5-OWNER-ACCEPTANCE, 2026-10-21)",
+        "accepted_date": "2026-10-21",
+        "platform_accepted_head": "9f872e3a78c07519dda147ffd3ddaa9e27b99f4d",
+        "platform_accepted_head_before_note_20261021_p5_accept": "no platform_accepted_head leaf existed on the P5 node; the prior Platform accepted-head leaf is ea73673c (p4_platform_20261020_p4_rulings.platform_accepted_head, D-P4-OWNER-ACCEPTANCE, left unchanged)",
+        "pointer_rule_20261021_p5_accept": "node pointer -> P6; AE track pointer -> P6 as the brief says (P5 is the last RULED packet on AE, D-LEDGER-POINTERS-1); global / S / D pointers unchanged; execution_checkpoint left as written by review 90",
+        "p5-accept": {
+          "at": "2026-10-21T11:55:22.000Z",
+          "date": "2026-10-21",
+          "packet": "JF027-P5-ACCEPT (AE track, records session)",
+          "status": "ACCEPTED (Owner) · 9f872e3a · migrations 197–201",
+          "decision": "D-P5-OWNER-ACCEPTANCE",
+          "decisions": [
+            "D-P5-OWNER-ACCEPTANCE",
+            "D-R86-RATINGS",
+            "D-R90-RATINGS",
+            "D-P6-SCOPE-1F",
+            "D-EVENTS-GRANT-1",
+            "PC-IN-3",
+            "D-P5-SCOPE-1A",
+            "D-P5-SCOPE-1B",
+            "D-P6-SCOPE-1B",
+            "D-P6-SCOPE-1E",
+            "D-SDE-A-READY",
+            "D-SDE-STAGING",
+            "D-SDE-PII",
+            "D-SDE-SECRETS",
+            "PC-OPS-3",
+            "PC-OPS-4",
+            "D-G6-MINIMUMS-12",
+            "D-OQ-P5-BATCH"
+          ],
+          "brief": "C:/dev/jf-briefs/P5-ACCEPT.md",
+          "brief_sha256": "DED80EE216F7245C7C7E449DAFA42DBEF99C94E7D74C4BE825E5C6577BDBCDCB",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md",
+          "record_sha256": "9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021",
+          "evidence_id": "EV-JF027-P5-ACCEPT-20261021",
+          "platform": {
+            "worktree": "C:/dev/joinfolk-worktrees/p5-platform",
+            "branch": "p5",
+            "head": "9f872e3a78c07519dda147ffd3ddaa9e27b99f4d",
+            "p5_head": "04aea419836155d74bed27eed4204c12b4ed394f",
+            "p5_r1_commits": [
+              "8bb97f82 P5-R1-201: P5 hardening: the Ops unpublish marker writable only by ops_unpublish_event_v1, the Ops actor / reason kept from holders, a suspended token refused by the storage policies, a reporter's deletion keeps the report open (D-R86-RATINGS, review 86 R86-1..R86-4)",
+              "b4641471 P5-R1-PINS: 028E earlier state rows admit what 201 changes (D-P3-R1-PINS pattern; necessary consequents of 201)",
+              "9f872e3a P5-R1-DOC: runbook Packet C operator step PC-OPS-2 (pg_net.ttl, the Owner's ruling on OQ-R86-5) (doc only)"
+            ],
+            "migrations": "197-201 (197-200 P5, 201 P5-R1)",
+            "pushed": false,
+            "final_integrated_platform_v1": "not touched (integration is a Packet C step)"
+          },
+          "basis": {
+            "p5_r1_record_sha256": "E5168BC6E8A4C081DF48F053D7D15CE54AEEC7345DC19E2B4919B8FFA1E4000B",
+            "review86_findings_sha256": "8C7FAA62455B76710D9EF52F4998CBE4784255AF134C897C0CF98383D266701E",
+            "review90": "PASS, P1 0 / P2 0 / P3 3 (R90-1..3) / P4 3 (R90-4..6)",
+            "review90_report_sha256": "E715640EBA31E56C3541B250483C549348AB5B8C2493F9881A9A592FE4A63810",
+            "review90_findings_sha256": "E87675B6E075E89D9901B48F85441677ADA6A8180F6B7CA211E81D3293E73F38",
+            "review90_verdict_sha256": "36192092D3882C3A8EDF21EC057EA853E22012BDF131D4B6A5B0FC53B8D86F5A",
+            "review90_evidence_sha256": "A606E92F8758C5C7B8C17D9F32B346D94E82AF3CA0BB9F3559B627E7C62EB795"
+          },
+          "review90_deviation_3": "accepted: the AE track has a single node, both pointers coincide (D-LEDGER-POINTERS-1 not violated)",
+          "dispositions": {
+            "R86-1..4": "fixed by 201",
+            "R86-5..8": "carried (R86-5 guarded by D-P6-SCOPE-1D)",
+            "OQ-R86-5": "PC-OPS-2 at Packet C, rehearsed in S-DE-B",
+            "R90-1": "P6 (D-P6-SCOPE-1F)",
+            "R90-2": "invariant D-EVENTS-GRANT-1 (P6 202 grants + state:202 pin; PC-IN-3)",
+            "R90-3": "S-PW (Web)",
+            "R90-4..6": "notes (R90-4 known non-exploitable path)"
+          },
+          "packet_c": {
+            "PC-OPS-2": "ALTER DATABASE postgres SET pg_net.ttl = '1 hour' (D-R86-RATINGS)",
+            "PC-OPS-3": "rotate the production push-dispatch secret before apply",
+            "PC-OPS-4": "Edge deploy with --import-map supabase/functions/deno.json",
+            "PC-IN-3": "D-EVENTS-GRANT-1 rule in the runbook",
+            "runbook_text": "edited in P6, not here"
+          },
+          "owner_queue": {
+            "file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_QUEUE_P5.md",
+            "rows": 19,
+            "decision": "D-OQ-P5-BATCH (pending) -> D-OQ-P5-BATCH-1 in the P6 rulings brief"
+          },
+          "g6": {
+            "decision": "D-G6-MINIMUMS-12",
+            "supersedes": "D-G6-MINIMUMS-11 (Platform line)",
+            "platform_minimum": "9f872e3a78c07519dda147ffd3ddaa9e27b99f4d",
+            "mobile_minimum": "5492b357 (unchanged)",
+            "web_minimum": "5e255284 (unchanged)",
+            "leaf": "/tasks[27]/production_gates_121_173_consolidated_20261013_ring3_owner_acceptance[5]/proof",
+            "reached": "no (G6 NOT_DONE)"
+          },
+          "pointer": "node pointer -> P6; AE pointer -> P6; global / S / D unchanged",
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–201",
+          "pass_is_not_closure": "implementer and reviewer PASS were not closure; D-P5-OWNER-ACCEPTANCE is",
+          "task_status_note": "JF-CLOSE-027 stays OPEN"
         }
       },
       "d_2_r1_20261020_d_2_r1": {
@@ -50447,7 +50553,8 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/owner-decisions-jf027-d8-rulings-20261020",
         "evidence_id": "EV-JF027-D8-RULINGS-20261020",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–200",
-        "scope_1a_20261021_d5_accept": "D-P6-SCOPE-1A (D-5-ACCEPT, inside D-R87-RATINGS): migration 201 also adds target_media_id to ops_list_reports_v1, so the Ops media report count (R87-3 / OQ-D5-R1-1) can show. P6 status unchanged."
+        "scope_1a_20261021_d5_accept": "D-P6-SCOPE-1A (D-5-ACCEPT, inside D-R87-RATINGS): migration 201 also adds target_media_id to ops_list_reports_v1, so the Ops media report count (R87-3 / OQ-D5-R1-1) can show. P6 status unchanged.",
+        "scope_1b_1e_1f_20261021_p5_accept": "P5-ACCEPT: D-P6-SCOPE-1B (P6 additive = 202 `20270219120000`, retire = 203 `20270220120000`; the 201 / 202 numbers in this node's migrations leaf read 202 / 203), D-P6-SCOPE-1E (cloudflare-stream.ts:25 / :75 errReasonCode -> errorReasonCode), D-P6-SCOPE-1F (state:169 strip only on authenticated-role policies + [r90-1] plant), D-EVENTS-GRANT-1 (202 grants its new client-written events columns + state:202 pin of the events UPDATE column list; PC-IN-3). Base = accepted P5 head 9f872e3a. P6 status unchanged."
       },
       "d_5_20261020_d_5": {
         "at": "2026-10-20T19:28:49.000Z",
@@ -51072,7 +51179,8 @@
         "status_before_20261021_p5r1": "REPAIR_REQUIRED",
         "pointer_before_20261021_p5r1": "P5-R1",
         "status_before_20261021_review90": "REPAIRED · awaiting review 90",
-        "pointer_before_20261021_review90": "REVIEW-90"
+        "pointer_before_20261021_review90": "REVIEW-90",
+        "accepted_in_20261021_p5_accept": "ACCEPTED (Owner) with P5-R1 at Platform 9f872e3a (D-P5-OWNER-ACCEPTANCE); see p5_platform_20261020_p5_rulings/p5-accept; this node's status leaf is history (left as written)"
       },
       "d_5_independent_review89_20261021_review89": {
         "at": "2026-10-21T00:26:47.000Z",
@@ -51661,7 +51769,8 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201",
+        "accepted_in_20261021_p5_accept": "ACCEPTED (Owner) at Platform 9f872e3a (D-P5-OWNER-ACCEPTANCE); see p5_platform_20261020_p5_rulings/p5-accept; this node's status leaf is history (left as written)"
       },
       "d_8_independent_review91_20261021_review91": {
         "at": "2026-10-21T09:35:02.000Z",
@@ -51916,7 +52025,8 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201",
+        "rulings_recorded_20261021_p5_accept": "P5-ACCEPT recorded D-SDE-A-READY, D-SDE-STAGING (v2), D-SDE-PII, D-SDE-SECRETS as Owner decisions (S track); P5 accepted at 9f872e3a, so S-DE-B (migrations 121-201 on staging, then steps 6 and 7) may start. Node status / pointer unchanged."
       },
       "p5_independent_review90_20261021_review90": {
         "at": "2026-10-21T11:42:04.000Z",
@@ -100849,7 +100959,7 @@
         {
           "gate": "G6",
           "migrations": "client minimums; every earlier gate for 121-159",
-          "proof": "Platform >= ea73673c (p4 branch; integration into final-integrated-platform-v1 is a Packet C step), Web >= 5e255284 (d5 branch; integration into final-integrated-web-v1 is a Packet C step), Mobile >= 5492b357 (d2 branch; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
+          "proof": "Platform >= 9f872e3a (p5 branch, migrations 121-201; integration into final-integrated-platform-v1 is a Packet C step), Web >= 5e255284 (d5 branch; integration into final-integrated-web-v1 is a Packet C step), Mobile >= 5492b357 (d2 branch; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
           "owner_amendment_d3b": "D-D3B-REACCEPTANCE-SCOPE-NOTE: minimums unchanged; F027-WEB-P1 (EventDetailPage.tsx:298) is not part of this reacceptance, routed to a separate Web pass before Ring 3",
           "owner_amendment_ring3": "D-G6-CLIENT-MINIMUMS-2: minimums move from Web ab3ee1c2 / Mobile cf257dc6 to Web 51a05cc0 / Mobile ae43f377 (F027-WEB-P1 fix + Packet A2 included)",
           "status": "NOT_DONE",
@@ -100875,7 +100985,10 @@
           "owner_amendment_d2_accept": "D-G6-MINIMUMS-10 (with D-D2-OWNER-ACCEPTANCE; supersedes D-G6-MINIMUMS-9 for the Mobile line): Mobile >= 5492b357 (d2 branch; integration into final-integrated-mobile-v1 is a Packet C step); Platform >= ea73673c, Web >= d0f8336d unchanged.",
           "proof_before_20261021_d5_accept": "Platform >= ea73673c (p4 branch; integration into final-integrated-platform-v1 is a Packet C step), Web >= d0f8336d, Mobile >= 5492b357 (d2 branch; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
           "owner_amendment_d5_accept": "D-G6-MINIMUMS-11 (with D-D5-OWNER-ACCEPTANCE; supersedes D-G6-MINIMUMS-10 for the Web line): Web >= 5e255284 (d5 branch; integration into final-integrated-web-v1 is a Packet C step); Mobile >= 5492b357, Platform >= ea73673c (-> 04aea419 at P5-ACCEPT) unchanged.",
-          "note_d5_platform_dependency_20261021_d5_accept": "D-D5-OWNER-ACCEPTANCE platform dependency: D-5 (Web 5e255284) requires Platform >= 04aea419 (P5). Recorded as a G6 note pending P5-ACCEPT; the Platform line of the proof stays ea73673c until P5 is accepted (at D-5-ACCEPT the P5 node is REPAIR_REQUIRED after review 86, pointer P5-R1)."
+          "note_d5_platform_dependency_20261021_d5_accept": "D-D5-OWNER-ACCEPTANCE platform dependency: D-5 (Web 5e255284) requires Platform >= 04aea419 (P5). Recorded as a G6 note pending P5-ACCEPT; the Platform line of the proof stays ea73673c until P5 is accepted (at D-5-ACCEPT the P5 node is REPAIR_REQUIRED after review 86, pointer P5-R1).",
+          "proof_before_20261021_p5_accept": "Platform >= ea73673c (p4 branch; integration into final-integrated-platform-v1 is a Packet C step), Web >= 5e255284 (d5 branch; integration into final-integrated-web-v1 is a Packet C step), Mobile >= 5492b357 (d2 branch; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
+          "owner_amendment_p5_accept": "D-G6-MINIMUMS-12 (with D-P5-OWNER-ACCEPTANCE; supersedes D-G6-MINIMUMS-11 for the Platform line): Platform >= 9f872e3a (P5-R1, migrations 121-201; p5 branch; integration into final-integrated-platform-v1 is a Packet C step); Mobile >= 5492b357, Web >= 5e255284 unchanged.",
+          "note_d5_platform_dependency_met_20261021_p5_accept": "P5-ACCEPT: the D-5 platform dependency (D-5 requires Platform >= 04aea419, note_d5_platform_dependency_20261021_d5_accept) is met: Platform minimum 9f872e3a = 04aea419 + P5-R1 (8bb97f82, b4641471, 9f872e3a)."
         },
         {
           "gate": "G7",
@@ -135083,6 +135196,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 90 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-90 verdict PASS on JF027-P5-R1 (Platform p5 9f872e3a); AE track only (D-LEDGER-TRACKS), global / S / D pointers kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-201."
+    },
+    {
+      "at": "2026-10-21T11:55:22.000Z",
+      "kind": "JF027_P5_OWNER_ACCEPTANCE_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-ACCEPT brief, RECORDS SESSION): D-P5-OWNER-ACCEPTANCE, D-R86-RATINGS, D-R90-RATINGS, D-P6-SCOPE-1F, D-EVENTS-GRANT-1, PC-IN-3, D-P5-SCOPE-1A, D-P5-SCOPE-1B, D-P6-SCOPE-1B, D-P6-SCOPE-1E, D-SDE-A-READY, D-SDE-STAGING, D-SDE-PII, D-SDE-SECRETS, PC-OPS-3, PC-OPS-4, D-G6-MINIMUMS-12, D-OQ-P5-BATCH",
+      "reason": "P5 + P5-R1 ACCEPTED (Owner) at Platform 9f872e3a (new platform_accepted_head leaf in the P5 node, D-ACCEPTED-HEADS); G6 proof leaf Platform line -> 9f872e3a (D-G6-MINIMUMS-12, the only G6 proof change) + amendment and dependency-met note leaves; P5 node pointer and AE pointer -> P6; global / S / D pointers and execution_checkpoint unchanged; review-86/90 rulings, S-DE rulings and Packet C steps recorded; no task status change; PRODUCTION NOT_APPLIED for migrations 121–201."
     }
   ],
   "delegated_decision_policy": {
@@ -152506,6 +152629,240 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review90-20261021/INDEPENDENT_REVIEW_90.md"
+    },
+    {
+      "id": "D-P5-OWNER-ACCEPTANCE",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T11:55:22.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (brief title line 1 + §4 line 39, verbatim)",
+      "decision": "P5 (Platform migrations 197–200, p5 04aea419) + P5-R1 (migration 201 \"P5 hardening\", p5 9f872e3a = 04aea419 + 8bb97f82 / b4641471 / 9f872e3a) are ACCEPTED by the Owner on the basis of the P5 record, review 86 (REPAIR_REQUIRED, R86-1 P2), the P5-R1 record and review 90 (PASS, P1 0 / P2 0 / P3 3 / P4 3). Accepted Platform head 9f872e3a. Recorded from the brief title and §4, verbatim:\n# JF027-P5-ACCEPT — Owner acceptance of P5 + P5-R1 (migrations 197–201) and recording session\nLedger: P5 node `+p5-accept`, status `ACCEPTED (Owner) · 9f872e3a · migrations 197–201`, node pointer → `P6`; AE pointer → `P6`; global track pointer unchanged except as D-LEDGER-POINTERS-1 permits (P5 is the last RULED packet on AE → AE pointer only). CHECKLIST.json: P5 → accepted, head, date; G6 Platform minimum → 9f872e3a. HANDOFF.md: one paragraph (what 197–201 deliver; S-DE-B next; Packet C steps PC-OPS-2/3/4 + PC-IN-3). Before-copies; LF; snapshot `release/ snapshot — P5-ACCEPT (JF027)`; no push; hashes on separate lines.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md",
+      "record_sha256": "9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2"
+    },
+    {
+      "id": "D-R86-RATINGS",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T11:55:22.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-ACCEPT brief §3 line 25, verbatim)",
+      "decision": "- **D-R86-RATINGS** — review 86 dispositions: R86-1..4 → fixed by migration 201 (P5-R1); R86-5..8 carried (R86-5 guarded by D-P6-SCOPE-1D); OQ-R86-5 → operator step PC-OPS-2 (`ALTER DATABASE postgres SET pg_net.ttl = '1 hour'`) at Packet C and rehearsed in S-DE-B.\nPending-record text (P5-R1 brief C:/dev/jf-briefs/P5-R1.md lines 9-17, SHA-256 B32398FDAB5F8D8A531FDF738F98DEAC36AA02E489E60CF37237997F46F28D49):\nPending-record Owner rulings on review 86 (binding; recorded at P5-ACCEPT as D-R86-RATINGS):\n- Forward-only: fixes land as **migration 201** `20270218120000` \"P5 hardening\". **D-P6-SCOPE-1B**: P6's additive migration becomes **202** `20270219120000`, the retire migration **203** `20270220120000`.\n- **R86-1 (P2) → fix**: `ops_unpublished_at`, `ops_unpublished_by`, `ops_unpublish_reason` (and any `removed_by_ops` source column) are writable **only** through `ops_unpublish_event_v1`: revoke column-level UPDATE on them from `authenticated` and add a BEFORE UPDATE trigger that refuses any change to those columns unless a session flag set by the function is present (`OPS_MARKER_PROTECTED`, P0001). Rows: organizer erase refused; organizer forge refused; Ops unpublish still writes; republish paths still refused (4/4); the organizer's ordinary edits on other columns unaffected.\n- **R86-2 (P3) → fix**: storage `objects` RLS policies for `authenticated` (select/insert/update/delete on the app buckets) gain `AND NOT public.is_user_suspended_v1(auth.uid())` (a STABLE helper reading the suspension flag; indexed). Rows: suspended user's live token refused on upload and download; unsuspended → allowed; anon/public buckets unchanged; latency of the helper ≤ 1 ms.\n- **R86-3 (P3) → fix**: reporter account deletion (hard or pseudonymized) does **not** resolve the report; the report keeps `status` and gets `reporter_user_id = NULL` + `reporter_deleted_at`; only **target** deletion resolves `resolved_target_deleted`. Rows: reporter deleted → report open, Ops list shows \"Bildiren: silinmiş hesap\"; target deleted → resolved.\n- **R86-4 (P3) → fix**: buyer/holder reads expose only `removed_by_ops boolean`; `ops_unpublish_reason` never leaves Ops reads (`ops_get_report_v1`, audit). Rows: holder read has no reason field; Ops read has it.\n- **R86-5..8 (P4) → carry**: \"Genel Giri┼ƒ\" default title mojibake since 144 → S-DE mojibake list (do not touch 144); a service-role token carrying a suspended user's claims (characterise in the record, no change); 490 ms v5 on a plan without validation stamp → note; record wording.\n- **OQ-R86-5 (who runs `pg_net.ttl` on hosted Supabase)**: Packet C operator step = Owner, in the Dashboard SQL editor as `postgres`: `ALTER DATABASE postgres SET pg_net.ttl = '1 hour';` then `SELECT pg_reload_conf();` — rehearsed on staging first; if hosted refuses, the default TTL stands and the step is recorded as not applicable.\n- OQ-P5 \"needs Owner\" (11) and OQ-R86-1..4: quote; the four are answered by the fixes above; the rest `Owner-pending · P5-ACCEPT`.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md",
+      "record_sha256": "9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2"
+    },
+    {
+      "id": "D-R90-RATINGS",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T11:55:22.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-ACCEPT brief §3 line 26, verbatim)",
+      "decision": "- **D-R90-RATINGS** — review 90 dispositions:\n  - R90-1 (P3) → **fix in P6** (D-P6-SCOPE-1F): `RELEASE_PREFLIGHT_028E.sql` state:169 strips 201's suspension clause **only from `authenticated`-role policies**; a public/anon policy carrying the clause fails state:169 and state:201; plant added (`[r90-1]`: clause on `posters_public_read` → caught).\n  - R90-2 (P3) → **invariant D-EVENTS-GRANT-1**: since 201 `authenticated` UPDATE on `events` is a column list. Every migration that adds an `events` column a client writes must grant UPDATE on it in the same migration; P6 202 grants its new columns and adds a catalogue pin of the `events` UPDATE column list (state:202) so a later unlisted column is caught by 028E; Packet C runbook carries the rule (PC-IN-3).\n  - R90-3 (P3) → **carry to S-PW** (Web): Ops console renders \"Bildiren: silinmiş hesap\" when `reporter_user_id` is NULL and `reporter_deleted_at` set.\n  - R90-4..6 (P4) → notes; R90-4 (definer writer with pre-set flag) recorded as a known non-exploitable path.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md",
+      "record_sha256": "9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2"
+    },
+    {
+      "id": "D-P6-SCOPE-1F",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T11:55:22.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-ACCEPT brief §3 line 26 (R90-1), verbatim)",
+      "decision": "Ruled inside D-R90-RATINGS (P5-ACCEPT brief §3 line 26), verbatim:\n  - R90-1 (P3) → **fix in P6** (D-P6-SCOPE-1F): `RELEASE_PREFLIGHT_028E.sql` state:169 strips 201's suspension clause **only from `authenticated`-role policies**; a public/anon policy carrying the clause fails state:169 and state:201; plant added (`[r90-1]`: clause on `posters_public_read` → caught).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md",
+      "record_sha256": "9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2"
+    },
+    {
+      "id": "D-EVENTS-GRANT-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T11:55:22.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-ACCEPT brief §3 line 26 (R90-2), verbatim)",
+      "decision": "Ruled inside D-R90-RATINGS (P5-ACCEPT brief §3 line 26), verbatim:\n  - R90-2 (P3) → **invariant D-EVENTS-GRANT-1**: since 201 `authenticated` UPDATE on `events` is a column list. Every migration that adds an `events` column a client writes must grant UPDATE on it in the same migration; P6 202 grants its new columns and adds a catalogue pin of the `events` UPDATE column list (state:202) so a later unlisted column is caught by 028E; Packet C runbook carries the rule (PC-IN-3).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md",
+      "record_sha256": "9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2"
+    },
+    {
+      "id": "PC-IN-3",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T11:55:22.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-ACCEPT brief §3 line 26 (R90-2), verbatim)",
+      "decision": "Packet C input ruled inside D-R90-RATINGS (P5-ACCEPT brief §3 line 26; \"Packet C runbook carries the rule (PC-IN-3)\"), verbatim:\n  - R90-2 (P3) → **invariant D-EVENTS-GRANT-1**: since 201 `authenticated` UPDATE on `events` is a column list. Every migration that adds an `events` column a client writes must grant UPDATE on it in the same migration; P6 202 grants its new columns and adds a catalogue pin of the `events` UPDATE column list (state:202) so a later unlisted column is caught by 028E; Packet C runbook carries the rule (PC-IN-3).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md",
+      "record_sha256": "9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2"
+    },
+    {
+      "id": "D-P5-SCOPE-1A",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T11:55:22.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-ACCEPT brief §3 line 31, verbatim)",
+      "decision": "- **D-P5-SCOPE-1A / 1B** (if not yet recorded): 197–200 scope as implemented; P5-R1 = 201 hardening; P6 renumbered 202/203 (= D-P6-SCOPE-1B).\n1A = the P5 pending-record addenda (P5 brief C:/dev/jf-briefs/P5.md lines 9-14, SHA-256 AE46B5B3D30B9BB76CACAF8A23F1BFAD344C1AC702E6C2CD97B27358B9D9AFBC), verbatim:\nPending-record Owner addenda (binding; recorded at P5-ACCEPT as D-P5-SCOPE-1A):\n- **Review numbering**: P5's independent review is **86** (D-P5-PROOF's \"85\" is D-2-R1's).\n- **197 also closes OQ-P4-4/5/7**: `ops_get_report_v1` returns `target_media_id` / `target_event_id`; `ops_list_reports_v1` accepts `resolved_target_deleted` in its status filter; `ops_moderate_media_v1('warn_uploader')` inserts a notification row of the existing notification kind used for moderation notices (so push-dispatch delivers it; copy keys tr/en/de/es: \"Bir içeriğin topluluk kurallarına aykırı bulundu\"); reports whose reporter or target account was pseudonymized (item10 path) auto-resolve like deleted accounts.\n- **OQ-P4-11 accepted** (195's KEY SHARE re-check, as 189). **OQ-P4-10** → P6-RETIRE (older `create_reservation_v2` overload).\n- **v5 performance (review 84 R84-x)**: `get_event_seat_availability_v5` takes ~2.0 s server-side for a 2 000-seat plan. **200** `20270217120000` — v5 performance: plan review (EXPLAIN on the 50-area/2 000-seat fixture), indexes or a materialised per-area aggregate, same output contract (byte-identical result for the review-84 fixture); target ≤ 500 ms median on the harness; behaviour rows = existing v5 contract tests + a timing row.\n- **Ops minimum for launch** (Owner, 2026-10-20) — part of **200**: `ops_suspend_user_v1(p_user_id, p_reason)` / `ops_unsuspend_user_v1` (flag `auth_user_suspended` read by the existing sign-in / RPC authority predicates: a suspended user is refused at the authority layer with `ACCOUNT_SUSPENDED`; existing sessions fail on next RPC), `ops_unpublish_event_v1(p_event_id, p_reason)` (status → a non-public state that keeps tickets refundable; buyers see \"Etkinlik kaldırıldı\"), `ops_audit_log_v1(p_from, p_to, p_kind)` read RPC over the existing audit rows; all `auth_is_ops()`-gated, P0001 OPS_REQUIRED, audit row per call. Host-transfer (120027) RPCs unchanged — only inventoried for D-5. Metrics (`ops_metrics_daily_v1`) are **post-launch** by Owner decision; not in P5.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md",
+      "record_sha256": "9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2"
+    },
+    {
+      "id": "D-P5-SCOPE-1B",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T11:55:22.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-ACCEPT brief §3 line 31, verbatim)",
+      "decision": "- **D-P5-SCOPE-1A / 1B** (if not yet recorded): 197–200 scope as implemented; P5-R1 = 201 hardening; P6 renumbered 202/203 (= D-P6-SCOPE-1B).\n1B = P5-R1 is migration 201 `20270218120000` \"P5 hardening\" (fixes R86-1..4); P6 renumbered 202 / 203 (= D-P6-SCOPE-1B). Source (P5-R1 brief C:/dev/jf-briefs/P5-R1.md line 10, SHA-256 B32398FDAB5F8D8A531FDF738F98DEAC36AA02E489E60CF37237997F46F28D49), verbatim:\n- Forward-only: fixes land as **migration 201** `20270218120000` \"P5 hardening\". **D-P6-SCOPE-1B**: P6's additive migration becomes **202** `20270219120000`, the retire migration **203** `20270220120000`.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md",
+      "record_sha256": "9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2"
+    },
+    {
+      "id": "D-P6-SCOPE-1B",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T11:55:22.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-ACCEPT brief §3 line 31, verbatim)",
+      "decision": "Pending-record Owner ruling from the P5-R1 brief (C:/dev/jf-briefs/P5-R1.md line 10, SHA-256 B32398FDAB5F8D8A531FDF738F98DEAC36AA02E489E60CF37237997F46F28D49), recorded at P5-ACCEPT (brief §3 \"(= D-P6-SCOPE-1B)\"), verbatim:\n- Forward-only: fixes land as **migration 201** `20270218120000` \"P5 hardening\". **D-P6-SCOPE-1B**: P6's additive migration becomes **202** `20270219120000`, the retire migration **203** `20270220120000`.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md",
+      "record_sha256": "9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2"
+    },
+    {
+      "id": "D-P6-SCOPE-1E",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T11:55:22.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-ACCEPT brief §3 line 32, verbatim)",
+      "decision": "- **D-P6-SCOPE-1E** — P6 fixes `supabase/functions/_shared/cloudflare-stream.ts:25` and `:75` (`errReasonCode` → `errorReasonCode`) so provider failure reasons are stored (OQ-SDE-A-21).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md",
+      "record_sha256": "9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2"
+    },
+    {
+      "id": "D-SDE-A-READY",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T11:55:22.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-ACCEPT brief §3 line 33, verbatim)",
+      "decision": "- **D-SDE-A-READY** — S-DE phase A complete on steps 1–5, 8, 9 (record `…\\s-de-a-20261021`); steps 6 (signed playback) and 7 (paid path) run in S-DE-B after migrations 121–201 are applied on staging. **D-SDE-STAGING (v2)**, **D-SDE-PII**, **D-SDE-SECRETS** recorded with the text in `C:\\dev\\jf-briefs\\S-DE-A.md` §Step 0.",
+      "task": "JF-CLOSE-027",
+      "track": "S",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md",
+      "record_sha256": "9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2"
+    },
+    {
+      "id": "D-SDE-STAGING",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T11:55:22.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-ACCEPT brief §3 line 33 + S-DE-A.md line 10, verbatim)",
+      "decision": "Pending-record Owner addendum from the S-DE-A brief (C:/dev/jf-briefs/S-DE-A.md line 10, SHA-256 635D2DD1DD4A1D83E0FA806CBA98CDE38969FD1316985D75BE86FC28B0BE7923), recorded at P5-ACCEPT (P5-ACCEPT brief §3 line 33), verbatim:\n- **D-SDE-STAGING (v2)** — staging = the Supabase project the Owner created on 2026-10-21 with the Dashboard's \"Restore to new project\" from production's 21 Oct 2026 02:32 UTC daily backup (ref `STAGING_PROJECT_REF` in the secrets file; eu-north-1; same org). It carries production's schema, data, roles and the migration ledger (expected head `20260917120027`); Storage objects, Edge Functions, Auth settings/API keys and extension settings are **not** carried and are configured here. It is the rehearsal target for the migration train and the backend of the TestFlight **internal** build. The empty project `jabnbubbtgizvelzgvzd` from 2026-10-20 is not used (Owner deletes it later). Disposable.",
+      "task": "JF-CLOSE-027",
+      "track": "S",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md",
+      "record_sha256": "9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2"
+    },
+    {
+      "id": "D-SDE-PII",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T11:55:22.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-ACCEPT brief §3 line 33 + S-DE-A.md line 11, verbatim)",
+      "decision": "Pending-record Owner addendum from the S-DE-A brief (C:/dev/jf-briefs/S-DE-A.md line 11, SHA-256 635D2DD1DD4A1D83E0FA806CBA98CDE38969FD1316985D75BE86FC28B0BE7923), recorded at P5-ACCEPT (P5-ACCEPT brief §3 line 33), verbatim:\n- **D-SDE-PII** — before any client build points at staging, personal data in the restored copy is pseudonymized: e-mails → `user+<n>@staging.join-folk.invalid`, phone numbers nulled, display names kept (needed for UI realism), avatars kept, payment identifiers nulled, auth passwords reset (all users get a staging-only password set by the Owner's env), push tokens nulled. The pseudonymization script is committed to the evidence dir, not to the Platform repo.",
+      "task": "JF-CLOSE-027",
+      "track": "S",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md",
+      "record_sha256": "9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2"
+    },
+    {
+      "id": "D-SDE-SECRETS",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T11:55:22.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-ACCEPT brief §3 line 33 + S-DE-A.md line 12, verbatim)",
+      "decision": "Pending-record Owner addendum from the S-DE-A brief (C:/dev/jf-briefs/S-DE-A.md line 12, SHA-256 635D2DD1DD4A1D83E0FA806CBA98CDE38969FD1316985D75BE86FC28B0BE7923), recorded at P5-ACCEPT (P5-ACCEPT brief §3 line 33), verbatim:\n- **D-SDE-SECRETS** — credentials live only in `C:\\dev\\.secrets\\staging.env` (Owner-created; variables `STAGING_PROJECT_REF`, `STAGING_DB_URL`, `STAGING_ANON_KEY`, `STAGING_SERVICE_ROLE_KEY`, `STAGING_ACCESS_TOKEN`, `STRIPE_TEST_SECRET`, `STRIPE_TEST_PUBLISHABLE`, `STRIPE_TEST_WEBHOOK_SECRET`, `CF_STREAM_ACCOUNT_ID`, `CF_STREAM_API_TOKEN`, `CF_STREAM_SIGNING_KEY`, `SMTP_*`). The brief names variables, never values; the record never prints values; logs are grepped for secrets before hashing (`proofs\\secret_scan.txt`).",
+      "task": "JF-CLOSE-027",
+      "track": "S",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md",
+      "record_sha256": "9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2"
+    },
+    {
+      "id": "PC-OPS-3",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T11:55:22.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-ACCEPT brief §3 line 34, verbatim)",
+      "decision": "- **PC-OPS-3** (rotate the production push-dispatch secret before Packet C apply; the clone's cron called it 95× on 2026-10-21, all processed 0) and **PC-OPS-4** (Edge deploy with `--import-map supabase/functions/deno.json`) → Packet C runbook steps (record in DECISIONS as rulings; the runbook text is edited in P6, not here).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md",
+      "record_sha256": "9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2"
+    },
+    {
+      "id": "PC-OPS-4",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T11:55:22.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-ACCEPT brief §3 line 34, verbatim)",
+      "decision": "- **PC-OPS-3** (rotate the production push-dispatch secret before Packet C apply; the clone's cron called it 95× on 2026-10-21, all processed 0) and **PC-OPS-4** (Edge deploy with `--import-map supabase/functions/deno.json`) → Packet C runbook steps (record in DECISIONS as rulings; the runbook text is edited in P6, not here).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md",
+      "record_sha256": "9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2"
+    },
+    {
+      "id": "D-G6-MINIMUMS-12",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-21T11:55:22.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-ACCEPT brief §3 line 35, verbatim)",
+      "decision": "- **D-G6-MINIMUMS-12** — accepted Platform minimum = `9f872e3a` (P5-R1, migrations 121–201); Mobile `5492b357`, Web `5e255284` unchanged.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md",
+      "record_sha256": "9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2"
+    },
+    {
+      "id": "D-OQ-P5-BATCH",
+      "status": "OWNER_QUESTIONS_OPEN",
+      "at": "2026-10-21T11:55:22.000Z",
+      "date": "2026-10-21",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P5-ACCEPT brief §3 line 36, verbatim)",
+      "decision": "- **D-OQ-P5-BATCH** (pending) — the 19 Owner-pending OQs (8 of OQ-P5-R1-1..10, the 11 OQ-P5) are **not** ruled here: write `OWNER_QUEUE_P5.md` in the evidence dir with one line per OQ (id · one-sentence question · reviewer's suggested answer if any · affected packet). The Owner rules them in one batch (`D-OQ-P5-BATCH-1`) in the P6 rulings brief.\nQueue: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_QUEUE_P5.md (19 rows).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md",
+      "record_sha256": "9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2"
     }
   ],
   "scope_dispositions": [
@@ -265212,8 +265569,8 @@
     "next_checkpoint_by_track": {
       "AE": {
         "task_id": "JF-CLOSE-027",
-        "check_id": "P5-ACCEPT",
-        "scope": "P5-ACCEPT: Owner acceptance of JF027-P5 (+ P5-R1) at Platform p5 9f872e3a (review 90 PASS: no P1 / P2; P3 3 (R90-1 state:169 strip admits a public-role policy with 201's clause that breaks anon reads, undetected by 028E; R90-2 the events column-grant side effect not recorded as a P6 / Packet C invariant and unguarded; R90-3 'Bildiren: silinmiş hesap' not shown by the Web Ops console), P4 3; every R86-1..4 row re-derived on own chains and over HTTP; client writes lost: none); the Owner rates R90-1..6 and records D-P5-SCOPE-1A, D-R86-RATINGS and D-P6-SCOPE-1B at P5-ACCEPT. PRODUCTION NOT_APPLIED for migrations 121-201.",
+        "check_id": "P6",
+        "scope": "P6: the P6 Platform packet on the accepted P5 head 9f872e3a (D-P6-SCOPE / -1A / -1B: additive 202 `20270219120000`, retire 203 `20270220120000`; -1E cloudflare-stream.ts errorReasonCode; -1F state:169 strip only on authenticated-role policies + [r90-1] plant; D-EVENTS-GRANT-1 + state:202 events UPDATE column-list pin); P6 rulings brief first (D-OQ-P5-BATCH-1 rules the 19 OQs of OWNER_QUEUE_P5.md); S-DE-B (migrations 121-201 on staging, then steps 6 and 7) runs on the S track. PRODUCTION NOT_APPLIED for migrations 121–201.",
         "decision_dependencies": [
           "D-027S-OQ-ALL",
           "D-027S-F031-FIRST",
@@ -265534,8 +265891,8 @@
           "D-P1A-LOCK-WINDOWS-2",
           "D-P3-RENUMBER"
         ],
-        "rederived_at": "2026-10-21T11:42:04.000Z",
-        "rederived_after": "JF027-REVIEW-90 PASS (P5-R1 at Platform p5 9f872e3a)",
+        "rederived_at": "2026-10-21T11:55:22.000Z",
+        "rederived_after": "JF027-P5-ACCEPT (P5 + P5-R1 ACCEPTED by the Owner at Platform p5 9f872e3a)",
         "check_id_before_20261016_jf027_p2a": "JF027-P2A-WEB-EDITOR-1",
         "scope_before_20261016_jf027_p2a": "JF027-P2A-WEB-EDITOR-1: packet scope per the Owner's P2A brief (C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p2a-20261016/BRIEF_P2A.md, SHA-256 C62A2A79F9E7CB1A7C0C1F76B495E781F523B51A4E35FA0D39A6E11532C4BCBB). PRODUCTION NOT_APPLIED for migrations 121-185.",
         "rederived_at_before_20261016_jf027_p2a": "2026-10-16T00:40:50.000Z",
@@ -267468,7 +267825,11 @@
         "check_id_before_20261021_review90": "REVIEW-90",
         "scope_before_20261021_review90": "REVIEW-90: independent review of JF027-P5-R1 at Platform p5 9f872e3a (C:/dev/joinfolk-worktrees/p5-platform, 04aea419 + P5-R1-201 / P5-R1-PINS / P5-R1-DOC; migration 201 20270218120000 \"P5 hardening\"); record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-r1-20261021/TASK_RECORD_JF027_P5_R1.md (SHA-256 E5168BC6E8A4C081DF48F053D7D15CE54AEEC7345DC19E2B4919B8FFA1E4000B); stacks p5-skip-* / p5-sub-* (stopped, kept). Then the Owner (P5-ACCEPT, which records D-P5-SCOPE-1A and D-R86-RATINGS). PRODUCTION NOT_APPLIED for migrations 121-201.",
         "rederived_at_before_20261021_review90": "2026-10-21T08:48:05.000Z",
-        "rederived_after_before_20261021_review90": "JF027-P5-R1 repaired (Platform p5 9f872e3a; REPAIRED · awaiting review 90)"
+        "rederived_after_before_20261021_review90": "JF027-P5-R1 repaired (Platform p5 9f872e3a; REPAIRED · awaiting review 90)",
+        "check_id_before_20261021_p5_accept": "P5-ACCEPT",
+        "scope_before_20261021_p5_accept": "P5-ACCEPT: Owner acceptance of JF027-P5 (+ P5-R1) at Platform p5 9f872e3a (review 90 PASS: no P1 / P2; P3 3 (R90-1 state:169 strip admits a public-role policy with 201's clause that breaks anon reads, undetected by 028E; R90-2 the events column-grant side effect not recorded as a P6 / Packet C invariant and unguarded; R90-3 'Bildiren: silinmiş hesap' not shown by the Web Ops console), P4 3; every R86-1..4 row re-derived on own chains and over HTTP; client writes lost: none); the Owner rates R90-1..6 and records D-P5-SCOPE-1A, D-R86-RATINGS and D-P6-SCOPE-1B at P5-ACCEPT. PRODUCTION NOT_APPLIED for migrations 121-201.",
+        "rederived_at_before_20261021_p5_accept": "2026-10-21T11:42:04.000Z",
+        "rederived_after_before_20261021_p5_accept": "JF027-REVIEW-90 PASS (P5-R1 at Platform p5 9f872e3a)"
       },
       "S": {
         "task_id": "JF-CLOSE-027",
@@ -278634,5 +278995,6 @@
   "updated_at_before_20261021_s_de_a": "2026-10-21T11:06:28.000Z",
   "execution_checkpoint_before_20261021_review90": "JF027_P5_R1_REPAIRED_REVIEW_90_NEXT_P_9f872e3a",
   "checkpoint_evidence_before_20261021_review90": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-r1-20261021/TASK_RECORD_JF027_P5_R1.md",
-  "updated_at_before_20261021_review90": "2026-10-21T11:10:47.000Z"
+  "updated_at_before_20261021_review90": "2026-10-21T11:10:47.000Z",
+  "updated_at_before_20261021_p5_accept": "2026-10-21T11:42:04.000Z"
 }

@@ -4667,3 +4667,93 @@ Effects: D-5 node ACCEPTED_BY_OWNER (web_accepted_head 5e255284), node pointer -
 - Findings: R90-1 (proposed P3): 028E state:169's clause strip (P5-R1-PINS) also strips public-role policies: a public read policy carrying 201's clause passes state:169 and state:201 and breaks every anonymous public-bucket read; R90-2 (proposed P3): The events column-grant side effect of R86-1 (a later column has no client UPDATE) is recorded only as OQ-P5-R1-2 / runbook text, not as a P6 / Packet C invariant, and no gate detects a violation; R90-3 (proposed P3): 'Bildiren: silinmiş hesap' is not shown by the Web Ops console (5e255284 renders '—'; reporter_deleted unread); Platform part only (carry to a D-5 follow-up); R90-4 (proposed P4): The marker guard admits any non-client role carrying the flag, an ordinary custom GUC: a SECURITY DEFINER writer called after set_config would pass (not reachable today); R90-5 (proposed P4): state:201 counts ten compliant authenticated storage policies rather than requiring every one; an 11th unchecked policy is caught only by state:169's whole-set hash; R90-6 (proposed P4): Pin / record notes: four undeclared equivalent comparison-form changes; unconditional 201-body admissions (D-P3-R1-PINS pattern); lock set 82 vs 83 rows; mode 201 8.9 s under another session's load
 - Open questions: OQ-R90-1: fix R90-1 / R90-5 in a pins-only commit now or with P6's pins (202), before Packet C either way | OQ-R90-2: record the events column-grant invariant at P5-ACCEPT (D-P6-SCOPE addendum) and require a mechanical check in P6 | OQ-R90-3: route 'Bildiren: silinmiş hesap' to a D-5 follow-up (Web) or to S-PW
 - P5 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE (node +review-90); P5 node pointer and AE pointer -> P5-ACCEPT (the brief; the only packet on AE). No Owner acceptance; task status, accepted heads and G6 unchanged; global / S / D unchanged; PRODUCTION NOT_APPLIED for migrations 121-201.
+
+## 2026-10-21 · P5-ACCEPT
+
+AE track - OWNER_DECISION_RECORDED (Owner, 2026-10-21; brief C:/dev/jf-briefs/P5-ACCEPT.md SHA-256 DED80EE216F7245C7C7E449DAFA42DBEF99C94E7D74C4BE825E5C6577BDBCDCB; recorded 2026-10-21T11:55:22.000Z). 18 ids, each with its text verbatim from the brief §3 (D-P5-OWNER-ACCEPTANCE from its title and §4); the pending-record blocks are verbatim from the P5 brief (SHA-256 AE46B5B3D30B9BB76CACAF8A23F1BFAD344C1AC702E6C2CD97B27358B9D9AFBC), the P5-R1 brief (SHA-256 B32398FDAB5F8D8A531FDF738F98DEAC36AA02E489E60CF37237997F46F28D49) and the S-DE-A brief (SHA-256 635D2DD1DD4A1D83E0FA806CBA98CDE38969FD1316985D75BE86FC28B0BE7923). D-P6-SCOPE-1F, D-EVENTS-GRANT-1, PC-IN-3 (inside D-R90-RATINGS) and D-P6-SCOPE-1B (named in D-P5-SCOPE-1A / 1B) are recorded as their own ids. D-OQ-P5-BATCH is recorded as pending (OWNER_QUESTIONS_OPEN). Already recorded: none.
+
+### Acceptance and G6 (D-P5-OWNER-ACCEPTANCE, D-G6-MINIMUMS-12)
+
+- D-P5-OWNER-ACCEPTANCE:
+  > P5 (Platform migrations 197–200, p5 04aea419) + P5-R1 (migration 201 "P5 hardening", p5 9f872e3a = 04aea419 + 8bb97f82 / b4641471 / 9f872e3a) are ACCEPTED by the Owner on the basis of the P5 record, review 86 (REPAIR_REQUIRED, R86-1 P2), the P5-R1 record and review 90 (PASS, P1 0 / P2 0 / P3 3 / P4 3). Accepted Platform head 9f872e3a. Recorded from the brief title and §4, verbatim:
+  > # JF027-P5-ACCEPT — Owner acceptance of P5 + P5-R1 (migrations 197–201) and recording session
+  > Ledger: P5 node `+p5-accept`, status `ACCEPTED (Owner) · 9f872e3a · migrations 197–201`, node pointer → `P6`; AE pointer → `P6`; global track pointer unchanged except as D-LEDGER-POINTERS-1 permits (P5 is the last RULED packet on AE → AE pointer only). CHECKLIST.json: P5 → accepted, head, date; G6 Platform minimum → 9f872e3a. HANDOFF.md: one paragraph (what 197–201 deliver; S-DE-B next; Packet C steps PC-OPS-2/3/4 + PC-IN-3). Before-copies; LF; snapshot `release/ snapshot — P5-ACCEPT (JF027)`; no push; hashes on separate lines.
+- D-G6-MINIMUMS-12:
+  > - **D-G6-MINIMUMS-12** — accepted Platform minimum = `9f872e3a` (P5-R1, migrations 121–201); Mobile `5492b357`, Web `5e255284` unchanged.
+
+### Rulings on reviews 86 / 90
+
+- D-R86-RATINGS:
+  > - **D-R86-RATINGS** — review 86 dispositions: R86-1..4 → fixed by migration 201 (P5-R1); R86-5..8 carried (R86-5 guarded by D-P6-SCOPE-1D); OQ-R86-5 → operator step PC-OPS-2 (`ALTER DATABASE postgres SET pg_net.ttl = '1 hour'`) at Packet C and rehearsed in S-DE-B.
+  > Pending-record text (P5-R1 brief C:/dev/jf-briefs/P5-R1.md lines 9-17, SHA-256 B32398FDAB5F8D8A531FDF738F98DEAC36AA02E489E60CF37237997F46F28D49):
+  > Pending-record Owner rulings on review 86 (binding; recorded at P5-ACCEPT as D-R86-RATINGS):
+  > - Forward-only: fixes land as **migration 201** `20270218120000` "P5 hardening". **D-P6-SCOPE-1B**: P6's additive migration becomes **202** `20270219120000`, the retire migration **203** `20270220120000`.
+  > - **R86-1 (P2) → fix**: `ops_unpublished_at`, `ops_unpublished_by`, `ops_unpublish_reason` (and any `removed_by_ops` source column) are writable **only** through `ops_unpublish_event_v1`: revoke column-level UPDATE on them from `authenticated` and add a BEFORE UPDATE trigger that refuses any change to those columns unless a session flag set by the function is present (`OPS_MARKER_PROTECTED`, P0001). Rows: organizer erase refused; organizer forge refused; Ops unpublish still writes; republish paths still refused (4/4); the organizer's ordinary edits on other columns unaffected.
+  > - **R86-2 (P3) → fix**: storage `objects` RLS policies for `authenticated` (select/insert/update/delete on the app buckets) gain `AND NOT public.is_user_suspended_v1(auth.uid())` (a STABLE helper reading the suspension flag; indexed). Rows: suspended user's live token refused on upload and download; unsuspended → allowed; anon/public buckets unchanged; latency of the helper ≤ 1 ms.
+  > - **R86-3 (P3) → fix**: reporter account deletion (hard or pseudonymized) does **not** resolve the report; the report keeps `status` and gets `reporter_user_id = NULL` + `reporter_deleted_at`; only **target** deletion resolves `resolved_target_deleted`. Rows: reporter deleted → report open, Ops list shows "Bildiren: silinmiş hesap"; target deleted → resolved.
+  > - **R86-4 (P3) → fix**: buyer/holder reads expose only `removed_by_ops boolean`; `ops_unpublish_reason` never leaves Ops reads (`ops_get_report_v1`, audit). Rows: holder read has no reason field; Ops read has it.
+  > - **R86-5..8 (P4) → carry**: "Genel Giri┼ƒ" default title mojibake since 144 → S-DE mojibake list (do not touch 144); a service-role token carrying a suspended user's claims (characterise in the record, no change); 490 ms v5 on a plan without validation stamp → note; record wording.
+  > - **OQ-R86-5 (who runs `pg_net.ttl` on hosted Supabase)**: Packet C operator step = Owner, in the Dashboard SQL editor as `postgres`: `ALTER DATABASE postgres SET pg_net.ttl = '1 hour';` then `SELECT pg_reload_conf();` — rehearsed on staging first; if hosted refuses, the default TTL stands and the step is recorded as not applicable.
+  > - OQ-P5 "needs Owner" (11) and OQ-R86-1..4: quote; the four are answered by the fixes above; the rest `Owner-pending · P5-ACCEPT`.
+- D-R90-RATINGS:
+  > - **D-R90-RATINGS** — review 90 dispositions:
+  >   - R90-1 (P3) → **fix in P6** (D-P6-SCOPE-1F): `RELEASE_PREFLIGHT_028E.sql` state:169 strips 201's suspension clause **only from `authenticated`-role policies**; a public/anon policy carrying the clause fails state:169 and state:201; plant added (`[r90-1]`: clause on `posters_public_read` → caught).
+  >   - R90-2 (P3) → **invariant D-EVENTS-GRANT-1**: since 201 `authenticated` UPDATE on `events` is a column list. Every migration that adds an `events` column a client writes must grant UPDATE on it in the same migration; P6 202 grants its new columns and adds a catalogue pin of the `events` UPDATE column list (state:202) so a later unlisted column is caught by 028E; Packet C runbook carries the rule (PC-IN-3).
+  >   - R90-3 (P3) → **carry to S-PW** (Web): Ops console renders "Bildiren: silinmiş hesap" when `reporter_user_id` is NULL and `reporter_deleted_at` set.
+  >   - R90-4..6 (P4) → notes; R90-4 (definer writer with pre-set flag) recorded as a known non-exploitable path.
+- D-P6-SCOPE-1F:
+  > Ruled inside D-R90-RATINGS (P5-ACCEPT brief §3 line 26), verbatim:
+  >   - R90-1 (P3) → **fix in P6** (D-P6-SCOPE-1F): `RELEASE_PREFLIGHT_028E.sql` state:169 strips 201's suspension clause **only from `authenticated`-role policies**; a public/anon policy carrying the clause fails state:169 and state:201; plant added (`[r90-1]`: clause on `posters_public_read` → caught).
+- D-EVENTS-GRANT-1:
+  > Ruled inside D-R90-RATINGS (P5-ACCEPT brief §3 line 26), verbatim:
+  >   - R90-2 (P3) → **invariant D-EVENTS-GRANT-1**: since 201 `authenticated` UPDATE on `events` is a column list. Every migration that adds an `events` column a client writes must grant UPDATE on it in the same migration; P6 202 grants its new columns and adds a catalogue pin of the `events` UPDATE column list (state:202) so a later unlisted column is caught by 028E; Packet C runbook carries the rule (PC-IN-3).
+- PC-IN-3:
+  > Packet C input ruled inside D-R90-RATINGS (P5-ACCEPT brief §3 line 26; "Packet C runbook carries the rule (PC-IN-3)"), verbatim:
+  >   - R90-2 (P3) → **invariant D-EVENTS-GRANT-1**: since 201 `authenticated` UPDATE on `events` is a column list. Every migration that adds an `events` column a client writes must grant UPDATE on it in the same migration; P6 202 grants its new columns and adds a catalogue pin of the `events` UPDATE column list (state:202) so a later unlisted column is caught by 028E; Packet C runbook carries the rule (PC-IN-3).
+
+### P5 / P6 scope
+
+- D-P5-SCOPE-1A:
+  > - **D-P5-SCOPE-1A / 1B** (if not yet recorded): 197–200 scope as implemented; P5-R1 = 201 hardening; P6 renumbered 202/203 (= D-P6-SCOPE-1B).
+  > 1A = the P5 pending-record addenda (P5 brief C:/dev/jf-briefs/P5.md lines 9-14, SHA-256 AE46B5B3D30B9BB76CACAF8A23F1BFAD344C1AC702E6C2CD97B27358B9D9AFBC), verbatim:
+  > Pending-record Owner addenda (binding; recorded at P5-ACCEPT as D-P5-SCOPE-1A):
+  > - **Review numbering**: P5's independent review is **86** (D-P5-PROOF's "85" is D-2-R1's).
+  > - **197 also closes OQ-P4-4/5/7**: `ops_get_report_v1` returns `target_media_id` / `target_event_id`; `ops_list_reports_v1` accepts `resolved_target_deleted` in its status filter; `ops_moderate_media_v1('warn_uploader')` inserts a notification row of the existing notification kind used for moderation notices (so push-dispatch delivers it; copy keys tr/en/de/es: "Bir içeriğin topluluk kurallarına aykırı bulundu"); reports whose reporter or target account was pseudonymized (item10 path) auto-resolve like deleted accounts.
+  > - **OQ-P4-11 accepted** (195's KEY SHARE re-check, as 189). **OQ-P4-10** → P6-RETIRE (older `create_reservation_v2` overload).
+  > - **v5 performance (review 84 R84-x)**: `get_event_seat_availability_v5` takes ~2.0 s server-side for a 2 000-seat plan. **200** `20270217120000` — v5 performance: plan review (EXPLAIN on the 50-area/2 000-seat fixture), indexes or a materialised per-area aggregate, same output contract (byte-identical result for the review-84 fixture); target ≤ 500 ms median on the harness; behaviour rows = existing v5 contract tests + a timing row.
+  > - **Ops minimum for launch** (Owner, 2026-10-20) — part of **200**: `ops_suspend_user_v1(p_user_id, p_reason)` / `ops_unsuspend_user_v1` (flag `auth_user_suspended` read by the existing sign-in / RPC authority predicates: a suspended user is refused at the authority layer with `ACCOUNT_SUSPENDED`; existing sessions fail on next RPC), `ops_unpublish_event_v1(p_event_id, p_reason)` (status → a non-public state that keeps tickets refundable; buyers see "Etkinlik kaldırıldı"), `ops_audit_log_v1(p_from, p_to, p_kind)` read RPC over the existing audit rows; all `auth_is_ops()`-gated, P0001 OPS_REQUIRED, audit row per call. Host-transfer (120027) RPCs unchanged — only inventoried for D-5. Metrics (`ops_metrics_daily_v1`) are **post-launch** by Owner decision; not in P5.
+- D-P5-SCOPE-1B:
+  > - **D-P5-SCOPE-1A / 1B** (if not yet recorded): 197–200 scope as implemented; P5-R1 = 201 hardening; P6 renumbered 202/203 (= D-P6-SCOPE-1B).
+  > 1B = P5-R1 is migration 201 `20270218120000` "P5 hardening" (fixes R86-1..4); P6 renumbered 202 / 203 (= D-P6-SCOPE-1B). Source (P5-R1 brief C:/dev/jf-briefs/P5-R1.md line 10, SHA-256 B32398FDAB5F8D8A531FDF738F98DEAC36AA02E489E60CF37237997F46F28D49), verbatim:
+  > - Forward-only: fixes land as **migration 201** `20270218120000` "P5 hardening". **D-P6-SCOPE-1B**: P6's additive migration becomes **202** `20270219120000`, the retire migration **203** `20270220120000`.
+- D-P6-SCOPE-1B:
+  > Pending-record Owner ruling from the P5-R1 brief (C:/dev/jf-briefs/P5-R1.md line 10, SHA-256 B32398FDAB5F8D8A531FDF738F98DEAC36AA02E489E60CF37237997F46F28D49), recorded at P5-ACCEPT (brief §3 "(= D-P6-SCOPE-1B)"), verbatim:
+  > - Forward-only: fixes land as **migration 201** `20270218120000` "P5 hardening". **D-P6-SCOPE-1B**: P6's additive migration becomes **202** `20270219120000`, the retire migration **203** `20270220120000`.
+- D-P6-SCOPE-1E:
+  > - **D-P6-SCOPE-1E** — P6 fixes `supabase/functions/_shared/cloudflare-stream.ts:25` and `:75` (`errReasonCode` → `errorReasonCode`) so provider failure reasons are stored (OQ-SDE-A-21).
+
+### S-DE (S track)
+
+- D-SDE-A-READY:
+  > - **D-SDE-A-READY** — S-DE phase A complete on steps 1–5, 8, 9 (record `…\s-de-a-20261021`); steps 6 (signed playback) and 7 (paid path) run in S-DE-B after migrations 121–201 are applied on staging. **D-SDE-STAGING (v2)**, **D-SDE-PII**, **D-SDE-SECRETS** recorded with the text in `C:\dev\jf-briefs\S-DE-A.md` §Step 0.
+- D-SDE-STAGING:
+  > Pending-record Owner addendum from the S-DE-A brief (C:/dev/jf-briefs/S-DE-A.md line 10, SHA-256 635D2DD1DD4A1D83E0FA806CBA98CDE38969FD1316985D75BE86FC28B0BE7923), recorded at P5-ACCEPT (P5-ACCEPT brief §3 line 33), verbatim:
+  > - **D-SDE-STAGING (v2)** — staging = the Supabase project the Owner created on 2026-10-21 with the Dashboard's "Restore to new project" from production's 21 Oct 2026 02:32 UTC daily backup (ref `STAGING_PROJECT_REF` in the secrets file; eu-north-1; same org). It carries production's schema, data, roles and the migration ledger (expected head `20260917120027`); Storage objects, Edge Functions, Auth settings/API keys and extension settings are **not** carried and are configured here. It is the rehearsal target for the migration train and the backend of the TestFlight **internal** build. The empty project `jabnbubbtgizvelzgvzd` from 2026-10-20 is not used (Owner deletes it later). Disposable.
+- D-SDE-PII:
+  > Pending-record Owner addendum from the S-DE-A brief (C:/dev/jf-briefs/S-DE-A.md line 11, SHA-256 635D2DD1DD4A1D83E0FA806CBA98CDE38969FD1316985D75BE86FC28B0BE7923), recorded at P5-ACCEPT (P5-ACCEPT brief §3 line 33), verbatim:
+  > - **D-SDE-PII** — before any client build points at staging, personal data in the restored copy is pseudonymized: e-mails → `user+<n>@staging.join-folk.invalid`, phone numbers nulled, display names kept (needed for UI realism), avatars kept, payment identifiers nulled, auth passwords reset (all users get a staging-only password set by the Owner's env), push tokens nulled. The pseudonymization script is committed to the evidence dir, not to the Platform repo.
+- D-SDE-SECRETS:
+  > Pending-record Owner addendum from the S-DE-A brief (C:/dev/jf-briefs/S-DE-A.md line 12, SHA-256 635D2DD1DD4A1D83E0FA806CBA98CDE38969FD1316985D75BE86FC28B0BE7923), recorded at P5-ACCEPT (P5-ACCEPT brief §3 line 33), verbatim:
+  > - **D-SDE-SECRETS** — credentials live only in `C:\dev\.secrets\staging.env` (Owner-created; variables `STAGING_PROJECT_REF`, `STAGING_DB_URL`, `STAGING_ANON_KEY`, `STAGING_SERVICE_ROLE_KEY`, `STAGING_ACCESS_TOKEN`, `STRIPE_TEST_SECRET`, `STRIPE_TEST_PUBLISHABLE`, `STRIPE_TEST_WEBHOOK_SECRET`, `CF_STREAM_ACCOUNT_ID`, `CF_STREAM_API_TOKEN`, `CF_STREAM_SIGNING_KEY`, `SMTP_*`). The brief names variables, never values; the record never prints values; logs are grepped for secrets before hashing (`proofs\secret_scan.txt`).
+
+### Packet C runbook steps and the OQ batch
+
+- PC-OPS-3:
+  > - **PC-OPS-3** (rotate the production push-dispatch secret before Packet C apply; the clone's cron called it 95× on 2026-10-21, all processed 0) and **PC-OPS-4** (Edge deploy with `--import-map supabase/functions/deno.json`) → Packet C runbook steps (record in DECISIONS as rulings; the runbook text is edited in P6, not here).
+- PC-OPS-4:
+  > - **PC-OPS-3** (rotate the production push-dispatch secret before Packet C apply; the clone's cron called it 95× on 2026-10-21, all processed 0) and **PC-OPS-4** (Edge deploy with `--import-map supabase/functions/deno.json`) → Packet C runbook steps (record in DECISIONS as rulings; the runbook text is edited in P6, not here).
+- D-OQ-P5-BATCH:
+  > - **D-OQ-P5-BATCH** (pending) — the 19 Owner-pending OQs (8 of OQ-P5-R1-1..10, the 11 OQ-P5) are **not** ruled here: write `OWNER_QUEUE_P5.md` in the evidence dir with one line per OQ (id · one-sentence question · reviewer's suggested answer if any · affected packet). The Owner rules them in one batch (`D-OQ-P5-BATCH-1`) in the P6 rulings brief.
+  > Queue: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_QUEUE_P5.md (19 rows).
+
+Effects: P5 node ACCEPTED (Owner) · 9f872e3a · migrations 197–201 (platform_accepted_head 9f872e3a), node pointer -> P6; AE pointer -> P6; G6 proof leaf Platform >= 9f872e3a (D-G6-MINIMUMS-12; G6 NOT_DONE); global / S / D pointers unchanged; task statuses unchanged. Owner queue: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_QUEUE_P5.md (19 rows, D-OQ-P5-BATCH-1 in the P6 rulings brief). PRODUCTION NOT_APPLIED for migrations 121–201. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p5-accept-20261021/OWNER_DECISIONS_P5_ACCEPT.md (SHA-256 9A576E105CBEBAB7308921C761E83B914DE11BB979E8219143849368DDC7C2D2)
