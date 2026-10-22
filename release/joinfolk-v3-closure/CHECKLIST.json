@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-22T13:44:24.000Z",
+  "updated_at": "2026-10-22T15:06:09.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33956,6 +33956,13 @@
           "status": "OPEN",
           "reason": "S-PW-R1 implemented (Web spw 5914f490 = a59b02d6 + 7 commits): review 100 repaired (R100-1 legal \"Yakında\" gate in every build, R100-2 age 16, R100-3 user search behind a probe, R100-4 Ops 8 h expiry, R100-5 legal draft corrections, P4 sold-out CTA + cancelled styling); S-PW -> REPAIRED · awaiting review 102, S-PW node pointer -> REVIEW-102; track / global pointers and the execution checkpoint unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-202.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r1-20261022/TASK_RECORD_JF027_SPW_R1.md"
+        },
+        {
+          "at": "2026-10-22T15:06:09.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 102 of JF027-S-PW-R1 (Web spw 5914f490): PASS. P1 0 · P2 0 · P3 1 · P4 3 (R102-1..4); R100-1..5 fixed and reproduced on the reviewer's own stack and clean clone; P4 items as ruled; the Users search wiring does not match the P67-MERGE function being built (R102-1, carried to S-PW-R2) S-PW -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; S-PW node pointer -> S-PW-ACCEPT; track / global pointers and the execution checkpoint unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-202.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review102-20261022/INDEPENDENT_REVIEW_102.md"
         }
       ],
       "execution_subgates": [
@@ -54513,9 +54520,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1",
-        "status": "REPAIRED · awaiting review 102",
-        "pointer": "REVIEW-102",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102",
+        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer": "S-PW-ACCEPT",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -54639,6 +54646,18 @@
           "record_sha256": "7434ED5A76FBB652B77087CFC85BB3D1D8DB40C8B14DFDC3037AF95B62BDEA03",
           "next": "REVIEW-102",
           "see": "spw_r1_20261022_spwr1"
+        },
+        "node_before_20261022_review102": "S-PW +s-pw +review-100 +s-pw-r1",
+        "status_before_20261022_review102": "REPAIRED · awaiting review 102",
+        "pointer_before_20261022_review102": "REVIEW-102",
+        "reviewed_in_review102_20261022_review102": {
+          "at": "2026-10-22T15:06:09.000Z",
+          "verdict": "PASS",
+          "repair_items": [],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review102-20261022/INDEPENDENT_REVIEW_102.md",
+          "report_sha256": "9FA79049F544B28046FF815A26E3C3D68E0E134831792BEC059977F6919AAB38",
+          "next": "S-PW-ACCEPT",
+          "see": "spw_independent_review102_20261022_review102"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -54898,6 +54917,106 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r1-20261022/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "review": "independent review 102 next",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-202"
+      },
+      "spw_independent_review102_20261022_review102": {
+        "at": "2026-10-22T15:06:09.000Z",
+        "date": "2026-10-22",
+        "packet": "JF027-REVIEW-102 (D track, Web; independent review of JF027-S-PW-R1)",
+        "node": "+review-102",
+        "review": "independent review 102 of JF027-S-PW-R1 at Web spw 5914f490 (a59b02d6 + 7 commits) against the S-PW Step 0 rulings + D-P6-OWNER-ACCEPTANCE, the pending-record D-R100-RATINGS / D-LEGAL-GATE-1 and the Owner answers of the REVIEW-102 brief (guest sold-out -> Platform, S-PW-R2; the probe call shape confirmed at P67; 400 / 403 = revoked; the first-run 8/9 judged on the reviewer run)",
+        "brief": "C:/dev/jf-briefs/REVIEW-102.md (sha256 E81B089BD4ACB49A5A0E72EAC94E805379AF9CE9906F37181DBC27966600077B)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r1-20261022/TASK_RECORD_JF027_SPW_R1.md (sha256 7434ED5A76FBB652B77087CFC85BB3D1D8DB40C8B14DFDC3037AF95B62BDEA03)",
+        "record_evidence_sha256": "B63204C9194780877A7F7EB65C3B58A990990E60A56DF1D37516FB2F8930705F (s-pw-r1-20261022/SHA256_EVIDENCE.txt)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review102-20261022/INDEPENDENT_REVIEW_102.md",
+        "report_sha256": "9FA79049F544B28046FF815A26E3C3D68E0E134831792BEC059977F6919AAB38",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review102-20261022/FINDINGS_102.md",
+        "findings_sha256": "9EF6399FCDA150C5147E53BBF5A9040C65F6CB0B030B3E96A48311538653D014",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review102-20261022",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of S-PW, S-PW-R1 or review 100; 0 sub-agents (D-SUBAGENT-LIMIT); procedural AI-session independence, not an external professional audit",
+        "bound": {
+          "web": "spw-web 5914f4903f3688b2b6113cc5ded3818febd28245 = a59b02d664bc30b63bc1186a88112307d1f1b862 + [21181b0 SPWR1-LEGAL-GATE, 5a12e18 SPWR1-AGE-16, 8bb60de SPWR1-USER-SEARCH, 848f79d SPWR1-OPS-EXPIRY, a55831b SPWR1-LEGAL-TEXT, bf2b33c SPWR1-P4, 5914f49 SPWR1-CLEAN-CLONE-FIX]",
+          "record": "TASK_RECORD_JF027_SPW_R1.md 7434ED5A76FBB652B77087CFC85BB3D1D8DB40C8B14DFDC3037AF95B62BDEA03 (= SHA256_EVIDENCE.txt and the bridge)",
+          "record_evidence": "s-pw-r1-20261022/SHA256_EVIDENCE.txt B63204C9194780877A7F7EB65C3B58A990990E60A56DF1D37516FB2F8930705F",
+          "findings_100": "B47C83322DB36D5E617016A0C69AB2714627FB3472539E8A98493857082B1A01 (= the brief)",
+          "platform": "p6-platform 6ed3da7e (197..202 from git blobs, sha256 = the S-PW export log); worlds built to 202 with the database alone before GoTrue / Storage / PostgREST started",
+          "ledger_before": "handbook 91ae5e483a2ebe87a5eb56300288ab1ba1dc8ae0 (S-PW REPAIRED · awaiting review 102, node pointer REVIEW-102)"
+        },
+        "verdict": "PASS",
+        "repair_items": [],
+        "items": {
+          "step0": "the S-PW Step 0 ids + D-P6-OWNER-ACCEPTANCE + D-PLATFORM-FEE-1 + D-G6-MINIMUMS-14/15 present in DECISIONS.md; the D-5 acceptance as D-D5-OWNER-ACCEPTANCE (by content); D-DESIGN-D11, D-SPW-SCOPE, D-LEGAL-DRAFT-1, D-R100-RATINGS, D-LEGAL-GATE-1 pending record (S-PW acceptance), applied from the briefs; D-P67-ADD-1 named by the REVIEW-102 brief as an Owner answer (the P67 working copy cites it; not yet in DECISIONS.md)",
+          "scope": "yes: 45 files, +837/-123, all R100-1..5 / R100-9 / R100-11 / the clean-clone fix; prod refs 0 (tracked 0/686, builds 0/86, git grep 0)",
+          "legal_gate": "yes: own script, own clone; drafts and planted builds of both apps fail the gate (76 / 1 problems), 0/12 draft sentences in either bundle, 16/16 routes 'Yakında' (title, line, destek@join-folk.com); filled final copy = control: gate passes, 12/12 sentences found, 16/16 render; request-time guard proven alone on a tampered published bundle (tr/privacy status edited to draft in the JS -> 'Yakında'; 15 others render); legal-gate.json written by both builds",
+          "age_16": "yes: constant, four ageRequired strings, the helper line in 4 languages, spwr1-signup-age.test.mjs; browser boundary on 2026-10-22: 2010-10-23 refused under the field, 2010-10-22 accepted to the verify state",
+          "search": "probe once yes (USR: one 404 PGRST202, no second call, kept across a reload), fallback yes (muted 'Sunucu araması henüz yok'), stand-in branch yes (the implementer's p_query plant, 200, 1 and 2 hits, dropped); against the P67 working-copy function (p_q, p_limit) the Web reads PGRST202 and falls back (R102-1)",
+          "expiry": "5/5 yes (reload path, implementer's flow on my stack) and 5/5 yes on an open page (timer path, my own script); refresh 400 refresh_token_not_found, old access token /user 403 session_not_found, one POST /logout 204, auth.sessions row gone, 0 live refresh tokens, /ops/login?expired=1 with 'Ops oturumun sona erdi', never /login; JF-AUTH-LOCK-001 vitest passes",
+          "drafts": "4 languages safe: no DPO / register / mailbox assertion (grep 0), placeholders only COMPANY_LEGAL_NAME x20, COMPANY_ADDRESS x12, PRIVACY_CONTACT_EMAIL x16, DPO_CONTACT x8, REGISTER_NUMBER x4 (60), KVKK (6698, Art. 5 / 9 / 11, the Kurul) + GDPR paragraphs in all four privacy texts, the deleted-reporter sentence = reports the account made; all 16 status draft; the draft banner removed and no draft can render while the gate requires status final",
+          "p4": "signed-in sold-out = 'Tükendi' badge + disabled 'Tükendi' CTA (PUB, screenshot); cancelled = 'Bitti' + 'Etkinlik fotoğraflarına bak' + the cancelled note (D-6 §6h); guest sold-out stays inferred open (Owner: Platform sold_out, S-PW-R2)",
+          "proof_rerun": "npm ci dashboard 0 / web 0 (root stub EUSAGE as at base); tsc 0/0; node 638/638; vitest 992 + 11 skipped (the opt-in Core V2 integration file); web 127/128 (1 skipped: mobile worktree absent); builds 0; flows A-I 9/9 (quiet rerun; the pipeline run 8/9: F 559 ms under my concurrent legal builds), prior 10/10, S-PW 11/11 = 214/214; contrast 54 captures min 4.69; Lighthouse 14/14 = 100; scanners / sweep / production build guard as recorded"
+        },
+        "findings": [
+          {
+            "id": "R102-1",
+            "proposed_rating": "P3",
+            "title": "The Users search calls ops_search_users_v1(p_query) and reads {user_id, username, email, tier, suspended}; the P67-MERGE function being built is ops_search_users_v1(p_q, p_limit) answering {id, handle, email_masked, status, created_at}: on a P67 base the call is PGRST202, the probe records 'absent' and the page keeps the local filter with 'Sunucu araması henüz yok' (silent); carry to S-PW-R2"
+          },
+          {
+            "id": "R102-2",
+            "proposed_rating": "P4",
+            "title": "The search probe is kept per tab (sessionStorage jf-ops-user-search-v1) and never cleared on sign-out, the 8 h expiry or a new Ops sign-in: 'once per Ops session' is 'once per tab'"
+          },
+          {
+            "id": "R102-3",
+            "proposed_rating": "P4",
+            "title": "isOldEnough compares with today's UTC date: in Türkiye a user turning 16 is refused from 00:00 to 03:00 local time on the birthday (pre-existing logic; the 16 boundary itself is correct)"
+          },
+          {
+            "id": "R102-4",
+            "proposed_rating": "P4",
+            "title": "Flows A-I flow F (save path <= 500 ms, untouched area-editor code) is load-sensitive: 559 ms with concurrent builds, 9/9 on a quiet rerun; the implementer saw 548 ms in an uncounted run"
+          }
+        ],
+        "open_questions": [
+          "OQ-R102-1 (R102-1): in S-PW-R2, call the P67 signature as committed and treat PGRST202 on a P67+ base as a failure (or drop the probe), keep the id lookup local for a UUID, map QUERY_TOO_SHORT to a hint; and should the Users rows show the masked e-mail only (P67 returns email_masked)?",
+          "OQ-R102-2: the 16 rule is client-side only on Web (and Mobile, S-DE-C); no Platform check of the date of birth exists on 6ed3da7e (grep). Should P67 or a later Platform packet enforce it server-side?"
+        ],
+        "answers_to_record_oqs": {
+          "OQ-SPW-R1-1": "needs Owner / P67: evidence that the contract differs (R102-1, out/extra X3; P67 working copy p_q / p_limit, {ok, rows:[{id, display_name, handle, email_masked, status, created_at}]}; no warned state in it)",
+          "OQ-SPW-R1-2": "needs Owner (with OQ-R100-1 / OQ-SPW-16): the client now ends the session through GoTrue on reopen and on an open page (X2 5/5, MFA 5/5); a tab never reopened keeps its session until the refresh-token lifetime",
+          "OQ-SPW-R1-3": "answered by the Owner (REVIEW-102 brief, D-P67-ADD-1): sold_out in the public state read, wired in S-PW-R2; the P67 working copy carries sold_out in get_event_public_state_v1",
+          "OQ-SPW-R1-4": "answered with evidence: the build-time exclusion is the control (0/12 sentences in failing builds of both apps); the client re-check is proven on a tampered published bundle; a Pages Function is not needed for D-LEGAL-GATE-1 (the Owner may still choose one)",
+          "OQ-SPW-R1-5": "needs Owner (sign-up records the configured terms / privacy versions while the linked pages answer 'Yakında')",
+          "OQ-SPW-R1-6": "needs Owner / design (no waitlist exists; the disabled CTA reads 'Tükendi')",
+          "OQ-SPW-R1-7": "needs Owner (lawyer review, Packet C: VERBİS, irtibat kişisi, EU representative; with OQ-R100-2)",
+          "OQ-R100-3": "answered by the Owner (REVIEW-102 brief: Platform sold_out, S-PW-R2)",
+          "OQ-R100-1": "needs Owner (with OQ-SPW-16 / OQ-SPW-R1-2)",
+          "OQ-R100-2": "needs Owner (lawyer review, Packet C)",
+          "OQ-SPW-3, -7, -8, -10, -11, -12, -16, -17": "needs Owner (unchanged by R1; quoted in the record)"
+        },
+        "oq_spw_r1_counts": {
+          "answered": 2,
+          "needs_owner": 5
+        },
+        "oq_pending_counts": {
+          "answered": 1,
+          "needs_owner": 10
+        },
+        "deviations_of_this_review": [
+          "DEV-R102-1: harness ported from s-pw-r1-20261022/scripts by renames only (out/PORT_R102.txt, sources hashed in out/PORT_R102_SOURCES.txt) + one edit H-R102-1 (stack_up.sh 'dbonly': the database alone while the worlds are built to 202); log file names dev5920/5921/5930.log kept by the rename (they hold the 5960/5961/5970 servers)",
+          "DEV-R102-2: volumes r102-db / r102-files are byte copies of the stopped d5-db / d5-files (the worlds S-PW started from); 197..202 applied by me from git blobs of 6ed3da7e; USERS_D5.json and OPS_TOTP.txt copied from d-5-20261020/out/world (OPS_TOTP.txt removed after the runs); USERS_SPW.json created by my own world build",
+          "DEV-R102-3: the counted pipeline's flows A-I run (8/9, F 559 ms) overlapped my own legal builds; flows A-I were rerun once with nothing else running (9/9) and both runs are kept",
+          "DEV-R102-4: my legal check ran three times; runs 1-2 kept as not counted (the tamper step's regex matched 0 places in the minified bundle; the build / grep / browser parts were identical); run 3 counted",
+          "DEV-R102-5: the P67 function used in X3 is copied from the p67-platform working copy (uncommitted, another session's work in progress; read only; snapshot hashed in out/p67_shape/SOURCE.txt), planted in my world r102w and dropped (count 0)"
+        ],
+        "stacks": "r102-* (6540x, proxy 65409, subnet 10.249.102.0/24; volumes r102-db / r102-files = byte copies of the stopped d5 volumes) stopped, not removed (GoTrue / Storage / PostgREST started only after the worlds were at 202: stack_up.sh dbonly)",
+        "item_states": {
+          "S-PW": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE"
+        },
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -138259,6 +138378,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-PW-R1 brief; 0 sub-agents)",
       "reason": "S-PW-R1 implemented (Web spw 5914f490 = a59b02d6 + 7 commits): review 100 repaired (R100-1 legal \"Yakında\" gate in every build, R100-2 age 16, R100-3 user search behind a probe, R100-4 Ops 8 h expiry, R100-5 legal draft corrections, P4 sold-out CTA + cancelled styling); S-PW -> REPAIRED · awaiting review 102, S-PW node pointer -> REVIEW-102; track / global pointers and the execution checkpoint unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-202."
+    },
+    {
+      "at": "2026-10-22T15:06:09.000Z",
+      "kind": "JF027_SPW_REVIEW102_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 102 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-102 verdict PASS on JF027-S-PW-R1 (Web spw 5914f490); the S-PW node only (D-LEDGER-POINTERS-1), every pointer and the execution checkpoint kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-202."
     }
   ],
   "delegated_decision_policy": {
@@ -156914,6 +157043,36 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review100-20261022/INDEPENDENT_REVIEW_100.md"
+    },
+    {
+      "id": "D-027-SPW-REVIEW102",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "at": "2026-10-22T15:06:09.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "D",
+      "findings": [
+        {
+          "id": "R102-1",
+          "proposed_rating": "P3",
+          "title": "The Users search calls ops_search_users_v1(p_query) and reads {user_id, username, email, tier, suspended}; the P67-MERGE function being built is ops_search_users_v1(p_q, p_limit) answering {id, handle, email_masked, status, created_at}: on a P67 base the call is PGRST202, the probe records 'absent' and the page keeps the local filter with 'Sunucu araması henüz yok' (silent); carry to S-PW-R2"
+        },
+        {
+          "id": "R102-2",
+          "proposed_rating": "P4",
+          "title": "The search probe is kept per tab (sessionStorage jf-ops-user-search-v1) and never cleared on sign-out, the 8 h expiry or a new Ops sign-in: 'once per Ops session' is 'once per tab'"
+        },
+        {
+          "id": "R102-3",
+          "proposed_rating": "P4",
+          "title": "isOldEnough compares with today's UTC date: in Türkiye a user turning 16 is refused from 00:00 to 03:00 local time on the birthday (pre-existing logic; the 16 boundary itself is correct)"
+        },
+        {
+          "id": "R102-4",
+          "proposed_rating": "P4",
+          "title": "Flows A-I flow F (save path <= 500 ms, untouched area-editor code) is load-sensitive: 559 ms with concurrent builds, 9/9 on a quiet rerun; the implementer saw 548 ms in an uncounted run"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review102-20261022/INDEPENDENT_REVIEW_102.md"
     }
   ],
   "scope_dispositions": [
@@ -266549,6 +266708,14 @@
       "kind": "REPAIR_RECORDED",
       "detail": "S-PW-R1 (Web spw 5914f490, REPAIRED · awaiting review 102; S-PW node pointer REVIEW-102); execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r1-20261022/TASK_RECORD_JF027_SPW_R1.md"
+    },
+    {
+      "at": "2026-10-22T15:06:09.000Z",
+      "previous": "JF027_P6R1_REVIEW99_PASS_AWAITING_OWNER_ACCEPTANCE_P_6ed3da7e",
+      "current": "JF027_P6R1_REVIEW99_PASS_AWAITING_OWNER_ACCEPTANCE_P_6ed3da7e",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 102 of JF027-S-PW-R1 at Web spw 5914f490: PASS; S-PW node pointer S-PW-ACCEPT; execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review102-20261022/INDEPENDENT_REVIEW_102.md"
     }
   ],
   "next_checkpoint": {
@@ -283273,5 +283440,6 @@
   "updated_at_before_20261022_s_pw": "2026-10-22T09:42:45.000Z",
   "updated_at_before_20261022_p6_accept": "2026-10-22T10:11:19.000Z",
   "updated_at_before_20261022_review100": "2026-10-22T10:31:51.000Z",
-  "updated_at_before_20261022_spwr1": "2026-10-22T11:17:48.000Z"
+  "updated_at_before_20261022_spwr1": "2026-10-22T11:17:48.000Z",
+  "updated_at_before_20261022_review102": "2026-10-22T13:44:24.000Z"
 }
