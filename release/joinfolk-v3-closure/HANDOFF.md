@@ -4893,3 +4893,10 @@ D-8 ACCEPTED (Owner) at Mobile d8 7238b028 (D-8 + R1 + R2 + R3; D-8-OWNER-ACCEPT
 - Chains V4 postgres: full 157/157, 0 stops, 0 warnings measured; drift #87 / #164 exit 2 catalogue unchanged; refusals 4/4; 028E 81 / 13 = MERGE_ITEMS; plants 4/4; contracts 1,316 / 1,308 / 3.
 - P4 notes: R98-1 writer trusts declared source_n; R98-2 "477" and CSV line column not traceable; R98-3 warnings total = first applies; R98-4 identity-pin files in the diff.
 - Node P7 -> PASS (+review-98), pointer P7-ACCEPT; AE and all track pointers unchanged. Report C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review98-20261022/INDEPENDENT_REVIEW_98.md (SHA-256 33168B7D486A938799AAB70C53A4E39F6D389DD1455444B66F302BFB8C271C4E); evidence C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review98-20261022. PRODUCTION NOT_APPLIED for migrations 121-201.
+
+# HANDOFF - JF-CLOSE-027 JF027-P6-R1 repaired (AE track, 2026-10-22)
+
+- Platform p6 6ed3da7e = 46d02a6c + P6R1-CURSOR / -SALESTATE / -OPS-REASON / -NOTICE-BYPASS / -LOCK-EOL / -DOC (0 sub-agents): migration 202 20270219120000 edited in place (never applied; D-REPIN-1's logic, logged), review 93 R93-1..10.
+- Both chains: rc 0 + reapply (substitute: verbatim PREIMAGE_DRIFT exit 2, neutralized copy applied); catalogue deltas identical; behaviour 1150 cells, 0 regressions 201->202, 202 file 114/114 both chains; 028E full battery 537 plants: caught 525 / missed 0 / not applicable 11 / errors 0 both chains; [p6r1-202] 8, [p6-202] 15, [grant] 1, [r90-1] 2 caught; contracts 159 files, 1354 tests, 3 pre-existing failures identical.
+- 22 declared deviations; OQ-P6-R1-1..7; OWNER_QUEUE_P6.md 7 rows (ruled at P6-ACCEPT, D-OQ-P6-BATCH-1).
+- P6 -> REPAIRED · awaiting review 99; node pointer REVIEW-99; AE pointer unchanged (P6); global / S / D unchanged. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-r1-20261022/TASK_RECORD_JF027_P6_R1.md (SHA-256 10FCA4BB18241F13956C34F864F423A3E46E5991881CD2A8AA9FD1A5743BCD47). PRODUCTION NOT_APPLIED for migrations 121-202.
