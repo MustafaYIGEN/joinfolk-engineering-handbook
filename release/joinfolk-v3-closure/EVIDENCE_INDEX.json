@@ -84035,6 +84035,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "device results are the Owner's, re-checked on the server; video rows not reachable (client drops the video, OQ-SDE-C-11; E1 known); row 23 for phase B; implementer self-check; PRODUCTION NOT_APPLIED for migrations 121-201"
+    },
+    {
+      "evidence_id": "EV-JF027-P67-MERGE-20261022",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-merge-20261022/TASK_RECORD_JF027_P67_MERGE.md",
+      "sha256": "E220102AD3CD907A6C3169B0ACCB70909B566B9D5064D32392BDDC541904C820",
+      "observed_at": "2026-10-22T20:48:01.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "p67-merge-20261022/scripts: resolve_linewise.py (the 46 merge conflicts), trace_map.py / repin_028e.py / edit_028e_*.py (028E class (a) and new rows), gen/mk_p67.py + gen/gen_p67.py (202 on V4), gen/mk_ddl203.py (203), sync_sha.py / sync_lockpin.py, insert_negctl_*.py + frag_negctl_*.sh (plants), edit_beh*.py / edit_tests*.py / edit_runbooks*.py (logged edits), operator_steps_local.sh, proof_a_chains.sh, proof_b.sh, battery_behaviour_p67.sh, behaviour_cells_p67.py, gates_run_p67.sh, proof_c_timing_fn.sh, ledger_p67.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-P67-MERGE (Platform p67 c3b5fff3 = p7 53a8d79a + p6 6ed3da7e + 9 commits; 202 regenerated on V4 and edited in place, 203 new)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_P67_MERGE.md": "E220102AD3CD907A6C3169B0ACCB70909B566B9D5064D32392BDDC541904C820",
+        "OWNER_QUEUE_P67.md": "E4966F9FE938F99C11A0E72CA45B05CBE36390B3161D683ABBE9B84BF41ECB26",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; independent review 101 pending; local disposable database only (V4 baseline); the lock probe exits 3 on V4 (OQ-P67-9); PRODUCTION NOT_APPLIED for migrations 121–203"
     }
   ],
   "source_references": [
@@ -84526,8 +84546,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P6R1_REVIEW99_PASS_AWAITING_OWNER_ACCEPTANCE_P_6ed3da7e",
-  "updated_at": "2026-10-22T17:22:55.000Z",
+  "execution_checkpoint": "JF027_P67_MERGE_IMPLEMENTED_REVIEW_101_NEXT_P_c3b5fff3",
+  "updated_at": "2026-10-22T20:48:01.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -84781,5 +84801,7 @@
   "updated_at_before_20261022_review100": "2026-10-22T10:31:51.000Z",
   "updated_at_before_20261022_spwr1": "2026-10-22T11:17:48.000Z",
   "updated_at_before_20261022_review102": "2026-10-22T13:44:24.000Z",
-  "updated_at_before_20261022_s_de_c_a": "2026-10-22T15:06:09.000Z"
+  "updated_at_before_20261022_s_de_c_a": "2026-10-22T15:06:09.000Z",
+  "updated_at_before_20261022_p67_merge": "2026-10-22T17:22:55.000Z",
+  "execution_checkpoint_before_20261022_p67_merge": "JF027_P6R1_REVIEW99_PASS_AWAITING_OWNER_ACCEPTANCE_P_6ed3da7e"
 }

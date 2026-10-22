@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-22T17:22:55.000Z",
+  "updated_at": "2026-10-22T20:48:01.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33970,6 +33970,13 @@
           "status": "OPEN",
           "reason": "JF027-S-DE-C phase A (0 sub-agents): Mobile sdec e889147e = 5d781858 + SDEC-R97-1 (e6c6eb55; contrast light 4.83 / 6.29, dark 6.79 / 6.29; suite 961/961) + SDEC-EAS-STAGING (profile staging; EAS custom environment refused by plan -> preview environment, 4 EXPO_PUBLIC names). iOS build f349b45b build 33 (6:41, fingerprint 288d3ded) submitted (c645076c) and run by the Owner from TestFlight (group JoinFolkTest1 added by the Owner); Android 9f176a7e (apk). Stripe Connect endpoint we_1UTJm4LmP3cG9gHz8IjBpuPI (test mode, DEV Sandbox, 14 events), single function secret = Connect (production needs dual, OQ-SDE-C-14); probe order 3dc23738 paid via the Connect webhook without reconcile. Test data: 6 Events, users A / S / B, no Ops user (S-PW not deployed). Owner device run 42 rows: PASS 35, FAIL 3 (7, 10, 23), E1 row 1 (37: publish PASS, video dropped in the client before E1), not testable 1 (3), skipped 2 (6, 42); paid path on device order 1f4f1b53 via Connect; airplane rows 8 / 24 / 25 PASS; 401 flow row 22 PASS (60 s tokens, refresh-loop caveat), row 23 FAIL for phase B (likely test-induced). Declared staging-only deviation DEV-SDEC-STAGING-1 (item10_storage_path_v1 host literal; revert script; real fix D-STORAGE-BASE-1 in P67-MERGE). OQ-SDE-C-1..23. Node S-DE TESTFLIGHT_INTERNAL build 33 on staging@201 (functions 04aea419, E1 known) · device run 35/42 · phase B after P67-MERGE, pointer S-DE-D; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-c-20261022/TASK_RECORD_JF027_SDE_C.md"
+        },
+        {
+          "at": "2026-10-22T20:48:01.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-P67-MERGE implemented at Platform p67 c3b5fff3 (p7 53a8d79a + p6 6ed3da7e merged, 10 commits, 0 sub-agents): 202 (V4, in place) + 203 retire; 13/13 merge items; 14/14 runbook fixes; E1 fixed; R99-1/-4; Owner addenda 1-3; full chain #45-#203 159/159 stops 0 warnings 0 (37:09), re-run 159/159 refusals 0, drift x2 refused exit 2; 028E at #203 114 PASS / 0 FAIL / 2 MANUAL; plants 583: 570 caught, 0 missed, 5 silence controls, 8 n/a; behaviour 3528 cells regressions 0 (201->202, 202->203), new rows 168 at 202 + 6 at 203; contracts 168 files 1406 / 1398 pass / 3 pre-existing; 21 declared deviations, OQ-P67-1..17; OWNER_QUEUE_P67.md 22 rows; P67-MERGE IMPLEMENTED, node pointer -> REVIEW-101; AE pointer unchanged (P67-MERGE); POST_LAUNCH.md +AUTH-HOOK-1; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121–203.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-merge-20261022/TASK_RECORD_JF027_P67_MERGE.md"
         }
       ],
       "execution_subgates": [
@@ -54668,9 +54675,9 @@
         }
       },
       "p67_merge_20261022_p6_accept": {
-        "node": "P67-MERGE",
-        "status": "RULED · awaiting brief",
-        "pointer": "P67-MERGE",
+        "node": "P67-MERGE +p67-merge",
+        "status": "IMPLEMENTED · awaiting review 101",
+        "pointer": "REVIEW-101",
         "at": "2026-10-22T10:31:51.000Z",
         "date": "2026-10-22",
         "ruled_by": "JF027-P6-ACCEPT (records session, AE track)",
@@ -54712,7 +54719,19 @@
         "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-accept-20261022/OWNER_DECISIONS_P6_ACCEPT.md",
         "record_sha256": "FAD0CB71EF463CADF4A6342259271C4A91751B63F065019D37AB02B52B1BDC26",
         "evidence_id": "EV-JF027-P6-ACCEPT-20261022",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121–202"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–202",
+        "node_before_20261022_p67_merge": "P67-MERGE",
+        "status_before_20261022_p67_merge": "RULED · awaiting brief",
+        "pointer_before_20261022_p67_merge": "P67-MERGE",
+        "implemented_in_p67_merge_20261022_p67_merge": {
+          "at": "2026-10-22T20:48:01.000Z",
+          "head": "c3b5fff335cde4e2055e3c9d2c7dd20c697719f0",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-merge-20261022/TASK_RECORD_JF027_P67_MERGE.md",
+          "record_sha256": "E220102AD3CD907A6C3169B0ACCB70909B566B9D5064D32392BDDC541904C820",
+          "next": "REVIEW-101",
+          "see": "p67_merge_implemented_20261022_p67_merge",
+          "ae_pointer": "unchanged (P67-MERGE; the P67-MERGE brief: AE pointer unchanged)"
+        }
       },
       "spw_independent_review100_20261022_review100": {
         "at": "2026-10-22T11:17:48.000Z",
@@ -55115,6 +55134,111 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
+      },
+      "p67_merge_implemented_20261022_p67_merge": {
+        "at": "2026-10-22T20:48:01.000Z",
+        "date": "2026-10-22",
+        "packet": "JF027-P67-MERGE (AE track; implementer: one Platform head carrying the P7 train #45-#201 and 202, 203 folded in, R99 fixes, runbook fixes, Owner addenda 1-3)",
+        "node": "+p67-merge",
+        "status": "IMPLEMENTED · awaiting review 101",
+        "pointer": "REVIEW-101",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/P67-MERGE.md (sha256 1DAB7B19FA2DD94F1300FE67120C2839166D0F7117035F702A21A31A4188E0A1)",
+        "addenda": [
+          "D-P67-ADD-1",
+          "D-STORAGE-BASE-1",
+          "D-AGE-16-SERVER",
+          "OQ-P67-16 answered (AUTH-HOOK-1)",
+          "OQ-P67-17 answered (BIRTHDATE_REQUIRED)"
+        ],
+        "platform": {
+          "worktree": "C:/dev/joinfolk-worktrees/p67-platform",
+          "branch": "p67",
+          "base": "53a8d79a5855c185e20f0b7013b01f0effd1b2cf",
+          "merged": "6ed3da7e4588ea40dbed758f8cb6fe6844ff4a83",
+          "merge_base": "9f872e3a78c07519dda147ffd3ddaa9e27b99f4d",
+          "head": "c3b5fff335cde4e2055e3c9d2c7dd20c697719f0",
+          "commits": [
+            "e1a6983f358b909bd64f1503b04bdf8131cb783d P67-MERGE-BASE",
+            "64d12f887b429c5b77a243db390e517fb64a15eb P67-PINS",
+            "d0e281ee5a6703825075e0c9f24fba206e3de21a P67-FN-E1",
+            "a36c7fb9cd09190bcc887c77d8b243506ab6d21c P67-202-R99",
+            "11d81597516d681fe4caba9ad2f408679f3b2d7c P67-203",
+            "120a03ef9dfd40a00ad3190cebdf2e609546659c P67-RUNBOOK",
+            "aa75ee38bc89c375fd71402a02971e20ae3a0c29 P67-ADD",
+            "03b18e8741ae3e5d9b898b066daeeb72b0a13a31 P67-ADD3",
+            "6c0a9b8f7f76ceb5724c6cbf0d8493cb9a603671 P67-ADD3b",
+            "c3b5fff335cde4e2055e3c9d2c7dd20c697719f0 P67-DOC"
+          ],
+          "pushed": false
+        },
+        "migrations": {
+          "202": {
+            "file": "20270219120000_p6_additive.sql",
+            "lf_sha256": "9C8418CF2E967EE85E2C8E46FF17EDE5CEA1EFE50F3E6E98E4CFEC5EA6D69DC3",
+            "bytes": 393326,
+            "edited_in_place": "yes (regenerated on V4; D-REPIN-1 logic; never applied outside disposable clones)"
+          },
+          "203": {
+            "file": "20270220120000_p6b_retire.sql",
+            "lf_sha256": "9E57340F917E8455C8DB9A46524E99B0DCD620420E72711E42A2D6246386FD77",
+            "bytes": 255887,
+            "new": "yes (P6-B retire)"
+          },
+          "45-201": "p7 53a8d79a bytes unchanged"
+        },
+        "scope": "p6 202 merged onto the p7 train (46 conflicts); 13/13 merge items + 2/2 notes (MERGE_RESOLUTION.md); E1/E2 + dual Stripe webhook secret; R99-1 holder read, R99-4 public state read, feed price on sale now, platform_fee_bps; 203 P6-B retire (4 client paths revoked, 196 client DML revoked, 6 functions dropped, checkin line restored; 5 items not retired, OQ-P67-3); 14/14 runbook fixes + PACKET_C_RUNBOOK.md; Owner addenda D-P67-ADD-1 (ops_search_users_v1, sold_out), D-STORAGE-BASE-1, D-AGE-16-SERVER (+ OQ-P67-17 BIRTHDATE_REQUIRED)",
+        "proof": {
+          "A": "out/proof_6c0a9b8f/PROOF_A.txt",
+          "B": "out/proof_6c0a9b8f/PROOF_B.txt",
+          "gates": "out/proof_6c0a9b8f/GATES.txt + GATES_COMPARE.txt",
+          "C": "out/proof_6c0a9b8f/PROOF_C.txt",
+          "behaviour": "out/battery/behaviour_6c0a9b8f_proof/CELLS_SUMMARY.txt",
+          "lock_probe": "0 hits, 0 blocked, exit 3 (OQ-P67-9)",
+          "timing": "v5 166.2 -> 156.9 ms (-5.6 %); cursor 20.54 ms; T185 v203 median-of-3 128.2 ms (1 of 3 runs over 150, recheck 3/3 within)",
+          "functions": "frozen 55/55; all 272/2 (pre-existing)",
+          "git_status": "clean"
+        },
+        "open_questions": [
+          "OQ-P67-1",
+          "OQ-P67-2",
+          "OQ-P67-3",
+          "OQ-P67-4",
+          "OQ-P67-5",
+          "OQ-P67-6",
+          "OQ-P67-7",
+          "OQ-P67-8",
+          "OQ-P67-9",
+          "OQ-P67-10",
+          "OQ-P67-11",
+          "OQ-P67-12",
+          "OQ-P67-13",
+          "OQ-P67-14",
+          "OQ-P67-15",
+          "OQ-P67-16",
+          "OQ-P67-17"
+        ],
+        "owner_queue": {
+          "file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-merge-20261022/OWNER_QUEUE_P67.md",
+          "sha256": "E4966F9FE938F99C11A0E72CA45B05CBE36390B3161D683ABBE9B84BF41ECB26",
+          "rows": 22,
+          "ruled_in_pass": "OQ-P67-16, OQ-P67-17 (Owner answers 2026-10-22, pending record)"
+        },
+        "post_launch_added": [
+          "AUTH-HOOK-1"
+        ],
+        "declared_deviations": 21,
+        "harness_incident": "H-2: PID 132871 (node e2e/area-plan/proxy.mjs, not this task) terminated by a pattern-based kill; not restarted; reported",
+        "stacks": "p67-db (one disposable Postgres container; no GoTrue / Storage / PostgREST started against it), kept stopped at the end, not removed",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-merge-20261022/TASK_RECORD_JF027_P67_MERGE.md",
+        "record_sha256": "E220102AD3CD907A6C3169B0ACCB70909B566B9D5064D32392BDDC541904C820",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-merge-20261022/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 101 next",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–203"
       }
     },
     {
@@ -134595,7 +134719,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P6R1_REVIEW99_PASS_AWAITING_OWNER_ACCEPTANCE_P_6ed3da7e",
+  "execution_checkpoint": "JF027_P67_MERGE_IMPLEMENTED_REVIEW_101_NEXT_P_c3b5fff3",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -138492,6 +138616,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-DE-C brief; pending-record Owner rulings as given; Owner approvals during the run for Stripe Connect and DEV-SDEC-STAGING-1; 0 sub-agents)",
       "reason": "JF027-S-DE-C phase A (0 sub-agents): Mobile sdec e889147e = 5d781858 + SDEC-R97-1 (e6c6eb55; contrast light 4.83 / 6.29, dark 6.79 / 6.29; suite 961/961) + SDEC-EAS-STAGING (profile staging; EAS custom environment refused by plan -> preview environment, 4 EXPO_PUBLIC names). iOS build f349b45b build 33 (6:41, fingerprint 288d3ded) submitted (c645076c) and run by the Owner from TestFlight (group JoinFolkTest1 added by the Owner); Android 9f176a7e (apk). Stripe Connect endpoint we_1UTJm4LmP3cG9gHz8IjBpuPI (test mode, DEV Sandbox, 14 events), single function secret = Connect (production needs dual, OQ-SDE-C-14); probe order 3dc23738 paid via the Connect webhook without reconcile. Test data: 6 Events, users A / S / B, no Ops user (S-PW not deployed). Owner device run 42 rows: PASS 35, FAIL 3 (7, 10, 23), E1 row 1 (37: publish PASS, video dropped in the client before E1), not testable 1 (3), skipped 2 (6, 42); paid path on device order 1f4f1b53 via Connect; airplane rows 8 / 24 / 25 PASS; 401 flow row 22 PASS (60 s tokens, refresh-loop caveat), row 23 FAIL for phase B (likely test-induced). Declared staging-only deviation DEV-SDEC-STAGING-1 (item10_storage_path_v1 host literal; revert script; real fix D-STORAGE-BASE-1 in P67-MERGE). OQ-SDE-C-1..23. Node S-DE TESTFLIGHT_INTERNAL build 33 on staging@201 (functions 04aea419, E1 known) · device run 35/42 · phase B after P67-MERGE, pointer S-DE-D; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201."
+    },
+    {
+      "at": "2026-10-22T20:48:01.000Z",
+      "kind": "JF027_P67_MERGE_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (P67-MERGE brief; Owner addenda D-P67-ADD-1, D-STORAGE-BASE-1, D-AGE-16-SERVER and the OQ-P67-16 / -17 answers, pending record; 0 sub-agents)",
+      "reason": "JF027-P67-MERGE implemented at Platform p67 c3b5fff3 (p7 53a8d79a + p6 6ed3da7e merged, 10 commits, 0 sub-agents): 202 (V4, in place) + 203 retire; 13/13 merge items; 14/14 runbook fixes; E1 fixed; R99-1/-4; Owner addenda 1-3; full chain #45-#203 159/159 stops 0 warnings 0 (37:09), re-run 159/159 refusals 0, drift x2 refused exit 2; 028E at #203 114 PASS / 0 FAIL / 2 MANUAL; plants 583: 570 caught, 0 missed, 5 silence controls, 8 n/a; behaviour 3528 cells regressions 0 (201->202, 202->203), new rows 168 at 202 + 6 at 203; contracts 168 files 1406 / 1398 pass / 3 pre-existing; 21 declared deviations, OQ-P67-1..17; OWNER_QUEUE_P67.md 22 rows; P67-MERGE IMPLEMENTED, node pointer -> REVIEW-101; AE pointer unchanged (P67-MERGE); POST_LAUNCH.md +AUTH-HOOK-1; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121–203."
     }
   ],
   "delegated_decision_policy": {
@@ -157272,7 +157406,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review99-20261022/INDEPENDENT_REVIEW_99.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-merge-20261022/TASK_RECORD_JF027_P67_MERGE.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -266828,6 +266962,14 @@
       "kind": "STAGING_RECORDED",
       "detail": "S-DE-C phase A TESTFLIGHT_INTERNAL build 33 on staging@201, device run 35/42; node S-DE pointer S-DE-D; track pointers and execution checkpoint unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-c-20261022/TASK_RECORD_JF027_SDE_C.md"
+    },
+    {
+      "at": "2026-10-22T20:48:01.000Z",
+      "previous": "JF027_P6R1_REVIEW99_PASS_AWAITING_OWNER_ACCEPTANCE_P_6ed3da7e",
+      "current": "JF027_P67_MERGE_IMPLEMENTED_REVIEW_101_NEXT_P_c3b5fff3",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "P67-MERGE implemented (Platform p67 c3b5fff3; IMPLEMENTED · awaiting review 101); node pointer REVIEW-101; AE / global / S / D pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-merge-20261022/TASK_RECORD_JF027_P67_MERGE.md"
     }
   ],
   "next_checkpoint": {
@@ -283554,5 +283696,8 @@
   "updated_at_before_20261022_review100": "2026-10-22T10:31:51.000Z",
   "updated_at_before_20261022_spwr1": "2026-10-22T11:17:48.000Z",
   "updated_at_before_20261022_review102": "2026-10-22T13:44:24.000Z",
-  "updated_at_before_20261022_s_de_c_a": "2026-10-22T15:06:09.000Z"
+  "updated_at_before_20261022_s_de_c_a": "2026-10-22T15:06:09.000Z",
+  "execution_checkpoint_before_20261022_p67_merge": "JF027_P6R1_REVIEW99_PASS_AWAITING_OWNER_ACCEPTANCE_P_6ed3da7e",
+  "checkpoint_evidence_before_20261022_p67_merge": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review99-20261022/INDEPENDENT_REVIEW_99.md",
+  "updated_at_before_20261022_p67_merge": "2026-10-22T17:22:55.000Z"
 }
