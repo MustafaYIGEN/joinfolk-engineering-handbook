@@ -84014,6 +84014,27 @@
         "the P67 search contract is work in progress in another session; R102-1 reflects the working copy at the time of the snapshot",
         "Node 24.13.0 locally; the repository CI uses Node 20.19.5 for typecheck + build (not run here)"
       ]
+    },
+    {
+      "evidence_id": "EV-JF027-S-DE-C-A-20261022",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-c-20261022/TASK_RECORD_JF027_SDE_C.md",
+      "sha256": "9EC4658F743FFEF32A910E82B85B66240B25F994F86CCA336C15678580810BF5",
+      "observed_at": "2026-10-22T17:22:55.000Z",
+      "status": "TESTFLIGHT_INTERNAL",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "s-de-c-20261022/scripts: eas_env_staging.py, stripe_connect_endpoint.py, set_fn_webhook_secret.py, paid_probe.py, pay_4242.cjs, seed_sdec*.sql, upload_posters.py, view_as_a.py, ro_*.sql, auth_429_probe.py, auth_jwt_exp.py, staging_item10_host_apply.sql, video_fn_probe.py, cf_stream_recent.py, secret_scan.py, ledger_sdec_a.py (--dry-run first); eas build / submit (EXPO_TOKEN); psql 17 (docker postgres:17-alpine); Owner device run on iPhone",
+      "exit_code": 0,
+      "scope": "JF027-S-DE-C phase A (Mobile sdec e889147e; staging at 201, functions 04aea419)",
+      "verdict": "TESTFLIGHT_INTERNAL",
+      "files": {
+        "TASK_RECORD_JF027_SDE_C.md": "9EC4658F743FFEF32A910E82B85B66240B25F994F86CCA336C15678580810BF5",
+        "DEVICE_RUN_RESULTS.md": "537B2AF82D217CA332E5986D1BA3638FE3978AC6267D410B2A7FC61AFE337C80",
+        "DEVICE_RUN_CHECKLIST.md": "D33C54F2C5BEADABAAFEC40DA6F008AECB14DADEC3655A9F7A9F7F5116D33D9C",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "device results are the Owner's, re-checked on the server; video rows not reachable (client drops the video, OQ-SDE-C-11; E1 known); row 23 for phase B; implementer self-check; PRODUCTION NOT_APPLIED for migrations 121-201"
     }
   ],
   "source_references": [
@@ -84506,7 +84527,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P6R1_REVIEW99_PASS_AWAITING_OWNER_ACCEPTANCE_P_6ed3da7e",
-  "updated_at": "2026-10-22T15:06:09.000Z",
+  "updated_at": "2026-10-22T17:22:55.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -84759,5 +84780,6 @@
   "updated_at_before_20261022_p6_accept": "2026-10-22T10:11:19.000Z",
   "updated_at_before_20261022_review100": "2026-10-22T10:31:51.000Z",
   "updated_at_before_20261022_spwr1": "2026-10-22T11:17:48.000Z",
-  "updated_at_before_20261022_review102": "2026-10-22T13:44:24.000Z"
+  "updated_at_before_20261022_review102": "2026-10-22T13:44:24.000Z",
+  "updated_at_before_20261022_s_de_c_a": "2026-10-22T15:06:09.000Z"
 }
