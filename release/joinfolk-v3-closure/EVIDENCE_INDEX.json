@@ -83910,6 +83910,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "Procedural AI-session independence, 0 sub-agents; local disposable stacks only; the PostgREST proof uses minted HS256 JWTs (no GoTrue sign-in) and fixture rows inserted in replica mode; the machine was not perfectly quiet during timing (medians of 3); Cloudflare / Supabase stubbed in the function test"
+    },
+    {
+      "evidence_id": "EV-JF027-S-PW-20261022",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-20261022/TASK_RECORD_JF027_SPW.md",
+      "sha256": "98C3EECC32BCC12A3C3B3D75249A36B7E0C3276DD6BAA5621109AF788E336648",
+      "observed_at": "2026-10-22T10:11:19.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "s-pw-20261022/scripts: stack/stack_up.sh, world/world_spw.sh (+ world_spw.py, world_spw_extra.sql, world_d5r1_extra.sql), locale/locale_spw.py + keys_*.json, icons/phosphor_vendor_spw.py, legal/write_legal_drafts.py, dev_tests.sh, proof_gates.sh, proof_all.sh, e2e/{gates_web.sh, run_all.sh, run_spw.sh, flows-spw.mjs, flows-d5r1-spw.mjs, lighthouse.sh}, ledger_spw.py (--dry-run first); render-checklist, evaluate-gates, evaluate-gates.test",
+      "exit_code": 0,
+      "scope": "JF027-S-PW (Web spw a59b02d6 = 5e255284 + 14 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_SPW.md": "98C3EECC32BCC12A3C3B3D75249A36B7E0C3276DD6BAA5621109AF788E336648",
+        "OWNER_QUEUE_SPW.md": "F537BE95B9CA0439B5BB1144D7813D9C1923B77733D73CE04A995E1F2C1F331B",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; independent review 100 pending; Platform 202 under review 99 / P6-ACCEPT (S-PW targets the P67-MERGE head at acceptance); legal texts are drafts (D-LEGAL-DRAFT-1); local stack only, no staging; PRODUCTION NOT_APPLIED for migrations 121-202"
     }
   ],
   "source_references": [
@@ -84402,7 +84422,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P6R1_REVIEW99_PASS_AWAITING_OWNER_ACCEPTANCE_P_6ed3da7e",
-  "updated_at": "2026-10-22T09:42:45.000Z",
+  "updated_at": "2026-10-22T10:11:19.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -84650,5 +84670,6 @@
   "updated_at_before_20261022_p7_accept": "2026-10-22T02:27:33.000Z",
   "updated_at_before_20261022_s_de_b_r2": "2026-10-22T07:21:34.000Z",
   "updated_at_before_20261022_review99": "2026-10-22T08:24:20.000Z",
-  "execution_checkpoint_before_20261022_review99": "JF027_P6_R1_REPAIRED_REVIEW_99_NEXT_P_6ed3da7e"
+  "execution_checkpoint_before_20261022_review99": "JF027_P6_R1_REPAIRED_REVIEW_99_NEXT_P_6ed3da7e",
+  "updated_at_before_20261022_s_pw": "2026-10-22T09:42:45.000Z"
 }

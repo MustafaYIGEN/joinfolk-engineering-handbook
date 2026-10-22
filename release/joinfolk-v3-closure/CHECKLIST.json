@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-22T09:42:45.000Z",
+  "updated_at": "2026-10-22T10:11:19.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33928,6 +33928,13 @@
           "status": "OPEN",
           "reason": "Independent review 99 of JF027-P6-R1 (Platform p6 6ed3da7e): PASS. P1 0 / P2 0 / P3 1 / P4 3: the R93-1..8 repairs are present and re-derived on own chains; R99-1 (P3, the Owner's rule for OQ-P6-R1-2) an invite-only Event's ticket holder outside its share group cannot read the Event (the events SELECT policy admits an entitlement only for ended / archived / cancelled Events) -> Mobile 'Etkinlik bulunamadı'; fix in 202 at P6-R2 (or P67-MERGE); R99-2..4 notes P6 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; P6 node pointer -> P6-ACCEPT; AE pointer unchanged (the brief); task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-202.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review99-20261022/INDEPENDENT_REVIEW_99.md"
+        },
+        {
+          "at": "2026-10-22T10:11:19.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-S-PW implemented at Web spw a59b02d6 (5e255284 + 14 commits, 0 sub-agents; not pushed) on the spw-* stack at p6-platform 6ed3da7e (202; P6 is under review 99 / P6-ACCEPT, and S-PW targets the P67-MERGE head at acceptance): R89-1/2/3; Ops console D-11 OPS 1-5 (Users, suspended account with the mismatch banner and a reason-required lift without the one-argument fallback, Event unpublish, audit log with reason + CSV, report detail with the deleted reporter and the 202 count); Web auth W-AUTH 1-7 (remember 30 d, errors by class, sign-up, forgot, reset, Ops TOTP enrol / verify, 8 h Ops session, non-Ops redirect); public /e/:id (public_cta, v5 sale_state, ended / cancelled / sold out, 390); legal pages 4 x 4 with the publish gate (drafts, 44 legal-entity placeholders); marketing home; the create page stops at the draft; staging env templates + checker. clean clone a59b02d: npm ci dashboard/web 0, tsc 0/0, node 629/629, vitest 985+11, web 122+1 skipped/123, builds 0, scanners 0/0, sweep T3, prod refs 0, legal gate fails on the drafts; flows A-I 9/9, prior D-5/D-5-R1 10/10 (5 SPW-EDIT checks), S-PW 10/10 (175/175), contrast 44 captures min 4.69, Lighthouse a11y 8/8 = 100; OQ-SPW-1..17; owner queue 16 rows; 11 declared deviations; S-PW node IMPLEMENTED, node pointer REVIEW-100; track / global pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-202.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-20261022/TASK_RECORD_JF027_SPW.md"
         }
       ],
       "execution_subgates": [
@@ -54380,6 +54387,113 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-202",
         "jf027_verified": false
+      },
+      "s_pw_20261022_s_pw": {
+        "at": "2026-10-22T10:11:19.000Z",
+        "date": "2026-10-22",
+        "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
+        "node": "S-PW +s-pw",
+        "status": "IMPLEMENTED · awaiting review 100",
+        "pointer": "REVIEW-100",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
+        "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/spw-web",
+          "branch": "spw",
+          "base": "5e25528441e9df14eb0d0b32abb707aa84fefa02",
+          "head": "a59b02d664bc30b63bc1186a88112307d1f1b862",
+          "commits": [
+            "SPW-R89 9524796306243bb06e60d28051e027033f1da11b",
+            "SPW-OPS-USERS e948df729fc6b1b8d8b69b5e5c559f5e35d64039",
+            "SPW-OPS-SUSPENSION 18ce87468c785008c28c9fdcae162c91747a8888",
+            "SPW-OPS-UNPUBLISH bf841b43e7b658cc007b7be314663f2473f7ec95",
+            "SPW-OPS-AUDIT 7b849ca7f292c037c5694c66c9e5f6f85fb35298",
+            "SPW-OPS-REPORT 4d61882bdbaf838ed1be92a35b1b163b79b75909",
+            "SPW-AUTH-DASHBOARD a2bafcd4d6d465dc0d4d4a8bcf10cf4dd7e6b61e",
+            "SPW-AUTH-OPS-MFA e7dfc3e878703536b645410e80a0a5180f849797",
+            "SPW-PUBLIC-EVENT 3e9deefccc198efd9f8676ff11ae4ee813f08789",
+            "SPW-LEGAL e3a1e3179416e63ca04ee21bcd4418ad93ed5e98",
+            "SPW-MARKETING c05db9742623403a1ad78d4a56fd79add026753e",
+            "SPW-CREATE-DRAFT-LINE 64bbb55f4a3f5e39689be447a8313be5d2fd6c98",
+            "SPW-ENV bd03d7a204e9f36ecdf9a4b04a3a7e4dc5ebd523",
+            "SPW-OPS-390 a59b02d664bc30b63bc1186a88112307d1f1b862"
+          ],
+          "pushed": false
+        },
+        "platform": "p6-platform 6ed3da7e (197..202 from git blobs; 202 LF 3F5B3087...); P6 is under review 99 / P6-ACCEPT; S-PW targets the P67-MERGE head at acceptance",
+        "delivered": {
+          "r89": "1 routed yes | 2 copy yes | 3 UTC window yes",
+          "ops": "users+suspend yes | suspension detail (mismatch banner, prior ban, lift with reason, no fallback) yes | unpublish yes | audit (reason, CSV) yes | report (deleted reporter, n bildirim, decisions, preview) yes",
+          "auth": "dashboard sign-in/up/forgot/reset/expired yes | ops MFA enrol+verify+redirect yes | suspended copy yes | 390 yes",
+          "public": "/e/:id states 4/4 (sale_state read yes) | legal 4 pages x 4 langs yes | gate fails on placeholder yes | placeholders remaining 44 (legal-entity fields) | marketing yes",
+          "dashboard": "draft line yes",
+          "env": ".env.staging yes (S-DE-A file reused, Supabase pair verified; origins missing OQ-SPW-9) | prod refs 0 yes"
+        },
+        "proof": {
+          "tsc": "0 / 0",
+          "node": "629/629",
+          "vitest": "985 passed + 11 skipped",
+          "web": "122 pass + 1 skipped / 123",
+          "e2e_A_I": "9/9",
+          "e2e_prior": "10/10",
+          "e2e_spw": "10/10, 175/175",
+          "contrast_min": 4.69,
+          "lighthouse_a11y": "8/8 (100)",
+          "frozen_install": "npm ci dashboard + web 0 (root stub lock drift pre-existing)",
+          "prod_refs": 0
+        },
+        "open_questions": [
+          "OQ-SPW-1",
+          "OQ-SPW-2",
+          "OQ-SPW-3",
+          "OQ-SPW-4",
+          "OQ-SPW-5",
+          "OQ-SPW-6",
+          "OQ-SPW-7",
+          "OQ-SPW-8",
+          "OQ-SPW-9",
+          "OQ-SPW-10",
+          "OQ-SPW-11",
+          "OQ-SPW-12",
+          "OQ-SPW-13",
+          "OQ-SPW-14",
+          "OQ-SPW-15",
+          "OQ-SPW-16",
+          "OQ-SPW-17"
+        ],
+        "owner_queue": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-20261022/OWNER_QUEUE_SPW.md (sha256 F537BE95B9CA0439B5BB1144D7813D9C1923B77733D73CE04A995E1F2C1F331B; 16 rows)",
+        "d5_accept_oqs": {
+          "answered": [
+            "OQ-R89-1",
+            "OQ-D5-R1-1",
+            "OQ-D5-R1-2",
+            "OQ-D5-R1-3",
+            "OQ-D5-R1-4",
+            "OQ-D5-R1-5"
+          ],
+          "owner_pending_spw_acceptance": [
+            "OQ-D5-R1-6",
+            "OQ-D5-2",
+            "OQ-D5-4",
+            "OQ-D5-11",
+            "OQ-D5-14",
+            "OQ-D5-16",
+            "OQ-D5-20"
+          ]
+        },
+        "declared_deviations": 11,
+        "pointer_note": "track and global pointers unchanged (D-LEDGER-POINTERS-1); the S-PW node carries its own pointer",
+        "stack": "spw-* (6520x, subnet 10.249.120.0/24; volume spw-db = byte copy of the stopped d5-db); worlds w202 / spwt / spwt0 / spwp / spws; stopped, volumes kept",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-20261022/TASK_RECORD_JF027_SPW.md",
+        "record_sha256": "98C3EECC32BCC12A3C3B3D75249A36B7E0C3276DD6BAA5621109AF788E336648",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-20261022/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 100 next",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-202"
       }
     },
     {
@@ -137695,6 +137809,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 99 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-99 verdict PASS on JF027-P6-R1 (Platform p6 6ed3da7e); the P6 node only (D-LEDGER-POINTERS-1), AE / global / S / D pointers kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-202."
+    },
+    {
+      "at": "2026-10-22T10:11:19.000Z",
+      "kind": "JF027_SPW_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-PW brief; 0 sub-agents)",
+      "reason": "JF027-S-PW implemented at Web spw a59b02d6 (5e255284 + 14 commits, 0 sub-agents; not pushed) on the spw-* stack at p6-platform 6ed3da7e (202; P6 is under review 99 / P6-ACCEPT, and S-PW targets the P67-MERGE head at acceptance): R89-1/2/3; Ops console D-11 OPS 1-5 (Users, suspended account with the mismatch banner and a reason-required lift without the one-argument fallback, Event unpublish, audit log with reason + CSV, report detail with the deleted reporter and the 202 count); Web auth W-AUTH 1-7 (remember 30 d, errors by class, sign-up, forgot, reset, Ops TOTP enrol / verify, 8 h Ops session, non-Ops redirect); public /e/:id (public_cta, v5 sale_state, ended / cancelled / sold out, 390); legal pages 4 x 4 with the publish gate (drafts, 44 legal-entity placeholders); marketing home; the create page stops at the draft; staging env templates + checker. clean clone a59b02d: npm ci dashboard/web 0, tsc 0/0, node 629/629, vitest 985+11, web 122+1 skipped/123, builds 0, scanners 0/0, sweep T3, prod refs 0, legal gate fails on the drafts; flows A-I 9/9, prior D-5/D-5-R1 10/10 (5 SPW-EDIT checks), S-PW 10/10 (175/175), contrast 44 captures min 4.69, Lighthouse a11y 8/8 = 100; OQ-SPW-1..17; owner queue 16 rows; 11 declared deviations; S-PW node IMPLEMENTED, node pointer REVIEW-100; track / global pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-202."
     }
   ],
   "delegated_decision_policy": {
@@ -265759,6 +265883,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 99 of JF027-P6-R1 at Platform p6 6ed3da7e: PASS; P6 node pointer P6-ACCEPT; AE / global / S / D pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review99-20261022/INDEPENDENT_REVIEW_99.md"
+    },
+    {
+      "at": "2026-10-22T10:11:19.000Z",
+      "previous": "JF027_P6R1_REVIEW99_PASS_AWAITING_OWNER_ACCEPTANCE_P_6ed3da7e",
+      "current": "JF027_P6R1_REVIEW99_PASS_AWAITING_OWNER_ACCEPTANCE_P_6ed3da7e",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "S-PW implemented (Web spw a59b02d6, IMPLEMENTED · awaiting review 100; S-PW node pointer REVIEW-100); execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-20261022/TASK_RECORD_JF027_SPW.md"
     }
   ],
   "next_checkpoint": {
@@ -282475,5 +282607,6 @@
   "updated_at_before_20261022_s_de_b_r2": "2026-10-22T07:21:34.000Z",
   "execution_checkpoint_before_20261022_review99": "JF027_P6_R1_REPAIRED_REVIEW_99_NEXT_P_6ed3da7e",
   "checkpoint_evidence_before_20261022_review99": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-r1-20261022/TASK_RECORD_JF027_P6_R1.md",
-  "updated_at_before_20261022_review99": "2026-10-22T08:24:20.000Z"
+  "updated_at_before_20261022_review99": "2026-10-22T08:24:20.000Z",
+  "updated_at_before_20261022_s_pw": "2026-10-22T09:42:45.000Z"
 }
