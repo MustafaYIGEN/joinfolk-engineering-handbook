@@ -83950,6 +83950,26 @@
         "SHA256_EVIDENCE.txt": "written after this record"
       },
       "limitations": "records only; no repository other than the handbook ledger touched (p6-platform / p7-platform / d10-mobile rev-parse, log, merge-base only); procedural AI-session independence, not an external audit; PRODUCTION NOT_APPLIED for migrations 121–202"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW100-20261022",
+      "class": "INDEPENDENT_REVIEW+CLEAN_CLONE_GATES+OWN_STACK_E2E+OWN_SCREENSHOTS+OWN_CONTRAST+OWN_LIGHTHOUSE+DIAGNOSTICS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review100-20261022/INDEPENDENT_REVIEW_100.md",
+      "sha256": "DADADB2EE8060021F05881526317AE8723C9F29C7138BA5E4E858655F18C04E3",
+      "observed_at": "2026-10-22T11:17:48.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review100-20261022/scripts (S-PW harness ported by renames, PORT_R100.txt / PORT_R100_DIFF.txt: stack/stack_up.sh, world/world_spw.sh build + build2, proof_all.sh a59b02d (npm ci, proof_gates.sh, e2e/gates_web.sh, servers.sh, run_all.sh flows, run_spw.sh prior + spw), e2e/lighthouse.sh; not counted: diag_mfa_expiry.mjs, diag_mfa_flow_trail_2/3.mjs; ledger_review100.py --dry-run first); logs under C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review100-20261022/logs and C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review100-20261022/out",
+      "exit_code": 0,
+      "scope": "JF027-S-PW at Web spw a59b02d6 (5e255284 + 14 commits); own disposable stack r100-* (stopped, not removed); spw-web, p6-platform worktrees read only; other sessions stacks not touched",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_100.md": "B47C83322DB36D5E617016A0C69AB2714627FB3472539E8A98493857082B1A01",
+        "VERDICT_R100.json": "74F5278ADA08E6666BBA4423FC660884D1C92BFE9F9824C3F019AB3B6DD1BAED",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "local disposable stack only (no staging); AI-session independence, not an external audit; the legal assessment of R100-5 is a reviewer reading, not legal advice; Mobile not in scope; PRODUCTION NOT_APPLIED for migrations 121-202"
     }
   ],
   "source_references": [
@@ -84442,7 +84462,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P6R1_REVIEW99_PASS_AWAITING_OWNER_ACCEPTANCE_P_6ed3da7e",
-  "updated_at": "2026-10-22T10:31:51.000Z",
+  "updated_at": "2026-10-22T11:17:48.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -84692,5 +84712,6 @@
   "updated_at_before_20261022_review99": "2026-10-22T08:24:20.000Z",
   "execution_checkpoint_before_20261022_review99": "JF027_P6_R1_REPAIRED_REVIEW_99_NEXT_P_6ed3da7e",
   "updated_at_before_20261022_s_pw": "2026-10-22T09:42:45.000Z",
-  "updated_at_before_20261022_p6_accept": "2026-10-22T10:11:19.000Z"
+  "updated_at_before_20261022_p6_accept": "2026-10-22T10:11:19.000Z",
+  "updated_at_before_20261022_review100": "2026-10-22T10:31:51.000Z"
 }
