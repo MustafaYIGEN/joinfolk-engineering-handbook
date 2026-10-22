@@ -83970,6 +83970,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "local disposable stack only (no staging); AI-session independence, not an external audit; the legal assessment of R100-5 is a reviewer reading, not legal advice; Mobile not in scope; PRODUCTION NOT_APPLIED for migrations 121-202"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R1-20261022",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r1-20261022/TASK_RECORD_JF027_SPW_R1.md",
+      "sha256": "7434ED5A76FBB652B77087CFC85BB3D1D8DB40C8B14DFDC3037AF95B62BDEA03",
+      "observed_at": "2026-10-22T13:44:24.000Z",
+      "status": "REPAIRED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "s-pw-r1-20261022/scripts: port_spwr1.sh (the S-PW harness by renames), locale/locale_spw.py + keys_*.json (keys_08 edited, keys_11/12 added), legal/fix_legal_r100_5.py, legal_bundle_check.mjs, proof_gates.sh, proof_all.sh, e2e/{flows-spw.mjs (SPWR1-EDITs, edit_flows_leg.py, edit_flows_usr_scr.py), lighthouse.sh, run_all.sh, run_spw.sh, gates_web.sh}, ledger_spwr1.py (--dry-run first); render-checklist, evaluate-gates, evaluate-gates.test",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R1 (Web spw 5914f490 = a59b02d6 + 7 commits)",
+      "verdict": "REPAIRED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_SPW_R1.md": "7434ED5A76FBB652B77087CFC85BB3D1D8DB40C8B14DFDC3037AF95B62BDEA03",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; independent review 102 pending; stack on p6-platform 6ed3da7e (ops_search_users_v1 is on no Platform head yet: the RPC branch ran on a test-only plant); legal texts are drafts (D-LEGAL-DRAFT-1); local stack only, no staging; PRODUCTION NOT_APPLIED for migrations 121-202"
     }
   ],
   "source_references": [
@@ -84462,7 +84481,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P6R1_REVIEW99_PASS_AWAITING_OWNER_ACCEPTANCE_P_6ed3da7e",
-  "updated_at": "2026-10-22T11:17:48.000Z",
+  "updated_at": "2026-10-22T13:44:24.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -84713,5 +84732,6 @@
   "execution_checkpoint_before_20261022_review99": "JF027_P6_R1_REPAIRED_REVIEW_99_NEXT_P_6ed3da7e",
   "updated_at_before_20261022_s_pw": "2026-10-22T09:42:45.000Z",
   "updated_at_before_20261022_p6_accept": "2026-10-22T10:11:19.000Z",
-  "updated_at_before_20261022_review100": "2026-10-22T10:31:51.000Z"
+  "updated_at_before_20261022_review100": "2026-10-22T10:31:51.000Z",
+  "updated_at_before_20261022_spwr1": "2026-10-22T11:17:48.000Z"
 }

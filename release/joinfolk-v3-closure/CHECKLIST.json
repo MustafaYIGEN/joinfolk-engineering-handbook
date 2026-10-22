@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-22T11:17:48.000Z",
+  "updated_at": "2026-10-22T13:44:24.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33949,6 +33949,13 @@
           "status": "OPEN",
           "reason": "Independent review 100 of JF027-S-PW (Web spw a59b02d6): REPAIR_REQUIRED. P1 0 / P2 1 / P3 4 / P4 6: R100-1 (P2) the legal drafts are served by the public build while the publish gate fails (no 'yakında' state); R100-2 age 13 -> 16 and R100-3 user search wiring (P3, S-PW-R1 per the Owner answers); R100-4 (P3) the 8 h Ops expiry intermittently lands on the Organizer sign-in without the server logout (counted S-PW flows 9/10, 172/173, not the claimed 10/10); R100-5 (P3) TR legal drafts assert a DPO / trade register / GDPR-only framing and misstate the deleted-reporter rule; R100-6..11 notes S-PW -> REPAIR_REQUIRED; S-PW node pointer -> S-PW-R1; track / global pointers and the execution checkpoint unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-202.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review100-20261022/INDEPENDENT_REVIEW_100.md"
+        },
+        {
+          "at": "2026-10-22T13:44:24.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "S-PW-R1 implemented (Web spw 5914f490 = a59b02d6 + 7 commits): review 100 repaired (R100-1 legal \"Yakında\" gate in every build, R100-2 age 16, R100-3 user search behind a probe, R100-4 Ops 8 h expiry, R100-5 legal draft corrections, P4 sold-out CTA + cancelled styling); S-PW -> REPAIRED · awaiting review 102, S-PW node pointer -> REVIEW-102; track / global pointers and the execution checkpoint unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-202.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r1-20261022/TASK_RECORD_JF027_SPW_R1.md"
         }
       ],
       "execution_subgates": [
@@ -54506,9 +54513,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100",
-        "status": "REPAIR_REQUIRED",
-        "pointer": "S-PW-R1",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1",
+        "status": "REPAIRED · awaiting review 102",
+        "pointer": "REVIEW-102",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -54621,6 +54628,17 @@
           "report_sha256": "DADADB2EE8060021F05881526317AE8723C9F29C7138BA5E4E858655F18C04E3",
           "next": "S-PW-R1",
           "see": "spw_independent_review100_20261022_review100"
+        },
+        "node_before_20261022_spwr1": "S-PW +s-pw +review-100",
+        "status_before_20261022_spwr1": "REPAIR_REQUIRED",
+        "pointer_before_20261022_spwr1": "S-PW-R1",
+        "repaired_in_spwr1_20261022_spwr1": {
+          "at": "2026-10-22T13:44:24.000Z",
+          "web_head": "5914f4903f3688b2b6113cc5ded3818febd28245",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r1-20261022/TASK_RECORD_JF027_SPW_R1.md",
+          "record_sha256": "7434ED5A76FBB652B77087CFC85BB3D1D8DB40C8B14DFDC3037AF95B62BDEA03",
+          "next": "REVIEW-102",
+          "see": "spw_r1_20261022_spwr1"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -54799,6 +54817,87 @@
           "S-PW": "REPAIR_REQUIRED"
         },
         "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-202"
+      },
+      "spw_r1_20261022_spwr1": {
+        "at": "2026-10-22T13:44:24.000Z",
+        "date": "2026-10-22",
+        "packet": "JF027-S-PW-R1 (D track, Web, repair after review 100)",
+        "node": "+s-pw-r1",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/S-PW-R1.md (sha256 CEAD75F8ACEE98018BCADCA9FD717555730EBE1D7AB86C6C64E0711BCB72A43A)",
+        "step0": "S-PW.md Step 0 ids + D-P6-OWNER-ACCEPTANCE + D-PLATFORM-FEE-1 + D-G6-MINIMUMS-15 present (D-5 acceptance as D-D5-OWNER-ACCEPTANCE); FINDINGS_100.md B47C8332...1A01, INDEPENDENT_REVIEW_100.md DADADB2E...04E3 match",
+        "rulings_applied": "D-R100-RATINGS (pending record, from the brief): R100-1 D-LEGAL-GATE-1, R100-2, R100-3 behind a probe, R100-4, R100-5, R100-6..11",
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/spw-web",
+          "branch": "spw",
+          "base": "a59b02d664bc30b63bc1186a88112307d1f1b862",
+          "head": "5914f4903f3688b2b6113cc5ded3818febd28245",
+          "commits": [
+            "21181b0df1e6078123448d02328b115c916fc549 SPWR1-LEGAL-GATE",
+            "5a12e1887acd0f9ee51a647bbcb4cb7c930c4f76 SPWR1-AGE-16",
+            "8bb60decbf544e73536c4df4de917046c47a0c44 SPWR1-USER-SEARCH",
+            "848f79dd06e0675be68a02cedf52900e1859fae3 SPWR1-OPS-EXPIRY",
+            "a55831b0e97fefcd583099e96310d6163d76714a SPWR1-LEGAL-TEXT",
+            "bf2b33cda9eb272d300c1ccfbb2f14f2fffd9108 SPWR1-P4",
+            "5914f4903f3688b2b6113cc5ded3818febd28245 SPWR1-CLEAN-CLONE-FIX"
+          ],
+          "pushed": false
+        },
+        "platform": "p6-platform 6ed3da7e (202); no P67-MERGE head carries ops_search_users_v1 (P67 worktree a36c7fb9 in progress: none)",
+        "delivered": {
+          "r100_1": "Yakinda state in every build (web virtual:jf-legal; drafts never bundled while the gate fails), request-time re-check, the Dashboard build runs and records the gate; status final required",
+          "r100_2": "MIN_SIGNUP_AGE 16, ageRequired x4, W-AUTH 3 helper line, unit pin",
+          "r100_3": "ops_search_users_v1(p_query) behind a once-per-session probe; PGRST202 -> local filter + 'Sunucu aramasi henuz yok'; RPC available: no",
+          "r100_4": "expiry decided before loading; redirect with the session present; Ops sign-in ends it with signOut scope local (GoTrue logout) then the notice; 5/5",
+          "r100_5": "DPO / trade register / privacy@ removed (placeholders), KVKK + GDPR paragraphs, privacy section 6 deleted-reporter sentence, 4 languages; still drafts",
+          "p4": "sold-out disabled 'Tukendi' CTA (signed-in via v5; guest: no server signal); cancelled drawn as ended (fixed)"
+        },
+        "proof": {
+          "tsc": "0 / 0",
+          "dashboard_node": "638/638",
+          "dashboard_vitest": "992 + 11 skipped",
+          "web_node": "127 + 1 skipped / 128",
+          "builds": "yes (planted placeholder -> Yakinda + 0 draft sentences in both apps' bundles; filled control 4/4)",
+          "flows": "A-I 9/9; prior 10/10; S-PW 11/11 214/214 (MFA expiry 5/5, USR both branches)",
+          "contrast_min": "4.69 (54 captures, 0 failures)",
+          "lighthouse_min": 100,
+          "npm_ci": "dashboard + web yes (root stub pre-existing EUSAGE)",
+          "evidence": "out/proof_5914f49"
+        },
+        "open_questions": [
+          "OQ-SPW-R1-1",
+          "OQ-SPW-R1-2",
+          "OQ-SPW-R1-3",
+          "OQ-SPW-R1-4",
+          "OQ-SPW-R1-5",
+          "OQ-SPW-R1-6",
+          "OQ-SPW-R1-7"
+        ],
+        "pending_owner": [
+          "OQ-SPW-3",
+          "OQ-SPW-7",
+          "OQ-SPW-8",
+          "OQ-SPW-10",
+          "OQ-SPW-11",
+          "OQ-SPW-12",
+          "OQ-SPW-16",
+          "OQ-SPW-17",
+          "OQ-R100-1",
+          "OQ-R100-3",
+          "OQ-R100-2 (lawyer review, Packet C)"
+        ],
+        "declared_deviations": 11,
+        "pointer_note": "track and global pointers unchanged (D-LEDGER-POINTERS-1); the S-PW node carries its own pointer",
+        "stack": "spw-* (6520x) on 6ed3da7e, worlds as S-PW left them; stopped, volumes kept",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r1-20261022/TASK_RECORD_JF027_SPW_R1.md",
+        "record_sha256": "7434ED5A76FBB652B77087CFC85BB3D1D8DB40C8B14DFDC3037AF95B62BDEA03",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r1-20261022/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 102 next",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -138150,6 +138249,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 100 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-100 verdict REPAIR_REQUIRED on JF027-S-PW (Web spw a59b02d6); the S-PW node only (D-LEDGER-POINTERS-1), every pointer and the execution checkpoint kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-202."
+    },
+    {
+      "at": "2026-10-22T13:44:24.000Z",
+      "kind": "JF027_SPW_R1_REPAIRED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-PW-R1 brief; 0 sub-agents)",
+      "reason": "S-PW-R1 implemented (Web spw 5914f490 = a59b02d6 + 7 commits): review 100 repaired (R100-1 legal \"Yakında\" gate in every build, R100-2 age 16, R100-3 user search behind a probe, R100-4 Ops 8 h expiry, R100-5 legal draft corrections, P4 sold-out CTA + cancelled styling); S-PW -> REPAIRED · awaiting review 102, S-PW node pointer -> REVIEW-102; track / global pointers and the execution checkpoint unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-202."
     }
   ],
   "delegated_decision_policy": {
@@ -266432,6 +266541,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 100 of JF027-S-PW at Web spw a59b02d6: REPAIR_REQUIRED; S-PW node pointer S-PW-R1; execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review100-20261022/INDEPENDENT_REVIEW_100.md"
+    },
+    {
+      "at": "2026-10-22T13:44:24.000Z",
+      "previous": "JF027_P6R1_REVIEW99_PASS_AWAITING_OWNER_ACCEPTANCE_P_6ed3da7e",
+      "current": "JF027_P6R1_REVIEW99_PASS_AWAITING_OWNER_ACCEPTANCE_P_6ed3da7e",
+      "kind": "REPAIR_RECORDED",
+      "detail": "S-PW-R1 (Web spw 5914f490, REPAIRED · awaiting review 102; S-PW node pointer REVIEW-102); execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r1-20261022/TASK_RECORD_JF027_SPW_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -283155,5 +283272,6 @@
   "updated_at_before_20261022_review99": "2026-10-22T08:24:20.000Z",
   "updated_at_before_20261022_s_pw": "2026-10-22T09:42:45.000Z",
   "updated_at_before_20261022_p6_accept": "2026-10-22T10:11:19.000Z",
-  "updated_at_before_20261022_review100": "2026-10-22T10:31:51.000Z"
+  "updated_at_before_20261022_review100": "2026-10-22T10:31:51.000Z",
+  "updated_at_before_20261022_spwr1": "2026-10-22T11:17:48.000Z"
 }
