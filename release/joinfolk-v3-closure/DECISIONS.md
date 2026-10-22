@@ -5224,3 +5224,107 @@ Effects: new P7 entry p7_platform_20261022_p7_accept "ACCEPTED (Owner) · 53a8d7
 - Findings: R99-1 (proposed P3): Invite-only Event: a ticket holder outside the share group (a transferred ticket) gets an empty detail read through PostgREST (events_select_policy_v6 admits has_event_entitlement_v1 only for ended / archived / cancelled) while v5 answers ok / open_for_sales true / sale_state not_found and products not_found; Mobile shows 'Etkinlik bulunamadı' (D-CLOSED-SALE-1B covers cancelled only). Fix: P6-R2 in supabase/migrations/20270219120000_p6_additive.sql (policy successor + its _event_sale_state_v1 copy + the 028E state:202 pin), or P67-MERGE; R99-2 (proposed P4): The three ticket reads answer callers the events policy hides: v5 ok + products + open_for_sales true with sale_state not_found (holder outside the group); products rows to a stranger on a cancelled / draft Event (not_found) (OQ-P6-R1-3): the gate is wider than the detail read; R99-3 (proposed P4): 202's diff = the 27 logged edits + generated header / image checks / pins + one generated function-body row not in the edit log (the reader audit v6 allowlist row of get_event_ticket_products_v1: REF_EVENTS -> CALLS_READER); record wording; R99-4 (proposed P4): Anon receives no server sale_state (42501 on all three reads); the Mobile helper's detail-only rule answers open on 10 Events the server rates closed (e.g. ended_at set, sales window ended); Mobile note (P6-R1 deviation 10)
 - Open questions: OQ-R99-1 (R99-1): which holders does the events SELECT policy admit while an invite-only Event is published / live: a valid ticket only, or any entitlement (gift reservation, participant)? | OQ-R99-2 (R99-2, OQ-P6-R1-3): align the gate of v5 / sessions / products to the detail read (refuse a caller the events policy hides), or the policy to the gate?
 - P6 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE (node +review-99); P6 node pointer -> P6-ACCEPT; AE pointer unchanged (the brief). No Owner acceptance; task status, accepted heads and G6 unchanged; global / S / D unchanged; PRODUCTION NOT_APPLIED for migrations 121-202.
+
+## 2026-10-22 · P6-ACCEPT
+
+AE track - OWNER_DECISION_RECORDED (Owner, 2026-10-22; brief C:/dev/jf-briefs/P6-ACCEPT.md v2 SHA-256 92487A4AF45FE4FCC962BB5EB9DD99BE3986AAEA333A490B345372E35D9CD076; recorded 2026-10-22T10:31:51.000Z). 10 ids, each with its text verbatim from the brief §3 and, where the brief names one, the pending-record text verbatim from P6-R1.md (SHA-256 7EB484322609A0AC9269ACCC9E7BB4B376C42FC61927458A241CED888042A077), REVIEW-93.md (SHA-256 A4828795D41A975DE160DC4B2F5B93E38A7BF7976AEAB0E0F33EF00EADEB3050), REVIEW-99.md (SHA-256 54F9ACF00BF3ED56DE4A0E3613AE8FA6EB6FEB014B4386EF0570F14D0ED43C24) and OWNER_QUEUE_P6.md (SHA-256 8722C954795148253D3BDA6BE1FA1032C25F9F343A71B7F89245BB8A069D0C2A). No placeholder D-OQ-P6-BATCH was ever recorded (P6-R1 only compiled the queue; run 1 stopped at Step 0 on it): D-OQ-P6-BATCH-1 is recorded directly. Already recorded: none.
+
+### Acceptance and G6 (D-P6-OWNER-ACCEPTANCE, D-G6-MINIMUMS-15)
+
+- D-P6-OWNER-ACCEPTANCE:
+  > - **D-P6-OWNER-ACCEPTANCE** — P6 (+R1) accepted at p6 `6ed3da7e` (migration 202 + pins + Stream function fix + runbook); carries R99-1..4 to P67-MERGE; P6-B (203) is folded into P67-MERGE (D-P6-B-GO stands).
+  > Recorded with the brief title and §4 ledger line, verbatim:
+  > # JF027-P6-ACCEPT — Owner acceptance of P6 (+R1) at Platform p6 `6ed3da7e` (migration 202) and recording session
+  > Ledger: P6 `+p6-accept`, `ACCEPTED (Owner) · 6ed3da7e · 202`, node pointer → `P67-MERGE`; AE pointer → P67-MERGE node (create the node `P67-MERGE`, status `RULED · awaiting brief`; the merge brief is issued by the Owner now); CHECKLIST.json P6 accepted; G6 per D-G6-MINIMUMS-15; HANDOFF.md paragraph. Before-copies; LF; snapshot `release/ snapshot — P6-ACCEPT (JF027)`; no push; hashes on separate lines.
+- D-G6-MINIMUMS-15:
+  > - **D-G6-MINIMUMS-15** — Platform: train = p7 `53a8d79a`, 202 = p6 `6ed3da7e`; the Packet C head = P67-MERGE head (pending). Mobile `5d781858` (D-10, review 97 PASS; acceptance recorded at S-DE-C), Web `5e255284`.
+
+### Review ratings (reviews 93 and 99)
+
+- D-R93-RATINGS:
+  > Named in the brief (P6-ACCEPT brief §3 line 23), verbatim:
+  > - **D-R93-RATINGS**, **D-FEED-CURSOR-1** (`P6-R1.md` §Step 0), **D-R99-RATINGS** (this brief §2.2–2.3), **D-OQ-P6-ANSWERS-1** (`REVIEW-93.md` §Step 0 Owner answers: ticket-products `sale_state`; refusals expose no state; `push_account`; deno.lock; `p_reason`), **D-OQ-P6-R1-ANSWERS-1** (`REVIEW-99.md` Owner answers: in-place 202 edits accepted; wrapper design accepted; OQ-P6-R1-1 moot; -2 → R99-1; -7 → S-PW).
+  > Pending-record text (P6-R1.md lines 9-20, SHA-256 7EB484322609A0AC9269ACCC9E7BB4B376C42FC61927458A241CED888042A077), verbatim:
+  > Pending-record Owner rulings (recorded at P6-ACCEPT as D-R93-RATINGS):
+  > - **R93-1 (P2) → fix, D-FEED-CURSOR-1**: one ordering for every page. The home feed's keyset is `(starts_at ASC, id ASC)` on **all** pages including the first; the cursor encodes the last row's `(starts_at, id)`; ties are impossible to drop or repeat. "Live first" is **not** a sort: the feed returns `is_live` on every row and the client may pin live cards in its own rail (D-4 Feed 1 "Canlı" badge; no client change required now). `updated_at` leaves the ordering. Tests: 3 Events with identical `starts_at` across a page boundary → all appear exactly once; 200-row scan with page size 7 → no gaps/duplicates; both chains.
+  > - **R93-2 (P3) → fix**: `get_event_ticket_products_v1` returns `sale_state` (same semantics).
+  > - **R93-3 (P3) → fix**: refused calls carry **no** `sale_state` anywhere (not in `DETAIL`, `HINT` or `MESSAGE`); the only state a refused caller can learn is the refusal itself.
+  > - **R93-4 (P3) → fix**: `ops_unsuspend_user_v1(p_user_id, p_reason text)`; reason required (non-empty), written to the suspension row and the audit row; Web console passes it (S-PW).
+  > - **R93-5 (P3) → fix**: commit `supabase/functions/deno.lock`; the function test runs frozen (`--frozen`/`--lock`) in CI and in the harness.
+  > - **R93-6 (P4) → fix**: the p6 worktree was checked out with CRLF; set `core.autocrlf=false` for the worktree, re-checkout, and add/confirm `.gitattributes` (`*.sql text eol=lf`, `*.mjs text eol=lf`, `*.ts text eol=lf`) so no Platform worktree can drift again; declare, and confirm `git status` shows no EOL-only changes.
+  > - **R93-7 (P4) → fix**: the three edge differences between server `sale_state` and the Mobile helper (`lib/sale-state-read.ts` at `5d781858`, the accepted semantics) → server aligned to the helper; the behaviour row now reads **as the caller** (holder / stranger / anon), not as admin, and covers the three edges.
+  > - **R93-8 (P4) → fix**: `push_account` notices (`content_moderated` and any account/safety kind) bypass **mutes and blocks** as well as the social toggle — they come from the platform, not a user. Row: muted + blocked uploader still receives the notice.
+  > - **R93-9 (P4) → accepted**: the own-asset check keeps `PRESENTATION_MODE_CONFLICT` (Mobile already handles it); D-OQ-D8-BATCH-1 item 17 is recorded with that code, not `STREAM_UID_MISMATCH`.
+  > - **R93-10 (P4)**: fix the record wording in this packet's record (list).
+  > - **OQ-P6 needs-Owner (7)** → `OWNER_QUEUE_P6.md` (id · one-sentence question · reviewer suggestion · affected packet); ruled at P6-ACCEPT (`D-OQ-P6-BATCH-1`). Answered ones (8) → quote the review's answers in the record.
+- D-FEED-CURSOR-1:
+  > Named in the brief (P6-ACCEPT brief §3 line 23), verbatim:
+  > - **D-R93-RATINGS**, **D-FEED-CURSOR-1** (`P6-R1.md` §Step 0), **D-R99-RATINGS** (this brief §2.2–2.3), **D-OQ-P6-ANSWERS-1** (`REVIEW-93.md` §Step 0 Owner answers: ticket-products `sale_state`; refusals expose no state; `push_account`; deno.lock; `p_reason`), **D-OQ-P6-R1-ANSWERS-1** (`REVIEW-99.md` Owner answers: in-place 202 edits accepted; wrapper design accepted; OQ-P6-R1-1 moot; -2 → R99-1; -7 → S-PW).
+  > Text (P6-R1.md line 10, SHA-256 7EB484322609A0AC9269ACCC9E7BB4B376C42FC61927458A241CED888042A077; heading line 9), verbatim:
+  > Pending-record Owner rulings (recorded at P6-ACCEPT as D-R93-RATINGS):
+  > - **R93-1 (P2) → fix, D-FEED-CURSOR-1**: one ordering for every page. The home feed's keyset is `(starts_at ASC, id ASC)` on **all** pages including the first; the cursor encodes the last row's `(starts_at, id)`; ties are impossible to drop or repeat. "Live first" is **not** a sort: the feed returns `is_live` on every row and the client may pin live cards in its own rail (D-4 Feed 1 "Canlı" badge; no client change required now). `updated_at` leaves the ordering. Tests: 3 Events with identical `starts_at` across a page boundary → all appear exactly once; 200-row scan with page size 7 → no gaps/duplicates; both chains.
+- D-R99-RATINGS:
+  > Named in the brief (P6-ACCEPT brief §3 line 23), verbatim:
+  > - **D-R93-RATINGS**, **D-FEED-CURSOR-1** (`P6-R1.md` §Step 0), **D-R99-RATINGS** (this brief §2.2–2.3), **D-OQ-P6-ANSWERS-1** (`REVIEW-93.md` §Step 0 Owner answers: ticket-products `sale_state`; refusals expose no state; `push_account`; deno.lock; `p_reason`), **D-OQ-P6-R1-ANSWERS-1** (`REVIEW-99.md` Owner answers: in-place 202 edits accepted; wrapper design accepted; OQ-P6-R1-1 moot; -2 → R99-1; -7 → S-PW).
+  > The ratings (brief §2 checks 2 and 3, lines 18-19), verbatim:
+  > 2. R99-1 (P3, invite-only holder by transfer hidden by the events read policy) → carried to **P67-MERGE** (fix there, not P6-R2); R99-2/3/4 → P67-MERGE items (R99-4: guests get a server `sale_state` for public Events; R99-2 note; R99-3 log the generated row).
+  > 3. Review 99's deviation (one valueless log deleted, D-KEEP-LOGS) → accepted with a note; not repeated.
+  > The four findings (FINDINGS_99.md, SHA-256 1D8AE7C97401CE8FD5AB8071E2C29523F151D49461FC1E8F5A94661C009068CA), headings verbatim:
+  > ## R99-1 (P3; Owner answer to OQ-P6-R1-2) — an invite-only Event's ticket holder outside its share group cannot read the Event: the detail read is hidden by the events SELECT policy
+  > ## R99-2 (P4) — the three ticket reads answer callers the events policy hides (gate wider than the detail read)
+  > ## R99-3 (P4) — 202's diff is the 27 logged edits plus the regenerated header / image checks / pins **and one generated body row not in the edit log**
+  > ## R99-4 (P4) — anon: no server state reaches a guest; the helper's detail-only rule answers `open` where the server says `closed`
+
+### Open questions
+
+- D-OQ-P6-ANSWERS-1:
+  > Named in the brief (P6-ACCEPT brief §3 line 23), verbatim:
+  > - **D-R93-RATINGS**, **D-FEED-CURSOR-1** (`P6-R1.md` §Step 0), **D-R99-RATINGS** (this brief §2.2–2.3), **D-OQ-P6-ANSWERS-1** (`REVIEW-93.md` §Step 0 Owner answers: ticket-products `sale_state`; refusals expose no state; `push_account`; deno.lock; `p_reason`), **D-OQ-P6-R1-ANSWERS-1** (`REVIEW-99.md` Owner answers: in-place 202 edits accepted; wrapper design accepted; OQ-P6-R1-1 moot; -2 → R99-1; -7 → S-PW).
+  > Owner answers (REVIEW-93.md lines 9-18, SHA-256 A4828795D41A975DE160DC4B2F5B93E38A7BF7976AEAB0E0F33EF00EADEB3050), verbatim:
+  > Owner answers to the implementer's questions (binding for this review; recorded at P6-ACCEPT as D-R93-RATINGS / D-OQ-P6-ANSWERS-1):
+  > - `get_event_ticket_products_v1` (and every ticket-sales sibling D-P6-SCOPE-1C names) **returns `sale_state` too** — if absent → **P3 (P6-R1)**.
+  > - A **refused** call (not authorized / not visible) does **not** expose `sale_state` (`not_found` only on the success path for an invisible Event is fine; a 42501/P0001 refusal carries no state) — if it leaks → P3.
+  > - New notice class name `push_account` → accepted (D-OQ-P5-BATCH-1 item 9); confirm the social toggle does not silence it (row).
+  > - `supabase/functions/deno.lock` changed by the new test and left uncommitted → **P3 (P6-R1 commits it)**; confirm the function test is deterministic with the lock.
+  > - `ops_unsuspend_user_v1` lacks `p_reason` → **P3 (P6-R1 adds it; audit row carries it)**.
+  > - Deviation 13 (five earlier behaviour rows edited "to answer on either schema") and 14 (three earlier plants updated to their post-202 form): **check each edit does not weaken the pre-202 assertion** — a row/plant that no longer fails where it used to → **P2**.
+  > - Deviation 23 (battery merge: NOT_COUNTED full run + remaining plants on fresh clones): acceptable only if your own full battery reproduces the merged totals; you run the full battery yourself anyway.
+  > - Timing: v5 ±5 % rule judged on your own quiet-machine runs (3 runs, median).
+  > - Awareness only: P7-R1/R2 (branch `p7`, V4 baseline, re-pinned #45–#201) is **not** your input; P6 is reviewed on its own base `9f872e3a` with the V3 chains as D-P3-PROOF-2 defined them at P6 time. The P6/P7 merge is a later packet (P67-MERGE).
+- D-OQ-P6-R1-ANSWERS-1:
+  > Named in the brief (P6-ACCEPT brief §3 line 23), verbatim:
+  > - **D-R93-RATINGS**, **D-FEED-CURSOR-1** (`P6-R1.md` §Step 0), **D-R99-RATINGS** (this brief §2.2–2.3), **D-OQ-P6-ANSWERS-1** (`REVIEW-93.md` §Step 0 Owner answers: ticket-products `sale_state`; refusals expose no state; `push_account`; deno.lock; `p_reason`), **D-OQ-P6-R1-ANSWERS-1** (`REVIEW-99.md` Owner answers: in-place 202 edits accepted; wrapper design accepted; OQ-P6-R1-1 moot; -2 → R99-1; -7 → S-PW).
+  > Owner answers (REVIEW-99.md lines 9-15, SHA-256 54F9ACF00BF3ED56DE4A0E3613AE8FA6EB6FEB014B4386EF0570F14D0ED43C24), verbatim:
+  > Pending-record Owner rulings the implementer was bound by (text: `C:\dev\jf-briefs\P6-R1.md` §Step 0; recorded at P6-ACCEPT as D-R93-RATINGS, D-FEED-CURSOR-1): R93-1..10 dispositions. Owner answers for this review:
+  > - **202 edited in place** (27 logged edits; never applied anywhere; state:202 pins its own bodies) → accepted; verify every logged edit is in the file and nothing else changed in 202 (diff `46d02a6c..HEAD` on that file = the 27 hunks).
+  > - **Products wrapper design** (`get_event_ticket_products_v1` = thin wrapper adding `sale_state` over the renamed 201 body, byte-identical per chain) → accepted if the renamed body is byte-identical to 201's on both chains (verify) and the wrapper's grants/`SECURITY` match the original.
+  > - **OQ-P6-R1-2** (v5 still answers an invite-only ticket holder whom the events policy hides; answer now `not_found`): a **holder** must never get `not_found` for an Event they hold a ticket to. Verify with a real invite-only Event + holder through PostgREST as the holder: Event detail read and v5. If the detail read is hidden by the events SELECT policy → **P3** (policy gap: holders see their Events; fix at P67-MERGE or P6-R2 — reviewer states which file) and the Mobile holder path would show "Etkinlik bulunamadı" (D-CLOSED-SALE-1B covers cancelled, not invite-only) — say so. If the detail read works and only v5 says `not_found` → **P3** (v5 aligns to the detail read).
+  > - **OQ-P6-R1-1** (10-skip replay from a worktree skips 3 after the LF fix; pin the byte set) → moot: the 10-skip chain retires at P67-MERGE (D-PROOF-V4-CHAINS); note only. Your own 10-skip chain for this review is built the way review 93's counted build was (byte mirror) — declare.
+  > - **OQ-P6-R1-7** (Web console's one-argument unsuspend fallback) → S-PW; note.
+  > - The third timing run over +5 % on each chain (+8.4 % / +5.6 %) → judge on your own 3-run median on a quiet machine; if your median > +5 % → P3.
+- D-OQ-P6-BATCH-1:
+  > - **D-OQ-P6-BATCH-1** — dispositions of `OWNER_QUEUE_P6.md` (7): (1) OQ-P6-3 → yes, `ops_get_user_suspension_v1` joins 028E class `ops_required` at P67-MERGE; (2) OQ-P6-5 → P67-MERGE writes the PC-OPS-3 runbook text (rotate the production push-dispatch secret: generate, set vault + function secret in the same window, verify one dispatch, retire the old) as a PC-IN operator step with PC-OPS-1/5; (3) OQ-P6-7 → confirmed: `event_count` = public Events open for discovery (published, not ended, not cancelled, public visibility), `has_wall` = user-facing wall exists (system wall excluded); names unchanged; (4) OQ-P6-8 → confirmed with one change: the feed price is the lowest **currently purchasable** price (respects the sales window and `purchase_open`), section overrides included, currency of that product, mixed currencies not merged (`mixed_currency` flag) — change at P67-MERGE; (5) OQ-P6-9 → confirmed, one-word names as is; (6) OQ-P6-10 → accepted as is (client shows the cover once `ready`); (7) OQ-P6-14 → accepted as the convention, **D-PLATFORM-CONTRACT-FORM-1**. No placeholder id D-OQ-P6-BATCH was ever recorded (P6-R1 only compiled the queue); record D-OQ-P6-BATCH-1 directly and note that in the record.
+  > The seven questions ruled (OWNER_QUEUE_P6.md, SHA-256 8722C954795148253D3BDA6BE1FA1032C25F9F343A71B7F89245BB8A069D0C2A; header line 7), verbatim:
+  > | Id | Question | Reviewer suggestion (review 93) | Affected packet |
+  > | OQ-P6-3 | Should `ops_get_user_suspension_v1` (the seventh Ops RPC, added by 202) join the 028E class `ops_required` next to the six P5 Ops RPCs? | Yes: it already refuses a non-Ops caller `OPS_REQUIRED` (P0001) (row `Q_seven_ops_rpcs_refuse_non_ops_OPS_REQUIRED_P0001`). | P6-B or the next Platform packet (028E state:202 class list + section 11) |
+  > | OQ-P6-5 | PC-OPS-3 is ruled but its runbook text is in no brief yet: which packet writes it? | none ("PC-OPS-3 is ruled; its runbook text is in no brief yet") | Packet C runbook (P6-B / P67-MERGE / the Packet C brief) |
+  > | OQ-P6-7 | Confirm the names and the counting rule of the `city_catalog` computed fields `event_count(city_catalog)` / `has_wall(city_catalog)` (public Events open for discovery, not the system wall). | none (behaviour shown: `D_city_counts` c1 = 2, `has_wall` c2 = true) | Mobile city list (S-FEED / D track); Platform if renamed |
+  > | OQ-P6-8 | Confirm the feed price semantics: the lowest active price including numeric section overrides, the currency of that product, mixed currencies not merged — and whether the price should respect the products' sales window (it does not today). | none; note: "the price ignores the sales window, as implemented" | Platform (`_event_feed_price_v1`), Mobile feed cards |
+  > | OQ-P6-9 | `_staff_guest_display_name_v1` gives a one-word name as is (no initial): confirm the staff guest-list form for one-word names. | none | Platform (check-in answer), Mobile scan screen |
+  > | OQ-P6-10 | Should `attach_poster_video_v1` refuse a cover time while the Event's own Stream asset is not yet `ready` (it accepts upload_pending / processing / ready)? | none (R93-9: accepted in upload_pending / processing / ready; no security finding) | Platform (199/202 cover write), Mobile cover picker |
+  > | OQ-P6-14 | Is the 202 contract-test form acceptable: static pins of bodies / grants / column lists plus run-time behaviour rows on both chains, instead of run-time contract tests? | Acceptable ("the run-time cases are behaviour rows run on both chains, 83 / 83"; after P6-R1: 114 / 114) | Test convention for later Platform packets |
+  > Note: no placeholder id D-OQ-P6-BATCH was ever recorded (P6-R1 only compiled the queue; run 1 of this brief stopped at Step 0 on it, STEP0_BLOCKED.md); D-OQ-P6-BATCH-1 is recorded directly.
+- D-PLATFORM-CONTRACT-FORM-1:
+  > Named in the brief (P6-ACCEPT brief §3 line 24, item 7), verbatim:
+  > (7) OQ-P6-14 → accepted as the convention, **D-PLATFORM-CONTRACT-FORM-1**.
+  > The question it answers (OWNER_QUEUE_P6.md line 15), verbatim:
+  > | OQ-P6-14 | Is the 202 contract-test form acceptable: static pins of bodies / grants / column lists plus run-time behaviour rows on both chains, instead of run-time contract tests? | Acceptable ("the run-time cases are behaviour rows run on both chains, 83 / 83"; after P6-R1: 114 / 114) | Test convention for later Platform packets |
+
+### Platform fee
+
+- D-PLATFORM-FEE-1:
+  > - **D-PLATFORM-FEE-1** — the platform commission is a setting, not code: `platform_fee_bps` (basis points) in the platform settings table, default **0**, changeable by Ops without a deploy; `payments-checkout-create` reads it at checkout time (`application_fee_amount`); 0 means no application fee. P67-MERGE verifies/implements; S-PW adds the Ops field later (post-launch acceptable). Rationale: launch without a company; enable the fee when the entity exists.
+
+Chains: D-G6-MINIMUMS-15 supersedes D-G6-MINIMUMS-14 (add-key note on -14); D-FEED-CURSOR-1 is R93-1 of D-R93-RATINGS; D-PLATFORM-CONTRACT-FORM-1 is item 7 of D-OQ-P6-BATCH-1. Review 99's D-KEEP-LOGS breach (one valueless lock-check output deleted, declared) accepted with a note; not to be repeated.
+
+Effects: P6 node p6_platform_20261021_p6_rulings "ACCEPTED (Owner) · 6ed3da7e · 202" (platform_accepted_head 6ed3da7e, scope 202), node pointer -> P67-MERGE; new node p67_merge_20261022_p6_accept "P67-MERGE" "RULED · awaiting brief" (the merge brief is issued by the Owner); AE track pointer -> P67-MERGE; global / S / D pointers unchanged (D-LEDGER-POINTERS-1); G6 proof leaf per D-G6-MINIMUMS-15 (G6 NOT_DONE); task statuses unchanged. PRODUCTION NOT_APPLIED for migrations 121–202. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-accept-20261022/OWNER_DECISIONS_P6_ACCEPT.md (SHA-256 FAD0CB71EF463CADF4A6342259271C4A91751B63F065019D37AB02B52B1BDC26)
