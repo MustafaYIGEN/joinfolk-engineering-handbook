@@ -83890,6 +83890,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; webhook legs of Stream and Stripe not proven (Edge E1, platform-only Stripe endpoint); the Stream ready state set by a labelled diagnostic call of the function's own RPC; PRODUCTION NOT_APPLIED for migrations 121-201"
+    },
+    {
+      "evidence_id": "EV-JF027-P6R1-REVIEW99-20261022",
+      "class": "INDEPENDENT_REVIEW+OWN_CHAIN_BOTH+TEST_ONLY_SUBSTITUTE_CHAIN+OWN_PROBES+POSTGREST_AS_CALLER+BEHAVIOUR_BATTERY_BOTH+TIMING_BOTH+028E_BATTERY_BOTH+CONTRACTS+FUNCTION_TESTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review99-20261022/INDEPENDENT_REVIEW_99.md",
+      "sha256": "1932511559DEF721F5C15D9B3F57707A5AF80A64ED9B7355BAFFFD6C3CF0757E",
+      "observed_at": "2026-10-22T09:42:45.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review99-20261022/scripts (P6-R1 harness ported by port_r99.py + edit_stack_up_r99.py + edit_lib_p_r99.py + edit_bench_r99.py + mirror_p6r1_r99.py: run_skip_r99.sh, run_sub_r99.sh, battery_028e_r1.sh (state + FULL=w / FULL=f), battery_behaviour_p6.sh, behaviour_cells_p6.py, battery_timing_p6.sh, timing_ab_v5_p6.sh x3 per chain, contracts_r1.sh, catalog_chains_r1.py, fn_frozen_r99.sh; own: r99/probe_cursor_r99_body.sql, r99/probe_cursor_r93_body.sql (review 93 unchanged), r99/probe_salestate_r99_body.sql, r99/probe_ops_notice_r99_body.sql, r99/run_probe_r99.sh, r99/rest_holder_r99.sh, r99/state202_rerun_r99.sh, r99/apply_editlog_r99.py, r99/dev13_rows_r99.sh, r99/dev14_plants_r99.sh; ledger_review99.py --dry-run first); logs under C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review99-20261022/logs",
+      "exit_code": 0,
+      "scope": "JF027-P6-R1 at Platform p6 6ed3da7e (46d02a6c + 6 commits); own disposable stacks r99-skip-* / r99-sub-* (stopped, not removed); p6-platform / p5-platform worktrees and Mobile d10-mobile 5d781858 read only; other sessions stacks not touched",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_99.md": "1D8AE7C97401CE8FD5AB8071E2C29523F151D49461FC1E8F5A94661C009068CA",
+        "VERDICT_R99.json": "9153F87945366C74615B906A63E302B8DA910F0BC8282B61F8CDC0E49855A7A6",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Procedural AI-session independence, 0 sub-agents; local disposable stacks only; the PostgREST proof uses minted HS256 JWTs (no GoTrue sign-in) and fixture rows inserted in replica mode; the machine was not perfectly quiet during timing (medians of 3); Cloudflare / Supabase stubbed in the function test"
     }
   ],
   "source_references": [
@@ -84381,8 +84401,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P6_R1_REPAIRED_REVIEW_99_NEXT_P_6ed3da7e",
-  "updated_at": "2026-10-22T08:24:20.000Z",
+  "execution_checkpoint": "JF027_P6R1_REVIEW99_PASS_AWAITING_OWNER_ACCEPTANCE_P_6ed3da7e",
+  "updated_at": "2026-10-22T09:42:45.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -84628,5 +84648,7 @@
   "updated_at_before_20261022_p6r1": "2026-10-22T01:29:04.000Z",
   "execution_checkpoint_before_20261022_p6r1": "JF027_P6_REVIEW93_REPAIR_REQUIRED_P_46d02a6c",
   "updated_at_before_20261022_p7_accept": "2026-10-22T02:27:33.000Z",
-  "updated_at_before_20261022_s_de_b_r2": "2026-10-22T07:21:34.000Z"
+  "updated_at_before_20261022_s_de_b_r2": "2026-10-22T07:21:34.000Z",
+  "updated_at_before_20261022_review99": "2026-10-22T08:24:20.000Z",
+  "execution_checkpoint_before_20261022_review99": "JF027_P6_R1_REPAIRED_REVIEW_99_NEXT_P_6ed3da7e"
 }

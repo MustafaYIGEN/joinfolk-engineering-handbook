@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-22T08:24:20.000Z",
+  "updated_at": "2026-10-22T09:42:45.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33921,6 +33921,13 @@
           "status": "OPEN",
           "reason": "JF027-S-DE-B-R2 (0 sub-agents): the Packet C rehearsal of runbook 53a8d79a on the staging clone, as postgres through the session pooler. Pre-train verified (fingerprint = S-DE-B-R1 final, 0 differences; head 20260917120027), fresh dump staging-pre-train-r2-20261022T073109Z.dump (87123D8D...1A12). Train #45-#201: 157/157 committed through apply_022s_migration.sh <n> (HOSTED=1 162-168), attempt 1 each, 0 server WARNINGs, wall-clock 10:26.9 (gates and operator steps included; slowest #178 9.56 s); 137-cleanup 280 backup rows (254 canonicalise / 26 clear / 10 events = the P7-R3 list); gates at their positions (G2 0 DRIFT_STOP, all POST_*; Packet C decision items 5: G1 36, G3 1, G4 42 / 6 / 35); PC-OPS-2 refused by hosted (55P02) = not applicable (ttl 6 h); job 8 target staging, unpaused; PC-OPS-5 ok. Post-train: head 20270218120000; 028E 81 PASS / 13 FAIL / 3 MANUAL = the MERGE_ITEMS set exactly; P7 preflight PASS (reservation search_path 4/4, mojibake 0); fingerprint ok; logins 3/3; RPCs 53/53; suspend / unsuspend ok. Signed playback: provider ready but the webhook / refresh path fails (Edge defect E1 in cloudflare-stream.ts), signed URLs 200 after a labelled diagnostic projection; deleted. Paid path: checkout_url, 4242 paid (headless Chrome), webhook not received (platform endpoint, Connect needed), payments-reconcile -> payments_apply_confirmed_payment_v1 -> paid -> ticket 508d1e0b; Ops unpublish -> notice + refund succeeded; audit 3 rows. Runbook fixes 14. Node S-DE STAGING_AT_201 · rehearsal 10:27 · playback NOT via webhook (Edge E1; signed 200 after a diagnostic projection) · paid path via reconcile (no Connect webhook; paid, ticket, refund) · runbook fixes 14, pointer S-DE-C; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-b-r2-20261022/TASK_RECORD_JF027_SDE_B_R2.md"
+        },
+        {
+          "at": "2026-10-22T09:42:45.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 99 of JF027-P6-R1 (Platform p6 6ed3da7e): PASS. P1 0 / P2 0 / P3 1 / P4 3: the R93-1..8 repairs are present and re-derived on own chains; R99-1 (P3, the Owner's rule for OQ-P6-R1-2) an invite-only Event's ticket holder outside its share group cannot read the Event (the events SELECT policy admits an entitlement only for ended / archived / cancelled Events) -> Mobile 'Etkinlik bulunamadı'; fix in 202 at P6-R2 (or P67-MERGE); R99-2..4 notes P6 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; P6 node pointer -> P6-ACCEPT; AE pointer unchanged (the brief); task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-202.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review99-20261022/INDEPENDENT_REVIEW_99.md"
         }
       ],
       "execution_subgates": [
@@ -52673,9 +52680,9 @@
         "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
       },
       "p6_platform_20261021_p6_rulings": {
-        "node": "P6 +p6 +review-93 +p6-r1",
-        "status": "REPAIRED · awaiting review 99",
-        "pointer": "REVIEW-99",
+        "node": "P6 +p6 +review-93 +p6-r1 +review-99",
+        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer": "P6-ACCEPT",
         "at": "2026-10-21T12:17:09.000Z",
         "date": "2026-10-21",
         "ruled_by": "JF027-P6-RULINGS (records track)",
@@ -52885,6 +52892,18 @@
           "next": "REVIEW-99",
           "see": "p6_r1_repaired_20261022_p6r1",
           "ae_pointer": "unchanged (P6; the P6-R1 brief: AE pointer unchanged)"
+        },
+        "node_before_20261022_review99": "P6 +p6 +review-93 +p6-r1",
+        "status_before_20261022_review99": "REPAIRED · awaiting review 99",
+        "pointer_before_20261022_review99": "REVIEW-99",
+        "reviewed_in_review99_20261022_review99": {
+          "at": "2026-10-22T09:42:45.000Z",
+          "verdict": "PASS",
+          "repair_items": [],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review99-20261022/INDEPENDENT_REVIEW_99.md",
+          "report_sha256": "1932511559DEF721F5C15D9B3F57707A5AF80A64ED9B7355BAFFFD6C3CF0757E",
+          "next": "P6-ACCEPT",
+          "see": "p6r1_independent_review99_20261022_review99"
         }
       },
       "d_8_r3_20261021_d_8_r3": {
@@ -54005,8 +54024,8 @@
         "date": "2026-10-22",
         "packet": "JF027-P6-R1 (AE track; implementer, repair after review 93: feed cursor order; sale_state siblings and leak; unsuspend reason; deno.lock; helper alignment; notice bypass)",
         "node": "+p6-r1",
-        "status": "REPAIRED · awaiting review 99",
-        "pointer": "REVIEW-99",
+        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer": "P6-ACCEPT",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/P6-R1.md (sha256 7EB484322609A0AC9269ACCC9E7BB4B376C42FC61927458A241CED888042A077)",
         "step0": "28/28 ruling ids of P6.md Step 0 defined in DECISIONS.md; FINDINGS_93.md sha256 = the brief's; the P6 node REPAIR_REQUIRED, pointer P6-R1; the P6-R1 rulings pending record (D-R93-RATINGS at P6-ACCEPT)",
@@ -54075,7 +54094,9 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121-202"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-202",
+        "status_before_20261022_review99": "REPAIRED · awaiting review 99",
+        "pointer_before_20261022_review99": "REVIEW-99"
       },
       "p7_platform_20261022_p7_accept": {
         "at": "2026-10-22T07:21:34.000Z",
@@ -54272,6 +54293,93 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
+      },
+      "p6r1_independent_review99_20261022_review99": {
+        "at": "2026-10-22T09:42:45.000Z",
+        "date": "2026-10-22",
+        "packet": "JF027-REVIEW-99 (AE track; independent review of JF027-P6-R1)",
+        "node": "+review-99",
+        "review": "independent review 99 of JF027-P6-R1 at Platform p6 6ed3da7e (46d02a6c + 37998380 / 2462263a / 09a00d13 / 54525f65 / 782600ad / 6ed3da7e; migration 202 20270219120000 edited in place) against the REVIEW-93 Step 0 rulings, the P6-R1 pending-record rulings (D-R93-RATINGS, D-FEED-CURSOR-1) and the Owner answers of the REVIEW-99 brief (202 edited in place, the products wrapper, OQ-P6-R1-1 / -2 / -7, timing); D-P7-OWNER-ACCEPTANCE recorded during the review (P7 not an input)",
+        "brief": "C:/dev/jf-briefs/REVIEW-99.md (sha256 54F9ACF00BF3ED56DE4A0E3613AE8FA6EB6FEB014B4386EF0570F14D0ED43C24)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-r1-20261022/TASK_RECORD_JF027_P6_R1.md (sha256 10FCA4BB18241F13956C34F864F423A3E46E5991881CD2A8AA9FD1A5743BCD47)",
+        "record_evidence_sha256": "02BD0FE09879B5EFD963FEA4C4786373DA7A0B7ADE8A72158C8A14BC7340CE06 (p6-r1-20261022/SHA256_EVIDENCE.txt)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review99-20261022/INDEPENDENT_REVIEW_99.md",
+        "report_sha256": "1932511559DEF721F5C15D9B3F57707A5AF80A64ED9B7355BAFFFD6C3CF0757E",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review99-20261022/FINDINGS_99.md",
+        "findings_sha256": "1D8AE7C97401CE8FD5AB8071E2C29523F151D49461FC1E8F5A94661C009068CA",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review99-20261022",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of P6, P6-R1 or review 93; 0 sub-agents (D-SUBAGENT-LIMIT); procedural AI-session independence, not an external professional audit",
+        "bound": "Independent review of P6-R1 on P6's base 9f872e3a with the V3 chains (D-P3-PROOF-2 as at P6); own stacks r99-skip-* / r99-sub-* from scratch, both DBs at 202 before any PostgREST; P7 not an input (P7-ACCEPT recorded by another session during the review)",
+        "verdict": "PASS",
+        "repair_items": [],
+        "items": {
+          "inputs": "HEAD 6ed3da7e = 46d02a6c + 6: yes; record sha match yes; evidence sha match yes; review93 FINDINGS match yes; git status clean",
+          "scope": "202 (27 logged edits + generated parts + one generated reader-audit row, R99-3) + pins 11 + lock/eol + docs + the tests / CI step P6-R1's brief names: yes; 121-201 identical: yes",
+          "cursor": "order (starts_at, id) on all pages: yes; ties straddling page sizes 2 and 7: yes; 200-row scan gaps 0 dups 0; review 93's probe 11/11 on w202 and f202, fails on 46d02a6c's 202",
+          "sale_state": "products yes (wrapper = 201 grants / SECURITY; renamed body = own 201 body on both chains); refusal leak 0 state words in 134 refusals (control w202old 48); 3 edges as the caller yes (90/90 authenticated rows per chain); invite-only holder: detail hidden, v5 not_found -> R99-1",
+          "ops_reason": "required yes; audit + suspension row yes; one-argument form gone yes",
+          "bypass": "muted + blocked + toggles off: content_moderated delivered yes; social control silenced yes",
+          "lock_eol": "frozen x2 lock unchanged yes; changed lock refused yes (2 variants); .gitattributes yes; eol LF yes (975 + 8 declared -text exact-byte blobs)",
+          "chains": "10-skip rc 0 reapply 0 (byte mirror, 118/10, EQUAL 9854); substitute PREIMAGE_DRIFT exit 2, neutralized rc 0 (EQUAL 10011); catalogues EQUAL except the skip-set with the CHAIN_BODY normalization judged ok; 028E 525/0/11/0 on both (537); new plants 8/8 caught, fail on 46d02a6c 8/8; contracts 159 / 1354 / 3 pre-existing identical; behaviour 1150 cells, regressions 0, 202 file 114/114",
+          "timing": "v5 median of 3: w +0.2 %, f -3.5 % (calls metric); cursor 21.99 vs first 40.75 ms (w), 20.34 vs 35.83 ms (f); T185 median of 3 max 129.9 ms (f202 buyer read)",
+          "pins": "state:202 11 changes = the changed bodies, every md5 matches on w202 / f202; lock_check pin = the preflight file, its tests pass; dev13 / dev14 still hold",
+          "deviations": "22 reviewed, none hides a failing row"
+        },
+        "findings": [
+          {
+            "id": "R99-1",
+            "proposed_rating": "P3",
+            "title": "Invite-only Event: a ticket holder outside the share group (a transferred ticket) gets an empty detail read through PostgREST (events_select_policy_v6 admits has_event_entitlement_v1 only for ended / archived / cancelled) while v5 answers ok / open_for_sales true / sale_state not_found and products not_found; Mobile shows 'Etkinlik bulunamadı' (D-CLOSED-SALE-1B covers cancelled only). Fix: P6-R2 in supabase/migrations/20270219120000_p6_additive.sql (policy successor + its _event_sale_state_v1 copy + the 028E state:202 pin), or P67-MERGE"
+          },
+          {
+            "id": "R99-2",
+            "proposed_rating": "P4",
+            "title": "The three ticket reads answer callers the events policy hides: v5 ok + products + open_for_sales true with sale_state not_found (holder outside the group); products rows to a stranger on a cancelled / draft Event (not_found) (OQ-P6-R1-3): the gate is wider than the detail read"
+          },
+          {
+            "id": "R99-3",
+            "proposed_rating": "P4",
+            "title": "202's diff = the 27 logged edits + generated header / image checks / pins + one generated function-body row not in the edit log (the reader audit v6 allowlist row of get_event_ticket_products_v1: REF_EVENTS -> CALLS_READER); record wording"
+          },
+          {
+            "id": "R99-4",
+            "proposed_rating": "P4",
+            "title": "Anon receives no server sale_state (42501 on all three reads); the Mobile helper's detail-only rule answers open on 10 Events the server rates closed (e.g. ended_at set, sales window ended); Mobile note (P6-R1 deviation 10)"
+          }
+        ],
+        "open_questions": [
+          "OQ-R99-1 (R99-1): which holders does the events SELECT policy admit while an invite-only Event is published / live: a valid ticket only, or any entitlement (gift reservation, participant)?",
+          "OQ-R99-2 (R99-2, OQ-P6-R1-3): align the gate of v5 / sessions / products to the detail read (refuse a caller the events policy hides), or the policy to the gate?"
+        ],
+        "answers_to_record_oqs": {
+          "OQ-P6-R1-1": "note only (Owner: moot, the 10-skip chain retires at P67-MERGE, D-PROOF-V4-CHAINS now recorded); review 99 built its 10-skip chain from the byte mirror (p5-platform bytes + the blobs changed 9f872e3a..6ed3da7e): 118 applied / 10 skipped",
+          "OQ-P6-R1-2": "answered with evidence (PostgREST as the holder, both chains): detail hidden, v5 not_found -> R99-1 (P3)",
+          "OQ-P6-R1-3": "needs Owner; evidence: products answers stranger 06 rows with sale_state not_found on the cancelled e6 / draft e7 (probe_salestate_{w,f}202); reviewer: decide with R99-1 (OQ-R99-2)",
+          "OQ-P6-R1-4": "needs Owner; evidence: the events.event_state CHECK allows draft / published / live / ended / archived; is_live = event_state live is 201's live-first key; reviewer: keep",
+          "OQ-P6-R1-5": "needs Owner; evidence: the warning is the neutralizer rewriting RAISE EXCEPTION inside the check's literal (f202's body has the real RAISE EXCEPTION; the U99 rows pass on f202); reviewer: teach the neutralizer to leave string literals alone, or moot if the substitute chain retires at P67-MERGE",
+          "OQ-P6-R1-6": "answered with evidence: events has no cancelled_at / removed_by_ops columns; ops_unpublish_event_v1 sets status cancelled together with ops_unpublished_at, so server and helper agree on every reachable row (90 / 90 authenticated rows per chain); the helper may also read ops_unpublished_at (authenticated-readable)",
+          "OQ-P6-R1-7": "answered: S-PW note; the one-argument form is gone (42883), the Web fallback cannot land; always send p_reason"
+        },
+        "deviations_of_this_review": [
+          "10-skip chain from the byte mirror (declared; review 93's method)",
+          "first w202 / f202 state rows cut by own concurrent clones: NOT_COUNTED, re-run on private clones",
+          "PostgREST fixture's first f run read the wrong line range: NOT_COUNTED",
+          "behaviour cells first computed before SUITES_DONE: NOT_COUNTED, recomputed",
+          "HEAD's 202 behaviour file on w202old aborts: NOT_COUNTED; own probes carry the pre-fix evidence",
+          "D-KEEP-LOGS breach: one meaningless lock-check output (rc=0) deleted before the record; declared",
+          "batteries / probes / dev13-14 concurrent (not timed); timing alone afterwards; another session's spw-* stack up during timing (bench recorded); T185 judged on the median of 3 runs",
+          "stacks r99-* stopped, not removed"
+        ],
+        "stacks": "r99-skip-* (6430x) / r99-sub-* (6431x) and r99-{w,f}-rest stopped, not removed (PostgREST only after both DBs were at 202, on fixture clones)",
+        "item_states": {
+          "P6": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE"
+        },
+        "ae_pointer": "unchanged (the brief)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-202",
+        "jf027_verified": false
       }
     },
     {
@@ -133750,7 +133858,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P6_R1_REPAIRED_REVIEW_99_NEXT_P_6ed3da7e",
+  "execution_checkpoint": "JF027_P6R1_REVIEW99_PASS_AWAITING_OWNER_ACCEPTANCE_P_6ed3da7e",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -137577,6 +137685,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-DE-B-R2 brief; pending-record Owner rulings D-SDE-B2-REHEARSAL / -STOP / -GATES as given; 0 sub-agents)",
       "reason": "JF027-S-DE-B-R2 (0 sub-agents): the Packet C rehearsal of runbook 53a8d79a on the staging clone, as postgres through the session pooler. Pre-train verified (fingerprint = S-DE-B-R1 final, 0 differences; head 20260917120027), fresh dump staging-pre-train-r2-20261022T073109Z.dump (87123D8D...1A12). Train #45-#201: 157/157 committed through apply_022s_migration.sh <n> (HOSTED=1 162-168), attempt 1 each, 0 server WARNINGs, wall-clock 10:26.9 (gates and operator steps included; slowest #178 9.56 s); 137-cleanup 280 backup rows (254 canonicalise / 26 clear / 10 events = the P7-R3 list); gates at their positions (G2 0 DRIFT_STOP, all POST_*; Packet C decision items 5: G1 36, G3 1, G4 42 / 6 / 35); PC-OPS-2 refused by hosted (55P02) = not applicable (ttl 6 h); job 8 target staging, unpaused; PC-OPS-5 ok. Post-train: head 20270218120000; 028E 81 PASS / 13 FAIL / 3 MANUAL = the MERGE_ITEMS set exactly; P7 preflight PASS (reservation search_path 4/4, mojibake 0); fingerprint ok; logins 3/3; RPCs 53/53; suspend / unsuspend ok. Signed playback: provider ready but the webhook / refresh path fails (Edge defect E1 in cloudflare-stream.ts), signed URLs 200 after a labelled diagnostic projection; deleted. Paid path: checkout_url, 4242 paid (headless Chrome), webhook not received (platform endpoint, Connect needed), payments-reconcile -> payments_apply_confirmed_payment_v1 -> paid -> ticket 508d1e0b; Ops unpublish -> notice + refund succeeded; audit 3 rows. Runbook fixes 14. Node S-DE STAGING_AT_201 · rehearsal 10:27 · playback NOT via webhook (Edge E1; signed 200 after a diagnostic projection) · paid path via reconcile (no Connect webhook; paid, ticket, refund) · runbook fixes 14, pointer S-DE-C; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201."
+    },
+    {
+      "at": "2026-10-22T09:42:45.000Z",
+      "kind": "JF027_P6R1_REVIEW99_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 99 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-99 verdict PASS on JF027-P6-R1 (Platform p6 6ed3da7e); the P6 node only (D-LEDGER-POINTERS-1), AE / global / S / D pointers kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-202."
     }
   ],
   "delegated_decision_policy": {
@@ -156000,6 +156118,36 @@
       "track": "AE",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-accept-20261022/OWNER_DECISIONS_P7_ACCEPT.md",
       "record_sha256": "642156A0680D889DB17E79F2BA9EF3E8C1F0462893FB43497C7A1CEB602B7CA4"
+    },
+    {
+      "id": "D-027-P6R1-REVIEW99",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "at": "2026-10-22T09:42:45.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "AE",
+      "findings": [
+        {
+          "id": "R99-1",
+          "proposed_rating": "P3",
+          "title": "Invite-only Event: a ticket holder outside the share group (a transferred ticket) gets an empty detail read through PostgREST (events_select_policy_v6 admits has_event_entitlement_v1 only for ended / archived / cancelled) while v5 answers ok / open_for_sales true / sale_state not_found and products not_found; Mobile shows 'Etkinlik bulunamadı' (D-CLOSED-SALE-1B covers cancelled only). Fix: P6-R2 in supabase/migrations/20270219120000_p6_additive.sql (policy successor + its _event_sale_state_v1 copy + the 028E state:202 pin), or P67-MERGE"
+        },
+        {
+          "id": "R99-2",
+          "proposed_rating": "P4",
+          "title": "The three ticket reads answer callers the events policy hides: v5 ok + products + open_for_sales true with sale_state not_found (holder outside the group); products rows to a stranger on a cancelled / draft Event (not_found) (OQ-P6-R1-3): the gate is wider than the detail read"
+        },
+        {
+          "id": "R99-3",
+          "proposed_rating": "P4",
+          "title": "202's diff = the 27 logged edits + generated header / image checks / pins + one generated function-body row not in the edit log (the reader audit v6 allowlist row of get_event_ticket_products_v1: REF_EVENTS -> CALLS_READER); record wording"
+        },
+        {
+          "id": "R99-4",
+          "proposed_rating": "P4",
+          "title": "Anon receives no server sale_state (42501 on all three reads); the Mobile helper's detail-only rule answers open on 10 Events the server rates closed (e.g. ended_at set, sales window ended); Mobile note (P6-R1 deviation 10)"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review99-20261022/INDEPENDENT_REVIEW_99.md"
     }
   ],
   "scope_dispositions": [
@@ -156095,7 +156243,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-r1-20261022/TASK_RECORD_JF027_P6_R1.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review99-20261022/INDEPENDENT_REVIEW_99.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -265603,6 +265751,14 @@
       "kind": "STAGING_RECORDED",
       "detail": "S-DE-B-R2 STAGING_AT_201 (Packet C rehearsal 157/157, 10:27); node S-DE pointer S-DE-C; track pointers and execution checkpoint unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-b-r2-20261022/TASK_RECORD_JF027_SDE_B_R2.md"
+    },
+    {
+      "at": "2026-10-22T09:42:45.000Z",
+      "previous": "JF027_P6_R1_REPAIRED_REVIEW_99_NEXT_P_6ed3da7e",
+      "current": "JF027_P6R1_REVIEW99_PASS_AWAITING_OWNER_ACCEPTANCE_P_6ed3da7e",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 99 of JF027-P6-R1 at Platform p6 6ed3da7e: PASS; P6 node pointer P6-ACCEPT; AE / global / S / D pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review99-20261022/INDEPENDENT_REVIEW_99.md"
     }
   ],
   "next_checkpoint": {
@@ -282316,5 +282472,8 @@
   "checkpoint_evidence_before_20261022_p6r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review93-20261021/INDEPENDENT_REVIEW_93.md",
   "updated_at_before_20261022_p6r1": "2026-10-22T01:29:04.000Z",
   "updated_at_before_20261022_p7_accept": "2026-10-22T02:27:33.000Z",
-  "updated_at_before_20261022_s_de_b_r2": "2026-10-22T07:21:34.000Z"
+  "updated_at_before_20261022_s_de_b_r2": "2026-10-22T07:21:34.000Z",
+  "execution_checkpoint_before_20261022_review99": "JF027_P6_R1_REPAIRED_REVIEW_99_NEXT_P_6ed3da7e",
+  "checkpoint_evidence_before_20261022_review99": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-r1-20261022/TASK_RECORD_JF027_P6_R1.md",
+  "updated_at_before_20261022_review99": "2026-10-22T08:24:20.000Z"
 }
