@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-22T00:23:10.000Z",
+  "updated_at": "2026-10-22T01:29:04.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33893,6 +33893,13 @@
           "status": "OPEN",
           "reason": "Independent review 97 of JF027-D-10 phase 2 (Mobile d10 5d781858, on the final P5 p5-platform 04aea419): PASS. Every brief row reproduces on the reviewer's own r97-* stack (final P5 04aea419, worlds rebuilt from d8wt0: plant removed, 197-200, P6 plants on the P6 world): matrix 52/52; closed reason ended / sales-closed with one select=* detail read per screen open (24/24 opens, reviewer's count); session badge 3/3; Home empty light + dark 4/4 (contrast 18.13 / 15.55); no reminder bell; R96-1 4/4 (denied copy never sampled; the same row 0/4 on eacef31d); R4 rows R94-1 5/5 (+ reviewer's port 10/10 x4, return-to 7/7, guest CTA 2/2), R94-2 3/3, offline 4/4, loaders 6/6; free-tier pin fails both mutants; proofs unit 103/103, suite 959/959 (archive 947/959, same 12 as base), behaviour 22/24 + 10/10, e2e 10/10 x2, narrow 18/18 x3 (0 blank), export iOS + Android, frozen install exit 0. One P3 outside D-10 scope (Home failed-load view unreadable in light mode, pre-existing; OQ-D10-4) and two P4 notes. D-10 node -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE, node pointer D-10-ACCEPT; track pointers unchanged (D-LEDGER-POINTERS-1); task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-201.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review97-20261022/INDEPENDENT_REVIEW_97.md"
+        },
+        {
+          "at": "2026-10-22T01:29:04.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 98 of JF027-P7-R3 (Platform p7 53a8d79a = 910ea88a + 5; own r98-* stacks; own traced V4 walk with every guard softened; 0 sub-agents): PASS (P1 0, P2 0, P3 0, P4 4). Scope 11 migrations / 26 class a literals, #1..#44 44/44, P6 untouched; 26/26 present; own re-derivation of all 1,731 class a rows: 0 mismatches (first applies 0 guard refusals; re-runs only #55 / #56 by design); repin_apply refuses the bad row; reapply 157/157, 0 refusals, #55 / #56 verified present only with the pinned post-image (altered body / dropped column -> exit 2; without REAPPLY the refusal stands); gate 2 copy before #121 no DRIFT_STOP, gates 1/3/4 = review 95; fingerprints 176/176 32 hex; planted warning counted; loader substitute refused (in-container hash); full V4 postgres 157/157, 0 stops, 0 warnings measured; drift #87 / #164 exit 2 unchanged; refusals 4/4; 028E 81 / 13 = MERGE_ITEMS; plants 4/4; contracts 1,316 / 1,308 / 3; 26 cleared values file:///. Node P7 +review-98, pointer P7-ACCEPT; AE pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-201.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review98-20261022/INDEPENDENT_REVIEW_98.md"
         }
       ],
       "execution_subgates": [
@@ -53911,6 +53918,53 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-201",
         "jf027_verified": false
+      },
+      "p7_platform_20261022_review98": {
+        "at": "2026-10-22T01:29:04.000Z",
+        "date": "2026-10-22",
+        "packet": "JF027-REVIEW-98 (AE track; independent review of P7-R3)",
+        "node": "P7 +review-98",
+        "status": "PASS (review 98: P1 0, P2 0, P3 0, P4 4) · awaiting P7-ACCEPT",
+        "pointer": "P7-ACCEPT",
+        "reviewer": "one AI session, clean (no part in P7-R1 / P7-R2 / P7-R3 / review 95), 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/REVIEW-98.md (sha256 178FCA5BC18EE9E935BF81DEAE6FF7D35294FAD27D9C2DF61781D6B921205B22)",
+        "step0": "16/16 recorded ruling ids in DECISIONS.md; 17/17 pending-record P7 rulings in their briefs; OQ-P7-R3-1..3 Owner answers binding; P7-R3 record 0EB9811F... and evidence 54DEFA21... match; FINDINGS_95 29EEBAC9... match; V4 dump 2b29c66f... match",
+        "reviewed_head": "p7-platform 53a8d79a = 910ea88a + 5 (0b701065, 31657d7b, 52816fb1, c8c4ff76, 53a8d79a); proof commit c8c4ff76 -> 53a8d79a doc-only",
+        "scope": "11 migrations in #45..#201 (87, 88, 102, 103, 109, 112, 162..166), 26 class a literal swaps, 0 hunks outside; #1..#44 identical 44/44; P6 files untouched; identity pins re-synced (R98-4)",
+        "r95_1": "26/26 present; own fresh V4-as-postgres traced walk (every DO-block guard softened): 1,731 class a rows, 0 mismatches (REPIN_AUDIT_98.csv); sweep of every literal explained; repin_apply.mjs refuses review 95 bad row, writes nothing",
+        "r95_2": "reapply 157/157, 0 refusals; #55 / #56 verified present only with the pinned post-image; altered body / dropped column -> exit 2; without REAPPLY the ALREADY_PRESENT refusal stands (exit 2)",
+        "r95_3": "gate 2 Packet C copy = original + one pin; before #121 all PRE_*, 0 DRIFT_STOP; after #123 all POST_*; gates 1/3/4 and gate 2 after #123 = review 95 line sets; runbook points to the copy",
+        "harness": "fingerprints #45..#131 176/176 32 hex (full chain), 0 FINGERPRINT_UNAVAILABLE; planted RAISE WARNING counted 1 (exit 2); 150 files own BEGIN = documented 25001, nothing after a file COMMIT, Packet C path same shape (the runbook is the apply path); loader substitute refused (in-container sha), correct dump loaded and hashed in the container",
+        "chains_v4": "full postgres --reapply 157/157, 0 stops, 0 warnings (measured), 25001 150, notices 654, 52:42 on a shared host (attempt time 3:48 / re-run 3:51); drift #87 JF010_AUTHORITY_PREIMAGE_DRIFT and #164 JF028D3BE_PREIMAGE_DRIFT exit 2 catalogue unchanged; unplanted 0; refusals 4/4 (+ role exit 6)",
+        "028e_state201": "81 PASS / 13 FAIL / 3 other (97); failing = MERGE_ITEMS.md rows 1..13; P7 preflight 12/0; plants 4/4",
+        "contracts": "1,316 tests, 1,308 pass, the same 3 fail as 910ea88a",
+        "item_137": "backup 280 (254 / 26); 26 cleared prior values all file:///; 10 events = notice (8 drafts no snapshot, 2 archived with snapshot flagged); snapshot url unchanged V4 -> #201",
+        "deviations_reviewed": "6; hiding a failing check: none",
+        "findings": [
+          "R98-1 (proposed P4): repin_apply.mjs refuses review 95's bad row (value from #145 into #87, nothing written) but trusts the row's declared source_n (a mislabelled row passes); the protection is the re-derivation (0 mismatches)",
+          "R98-2 (proposed P4): evidence accuracy: the bridge's \"477/477 fingerprints\" is not derivable from an evidence file (proof runbook.log: 176 at #45..#131, all 32 hex); REPIN_AUDIT_R3.csv line column = P7-R1 edit-time lines for 152 rows (values correct)",
+          "R98-3 (proposed P4): the chain.sh warnings total sums first applies only (re-run counts per row, all 0; #55 / #56 re-runs unmeasured by design); a planted warning is counted 1",
+          "R98-4 (proposed P4): the diff also re-syncs identity pins (manifest 11 sha, 5 HOSTED variants, 2 contract tests), all consistent; no action"
+        ],
+        "open_questions": [
+          "OQ-R98-1"
+        ],
+        "earlier_open_questions": "OQ-P7-R3-1..3 answered by the Owner (REVIEW-98 brief); OQ-R95-1..4 answered in the P7-R3 record",
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1); AE pointer unchanged",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review98-20261022/INDEPENDENT_REVIEW_98.md",
+        "report_sha256": "33168B7D486A938799AAB70C53A4E39F6D389DD1455444B66F302BFB8C271C4E",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review98-20261022/FINDINGS_98.md",
+        "findings_sha256": "A6397FEAE076389CB6424FD5FDF0CF2D3943C215D9D244269995388B4BFD6261",
+        "verdict_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review98-20261022/VERDICT_R98.json",
+        "verdict_sha256": "C997BA8EB35E29A405F1D6EE5B554C4658775CA97A35BF0018E02E5EA5C53F29",
+        "repin_audit_98_csv_sha256": "9A46A582D5C31A2BFC339DF080C4724DD6A9C54D3117D6CDB60BD08FBB468E66",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review98-20261022/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "next": "P7-ACCEPT (Owner): record the pending P7 rulings incl. D-R95-RATINGS; R98-1..4 notes; reviewer PASS is not closure",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
       }
     },
     {
@@ -137174,6 +137228,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 97 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-97 verdict PASS on JF027-D-10 phase 2 (Mobile d10 5d781858): the D-10 node only (+review-97, pointer D-10-ACCEPT); track pointers unchanged (D-LEDGER-POINTERS-1); records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-201."
+    },
+    {
+      "at": "2026-10-22T01:29:04.000Z",
+      "kind": "JF027_P7_REVIEW98_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "INDEPENDENT REVIEWER (REVIEW-98 brief; 0 sub-agents); ratings proposed, the Owner rules",
+      "reason": "Independent review 98 of JF027-P7-R3 (Platform p7 53a8d79a = 910ea88a + 5; own r98-* stacks; own traced V4 walk with every guard softened; 0 sub-agents): PASS (P1 0, P2 0, P3 0, P4 4). Scope 11 migrations / 26 class a literals, #1..#44 44/44, P6 untouched; 26/26 present; own re-derivation of all 1,731 class a rows: 0 mismatches (first applies 0 guard refusals; re-runs only #55 / #56 by design); repin_apply refuses the bad row; reapply 157/157, 0 refusals, #55 / #56 verified present only with the pinned post-image (altered body / dropped column -> exit 2; without REAPPLY the refusal stands); gate 2 copy before #121 no DRIFT_STOP, gates 1/3/4 = review 95; fingerprints 176/176 32 hex; planted warning counted; loader substitute refused (in-container hash); full V4 postgres 157/157, 0 stops, 0 warnings measured; drift #87 / #164 exit 2 unchanged; refusals 4/4; 028E 81 / 13 = MERGE_ITEMS; plants 4/4; contracts 1,316 / 1,308 / 3; 26 cleared values file:///. Node P7 +review-98, pointer P7-ACCEPT; AE pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-201."
     }
   ],
   "delegated_decision_policy": {
@@ -264816,6 +264880,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 97 of JF027-D-10 phase 2 at Mobile d10 5d781858: PASS; D-10 node pointer D-10-ACCEPT; execution checkpoint and track pointers unchanged (D-LEDGER-POINTERS-1)",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review97-20261022/INDEPENDENT_REVIEW_97.md"
+    },
+    {
+      "at": "2026-10-22T01:29:04.000Z",
+      "previous": "JF027_P6_REVIEW93_REPAIR_REQUIRED_P_46d02a6c",
+      "current": "JF027_P6_REVIEW93_REPAIR_REQUIRED_P_46d02a6c",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "P7 +review-98 PASS (P1 0, P2 0, P3 0, P4 4); node pointer P7-ACCEPT; track pointers and execution checkpoint unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review98-20261022/INDEPENDENT_REVIEW_98.md"
     }
   ],
   "next_checkpoint": {
@@ -281522,5 +281594,6 @@
   "checkpoint_evidence_before_20261022_review93": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-platform-20261021/TASK_RECORD_JF027_P6.md",
   "updated_at_before_20261022_review93": "2026-10-21T22:02:04.000Z",
   "updated_at_before_20261022_p7_r3": "2026-10-21T22:22:44.000Z",
-  "updated_at_before_20261022_review97": "2026-10-21T23:44:27.000Z"
+  "updated_at_before_20261022_review97": "2026-10-21T23:44:27.000Z",
+  "updated_at_before_20261022_review98": "2026-10-22T00:23:10.000Z"
 }

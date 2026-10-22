@@ -4885,3 +4885,11 @@ D-8 ACCEPTED (Owner) at Mobile d8 7238b028 (D-8 + R1 + R2 + R3; D-8-OWNER-ACCEPT
 - R97-3 (proposed P4): Phase-2 proof gaps in the implementer's runners (return-to 4 of 7 targets, no guest CTA row, H1 light only, sessions as two rows, request count by unit test only); the reviewer's runners cover each row and all pass
 - Open questions: OQ-R97-1 (R97-1): fix Home's failed-load view in the S-DE-C Mobile pass before TestFlight (tone from the app scheme, as D-10 did for the empty state; recommended), or carry it to the post-launch register?
 - Track pointers unchanged (D-LEDGER-POINTERS-1). Report: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review97-20261022/INDEPENDENT_REVIEW_97.md (SHA-256 096B149D30D3DF6D372EED947CB054FF29F8752A7B517664D7F61541E576D62C); evidence C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review97-20261022. PRODUCTION NOT_APPLIED for migrations 121-201.
+
+# HANDOFF - JF-CLOSE-027 independent review 98 of JF027-P7-R3 (AE track, P7 node, 2026-10-22)
+
+- Verdict: PASS (P1 0, P2 0, P3 0, P4 4). R95-1: 26/26 literals present; own re-derivation of all 1,731 class a rows on a fresh V4-as-postgres traced walk: 0 mismatches; every guard row evaluated: 0 refusals on first apply, re-run only #55 / #56 by design.
+- R95-2: reapply 157/157, 0 refusals; #55 / #56 verified present only with the pinned post-image (altered -> exit 2; without REAPPLY the refusal stands). R95-3: gate 2 copy clean before #121; gates 1/3/4 = review 95. R95-4/5/6 fixed and demonstrated.
+- Chains V4 postgres: full 157/157, 0 stops, 0 warnings measured; drift #87 / #164 exit 2 catalogue unchanged; refusals 4/4; 028E 81 / 13 = MERGE_ITEMS; plants 4/4; contracts 1,316 / 1,308 / 3.
+- P4 notes: R98-1 writer trusts declared source_n; R98-2 "477" and CSV line column not traceable; R98-3 warnings total = first applies; R98-4 identity-pin files in the diff.
+- Node P7 -> PASS (+review-98), pointer P7-ACCEPT; AE and all track pointers unchanged. Report C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review98-20261022/INDEPENDENT_REVIEW_98.md (SHA-256 33168B7D486A938799AAB70C53A4E39F6D389DD1455444B66F302BFB8C271C4E); evidence C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review98-20261022. PRODUCTION NOT_APPLIED for migrations 121-201.
