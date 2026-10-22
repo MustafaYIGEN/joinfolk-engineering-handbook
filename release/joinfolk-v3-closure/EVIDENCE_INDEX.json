@@ -83870,6 +83870,26 @@
         "SHA256_EVIDENCE.txt": "written after this record"
       },
       "limitations": "records only; no repository other than the handbook ledger touched (p7-platform / p6-platform rev-parse, log, diff --name-only, show, merge-base only); procedural AI-session independence, not an external audit; PRODUCTION NOT_APPLIED for migrations 121–201"
+    },
+    {
+      "evidence_id": "EV-JF027-S-DE-B-R2-20261022",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-b-r2-20261022/TASK_RECORD_JF027_SDE_B_R2.md",
+      "sha256": "5793D26DD8BC0094A0D846F3ED3CC03351AADCAF8E5F5E1D36AC0ACA458DC828",
+      "observed_at": "2026-10-22T08:24:20.000Z",
+      "status": "STAGING_AT_201",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "s-de-b-r2-20261022/scripts: preflight_r2.sql, fingerprint.sql, clone_catalogue.sql, catalogue_objects.sql, train_r2.sh (apply_022s_migration.sh <n> per migration), ops_after_198.sh, cron_target_check.sql, post_train.sh, rpc_presence.sql, login_probe.py, stream_probe.py, paid_path.py, pay_4242.cjs, ops_probe.py, paid_candidates.sql, secret_scan.py, ledger_sdebr2.py (--dry-run first); pg_dump / psql 17.11 (docker postgres:17); playwright-core + local Chrome (headless)",
+      "exit_code": 0,
+      "scope": "JF027-S-DE-B-R2 (staging clone joinfolk-staging; Platform p7 53a8d79a, git archive LF copy; functions 04aea419)",
+      "verdict": "STAGING_AT_201",
+      "files": {
+        "TASK_RECORD_JF027_SDE_B_R2.md": "5793D26DD8BC0094A0D846F3ED3CC03351AADCAF8E5F5E1D36AC0ACA458DC828",
+        "RUNBOOK_FIXES.md": "3F5638D3751B4B600B5B7682BDB612434BA262EE4032A44378D568D2ACFA9B44",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; webhook legs of Stream and Stripe not proven (Edge E1, platform-only Stripe endpoint); the Stream ready state set by a labelled diagnostic call of the function's own RPC; PRODUCTION NOT_APPLIED for migrations 121-201"
     }
   ],
   "source_references": [
@@ -84362,7 +84382,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P6_R1_REPAIRED_REVIEW_99_NEXT_P_6ed3da7e",
-  "updated_at": "2026-10-22T07:21:34.000Z",
+  "updated_at": "2026-10-22T08:24:20.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -84607,5 +84627,6 @@
   "updated_at_before_20261022_review98": "2026-10-22T00:23:10.000Z",
   "updated_at_before_20261022_p6r1": "2026-10-22T01:29:04.000Z",
   "execution_checkpoint_before_20261022_p6r1": "JF027_P6_REVIEW93_REPAIR_REQUIRED_P_46d02a6c",
-  "updated_at_before_20261022_p7_accept": "2026-10-22T02:27:33.000Z"
+  "updated_at_before_20261022_p7_accept": "2026-10-22T02:27:33.000Z",
+  "updated_at_before_20261022_s_de_b_r2": "2026-10-22T07:21:34.000Z"
 }

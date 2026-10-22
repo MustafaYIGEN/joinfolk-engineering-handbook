@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-22T07:21:34.000Z",
+  "updated_at": "2026-10-22T08:24:20.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33914,6 +33914,13 @@
           "status": "OPEN",
           "reason": "JF027-P7-ACCEPT recorded (27 Owner decisions: D-P7-OWNER-ACCEPTANCE, D-SDE-B-RESULT, D-SDE-B-RERUN, D-SDE-B-TRAIN-1, D-PREIMAGE-2, D-PREIMAGE-3, D-MOJIBAKE-1, D-PROOF-BASELINE-V4, D-HOSTED-PRIV-1, D-TRAIN-RUNBOOK-1, D-HARDENED-1, D-137-CLEANUP, D-SDE-B-RATINGS, D-REPIN-1, D-CHAIN-ROLE-1, D-FILE-IDENTITY-2, D-137-CLEANUP-2, D-REPIN-1b, D-PROOF-V4-CHAINS, D-137-CLEANUP-3, D-OQ-P7-ANSWERS-1, D-R95-RATINGS, D-OQ-P7-R2-ANSWERS-1, D-R98-RATINGS, PC-OPS-5, D-G6-MINIMUMS-14, D-OWNER-QUEUE-P7): P7 (+R1, R2, R3) ACCEPTED (Owner) at Platform p7 53a8d79a, the never-applied train #45-#201 re-pinned on Baseline V4 and applicable to production as it is, on the S-DE-B / S-DE-B-R1 / P7 / P7-R1 / P7-R2 / P7-R3 records, review 95 (REPAIR_REQUIRED) and review 98 PASS; R98-1..4 P4 carried; G6 -> D-G6-MINIMUMS-14 (train 53a8d79a, 202 p6 pending, Packet C head = P67-MERGE; no single Platform head yet carries both; G6 NOT_DONE); 2 OQs queued for D-OWNER-QUEUE-P7 (P67-MERGE rulings); POST_LAUNCH.md +4; P7 node pointer -> P67-MERGE; AE / global / S / D pointers unchanged; task status unchanged; PRODUCTION NOT_APPLIED for migrations 121–201.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-accept-20261022/OWNER_DECISIONS_P7_ACCEPT.md"
+        },
+        {
+          "at": "2026-10-22T08:24:20.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-S-DE-B-R2 (0 sub-agents): the Packet C rehearsal of runbook 53a8d79a on the staging clone, as postgres through the session pooler. Pre-train verified (fingerprint = S-DE-B-R1 final, 0 differences; head 20260917120027), fresh dump staging-pre-train-r2-20261022T073109Z.dump (87123D8D...1A12). Train #45-#201: 157/157 committed through apply_022s_migration.sh <n> (HOSTED=1 162-168), attempt 1 each, 0 server WARNINGs, wall-clock 10:26.9 (gates and operator steps included; slowest #178 9.56 s); 137-cleanup 280 backup rows (254 canonicalise / 26 clear / 10 events = the P7-R3 list); gates at their positions (G2 0 DRIFT_STOP, all POST_*; Packet C decision items 5: G1 36, G3 1, G4 42 / 6 / 35); PC-OPS-2 refused by hosted (55P02) = not applicable (ttl 6 h); job 8 target staging, unpaused; PC-OPS-5 ok. Post-train: head 20270218120000; 028E 81 PASS / 13 FAIL / 3 MANUAL = the MERGE_ITEMS set exactly; P7 preflight PASS (reservation search_path 4/4, mojibake 0); fingerprint ok; logins 3/3; RPCs 53/53; suspend / unsuspend ok. Signed playback: provider ready but the webhook / refresh path fails (Edge defect E1 in cloudflare-stream.ts), signed URLs 200 after a labelled diagnostic projection; deleted. Paid path: checkout_url, 4242 paid (headless Chrome), webhook not received (platform endpoint, Connect needed), payments-reconcile -> payments_apply_confirmed_payment_v1 -> paid -> ticket 508d1e0b; Ops unpublish -> notice + refund succeeded; audit 3 rows. Runbook fixes 14. Node S-DE STAGING_AT_201 · rehearsal 10:27 · playback NOT via webhook (Edge E1; signed 200 after a diagnostic projection) · paid path via reconcile (no Connect webhook; paid, ticket, refund) · runbook fixes 14, pointer S-DE-C; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-b-r2-20261022/TASK_RECORD_JF027_SDE_B_R2.md"
         }
       ],
       "execution_subgates": [
@@ -54204,6 +54211,67 @@
         "production": "PRODUCTION NOT_APPLIED for migrations 121–201",
         "pass_is_not_closure": "implementer and reviewer PASS were not closure; D-P7-OWNER-ACCEPTANCE is",
         "task_status_note": "JF-CLOSE-027 stays OPEN"
+      },
+      "s_de_20261022_s_de_b_r2": {
+        "at": "2026-10-22T08:24:20.000Z",
+        "date": "2026-10-22",
+        "packet": "JF027-S-DE-B-R2 (S track; staging phase B second run = the Packet C rehearsal of runbook 53a8d79a)",
+        "node": "S-DE +s-de-b-r2",
+        "status": "STAGING_AT_201 · rehearsal 10:27 · playback NOT via webhook (Edge E1; signed 200 after a diagnostic projection) · paid path via reconcile (no Connect webhook; paid, ticket, refund) · runbook fixes 14",
+        "pointer": "S-DE-C",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT); staging-only credentials",
+        "brief": "C:/dev/jf-briefs/S-DE-B-R2.md (sha256 7686EA393B41E3F5258FE0843EA7961980AC1C44210206D6F28C06C18515F50B)",
+        "step0": "P7 ACCEPTED at 53a8d79a in the ledger; 28/28 ruling ids present in DECISIONS.md; pending-record Owner rulings D-SDE-B2-REHEARSAL / -STOP / -GATES applied as written",
+        "staging": {
+          "pre_train_verified": "yes (fingerprint = S-DE-B-R1 final, 0 differences; 4,055 identities; head 20260917120027 81 rows); restored: no",
+          "dump": "C:/dev/staging-backups/staging-pre-train-r2-20261022T073109Z.dump sha256 87123D8D3A284F002C1EA6D268F425A90497BDA7561DF4DD9AEDA4A6555B1A12",
+          "role": "postgres (superuser false, not a member of supabase_admin) = runbook role (D-CHAIN-ROLE-1); session pooler",
+          "pg": "PostgreSQL 17.11",
+          "preconditions": "vault 20260711154500 names present and staging-valued, 0 production values; PC-OPS-5 TRUNCATE holders service_role / postgres"
+        },
+        "train": {
+          "applied": "157/157",
+          "wall_clock": "10:26.9 (07:33:55.854Z-07:44:22.781Z; gates + operator steps included; applies 7:34.9; operator pause 1:05.8)",
+          "slowest": "#178 20270126120000 9.56 s",
+          "failures": "none",
+          "server_warnings": "0 (25001 no-op 150, notices 656, unmeasured 0)",
+          "cleanup_137": "backup rows 280 (canonicalise 254, clear 26, 10 events = P7-R3 list)",
+          "literal": "yes, 4 declared deviations (022S6 read-only before #132; PC-OPS-2 via psql as postgres; job 8 unpaused before the corrected target check; section 157 fan-out worker scheduled after #201)"
+        },
+        "gates": "G4 after #114 consistency 0 / G1 36 C5 / G2 0 DRIFT_STOP, POST_* / G3 O2 1 host chain; Packet C decision items 5 (G1 36, G3 1, G4 42 / 6 / 35)",
+        "ops_steps": "pg_net.ttl 1 hour: no (55P02 on hosted; runbook fallback: not applicable); cron 8 -> staging verified + unpaused yes; PC-OPS-5 ok yes",
+        "post_train": "head 20270218120000 yes; 028E 81/97 PASS, 13 FAIL = MERGE_ITEMS class (other none), 3 MANUAL; fingerprint ok; logins 3/3; suspend/unsuspend yes; mojibake 0; reservation search_path 4/4; rpcs 53/53",
+        "stream": "upload -> provider ready yes; webhook -> ready NO (Edge E1); signed HLS / thumbnail / mp4 200 after a labelled diagnostic projection; uid 210f01a40528553fbbb7edce4461b742 deleted (provider 404; row completed via event_video_complete_stream_delete_v1 after Edge E2)",
+        "stripe": "checkout_url yes; 4242 (headless Chrome) paid; webhook not received (platform endpoint; Connect needed); payments-reconcile -> payments_apply_confirmed_payment_v1 -> order 4f21a6bf-c220-44a6-b61d-2d225898b616 paid -> ticket 508d1e0b-5196-4c39-a210-6ce28cbd571a; evt_1UTH0dLmP3okkYXDKtvVnuTE; refund (event_cancelled via Ops unpublish) succeeded, order refunded",
+        "ops_smoke": "unpublish + notify yes (after the section 157 worker); audit rows 3; Ops session via a temporary flag + TOTP on one Ops identity, removed",
+        "runbook_fixes": "14 (RUNBOOK_FIXES.md sha256 3F5638D3751B4B600B5B7682BDB612434BA262EE4032A44378D568D2ACFA9B44)",
+        "residue": "probe Event 2eedc698 cancelled / product / deleted video row; host_payment_accounts 1; order refunded + ticket; notifications; 1 lifted suspension; 3 Ops audit rows; cron 8 / 9 / 10 running; Stripe test session / payment / refund; Cloudflare 0 videos",
+        "open_questions": [
+          "OQ-SDE-B2-1",
+          "OQ-SDE-B2-2",
+          "OQ-SDE-B2-3",
+          "OQ-SDE-B2-4",
+          "OQ-SDE-B2-5",
+          "OQ-SDE-B2-6",
+          "OQ-SDE-B2-7",
+          "OQ-SDE-B2-8",
+          "OQ-SDE-B2-9",
+          "OQ-SDE-B2-10",
+          "OQ-SDE-B2-11",
+          "OQ-SDE-B2-12"
+        ],
+        "dependencies_added": "none",
+        "repos_edited": "none",
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-b-r2-20261022/TASK_RECORD_JF027_SDE_B_R2.md",
+        "record_sha256": "5793D26DD8BC0094A0D846F3ED3CC03351AADCAF8E5F5E1D36AC0ACA458DC828",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-b-r2-20261022/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "next": "S-DE-C (node pointer, as the brief says); before it: OQ-SDE-B2-6 (Connect webhook) and OQ-SDE-B2-8 (Edge E1 / E2) decide whether the webhook legs are re-run",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-201"
       }
     },
     {
@@ -137499,6 +137567,16 @@
       "change_request": "none",
       "authority": "OWNER_EXPLICIT_MESSAGE (P7-ACCEPT brief, RECORDS SESSION): D-P7-OWNER-ACCEPTANCE, D-SDE-B-RESULT, D-SDE-B-RERUN, D-SDE-B-TRAIN-1, D-PREIMAGE-2, D-PREIMAGE-3, D-MOJIBAKE-1, D-PROOF-BASELINE-V4, D-HOSTED-PRIV-1, D-TRAIN-RUNBOOK-1, D-HARDENED-1, D-137-CLEANUP, D-SDE-B-RATINGS, D-REPIN-1, D-CHAIN-ROLE-1, D-FILE-IDENTITY-2, D-137-CLEANUP-2, D-REPIN-1b, D-PROOF-V4-CHAINS, D-137-CLEANUP-3, D-OQ-P7-ANSWERS-1, D-R95-RATINGS, D-OQ-P7-R2-ANSWERS-1, D-R98-RATINGS, PC-OPS-5, D-G6-MINIMUMS-14, D-OWNER-QUEUE-P7",
       "reason": "P7 ACCEPTED (Owner) at Platform p7 53a8d79a (new entry p7_platform_20261022_p7_accept with platform_accepted_head, scope train #45-#201); G6 proof leaf Platform line per D-G6-MINIMUMS-14 (the only G6 proof change) + amendment leaf; D-P3-PROOF-2 amended_by note (D-PROOF-V4-CHAINS); P7-R3 entry accepted_in note; AE track note; track pointers, global pointer and execution_checkpoint unchanged; S-DE entries untouched; no task status change; PRODUCTION NOT_APPLIED for migrations 121–201."
+    },
+    {
+      "at": "2026-10-22T08:24:20.000Z",
+      "kind": "JF027_S_DE_B_R2_STAGING_AT_201",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-DE-B-R2 brief; pending-record Owner rulings D-SDE-B2-REHEARSAL / -STOP / -GATES as given; 0 sub-agents)",
+      "reason": "JF027-S-DE-B-R2 (0 sub-agents): the Packet C rehearsal of runbook 53a8d79a on the staging clone, as postgres through the session pooler. Pre-train verified (fingerprint = S-DE-B-R1 final, 0 differences; head 20260917120027), fresh dump staging-pre-train-r2-20261022T073109Z.dump (87123D8D...1A12). Train #45-#201: 157/157 committed through apply_022s_migration.sh <n> (HOSTED=1 162-168), attempt 1 each, 0 server WARNINGs, wall-clock 10:26.9 (gates and operator steps included; slowest #178 9.56 s); 137-cleanup 280 backup rows (254 canonicalise / 26 clear / 10 events = the P7-R3 list); gates at their positions (G2 0 DRIFT_STOP, all POST_*; Packet C decision items 5: G1 36, G3 1, G4 42 / 6 / 35); PC-OPS-2 refused by hosted (55P02) = not applicable (ttl 6 h); job 8 target staging, unpaused; PC-OPS-5 ok. Post-train: head 20270218120000; 028E 81 PASS / 13 FAIL / 3 MANUAL = the MERGE_ITEMS set exactly; P7 preflight PASS (reservation search_path 4/4, mojibake 0); fingerprint ok; logins 3/3; RPCs 53/53; suspend / unsuspend ok. Signed playback: provider ready but the webhook / refresh path fails (Edge defect E1 in cloudflare-stream.ts), signed URLs 200 after a labelled diagnostic projection; deleted. Paid path: checkout_url, 4242 paid (headless Chrome), webhook not received (platform endpoint, Connect needed), payments-reconcile -> payments_apply_confirmed_payment_v1 -> paid -> ticket 508d1e0b; Ops unpublish -> notice + refund succeeded; audit 3 rows. Runbook fixes 14. Node S-DE STAGING_AT_201 · rehearsal 10:27 · playback NOT via webhook (Edge E1; signed 200 after a diagnostic projection) · paid path via reconcile (no Connect webhook; paid, ticket, refund) · runbook fixes 14, pointer S-DE-C; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-201."
     }
   ],
   "delegated_decision_policy": {
@@ -265517,6 +265595,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "P6-R1 repaired (Platform p6 6ed3da7e; REPAIRED · awaiting review 99); node pointer REVIEW-99; AE / global / S / D pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-r1-20261022/TASK_RECORD_JF027_P6_R1.md"
+    },
+    {
+      "at": "2026-10-22T08:24:20.000Z",
+      "previous": "JF027_P6_R1_REPAIRED_REVIEW_99_NEXT_P_6ed3da7e",
+      "current": "JF027_P6_R1_REPAIRED_REVIEW_99_NEXT_P_6ed3da7e",
+      "kind": "STAGING_RECORDED",
+      "detail": "S-DE-B-R2 STAGING_AT_201 (Packet C rehearsal 157/157, 10:27); node S-DE pointer S-DE-C; track pointers and execution checkpoint unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-b-r2-20261022/TASK_RECORD_JF027_SDE_B_R2.md"
     }
   ],
   "next_checkpoint": {
@@ -282229,5 +282315,6 @@
   "execution_checkpoint_before_20261022_p6r1": "JF027_P6_REVIEW93_REPAIR_REQUIRED_P_46d02a6c",
   "checkpoint_evidence_before_20261022_p6r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review93-20261021/INDEPENDENT_REVIEW_93.md",
   "updated_at_before_20261022_p6r1": "2026-10-22T01:29:04.000Z",
-  "updated_at_before_20261022_p7_accept": "2026-10-22T02:27:33.000Z"
+  "updated_at_before_20261022_p7_accept": "2026-10-22T02:27:33.000Z",
+  "updated_at_before_20261022_s_de_b_r2": "2026-10-22T07:21:34.000Z"
 }
