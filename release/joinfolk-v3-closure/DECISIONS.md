@@ -4976,3 +4976,244 @@ Effects: D-8 node ACCEPTED (Owner) · 7238b028 · R4 pending (R94-1/2) (mobile_a
 - Findings: R98-1 (proposed P4): repin_apply.mjs refuses review 95's bad row (value from #145 into #87, nothing written) but trusts the row's declared source_n (a mislabelled row passes); the protection is the re-derivation (0 mismatches); R98-2 (proposed P4): evidence accuracy: the bridge's "477/477 fingerprints" is not derivable from an evidence file (proof runbook.log: 176 at #45..#131, all 32 hex); REPIN_AUDIT_R3.csv line column = P7-R1 edit-time lines for 152 rows (values correct); R98-3 (proposed P4): the chain.sh warnings total sums first applies only (re-run counts per row, all 0; #55 / #56 re-runs unmeasured by design); a planted warning is counted 1; R98-4 (proposed P4): the diff also re-syncs identity pins (manifest 11 sha, 5 HOSTED variants, 2 contract tests), all consistent; no action
 - Open questions: OQ-R98-1: should repin_apply.mjs check each value against the trace output of source_n, or is it retired after Packet C
 - P7 node -> PASS (+review-98), node pointer P7-ACCEPT. Track pointers unchanged (D-LEDGER-POINTERS-1). No Owner acceptance; task status, accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-201.
+
+## 2026-10-22 · P7-ACCEPT
+
+AE track (S track for the four D-SDE-B ids) - OWNER_DECISION_RECORDED (Owner, 2026-10-22; brief C:/dev/jf-briefs/P7-ACCEPT.md SHA-256 68125340BFC8FD56BB2B19FB82FBF6DBC64895A1A9D0F6FBE32C581A403AADA5; recorded 2026-10-22T07:21:34.000Z). 27 ids, each with its text verbatim from the brief §3 and, where the brief names one, the pending-record text verbatim from S-DE-B-R1.md (SHA-256 0759ABA3AA8C4E694676962411C82875B08E2125E66BF0033F81BC6EDD5C7D33), P7.md (SHA-256 BE443E81BE5D7A4AFFF2E4894FA3BFF544109E6EFCBFE3984C4F00161C10537B), P7-R1.md (SHA-256 33AA5122103723DB106C09A852E009B18B378A7A0774389B2A3B5D57E50008D1), P7-R2.md (SHA-256 3685431912DC6AC214F04CEFA296CFD98F9AD33B8980248B5B785D57D97E31CD), P7-R3.md (SHA-256 A825C1ACA449EA6CFAAD96B2F8829CEA0E01686229BE207E67F1BE725C887E87), REVIEW-95.md (SHA-256 75E186FA541D2A9552A0D09F903AC7E5BD93E7306BF56742C5721C2F1F5F5751) and REVIEW-98.md (SHA-256 178FCA5BC18EE9E935BF81DEAE6FF7D35294FAD27D9C2DF61781D6B921205B22); those briefs are CRLF on disk and are quoted per line without the CR. D-OWNER-QUEUE-P7 is recorded as pending (OWNER_QUESTIONS_OPEN). D-PREIMAGE-1 was superseded before recording and is not recorded (note only). Already recorded: none.
+
+### Acceptance and G6 (D-P7-OWNER-ACCEPTANCE, D-G6-MINIMUMS-14)
+
+- D-P7-OWNER-ACCEPTANCE:
+  > - **D-P7-OWNER-ACCEPTANCE** — P7 (+R1, R2, R3) accepted at Platform p7 `53a8d79a`: the never-applied train #45–#201 re-pinned on Baseline V4, applicable to production as it is; 4 P4 notes carried (R98-1..4).
+  > Recorded with the brief title and §4 status line, verbatim:
+  > # JF027-P7-ACCEPT — Owner acceptance of P7 (+R1, R2, R3) at Platform p7 `53a8d79a` and recording session
+  > Ledger: P7 `+p7-accept`, status `ACCEPTED (Owner) · 53a8d79a · train #45–#201 on V4`, node pointer → `P67-MERGE`; AE pointer → P6 (P6 is the last RULED on AE; state what you did); S-DE node untouched (S-DE-B-R2 is issued by the Owner next). CHECKLIST.json: P7 accepted, head, date; G6 per D-G6-MINIMUMS-14. HANDOFF.md paragraph (what the train is now, V4, runbook, merge next, S-DE-B-R2 next). Before-copies; LF; snapshot `release/ snapshot — P7-ACCEPT (JF027)`; no push; hashes on separate lines.
+- D-G6-MINIMUMS-14:
+  > - **D-G6-MINIMUMS-14** — accepted Platform heads: **train** (#45–#201) = p7 `53a8d79a`; **202** = p6 (pending review 99/P6-ACCEPT); the Packet C Platform head is the P67-MERGE head (to be accepted); Mobile `7238b028` (D-8-R4/D-10 acceptance pending at S-DE-C rulings), Web `5e255284`.
+
+### S-DE-B outcome (S track; from S-DE-B-R1.md and P7.md)
+
+- D-SDE-B-RESULT:
+  > Named in the brief (P7-ACCEPT brief §3 line 25), verbatim:
+  > - From `S-DE-B-R1.md`: **D-SDE-B-RESULT**, **D-SDE-B-RERUN**, **D-SDE-B-TRAIN-1**; D-PREIMAGE-1 was superseded before recording (note only, do not record).
+  > Text (S-DE-B-R1.md line 10, SHA-256 0759ABA3AA8C4E694676962411C82875B08E2125E66BF0033F81BC6EDD5C7D33; heading S-DE-B-R1.md line 9, SHA-256 0759ABA3AA8C4E694676962411C82875B08E2125E66BF0033F81BC6EDD5C7D33), verbatim:
+  > Pending-record Owner rulings on S-DE-B (binding; recorded at S-DE acceptance as D-SDE-B-RATINGS):
+  > - **D-SDE-B-RESULT** — S-DE-B's `TRAIN_FAILED` at #87 (`20261103150000`, `JF010_AUTHORITY_PREIMAGE_DRIFT` on `_is_event_participant_or_host`) is the rehearsal doing its job: the train's preimage pins were taken from Baseline V3, whose function bodies carry mojibake comments, while production (and its clone) hold the correct text. **Packet C cannot run until the Platform ships a normalization step**, so the ledger status stands and the S-DE node pointer moves to **S-DE-B-R1** (OQ-SDE-B-6 answered).
+- D-SDE-B-RERUN:
+  > Named in the brief (P7-ACCEPT brief §3 line 25), verbatim:
+  > - From `S-DE-B-R1.md`: **D-SDE-B-RESULT**, **D-SDE-B-RERUN**, **D-SDE-B-TRAIN-1**; D-PREIMAGE-1 was superseded before recording (note only, do not record).
+  > Text (S-DE-B-R1.md line 11, SHA-256 0759ABA3AA8C4E694676962411C82875B08E2125E66BF0033F81BC6EDD5C7D33; heading S-DE-B-R1.md line 9, SHA-256 0759ABA3AA8C4E694676962411C82875B08E2125E66BF0033F81BC6EDD5C7D33), verbatim:
+  > Pending-record Owner rulings on S-DE-B (binding; recorded at S-DE acceptance as D-SDE-B-RATINGS):
+  > - **D-SDE-B-RERUN** (OQ-SDE-B-7) — the next train attempt starts from the identical pre-train state: restore the clone from `C:\dev\staging-backups\staging-pre-train-<utc>.dump` (sha `2B29C66FC817CE7643083A550AF4337E4FA865769D928C0E4DD4D964CEC68DA0`) back to head `20260917120027`. Never "continue from #87".
+- D-SDE-B-TRAIN-1:
+  > Named in the brief (P7-ACCEPT brief §3 line 25), verbatim:
+  > - From `S-DE-B-R1.md`: **D-SDE-B-RESULT**, **D-SDE-B-RERUN**, **D-SDE-B-TRAIN-1**; D-PREIMAGE-1 was superseded before recording (note only, do not record).
+  > Text (S-DE-B-R1.md line 12, SHA-256 0759ABA3AA8C4E694676962411C82875B08E2125E66BF0033F81BC6EDD5C7D33; heading S-DE-B-R1.md line 9, SHA-256 0759ABA3AA8C4E694676962411C82875B08E2125E66BF0033F81BC6EDD5C7D33), verbatim:
+  > Pending-record Owner rulings on S-DE-B (binding; recorded at S-DE acceptance as D-SDE-B-RATINGS):
+  > - **D-SDE-B-TRAIN-1** — the train is the manifest entries #45–#201 (157 files) after the clone head; "121–201" in footers is the packet id range, unchanged. PC-IN-2 must cover #45–#128 with the same apply path as #129+ (apply script extension or a documented psql procedure with ledger-row INSERT) → P6-DOC/P7 item; the four gate positions must be in the runbook, not only HANDOFF (OQ-SDE-B-2/-n → P7).
+- D-SDE-B-RATINGS:
+  > Named in the brief (P7-ACCEPT brief §3 line 26), verbatim:
+  > - From `P7.md`: **D-PREIMAGE-2** (production text is the truth; the "no edits" clause superseded by D-REPIN-1), **D-PREIMAGE-3**, **D-HARDENED-1** (as amended in `P7-R1.md`: hardening at the last definition), **D-MOJIBAKE-1**, **D-PROOF-BASELINE-V4**, **D-HOSTED-PRIV-1**, **D-137-CLEANUP** (superseded by -2/-3; record the chain), **D-TRAIN-RUNBOOK-1**, **D-SDE-B-RATINGS**.
+  > Text (P7.md line 18, SHA-256 BE443E81BE5D7A4AFFF2E4894FA3BFF544109E6EFCBFE3984C4F00161C10537B; heading line 9), verbatim:
+  > Pending-record Owner rulings (binding; recorded at P7-ACCEPT). They **replace** the D-PREIMAGE-1 sketch in `S-DE-B-R1.md` (which was never recorded):
+  > - **D-SDE-B-RATINGS** (record only): S-DE-B `TRAIN_FAILED` + S-DE-B-R1 inventory accepted; OQ-SDE-B-1..11 / OQ-SDE-B-R1-1..11 → P7 answers each (`answered | accept-list row | Owner-pending`).
+  > The dispositions P7 gave (p7-platform-20261021/TASK_RECORD_JF027_P7.md lines 115-121, SHA-256 411FDC5BCB3402B577A406960A6568875BCBC73B67F663548546FEF084D642CC), verbatim:
+  > ## OQ-SDE-B / OQ-SDE-B-R1 dispositions (answered | accept-row | Owner-pending)
+  > OQ-SDE-B-1 Owner-pending (= OQ-P7-1) · -2 answered (no drift at gate 2's real position; S-DE-B-R1 §5) · -3 Owner-pending (D-TRAIN-RUNBOOK-1 not reached) ·
+  > -4 answered (#45–#201 = 157) · -5 Owner-pending (gate positions from HANDOFF; runbook not written) · -6 answered (pointer is the Owner's) · -7 answered
+  > (restored, S-DE-B-R1) · -8 Owner-pending · -9 answered (LF archive; loader runs from an LF copy) · -10 answered (direct/session mode noted) · -11 Owner-pending.
+  > OQ-SDE-B-R1-1 answered (OQ-P7-8) · -2 answered (F6) / Owner-pending (OQ-P7-6) · -3 answered + widened (F2 owner role) · -4 Owner-pending (OQ-P7-7) ·
+  > -5 answered (47 of 48 can log in, as in the dump) · -6 answered + widened (F3) · -7 Owner-pending (OQ-P7-4) · -8 answered (F5, widened) · -9 answered (the
+  > V4 projection covers #147–#201, F2) · -10 answered · -11 Owner-pending. Totals: answered 14 · accept-row 0 · Owner-pending 8.
+
+### Pre-image rulings (P7.md)
+
+- D-PREIMAGE-2:
+  > Named in the brief (P7-ACCEPT brief §3 line 26), verbatim:
+  > - From `P7.md`: **D-PREIMAGE-2** (production text is the truth; the "no edits" clause superseded by D-REPIN-1), **D-PREIMAGE-3**, **D-HARDENED-1** (as amended in `P7-R1.md`: hardening at the last definition), **D-MOJIBAKE-1**, **D-PROOF-BASELINE-V4**, **D-HOSTED-PRIV-1**, **D-137-CLEANUP** (superseded by -2/-3; record the chain), **D-TRAIN-RUNBOOK-1**, **D-SDE-B-RATINGS**.
+  > Text (P7.md line 10, SHA-256 BE443E81BE5D7A4AFFF2E4894FA3BFF544109E6EFCBFE3984C4F00161C10537B; heading line 9), verbatim:
+  > Pending-record Owner rulings (binding; recorded at P7-ACCEPT). They **replace** the D-PREIMAGE-1 sketch in `S-DE-B-R1.md` (which was never recorded):
+  > - **D-PREIMAGE-2 — accept, don't normalize.** Production's object text is the truth (it is correct UTF-8; Baseline V3's is mojibake, also in user-visible notification titles). Migration files 1–201 are not edited. The train gains, immediately before the first drifting guard (`20261103149900_…`), an **accept list**: a table `public.jf_preimage_accept_v1(object_kind, object_key, pinned_md5, accepted_md5, reason, packet)` and whatever makes the existing guard families (`*_PREIMAGE_DRIFT`, `*_FUNCTION_PREIMAGE_MISMATCH`, `JF014P3_CALLER_DRIFT`, `STATE_DRIFT`, runbook `JF028D3B_RUNBOOK_PIN_DRIFT`, gate `FN_STATE`) consult it **without editing their migration files** (a shared guard function redefined in the accept-list migration if the guards call one; otherwise a documented, hosted-compatible mechanism — a `TEST_ONLY` substitute is **not** acceptable for production). Every accepted pair is explicit (object + pinned md5 + production md5 + reason ∈ {comments-whitespace, encoding, policy-search-path, hardened-in-production}); nothing is accepted by pattern. The 46 EQUAL_NORMALIZED + 17 policy-search-path rows of `PIN_DRIFT_INVENTORY.md` are the initial list.
+  > Superseded clause ("Migration files 1–201 are not edited"): replaced by D-REPIN-1 (P7-R1.md line 9, SHA-256 33AA5122103723DB106C09A852E009B18B378A7A0774389B2A3B5D57E50008D1), verbatim:
+  > Pending-record Owner rulings (binding; recorded at P7-ACCEPT). These **replace** D-PREIMAGE-2's "no edits to 1–201" clause; D-PREIMAGE-2's substance (production text is the truth) stands.
+- D-PREIMAGE-3:
+  > Named in the brief (P7-ACCEPT brief §3 line 26), verbatim:
+  > - From `P7.md`: **D-PREIMAGE-2** (production text is the truth; the "no edits" clause superseded by D-REPIN-1), **D-PREIMAGE-3**, **D-HARDENED-1** (as amended in `P7-R1.md`: hardening at the last definition), **D-MOJIBAKE-1**, **D-PROOF-BASELINE-V4**, **D-HOSTED-PRIV-1**, **D-137-CLEANUP** (superseded by -2/-3; record the chain), **D-TRAIN-RUNBOOK-1**, **D-SDE-B-RATINGS**.
+  > Text (P7.md line 11, SHA-256 BE443E81BE5D7A4AFFF2E4894FA3BFF544109E6EFCBFE3984C4F00161C10537B; heading line 9), verbatim:
+  > Pending-record Owner rulings (binding; recorded at P7-ACCEPT). They **replace** the D-PREIMAGE-1 sketch in `S-DE-B-R1.md` (which was never recorded):
+  > - **D-PREIMAGE-3 — policy pins.** The guard that hashes `qual || '|' || with_check` must hash with a fixed `search_path = public` (so `auth.uid()` prints the same everywhere), or the 17 policy rows go on the accept list. Prefer the fix if it needs no edit to 1–201; else accept list.
+- D-HARDENED-1:
+  > Named in the brief (P7-ACCEPT brief §3 line 26), verbatim:
+  > - From `P7.md`: **D-PREIMAGE-2** (production text is the truth; the "no edits" clause superseded by D-REPIN-1), **D-PREIMAGE-3**, **D-HARDENED-1** (as amended in `P7-R1.md`: hardening at the last definition), **D-MOJIBAKE-1**, **D-PROOF-BASELINE-V4**, **D-HOSTED-PRIV-1**, **D-137-CLEANUP** (superseded by -2/-3; record the chain), **D-TRAIN-RUNBOOK-1**, **D-SDE-B-RATINGS**.
+  > Text (P7.md line 12, SHA-256 BE443E81BE5D7A4AFFF2E4894FA3BFF544109E6EFCBFE3984C4F00161C10537B; heading line 9), verbatim:
+  > Pending-record Owner rulings (binding; recorded at P7-ACCEPT). They **replace** the D-PREIMAGE-1 sketch in `S-DE-B-R1.md` (which was never recorded):
+  > - **D-HARDENED-1 — production's hardened functions survive.** `get_event_reservations_v1(uuid)` and `update_reservation_status_v1(…)` exist on production in newer, hardened form (changed outside migrations). #87 would overwrite them with older bodies and an older `search_path`. P7: capture production's bodies from the inventory/clone (evidence, not secrets), add them to the accept list for #87's preimage, and add a migration **immediately after #87** (`20261103150100_…`) that re-creates the hardened versions (with the correct `search_path`); every later pin on these two functions (projection list #101…#179) is then re-checked and accepted or re-pinned so the final state at #201 is the hardened body or a train-newer body — **never** an older one. Record the diff hardened-vs-#87 in the record (what the hardening does).
+  > Amendment "hardening at the last definition" (P7-R1.md line 13, SHA-256 33AA5122103723DB106C09A852E009B18B378A7A0774389B2A3B5D57E50008D1), verbatim:
+  >   - (c) **`search_path`** of `get_event_reservations_v1` / `update_reservation_status_v1` in #142 and #189 set to the hardened form (`pg_catalog, public` or whatever production's hardened bodies use) so the hardening survives to #201; the bodies otherwise stay the train's newer ones — diff production-hardened vs #189 and port any hardening the body itself carries (D-HARDENED-1 amended);
+  > Extended to `update_reservation_status_v2` / later versions (P7-R2.md line 14, SHA-256 3685431912DC6AC214F04CEFA296CFD98F9AD33B8980248B5B785D57D97E31CD), verbatim:
+  > - **OQ-P7-R1-5 → class (c)**: `update_reservation_status_v2` (and any later `_v3`) gets the same `search_path = pg_catalog` hardening at its last definition in the train.
+- D-MOJIBAKE-1:
+  > Named in the brief (P7-ACCEPT brief §3 line 26), verbatim:
+  > - From `P7.md`: **D-PREIMAGE-2** (production text is the truth; the "no edits" clause superseded by D-REPIN-1), **D-PREIMAGE-3**, **D-HARDENED-1** (as amended in `P7-R1.md`: hardening at the last definition), **D-MOJIBAKE-1**, **D-PROOF-BASELINE-V4**, **D-HOSTED-PRIV-1**, **D-137-CLEANUP** (superseded by -2/-3; record the chain), **D-TRAIN-RUNBOOK-1**, **D-SDE-B-RATINGS**.
+  > Text (P7.md line 13, SHA-256 BE443E81BE5D7A4AFFF2E4894FA3BFF544109E6EFCBFE3984C4F00161C10537B; heading line 9), verbatim:
+  > Pending-record Owner rulings (binding; recorded at P7-ACCEPT). They **replace** the D-PREIMAGE-1 sketch in `S-DE-B-R1.md` (which was never recorded):
+  > - **D-MOJIBAKE-1** — the 5 functions whose pinned text carries mojibake in user-visible strings and which no train file replaces: production keeps its correct text (accept list); on Baseline V3 chains they stay mojibake — therefore **Baseline V4** (below) replaces V3 as the chain start, so the proof matches production.
+- D-PROOF-BASELINE-V4:
+  > Named in the brief (P7-ACCEPT brief §3 line 26), verbatim:
+  > - From `P7.md`: **D-PREIMAGE-2** (production text is the truth; the "no edits" clause superseded by D-REPIN-1), **D-PREIMAGE-3**, **D-HARDENED-1** (as amended in `P7-R1.md`: hardening at the last definition), **D-MOJIBAKE-1**, **D-PROOF-BASELINE-V4**, **D-HOSTED-PRIV-1**, **D-137-CLEANUP** (superseded by -2/-3; record the chain), **D-TRAIN-RUNBOOK-1**, **D-SDE-B-RATINGS**.
+  > Text (P7.md line 14, SHA-256 BE443E81BE5D7A4AFFF2E4894FA3BFF544109E6EFCBFE3984C4F00161C10537B; heading line 9), verbatim:
+  > Pending-record Owner rulings (binding; recorded at P7-ACCEPT). They **replace** the D-PREIMAGE-1 sketch in `S-DE-B-R1.md` (which was never recorded):
+  > - **D-PROOF-BASELINE-V4** — the D-P3-PROOF-2 chains start from **Baseline V4** = the clone's state at head `20260917120027` (schema + roles + policies + the pseudonymized data as in the pre-train dump; the dump sha `2B29C66F…` is the source; strip nothing but secrets if any). V4 includes the four files V3 skipped (incl. `20260917120006`). Both chains (10-skip + substitute, production order) are re-run from V4 to 201; `#142` and `#146` are fixed by **re-pinning in new migrations or accept-list rows**, never by editing them. V3 stays in the repo for history; the harness default becomes V4. OQ: `#144 get_home_network_events(integer)` unexplained drift → explain or accept with reason.
+- D-HOSTED-PRIV-1:
+  > Named in the brief (P7-ACCEPT brief §3 line 26), verbatim:
+  > - From `P7.md`: **D-PREIMAGE-2** (production text is the truth; the "no edits" clause superseded by D-REPIN-1), **D-PREIMAGE-3**, **D-HARDENED-1** (as amended in `P7-R1.md`: hardening at the last definition), **D-MOJIBAKE-1**, **D-PROOF-BASELINE-V4**, **D-HOSTED-PRIV-1**, **D-137-CLEANUP** (superseded by -2/-3; record the chain), **D-TRAIN-RUNBOOK-1**, **D-SDE-B-RATINGS**.
+  > Text (P7.md line 15, SHA-256 BE443E81BE5D7A4AFFF2E4894FA3BFF544109E6EFCBFE3984C4F00161C10537B; heading line 9), verbatim:
+  > Pending-record Owner rulings (binding; recorded at P7-ACCEPT). They **replace** the D-PREIMAGE-1 sketch in `S-DE-B-R1.md` (which was never recorded):
+  > - **D-HOSTED-PRIV-1** — `#129` and `#135` need privileges hosted Postgres lacks. P7 adds, before each, a hosted-compatible migration that achieves the same end state with the privileges `postgres` has on Supabase (document which statements fail and the replacement), and makes `#129`/`#135` no-ops on hosted (guarded by a check of the end state) **without editing them** if a mechanism exists; if the only way is to edit them, STOP and report (`OQ-P7-n`) — Owner decides.
+- D-TRAIN-RUNBOOK-1:
+  > Named in the brief (P7-ACCEPT brief §3 line 26), verbatim:
+  > - From `P7.md`: **D-PREIMAGE-2** (production text is the truth; the "no edits" clause superseded by D-REPIN-1), **D-PREIMAGE-3**, **D-HARDENED-1** (as amended in `P7-R1.md`: hardening at the last definition), **D-MOJIBAKE-1**, **D-PROOF-BASELINE-V4**, **D-HOSTED-PRIV-1**, **D-137-CLEANUP** (superseded by -2/-3; record the chain), **D-TRAIN-RUNBOOK-1**, **D-SDE-B-RATINGS**.
+  > Text (P7.md line 17, SHA-256 BE443E81BE5D7A4AFFF2E4894FA3BFF544109E6EFCBFE3984C4F00161C10537B; heading line 9), verbatim:
+  > Pending-record Owner rulings (binding; recorded at P7-ACCEPT). They **replace** the D-PREIMAGE-1 sketch in `S-DE-B-R1.md` (which was never recorded):
+  > - **D-TRAIN-RUNBOOK-1** — PC-IN-2 covers #45–#201 with one apply path (extend `apply_022s_migration.sh` to #45+ or document psql + ledger-row INSERT verbatim); the four gate positions go into the runbook; gate 2 runs at its real position (S-DE-B ran it early — not drift). Preflight: either 028E gains a pre-train mode or the runbook says it runs only after #101.
+
+### Re-pin and proof (P7-R1.md, P7-R2.md)
+
+- D-REPIN-1:
+  > Named in the brief (P7-ACCEPT brief §3 line 27), verbatim:
+  > - From `P7-R1.md`: **D-REPIN-1** (classes a–e), **D-CHAIN-ROLE-1**, **D-FILE-IDENTITY-2**, **D-137-CLEANUP-2**.
+  > Text (P7-R1.md lines 9-16, SHA-256 33AA5122103723DB106C09A852E009B18B378A7A0774389B2A3B5D57E50008D1), verbatim:
+  > Pending-record Owner rulings (binding; recorded at P7-ACCEPT). These **replace** D-PREIMAGE-2's "no edits to 1–201" clause; D-PREIMAGE-2's substance (production text is the truth) stands.
+  > - **D-REPIN-1 — never-applied files may be edited, mechanically, once.** Forward-only protects migrations that have been applied somewhere that matters. Production's ledger head is `20260917120027` (manifest #44, proven by the clone), so **#45–#201 have never been applied to production**; staging is restored to #44. P7-R1 may edit files #45–#201 in exactly these classes, each edit logged in `REPIN_LOG.md` as `file · line · old → new · class · reason`:
+  >   - (a) **pin literals** (md5 / shape / permission / state strings) recomputed from a V4 chain applied as `postgres`;
+  >   - (b) **reader allow-lists** in the #146–#201 audits: add the three production-only functions clients call (`get_my_professional_applications_v1`, `ops_get_professional_application_v1`, `set_event_ticket_product_active_v1`); nothing removed;
+  >   - (c) **`search_path`** of `get_event_reservations_v1` / `update_reservation_status_v1` in #142 and #189 set to the hardened form (`pg_catalog, public` or whatever production's hardened bodies use) so the hardening survives to #201; the bodies otherwise stay the train's newer ones — diff production-hardened vs #189 and port any hardening the body itself carries (D-HARDENED-1 amended);
+  >   - (d) **mojibake strings** in the 17 train files (and any other) replaced by the correct UTF-8 text (`Kullanıcı`, `✅ Rezervasyon onaylandı`, …) — table of every string old → new; detection must cover both forms (`Ã/Î“` and the CP437-style `─▒/Γ£à`) and the final-state query uses a byte-level check: no byte sequences outside valid UTF-8 for Turkish/emoji text, and no `─`, `Γ`, `Ã`, `Î` characters in `public` function bodies, policies, comments or seeded strings;
+  >   - (e) **hosted privilege rewrites** in #129–#137: statements that require owning `storage.objects` are replaced by the hosted-compatible equivalent that `postgres` can run on Supabase (the record says the statements themselves are allowed to `postgres` — explain the ownership refusal and the rewrite); the impossible `REVOKE TRUNCATE ON storage.objects` is **dropped** from #135 with a comment and an entry in the runbook (`PC-OPS-5`: verify TRUNCATE is not granted; if it is, the Supabase Dashboard/support revokes it); every other Supabase-only step becomes a documented operator step.
+  >   No other class of edit. A file that needs an edit outside (a)–(e) → `OQ-P7-R1-n`, STOP that item only.
+- D-CHAIN-ROLE-1:
+  > Named in the brief (P7-ACCEPT brief §3 line 27), verbatim:
+  > - From `P7-R1.md`: **D-REPIN-1** (classes a–e), **D-CHAIN-ROLE-1**, **D-FILE-IDENTITY-2**, **D-137-CLEANUP-2**.
+  > Text (P7-R1.md line 17, SHA-256 33AA5122103723DB106C09A852E009B18B378A7A0774389B2A3B5D57E50008D1; heading line 9), verbatim:
+  > Pending-record Owner rulings (binding; recorded at P7-ACCEPT). These **replace** D-PREIMAGE-2's "no edits to 1–201" clause; D-PREIMAGE-2's substance (production text is the truth) stands.
+  > - **D-CHAIN-ROLE-1** — proof chains (both) apply the train as **`postgres`** (hosted-equivalent role), never `supabase_admin`; the harness enforces it (fails if the apply role is not `postgres`). Pins are recomputed from that run.
+- D-FILE-IDENTITY-2:
+  > Named in the brief (P7-ACCEPT brief §3 line 27), verbatim:
+  > - From `P7-R1.md`: **D-REPIN-1** (classes a–e), **D-CHAIN-ROLE-1**, **D-FILE-IDENTITY-2**, **D-137-CLEANUP-2**.
+  > Text (P7-R1.md line 18, SHA-256 33AA5122103723DB106C09A852E009B18B378A7A0774389B2A3B5D57E50008D1; heading line 9), verbatim:
+  > Pending-record Owner rulings (binding; recorded at P7-ACCEPT). These **replace** D-PREIMAGE-2's "no edits to 1–201" clause; D-PREIMAGE-2's substance (production text is the truth) stands.
+  > - **D-FILE-IDENTITY-2** — after P7-R1 the identity baseline of #45–#201 is the P7-R1 head (manifest hashes updated by the same commit); earlier "121–200 byte-identical" pins in reviews/028E are re-baselined at P7-R1 (P6's 028E "121–200 identical" check will be updated at P6-R1/P7 merge — declare, don't edit now).
+- D-REPIN-1b:
+  > Named in the brief (P7-ACCEPT brief §3 line 28), verbatim:
+  > - From `P7-R2.md`: **D-REPIN-1b**, **D-PROOF-V4-CHAINS** (amends D-P3-PROOF-2 for every Platform proof from now on: production-order full apply + re-run of every file + drift-substitute; 10-skip retired), **D-137-CLEANUP-3**, dispositions of OQ-P7-R1-1..7.
+  > Text (P7-R2.md line 10, SHA-256 3685431912DC6AC214F04CEFA296CFD98F9AD33B8980248B5B785D57D97E31CD; heading line 9), verbatim:
+  > Owner rulings on OQ-P7-R1-1..7 (pending-record; recorded at P7-ACCEPT):
+  > - **OQ-P7-R1-1 → D-REPIN-1b**: the 9 `realtime.*` functions are **added by name to all 22 reader allow-lists** (class b, shipped edit). The local "revoke client access before #146" step is **removed**; chains must pass without it. Nothing is revoked from `realtime` (Supabase-owned schema). Record the 9 names.
+- D-PROOF-V4-CHAINS:
+  > Named in the brief (P7-ACCEPT brief §3 line 28), verbatim:
+  > - From `P7-R2.md`: **D-REPIN-1b**, **D-PROOF-V4-CHAINS** (amends D-P3-PROOF-2 for every Platform proof from now on: production-order full apply + re-run of every file + drift-substitute; 10-skip retired), **D-137-CLEANUP-3**, dispositions of OQ-P7-R1-1..7.
+  > Text (P7-R2.md line 11, SHA-256 3685431912DC6AC214F04CEFA296CFD98F9AD33B8980248B5B785D57D97E31CD; heading line 9), verbatim:
+  > Owner rulings on OQ-P7-R1-1..7 (pending-record; recorded at P7-ACCEPT):
+  > - **OQ-P7-R1-2 → D-PROOF-V4-CHAINS**: the 10-skip chain is retired for V4. The V4 proof = (1) production-order full apply as `postgres` + the reapply passes (#129–#201) and (2) the **drift-substitute chain**: the same order with one planted preimage drift (an inherited function body altered) → the guard stops with its `*_PREIMAGE_DRIFT` code, exit 2, database unchanged; with the plant removed → 0 stops. Both chains are what reviews and Packet C rehearsals run from now on. D-P3-PROOF-2 is amended accordingly (record).
+
+### #137 clean-up chain
+
+- D-137-CLEANUP:
+  > Named in the brief (P7-ACCEPT brief §3 line 26), verbatim:
+  > - From `P7.md`: **D-PREIMAGE-2** (production text is the truth; the "no edits" clause superseded by D-REPIN-1), **D-PREIMAGE-3**, **D-HARDENED-1** (as amended in `P7-R1.md`: hardening at the last definition), **D-MOJIBAKE-1**, **D-PROOF-BASELINE-V4**, **D-HOSTED-PRIV-1**, **D-137-CLEANUP** (superseded by -2/-3; record the chain), **D-TRAIN-RUNBOOK-1**, **D-SDE-B-RATINGS**.
+  > Text (P7.md line 16, SHA-256 BE443E81BE5D7A4AFFF2E4894FA3BFF544109E6EFCBFE3984C4F00161C10537B; heading line 9), verbatim:
+  > Pending-record Owner rulings (binding; recorded at P7-ACCEPT). They **replace** the D-PREIMAGE-1 sketch in `S-DE-B-R1.md` (which was never recorded):
+  > - **D-137-CLEANUP** — `#137` requires the "poster_config clean-up (137 events)". Approved as a train step **only if** it is a data correction #137 performs itself, idempotently, with before-copies into a backup table kept in the database (`jf_poster_config_backup_v1`); P7 states in one line what changes for those 137 events. If it deletes or alters user-visible content (posters, text) → STOP, `OQ-P7-n`, Owner decides.
+  > Chain: superseded by D-137-CLEANUP-2 (P7-R1.md line 19), then by D-137-CLEANUP-3 (P7-R2.md line 13), both recorded in this block.
+- D-137-CLEANUP-2:
+  > Named in the brief (P7-ACCEPT brief §3 line 27), verbatim:
+  > - From `P7-R1.md`: **D-REPIN-1** (classes a–e), **D-CHAIN-ROLE-1**, **D-FILE-IDENTITY-2**, **D-137-CLEANUP-2**.
+  > Text (P7-R1.md line 19, SHA-256 33AA5122103723DB106C09A852E009B18B378A7A0774389B2A3B5D57E50008D1; heading line 9), verbatim:
+  > Pending-record Owner rulings (binding; recorded at P7-ACCEPT). These **replace** D-PREIMAGE-2's "no edits to 1–201" clause; D-PREIMAGE-2's substance (production text is the truth) stands.
+  > - **D-137-CLEANUP-2** — #137 stays a **STOP for the decision**, not for the chain: run the chains with the approved tool in its default mode and report, for 5 sample events, the poster background before → after (what users would see) plus the count of events whose visible poster changes (of 137/140). Owner rules at review 95 whether the clean-up ships, ships in a lossless mode, or is replaced. No production implication yet.
+- D-137-CLEANUP-3:
+  > Named in the brief (P7-ACCEPT brief §3 line 28), verbatim:
+  > - From `P7-R2.md`: **D-REPIN-1b**, **D-PROOF-V4-CHAINS** (amends D-P3-PROOF-2 for every Platform proof from now on: production-order full apply + re-run of every file + drift-substitute; 10-skip retired), **D-137-CLEANUP-3**, dispositions of OQ-P7-R1-1..7.
+  > Text (P7-R2.md line 13, SHA-256 3685431912DC6AC214F04CEFA296CFD98F9AD33B8980248B5B785D57D97E31CD; heading line 9), verbatim:
+  > Owner rulings on OQ-P7-R1-1..7 (pending-record; recorded at P7-ACCEPT):
+  > - **OQ-P7-R1-4 → D-137-CLEANUP-3**: #137's clean-up is **approved as a train step** as the tool does it (254 references replaced by the event's own snapshot, 26 cleared, 0 left; viewers unaffected because they see the snapshot). Before-copies into `jf_poster_config_backup_v1` (kept); the 26 cleared events are listed in the record (ids only) so the organizers can be told after launch.
+
+### Reviews and open questions
+
+- D-R95-RATINGS:
+  > Named in the brief (P7-ACCEPT brief §3 line 29), verbatim:
+  > - From `P7-R3.md`: **D-R95-RATINGS** (R95-1..13), OQ-P7-R2-1..4 answers.
+  > Pending-record text (P7-R3.md lines 9-20, SHA-256 A825C1ACA449EA6CFAAD96B2F8829CEA0E01686229BE207E67F1BE725C887E87), verbatim:
+  > Pending-record Owner rulings on review 95 (recorded at P7-ACCEPT as D-R95-RATINGS):
+  > - **R95-1 (P1) → fix**: the 26 literals in `…\review95-20261021\STALE_LITERALS.csv` take the values the reviewer computed on V4 (21 post-apply expectations in #87, #88, #102, #103, #109, #112; 5 refusal labels in #162–#166). Then re-derive **every** class (a) literal once more from a fresh V4-as-postgres run and diff against `REPIN_LOG.md` — any further mismatch is fixed in the same commit and listed. Root cause (a later file's correct value copied into earlier files; 17 skipped) → one paragraph in the record and a harness guard: the re-pin tool refuses to write a value whose source position ≠ target position.
+  > - **R95-2 (P2) → fix**: the reapply proof covers **all 157 files** (#45–#201), not only #129–#201; the harness's REAPPLY pass re-runs each file on the train's own post-apply state and must report `0 refusals`. Deviation 9 is withdrawn.
+  > - **R95-3 (P2) → fix**: gate 2's `FN_STATE` pin for `request_ticket_v2` (and any other gate pin touched by the #108 mojibake fix) is re-pinned to the post-P7 body; gate 2 at its position prints no `DRIFT_STOP`. Scan all four gates' pins against the P7 end state the same way (class a rows, logged).
+  > - **R95-4 (P3) → fix**: the runbook's "database unchanged" fingerprint works for #45–#131 (a catalogue fingerprint that exists at every position; not an error message).
+  > - **R95-5 (P3) → fix**: the "0 warnings" counter captures server-side NOTICE/WARNING output (psql `-v VERBOSITY` / log capture) so the claim is measured, not assumed.
+  > - **R95-6 (P3) → fix**: the V4 loader sha-checks **the file it restores** (container-side), not only the host copy; demonstrate "sha mismatch → refuse".
+  > - **R95-7 (P4)**: the 2 archived events (of the 10) whose overlay images were cleared although a snapshot exists → add them to the organizers' post-launch notice list; no code.
+  > - **R95-8 (P4)**: production's authority helper for `_v1` is **not** ported (the train's owner-only authority stands for `_v1`; `_v2/_v3` carry the hardening) — recorded as accepted.
+  > - **R95-9..R95-11, R95-13 (P4)**: notes; the V3 replay behaviour (120006 applies instead of refusing) is moot — V3 is retired; record.
+  > - **R95-12 (P4)**: the 201 prelude note lives in P6-DOC → P67-MERGE item; add to `MERGE_ITEMS.md`.
+  > - OQ-R95-1..4: answer in the record (quote; `answered | P67-MERGE | Owner-pending`).
+  > OQ-R95-1..4 answers (P7-R3 record p7-r3-20261022/TASK_RECORD_JF027_P7_R3.md lines 107-110, SHA-256 0EB9811F123AF8B049D56ADBE6A9BCC5B972D5BBE49EAD93BA748E9AD3607312), verbatim:
+  > - **OQ-R95-1** ("repair the 26 literals and prove the #45..#128 re-run, or rule that #45..#128 are never re-run"): **answered** — repaired and proved (157/157).
+  > - **OQ-R95-2** ("a pinned Packet C copy of gate 2 accepting 8106517a, or a runbook note"): **answered** — pinned copy in the Platform tree, runbook table.
+  > - **OQ-R95-3** ("R95-4 / R95-5 / R95-6 / R95-10 tooling fixes in P7-R3, or carried to the merge"): **answered** for R95-4/5/6 (P7-R3); R95-10 → **P67-MERGE**.
+  > - **OQ-R95-4** ("organizer notice wording for the two archived events"): **answered** — ORGANIZER_NOTICE_137.md (wording a proposal for the Owner).
+- D-R98-RATINGS:
+  > Named in the brief (P7-ACCEPT brief §3 line 30), verbatim:
+  > - From `REVIEW-98.md` / this brief: **D-R98-RATINGS** — R98-1 (P4): the re-pin writer is a one-time tool; retired after Packet C (OQ-R98-1 answered: retire); R98-2..4 notes; OQ-P7-R3-1..3 answers (verified-present rule for #55/#56 under REAPPLY=1 only; gate copy location; notice wording).
+  > OQ-P7-R3-1..3 Owner answers (REVIEW-98.md line 8, SHA-256 178FCA5BC18EE9E935BF81DEAE6FF7D35294FAD27D9C2DF61781D6B921205B22), verbatim:
+  > Owner answers to OQ-P7-R3-1..3 (binding; recorded at P7-ACCEPT): (1) **accepted** — under `REAPPLY=1` only, #55/#56's `*_ALREADY_PRESENT` refusal counts as "verified present" **iff** the pinned post-image (function bodies; #56 columns) is present; a changed post-image → exit 2. Verify both branches. (2) the gate-2 copy stays under `tools/jf027-train-chain/gates/` now and moves next to 028E at P67-MERGE. (3) notice wording accepted.
+  > The four P4 findings (FINDINGS_98.md, SHA-256 A6397FEAE076389CB6424FD5FDF0CF2D3943C215D9D244269995388B4BFD6261), headings verbatim:
+  > ## R98-1 (P4) — the re-pin writer's source-position guard trusts the row's own `source_n`
+  > ## R98-2 (P4) — evidence accuracy: the "477" fingerprint count and the `line` column of REPIN_AUDIT_R3.csv
+  > ## R98-3 (P4) — "warnings 0 (measured)" sums the first applies only
+  > ## R98-4 (P4) — the diff touches more than the brief's scope list (all identity pins of the 26 literals)
+  > OQ-R98-1 (line 50), verbatim:
+  > - **OQ-R98-1 (Owner / P67-MERGE):** should `repin_apply.mjs` check each value against the trace output of `source_n` (R98-1), or is it retired once Packet C has run?
+  > Ruling: R98-1 P4 — `repin_apply.mjs` is a one-time tool, retired after Packet C (OQ-R98-1 answered: retire); R98-2 / R98-3 / R98-4 P4 notes, no action.
+- D-OQ-P7-ANSWERS-1:
+  > Named in the brief (P7-ACCEPT brief §3 line 27 and P7-ACCEPT brief §3 line 28), verbatim:
+  > - From `P7-R1.md`: **D-REPIN-1** (classes a–e), **D-CHAIN-ROLE-1**, **D-FILE-IDENTITY-2**, **D-137-CLEANUP-2**.
+  > - From `P7-R2.md`: **D-REPIN-1b**, **D-PROOF-V4-CHAINS** (amends D-P3-PROOF-2 for every Platform proof from now on: production-order full apply + re-run of every file + drift-substitute; 10-skip retired), **D-137-CLEANUP-3**, dispositions of OQ-P7-R1-1..7.
+  > One block. OQ-P7-1..8 (P7-R1.md line 20, SHA-256 33AA5122103723DB106C09A852E009B18B378A7A0774389B2A3B5D57E50008D1), verbatim:
+  > - **OQ-P7-1..8** → answered by the above where they ask about mechanism/scope; any remaining one → quote and `Owner-pending · P7-ACCEPT`.
+  > P7-R1's disposition of OQ-P7-1..8 (p7-r1-20261021/TASK_RECORD_JF027_P7_R1.md lines 123-125, SHA-256 F98D993D0C7D96D7229AC2D1AC2CD156C03906EA1B1C2C4E4C4EE9F09D12EED0), verbatim:
+  > OQ-P7-1..8: **answered 7, Owner-pending 1.** Answered: OQ-P7-1 (D-REPIN-1 re-pin implemented), OQ-P7-2 (the three functions listed; the realtime set is new:
+  > OQ-P7-R1-1), OQ-P7-3 (class e + PC-OPS-5; the TRUNCATE decision itself: OQ-P7-R1-7), OQ-P7-5 (class d), OQ-P7-6 (class c), OQ-P7-7 (#144 explained above),
+  > OQ-P7-8 (moot: the re-pin computes policy literals in the postgres session). Owner-pending: OQ-P7-4 ("Owner-pending · P7-ACCEPT": the 137 clean-up, at review 95).
+  > OQ-P7-R1-1..7 (P7-R2.md lines 9-16, SHA-256 3685431912DC6AC214F04CEFA296CFD98F9AD33B8980248B5B785D57D97E31CD), verbatim:
+  > Owner rulings on OQ-P7-R1-1..7 (pending-record; recorded at P7-ACCEPT):
+  > - **OQ-P7-R1-1 → D-REPIN-1b**: the 9 `realtime.*` functions are **added by name to all 22 reader allow-lists** (class b, shipped edit). The local "revoke client access before #146" step is **removed**; chains must pass without it. Nothing is revoked from `realtime` (Supabase-owned schema). Record the 9 names.
+  > - **OQ-P7-R1-2 → D-PROOF-V4-CHAINS**: the 10-skip chain is retired for V4. The V4 proof = (1) production-order full apply as `postgres` + the reapply passes (#129–#201) and (2) the **drift-substitute chain**: the same order with one planted preimage drift (an inherited function body altered) → the guard stops with its `*_PREIMAGE_DRIFT` code, exit 2, database unchanged; with the plant removed → 0 stops. Both chains are what reviews and Packet C rehearsals run from now on. D-P3-PROOF-2 is amended accordingly (record).
+  > - **OQ-P7-R1-3**: the inherited mojibake comment in `checkin_ticket_v2_unsafe` (production-owned, comment only) → **P6-B (203)** adds a `COMMENT ON FUNCTION` fix; not P7.
+  > - **OQ-P7-R1-4 → D-137-CLEANUP-3**: #137's clean-up is **approved as a train step** as the tool does it (254 references replaced by the event's own snapshot, 26 cleared, 0 left; viewers unaffected because they see the snapshot). Before-copies into `jf_poster_config_backup_v1` (kept); the 26 cleared events are listed in the record (ids only) so the organizers can be told after launch.
+  > - **OQ-P7-R1-5 → class (c)**: `update_reservation_status_v2` (and any later `_v3`) gets the same `search_path = pg_catalog` hardening at its last definition in the train.
+  > - **OQ-P7-R1-6**: the 13 028E failures at #201 are **P67-MERGE** items (after review 93 and 95): list each with its cause class (P7-R1 edit / production-only object / local env) in `MERGE_ITEMS.md`; no fix here.
+  > - **OQ-P7-R1-7**: `service_role` and `postgres` keep TRUNCATE on `storage.objects` (Supabase default). PC-OPS-5 = verify that `anon`/`authenticated` do not have it; no revoke on the platform roles.
+- D-OQ-P7-R2-ANSWERS-1:
+  > Named in the brief (P7-ACCEPT brief §3 line 29), verbatim:
+  > - From `P7-R3.md`: **D-R95-RATINGS** (R95-1..13), OQ-P7-R2-1..4 answers.
+  > The answers are in the REVIEW-95 brief (REVIEW-95.md line 9, SHA-256 75E186FA541D2A9552A0D09F903AC7E5BD93E7306BF56742C5721C2F1F5F5751; P7-R3.md does not contain them), verbatim:
+  > Owner answers to OQ-P7-R2-1..4: (1) the organizers' notice lists the 10 events — post-launch Ops task; (2) the older reader audits v1–v5 stay at #201; P6-B (203) drops them; (3) `jf_poster_config_backup_v1` is kept 90 days after Packet C, dropped by a post-launch migration; (4) yes — state:189 pins are updated to the hardened bodies at P67-MERGE.
+- D-OWNER-QUEUE-P7:
+  > - **D-OWNER-QUEUE-P7** — any OQ still `Owner-pending` across P7/R1/R2/R3 and reviews 95/98 → `OWNER_QUEUE_P7.md` (expected 0–3 rows); ruled at P67-MERGE rulings.
+  > Queue: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-accept-20261022/OWNER_QUEUE_P7.md (2 rows).
+
+### Packet C operator step
+
+- PC-OPS-5:
+  > Named in the brief (P7-ACCEPT brief §3 line 31), verbatim:
+  > - **PC-OPS-5** — verify `anon`/`authenticated` hold no TRUNCATE on `storage.objects`; platform roles keep it; no revoke.
+  > Owner ruling on OQ-P7-R1-7 (P7-R2.md line 16, SHA-256 3685431912DC6AC214F04CEFA296CFD98F9AD33B8980248B5B785D57D97E31CD), verbatim:
+  > - **OQ-P7-R1-7**: `service_role` and `postgres` keep TRUNCATE on `storage.objects` (Supabase default). PC-OPS-5 = verify that `anon`/`authenticated` do not have it; no revoke on the platform roles.
+  > Origin, class (e) (P7-R1.md line 15, SHA-256 33AA5122103723DB106C09A852E009B18B378A7A0774389B2A3B5D57E50008D1), verbatim:
+  >   - (e) **hosted privilege rewrites** in #129–#137: statements that require owning `storage.objects` are replaced by the hosted-compatible equivalent that `postgres` can run on Supabase (the record says the statements themselves are allowed to `postgres` — explain the ownership refusal and the rewrite); the impossible `REVOKE TRUNCATE ON storage.objects` is **dropped** from #135 with a comment and an entry in the runbook (`PC-OPS-5`: verify TRUNCATE is not granted; if it is, the Supabase Dashboard/support revokes it); every other Supabase-only step becomes a documented operator step.
+
+Chains: D-137-CLEANUP -> D-137-CLEANUP-2 -> D-137-CLEANUP-3 (in force); D-PREIMAGE-2's "no edits to 1–201" clause -> D-REPIN-1 (the substance stands); D-HARDENED-1 amended (hardening at the last definition; + `_v2` / later versions); D-PROOF-V4-CHAINS amends D-P3-PROOF-2 for every Platform proof from now on (add-key note on D-P3-PROOF-2).
+
+Train facts (runbook): 157 files #45–#201 from the manifest after the production head 20260917120027; Baseline V4 = the clone at 20260917120027; apply role `postgres`; full apply 23:08 alone (P7-R3); re-run 157/157; the four gates at their runbook positions; 028E 81/97 with the 13 MERGE_ITEMS.md rows (P67-MERGE). Branches: p7 53a8d79a (train) and p6 6ed3da7e (202, P6-R1 awaiting review 99) are separate; no single Platform head yet carries both (P67-MERGE).
+
+Effects: new P7 entry p7_platform_20261022_p7_accept "ACCEPTED (Owner) · 53a8d79a · train #45–#201 on V4" (platform_accepted_head 53a8d79a, train #45–#201), node pointer -> P67-MERGE; G6 proof leaf Platform line per D-G6-MINIMUMS-14 (G6 NOT_DONE); AE track pointer P6 (unchanged, last RULED on AE); global / S / D pointers unchanged (D-LEDGER-POINTERS-1); S-DE entries untouched; task statuses unchanged; POST_LAUNCH.md +4. Owner queue: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-accept-20261022/OWNER_QUEUE_P7.md (2 rows, ruled at the P67-MERGE rulings). PRODUCTION NOT_APPLIED for migrations 121–201. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p7-accept-20261022/OWNER_DECISIONS_P7_ACCEPT.md (SHA-256 642156A0680D889DB17E79F2BA9EF3E8C1F0462893FB43497C7A1CEB602B7CA4)
