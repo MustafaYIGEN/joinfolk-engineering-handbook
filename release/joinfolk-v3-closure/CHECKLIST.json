@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-23T15:44:41.000Z",
+  "updated_at": "2026-10-23T18:10:37.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34066,6 +34066,13 @@
           "status": "OPEN",
           "reason": "JF027-P8-LIVE (Platform: live payments mode, reconcile schedule 204, fee refund + fee Ops RPC, paid-ticketing switch, feed price sold-out, search by id, capacity semantics, D-F028D3B-9a pins, runbook) at Platform p8 163fddd9 (5badfa81 + 12 commits, 0 sub-agents, no live key used); migration 204 20270221120000; V4 as postgres: full #45-#204 160/160, 0 stops, 0 warnings, 17:21; re-run 160/160, 0 refusals; drift #87 JF010_AUTHORITY_PREIMAGE_DRIFT / #164 JF028D3BE_PREIMAGE_DRIFT caught, catalogue unchanged, continuation 160/0/0; 028E at 204 121 PASS / 0 FAIL / 2 MANUAL / 1 INFO after the local operator steps (before: 112 / 8 FAIL (3 vault + 5 cron) / 3 MANUAL); plants 612: 598 caught, 0 missed, 8 n/a, 0 errors, 6 silence controls; [p8-204] 28 + 1 silent; 15 declared deviations, OQ-P8-1..8; reconcile-scheduler gate closed in code (JF-CLOSE-015 blockers[1] \"Production scheduler for payments-reconcile not provisioned (release gate; JF028/JF030)\" + production_gates[1] \"payments-reconcile scheduler must be proven by JF028/JF030/release (manual invocation not acceptable)\"; production proof PC-POST-1); P8-LIVE IMPLEMENTED · awaiting review 106, node pointer -> REVIEW-106; AE pointer unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121–204.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p8-live-20261023/TASK_RECORD_JF027_P8_LIVE.md"
+        },
+        {
+          "at": "2026-10-23T18:10:37.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 107 of JF027-D-12-R2 (Mobile d12 3eccd110): REPAIR_REQUIRED. R105-1 cover rows 7/7 with no planted still (Manager publish 3/3, video upload_pending, placeholder 22 KB, fails-before 0/7 reproduced), R105-6 links intact and never an empty list, P3/P4 hold, regression equal to the claims (D-12 48/48, matrix 52/52, R1 25/25, new 13/13, suite 987/987 + same 12 archive exclusions, behaviour 22/24 + 10/10, e2e 10/10 x2, narrow 24/24, export, frozen, contrast min 5.43); but D-EC requires a locally persisted draft and the app keeps none, so an app restart after an offline save loses the draft and cover while the strip says 'Taslagin cihazinda sakli' (R107-1, P2), and FC1 rests on an undeclared SQL-planted venue layout (R107-2, P2 by the Owner's plant rule) D-12 -> REPAIR_REQUIRED; D-12 node pointer -> D-12-R3; track / global pointers and the execution checkpoint unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-204.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review107-20261023/INDEPENDENT_REVIEW_107.md"
         }
       ],
       "execution_subgates": [
@@ -55521,9 +55528,9 @@
         "accepted_in_20261023_p67_accept": "ACCEPTED (Owner) with P67-MERGE + R1 + R2 at Platform p67 c329d852 (+ answers commit 5badfa81; D-P67-OWNER-ACCEPTANCE); see p67_merge_20261022_p6_accept/p67-accept; this entry's status leaf is history (left as written)"
       },
       "d_12_20261022_d_12": {
-        "node": "+d-12 +review-103 +d-12-r1 +review-105 +d-12-r2",
-        "status": "REPAIRED · awaiting review 107",
-        "pointer": "REVIEW-107",
+        "node": "+d-12 +review-103 +d-12-r1 +review-105 +d-12-r2 +review-107",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "D-12-R3",
         "at": "2026-10-23T02:03:09.000Z",
         "date": "2026-10-22",
         "packet": "JF027-D-12 (D track; Mobile device-run fixes before the TestFlight phase-B build)",
@@ -55704,6 +55711,21 @@
           "record_sha256": "943B4BA68AF025B700C8434669381105637D3A2B3C823F9334D866A6C4AB48B0",
           "next": "REVIEW-107",
           "see": "d_12_r2_20261023_d_12_r2"
+        },
+        "node_before_20261023_review107": "+d-12 +review-103 +d-12-r1 +review-105 +d-12-r2",
+        "status_before_20261023_review107": "REPAIRED · awaiting review 107",
+        "pointer_before_20261023_review107": "REVIEW-107",
+        "reviewed_in_review107_20261023_review107": {
+          "at": "2026-10-23T18:10:37.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R107-1",
+            "R107-2"
+          ],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review107-20261023/INDEPENDENT_REVIEW_107.md",
+          "report_sha256": "6F8946473BC3F5B9A0AB8E68D50D360D9C24AC07B6DD4098992A5F26A53AD787",
+          "next": "D-12-R3",
+          "see": "d12r2_independent_review107_20261023_review107"
         }
       },
       "p67merge_independent_review101_20261023_review101": {
@@ -56826,6 +56848,163 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–204"
+      },
+      "d12r2_independent_review107_20261023_review107": {
+        "at": "2026-10-23T18:10:37.000Z",
+        "date": "2026-10-23",
+        "packet": "JF027-REVIEW-107 (D track, Mobile; independent review of JF027-D-12-R2)",
+        "node": "+review-107",
+        "review": "independent review 107 of JF027-D-12-R2 at Mobile d12 3eccd110 (f3c7cd63 + 5 commits) against the REVIEW-105 Step 0 rulings, the pending-record D-R105-RATINGS / D-DRAFT-COVER-1 / D-BRIDGE-HONESTY-1, and the Owner answers of the REVIEW-107 brief (declared plants outside Mobile scope accepted; scanner literals kept; offline draft rated by the D-12 / D-EC requirement; ui_d10 rerun accepted; clean-archive 12 calibration exclusions accepted if the same set)",
+        "brief": "C:/dev/jf-briefs/REVIEW-107.md (sha256 3DC96228639E1C6CA6E41CCDC08BB24A078B9C4DAC5B2C36B0CF9923FE949034)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-12-r2-20261023/TASK_RECORD_JF027_D12_R2.md (sha256 943B4BA68AF025B700C8434669381105637D3A2B3C823F9334D866A6C4AB48B0)",
+        "record_evidence_sha256": "25C4332785E4A10F310BD97FF744C4A921E84845A4A71FF2A0F8687F43AD6C1E (d-12-r2-20261023/SHA256_EVIDENCE.txt)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review107-20261023/INDEPENDENT_REVIEW_107.md",
+        "report_sha256": "6F8946473BC3F5B9A0AB8E68D50D360D9C24AC07B6DD4098992A5F26A53AD787",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review107-20261023/FINDINGS_107.md",
+        "findings_sha256": "CFC1DF08DCD2BF1DA5FC77300E7A74FB2AED341B6B4DB56BAAC8F00A9AFCBA3D",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review107-20261023",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of D-12, D-12-R1, D-12-R2 or reviews 103 / 105; 0 sub-agents (D-SUBAGENT-LIMIT); procedural AI-session independence, not an external professional audit",
+        "bound": "REVIEW-105 Step 0 = REVIEW-103 Step 0 (21 ids present in DECISIONS.md); pending-record D-R105-RATINGS / D-DRAFT-COVER-1 / D-BRIDGE-HONESTY-1 as written; Owner answers of the REVIEW-107 brief (declared plants outside Mobile scope accepted; scanner literals kept; offline draft rated by the D-12 / D-EC requirement; ui_d10 rerun accepted; 12 clean-archive calibration exclusions accepted if the same set; OQ-R105-1 / OQ-D12-R1-2 / OQ-D12-R1-7 not ruled)",
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R107-1",
+          "R107-2"
+        ],
+        "items": {
+          "inputs": {
+            "mobile_head_ok": true,
+            "commits": 5,
+            "record_sha_match": true,
+            "evidence_sha_match": true,
+            "stack_platform": "6ed3da7e"
+          },
+          "scope": {
+            "r2_files_only": true,
+            "eslint_warnings_delta": "+0 (-1: CityWallView exhaustive-deps; 651 -> 650)",
+            "errors_unchanged": true
+          },
+          "r105_1": {
+            "cover_rows": "7/7",
+            "no_planted_still": true,
+            "manager_publish": "3/3",
+            "video_upload_pending": true,
+            "placeholder": "22194 B (>= 20 KB)",
+            "offline_queue": "in-session only: strip, no draft row, uploaded by the next online save; lost on app restart (CV7)",
+            "fails_before": "0/7 reproduced on f3c7cd63"
+          },
+          "r105_6": {
+            "personal_lists_intact": true,
+            "personal_fails_before_on_7e73b05": false,
+            "host_links_intact": true,
+            "host_fails_before_on_7e73b05": true,
+            "empty_list_never_sent": true
+          },
+          "p3_p4": {
+            "layers_vs_board": true,
+            "manager_copy": "4/4",
+            "counter": "yes (rows do not discriminate, R107-3)",
+            "fields_cleared": "yes (layout half on an undeclared planted layout, R107-2)",
+            "literals_inert": true,
+            "copy_fix": true
+          },
+          "offline_draft": "D-12 binds D-EC 6e: 'drafts persist locally' + UNAVAILABLE board 'Taslagin cihazinda sakli' -> local draft -> P2",
+          "regression": {
+            "d12_rows": "48/48",
+            "matrix": "52/52",
+            "r1_rows": "25/25",
+            "new_rows": "13/13",
+            "suite": "987/987 (archives 975/987 vs base 971/983, the same 12)",
+            "behaviour": "22/24 + 10/10",
+            "e2e": "10/10 x2",
+            "narrow": "24/24",
+            "export": true,
+            "frozen": true,
+            "contrast_min": 5.43
+          },
+          "reviewer_rows": "21/21 at HEAD; fails-before cover 1/10 (only the CV7 evidence row) on f3c7cd63, share 2/5 on 7e73b05 (SL3/SL4/SL0 fail), p3 2/4 on f3c7cd63 (WL3/MC2 fail)",
+          "ledger_d12r2": {
+            "live_equals_dry_run": "yes (timestamps only)",
+            "node_pointer": "REVIEW-107",
+            "snapshot": "f528c3a6181940e5e8c2419cf709f44a5cded188"
+          }
+        },
+        "findings": [
+          {
+            "id": "R107-1",
+            "proposed_rating": "P2",
+            "title": "A draft saved offline is kept nowhere on the device; an app restart before the next online save loses the draft and its cover (CV7), while D-EC 6e says drafts persist locally and the strip now reads 'Taslagin cihazinda sakli'"
+          },
+          {
+            "id": "R107-2",
+            "proposed_rating": "P2",
+            "title": "FC1 'fields cleared yes' rests on an SQL-planted venue layout (harness H-R1-3) that the D-12-R2 record lists as 'planted precondition: none' and the bridge does not mark (accepted kind, undeclared)"
+          },
+          {
+            "id": "R107-3",
+            "proposed_rating": "P4",
+            "title": "Wall-counter rows (CN1, CN2, CN3) pass on f3c7cd63 too; the R105-4 fix rests on the code change and ESLint -1"
+          },
+          {
+            "id": "R107-4",
+            "proposed_rating": "P4",
+            "title": "MemoryWall 17: the app follows the board source geometry; the board preview PNG draws the layers over the author row; pill and QR bottoms 9 px apart"
+          },
+          {
+            "id": "R107-5",
+            "proposed_rating": "P4",
+            "title": "Superseded / placeholder stills stay in the posters bucket (DEV-D12R2-8, OQ-D12-R2-5)"
+          },
+          {
+            "id": "R107-6",
+            "proposed_rating": "P4",
+            "title": "Harness notes: stale ui_d12r1_rows.part.mjs keeps the retired SQL still; S1 / C3 record but do not assert payload / cover time; brief's personal-list fails-before does not hold (Host / Manager path only)"
+          }
+        ],
+        "open_questions": [
+          "OQ-R107-1: for R107-1, a local draft store (repair a) or rule D-EC 6e 'drafts persist locally (existing)' descriptive and change the strip copy (repair b; then P3 carry)",
+          "OQ-R107-2: for R107-2, an undeclared plant of an accepted kind (venue layout, Dashboard-made): P2 as the brief's rule reads, or P4"
+        ],
+        "answers_to_record_oqs": {
+          "OQ-D12-R2-1": "answered (keep; inert, test-only calibration data)",
+          "OQ-D12-R2-2": "answered (accepted plant; SL3 / SL4 end to end)",
+          "OQ-D12-R2-3": "answered (carry to the S-DE-C phase-B device checklist)",
+          "OQ-D12-R2-4": "answered (D-EC requires a local draft -> R107-1 P2; CV7 evidence)",
+          "OQ-D12-R2-5": "needs Owner",
+          "OQ-D12-R2-6": "needs Owner",
+          "OQ-D12-R2-7": "answered (carry to the phase-B design pass)",
+          "OQ-D12-R2-8": "answered (P8-LIVE D-CAPACITY-1b)",
+          "OQ-D12-R2-9": "answered (accepted plant)",
+          "OQ-D12-R2-10": "answered (accepted plant; device check phase B)"
+        },
+        "oq_d12_counts": {
+          "answered": 8,
+          "needs_owner": 2
+        },
+        "deviations_of_this_review": {
+          "reviewed": 18,
+          "hiding_failures": [],
+          "plants": {
+            "declared": 3,
+            "undeclared": 1,
+            "undeclared_list": [
+              "venue layout (FC1; harness H-R1-3)"
+            ]
+          },
+          "reviewer_harness_edits": [
+            "R107-H-1 (reviewer plant P-HOSTB: a second Host owned by the buyer for MC2)",
+            "R107-H-2 (dev only: offline at step 4 was too late, moved to step 1 before the counted run)",
+            "R107-H-3 (P-LAYOUT declared: FC2 inherits the harness head's venue layout insert)"
+          ]
+        },
+        "stacks": "r107-* stopped, not removed",
+        "item_states": {
+          "D-12": "REPAIR_REQUIRED"
+        },
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-204"
       }
     },
     {
@@ -140325,6 +140504,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (P8-LIVE brief + D-P8-ADD-1 + addendum 2; pending-record Owner rulings; 0 sub-agents)",
       "reason": "JF027-P8-LIVE (Platform: live payments mode, reconcile schedule 204, fee refund + fee Ops RPC, paid-ticketing switch, feed price sold-out, search by id, capacity semantics, D-F028D3B-9a pins, runbook) at Platform p8 163fddd9 (5badfa81 + 12 commits, 0 sub-agents, no live key used); migration 204 20270221120000; V4 as postgres: full #45-#204 160/160, 0 stops, 0 warnings, 17:21; re-run 160/160, 0 refusals; drift #87 JF010_AUTHORITY_PREIMAGE_DRIFT / #164 JF028D3BE_PREIMAGE_DRIFT caught, catalogue unchanged, continuation 160/0/0; 028E at 204 121 PASS / 0 FAIL / 2 MANUAL / 1 INFO after the local operator steps (before: 112 / 8 FAIL (3 vault + 5 cron) / 3 MANUAL); plants 612: 598 caught, 0 missed, 8 n/a, 0 errors, 6 silence controls; [p8-204] 28 + 1 silent; 15 declared deviations, OQ-P8-1..8; reconcile-scheduler gate closed in code (JF-CLOSE-015 blockers[1] \"Production scheduler for payments-reconcile not provisioned (release gate; JF028/JF030)\" + production_gates[1] \"payments-reconcile scheduler must be proven by JF028/JF030/release (manual invocation not acceptable)\"; production proof PC-POST-1); P8-LIVE IMPLEMENTED · awaiting review 106, node pointer -> REVIEW-106; AE pointer unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121–204."
+    },
+    {
+      "at": "2026-10-23T18:10:37.000Z",
+      "kind": "JF027_D12R2_REVIEW107_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 107 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-107 verdict REPAIR_REQUIRED on JF027-D-12-R2 (Mobile d12 3eccd110); the D-12 node only (D-LEDGER-POINTERS-1), every pointer and the execution checkpoint kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-204."
     }
   ],
   "delegated_decision_policy": {
@@ -159556,6 +159745,46 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review105-20261023/INDEPENDENT_REVIEW_105.md"
+    },
+    {
+      "id": "D-027-D12R2-REVIEW107",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-10-23T18:10:37.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "D",
+      "findings": [
+        {
+          "id": "R107-1",
+          "proposed_rating": "P2",
+          "title": "A draft saved offline is kept nowhere on the device; an app restart before the next online save loses the draft and its cover (CV7), while D-EC 6e says drafts persist locally and the strip now reads 'Taslagin cihazinda sakli'"
+        },
+        {
+          "id": "R107-2",
+          "proposed_rating": "P2",
+          "title": "FC1 'fields cleared yes' rests on an SQL-planted venue layout (harness H-R1-3) that the D-12-R2 record lists as 'planted precondition: none' and the bridge does not mark (accepted kind, undeclared)"
+        },
+        {
+          "id": "R107-3",
+          "proposed_rating": "P4",
+          "title": "Wall-counter rows (CN1, CN2, CN3) pass on f3c7cd63 too; the R105-4 fix rests on the code change and ESLint -1"
+        },
+        {
+          "id": "R107-4",
+          "proposed_rating": "P4",
+          "title": "MemoryWall 17: the app follows the board source geometry; the board preview PNG draws the layers over the author row; pill and QR bottoms 9 px apart"
+        },
+        {
+          "id": "R107-5",
+          "proposed_rating": "P4",
+          "title": "Superseded / placeholder stills stay in the posters bucket (DEV-D12R2-8, OQ-D12-R2-5)"
+        },
+        {
+          "id": "R107-6",
+          "proposed_rating": "P4",
+          "title": "Harness notes: stale ui_d12r1_rows.part.mjs keeps the retired SQL still; S1 / C3 record but do not assert payload / cover time; brief's personal-list fails-before does not hold (Host / Manager path only)"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review107-20261023/INDEPENDENT_REVIEW_107.md"
     }
   ],
   "scope_dispositions": [
@@ -269295,6 +269524,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "P8-LIVE implemented (Platform p8 163fddd9; IMPLEMENTED · awaiting review 106); node pointer REVIEW-106; AE / global / S / D pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p8-live-20261023/TASK_RECORD_JF027_P8_LIVE.md"
+    },
+    {
+      "at": "2026-10-23T18:10:37.000Z",
+      "previous": "JF027_P8_LIVE_IMPLEMENTED_REVIEW_106_NEXT_P_163fddd9",
+      "current": "JF027_P8_LIVE_IMPLEMENTED_REVIEW_106_NEXT_P_163fddd9",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 107 of JF027-D-12-R2 at Mobile d12 3eccd110: REPAIR_REQUIRED; D-12 node pointer D-12-R3; execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review107-20261023/INDEPENDENT_REVIEW_107.md"
     }
   ],
   "next_checkpoint": {
@@ -286049,5 +286286,6 @@
   "updated_at_before_20261023_d_12_r2": "2026-10-23T11:46:37.000Z",
   "execution_checkpoint_before_20261023_p8_live": "JF027_P67_R2_REPAIRED_RUNBOOK_P67_ACCEPT_NEXT_P_c329d852",
   "checkpoint_evidence_before_20261023_p8_live": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-r2-20261023/TASK_RECORD_JF027_P67_R2.md",
-  "updated_at_before_20261023_p8_live": "2026-10-23T15:33:04.000Z"
+  "updated_at_before_20261023_p8_live": "2026-10-23T15:33:04.000Z",
+  "updated_at_before_20261023_review107": "2026-10-23T15:44:41.000Z"
 }
