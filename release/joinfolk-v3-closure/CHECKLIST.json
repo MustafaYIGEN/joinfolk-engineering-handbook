@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-23T04:12:43.000Z",
+  "updated_at": "2026-10-23T05:04:33.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33998,6 +33998,13 @@
           "status": "OPEN",
           "reason": "JF027-P67-R1 (runbook-only repair after review 101) at Platform p67 59236d01 (c3b5fff3 + 4 commits, 0 sub-agents): R101-1 PC-OPS-6 complete (ops_identities_v1 INSERT, verified as the account: ops_get_session_authority_v1 200 ok:true, auth_is_ops 42501 by design, ops_get_launch_dashboard_v3 200); R101-2 five OWNER DECIDES HERE boxes + D-GATE-DECISIONS-1 rule; R101-3 gates 1/3/4 in tools/jf028e-edge/gates/ with LF pins; R101-4..6 Stripe 14 events both endpoints, Auth change on an issued token (3.11), window plan + section times; R101-7..12 text / routed; dry run 73/73 steps executable from the text; train 159/159 exit 0, 0 warnings, 7:40 local with gates; 5 boxes 42/6/35 c0, 36, 0 DRIFT_STOP, T1 0/P2D 0, 1 chain b69dec43 -> CONTINUE; 028E 108/5/3 -> 114/0/2; PC-OPS-6 live 9/9 (+4 negative controls); 3.11 2/2; live smoke 7/7; box negative controls 11/11; diff c3b5fff3..HEAD only runbook files + tools/jf028e-edge/gates/ (6 files, 0 lines under supabase/); 028E sha256 E006CBCB... unchanged; no migration / pin / function change; 10 declared deviations, OQ-P67-R1-1..7, OQ-R101-1..3 answered in the record; P67-MERGE REPAIRED (runbook), node pointer -> REVIEW-104; AE pointer unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121–203.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-r1-20261023/TASK_RECORD_JF027_P67_R1.md"
+        },
+        {
+          "at": "2026-10-23T05:04:33.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 103 of JF027-D-12 (Mobile d12 6ff3f10c): REPAIR_REQUIRED. D-12 at Mobile d12 6ff3f10c re-measured equal on the reviewer's r103-* stack (D-12 rows 48/48, matrix 52/52, unit 17/17, suite 978/978, behaviour 22/24 + 10/10, e2e 10/10 x2, narrow 24/24, pre/post 16/16, export and frozen install ok); three P2 block phase B: the organizer's 'no limit' capacity stored and shown as 20 (R103-1), the draft losing its Katılım choice (R103-2), the Manager's pre-D-12 publish screen (R103-3); P3 x4, P4 x5 D-12 -> REPAIR_REQUIRED; D-12 node pointer -> D-12-R1; track / global pointers and the execution checkpoint unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-203.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review103-20261023/INDEPENDENT_REVIEW_103.md"
         }
       ],
       "execution_subgates": [
@@ -55294,9 +55301,9 @@
         "pointer_before_20261023_p67_r1": "P67-R1"
       },
       "d_12_20261022_d_12": {
-        "node": "+d-12",
-        "status": "IMPLEMENTED · awaiting review 103",
-        "pointer": "REVIEW-103",
+        "node": "+d-12 +review-103",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "D-12-R1",
         "at": "2026-10-23T02:03:09.000Z",
         "date": "2026-10-22",
         "packet": "JF027-D-12 (D track; Mobile device-run fixes before the TestFlight phase-B build)",
@@ -55425,7 +55432,23 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121-202"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-202",
+        "node_before_20261023_review103": "+d-12",
+        "status_before_20261023_review103": "IMPLEMENTED · awaiting review 103",
+        "pointer_before_20261023_review103": "REVIEW-103",
+        "reviewed_in_review103_20261023_review103": {
+          "at": "2026-10-23T05:04:33.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R103-1",
+            "R103-2",
+            "R103-3"
+          ],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review103-20261023/INDEPENDENT_REVIEW_103.md",
+          "report_sha256": "52D3BBD88AEDAA6FBC25D74F8BA0A22FA8F622B2F41A7CE4BB8654192FD106FA",
+          "next": "D-12-R1",
+          "see": "d12_independent_review103_20261023_review103"
+        }
       },
       "p67merge_independent_review101_20261023_review101": {
         "at": "2026-10-23T02:57:22.000Z",
@@ -55659,6 +55682,196 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–203"
+      },
+      "d12_independent_review103_20261023_review103": {
+        "at": "2026-10-23T05:04:33.000Z",
+        "date": "2026-10-23",
+        "packet": "JF027-REVIEW-103 (D track, Mobile; independent review of JF027-D-12)",
+        "node": "+review-103",
+        "review": "independent review 103 of JF027-D-12 at Mobile d12 6ff3f10c (e889147e + 17 commits) against the D-12 Step 0 rulings, the pending-record D-DESIGN-D12 / D-SDE-C-RATINGS (Mobile) / D-SOCIAL-MODEL-1 / the extra bugs, and the Owner answers of the REVIEW-103 brief (web stand-ins accepted; P67 stack; Fotoğraflar gaps; the five folded defects; refusal copy; old form removed)",
+        "brief": "C:/dev/jf-briefs/REVIEW-103.md (sha256 F8F9116C1FE554E96155BCA9D08CB63FA27E4DE037521DA53016E5E4273C440E)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-12-20261022/TASK_RECORD_JF027_D12.md (sha256 78BA0FBF29E598052F3D8AC80955CB734225659D6A0F4EA46C3303605A88C7D9)",
+        "record_evidence_sha256": "970B8D2206EA48ACD29C71CFF582EF114FA2113A74618FBF0104664C7DA0527B (d-12-20261022/SHA256_EVIDENCE.txt)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review103-20261023/INDEPENDENT_REVIEW_103.md",
+        "report_sha256": "52D3BBD88AEDAA6FBC25D74F8BA0A22FA8F622B2F41A7CE4BB8654192FD106FA",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review103-20261023/FINDINGS_103.md",
+        "findings_sha256": "739FBB0C8BCD68287CF2D1F58C9D2F5BEB23D990368136A77B9D9C7D26EE442C",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review103-20261023",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of D-10, D-12, S-DE-C or reviews 96 / 97; 0 sub-agents (D-SUBAGENT-LIMIT); procedural AI-session independence, not an external professional audit",
+        "bound": "Mobile d12 6ff3f10c9cf39c94dce8a9e262bc2552af90fc5d (e889147e + 17); stack p6-platform 6ed3da7e (P67 c3b5fff3 fallback: catalogue + body diff on an own V4 #203 chain); record 78BA0FBF29E598052F3D8AC80955CB734225659D6A0F4EA46C3303605A88C7D9",
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R103-1",
+          "R103-2",
+          "R103-3"
+        ],
+        "items": {
+          "create_dec_steps": "4/4 both personas",
+          "cover_1b_1d": "yes (trim: refuse > 60 s, OQ-D12-15)",
+          "video_rows": "5/5, server rows yes",
+          "coverless_still": "25442 / 25797 B >= 20 KB, accepted",
+          "null_capacity": "finding R103-1",
+          "refusal_copy_not_offline": "yes (X3)",
+          "old_form_unreachable": "yes (second publish path R103-3)",
+          "local_drafts": "no local drafts existed; server drafts open via in-app entry; step 3 / capacity not restored (R103-1/2)",
+          "one_cta": "4/4",
+          "holder_biletin_var": "yes",
+          "bileti_goster": "3/3",
+          "gallery_save_own_only": "yes",
+          "payment_return": "paid / pending / cancel yes (stub: SimulatedStripe + real checkout + real webhook)",
+          "notifications": "yes",
+          "friends": "5/5, old screens gone yes",
+          "social_menus": "personal / organizer yes, Üyeler vs Ekip split yes",
+          "poster_not_photo": "yes",
+          "relics": "yes (157/157 drawn)",
+          "city_geo": "in / out yes",
+          "photos_tab": "8/10 (2 declared gaps)",
+          "session_path": "6/6",
+          "age16": "local",
+          "proof": {
+            "unit": "17/17",
+            "suite": "978/978 (archive 966/978 = base 949/961, same 12)",
+            "behaviour": "22/24 + 10/10 (r103w6 info 8/12 + 4/5, plant-shaped)",
+            "e2e": "10/10 x2",
+            "narrow": "24/24 (+8/8, +10/10)",
+            "contrast": "unit 4.82; captures min 4.95 on D-12 create/friends/notifications/photos; Üyeler/Ekip 4.17/3.25 (R103-12)",
+            "per_item": "16/16",
+            "eslint": "errors 20=20; warnings 687->650 (+5/-42)",
+            "export": "EXIT 0 ios/android",
+            "frozen_install": "exit 0"
+          },
+          "stand_ins": "4, harness-only",
+          "deviations": "24 reviewed, hiding failures none"
+        },
+        "findings": [
+          {
+            "id": "R103-1",
+            "proposed_rating": "P2",
+            "title": "Organizer 'no limit' capacity stored as 20 (events.capacity NOT NULL DEFAULT 20, a legacy column no function reads) and shown again as '20 kişi' on reopen; no capacity enforced server-side",
+            "verdict": "CONFIRMED"
+          },
+          {
+            "id": "R103-2",
+            "proposed_rating": "P2",
+            "title": "A saved draft loses its Katılım choice (organizer Biletli / Rezervasyonlu reopen as Serbest giriş; personal invitees / list not kept); no module stored",
+            "verdict": "CONFIRMED"
+          },
+          {
+            "id": "R103-3",
+            "proposed_rating": "P2",
+            "title": "Second, pre-D-12 publish path: an Event Manager's 'Yayınla' opens /(tabs)/publish/[id], which re-captures PosterSurface and overwrites poster_snapshot_url via publish v3 (no video-first, emoji)",
+            "verdict": "CONFIRMED reachability; overwrite by code + RPC body"
+          },
+          {
+            "id": "R103-4",
+            "proposed_rating": "P3",
+            "title": "UNAVAILABLE strip uses offline wording + wifi-off icon ('Bağlantı yok') instead of D-EC 'Sunucuya ulaşılamıyor', and claims the draft is saved when the save failed",
+            "verdict": "CONFIRMED"
+          },
+          {
+            "id": "R103-5",
+            "proposed_rating": "P3",
+            "title": "D-EC 3 organizer: Bilet fiyatı and Koltuk düzeni select not built (OQ-D12-14)",
+            "verdict": "CONFIRMED"
+          },
+          {
+            "id": "R103-6",
+            "proposed_rating": "P3",
+            "title": "Fotoğraflar tab MemoryWall 17 relic pill + QR tile layers (fix at D-12-R1 if <= 30 lines); 13 '· n kişi' -> P67-R1 / post-launch per Owner",
+            "verdict": "declared"
+          },
+          {
+            "id": "R103-12",
+            "proposed_rating": "P3",
+            "title": "Üyeler / Ekip screens off the D-0 tokens: always dark, old violet accent, 4.17 / 3.25 contrast, '?' glyph, Ekip empty state titled 'Üyeler'; not in D12-CONTRAST",
+            "verdict": "CONFIRMED"
+          },
+          {
+            "id": "R103-7",
+            "proposed_rating": "P4",
+            "title": "DOB serialised via toISOString (UTC, one day early in UTC+ at night); P67 server age rule codes have no Mobile copy (cf. R101-12)",
+            "verdict": "CONFIRMED by code"
+          },
+          {
+            "id": "R103-8",
+            "proposed_rating": "P4",
+            "title": "Cold deep link to a draft hydrates before persona / Host access resolve (blank on web; false 'draft denied' on device); in-app entry fine",
+            "verdict": "CONFIRMED (probe)"
+          },
+          {
+            "id": "R103-9",
+            "proposed_rating": "P4",
+            "title": "Seated Event with layout pending: bar 'Bilet al' while the module says 'henüz satın alınamaz' (pre-existing at e889147e)",
+            "verdict": "CONFIRMED"
+          },
+          {
+            "id": "R103-10",
+            "proposed_rating": "P4",
+            "title": "poster_video_path form (stream:event:<id>) vs attach stream:<uid> not stated in the record; coverless size measured from the stand-in",
+            "verdict": "note"
+          },
+          {
+            "id": "R103-11",
+            "proposed_rating": "P4",
+            "title": "TR dotless-I uppercase (pre-existing); 6ed3da7e mojibake fixed at P67; two ungated console logs",
+            "verdict": "note"
+          }
+        ],
+        "open_questions": [
+          "OQ-R103-1: D-12 rows not run on P67 c3b5fff3 (fallback); run on a V4 #203 Mobile world or in S-DE-D",
+          "OQ-R103-2: D-EC capacity as an enforced limit or removed (Platform / Owner)",
+          "OQ-R103-3: retire app/(tabs)/publish/[id].tsx or route a Manager publish through D-EC step 4 (Owner)"
+        ],
+        "answers_to_record_oqs": {
+          "answered": [
+            "OQ-D12-2",
+            "OQ-D12-5",
+            "OQ-D12-10",
+            "OQ-D12-11",
+            "OQ-D12-18",
+            "OQ-D12-19",
+            "OQ-D12-20",
+            "OQ-D12-21",
+            "OQ-D12-23",
+            "OQ-D12-24"
+          ],
+          "needs_owner": [
+            "OQ-D12-1",
+            "OQ-D12-3",
+            "OQ-D12-4",
+            "OQ-D12-6",
+            "OQ-D12-7",
+            "OQ-D12-8",
+            "OQ-D12-9",
+            "OQ-D12-12",
+            "OQ-D12-13",
+            "OQ-D12-14",
+            "OQ-D12-15",
+            "OQ-D12-16",
+            "OQ-D12-17",
+            "OQ-D12-22"
+          ]
+        },
+        "oq_d12_counts": {
+          "answered": 10,
+          "needs_owner": 14
+        },
+        "deviations_of_this_review": [
+          "R103-DEV-1 stack on 6ed3da7e (fallback), P67 by catalogue / body diff",
+          "R103-DEV-2 implementer ports kept, own names / subnet",
+          "R103-DEV-3 world apply logs path",
+          "R103-DEV-4 first reviewer-row run cold deep link; X1/X2 re-run via in-app entry",
+          "R103-DEV-5 reviewer rows record observations"
+        ],
+        "stacks": "r103-* (db 65260 / auth 65261 / storage 65263 / rest 65265; gateways 54341 + 54321; subnet 10.249.113.0/24; volumes r103-db / r103-files = byte copies of the stopped d10-db / d10-files) and r103-p67 (V4 #203 chain) stopped, not removed",
+        "item_states": {
+          "D-12": "REPAIR_REQUIRED"
+        },
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-203"
       }
     },
     {
@@ -139076,6 +139289,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (P67-R1 brief; pending-record Owner rulings D-R101-RATINGS / D-GATE-DECISIONS-1; 0 sub-agents)",
       "reason": "JF027-P67-R1 (runbook-only repair after review 101) at Platform p67 59236d01 (c3b5fff3 + 4 commits, 0 sub-agents): R101-1 PC-OPS-6 complete (ops_identities_v1 INSERT, verified as the account: ops_get_session_authority_v1 200 ok:true, auth_is_ops 42501 by design, ops_get_launch_dashboard_v3 200); R101-2 five OWNER DECIDES HERE boxes + D-GATE-DECISIONS-1 rule; R101-3 gates 1/3/4 in tools/jf028e-edge/gates/ with LF pins; R101-4..6 Stripe 14 events both endpoints, Auth change on an issued token (3.11), window plan + section times; R101-7..12 text / routed; dry run 73/73 steps executable from the text; train 159/159 exit 0, 0 warnings, 7:40 local with gates; 5 boxes 42/6/35 c0, 36, 0 DRIFT_STOP, T1 0/P2D 0, 1 chain b69dec43 -> CONTINUE; 028E 108/5/3 -> 114/0/2; PC-OPS-6 live 9/9 (+4 negative controls); 3.11 2/2; live smoke 7/7; box negative controls 11/11; diff c3b5fff3..HEAD only runbook files + tools/jf028e-edge/gates/ (6 files, 0 lines under supabase/); 028E sha256 E006CBCB... unchanged; no migration / pin / function change; 10 declared deviations, OQ-P67-R1-1..7, OQ-R101-1..3 answered in the record; P67-MERGE REPAIRED (runbook), node pointer -> REVIEW-104; AE pointer unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121–203."
+    },
+    {
+      "at": "2026-10-23T05:04:33.000Z",
+      "kind": "JF027_D12_REVIEW103_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 103 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-103 verdict REPAIR_REQUIRED on JF027-D-12 (Mobile d12 6ff3f10c); the D-12 node only (D-LEDGER-POINTERS-1), every pointer and the execution checkpoint kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-203."
     }
   ],
   "delegated_decision_policy": {
@@ -157831,6 +158054,76 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review101-20261023/INDEPENDENT_REVIEW_101.md"
+    },
+    {
+      "id": "D-027-D12-REVIEW103",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-10-23T05:04:33.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "D",
+      "findings": [
+        {
+          "id": "R103-1",
+          "proposed_rating": "P2",
+          "title": "Organizer 'no limit' capacity stored as 20 (events.capacity NOT NULL DEFAULT 20, a legacy column no function reads) and shown again as '20 kişi' on reopen; no capacity enforced server-side"
+        },
+        {
+          "id": "R103-2",
+          "proposed_rating": "P2",
+          "title": "A saved draft loses its Katılım choice (organizer Biletli / Rezervasyonlu reopen as Serbest giriş; personal invitees / list not kept); no module stored"
+        },
+        {
+          "id": "R103-3",
+          "proposed_rating": "P2",
+          "title": "Second, pre-D-12 publish path: an Event Manager's 'Yayınla' opens /(tabs)/publish/[id], which re-captures PosterSurface and overwrites poster_snapshot_url via publish v3 (no video-first, emoji)"
+        },
+        {
+          "id": "R103-4",
+          "proposed_rating": "P3",
+          "title": "UNAVAILABLE strip uses offline wording + wifi-off icon ('Bağlantı yok') instead of D-EC 'Sunucuya ulaşılamıyor', and claims the draft is saved when the save failed"
+        },
+        {
+          "id": "R103-5",
+          "proposed_rating": "P3",
+          "title": "D-EC 3 organizer: Bilet fiyatı and Koltuk düzeni select not built (OQ-D12-14)"
+        },
+        {
+          "id": "R103-6",
+          "proposed_rating": "P3",
+          "title": "Fotoğraflar tab MemoryWall 17 relic pill + QR tile layers (fix at D-12-R1 if <= 30 lines); 13 '· n kişi' -> P67-R1 / post-launch per Owner"
+        },
+        {
+          "id": "R103-12",
+          "proposed_rating": "P3",
+          "title": "Üyeler / Ekip screens off the D-0 tokens: always dark, old violet accent, 4.17 / 3.25 contrast, '?' glyph, Ekip empty state titled 'Üyeler'; not in D12-CONTRAST"
+        },
+        {
+          "id": "R103-7",
+          "proposed_rating": "P4",
+          "title": "DOB serialised via toISOString (UTC, one day early in UTC+ at night); P67 server age rule codes have no Mobile copy (cf. R101-12)"
+        },
+        {
+          "id": "R103-8",
+          "proposed_rating": "P4",
+          "title": "Cold deep link to a draft hydrates before persona / Host access resolve (blank on web; false 'draft denied' on device); in-app entry fine"
+        },
+        {
+          "id": "R103-9",
+          "proposed_rating": "P4",
+          "title": "Seated Event with layout pending: bar 'Bilet al' while the module says 'henüz satın alınamaz' (pre-existing at e889147e)"
+        },
+        {
+          "id": "R103-10",
+          "proposed_rating": "P4",
+          "title": "poster_video_path form (stream:event:<id>) vs attach stream:<uid> not stated in the record; coverless size measured from the stand-in"
+        },
+        {
+          "id": "R103-11",
+          "proposed_rating": "P4",
+          "title": "TR dotless-I uppercase (pre-existing); 6ed3da7e mojibake fixed at P67; two ungated console logs"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review103-20261023/INDEPENDENT_REVIEW_103.md"
     }
   ],
   "scope_dispositions": [
@@ -267514,6 +267807,14 @@
       "kind": "REPAIR_RECORDED",
       "detail": "P67-R1 runbook repair of review 101 (Platform p67 59236d01; REPAIRED (runbook) · awaiting review 104); node pointer REVIEW-104; AE / global / S / D pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-r1-20261023/TASK_RECORD_JF027_P67_R1.md"
+    },
+    {
+      "at": "2026-10-23T05:04:33.000Z",
+      "previous": "JF027_P67_R1_REPAIRED_RUNBOOK_REVIEW_104_NEXT_P_59236d01",
+      "current": "JF027_P67_R1_REPAIRED_RUNBOOK_REVIEW_104_NEXT_P_59236d01",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 103 of JF027-D-12 at Mobile d12 6ff3f10c: REPAIR_REQUIRED; D-12 node pointer D-12-R1; execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review103-20261023/INDEPENDENT_REVIEW_103.md"
     }
   ],
   "next_checkpoint": {
@@ -284250,5 +284551,6 @@
   "updated_at_before_20261023_review101": "2026-10-23T02:03:09.000Z",
   "execution_checkpoint_before_20261023_p67_r1": "JF027_P67MERGE_REVIEW101_REPAIR_REQUIRED_P_c3b5fff3",
   "checkpoint_evidence_before_20261023_p67_r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review101-20261023/INDEPENDENT_REVIEW_101.md",
-  "updated_at_before_20261023_p67_r1": "2026-10-23T02:57:22.000Z"
+  "updated_at_before_20261023_p67_r1": "2026-10-23T02:57:22.000Z",
+  "updated_at_before_20261023_review103": "2026-10-23T04:12:43.000Z"
 }

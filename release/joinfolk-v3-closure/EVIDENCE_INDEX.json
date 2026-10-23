@@ -84115,6 +84115,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; independent review 104 pending (dry-run only); local disposable database + local GoTrue / PostgREST only (Baseline V4); Dashboard / Stripe / Cloudflare / CLI steps simulated; PRODUCTION NOT_APPLIED for migrations 121–203"
+    },
+    {
+      "evidence_id": "EV-JF027-D12-REVIEW103-20261023",
+      "class": "INDEPENDENT_REVIEW+CLEAN_CLONE_GATES+OWN_STACK_ROWS+OWN_REVIEWER_ROWS+OWN_CONTRAST+P67_CATALOGUE",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review103-20261023/INDEPENDENT_REVIEW_103.md",
+      "sha256": "52D3BBD88AEDAA6FBC25D74F8BA0A22FA8F622B2F41A7CE4BB8654192FD106FA",
+      "observed_at": "2026-10-23T05:04:33.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review103-20261023/scripts (port_r103.sh of the D-12 harness, world_r103.sh, p67_surface.sql, ledger_review103.py --dry-run first) and C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review103-20261023/h-out/scripts (run_proof_chain_r103.sh, e2e/run_ui_d10.sh ui_d12, e2e/r103_rows.mjs, e2e/r103_contrast.mjs); P67 chain: p67-platform tools/jf027-train-chain/chain.sh --baseline v4 --mode full --load on r103-p67; logs under C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review103-20261023/logs and C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review103-20261023/h-out/logs",
+      "exit_code": 0,
+      "scope": "JF027-D-12 at Mobile d12 6ff3f10c (e889147e + 17 commits); own disposable stacks r103-* (stopped, not removed); d12-mobile, p6-platform, p67-platform worktrees read only; other sessions stacks not touched",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_103.md": "739FBB0C8BCD68287CF2D1F58C9D2F5BEB23D990368136A77B9D9C7D26EE442C",
+        "VERDICT_R103.json": "AF8A7C2244CD5E862CDD19E453C86288DA69B40B6C4945506DCB4BD318EE1D03",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "web-export rows in headless Chrome with 4 declared stand-ins; no device / emulator (expo export only); P67 not exercised by rows; R103-3's cover overwrite shown by code and RPC body (native capture); PRODUCTION NOT_APPLIED for migrations 121-203"
     }
   ],
   "source_references": [
@@ -84607,7 +84627,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P67_R1_REPAIRED_RUNBOOK_REVIEW_104_NEXT_P_59236d01",
-  "updated_at": "2026-10-23T04:12:43.000Z",
+  "updated_at": "2026-10-23T05:04:33.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -84868,5 +84888,6 @@
   "updated_at_before_20261023_review101": "2026-10-23T02:03:09.000Z",
   "execution_checkpoint_before_20261023_review101": "JF027_P67_MERGE_IMPLEMENTED_REVIEW_101_NEXT_P_c3b5fff3",
   "updated_at_before_20261023_p67_r1": "2026-10-23T02:57:22.000Z",
-  "execution_checkpoint_before_20261023_p67_r1": "JF027_P67MERGE_REVIEW101_REPAIR_REQUIRED_P_c3b5fff3"
+  "execution_checkpoint_before_20261023_p67_r1": "JF027_P67MERGE_REVIEW101_REPAIR_REQUIRED_P_c3b5fff3",
+  "updated_at_before_20261023_review103": "2026-10-23T04:12:43.000Z"
 }
