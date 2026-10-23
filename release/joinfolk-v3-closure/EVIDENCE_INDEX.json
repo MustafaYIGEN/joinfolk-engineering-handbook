@@ -84255,6 +84255,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; independent review 107 pending; web-export rows in headless Chrome with the D-12 stand-ins for native-only modules (view capture, file info, video frame); no device / emulator (expo export only); S1 rests on a planted precondition (the Dashboard share links); rows on p6-platform 6ed3da7e, not P67; PRODUCTION NOT_APPLIED for migrations 121-203"
+    },
+    {
+      "evidence_id": "EV-JF027-P8-LIVE-20261023",
+      "class": "IMPLEMENTATION_RECORD+V4_CHAINS+028E+PLANTS+LOCK_PROBE+BEHAVIOUR+FUNCTION_TESTS+TIMING",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p8-live-20261023/TASK_RECORD_JF027_P8_LIVE.md",
+      "sha256": "929CD9EF0DF98C0DF408F0A07B2EB997B6B27AEE3C44D63CCE8EC53F3A530055",
+      "observed_at": "2026-10-23T15:44:41.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "p8-live-20261023/scripts: commit_loop_p8.sh (stages 0..9), proof_a_p8.sh, proof_b_p8.sh, fix_188_plants_p8.py, proof_b2_p8.sh (+ proof_c_p8.sh), edit_runbook_doc_p8.py, ledger_p8.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-P8-LIVE (Platform p8 163fddd9 = 5badfa81 + 12 commits; migration 204 20270221120000; functions, 028E, plants, lock check, runbook)",
+      "verdict": "IMPLEMENTED_AWAITING_REVIEW_106",
+      "files": {
+        "TASK_RECORD_JF027_P8_LIVE.md": "929CD9EF0DF98C0DF408F0A07B2EB997B6B27AEE3C44D63CCE8EC53F3A530055",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; review 106 follows; local disposable database only (Baseline V4, container p8-db); no live Stripe key (fake live key against the local simulator); PRODUCTION NOT_APPLIED for migrations 121–204"
     }
   ],
   "source_references": [
@@ -84746,8 +84765,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P67_R2_REPAIRED_RUNBOOK_P67_ACCEPT_NEXT_P_c329d852",
-  "updated_at": "2026-10-23T15:33:04.000Z",
+  "execution_checkpoint": "JF027_P8_LIVE_IMPLEMENTED_REVIEW_106_NEXT_P_163fddd9",
+  "updated_at": "2026-10-23T15:44:41.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -85017,5 +85036,7 @@
   "execution_checkpoint_before_20261023_p67_r2": "JF027_P67R1_REVIEW104_REPAIR_REQUIRED_P_59236d01",
   "updated_at_before_20261023_p67_accept": "2026-10-23T10:10:46.000Z",
   "updated_at_before_20261023_review105": "2026-10-23T10:53:17.000Z",
-  "updated_at_before_20261023_d_12_r2": "2026-10-23T11:46:37.000Z"
+  "updated_at_before_20261023_d_12_r2": "2026-10-23T11:46:37.000Z",
+  "updated_at_before_20261023_p8_live": "2026-10-23T15:33:04.000Z",
+  "execution_checkpoint_before_20261023_p8_live": "JF027_P67_R2_REPAIRED_RUNBOOK_P67_ACCEPT_NEXT_P_c329d852"
 }

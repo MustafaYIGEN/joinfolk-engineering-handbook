@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-23T15:33:04.000Z",
+  "updated_at": "2026-10-23T15:44:41.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -9864,7 +9864,19 @@
         ],
         "payments_reconcile_scheduler": "production release requires an actual scheduled/reliable reconciliation path (JF028/JF030/release)"
       },
-      "status_note_20261005_owner_acceptance": "LOCAL_FUNCTIONAL_CLOSURE_ACCEPTED (OWNER_APPROVED_LOCAL_FUNCTIONAL_CLOSURE_ONLY; D-015-LOCAL-FUNCTIONAL-CLOSURE); status stays IN_PROGRESS; parent_verified=false; C1/C2/D07-PROVIDER LOCAL_CONTRACT_COMPLETE, C3 VERIFY_PENDING; migrations 20261119120000_provider_neutral_payment_domain_and_refund_authority_v1.sql (manifest 110) and 20261123120000_host_payment_account_seller_country_v1.sql (manifest 114), integrated chain through 114 PRODUCTION NOT_APPLIED; FINAL_REVIEW_VERDICT CLEAN_FOR_LOCAL_ACCEPTANCE; tests: Deno payments 94/94 + deno check; Platform contracts 13/13; DB behavior 216/216; Q5 country DB 16/16; migration authority PASS manifest 114; Mobile node 597/597; Dashboard tsc clean, hostPayments 6/6; full Dashboard run as recorded: vitest 521 pass + 1 file env failure (DASHBOARD_RUNTIME_CONFIG_MISSING, semipro-staff-business) and node test analytics-r4-cross-surface-contract failing, both pre-existing/environment-gated and untouched by this task (not claimed green)"
+      "status_note_20261005_owner_acceptance": "LOCAL_FUNCTIONAL_CLOSURE_ACCEPTED (OWNER_APPROVED_LOCAL_FUNCTIONAL_CLOSURE_ONLY; D-015-LOCAL-FUNCTIONAL-CLOSURE); status stays IN_PROGRESS; parent_verified=false; C1/C2/D07-PROVIDER LOCAL_CONTRACT_COMPLETE, C3 VERIFY_PENDING; migrations 20261119120000_provider_neutral_payment_domain_and_refund_authority_v1.sql (manifest 110) and 20261123120000_host_payment_account_seller_country_v1.sql (manifest 114), integrated chain through 114 PRODUCTION NOT_APPLIED; FINAL_REVIEW_VERDICT CLEAN_FOR_LOCAL_ACCEPTANCE; tests: Deno payments 94/94 + deno check; Platform contracts 13/13; DB behavior 216/216; Q5 country DB 16/16; migration authority PASS manifest 114; Mobile node 597/597; Dashboard tsc clean, hostPayments 6/6; full Dashboard run as recorded: vitest 521 pass + 1 file env failure (DASHBOARD_RUNTIME_CONFIG_MISSING, semipro-staff-business) and node test analytics-r4-cross-surface-contract failing, both pre-existing/environment-gated and untouched by this task (not claimed green)",
+      "payments_reconcile_scheduler_20261023_p8_live": {
+        "at": "2026-10-23T15:44:41.000Z",
+        "gate": [
+          "blockers[1]",
+          "local_work.real_sandbox_20261005.production_gates[1]"
+        ],
+        "resolution": "CLOSED_IN_CODE_AWAITING_REVIEW_106: JF-CLOSE-027 JF027-P8-LIVE migration 204 20270221120000 schedules pg_cron payments_reconcile_15m (*/15 * * * *) -> payments_reconcile_tick_v1 (pending-order expiry, then pg_net POST to payments-reconcile with vault joinfolk_payments_reconcile_secret); not a manual invocation. The texts above are kept; closure at P8-ACCEPT; production proof PACKET_C_RUNBOOK.md PC-POST-1 (b) 24 h after the window.",
+        "head": "163fddd9bf3ba83313e82bc3374221e70e6237b3",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p8-live-20261023/TASK_RECORD_JF027_P8_LIVE.md",
+        "record_sha256": "929CD9EF0DF98C0DF408F0A07B2EB997B6B27AEE3C44D63CCE8EC53F3A530055",
+        "task_status": "unchanged"
+      }
     },
     {
       "id": "JF-CLOSE-016",
@@ -34047,6 +34059,13 @@
           "status": "OPEN",
           "reason": "JF027-D-12-R2: review 105 repaired at Mobile d12 3eccd110 (f3c7cd63 + 5 commits, 0 sub-agents, not pushed): R105-1 / D-DRAFT-COVER-1 the draft save stores the chosen cover on the publish fields (photo still uploaded; video Stream upload started at save, upload_pending, \"Video hazırlanıyor\"; a failed or offline upload queued with a strip and uploaded on the next save or publish; no cover -> the placeholder still) with invitation_config.draft_cover; a Manager publish from another session and the Host reopen read it (no planted still); R105-8 publish sends NULL instead of [] for no share-list ids; P3 MemoryWall 17 layers above the caption, Manager publish-only copy (4 languages), CityWallView dependency; P4 price / layout cleared off Biletli, D-EC board strip text. Proof on the d12-* stack (p6-platform 6ed3da7e): new rows 13/13 (cover 7/7, share lists 2/2, layers 1/1, Manager copy 1/1, counter 1/1, field clearing 1/1), D-12-R1 rows 25/25 (M3 / M4 rewritten, no planted still), D-12 rows 48/48, matrix 52/52 (ui_d10 103/103, rerun after a NOT_COUNTED attempt, DEV-D12R2-9), unit D-12-R2 4/4, D-12-R1 5/5, D-12 17/17, D-10 7/7, D-8 54/54, D-2 42/42, S-FEED 38/38, LANG 23/23, suite worktree 987/987; archives HEAD 975/987 = base 971/983 failset (same 12), behaviour 22/24 (B2 x2 declared) + 10/10 on d8r1tp / d8r1t0 (= D-12-R1); d12tw 8/12 + 4/5 information, e2e 10/10 x2, narrow D-12 24/24, D-8 8/8, closed-sale 10/10, export EXIT 0 (archive + clean clone), frozen install exit 0, contrast min 4.82 (new strips 5.43), fails-before R105-1 cover rows 0/7 + R1 M4 FAIL on f3c7cd63; R105-8 S1 FAIL on 7e73b05; 18 declared deviations (the two scanner literals kept: calibration hits; S1 on a planted precondition), OQ-D12-R2-1..10; D-12 node +d-12-r2, node pointer REVIEW-107; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-203.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-12-r2-20261023/TASK_RECORD_JF027_D12_R2.md"
+        },
+        {
+          "at": "2026-10-23T15:44:41.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-P8-LIVE (Platform: live payments mode, reconcile schedule 204, fee refund + fee Ops RPC, paid-ticketing switch, feed price sold-out, search by id, capacity semantics, D-F028D3B-9a pins, runbook) at Platform p8 163fddd9 (5badfa81 + 12 commits, 0 sub-agents, no live key used); migration 204 20270221120000; V4 as postgres: full #45-#204 160/160, 0 stops, 0 warnings, 17:21; re-run 160/160, 0 refusals; drift #87 JF010_AUTHORITY_PREIMAGE_DRIFT / #164 JF028D3BE_PREIMAGE_DRIFT caught, catalogue unchanged, continuation 160/0/0; 028E at 204 121 PASS / 0 FAIL / 2 MANUAL / 1 INFO after the local operator steps (before: 112 / 8 FAIL (3 vault + 5 cron) / 3 MANUAL); plants 612: 598 caught, 0 missed, 8 n/a, 0 errors, 6 silence controls; [p8-204] 28 + 1 silent; 15 declared deviations, OQ-P8-1..8; reconcile-scheduler gate closed in code (JF-CLOSE-015 blockers[1] \"Production scheduler for payments-reconcile not provisioned (release gate; JF028/JF030)\" + production_gates[1] \"payments-reconcile scheduler must be proven by JF028/JF030/release (manual invocation not acceptable)\"; production proof PC-POST-1); P8-LIVE IMPLEMENTED · awaiting review 106, node pointer -> REVIEW-106; AE pointer unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121–204.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p8-live-20261023/TASK_RECORD_JF027_P8_LIVE.md"
         }
       ],
       "execution_subgates": [
@@ -56404,9 +56423,9 @@
         "accepted_in_20261023_p67_accept": "ACCEPTED (Owner) with P67-MERGE + R1 + R2 at Platform p67 c329d852 (+ answers commit 5badfa81; D-P67-OWNER-ACCEPTANCE); see p67_merge_20261022_p6_accept/p67-accept; this entry's status leaf is history (left as written)"
       },
       "p8_live_20261023_p67_accept": {
-        "node": "P8-LIVE",
-        "status": "RULED · brief issued",
-        "pointer": "P8-LIVE",
+        "node": "P8-LIVE +p8-live",
+        "status": "IMPLEMENTED · awaiting review 106",
+        "pointer": "REVIEW-106",
         "at": "2026-10-23T10:53:17.000Z",
         "date": "2026-10-23",
         "ruled_by": "JF027-P67-ACCEPT (records session, AE track)",
@@ -56464,7 +56483,19 @@
         "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
         "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
         "evidence_id": "EV-JF027-P67-ACCEPT-20261023",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121–204"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–204",
+        "node_before_20261023_p8_live": "P8-LIVE",
+        "status_before_20261023_p8_live": "RULED · brief issued",
+        "pointer_before_20261023_p8_live": "P8-LIVE",
+        "implemented_in_p8_live_20261023_p8_live": {
+          "at": "2026-10-23T15:44:41.000Z",
+          "head": "163fddd9bf3ba83313e82bc3374221e70e6237b3",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p8-live-20261023/TASK_RECORD_JF027_P8_LIVE.md",
+          "record_sha256": "929CD9EF0DF98C0DF408F0A07B2EB997B6B27AEE3C44D63CCE8EC53F3A530055",
+          "next": "REVIEW-106",
+          "see": "p8_live_implemented_20261023_p8_live",
+          "ae_pointer": "unchanged (the P8-LIVE brief: AE pointer unchanged)"
+        }
       },
       "d12r1_independent_review105_20261023_review105": {
         "at": "2026-10-23T11:46:37.000Z",
@@ -56705,6 +56736,96 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-203"
+      },
+      "p8_live_implemented_20261023_p8_live": {
+        "at": "2026-10-23T15:44:41.000Z",
+        "date": "2026-10-23",
+        "packet": "JF027-P8-LIVE (AE track; implementer)",
+        "node": "+p8-live",
+        "status": "IMPLEMENTED · awaiting review 106",
+        "pointer": "REVIEW-106",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/P8-LIVE.md (sha256 987A4AF0B71325F5124185B8BA76CCC4204A4C0D29BA49C02BFEA467C4198B16)",
+        "addenda": [
+          "D-P8-ADD-1 (paid-ticketing switch + ops_set_paid_ticketing_v1; P8 runbook lines; one 60 s re-run of a time-sensitive box class)",
+          "addendum 2 (base = p67 5badfa81; D-F028D3B-9a REFUSED_PINS rows; runbook 6.7 names the P67-ACCEPT ids; append to this node)"
+        ],
+        "pending_record_rulings": "D-LIVE-1, D-RECONCILE-SCHEDULE-1, D-FEE-REFUND-1, D-FEE-OPS-1, D-FEED-PRICE-3, D-SEARCH-ID-1, D-CAPACITY-1b, D-P8-ADD-1 (1)-(3), D-G6 (Packet C head = P8-LIVE head): recorded at P8-ACCEPT",
+        "owner_pending": [
+          "OQ-P67-R1-3",
+          "OQ-P67-R1-7",
+          "OQ-P67-R2-1",
+          "OQ-P67-R2-2",
+          "OQ-P67-R2-5"
+        ],
+        "platform": {
+          "worktree": "C:/dev/joinfolk-worktrees/p8-platform",
+          "branch": "p8",
+          "base": "5badfa810136651869148af936da3ec354d95211",
+          "head": "163fddd9bf3ba83313e82bc3374221e70e6237b3",
+          "commits": [
+            "d1ea41b14f90660dc34924556c2f0fdb0e03fc32 P8-LIVE-ENV",
+            "99bfbea86102aea0bc1678c8a43560abf1f558b9 P8-204-SCHEDULE",
+            "b3ea287a8bcc423d79e26f84c7a8fdf220c33e1e P8-FEE-REFUND",
+            "a397b929e1038c8e8c57fd0e70494a2e94cae2cf P8-FEE-OPS-RPC",
+            "dbddacf9492367c452a9da10d55b40ed81634050 P8-PAID-SWITCH",
+            "1450ef0e354257633125b7a199c70b6d38ec5bd4 P8-FEED-PRICE",
+            "5e156f67168bcbfa56e7bb7cb8a496191280d003 P8-SEARCH-ID",
+            "70c9746073d66a3d23da30c3ad3f83dd240ed2c4 P8-CAPACITY",
+            "006634aa22b72856d31262e4a74719f5748058eb P8-PINS",
+            "2a0094bf6f732ccbac524e48bd616ad28b2ee6a9 P8-RUNBOOK",
+            "7aa31684e69032aa0256f94a729c9158488bd783 P8-PLANTS-188",
+            "163fddd9bf3ba83313e82bc3374221e70e6237b3 P8-DOC"
+          ],
+          "pushed": false
+        },
+        "migration": "supabase/migrations/20270221120000_p8_live.sql (LF SHA-256 093863DAF25CF4A5B2FEDCF58D81C5A393D2680642AA477CD8E45D8660B06443)",
+        "no_live_key_used": true,
+        "reconcile_schedule": {
+          "job": "payments_reconcile_15m */15 * * * * (created paused; active from runbook 3.6)",
+          "vault_entry": "joinfolk_payments_reconcile_secret",
+          "expiry": "its own first step of the same job (payments_reconcile_tick_v1: expire_stale_orders_v1, then invoke_payments_reconcile_v1)",
+          "ledger_gate_closed": "JF-CLOSE-015 blockers[1] \"Production scheduler for payments-reconcile not provisioned (release gate; JF028/JF030)\" + production_gates[1] \"payments-reconcile scheduler must be proven by JF028/JF030/release (manual invocation not acceptable)\" (closed in code; production proof PC-POST-1 (b))"
+        },
+        "proof": {
+          "chains": "V4 as postgres: full #45-#204 160/160, 0 stops, 0 warnings, 17:21; re-run 160/160, 0 refusals; drift #87 JF010_AUTHORITY_PREIMAGE_DRIFT / #164 JF028D3BE_PREIMAGE_DRIFT caught, catalogue unchanged, continuation 160/0/0",
+          "028e_204": "121 PASS / 0 FAIL / 2 MANUAL / 1 INFO after the local operator steps (before: 112 / 8 FAIL (3 vault + 5 cron) / 3 MANUAL)",
+          "plants": "612: 598 caught, 0 missed, 8 n/a, 0 errors, 6 silence controls; [p8-204] 28 + 1 silent",
+          "lock_check": "probe plain + sentinel: refused rows seen 9 / pinned 9 / mismatches 0; sentinel blocked 0, control seen",
+          "behaviour": "0 regressions 203 -> 204; p8_live_v1 22/22 (J8 4, L8 3, O8 3, F8 2, T8 3, P8 2, S8 1, C8 4)",
+          "functions": "frozen 81/81 (deno.lock unchanged; incl. env matrix 6/6); all 286 / 2 failed (the 2 pre-existing, as P67)",
+          "contracts": "1415 / 1407 / 3 (the 3 pre-existing)",
+          "timing": "v5, home feed cursor, plan stamp x3 on v203 / v204: every budget passes, unchanged",
+          "g4c_one_tick": "35 -> 0 expired unprocessed pending orders, 4 holds released (out/proof_7aa31684/G4C_ONE_TICK.txt)",
+          "runbook_box_plants": "30/30",
+          "git_status": "clean",
+          "dirs": [
+            "out/proof_2a0094bf",
+            "out/proof_7aa31684",
+            "out/battery/behaviour_2a0094bf_proof",
+            "out/plants_r104_p8/doc"
+          ]
+        },
+        "open_questions": [
+          "OQ-P8-1",
+          "OQ-P8-2",
+          "OQ-P8-3",
+          "OQ-P8-4",
+          "OQ-P8-5",
+          "OQ-P8-6",
+          "OQ-P8-7",
+          "OQ-P8-8"
+        ],
+        "declared_deviations": 15,
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p8-live-20261023/TASK_RECORD_JF027_P8_LIVE.md",
+        "record_sha256": "929CD9EF0DF98C0DF408F0A07B2EB997B6B27AEE3C44D63CCE8EC53F3A530055",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p8-live-20261023/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "review 106 (independent); PASS is not closure",
+        "g6": "unchanged (D-G6: the Packet C head = the accepted P8-LIVE head, recorded at P8-ACCEPT)",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–204"
       }
     },
     {
@@ -136187,7 +136308,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P67_R2_REPAIRED_RUNBOOK_P67_ACCEPT_NEXT_P_c329d852",
+  "execution_checkpoint": "JF027_P8_LIVE_IMPLEMENTED_REVIEW_106_NEXT_P_163fddd9",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -140194,6 +140315,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-12-R2 brief; pending-record D-R105-RATINGS / D-DRAFT-COVER-1 / D-BRIDGE-HONESTY-1 as given; 0 sub-agents)",
       "reason": "JF027-D-12-R2: review 105 repaired at Mobile d12 3eccd110 (f3c7cd63 + 5 commits, 0 sub-agents, not pushed): R105-1 / D-DRAFT-COVER-1 the draft save stores the chosen cover on the publish fields (photo still uploaded; video Stream upload started at save, upload_pending, \"Video hazırlanıyor\"; a failed or offline upload queued with a strip and uploaded on the next save or publish; no cover -> the placeholder still) with invitation_config.draft_cover; a Manager publish from another session and the Host reopen read it (no planted still); R105-8 publish sends NULL instead of [] for no share-list ids; P3 MemoryWall 17 layers above the caption, Manager publish-only copy (4 languages), CityWallView dependency; P4 price / layout cleared off Biletli, D-EC board strip text. Proof on the d12-* stack (p6-platform 6ed3da7e): new rows 13/13 (cover 7/7, share lists 2/2, layers 1/1, Manager copy 1/1, counter 1/1, field clearing 1/1), D-12-R1 rows 25/25 (M3 / M4 rewritten, no planted still), D-12 rows 48/48, matrix 52/52 (ui_d10 103/103, rerun after a NOT_COUNTED attempt, DEV-D12R2-9), unit D-12-R2 4/4, D-12-R1 5/5, D-12 17/17, D-10 7/7, D-8 54/54, D-2 42/42, S-FEED 38/38, LANG 23/23, suite worktree 987/987; archives HEAD 975/987 = base 971/983 failset (same 12), behaviour 22/24 (B2 x2 declared) + 10/10 on d8r1tp / d8r1t0 (= D-12-R1); d12tw 8/12 + 4/5 information, e2e 10/10 x2, narrow D-12 24/24, D-8 8/8, closed-sale 10/10, export EXIT 0 (archive + clean clone), frozen install exit 0, contrast min 4.82 (new strips 5.43), fails-before R105-1 cover rows 0/7 + R1 M4 FAIL on f3c7cd63; R105-8 S1 FAIL on 7e73b05; 18 declared deviations (the two scanner literals kept: calibration hits; S1 on a planted precondition), OQ-D12-R2-1..10; D-12 node +d-12-r2, node pointer REVIEW-107; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-203."
+    },
+    {
+      "at": "2026-10-23T15:44:41.000Z",
+      "kind": "JF027_P8_LIVE_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (P8-LIVE brief + D-P8-ADD-1 + addendum 2; pending-record Owner rulings; 0 sub-agents)",
+      "reason": "JF027-P8-LIVE (Platform: live payments mode, reconcile schedule 204, fee refund + fee Ops RPC, paid-ticketing switch, feed price sold-out, search by id, capacity semantics, D-F028D3B-9a pins, runbook) at Platform p8 163fddd9 (5badfa81 + 12 commits, 0 sub-agents, no live key used); migration 204 20270221120000; V4 as postgres: full #45-#204 160/160, 0 stops, 0 warnings, 17:21; re-run 160/160, 0 refusals; drift #87 JF010_AUTHORITY_PREIMAGE_DRIFT / #164 JF028D3BE_PREIMAGE_DRIFT caught, catalogue unchanged, continuation 160/0/0; 028E at 204 121 PASS / 0 FAIL / 2 MANUAL / 1 INFO after the local operator steps (before: 112 / 8 FAIL (3 vault + 5 cron) / 3 MANUAL); plants 612: 598 caught, 0 missed, 8 n/a, 0 errors, 6 silence controls; [p8-204] 28 + 1 silent; 15 declared deviations, OQ-P8-1..8; reconcile-scheduler gate closed in code (JF-CLOSE-015 blockers[1] \"Production scheduler for payments-reconcile not provisioned (release gate; JF028/JF030)\" + production_gates[1] \"payments-reconcile scheduler must be proven by JF028/JF030/release (manual invocation not acceptable)\"; production proof PC-POST-1); P8-LIVE IMPLEMENTED · awaiting review 106, node pointer -> REVIEW-106; AE pointer unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121–204."
     }
   ],
   "delegated_decision_policy": {
@@ -159520,7 +159651,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-r2-20261023/TASK_RECORD_JF027_P67_R2.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p8-live-20261023/TASK_RECORD_JF027_P8_LIVE.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -269156,6 +269287,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "D-12-R2 repaired (Mobile d12 3eccd110, REPAIRED · awaiting review 107; D-12 node pointer REVIEW-107); execution checkpoint and track pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-12-r2-20261023/TASK_RECORD_JF027_D12_R2.md"
+    },
+    {
+      "at": "2026-10-23T15:44:41.000Z",
+      "previous": "JF027_P67_R2_REPAIRED_RUNBOOK_P67_ACCEPT_NEXT_P_c329d852",
+      "current": "JF027_P8_LIVE_IMPLEMENTED_REVIEW_106_NEXT_P_163fddd9",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "P8-LIVE implemented (Platform p8 163fddd9; IMPLEMENTED · awaiting review 106); node pointer REVIEW-106; AE / global / S / D pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p8-live-20261023/TASK_RECORD_JF027_P8_LIVE.md"
     }
   ],
   "next_checkpoint": {
@@ -285907,5 +286046,8 @@
   "updated_at_before_20261023_p67_r2": "2026-10-23T09:24:36.000Z",
   "updated_at_before_20261023_p67_accept": "2026-10-23T10:10:46.000Z",
   "updated_at_before_20261023_review105": "2026-10-23T10:53:17.000Z",
-  "updated_at_before_20261023_d_12_r2": "2026-10-23T11:46:37.000Z"
+  "updated_at_before_20261023_d_12_r2": "2026-10-23T11:46:37.000Z",
+  "execution_checkpoint_before_20261023_p8_live": "JF027_P67_R2_REPAIRED_RUNBOOK_P67_ACCEPT_NEXT_P_c329d852",
+  "checkpoint_evidence_before_20261023_p8_live": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-r2-20261023/TASK_RECORD_JF027_P67_R2.md",
+  "updated_at_before_20261023_p8_live": "2026-10-23T15:33:04.000Z"
 }
