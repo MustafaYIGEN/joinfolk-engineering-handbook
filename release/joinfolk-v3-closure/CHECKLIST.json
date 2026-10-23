@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-22T20:48:01.000Z",
+  "updated_at": "2026-10-23T02:03:09.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33977,6 +33977,13 @@
           "status": "OPEN",
           "reason": "JF027-P67-MERGE implemented at Platform p67 c3b5fff3 (p7 53a8d79a + p6 6ed3da7e merged, 10 commits, 0 sub-agents): 202 (V4, in place) + 203 retire; 13/13 merge items; 14/14 runbook fixes; E1 fixed; R99-1/-4; Owner addenda 1-3; full chain #45-#203 159/159 stops 0 warnings 0 (37:09), re-run 159/159 refusals 0, drift x2 refused exit 2; 028E at #203 114 PASS / 0 FAIL / 2 MANUAL; plants 583: 570 caught, 0 missed, 5 silence controls, 8 n/a; behaviour 3528 cells regressions 0 (201->202, 202->203), new rows 168 at 202 + 6 at 203; contracts 168 files 1406 / 1398 pass / 3 pre-existing; 21 declared deviations, OQ-P67-1..17; OWNER_QUEUE_P67.md 22 rows; P67-MERGE IMPLEMENTED, node pointer -> REVIEW-101; AE pointer unchanged (P67-MERGE); POST_LAUNCH.md +AUTH-HOOK-1; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121–203.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-merge-20261022/TASK_RECORD_JF027_P67_MERGE.md"
+        },
+        {
+          "at": "2026-10-23T02:03:09.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-12: device-run fixes before the TestFlight phase-B build at Mobile d12 6ff3f10c (e889147e + 17 commits, 0 sub-agents): create flow = D-EC 1-4 (old form removed), the chosen video kept to publish (uploaded first; a failure is loud), no default background, one CTA, gallery-save own only, every \"Bileti göster\" to the ticket, payment return per D-12 6/7, notification entry, Friends, Fotoğraflar tab, the closed-session path, sign-up 16+, persona social menus, poster never a photo, relics, city geo. Proof on the own d12-* stack (p6-platform 6ed3da7e, 202): matrix 52/52, R4 / D-10 rows ui_d10 103/103, R96-1 1/1 (4/4 cells), auth 5/5, budget 3/3, airplane 4/4 + loaders 6/6, D-12 rows 48/48, unit D-12 17/17 (+ D-10 7/7, D-8 54/54, D-2 42/42, S-FEED 38/38, LANG 23/23), suite worktree 978/978; archive 966/978 = base 949/961 (same 12), behaviour 22/24 (only B2, declared) + 10/10, e2e 10/10 x2, narrow D-12 24/24, D-8 8/8, closed-sale 10/10, expo export EXIT 0 (archive and clean clone), frozen install exit 0 (yarn 1.22.22, clean clone), contrast min 4.82; 24 declared deviations, OQ-D12-1..24; new node D-12 +d-12, node pointer REVIEW-103; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-202.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-12-20261022/TASK_RECORD_JF027_D12.md"
         }
       ],
       "execution_subgates": [
@@ -55239,6 +55246,140 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–203"
+      },
+      "d_12_20261022_d_12": {
+        "node": "+d-12",
+        "status": "IMPLEMENTED · awaiting review 103",
+        "pointer": "REVIEW-103",
+        "at": "2026-10-23T02:03:09.000Z",
+        "date": "2026-10-22",
+        "packet": "JF027-D-12 (D track; Mobile device-run fixes before the TestFlight phase-B build)",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-12.md (sha256 924990E57A0111C73E6968F779D1B83099D3DE83338DB4DA05E468874BB93404)",
+        "step0": "19/19 ruling ids present in DECISIONS.md (start and record time); pending-record Owner rulings D-DESIGN-D12 / D-SDE-C-RATINGS / D-SOCIAL-MODEL-1 applied as written (0 hits, as the brief says); design zip 318BD8F0... and DESIGN_SPEC_D12.md 2DA8AEA0... match",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d12",
+          "base": "e889147e460a2ca0026658c3e2b76e8d8bd1231b",
+          "head": "6ff3f10c9cf39c94dce8a9e262bc2552af90fc5d",
+          "commits": [
+            "D12-ONE-CTA bd7d408c3a8c77f734255960c72c5b1e8f4f03cf",
+            "D12-TICKET-DEEP 246acccb9fc35f040966042728302406dae1634b",
+            "D12-GALLERY-SAVE fdbe96cf03efd53600417817db4cd3b07571c30b",
+            "D12-AGE-16 1ae9c8f7c0cd8198512f6c42c38db2e57251f6fd",
+            "D12-POSTER-NOT-PHOTO d1a2020090bb2cee6b8b72fca2d11ee56a77aaa3",
+            "D12-RELICS 590bc2baedd897db70001769df379a273863a7f8",
+            "D12-CITY-GEO 92cb6f58237ecc2dba4bab4be4f849f7604e5c20",
+            "D12-SESSION-PATH 9f7770716fb358e0b0a3cc5fec7432c86a534a62",
+            "D12-PAY-RETURN 710b12e6610e0ce0188329a0be04048d5bd5f79e",
+            "D12-NOTIF-ENTRY e2f3a7ec03de482e432642875a6d45e6f6672464",
+            "D12-FRIENDS 0d9f8ddab9c4ea850568b7870362840c672182af",
+            "D12-SOCIAL-MENU af3d9d36df80422df7deeb8ac5a2e6f1b12a9e7b",
+            "D12-PHOTOS-TAB 9b17256bb28a46c94994f0c2e1a5cfc5bce0657c",
+            "D12-CREATE-DEC aa4885d045611380f28ddd0a6d7595d25593fb9f",
+            "D12-VIDEO-KEEP 301e23efbb45336db1096461cfe74e3a0b74ff3b",
+            "D12-NO-DEFAULT-BG 50aafb626dae1264f6aed2adcb1589b619683242",
+            "D12 contrast test 6ff3f10c9cf39c94dce8a9e262bc2552af90fc5d"
+          ],
+          "pushed": false
+        },
+        "platform": "p6-platform 6ed3da7e (202) on the own d12-* stack (volumes byte-copied from the stopped d10-* ones; worlds d12tw = d8r1t0 + 201 + 202, d8r1t0); Packet C head declared as P67 (not available to this task)",
+        "items": [
+          "D12-ONE-CTA",
+          "D12-TICKET-DEEP",
+          "D12-GALLERY-SAVE",
+          "D12-AGE-16",
+          "D12-POSTER-NOT-PHOTO",
+          "D12-RELICS",
+          "D12-CITY-GEO",
+          "D12-SESSION-PATH",
+          "D12-PAY-RETURN",
+          "D12-NOTIF-ENTRY",
+          "D12-FRIENDS",
+          "D12-SOCIAL-MENU",
+          "D12-PHOTOS-TAB",
+          "D12-CREATE-DEC",
+          "D12-VIDEO-KEEP",
+          "D12-NO-DEFAULT-BG",
+          "contrast test (test-only)",
+          "D12-SMALL: no commit (OQ-10 fixed by POSTER-NOT-PHOTO, OQ-18 config -> OQ-D12-11)"
+        ],
+        "proof": {
+          "unit": "17/17",
+          "suite_worktree": "978/978",
+          "suite_archive_same_set_as_base": true,
+          "tsc": "0/0",
+          "eslint_errors": "20=20",
+          "eslint_warnings": "687->650",
+          "matrix": "52/52",
+          "ui_d10": "103/103",
+          "r96_1": "1/1",
+          "auth_d8r4": "5/5",
+          "budget_d8r4": "3/3",
+          "airplane": "4/4+6/6",
+          "ui_d12": "48/48",
+          "behaviour": "22/24+10/10",
+          "e2e": "10/10 x2",
+          "narrow_d12": "24/24",
+          "narrow_d8": "8/8",
+          "narrow_d8r3": "10/10",
+          "pre_post": "16/16",
+          "export": "EXIT 0",
+          "frozen_install": "exit 0",
+          "contrast_min": 4.82,
+          "photos_tab_d4_12_17": "8/10",
+          "bileti_goster": "3/3",
+          "session_path": "4/4 + watchdog 2/2",
+          "video_rows": "3/3"
+        },
+        "dependencies_added": "none (package.json / yarn.lock unchanged)",
+        "open_questions": [
+          "OQ-D12-1",
+          "OQ-D12-2",
+          "OQ-D12-3",
+          "OQ-D12-4",
+          "OQ-D12-5",
+          "OQ-D12-6",
+          "OQ-D12-7",
+          "OQ-D12-8",
+          "OQ-D12-9",
+          "OQ-D12-10",
+          "OQ-D12-11",
+          "OQ-D12-12",
+          "OQ-D12-13",
+          "OQ-D12-14",
+          "OQ-D12-15",
+          "OQ-D12-16",
+          "OQ-D12-17",
+          "OQ-D12-18",
+          "OQ-D12-19",
+          "OQ-D12-20",
+          "OQ-D12-21",
+          "OQ-D12-22",
+          "OQ-D12-23",
+          "OQ-D12-24"
+        ],
+        "declared_deviations": 24,
+        "nodes_read_at_write": {
+          "d_8_20261020_d8_rulings": "+review-96 | VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE | pointer D-8-R4-ACCEPT",
+          "d_8_20261021_d_8": "+d-8 | IMPLEMENTED · awaiting review 88 | pointer REVIEW-88",
+          "d_8_r1_20261021_d_8_r1": "+d-8-r1 | REPAIRED · awaiting review 91 | pointer REVIEW-91",
+          "d_8_r2_20261021_d_8_r2": "+d-8-r2 | REPAIRED · awaiting review 92 | pointer REVIEW-92",
+          "d_8_r3_20261021_d_8_r3": "+d-8-r3 | REPAIRED · awaiting review 94 | pointer REVIEW-94",
+          "d_8_r4_20261021_d_8_r4": "+d-8-r4 | REPAIRED · awaiting review 96 | pointer REVIEW-96",
+          "d_10_20261021_d_10": "+review-97 | VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE | pointer D-10-ACCEPT",
+          "d_10_p2_20261021_d_10_p2": "+d-10-p2 | REBASED on eacef31d · awaiting review 97 | pointer REVIEW-97"
+        },
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-12-20261022/TASK_RECORD_JF027_D12.md",
+        "record_sha256": "78BA0FBF29E598052F3D8AC80955CB734225659D6A0F4EA46C3303605A88C7D9",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-12-20261022/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 103 next",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-202"
       }
     },
     {
@@ -138626,6 +138767,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (P67-MERGE brief; Owner addenda D-P67-ADD-1, D-STORAGE-BASE-1, D-AGE-16-SERVER and the OQ-P67-16 / -17 answers, pending record; 0 sub-agents)",
       "reason": "JF027-P67-MERGE implemented at Platform p67 c3b5fff3 (p7 53a8d79a + p6 6ed3da7e merged, 10 commits, 0 sub-agents): 202 (V4, in place) + 203 retire; 13/13 merge items; 14/14 runbook fixes; E1 fixed; R99-1/-4; Owner addenda 1-3; full chain #45-#203 159/159 stops 0 warnings 0 (37:09), re-run 159/159 refusals 0, drift x2 refused exit 2; 028E at #203 114 PASS / 0 FAIL / 2 MANUAL; plants 583: 570 caught, 0 missed, 5 silence controls, 8 n/a; behaviour 3528 cells regressions 0 (201->202, 202->203), new rows 168 at 202 + 6 at 203; contracts 168 files 1406 / 1398 pass / 3 pre-existing; 21 declared deviations, OQ-P67-1..17; OWNER_QUEUE_P67.md 22 rows; P67-MERGE IMPLEMENTED, node pointer -> REVIEW-101; AE pointer unchanged (P67-MERGE); POST_LAUNCH.md +AUTH-HOOK-1; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121–203."
+    },
+    {
+      "at": "2026-10-23T02:03:09.000Z",
+      "kind": "JF027_D12_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-12 brief; pending-record Owner rulings D-DESIGN-D12 / D-SDE-C-RATINGS / D-SOCIAL-MODEL-1 as given; 0 sub-agents)",
+      "reason": "JF027-D-12: device-run fixes before the TestFlight phase-B build at Mobile d12 6ff3f10c (e889147e + 17 commits, 0 sub-agents): create flow = D-EC 1-4 (old form removed), the chosen video kept to publish (uploaded first; a failure is loud), no default background, one CTA, gallery-save own only, every \"Bileti göster\" to the ticket, payment return per D-12 6/7, notification entry, Friends, Fotoğraflar tab, the closed-session path, sign-up 16+, persona social menus, poster never a photo, relics, city geo. Proof on the own d12-* stack (p6-platform 6ed3da7e, 202): matrix 52/52, R4 / D-10 rows ui_d10 103/103, R96-1 1/1 (4/4 cells), auth 5/5, budget 3/3, airplane 4/4 + loaders 6/6, D-12 rows 48/48, unit D-12 17/17 (+ D-10 7/7, D-8 54/54, D-2 42/42, S-FEED 38/38, LANG 23/23), suite worktree 978/978; archive 966/978 = base 949/961 (same 12), behaviour 22/24 (only B2, declared) + 10/10, e2e 10/10 x2, narrow D-12 24/24, D-8 8/8, closed-sale 10/10, expo export EXIT 0 (archive and clean clone), frozen install exit 0 (yarn 1.22.22, clean clone), contrast min 4.82; 24 declared deviations, OQ-D12-1..24; new node D-12 +d-12, node pointer REVIEW-103; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-202."
     }
   ],
   "delegated_decision_policy": {
@@ -266970,6 +267121,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "P67-MERGE implemented (Platform p67 c3b5fff3; IMPLEMENTED · awaiting review 101); node pointer REVIEW-101; AE / global / S / D pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-merge-20261022/TASK_RECORD_JF027_P67_MERGE.md"
+    },
+    {
+      "at": "2026-10-23T02:03:09.000Z",
+      "previous": "JF027_P67_MERGE_IMPLEMENTED_REVIEW_101_NEXT_P_c3b5fff3",
+      "current": "JF027_P67_MERGE_IMPLEMENTED_REVIEW_101_NEXT_P_c3b5fff3",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-12 implemented (Mobile d12 6ff3f10c, IMPLEMENTED · awaiting review 103); new node D-12, node pointer REVIEW-103; track pointers and execution checkpoint unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-12-20261022/TASK_RECORD_JF027_D12.md"
     }
   ],
   "next_checkpoint": {
@@ -283699,5 +283858,6 @@
   "updated_at_before_20261022_s_de_c_a": "2026-10-22T15:06:09.000Z",
   "execution_checkpoint_before_20261022_p67_merge": "JF027_P6R1_REVIEW99_PASS_AWAITING_OWNER_ACCEPTANCE_P_6ed3da7e",
   "checkpoint_evidence_before_20261022_p67_merge": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review99-20261022/INDEPENDENT_REVIEW_99.md",
-  "updated_at_before_20261022_p67_merge": "2026-10-22T17:22:55.000Z"
+  "updated_at_before_20261022_p67_merge": "2026-10-22T17:22:55.000Z",
+  "updated_at_before_20261022_d_12": "2026-10-22T20:48:01.000Z"
 }
