@@ -84176,6 +84176,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; independent review 105 pending; web-export rows in headless Chrome with the D-12 stand-ins for native-only modules; no device / emulator (expo export only); rows on p6-platform 6ed3da7e, not P67 (OQ-R103-1); PRODUCTION NOT_APPLIED for migrations 121-203"
+    },
+    {
+      "evidence_id": "EV-JF027-P67-R2-20261023",
+      "class": "REPAIR_RECORD+RUNBOOK_DRY_RUN_SECTIONS_2_4B+BOX_PLANTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-r2-20261023/TASK_RECORD_JF027_P67_R2.md",
+      "sha256": "9DBFACC82B03D518EFA1AB5235E95ABD00F4D8A8679DBE30E72C172144D6834F",
+      "observed_at": "2026-10-23T10:10:46.000Z",
+      "status": "REPAIRED_AWAITING_OWNER_VERIFICATION",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "p67-r2-20261023/scripts: dryrun_p67r2.sh (sections 2 + 4b on a fresh V4, commands from the export text), the head plant script tools/jf028e-edge/gates/plants/plants_r104.py (30 cases, on two record sets), scope_check_p67r2.sh, ledger_p67r2.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-P67-R2 (Platform p67 c329d852 = 59236d01 + 4 commits; runbook text + the plant script only)",
+      "verdict": "REPAIRED_AWAITING_OWNER_VERIFICATION",
+      "files": {
+        "TASK_RECORD_JF027_P67_R2.md": "9DBFACC82B03D518EFA1AB5235E95ABD00F4D8A8679DBE30E72C172144D6834F",
+        "RUNBOOK_DRYRUN_R2.md": "6852DDB4C151C95E52D331D6F5E7A103E17BFCB2AD35D2F7A7C87F678E204ED8",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; no separate review (P67-ACCEPT verifies, D-RUNBOOK-VERIFY-1); local disposable database only (Baseline V4); sections 2 + 4b only; P8-LIVE does not exist yet, so PC-POST-1 is shown executable, not met; PRODUCTION NOT_APPLIED for migrations 121–203"
     }
   ],
   "source_references": [
@@ -84667,8 +84687,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P67R1_REVIEW104_REPAIR_REQUIRED_P_59236d01",
-  "updated_at": "2026-10-23T09:24:36.000Z",
+  "execution_checkpoint": "JF027_P67_R2_REPAIRED_RUNBOOK_P67_ACCEPT_NEXT_P_c329d852",
+  "updated_at": "2026-10-23T10:10:46.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -84933,5 +84953,7 @@
   "updated_at_before_20261023_review103": "2026-10-23T04:12:43.000Z",
   "updated_at_before_20261023_review104": "2026-10-23T05:04:33.000Z",
   "execution_checkpoint_before_20261023_review104": "JF027_P67_R1_REPAIRED_RUNBOOK_REVIEW_104_NEXT_P_59236d01",
-  "updated_at_before_20261023_d_12_r1": "2026-10-23T06:56:54.000Z"
+  "updated_at_before_20261023_d_12_r1": "2026-10-23T06:56:54.000Z",
+  "updated_at_before_20261023_p67_r2": "2026-10-23T09:24:36.000Z",
+  "execution_checkpoint_before_20261023_p67_r2": "JF027_P67R1_REVIEW104_REPAIR_REQUIRED_P_59236d01"
 }
