@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-23T02:57:22.000Z",
+  "updated_at": "2026-10-23T04:12:43.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33991,6 +33991,13 @@
           "status": "OPEN",
           "reason": "Independent review 101 of JF027-P67-MERGE (Platform p67 c3b5fff3): REPAIR_REQUIRED. P1 0 / P2 3 / P3 3 / P4 6: mode A (code and proof) holds on own V4 chains (159/0/0 34:07, re-run 0 refusals, drift x2, 028E 114/0/2, plants 583/570/0/5/8, behaviour 3528 cells 0 regressions, contracts 1398/1406 3 pre-existing, functions 55/55 + 272/2 pre-existing; 203 retires nothing a client at Mobile e889147e / Web 5914f490 calls); mode B (operator dry run of PACKET_C_RUNBOOK.md) finds three steps the operator cannot execute from the text alone: R101-1 PC-OPS-6 omits the ops_identities_v1 row and asks for a check the person's session may not run; R101-2 no 'Owner decides here' / continue-stop rule at the gate steps; R101-3 gates 1/3/4 outside the export at an unnamed root without hash pins. Repair is runbook text only (P67-R1). P67-MERGE -> REPAIR_REQUIRED; P67-MERGE node pointer -> P67-R1; AE pointer unchanged (the brief); task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-203.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review101-20261023/INDEPENDENT_REVIEW_101.md"
+        },
+        {
+          "at": "2026-10-23T04:12:43.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-P67-R1 (runbook-only repair after review 101) at Platform p67 59236d01 (c3b5fff3 + 4 commits, 0 sub-agents): R101-1 PC-OPS-6 complete (ops_identities_v1 INSERT, verified as the account: ops_get_session_authority_v1 200 ok:true, auth_is_ops 42501 by design, ops_get_launch_dashboard_v3 200); R101-2 five OWNER DECIDES HERE boxes + D-GATE-DECISIONS-1 rule; R101-3 gates 1/3/4 in tools/jf028e-edge/gates/ with LF pins; R101-4..6 Stripe 14 events both endpoints, Auth change on an issued token (3.11), window plan + section times; R101-7..12 text / routed; dry run 73/73 steps executable from the text; train 159/159 exit 0, 0 warnings, 7:40 local with gates; 5 boxes 42/6/35 c0, 36, 0 DRIFT_STOP, T1 0/P2D 0, 1 chain b69dec43 -> CONTINUE; 028E 108/5/3 -> 114/0/2; PC-OPS-6 live 9/9 (+4 negative controls); 3.11 2/2; live smoke 7/7; box negative controls 11/11; diff c3b5fff3..HEAD only runbook files + tools/jf028e-edge/gates/ (6 files, 0 lines under supabase/); 028E sha256 E006CBCB... unchanged; no migration / pin / function change; 10 declared deviations, OQ-P67-R1-1..7, OQ-R101-1..3 answered in the record; P67-MERGE REPAIRED (runbook), node pointer -> REVIEW-104; AE pointer unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121–203.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-r1-20261023/TASK_RECORD_JF027_P67_R1.md"
         }
       ],
       "execution_subgates": [
@@ -54689,9 +54696,9 @@
         }
       },
       "p67_merge_20261022_p6_accept": {
-        "node": "P67-MERGE +p67-merge +review-101",
-        "status": "REPAIR_REQUIRED",
-        "pointer": "P67-R1",
+        "node": "P67-MERGE +p67-merge +review-101 +p67-r1",
+        "status": "REPAIRED (runbook) · awaiting review 104",
+        "pointer": "REVIEW-104",
         "at": "2026-10-22T10:31:51.000Z",
         "date": "2026-10-22",
         "ruled_by": "JF027-P6-ACCEPT (records session, AE track)",
@@ -54761,6 +54768,18 @@
           "report_sha256": "434BB2EF6A50E28251CC93AADE69AFC6B75F9426CEDA4651F589DA7F9FE2FC5F",
           "next": "P67-R1",
           "see": "p67merge_independent_review101_20261023_review101"
+        },
+        "node_before_20261023_p67_r1": "P67-MERGE +p67-merge +review-101",
+        "status_before_20261023_p67_r1": "REPAIR_REQUIRED",
+        "pointer_before_20261023_p67_r1": "P67-R1",
+        "repaired_in_p67_r1_20261023_p67_r1": {
+          "at": "2026-10-23T04:12:43.000Z",
+          "head": "59236d01dec6e87edaa524cffbda1c008bd937a7",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-r1-20261023/TASK_RECORD_JF027_P67_R1.md",
+          "record_sha256": "5D4B24F0AD32FEAF258E1A132C34B2C9BCAF2866DAEC445F68972E530D17DE2E",
+          "next": "REVIEW-104",
+          "see": "p67_r1_repaired_20261023_p67_r1",
+          "ae_pointer": "unchanged (the P67-R1 brief: AE pointer unchanged)"
         }
       },
       "spw_independent_review100_20261022_review100": {
@@ -55170,8 +55189,8 @@
         "date": "2026-10-22",
         "packet": "JF027-P67-MERGE (AE track; implementer: one Platform head carrying the P7 train #45-#201 and 202, 203 folded in, R99 fixes, runbook fixes, Owner addenda 1-3)",
         "node": "+p67-merge",
-        "status": "REPAIR_REQUIRED",
-        "pointer": "P67-R1",
+        "status": "REPAIRED (runbook) · awaiting review 104",
+        "pointer": "REVIEW-104",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/P67-MERGE.md (sha256 1DAB7B19FA2DD94F1300FE67120C2839166D0F7117035F702A21A31A4188E0A1)",
         "addenda": [
@@ -55270,7 +55289,9 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–203",
         "status_before_20261023_review101": "IMPLEMENTED · awaiting review 101",
-        "pointer_before_20261023_review101": "REVIEW-101"
+        "pointer_before_20261023_review101": "REVIEW-101",
+        "status_before_20261023_p67_r1": "REPAIR_REQUIRED",
+        "pointer_before_20261023_p67_r1": "P67-R1"
       },
       "d_12_20261022_d_12": {
         "node": "+d-12",
@@ -55548,6 +55569,96 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-203",
         "jf027_verified": false
+      },
+      "p67_r1_repaired_20261023_p67_r1": {
+        "at": "2026-10-23T04:12:43.000Z",
+        "date": "2026-10-23",
+        "packet": "JF027-P67-R1 (AE track; implementer, repair: runbook-only repair after review 101)",
+        "node": "+p67-r1",
+        "status": "REPAIRED (runbook) · awaiting review 104",
+        "pointer": "REVIEW-104",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/P67-R1.md (sha256 7D7EB8301E80DE492A300EA7834FC69F1C8F74B9A08186073EEEE37CBB8DB306)",
+        "review_repaired": "review 101 (FINDINGS_101.md 1A39D78C751F56D0B457EA076C9EC92972981F2047FBCBC5B003B94A79340A16; RUNBOOK_DRYRUN.md 748EA3B4BC9427C608BE01CA8E4361FD9A6A4D1A8AA59E9DA2871D3ADFB2A005; INDEPENDENT_REVIEW_101.md 434BB2EF6A50E28251CC93AADE69AFC6B75F9426CEDA4651F589DA7F9FE2FC5F)",
+        "pending_record_rulings": "D-R101-RATINGS (R101-1..12), D-GATE-DECISIONS-1, the OQ-R101-1..3 answers: recorded at P67-ACCEPT (the brief)",
+        "platform": {
+          "worktree": "C:/dev/joinfolk-worktrees/p67-platform",
+          "branch": "p67",
+          "base": "c3b5fff335cde4e2055e3c9d2c7dd20c697719f0",
+          "head": "59236d01dec6e87edaa524cffbda1c008bd937a7",
+          "commits": [
+            "90fb347b453a2dc21ef534072a8136215a964213 P67R1-RUNBOOK-OPS6",
+            "f25e8216cab4f49fcd835dc9d9a40acbfed8aabf P67R1-RUNBOOK-GATES",
+            "aeefa6389901531ebdd48f2a6374b4b1cb8be12f P67R1-RUNBOOK-TEXT",
+            "59236d01dec6e87edaa524cffbda1c008bd937a7 P67R1-DOC"
+          ],
+          "pushed": false
+        },
+        "migrations": "none changed (runbook text and gate copies only)",
+        "scope": {
+          "files": [
+            "tools/jf022-apply-runbook/PACKET_C_RUNBOOK.md",
+            "tools/jf022-apply-runbook/APPLY_RUNBOOK_022S.md",
+            "tools/jf022-apply-runbook/OPS_ACCOUNTS.txt",
+            "tools/jf028e-edge/gates/RELEASE_PREFLIGHT_012S.sql",
+            "tools/jf028e-edge/gates/RELEASE_PREFLIGHT_009S3.sql",
+            "tools/jf028e-edge/gates/RELEASE_PREFLIGHT_015.sql"
+          ],
+          "gate_pins_lf_sha256": {
+            "012S": "EBCE1AB20A113BDA713BACE4B7670B4992A6FBC0027BA4E147BC48ECB642E969",
+            "014S_P7": "7724BE5308C7BA9E6FE04BECD7B47D3536EBFE7AC2402B5D511FE58B650AB9C0",
+            "009S3": "C0CF8865648F8D1FFAE4B875091CEAF980989929564C007111CCA5B857A274B4",
+            "015": "64EA94679A938CDC771D8C1ED77E5596BFB78778D8E0368019DD4953B7463521"
+          },
+          "findings": "R101-1..12: P2 x3 fixed, P3 x3 fixed, P4 x6 text / record / routed (R101-11 Web, R101-12 Mobile)"
+        },
+        "proof": {
+          "dryrun": "RUNBOOK_DRYRUN_R1.md (out/dryrun/DRYRUN_LOG.txt)",
+          "train": "159/159 exit 0, 0 server warnings, section 2 7:40 (apply 7:10)",
+          "boxes": {
+            "2.4": "42/6/35, 33 expected_0 = 0, CONTINUE",
+            "2.6": "C5 36, CONTINUE",
+            "2.8": "DRIFT_STOP 0, CONTINUE",
+            "2.10": "T1 0 P2D 0, CONTINUE",
+            "2.13": "1 chain b69dec43, 0 other, CONTINUE"
+          },
+          "box_negative_controls": "11/11",
+          "pins": "4 OK at 0.6 and before 2.2",
+          "028E": "108 PASS / 5 FAIL / 3 MANUAL before operator steps; 114 / 0 / 2 after",
+          "pc_ops_6": "3 accounts (seeded, existing, new sign-up): ops_get_session_authority_v1 200 ok:true, auth_is_ops 403 42501, ops_get_launch_dashboard_v3 200; negatives: aal1 x3 and no-row refused OPS_MFA_SESSION_REQUIRED",
+          "auth_on_token": "exp-iat 3600, then 1800 after the change",
+          "smoke_live": "1, 4, 7 (x2), 10 (x3): 7/7",
+          "section_times": "0 3.1 s, 1 8.3 s, 2 7:40, 3 34.7 s, 4 2.0 s, 5 8.3 s",
+          "runbook_text_tests": "30 files, 308/308 after each runbook commit",
+          "contracts_functions_chains": "not re-run (nothing they test changed)"
+        },
+        "open_questions": [
+          "OQ-P67-R1-1",
+          "OQ-P67-R1-2",
+          "OQ-P67-R1-3",
+          "OQ-P67-R1-4",
+          "OQ-P67-R1-5",
+          "OQ-P67-R1-6",
+          "OQ-P67-R1-7"
+        ],
+        "oq_r101_answered": [
+          "OQ-R101-1",
+          "OQ-R101-2",
+          "OQ-R101-3"
+        ],
+        "declared_deviations": 10,
+        "stacks": "p67r1-db / p67r1-auth / p67r1-rest (local disposable, Baseline V4) stopped, not removed; no hosted project touched",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-r1-20261023/TASK_RECORD_JF027_P67_R1.md",
+        "record_sha256": "5D4B24F0AD32FEAF258E1A132C34B2C9BCAF2866DAEC445F68972E530D17DE2E",
+        "dryrun": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-r1-20261023/RUNBOOK_DRYRUN_R1.md",
+        "dryrun_sha256": "9200685CC8D06125FB41A4A6AF75ED834F17FBBB4F94EB5E57D42B621B6180C1",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-r1-20261023/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 104 next (dry-run only)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–203"
       }
     },
     {
@@ -135028,7 +135139,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P67MERGE_REVIEW101_REPAIR_REQUIRED_P_c3b5fff3",
+  "execution_checkpoint": "JF027_P67_R1_REPAIRED_RUNBOOK_REVIEW_104_NEXT_P_59236d01",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -138955,6 +139066,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 101 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-101 verdict REPAIR_REQUIRED on JF027-P67-MERGE (Platform p67 c3b5fff3); the P67-MERGE node only (D-LEDGER-POINTERS-1), AE / global / S / D pointers kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-203."
+    },
+    {
+      "at": "2026-10-23T04:12:43.000Z",
+      "kind": "JF027_P67_R1_REPAIRED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (P67-R1 brief; pending-record Owner rulings D-R101-RATINGS / D-GATE-DECISIONS-1; 0 sub-agents)",
+      "reason": "JF027-P67-R1 (runbook-only repair after review 101) at Platform p67 59236d01 (c3b5fff3 + 4 commits, 0 sub-agents): R101-1 PC-OPS-6 complete (ops_identities_v1 INSERT, verified as the account: ops_get_session_authority_v1 200 ok:true, auth_is_ops 42501 by design, ops_get_launch_dashboard_v3 200); R101-2 five OWNER DECIDES HERE boxes + D-GATE-DECISIONS-1 rule; R101-3 gates 1/3/4 in tools/jf028e-edge/gates/ with LF pins; R101-4..6 Stripe 14 events both endpoints, Auth change on an issued token (3.11), window plan + section times; R101-7..12 text / routed; dry run 73/73 steps executable from the text; train 159/159 exit 0, 0 warnings, 7:40 local with gates; 5 boxes 42/6/35 c0, 36, 0 DRIFT_STOP, T1 0/P2D 0, 1 chain b69dec43 -> CONTINUE; 028E 108/5/3 -> 114/0/2; PC-OPS-6 live 9/9 (+4 negative controls); 3.11 2/2; live smoke 7/7; box negative controls 11/11; diff c3b5fff3..HEAD only runbook files + tools/jf028e-edge/gates/ (6 files, 0 lines under supabase/); 028E sha256 E006CBCB... unchanged; no migration / pin / function change; 10 declared deviations, OQ-P67-R1-1..7, OQ-R101-1..3 answered in the record; P67-MERGE REPAIRED (runbook), node pointer -> REVIEW-104; AE pointer unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121–203."
     }
   ],
   "delegated_decision_policy": {
@@ -157805,7 +157926,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review101-20261023/INDEPENDENT_REVIEW_101.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-r1-20261023/TASK_RECORD_JF027_P67_R1.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -267385,6 +267506,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 101 of JF027-P67-MERGE at Platform p67 c3b5fff3: REPAIR_REQUIRED; P67-MERGE node pointer P67-R1; AE / global / S / D pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review101-20261023/INDEPENDENT_REVIEW_101.md"
+    },
+    {
+      "at": "2026-10-23T04:12:43.000Z",
+      "previous": "JF027_P67MERGE_REVIEW101_REPAIR_REQUIRED_P_c3b5fff3",
+      "current": "JF027_P67_R1_REPAIRED_RUNBOOK_REVIEW_104_NEXT_P_59236d01",
+      "kind": "REPAIR_RECORDED",
+      "detail": "P67-R1 runbook repair of review 101 (Platform p67 59236d01; REPAIRED (runbook) · awaiting review 104); node pointer REVIEW-104; AE / global / S / D pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-r1-20261023/TASK_RECORD_JF027_P67_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -284118,5 +284247,8 @@
   "updated_at_before_20261022_d_12": "2026-10-22T20:48:01.000Z",
   "execution_checkpoint_before_20261023_review101": "JF027_P67_MERGE_IMPLEMENTED_REVIEW_101_NEXT_P_c3b5fff3",
   "checkpoint_evidence_before_20261023_review101": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-merge-20261022/TASK_RECORD_JF027_P67_MERGE.md",
-  "updated_at_before_20261023_review101": "2026-10-23T02:03:09.000Z"
+  "updated_at_before_20261023_review101": "2026-10-23T02:03:09.000Z",
+  "execution_checkpoint_before_20261023_p67_r1": "JF027_P67MERGE_REVIEW101_REPAIR_REQUIRED_P_c3b5fff3",
+  "checkpoint_evidence_before_20261023_p67_r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review101-20261023/INDEPENDENT_REVIEW_101.md",
+  "updated_at_before_20261023_p67_r1": "2026-10-23T02:57:22.000Z"
 }

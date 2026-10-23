@@ -84095,6 +84095,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "Local disposable V4 databases only (no GoTrue / Storage / PostgREST served them); Dashboard / GoTrue admin / Stripe / Cloudflare / deploy steps simulated; local hardware timings (hosted staging applied the train faster); PRODUCTION NOT_APPLIED for migrations 121-203"
+    },
+    {
+      "evidence_id": "EV-JF027-P67-R1-20261023",
+      "class": "REPAIR_RECORD+RUNBOOK_OPERATOR_DRY_RUN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-r1-20261023/TASK_RECORD_JF027_P67_R1.md",
+      "sha256": "5D4B24F0AD32FEAF258E1A132C34B2C9BCAF2866DAEC445F68972E530D17DE2E",
+      "observed_at": "2026-10-23T04:12:43.000Z",
+      "status": "REPAIRED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "p67-r1-20261023/scripts: edit_runbook_text_p67r1.py + sec2_gates_p67r1.md (runbook edits), dryrun_p67r1.sh (lib_p67r1.sh, box_eval.py, ops6_live.py, stripe14_check.py, smoke_db_p67r1.sql), box negative controls, ledger_p67r1.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-P67-R1 (Platform p67 59236d01 = c3b5fff3 + 4 commits; runbook text + gate copies only)",
+      "verdict": "REPAIRED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_P67_R1.md": "5D4B24F0AD32FEAF258E1A132C34B2C9BCAF2866DAEC445F68972E530D17DE2E",
+        "RUNBOOK_DRYRUN_R1.md": "9200685CC8D06125FB41A4A6AF75ED834F17FBBB4F94EB5E57D42B621B6180C1",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; independent review 104 pending (dry-run only); local disposable database + local GoTrue / PostgREST only (Baseline V4); Dashboard / Stripe / Cloudflare / CLI steps simulated; PRODUCTION NOT_APPLIED for migrations 121–203"
     }
   ],
   "source_references": [
@@ -84586,8 +84606,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P67MERGE_REVIEW101_REPAIR_REQUIRED_P_c3b5fff3",
-  "updated_at": "2026-10-23T02:57:22.000Z",
+  "execution_checkpoint": "JF027_P67_R1_REPAIRED_RUNBOOK_REVIEW_104_NEXT_P_59236d01",
+  "updated_at": "2026-10-23T04:12:43.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -84846,5 +84866,7 @@
   "execution_checkpoint_before_20261022_p67_merge": "JF027_P6R1_REVIEW99_PASS_AWAITING_OWNER_ACCEPTANCE_P_6ed3da7e",
   "updated_at_before_20261022_d_12": "2026-10-22T20:48:01.000Z",
   "updated_at_before_20261023_review101": "2026-10-23T02:03:09.000Z",
-  "execution_checkpoint_before_20261023_review101": "JF027_P67_MERGE_IMPLEMENTED_REVIEW_101_NEXT_P_c3b5fff3"
+  "execution_checkpoint_before_20261023_review101": "JF027_P67_MERGE_IMPLEMENTED_REVIEW_101_NEXT_P_c3b5fff3",
+  "updated_at_before_20261023_p67_r1": "2026-10-23T02:57:22.000Z",
+  "execution_checkpoint_before_20261023_p67_r1": "JF027_P67MERGE_REVIEW101_REPAIR_REQUIRED_P_c3b5fff3"
 }
