@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-23T18:45:02.000Z",
+  "updated_at": "2026-10-23T21:36:19.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34080,6 +34080,13 @@
           "status": "OPEN",
           "reason": "Independent review 106 of JF027-P8-LIVE (Platform p8 163fddd9): PASS. P8-LIVE holds at 163fddd9 (5badfa81 + 12): env matrix 6/6, chain 160/160 0 stops 0 warnings, re-run 0 refusals, drift x2 caught, 028E 121/0/2/1, plants 612 (598/0/8/0), lock 9/9, behaviour 0 regressions + 22/22, functions 81/81 (+2 = P67's), contracts 3 pre-existing, timing in budget; 35 -> 0 / 4 holds reproduced; no P1/P2. P3: R106-1 feed price shown with paid ticketing off (D-P8-ADD-1a), R106-2 refusal code PAID_TICKETING_OFF vs PAID_TICKETING_DISABLED, R106-3 tick expiry rolled back when the dispatch fails (vault entry missing). P8-LIVE -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; P8-LIVE node pointer -> P8-ACCEPT; AE pointer unchanged (the brief); JF-CLOSE-015 unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-204.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review106-20261023/INDEPENDENT_REVIEW_106.md"
+        },
+        {
+          "at": "2026-10-23T21:36:19.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "S-PW-R2 implemented (Web spw d32e64f7 = 5914f490 + 9 commits) on Platform p8 163fddd9 (204): legal citations / placeholders / processors and the § 312g notice, the public account-deletion page, the DSA organizer identity block (gate; the fields need P9), Ops platform fee + paid-ticketing switch + audit detail (fallback), the P67 user search, sold_out / price mirrored, capacity NULL, local-date age, one Event type list, no third-party origin; S-PW -> IMPLEMENTED · awaiting review 109, S-PW node pointer -> REVIEW-109; track / global pointers and the execution checkpoint unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-204.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r2-20261023/TASK_RECORD_JF027_SPW_R2.md"
         }
       ],
       "execution_subgates": [
@@ -54637,9 +54644,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102",
-        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
-        "pointer": "S-PW-ACCEPT",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2",
+        "status": "IMPLEMENTED · awaiting review 109",
+        "pointer": "REVIEW-109",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -54775,6 +54782,17 @@
           "report_sha256": "9FA79049F544B28046FF815A26E3C3D68E0E134831792BEC059977F6919AAB38",
           "next": "S-PW-ACCEPT",
           "see": "spw_independent_review102_20261022_review102"
+        },
+        "node_before_20261023_spwr2": "S-PW +s-pw +review-100 +s-pw-r1 +review-102",
+        "status_before_20261023_spwr2": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer_before_20261023_spwr2": "S-PW-ACCEPT",
+        "implemented_in_spwr2_20261023_spwr2": {
+          "at": "2026-10-23T21:36:19.000Z",
+          "web_head": "d32e64f7f663f7dcfd898a8b8d1185580c9126a5",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r2-20261023/TASK_RECORD_JF027_SPW_R2.md",
+          "record_sha256": "FA87E12B2B9336B181D3C91A7C59A8CD7EBD9C6808F5710FD1F9892EAA33F211",
+          "next": "REVIEW-109",
+          "see": "spw_r2_20261023_spwr2"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -57280,6 +57298,122 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-204",
         "jf027_verified": false
+      },
+      "spw_r2_20261023_spwr2": {
+        "at": "2026-10-23T21:36:19.000Z",
+        "date": "2026-10-23",
+        "packet": "JF027-S-PW-R2 (D track, Web)",
+        "node": "+s-pw-r2",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/S-PW-R2.md (sha256 C758C90577B7133E48AD2CFB32682A6A3888CB6B69288CA523F2306913AEBDA5)",
+        "step0": "recorded ids present in DECISIONS.md (handbook 27be13a): the S-PW / S-PW-R1 sets + D-P67-OWNER-ACCEPTANCE, D-P67-ADD-1, D-STORAGE-BASE-1, D-AGE-16-SERVER, D-PLATFORM-FEE-1, D-G6-MINIMUMS-16; pending-record rulings applied from the brief (D-R102-RATINGS + D-SPW-R2-SCOPE at the S-PW acceptance)",
+        "rulings_applied": [
+          "D-LEGAL-CITATIONS-1",
+          "§ 312g notice",
+          "organizer identity block (DSA)",
+          "account-deletion page",
+          "third-party scripts",
+          "Ops fee / switch / audit detail",
+          "Users search (P67)",
+          "sold_out / price",
+          "age local date",
+          "D-EVENT-TYPES-1 part 1",
+          "capacity NULL"
+        ],
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/spw-web",
+          "branch": "spw",
+          "base": "5914f4903f3688b2b6113cc5ded3818febd28245",
+          "head": "d32e64f7f663f7dcfd898a8b8d1185580c9126a5",
+          "commits": [
+            "SPWR2-LEGAL 8367659f69fce7e84cede426152d4794caf39e49",
+            "SPWR2-DELETE-PAGE c90e0a42a6244aa96e15f987420b23eb424ac217",
+            "SPWR2-ORG-IDENTITY 4e3771b8372f8934b9483ef4bf1408540d3c2acb",
+            "SPWR2-OPS-FEE-SWITCH 4a1b26620f9f5700731994d0259dc13464ebe389",
+            "SPWR2-CONTRACTS 4b121fbd9415f2f6529364a8c8d5fd5fe5f89429",
+            "SPWR2-EVENT-TYPES 6cb583db182fccb12d4122dafbafbf38023fb137",
+            "SPWR2-NO-THIRD-PARTY c364f071ce37265e5e2ead170369698420c6e55f",
+            "SPWR2-FLOW-FIXES c0413632a1f2f95e57772fc070f5afbfc4e0f810",
+            "SPWR2-DOC d32e64f7f663f7dcfd898a8b8d1185580c9126a5"
+          ],
+          "pushed": false
+        },
+        "platform": {
+          "head": "p8 163fddd9 (204)",
+          "p8_r1": "no head at start (session in progress, uncommitted)",
+          "files": "202 9c8418cf.., 203 9e57340f.., 204 093863da..",
+          "read_only": true
+        },
+        "delivered": {
+          "legal": "TMG/TTDSG 0; placeholders exact 10/10 x 4 languages; processors listed; § 312g notice 4 languages above the buy CTA; gate still Yakında",
+          "deletion_page": "signed in = account-deletion function (Mobile contract), host-ownership block explained + app transfer link; signed out = mailto to destek@join-folk.com only",
+          "identity_block": "host persona + every field only; hosts has no address / contact and get_event_share no persona -> omitted on 163fddd9 (needs P9)",
+          "ops": "Platform ayarları: fee bps 0..2000 + % preview + reason; paid-ticketing switch + ruled warning + reason; audit detail probe-fallback; Users search p_q / p_limit, uuid exact",
+          "contracts": "sold_out / price from get_event_public_state_v1 (ticket Events), price only with the buy CTA; capacity empty / 0 = NULL; local-date age",
+          "event_types": "shared/eventTypes.ts single source (8 keys, 4 languages, groups extension point)",
+          "third_party": "none: Plus Jakarta Sans self-hosted; capture origins own + Supabase (+ file:// fixture posters)"
+        },
+        "proof": {
+          "tsc": "0 / 0",
+          "dashboard_node": "669/669",
+          "dashboard_vitest": "996 + 11 skipped",
+          "web_node": "130 + 1 skipped / 131",
+          "builds": "yes (legal gate 5/5, Yakında)",
+          "flows_A_I": "9/9",
+          "prior": "9/10 counted (timing flake) + rerun 10/10",
+          "spw": "10/10 201/201 (USR superseded)",
+          "r2": "8/8 101/101",
+          "contrast_min": "4.69",
+          "lighthouse": "18 x 100 (a11y)",
+          "npm_ci": "dashboard + web exit 0 (root EUSAGE pre-existing)",
+          "prod_refs": "0 / 705 tracked, 0 / 88 build files",
+          "scanners": "AE 0/0/0/0/0, outside 0/0/0/0/0; sweep T3 = baseline"
+        },
+        "open_questions": [
+          "OQ-SPW-R2-1 (needs P9): DSA organizer identity: host business fields + get_event_share created_under_persona / organizer_identity",
+          "OQ-SPW-R2-2 (needs P9): an Ops read of platform_settings_v1 (current fee / switch)",
+          "OQ-SPW-R2-3 (needs P9): an anonymous rate-limited deletion-request intake (today a mailto to destek@join-folk.com); Google Play acceptance",
+          "OQ-SPW-R2-4: the § 312g notice and the processor legal bases are implementer drafts (lawyer)",
+          "OQ-SPW-R2-5: \"sold-out keeps the price\" vs 204 (sold-out product leaves the price); the Web mirrors the server",
+          "OQ-SPW-R2-6: switch off on 163fddd9 the state read still carries a price (P8-R1 R106-1); hidden through public_cta none",
+          "OQ-SPW-R2-7: the audit detail on the P8-R1 head (probe by presence) at review 109",
+          "OQ-SPW-R2-8: Mobile copies shared/eventTypes.ts in D-13",
+          "OQ-SPW-R2-9: the deletion page transfer link is the app deep link (STORE-READY row 10)",
+          "OQ-SPW-R2-10: Button primary on --jf-accent-fill for every Dashboard primary button (design note)",
+          "OQ-SPW-R2-11 (Platform; P9 / runbook): item10_cleanup_host_assets_v1 parses other rows' poster URLs: a storage base that does not match every stored URL refuses every deletion (UNRECOGNIZED_STORAGE_REFERENCE)"
+        ],
+        "pending_owner": [
+          "OQ-SPW-R2-1..11 (needs P9: 1, 2, 3)",
+          "S-PW acceptance records D-R102-RATINGS + D-SPW-R2-SCOPE"
+        ],
+        "declared_deviations": [
+          "DEV-SPWR2-1: 9 commits (+ NO-THIRD-PARTY, + FLOW-FIXES; DOC re-created after FLOW-FIXES by cherry-pick)",
+          "DEV-SPWR2-2: worlds rebuilt on P7's V4 #201 dump + 202..204 as postgres (S-PW worlds refuse 197 by design)",
+          "DEV-SPWR2-3: vault placeholders and the mirrored storage base (harness)",
+          "DEV-SPWR2-4: the deletion function served locally (Deno) and reached by Playwright forwarding",
+          "DEV-SPWR2-5: the identity block \"on\" only with a planted share answer",
+          "DEV-SPWR2-6: research §2.2 / §2.5 unavailable: notice and legal bases drafted by the implementer",
+          "DEV-SPWR2-7: no Ops read of the setting: current value = this session's answer or unknown",
+          "DEV-SPWR2-8: the signed-out request is a mailto to the support mailbox",
+          "DEV-SPWR2-9: declared test edits (marked in-file)",
+          "DEV-SPWR2-10: flow edits (SPWR2-EDIT x10); USR skipped, superseded by USR2",
+          "DEV-SPWR2-11: contrast fixes: Button primary, the visual-mode chip, the definition panel eyebrow",
+          "DEV-SPWR2-12: Lighthouse = accessibility category",
+          "DEV-SPWR2-13: the audit detail is a probe-fallback on 163fddd9",
+          "DEV-SPWR2-14: \"dashboard lists\" = the Etkinlikler table; a capacity field added to create",
+          "DEV-SPWR2-15: prior counted 9/10 (timing flake) + tagged rerun 10/10"
+        ],
+        "pointer_note": "track and global pointers unchanged (D-LEDGER-POINTERS-1); the S-PW node carries its own pointer",
+        "stack": "spw-* (stopped; volumes kept): worlds r2b201 / r2wt201 / r2wt0201 / r2t / r2t0 / r2p / r2s on P7 V4 #201 dump c8c4ff76 + 202..204 of p8 163fddd9 as postgres; account-deletion function via local Deno 65211",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r2-20261023/TASK_RECORD_JF027_SPW_R2.md",
+        "record_sha256": "FA87E12B2B9336B181D3C91A7C59A8CD7EBD9C6808F5710FD1F9892EAA33F211",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r2-20261023/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 109 next",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-204"
       }
     },
     {
@@ -140799,6 +140933,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 106 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-106 verdict PASS on JF027-P8-LIVE (Platform p8 163fddd9); the P8-LIVE node only (D-LEDGER-POINTERS-1), AE / global / S / D pointers kept; JF-CLOSE-015 untouched; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-204."
+    },
+    {
+      "at": "2026-10-23T21:36:19.000Z",
+      "kind": "JF027_SPW_R2_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-PW-R2 brief; 0 sub-agents)",
+      "reason": "S-PW-R2 implemented (Web spw d32e64f7 = 5914f490 + 9 commits) on Platform p8 163fddd9 (204): legal citations / placeholders / processors and the § 312g notice, the public account-deletion page, the DSA organizer identity block (gate; the fields need P9), Ops platform fee + paid-ticketing switch + audit detail (fallback), the P67 user search, sold_out / price mirrored, capacity NULL, local-date age, one Event type list, no third-party origin; S-PW -> IMPLEMENTED · awaiting review 109, S-PW node pointer -> REVIEW-109; track / global pointers and the execution checkpoint unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-204."
     }
   ],
   "delegated_decision_policy": {
@@ -269865,6 +270009,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 106 of JF027-P8-LIVE at Platform p8 163fddd9: PASS; P8-LIVE node pointer P8-ACCEPT; AE / global / S / D pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review106-20261023/INDEPENDENT_REVIEW_106.md"
+    },
+    {
+      "at": "2026-10-23T21:36:19.000Z",
+      "previous": "JF027_P8LIVE_REVIEW106_PASS_AWAITING_OWNER_ACCEPTANCE_P_163fddd9",
+      "current": "JF027_P8LIVE_REVIEW106_PASS_AWAITING_OWNER_ACCEPTANCE_P_163fddd9",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "S-PW-R2 (Web spw d32e64f7, IMPLEMENTED · awaiting review 109; S-PW node pointer REVIEW-109); execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r2-20261023/TASK_RECORD_JF027_SPW_R2.md"
     }
   ],
   "next_checkpoint": {
@@ -286623,5 +286775,6 @@
   "updated_at_before_20261023_review107": "2026-10-23T15:44:41.000Z",
   "execution_checkpoint_before_20261023_review106": "JF027_P8_LIVE_IMPLEMENTED_REVIEW_106_NEXT_P_163fddd9",
   "checkpoint_evidence_before_20261023_review106": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p8-live-20261023/TASK_RECORD_JF027_P8_LIVE.md",
-  "updated_at_before_20261023_review106": "2026-10-23T18:10:37.000Z"
+  "updated_at_before_20261023_review106": "2026-10-23T18:10:37.000Z",
+  "updated_at_before_20261023_spwr2": "2026-10-23T18:45:02.000Z"
 }
