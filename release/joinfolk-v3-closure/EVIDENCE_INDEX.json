@@ -84196,6 +84196,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; no separate review (P67-ACCEPT verifies, D-RUNBOOK-VERIFY-1); local disposable database only (Baseline V4); sections 2 + 4b only; P8-LIVE does not exist yet, so PC-POST-1 is shown executable, not met; PRODUCTION NOT_APPLIED for migrations 121–203"
+    },
+    {
+      "evidence_id": "EV-JF027-P67-ACCEPT-20261023",
+      "class": "OWNER_DECISION_RECORD+RUNBOOK_VERIFICATION",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+      "sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+      "observed_at": "2026-10-23T10:53:17.000Z",
+      "status": "OWNER_DECISIONS_RECORDED",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "p67-accept-20261023/scripts: verify_plants_p67accept.py (review 104 cases + the head 30, two record sets, two heads, 4 negative controls), fill_answers_p67accept.py (the answers commit), record_p67_accept.py (--dry-run first); git diff / show / archive, sha256sum -c, node --test; render-checklist, evaluate-gates, evaluate-gates.test",
+      "exit_code": 0,
+      "scope": "JF-CLOSE-027 P67 Owner acceptance at Platform p67 c329d852 + answers commit 5badfa81 (P67-MERGE + R1 + R2; train #45-#203 + runbook): D-RUNBOOK-VERIFY-1, 21 ids, D-OQ-P67-BATCH-1 22/22, OWNER_QUEUE_P67B 5 rows, POST_LAUNCH +6, P8-LIVE node RULED; AE pointer -> P8-LIVE",
+      "files": {
+        "OWNER_DECISIONS_P67_ACCEPT.md": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+        "OWNER_QUEUE_P67B.md": "written by this script (hash in SHA256_EVIDENCE.txt)",
+        "brief P67-ACCEPT.md": "32822C2D079CAC1DC1BC48F59DB72934C87D73310192F9FC5C86CDFC157D2098",
+        "SHA256_EVIDENCE.txt": "written after this record"
+      },
+      "limitations": "records session; the verification re-ran the box plants on recorded gate outputs (no database, no rebuild); one doc-only commit on p67 (5 runbook lines); no other repository written (p8-platform, d12-mobile, spw-web read by rev-parse / grep only); procedural AI-session independence, not an external audit; PRODUCTION NOT_APPLIED for migrations 121–203"
     }
   ],
   "source_references": [
@@ -84688,7 +84708,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P67_R2_REPAIRED_RUNBOOK_P67_ACCEPT_NEXT_P_c329d852",
-  "updated_at": "2026-10-23T10:10:46.000Z",
+  "updated_at": "2026-10-23T10:53:17.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -84955,5 +84975,6 @@
   "execution_checkpoint_before_20261023_review104": "JF027_P67_R1_REPAIRED_RUNBOOK_REVIEW_104_NEXT_P_59236d01",
   "updated_at_before_20261023_d_12_r1": "2026-10-23T06:56:54.000Z",
   "updated_at_before_20261023_p67_r2": "2026-10-23T09:24:36.000Z",
-  "execution_checkpoint_before_20261023_p67_r2": "JF027_P67R1_REVIEW104_REPAIR_REQUIRED_P_59236d01"
+  "execution_checkpoint_before_20261023_p67_r2": "JF027_P67R1_REVIEW104_REPAIR_REQUIRED_P_59236d01",
+  "updated_at_before_20261023_p67_accept": "2026-10-23T10:10:46.000Z"
 }

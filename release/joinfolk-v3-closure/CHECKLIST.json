@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-23T10:10:46.000Z",
+  "updated_at": "2026-10-23T10:53:17.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34026,6 +34026,13 @@
           "status": "OPEN",
           "reason": "JF027-P67-R2 (runbook text repair after review 104) at Platform p67 c329d852 (59236d01 + 4 commits, 0 sub-agents): R104-1 boxes parse the complete gate output (D-GATE-DECISIONS-1a, gate_box parser, 5/5 box commands, plants 30/30); R104-2 G4-c -> P8-LIVE schedule, PC-POST-1 (section 4b), precondition Packet C head = P8-LIVE head (0.7); R104-3 live via P8-LIVE else paid ticketing off; R104-4 ERROR lines announced; R104-5 header; R104-6 b69dec43 note; dry run sections 2 + 4b on fresh V4 from export 90e15454: train 8:14, 161/161 exit 0, 0 warnings, 5 boxes BOX CONTINUE, PC-POST-1 5 statements run 2.7 s (not met at this head, no P8-LIVE); diff = runbook files + plant script only, supabase/ 0 lines, 028E hash unchanged, gate pins 4/4; 8 declared deviations, OQ-P67-R2-1..6, OQ-R104-1..3 answered in the record, OQ-P67-R1-3 / -7 Owner-pending; P67-MERGE REPAIRED (runbook), node pointer -> P67-ACCEPT (D-RUNBOOK-VERIFY-1: P67-ACCEPT verifies this repair, no separate review); AE pointer unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121–203.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-r2-20261023/TASK_RECORD_JF027_P67_R2.md"
+        },
+        {
+          "at": "2026-10-23T10:53:17.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-P67-ACCEPT recorded (21 Owner decisions: D-P67-OWNER-ACCEPTANCE, D-G6-MINIMUMS-16, D-SDE-B2-RATINGS, PC-OPS-6, PC-OPS-7, PC-OPS-2, D-MERGE-RULES, D-P6-B-SCOPE, D-R99-P67-FIXES, D-P67-ADD-1, D-STORAGE-BASE-1, D-AGE-16-SERVER, D-R101-RATINGS, D-GATE-DECISIONS-1, D-OQ-P67-R1-ANSWERS-1, D-R104-RATINGS, D-GATE-DECISIONS-1a, D-RECONCILE-SCHEDULE, D-RUNBOOK-VERIFY-1, D-OQ-P67-BATCH-1, D-F028D3B-9a): P67-MERGE (+R1, R2) ACCEPTED (Owner) at Platform p67 c329d852 (+ the doc-only answers commit 5badfa81): the Packet C code head for #45-#203 and the runbook, after D-RUNBOOK-VERIFY-1 (plants 30/30, review 104 misses 7/7 STOP, diff runbook-only, 028E unchanged, pins 4/4, retired-name grep 0); OWNER_QUEUE_P67.md 22/22 disposed (D-OQ-P67-BATCH-1); OWNER_QUEUE_P67B.md 5 rows (ruled at P8-ACCEPT); POST_LAUNCH +6; G6 -> D-G6-MINIMUMS-16 (G6 NOT_DONE); P67-MERGE node pointer and AE pointer -> P8-LIVE (new node RULED · brief issued); global / S / D unchanged; task status unchanged; PRODUCTION NOT_APPLIED for migrations 121–203.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md"
         }
       ],
       "execution_subgates": [
@@ -54724,9 +54731,9 @@
         }
       },
       "p67_merge_20261022_p6_accept": {
-        "node": "P67-MERGE +p67-merge +review-101 +p67-r1 +review-104 +p67-r2",
-        "status": "REPAIRED (runbook) · awaiting P67-ACCEPT (D-RUNBOOK-VERIFY-1)",
-        "pointer": "P67-ACCEPT",
+        "node": "P67-MERGE +p67-merge +review-101 +p67-r1 +review-104 +p67-r2 +p67-accept",
+        "status": "ACCEPTED (Owner) · c329d852 (+answers commit) · code head for #45–#203 + runbook",
+        "pointer": "P8-LIVE",
         "at": "2026-10-22T10:31:51.000Z",
         "date": "2026-10-22",
         "ruled_by": "JF027-P6-ACCEPT (records session, AE track)",
@@ -54835,6 +54842,133 @@
           "next": "P67-ACCEPT",
           "see": "p67_r2_repaired_20261023_p67_r2",
           "ae_pointer": "unchanged (the P67-R2 brief: AE pointer unchanged)"
+        },
+        "node_before_20261023_p67_accept": "P67-MERGE +p67-merge +review-101 +p67-r1 +review-104 +p67-r2",
+        "status_before_20261023_p67_accept": "REPAIRED (runbook) · awaiting P67-ACCEPT (D-RUNBOOK-VERIFY-1)",
+        "pointer_before_20261023_p67_accept": "P67-ACCEPT",
+        "owner_acceptance": "ACCEPTED_BY_OWNER (D-P67-OWNER-ACCEPTANCE, 2026-10-23)",
+        "accepted_date": "2026-10-23",
+        "platform_accepted_head": "c329d85228814c7d4fb3337a3ce216ca67f7485f",
+        "platform_accepted_head_answers_commit": "5badfa810136651869148af936da3ec354d95211",
+        "platform_accepted_head_scope": "the Packet C code head for #45-#203 + the runbook (p67: the re-pinned train #45-#201, 202 edited in place, 203, PACKET_C_RUNBOOK.md); c329d852 + the doc-only answers commit 5badfa81 (P67-ACCEPT-ANSWERS); the Packet C Platform head is the accepted P8-LIVE head (built on this one)",
+        "platform_accepted_head_before_note_20261023_p67_accept": "no platform_accepted_head leaf existed on the P67-MERGE node; the prior Platform accepted-head leaves (9f872e3a P5, 53a8d79a P7 train, 6ed3da7e P6 202) are left unchanged",
+        "pointer_rule_20261023_p67_accept": "node pointer -> P8-LIVE; AE track pointer -> P8-LIVE (new node p8_live_20261023_p67_accept, RULED · brief issued) as the brief says; global / S / D pointers unchanged; execution_checkpoint left as written",
+        "p67-accept": {
+          "at": "2026-10-23T10:53:17.000Z",
+          "date": "2026-10-23",
+          "packet": "JF027-P67-ACCEPT (AE track, records session with one verification step, D-RUNBOOK-VERIFY-1)",
+          "status": "ACCEPTED (Owner) · c329d852 (+answers commit) · code head for #45–#203 + runbook",
+          "decision": "D-P67-OWNER-ACCEPTANCE",
+          "decisions": [
+            "D-P67-OWNER-ACCEPTANCE",
+            "D-G6-MINIMUMS-16",
+            "D-SDE-B2-RATINGS",
+            "PC-OPS-6",
+            "PC-OPS-7",
+            "PC-OPS-2",
+            "D-MERGE-RULES",
+            "D-P6-B-SCOPE",
+            "D-R99-P67-FIXES",
+            "D-P67-ADD-1",
+            "D-STORAGE-BASE-1",
+            "D-AGE-16-SERVER",
+            "D-R101-RATINGS",
+            "D-GATE-DECISIONS-1",
+            "D-OQ-P67-R1-ANSWERS-1",
+            "D-R104-RATINGS",
+            "D-GATE-DECISIONS-1a",
+            "D-RECONCILE-SCHEDULE",
+            "D-RUNBOOK-VERIFY-1",
+            "D-OQ-P67-BATCH-1",
+            "D-F028D3B-9a"
+          ],
+          "brief": "C:/dev/jf-briefs/P67-ACCEPT.md",
+          "brief_sha256": "32822C2D079CAC1DC1BC48F59DB72934C87D73310192F9FC5C86CDFC157D2098",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+          "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023",
+          "evidence_id": "EV-JF027-P67-ACCEPT-20261023",
+          "platform": {
+            "worktree": "C:/dev/joinfolk-worktrees/p67-platform",
+            "branch": "p67",
+            "head": "c329d85228814c7d4fb3337a3ce216ca67f7485f",
+            "answers_commit": "5badfa810136651869148af936da3ec354d95211",
+            "answers_commit_scope": "doc only: 5 lines of tools/jf022-apply-runbook/PACKET_C_RUNBOOK.md (D-FILE-IDENTITY-2: runbook text only)",
+            "p67_r1_commits": [
+              "90fb347b P67R1-RUNBOOK-OPS6: PC-OPS-6 provisions a working Ops account (review 101 R101-1): flag, the ops_identities_v1 row, MFA; verified as the account",
+              "f25e8216 P67R1-RUNBOOK-GATES: gates 1 / 3 / 4 in the head next to gate 2 with LF SHA-256 pins; an OWNER DECIDES HERE box and the window rule at every verdict run (review 101 R101-2 / R101-3, D-GATE-DECISIONS-1)",
+              "aeefa638 P67R1-RUNBOOK-TEXT: review 101 R101-4..12 text fixes: the 14 Stripe events on both endpoints, Auth settings confirmed on an issued token, the expected time per section and the window plan, the P4 wording",
+              "59236d01 P67R1-DOC: PACKET_C_RUNBOOK.md section 8, the repair log of review 101 (R101-1..12 -> the steps) and the P67-R1 dry run's values (doc only)"
+            ],
+            "p67_r2_commits": [
+              "713034c2 P67R2-RUNBOOK-BOXES: every OWNER DECIDES HERE box parses its gate's complete output (review 104 R104-1, D-GATE-DECISIONS-1a)",
+              "b55b6991 P67R2-RUNBOOK-G4C-PCPOST1: G4-c is processed by the P8-LIVE schedule; PC-POST-1 after the window; the Packet C head is the P8-LIVE head (review 104 R104-2)",
+              "90e15454 P67R2-RUNBOOK-TEXT: payment environment = live via P8-LIVE, else paid ticketing off; header duplicate removed; the seeded Ops identity owns gate 3's chain (review 104 R104-3, R104-5, R104-6)",
+              "c329d852 P67R2-DOC: PACKET_C_RUNBOOK.md section 8b, the repair log of review 104 (R104-1..6 -> the steps) and the P67-R2 dry run's values (doc only)"
+            ],
+            "migrations": "#45-#201 (re-pinned train), 202 20270219120000 (edited in place), 203 20270220120000 (retire)",
+            "pushed": false,
+            "final_integrated_platform_v1": "not touched (integration is a Packet C step)"
+          },
+          "identity_note": "D-FILE-IDENTITY-2: the answers commit changes runbook text only; RELEASE_PREFLIGHT_028E.sql SHA-256 E006CBCB281C37C827B7D90CCC4BD5C63B477B8A91B72D59892B64AEBA90174A at 59236d01 / c329d852 / 5badfa81 (unchanged); gate pins 4/4 at both heads",
+          "basis": {
+            "records": {
+              "P67-MERGE": "E220102AD3CD907A6C3169B0ACCB70909B566B9D5064D32392BDDC541904C820",
+              "P67-R1": "5D4B24F0AD32FEAF258E1A132C34B2C9BCAF2866DAEC445F68972E530D17DE2E",
+              "P67-R2": "9DBFACC82B03D518EFA1AB5235E95ABD00F4D8A8679DBE30E72C172144D6834F",
+              "OWNER_QUEUE_P67": "E4966F9FE938F99C11A0E72CA45B05CBE36390B3161D683ABBE9B84BF41ECB26"
+            },
+            "reviews": {
+              "101": "REPAIR_REQUIRED (P2 R101-1..3, P3 R101-4..6, P4 R101-7..12; mode A holds completely)",
+              "104": "REPAIR_REQUIRED (P2 R104-1/-2, P3 R104-3, P4 R104-4..6)"
+            },
+            "review101_findings_sha256": "1A39D78C751F56D0B457EA076C9EC92972981F2047FBCBC5B003B94A79340A16",
+            "review104_findings_sha256": "17719D0F2C88FDF4D940543E7691C364A7EDBC93A695981F10D54E9C73FD9659"
+          },
+          "verify": {
+            "decision": "D-RUNBOOK-VERIFY-1",
+            "plants": "30/30 on both record sets (review 104 dry run, P67-R2 dry run), at c329d852 and at 5badfa81; review 104 cases 25/25 identical to head K01..K25 and 25/25 correct; former misses K09 K10 K11 K18 K19 K24 K25 now STOP 7/7; 4 negative controls",
+            "diff_59236d01_c329d852": [
+              "tools/jf022-apply-runbook/APPLY_RUNBOOK_022S.md",
+              "tools/jf022-apply-runbook/PACKET_C_RUNBOOK.md",
+              "tools/jf028e-edge/gates/plants/plants_r104.py"
+            ],
+            "h028e": "E006CBCB281C37C827B7D90CCC4BD5C63B477B8A91B72D59892B64AEBA90174A",
+            "gate_pins": "4/4 OK (both heads)",
+            "contract_022s": "38/38 (both heads)",
+            "retired_name_grep": "10 names x (d12-mobile f3c7cd63, spw-web 5914f490): 0 client-source callers (hits only in tests asserting absence and SQL migrations)"
+          },
+          "r101_closed": "R101-1..3 (P2) and R101-4..6 (P3) closed by P67-R1, re-verified by review 104 (record §2 check 1 quotes the lines)",
+          "r104_closed": "R104-1 / R104-2 (P2) closed by P67-R2 (record §2 check 1 quotes P67-R2's lines), verified directly here (D-RUNBOOK-VERIFY-1)",
+          "owner_queue_p67b": {
+            "file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_QUEUE_P67B.md",
+            "rows": 5,
+            "ruled_at": "P8-ACCEPT"
+          },
+          "post_launch_added": [
+            "RETIRE-2",
+            "028E-FIX-1",
+            "FEED-PRICE-2",
+            "DATA-G1-1",
+            "DATA-G3-1",
+            "OPS-NET-1"
+          ],
+          "post_launch_exists": [
+            "AUTH-HOOK-1"
+          ],
+          "g6": {
+            "decision": "D-G6-MINIMUMS-16",
+            "supersedes": "D-G6-MINIMUMS-15",
+            "platform_code_head": "c329d85228814c7d4fb3337a3ce216ca67f7485f + 5badfa810136651869148af936da3ec354d95211",
+            "packet_c_platform_head": "P8-LIVE head (pending)",
+            "mobile": "5d781858 -> f3c7cd63 on review 105 PASS (recorded at the S-DE-C rulings session)",
+            "web": "5e255284 -> 5914f490 (S-PW, recorded at the same session)",
+            "leaf": "/tasks[27]/production_gates_121_173_consolidated_20261013_ring3_owner_acceptance[5]/proof",
+            "reached": "no (G6 NOT_DONE)"
+          },
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–203",
+          "pass_is_not_closure": "implementer and reviewer PASS were not closure; D-P67-OWNER-ACCEPTANCE is",
+          "task_status_note": "JF-CLOSE-027 stays OPEN"
         }
       },
       "spw_independent_review100_20261022_review100": {
@@ -55350,7 +55484,8 @@
         "status_before_20261023_review104": "REPAIRED (runbook) · awaiting review 104",
         "pointer_before_20261023_review104": "REVIEW-104",
         "status_before_20261023_p67_r2": "REPAIR_REQUIRED",
-        "pointer_before_20261023_p67_r2": "P67-R2"
+        "pointer_before_20261023_p67_r2": "P67-R2",
+        "accepted_in_20261023_p67_accept": "ACCEPTED (Owner) with P67-MERGE + R1 + R2 at Platform p67 c329d852 (+ answers commit 5badfa81; D-P67-OWNER-ACCEPTANCE); see p67_merge_20261022_p6_accept/p67-accept; this entry's status leaf is history (left as written)"
       },
       "d_12_20261022_d_12": {
         "node": "+d-12 +review-103 +d-12-r1",
@@ -55654,7 +55789,8 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-203",
-        "jf027_verified": false
+        "jf027_verified": false,
+        "accepted_in_20261023_p67_accept": "ACCEPTED (Owner) with P67-MERGE + R1 + R2 at Platform p67 c329d852 (+ answers commit 5badfa81; D-P67-OWNER-ACCEPTANCE); see p67_merge_20261022_p6_accept/p67-accept; this entry's status leaf is history (left as written)"
       },
       "p67_r1_repaired_20261023_p67_r1": {
         "at": "2026-10-23T04:12:43.000Z",
@@ -55748,7 +55884,8 @@
         "status_before_20261023_review104": "REPAIRED (runbook) · awaiting review 104",
         "pointer_before_20261023_review104": "REVIEW-104",
         "status_before_20261023_p67_r2": "REPAIR_REQUIRED",
-        "pointer_before_20261023_p67_r2": "P67-R2"
+        "pointer_before_20261023_p67_r2": "P67-R2",
+        "accepted_in_20261023_p67_accept": "ACCEPTED (Owner) with P67-MERGE + R1 + R2 at Platform p67 c329d852 (+ answers commit 5badfa81; D-P67-OWNER-ACCEPTANCE); see p67_merge_20261022_p6_accept/p67-accept; this entry's status leaf is history (left as written)"
       },
       "d12_independent_review103_20261023_review103": {
         "at": "2026-10-23T05:04:33.000Z",
@@ -56059,7 +56196,8 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-203",
-        "jf027_verified": false
+        "jf027_verified": false,
+        "accepted_in_20261023_p67_accept": "ACCEPTED (Owner) with P67-MERGE + R1 + R2 at Platform p67 c329d852 (+ answers commit 5badfa81; D-P67-OWNER-ACCEPTANCE); see p67_merge_20261022_p6_accept/p67-accept; this entry's status leaf is history (left as written)"
       },
       "d_12_r1_20261023_d_12_r1": {
         "at": "2026-10-23T09:24:36.000Z",
@@ -56223,7 +56361,71 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121–203"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–203",
+        "accepted_in_20261023_p67_accept": "ACCEPTED (Owner) with P67-MERGE + R1 + R2 at Platform p67 c329d852 (+ answers commit 5badfa81; D-P67-OWNER-ACCEPTANCE); see p67_merge_20261022_p6_accept/p67-accept; this entry's status leaf is history (left as written)"
+      },
+      "p8_live_20261023_p67_accept": {
+        "node": "P8-LIVE",
+        "status": "RULED · brief issued",
+        "pointer": "P8-LIVE",
+        "at": "2026-10-23T10:53:17.000Z",
+        "date": "2026-10-23",
+        "ruled_by": "JF027-P67-ACCEPT (records session, AE track)",
+        "packet": "JF027-P8-LIVE (AE track, implementer): live payments mode, reconcile schedule (204), platform-fee Ops RPC + fee refund, capacity semantics, small ruled additions; built on the accepted P67 head",
+        "brief": "C:/dev/jf-briefs/P8-LIVE.md",
+        "brief_sha256": "987A4AF0B71325F5124185B8BA76CCC4204A4C0D29BA49C02BFEA467C4198B16",
+        "decisions": [
+          "D-P67-OWNER-ACCEPTANCE",
+          "D-OQ-P67-BATCH-1",
+          "D-RECONCILE-SCHEDULE",
+          "D-R104-RATINGS",
+          "D-F028D3B-9a",
+          "D-G6-MINIMUMS-16"
+        ],
+        "pending_record_at_p8_accept": [
+          "D-LIVE-1",
+          "D-RECONCILE-SCHEDULE-1",
+          "D-FEE-REFUND-1",
+          "D-FEE-OPS-1",
+          "D-FEED-PRICE-3",
+          "D-SEARCH-ID-1",
+          "D-CAPACITY-1b"
+        ],
+        "inputs": {
+          "p67": "5badfa810136651869148af936da3ec354d95211 (= c329d852 + the answers commit; ACCEPTED code head for #45-#203 + runbook)",
+          "p8_worktree_at_record": "p8 c329d85228814c7d4fb3337a3ce216ca67f7485f (another session; not touched)"
+        },
+        "items": [
+          "D-OQ-P67-BATCH-1 item 7 (D-LIVE-1 in P8-LIVE.md): live payments mode via environment.ts, per-environment URLs and webhook secrets; if P8-LIVE is not accepted before Packet C, paid ticketing is off (not test mode)",
+          "D-RECONCILE-SCHEDULE (R104-2; P8-LIVE.md D-RECONCILE-SCHEDULE-1): migration 204 20270221120000, pg_cron payments_reconcile_15m -> pg_net -> payments-reconcile with the vault secret, the pending-order expiry inside; closes the ledger gate \"reconcile scheduler\"; PC-POST-1 checks G4-c 24 h after the window",
+          "D-OQ-P67-BATCH-1 item 9 (D-FEE-REFUND-1), item 10 (D-FEE-OPS-1 ops_set_platform_fee_bps_v1), item 11 (D-FEED-PRICE-3; else post-launch FEED-PRICE-2), item 17 (D-SEARCH-ID-1)",
+          "D-CAPACITY-1b (D-12-R1) as P8-LIVE.md states it",
+          "D-F028D3B-9a: pin the 2 refusal rows in REFUSED_PINS (RUNTIME_LOCK_PROBE_028E.sh / lock_check_pins_028e.mjs) with P8-PINS (not made by the records session), else 028E-FIX-1",
+          "the P8-LIVE head must contain the doc-only answers commit 5badfa81 (P67-ACCEPT-ANSWERS: the five Owner's answer lines of PACKET_C_RUNBOOK.md); p8 was branched from c329d852 before it (runbook text only, a trivial rebase / cherry-pick)",
+          "P8-LIVE carries its own PACKET_C_RUNBOOK.md edits (#204, ledger 160, jobs, secrets, live smoke; OQ-P67-R2-4) and the section 6.7 text still reading \"pending record at P67-ACCEPT\"",
+          "D-G6: the Packet C Platform head = the accepted P8-LIVE head (recorded at P8-ACCEPT)"
+        ],
+        "owner_queue": {
+          "file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_QUEUE_P67B.md",
+          "rows": [
+            "OQ-P67-R1-3",
+            "OQ-P67-R1-7",
+            "OQ-P67-R2-1",
+            "OQ-P67-R2-2",
+            "OQ-P67-R2-5"
+          ],
+          "ruled_at": "P8-ACCEPT"
+        },
+        "open_questions_carried": [
+          "OQ-P67-R2-3 (the switch that turns paid ticketing off, smoke 5)",
+          "OQ-P67-R2-4 (P8-LIVE carries its own runbook edits)",
+          "OQ-P67-R2-6 (gate re-run for transient Q1 classes)"
+        ],
+        "next": "P8-LIVE implementation (brief issued; a P8-LIVE session is already running: evidence folder p8-live-20261023), then review 106",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+        "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+        "evidence_id": "EV-JF027-P67-ACCEPT-20261023",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–204"
       }
     },
     {
@@ -105058,7 +105260,7 @@
         {
           "gate": "G6",
           "migrations": "client minimums; every earlier gate for 121-159",
-          "proof": "Platform: train #45-#201 >= 53a8d79a (p7 branch, P7 + R1 + R2 + R3, re-pinned on Baseline V4); 202 >= 6ed3da7e (p6 branch, P6 + R1, migration 202; D-P6-OWNER-ACCEPTANCE); the Packet C Platform head is the P67-MERGE head (pending; no single Platform head yet carries both; integration into final-integrated-platform-v1 is a Packet C step), Web >= 5e255284 (d5 branch; integration into final-integrated-web-v1 is a Packet C step), Mobile >= 5d781858 (d10 branch, D-10 on D-8-R4 eacef31d; review 97 PASS; acceptance recorded at S-DE-C; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
+          "proof": "Platform: code head for #45-#203 + runbook >= p67 c329d852 + the answers commit 5badfa81 (p67 branch, P67-MERGE + R1 + R2: the re-pinned train #45-#201 of p7 53a8d79a, 202 of p6 6ed3da7e edited in place, 203; D-P67-OWNER-ACCEPTANCE); the Packet C Platform head is the accepted P8-LIVE head (pending; built on this one; integration into final-integrated-platform-v1 is a Packet C step), Web >= 5e255284 (d5 branch; -> 5914f490 (S-PW) per D-G6-MINIMUMS-16, recorded at the S-DE-C rulings session; integration into final-integrated-web-v1 is a Packet C step), Mobile >= 5d781858 (d10 branch, D-10 on D-8-R4 eacef31d; review 97 PASS; acceptance recorded at S-DE-C; -> f3c7cd63 (d12) on review 105 PASS per D-G6-MINIMUMS-16, recorded at the S-DE-C rulings session; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
           "owner_amendment_d3b": "D-D3B-REACCEPTANCE-SCOPE-NOTE: minimums unchanged; F027-WEB-P1 (EventDetailPage.tsx:298) is not part of this reacceptance, routed to a separate Web pass before Ring 3",
           "owner_amendment_ring3": "D-G6-CLIENT-MINIMUMS-2: minimums move from Web ab3ee1c2 / Mobile cf257dc6 to Web 51a05cc0 / Mobile ae43f377 (F027-WEB-P1 fix + Packet A2 included)",
           "status": "NOT_DONE",
@@ -105093,7 +105295,9 @@
           "proof_before_20261022_p7_accept": "Platform >= 9f872e3a (p5 branch, migrations 121-201; integration into final-integrated-platform-v1 is a Packet C step), Web >= 5e255284 (d5 branch; integration into final-integrated-web-v1 is a Packet C step), Mobile >= 7238b028 (d8 branch, D-8 + R1 + R2 + R3; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
           "owner_amendment_p7_accept": "D-G6-MINIMUMS-14 (with D-P7-OWNER-ACCEPTANCE; supersedes D-G6-MINIMUMS-13 for the Platform line): train (#45-#201) = p7 53a8d79a; 202 = p6 (pending review 99 / P6-ACCEPT); the Packet C Platform head is the P67-MERGE head (to be accepted); no single Platform head yet carries both. Mobile 7238b028 (D-8-R4 / D-10 acceptance pending at the S-DE-C rulings), Web 5e255284 unchanged. G6 stays NOT_DONE.",
           "proof_before_20261022_p6_accept": "Platform: train #45-#201 >= 53a8d79a (p7 branch, P7 + R1 + R2 + R3, re-pinned on Baseline V4); 202 = p6 branch (pending review 99 / P6-ACCEPT); the Packet C Platform head is the P67-MERGE head (to be accepted; no single Platform head yet carries both; integration into final-integrated-platform-v1 is a Packet C step), Web >= 5e255284 (d5 branch; integration into final-integrated-web-v1 is a Packet C step), Mobile >= 7238b028 (d8 branch, D-8 + R1 + R2 + R3; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
-          "owner_amendment_p6_accept": "D-G6-MINIMUMS-15 (with D-P6-OWNER-ACCEPTANCE; supersedes D-G6-MINIMUMS-14): Platform train (#45-#201) = p7 53a8d79a, 202 = p6 6ed3da7e; the Packet C Platform head = the P67-MERGE head (pending); Mobile 5d781858 (D-10, review 97 PASS; acceptance recorded at S-DE-C); Web 5e255284 unchanged. G6 stays NOT_DONE."
+          "owner_amendment_p6_accept": "D-G6-MINIMUMS-15 (with D-P6-OWNER-ACCEPTANCE; supersedes D-G6-MINIMUMS-14): Platform train (#45-#201) = p7 53a8d79a, 202 = p6 6ed3da7e; the Packet C Platform head = the P67-MERGE head (pending); Mobile 5d781858 (D-10, review 97 PASS; acceptance recorded at S-DE-C); Web 5e255284 unchanged. G6 stays NOT_DONE.",
+          "proof_before_20261023_p67_accept": "Platform: train #45-#201 >= 53a8d79a (p7 branch, P7 + R1 + R2 + R3, re-pinned on Baseline V4); 202 >= 6ed3da7e (p6 branch, P6 + R1, migration 202; D-P6-OWNER-ACCEPTANCE); the Packet C Platform head is the P67-MERGE head (pending; no single Platform head yet carries both; integration into final-integrated-platform-v1 is a Packet C step), Web >= 5e255284 (d5 branch; integration into final-integrated-web-v1 is a Packet C step), Mobile >= 5d781858 (d10 branch, D-10 on D-8-R4 eacef31d; review 97 PASS; acceptance recorded at S-DE-C; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
+          "owner_amendment_p67_accept": "D-G6-MINIMUMS-16 (with D-P67-OWNER-ACCEPTANCE; supersedes D-G6-MINIMUMS-15): Platform code head = p67 c329d852 + the answers commit 5badfa81 (train #45-#201, 202, 203 and the runbook in one head); the Packet C Platform head = the accepted P8-LIVE head (pending); Mobile -> f3c7cd63 on review 105 PASS and Web -> 5914f490 (S-PW), both recorded at the S-DE-C rulings session (the leaf keeps 5d781858 / 5e255284 until then). G6 stays NOT_DONE."
         },
         {
           "gate": "G7",
@@ -139681,6 +139885,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (P67-R2 brief; pending-record Owner rulings D-R104-RATINGS / D-GATE-DECISIONS-1a / D-RUNBOOK-VERIFY-1; 0 sub-agents)",
       "reason": "JF027-P67-R2 (runbook text repair after review 104) at Platform p67 c329d852 (59236d01 + 4 commits, 0 sub-agents): R104-1 boxes parse the complete gate output (D-GATE-DECISIONS-1a, gate_box parser, 5/5 box commands, plants 30/30); R104-2 G4-c -> P8-LIVE schedule, PC-POST-1 (section 4b), precondition Packet C head = P8-LIVE head (0.7); R104-3 live via P8-LIVE else paid ticketing off; R104-4 ERROR lines announced; R104-5 header; R104-6 b69dec43 note; dry run sections 2 + 4b on fresh V4 from export 90e15454: train 8:14, 161/161 exit 0, 0 warnings, 5 boxes BOX CONTINUE, PC-POST-1 5 statements run 2.7 s (not met at this head, no P8-LIVE); diff = runbook files + plant script only, supabase/ 0 lines, 028E hash unchanged, gate pins 4/4; 8 declared deviations, OQ-P67-R2-1..6, OQ-R104-1..3 answered in the record, OQ-P67-R1-3 / -7 Owner-pending; P67-MERGE REPAIRED (runbook), node pointer -> P67-ACCEPT (D-RUNBOOK-VERIFY-1: P67-ACCEPT verifies this repair, no separate review); AE pointer unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121–203."
+    },
+    {
+      "at": "2026-10-23T10:53:17.000Z",
+      "kind": "JF027_P67_OWNER_ACCEPTANCE_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief, RECORDS SESSION): D-P67-OWNER-ACCEPTANCE, D-G6-MINIMUMS-16, D-SDE-B2-RATINGS, PC-OPS-6, PC-OPS-7, PC-OPS-2, D-MERGE-RULES, D-P6-B-SCOPE, D-R99-P67-FIXES, D-P67-ADD-1, D-STORAGE-BASE-1, D-AGE-16-SERVER, D-R101-RATINGS, D-GATE-DECISIONS-1, D-OQ-P67-R1-ANSWERS-1, D-R104-RATINGS, D-GATE-DECISIONS-1a, D-RECONCILE-SCHEDULE, D-RUNBOOK-VERIFY-1, D-OQ-P67-BATCH-1, D-F028D3B-9a",
+      "reason": "P67-MERGE + R1 + R2 ACCEPTED (Owner) at Platform p67 c329d852 + answers commit 5badfa81 (new platform_accepted_head leaves on the P67-MERGE node); new node p8_live_20261023_p67_accept (P8-LIVE, RULED · brief issued); P67-MERGE node pointer and AE pointer -> P8-LIVE; G6 proof leaf per D-G6-MINIMUMS-16 (the only G6 proof change) + amendment leaf; D-G6-MINIMUMS-15 superseded_by note; accepted_in notes on the P67-MERGE / P67-R1 / P67-R2 / review 101 / review 104 entries; global / S / D pointers and execution_checkpoint unchanged; no task status change; PRODUCTION NOT_APPLIED for migrations 121–203."
     }
   ],
   "delegated_decision_policy": {
@@ -158270,7 +158484,8 @@
       "track": "AE",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p6-accept-20261022/OWNER_DECISIONS_P6_ACCEPT.md",
       "record_sha256": "FAD0CB71EF463CADF4A6342259271C4A91751B63F065019D37AB02B52B1BDC26",
-      "supersedes": "D-G6-MINIMUMS-14"
+      "supersedes": "D-G6-MINIMUMS-14",
+      "superseded_by_20261023_p67_accept": "D-G6-MINIMUMS-16 (recorded 2026-10-23, P67-ACCEPT): Platform code head p67 c329d852 + answers commit 5badfa81; Packet C head = P8-LIVE (pending)"
     },
     {
       "id": "D-027-SPW-REVIEW100",
@@ -158546,6 +158761,311 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review104-20261023/INDEPENDENT_REVIEW_104.md"
+    },
+    {
+      "id": "D-P67-OWNER-ACCEPTANCE",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-23T10:53:17.000Z",
+      "date": "2026-10-23",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief §3 line 23 + title line 1 + §4 line 33, verbatim)",
+      "decision": "- **D-P67-OWNER-ACCEPTANCE** — P67-MERGE (+R1, R2) accepted at p67 `c329d852`: the Packet C **code** head for #45–#203 and the runbook; the Packet C **Platform head is the accepted P8-LIVE head** (built on this one).\nRecorded with the brief title and §4 ledger line, verbatim:\n# JF027-P67-ACCEPT — Owner acceptance of P67-MERGE (+R1, R2) at Platform p67 `c329d852`, runbook verification (D-RUNBOOK-VERIFY-1), and recording session\nLedger: P67-MERGE `+p67-accept`, `ACCEPTED (Owner) · c329d852 (+answers commit) · code head for #45–#203 + runbook`, node pointer → `P8-LIVE`; AE pointer → P8-LIVE node (create `P8-LIVE` node `RULED · brief issued`); CHECKLIST.json P67 accepted; G6 per D-G6-MINIMUMS-16; HANDOFF.md paragraph (what Packet C now needs: P8-LIVE accept, S-DE-D, S-DE-C phase B, S-PW-R2, Owner secrets). Before-copies; LF; snapshot `release/ snapshot — P67-ACCEPT (JF027)`; no push; hashes on separate lines.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+      "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72"
+    },
+    {
+      "id": "D-G6-MINIMUMS-16",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-23T10:53:17.000Z",
+      "date": "2026-10-23",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief §3 line 29, verbatim)",
+      "decision": "- **D-G6-MINIMUMS-16** — Platform code head p67 `c329d852` + the answers commit; Packet C head = P8-LIVE (pending); Mobile `7238b028` → `f3c7cd63` on review 105 PASS (recorded at the S-DE-C rulings session); Web `5e255284` → `5914f490` (S-PW, recorded at the same session).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+      "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+      "supersedes": "D-G6-MINIMUMS-15",
+      "note": "Mobile / Web minimums move at the S-DE-C rulings session (the G6 leaf keeps 5d781858 / 5e255284 until then); 7238b028 and 5d781858 are both ancestors of f3c7cd63"
+    },
+    {
+      "id": "D-SDE-B2-RATINGS",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-23T10:53:17.000Z",
+      "date": "2026-10-23",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief §3 line 24 + P67-MERGE.md line 10 + S-DE-C.md line 11, verbatim)",
+      "decision": "Named in the brief (P67-ACCEPT brief §3 line 24), verbatim:\n- From `P67-MERGE.md`: **D-SDE-B2-RATINGS**, **D-MERGE-RULES**, **D-P6-B** scope (203), **D-P67-ADD-1** (search RPC + `sold_out`), **D-STORAGE-BASE-1**, **D-AGE-16-SERVER** (+ the BIRTHDATE_REQUIRED and removal rulings; AUTH-HOOK-1 post-launch), the R99-1/R99-4 fix rulings, **PC-OPS-6**, **PC-OPS-7**, PC-OPS-2 closed n/a.\nPending-record text (P67-MERGE.md line 10, SHA-256 1DAB7B19FA2DD94F1300FE67120C2839166D0F7117035F702A21A31A4188E0A1), verbatim:\n- **D-SDE-B2-RATINGS** (also quoted in `S-DE-C.md`): E1 (`cloudflare-stream.ts` reads `result.status`; Cloudflare returns `result.default.status`; fallback 405; delete 503 after Cloudflare already deleted) → **fix here**; Stripe webhook secrets: the webhook function verifies against **both** the platform and the Connect endpoint secrets (`STRIPE_WEBHOOK_SECRET`, `STRIPE_CONNECT_WEBHOOK_SECRET`; either may be unset) → **fix here** if the function supports one only (S-DE-C reports which); PC-OPS-2 closed \"not applicable on hosted (55P02)\"; **PC-OPS-6** (provision Ops accounts: ops flag + MFA enrolment, named accounts list from the Owner at Packet C) and **PC-OPS-7** (production Stripe **Connect** webhook endpoint + secrets) → runbook; `RUNBOOK_FIXES.md` (14, S-DE-B-R2) → all applied.\nAlso quoted in S-DE-C.md (S-DE-C.md line 11, SHA-256 B82EA3DA1A265D04C6DB19A2E33EB7BE45D6ECE282D4496D32C750915F93CF40), verbatim:\n- **D-SDE-B2-RATINGS** — S-DE-B-R2 accepted as the rehearsal (10:27); OQ-SDE-B2-6 (Stripe Connect) → staging endpoint registered **here**, production = Packet C step `PC-OPS-7`; OQ-SDE-B2-7 (Ops identities) → `PC-OPS-6`; OQ-SDE-B2-8 (Edge defect E1 `cloudflare-stream.ts` `result.default.status`, delete 503) → **P67-MERGE** functions fix; PC-OPS-2 → closed \"not applicable on hosted (55P02)\"; RUNBOOK_FIXES (14) → P67-MERGE; residue kept.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+      "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+      "includes": "PC-OPS-2 (closed n/a), PC-OPS-6, PC-OPS-7, E1 fix, dual webhook secret, RUNBOOK_FIXES 14"
+    },
+    {
+      "id": "PC-OPS-6",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-23T10:53:17.000Z",
+      "date": "2026-10-23",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief §3 line 24 + P67-MERGE.md line 10 + S-DE-C.md line 11 + P67-R1.md line 10, verbatim)",
+      "decision": "Named in the brief (P67-ACCEPT brief §3 line 24), verbatim:\n- From `P67-MERGE.md`: **D-SDE-B2-RATINGS**, **D-MERGE-RULES**, **D-P6-B** scope (203), **D-P67-ADD-1** (search RPC + `sold_out`), **D-STORAGE-BASE-1**, **D-AGE-16-SERVER** (+ the BIRTHDATE_REQUIRED and removal rulings; AUTH-HOOK-1 post-launch), the R99-1/R99-4 fix rulings, **PC-OPS-6**, **PC-OPS-7**, PC-OPS-2 closed n/a.\nThe PC-OPS-6 clause of D-SDE-B2-RATINGS (P67-MERGE.md line 10), verbatim:\n**PC-OPS-6** (provision Ops accounts: ops flag + MFA enrolment, named accounts list from the Owner at Packet C)\nS-DE-C.md line 11, verbatim clause:\nOQ-SDE-B2-7 (Ops identities) → `PC-OPS-6`\nCompleted by R101-1 (D-R101-RATINGS; P67-R1.md line 10), verbatim:\n- **R101-1 (P2) → fix**: PC-OPS-6 provisions an Ops account completely: ops flag + MFA enrolment **+ the `ops_identities_v1` row** (exact INSERT with the columns), then the verification `SELECT public.auth_is_ops()` run **as that account** (via PostgREST with its token, not as postgres) → `true`; plus one Ops RPC call → 200. Named accounts come from the Owner at Packet C (placeholder list `OPS_ACCOUNTS.txt` with the format).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+      "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+      "within": "D-SDE-B2-RATINGS",
+      "completed_by": "D-R101-RATINGS (R101-1)"
+    },
+    {
+      "id": "PC-OPS-7",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-23T10:53:17.000Z",
+      "date": "2026-10-23",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief §3 line 24 + P67-MERGE.md line 10 + S-DE-C.md line 11, verbatim)",
+      "decision": "Named in the brief (P67-ACCEPT brief §3 line 24), verbatim:\n- From `P67-MERGE.md`: **D-SDE-B2-RATINGS**, **D-MERGE-RULES**, **D-P6-B** scope (203), **D-P67-ADD-1** (search RPC + `sold_out`), **D-STORAGE-BASE-1**, **D-AGE-16-SERVER** (+ the BIRTHDATE_REQUIRED and removal rulings; AUTH-HOOK-1 post-launch), the R99-1/R99-4 fix rulings, **PC-OPS-6**, **PC-OPS-7**, PC-OPS-2 closed n/a.\nThe PC-OPS-7 clause of D-SDE-B2-RATINGS (P67-MERGE.md line 10), verbatim:\n**PC-OPS-7** (production Stripe **Connect** webhook endpoint + secrets)\nS-DE-C.md line 11, verbatim clause:\nOQ-SDE-B2-6 (Stripe Connect) → staging endpoint registered **here**, production = Packet C step `PC-OPS-7`",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+      "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+      "within": "D-SDE-B2-RATINGS",
+      "amended_by": "D-OQ-P67-BATCH-1 item 7 / D-R104-RATINGS R104-3 (live mode via P8-LIVE, else paid ticketing off)"
+    },
+    {
+      "id": "PC-OPS-2",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-23T10:53:17.000Z",
+      "date": "2026-10-23",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief §3 line 24 + P67-MERGE.md line 10 + S-DE-C.md line 11, verbatim)",
+      "decision": "Named in the brief (P67-ACCEPT brief §3 line 24), verbatim:\n- From `P67-MERGE.md`: **D-SDE-B2-RATINGS**, **D-MERGE-RULES**, **D-P6-B** scope (203), **D-P67-ADD-1** (search RPC + `sold_out`), **D-STORAGE-BASE-1**, **D-AGE-16-SERVER** (+ the BIRTHDATE_REQUIRED and removal rulings; AUTH-HOOK-1 post-launch), the R99-1/R99-4 fix rulings, **PC-OPS-6**, **PC-OPS-7**, PC-OPS-2 closed n/a.\nThe PC-OPS-2 clause of D-SDE-B2-RATINGS (P67-MERGE.md line 10), verbatim:\nPC-OPS-2 closed \"not applicable on hosted (55P02)\"\nS-DE-C.md line 11, verbatim clause:\nPC-OPS-2 → closed \"not applicable on hosted (55P02)\"",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+      "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+      "within": "D-SDE-B2-RATINGS",
+      "closes": "the PC-OPS-2 operator step of D-R86-RATINGS (pg_net.ttl): not applicable on hosted (55P02)"
+    },
+    {
+      "id": "D-MERGE-RULES",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-23T10:53:17.000Z",
+      "date": "2026-10-23",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief §3 line 24 + P67-MERGE.md line 13, verbatim)",
+      "decision": "Named in the brief (P67-ACCEPT brief §3 line 24), verbatim:\n- From `P67-MERGE.md`: **D-SDE-B2-RATINGS**, **D-MERGE-RULES**, **D-P6-B** scope (203), **D-P67-ADD-1** (search RPC + `sold_out`), **D-STORAGE-BASE-1**, **D-AGE-16-SERVER** (+ the BIRTHDATE_REQUIRED and removal rulings; AUTH-HOOK-1 post-launch), the R99-1/R99-4 fix rulings, **PC-OPS-6**, **PC-OPS-7**, PC-OPS-2 closed n/a.\nPending-record text (P67-MERGE.md line 13, SHA-256 1DAB7B19FA2DD94F1300FE67120C2839166D0F7117035F702A21A31A4188E0A1), verbatim:\n- **D-MERGE-RULES**: p7's re-pinned train (#45–#201) is the base; p6's 202 and pins land on top; conflicts in `RELEASE_PREFLIGHT_028E.sql` / `lock_check_pins_028e.mjs` are resolved by **re-pinning on the V4 chain** (class a rules), never by taking one side blindly; the 13 `MERGE_ITEMS.md` rows + R95-12 are closed one by one with their resolution written next to the row; state:189 pins → hardened bodies (OQ-P7-R2-4); `ops_get_user_suspension_v1` → `ops_required` (7); the gate-2 copy moves next to 028E; `repin_apply.mjs` kept but marked retire-after-Packet-C.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+      "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72"
+    },
+    {
+      "id": "D-P6-B-SCOPE",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-23T10:53:17.000Z",
+      "date": "2026-10-23",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief §3 line 24 + P67-MERGE.md line 12, verbatim)",
+      "decision": "Named in the brief (P67-ACCEPT brief §3 line 24), verbatim:\n- From `P67-MERGE.md`: **D-SDE-B2-RATINGS**, **D-MERGE-RULES**, **D-P6-B** scope (203), **D-P67-ADD-1** (search RPC + `sold_out`), **D-STORAGE-BASE-1**, **D-AGE-16-SERVER** (+ the BIRTHDATE_REQUIRED and removal rulings; AUTH-HOOK-1 post-launch), the R99-1/R99-4 fix rulings, **PC-OPS-6**, **PC-OPS-7**, PC-OPS-2 closed n/a.\nPending-record text (P67-MERGE.md line 12, SHA-256 1DAB7B19FA2DD94F1300FE67120C2839166D0F7117035F702A21A31A4188E0A1), verbatim:\n- **D-P6-B scope (203 `20270220120000`, retire)**: as D-P6-SCOPE defines (retire the functions no client at Mobile `5d781858` / Web `5e255284` calls — prove by grep of both repos + behaviour), drop the older reader audits v1–v5 (OQ-P7-R2-2), `COMMENT ON FUNCTION checkin_ticket_v2_unsafe` fix (OQ-P7-R1-3), nothing else.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+      "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+      "name_note": "the briefs call it \"D-P6-B scope (203)\"; recorded under the id D-P6-B-SCOPE (D-P6-B-GO stands)"
+    },
+    {
+      "id": "D-R99-P67-FIXES",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-23T10:53:17.000Z",
+      "date": "2026-10-23",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief §3 line 24 + P67-MERGE.md line 11, verbatim)",
+      "decision": "Named in the brief (P67-ACCEPT brief §3 line 24), verbatim:\n- From `P67-MERGE.md`: **D-SDE-B2-RATINGS**, **D-MERGE-RULES**, **D-P6-B** scope (203), **D-P67-ADD-1** (search RPC + `sold_out`), **D-STORAGE-BASE-1**, **D-AGE-16-SERVER** (+ the BIRTHDATE_REQUIRED and removal rulings; AUTH-HOOK-1 post-launch), the R99-1/R99-4 fix rulings, **PC-OPS-6**, **PC-OPS-7**, PC-OPS-2 closed n/a.\nPending-record text (P67-MERGE.md line 11, SHA-256 1DAB7B19FA2DD94F1300FE67120C2839166D0F7117035F702A21A31A4188E0A1), verbatim:\n- **R99-1 → fix here**: the events read policy lets a **ticket holder** (any ticket, incl. by transfer) read the Event at every state; `_event_sale_state_v1` and v5 answer holders with the real state, never `not_found`; state:202 pin updated. **R99-4 → fix here**: a public (anon-callable) sale-state read for public Events so guests and the public web get the server's state (`get_event_public_state_v1(event_id)` → `sale_state`, `public_cta`, price line — or extend the existing public read; no PII). R99-2 → note or fix if ≤ 20 lines; R99-3 → log the generated row.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+      "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+      "name_note": "the brief says \"the R99-1/R99-4 fix rulings\"; recorded under the id D-R99-P67-FIXES (R99-1 / R99-4 fix, R99-2 note, R99-3 log; D-R99-RATINGS carried them here)"
+    },
+    {
+      "id": "D-P67-ADD-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-23T10:53:17.000Z",
+      "date": "2026-10-23",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief §3 line 24 + ADDENDA_P67.md lines 7-30, verbatim)",
+      "decision": "Named in the brief (P67-ACCEPT brief §3 line 24), verbatim:\n- From `P67-MERGE.md`: **D-SDE-B2-RATINGS**, **D-MERGE-RULES**, **D-P6-B** scope (203), **D-P67-ADD-1** (search RPC + `sold_out`), **D-STORAGE-BASE-1**, **D-AGE-16-SERVER** (+ the BIRTHDATE_REQUIRED and removal rulings; AUTH-HOOK-1 post-launch), the R99-1/R99-4 fix rulings, **PC-OPS-6**, **PC-OPS-7**, PC-OPS-2 closed n/a.\nThe addendum as quoted in ADDENDA_P67.md (p67-merge-20261022/ADDENDA_P67.md lines 7-30, SHA-256 4C71C5C01E8F5B7D3F5CCE482A19184582BE3CBD6484F33CB9F9C8F4085E7027), verbatim:\n## D-P67-ADD-1 (pending record)\n\n(1) **`ops_search_users_v1(p_q text, p_limit integer DEFAULT 25)`** — 202 section 20. Ops only (class ops_required, now eight: the gate is the first statement;\n028E state:202 and section 11), authenticated / service_role, not anon. Matches accounts whose display name, handle (`user_profiles.username`) or e-mail\n(`auth.users.email`) starts with `p_q`, case-insensitive. Answer `{ ok: true, rows: [ { id, display_name, handle, email_masked, status, created_at } ] }`;\n`status` is `suspended` when the account has an active suspension row (the authority, D-OQ-P5-BATCH-1 item 17), else `active`.\nChoices where the addendum is silent (OQ-P67-13): `p_q` trimmed, at least 2 characters (else `QUERY_TOO_SHORT`); LIKE wildcards literal; prefix of the whole\nvalue (not of each word); deleted accounts excluded; newest first; `p_limit` clamped 1..100 (NULL = 25); one audit row per answered call (`account.search`,\nno target; the Web classifies the RPC as an audited Ops read); `email_masked` = first character of the local part + `***` + `@domain`.\n\n(2) **`sold_out boolean` on `get_event_public_state_v1`** — 202 section 18, helper `_event_sold_out_v1` (executable by no API role). True when the Event is open\nfor ticket sales, at least one product is on sale (active, not archived, inside its window) and none has sellable capacity left: the product's own count\n(capacity less commitments; capacity 0 = no limit) is 0, or every sellable plan area it sells (allowed section keys; none = every area) has nothing left\n(seated: no sellable seat not taken; capacity area: capacity less commitments) — the rule v5 shows per product and per area. Not on sale is not sold out.\n\n**The Web call shape (spw at 5914f49, `dashboard/src/lib/opsApi.ts:277-282`, `opsUserSearch.ts`, `OpsUsersPage.tsx`) differs — OQs for S-PW-R2:**\n\n| # | Web at 5914f49 | Platform (the addendum) | effect today | OQ |\n|---|---|---|---|---|\n| a | `supabase.rpc(\"ops_search_users_v1\", { p_query })` | `(p_q, p_limit)` | PostgREST answers PGRST202 for `p_query`; the Web probe learns \"absent\" and falls back to its client-side filter (\"Sunucu araması henüz yok\") | OQ-P67-10 |\n| b | rows `{ user_id, display_name, username, email, tier, suspended }`; `user_id` required (else MALFORMED_RESPONSE) | rows `{ id, display_name, handle, email_masked, status, created_at }` in `{ ok, rows }` (the Web accepts the envelope) | every row would be MALFORMED | OQ-P67-11 |\n| c | searches by id too (\"name, handle, e-mail, id\") | no id match | an id typed in the box finds nothing on the server | OQ-P67-12 |\n| d | full e-mail shown | masked e-mail | the page shows `m***@domain` | OQ-P67-11 |\n| e | `tier` shown | not returned (not in the addendum's list) | no tier column | OQ-P67-11 |",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+      "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+      "source_note": "the Owner addendum text is quoted in ADDENDA_P67.md (REVIEW-101.md line 7 names it), not in P67-MERGE.md"
+    },
+    {
+      "id": "D-STORAGE-BASE-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-23T10:53:17.000Z",
+      "date": "2026-10-23",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief §3 line 24 + ADDENDA_P67.md lines 32-42, verbatim)",
+      "decision": "Named in the brief (P67-ACCEPT brief §3 line 24), verbatim:\n- From `P67-MERGE.md`: **D-SDE-B2-RATINGS**, **D-MERGE-RULES**, **D-P6-B** scope (203), **D-P67-ADD-1** (search RPC + `sold_out`), **D-STORAGE-BASE-1**, **D-AGE-16-SERVER** (+ the BIRTHDATE_REQUIRED and removal rulings; AUTH-HOOK-1 post-launch), the R99-1/R99-4 fix rulings, **PC-OPS-6**, **PC-OPS-7**, PC-OPS-2 closed n/a.\nThe addendum as quoted in ADDENDA_P67.md (p67-merge-20261022/ADDENDA_P67.md lines 32-42, SHA-256 4C71C5C01E8F5B7D3F5CCE482A19184582BE3CBD6484F33CB9F9C8F4085E7027), verbatim:\n## D-STORAGE-BASE-1 (pending record; Owner addendum 2)\n\nInput: S-DE-A `proofs/hardcoded_refs.txt` — one database site, `public.item10_storage_path_v1` (20260812194200), whose public / signed prefixes were the production\nproject's literal URL; `_posters_url_host_is_project_v2` (the poster attach guard of the publish path) and the two item10 clean-ups call it, so a project's\nown poster URLs were refused off production (S-DE-C). 202 section 21: `_platform_storage_base_url_v1()` = `platform_settings_v1.storage_base_url` when set (new\ncolumn, an origin `http(s)://host[:port]`, CHECK) else the vault's `joinfolk_project_url` (one entry; the URL the dispatchers already read), validated as an\norigin, else NULL; `item10_storage_path_v1` builds its prefixes from it (IMMUTABLE → STABLE; no index / constraint / default depends on it; grants kept); with\nno base every full URL is refused, bare keys pass. On production the vault entry is the production URL (PACKET_C_VAULT_CHECK), so production is unchanged.\nAfter 202 no public function body carries a project storage literal (028E row + plant). The 022S6 preflight still reads the old literal, but runs before #132,\nwhere the old body exists (unchanged). The three Mobile sites of the same list (`supabase/.temp/phase2_classify.mjs:4`, `tests/relic-remote-assets.test.ts:191/:198`)\nare in the Mobile repo, not Platform: routed (OQ-P67-15).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+      "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+      "source_note": "quoted in ADDENDA_P67.md, not in P67-MERGE.md"
+    },
+    {
+      "id": "D-AGE-16-SERVER",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-23T10:53:17.000Z",
+      "date": "2026-10-23",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief §3 line 24 + ADDENDA_P67.md lines 44-53 + TASK_RECORD_JF027_P67_MERGE.md lines 22-24, verbatim)",
+      "decision": "Named in the brief (P67-ACCEPT brief §3 line 24), verbatim:\n- From `P67-MERGE.md`: **D-SDE-B2-RATINGS**, **D-MERGE-RULES**, **D-P6-B** scope (203), **D-P67-ADD-1** (search RPC + `sold_out`), **D-STORAGE-BASE-1**, **D-AGE-16-SERVER** (+ the BIRTHDATE_REQUIRED and removal rulings; AUTH-HOOK-1 post-launch), the R99-1/R99-4 fix rulings, **PC-OPS-6**, **PC-OPS-7**, PC-OPS-2 closed n/a.\nThe addendum as quoted in ADDENDA_P67.md (p67-merge-20261022/ADDENDA_P67.md lines 44-53, SHA-256 4C71C5C01E8F5B7D3F5CCE482A19184582BE3CBD6484F33CB9F9C8F4085E7027), verbatim:\n## D-AGE-16-SERVER (pending record; Owner addendum 3)\n\nThe birthdate is the sign-up metadata's `date_of_birth` (`auth.users.raw_user_meta_data`, `YYYY-MM-DD`; Mobile `app/(auth)/sign-up.tsx:172`, Web\n`SignupPage.tsx:69` / S-PW `:81`; both clients already require 16 before the call); Platform had no server rule and no birthdate column (V4 schema scan: none).\n202 section 22: `_auth_user_age_minimum_guard_v1` on `trg_auth_user_age_minimum_v1` (BEFORE INSERT OR UPDATE OF raw_user_meta_data, each row, on `auth.users`;\nit runs before `on_auth_user_created` creates the profile rows, so a refused sign-up leaves no account and no profile). Refused: a birthdate later than the\nserver's UTC date less 16 years (P0001 `AGE_BELOW_MINIMUM`: 16 today accepted, 16 tomorrow refused); a value that is not a date (P0001 `BIRTHDATE_INVALID`).\nNot checked: no birthdate; on UPDATE an unchanged birthdate (existing users are not touched; V4: 48 accounts, 18 without a birthdate, 0 under 16, 0 invalid).\nOQ-P67-17 (Owner answer): a sign-up without a birthdate is refused (P0001 `BIRTHDATE_REQUIRED`); on UPDATE the removal of a birthdate is a change and is refused too (implementer's reading; existing accounts without one stay untouched: 05-type rows). OQ-P67-16 (Owner answer): the generic GoTrue error is accepted at launch; post-launch AUTH-HOOK-1. Commit `P67-ADD3b`. `handle_new_user` is unchanged (pinned). Lock: SHARE ROW EXCLUSIVE on `auth.users`, inside the ACCESS EXCLUSIVE supautils already holds from 202's policy\nstatement. 028E row `state:202 P67 age minimum 16`; `[p67-age]` plants 8 (7 caught, 1 silence control); behaviour Y67_* 8 rows. OQ-P67-16 / -17.\nThe Owner answers OQ-P67-16 / -17 as the P67-MERGE record states them (p67-merge-20261022/TASK_RECORD_JF027_P67_MERGE.md lines 22-24, SHA-256 E220102AD3CD907A6C3169B0ACCB70909B566B9D5064D32392BDDC541904C820), verbatim:\n- Owner addenda (pending record, recorded at the P67 acceptance): **D-P67-ADD-1** (`ops_search_users_v1`; `sold_out` on the public state read),\n  **D-STORAGE-BASE-1** (`item10_storage_path_v1` without the production literal), **D-AGE-16-SERVER** (server age 16). Owner answers: **OQ-P67-16** accepted\n  (generic 500 at launch; post-launch AUTH-HOOK-1), **OQ-P67-17** (a missing birthdate refused for every new sign-up; existing accounts untouched).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+      "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+      "includes": "BIRTHDATE_REQUIRED (OQ-P67-17), removal on UPDATE refused, AUTH-HOOK-1 post-launch (OQ-P67-16; POST_LAUNCH.md line exists)"
+    },
+    {
+      "id": "D-R101-RATINGS",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-23T10:53:17.000Z",
+      "date": "2026-10-23",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief §3 line 25 + P67-R1.md lines 9-15, verbatim)",
+      "decision": "Named in the brief (P67-ACCEPT brief §3 line 25), verbatim:\n- From `P67-R1.md`: **D-R101-RATINGS**, **D-GATE-DECISIONS-1**; from `REVIEW-104.md`: DD-1/DD-2 acceptance, OQ-P67-R1-6 ruling (answers filled here).\nPending-record text (P67-R1.md lines 9-15, SHA-256 7D7EB8301E80DE492A300EA7834FC69F1C8F74B9A08186073EEEE37CBB8DB306), verbatim:\nPending-record Owner rulings (recorded at P67-ACCEPT as D-R101-RATINGS):\n- **R101-1 (P2) → fix**: PC-OPS-6 provisions an Ops account completely: ops flag + MFA enrolment **+ the `ops_identities_v1` row** (exact INSERT with the columns), then the verification `SELECT public.auth_is_ops()` run **as that account** (via PostgREST with its token, not as postgres) → `true`; plus one Ops RPC call → 200. Named accounts come from the Owner at Packet C (placeholder list `OPS_ACCOUNTS.txt` with the format).\n- **R101-2 (P2) → fix, D-GATE-DECISIONS-1**: every gate step ends with a boxed **\"OWNER DECIDES HERE\"** block: the ruled expectation (the V4/staging values: gate 1 = 36 C5_OWNER_OWN_EVENT; gate 2 = 0 DRIFT_STOP; gate 3 = 1 host chain `b69dec43…`, 0 active staff; gate 4 = 42 paid products without a ready account / 6 seated gift pending / 35 expired unprocessed, consistency 0), the implementer's recommendation per item (from `OWNER_QUEUE_P67.md` rows 1–5), and the rule: **continue** if production shows the same discrepancy classes with counts within ±10 % or lower; **STOP and call the Owner** if a new class appears, a count is higher by more than 10 %, or consistency ≠ 0. The Owner's decisions on the five items are recorded at P67-ACCEPT and copied into the runbook as the pre-ruled answer.\n- **R101-3 (P2) → fix**: gates 1, 3 and 4 live in the head next to gate 2 (`tools/jf027-train-chain/gates/`), with SHA-256 pins in the runbook and a one-line check command; relative paths removed.\n- **R101-4..6 (P3) → fix**: the 14 Stripe events listed verbatim at PC-OPS-7 (both endpoints: platform + Connect) with the secret names; \"confirm an Auth settings change on an issued token, not on the setting\" step (with the exact probe: sign in a test user, decode the JWT `exp`); expected time per section (from review 101's dry run: DB 25:00, end to end 60–75 min) and the maintenance-window plan (app read-only banner on/off steps if one exists; else \"announce + proceed\").\n- **R101-7..12 (P4)**: text fixes as listed; OQ-P67-9 closed as a probe artefact (R101-8) — record; no code.\n- OQ-R101-1..3 → answer in the record.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+      "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+      "includes": "R101-1..12 dispositions; R101-2 is D-GATE-DECISIONS-1; OQ-P67-9 closed as a probe artefact (R101-8)"
+    },
+    {
+      "id": "D-GATE-DECISIONS-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-23T10:53:17.000Z",
+      "date": "2026-10-23",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief §3 line 25 + P67-R1.md lines 9, 11, verbatim)",
+      "decision": "Named in the brief (P67-ACCEPT brief §3 line 25), verbatim:\n- From `P67-R1.md`: **D-R101-RATINGS**, **D-GATE-DECISIONS-1**; from `REVIEW-104.md`: DD-1/DD-2 acceptance, OQ-P67-R1-6 ruling (answers filled here).\nText (P67-R1.md line 11, SHA-256 7D7EB8301E80DE492A300EA7834FC69F1C8F74B9A08186073EEEE37CBB8DB306; heading line 9), verbatim:\nPending-record Owner rulings (recorded at P67-ACCEPT as D-R101-RATINGS):\n- **R101-2 (P2) → fix, D-GATE-DECISIONS-1**: every gate step ends with a boxed **\"OWNER DECIDES HERE\"** block: the ruled expectation (the V4/staging values: gate 1 = 36 C5_OWNER_OWN_EVENT; gate 2 = 0 DRIFT_STOP; gate 3 = 1 host chain `b69dec43…`, 0 active staff; gate 4 = 42 paid products without a ready account / 6 seated gift pending / 35 expired unprocessed, consistency 0), the implementer's recommendation per item (from `OWNER_QUEUE_P67.md` rows 1–5), and the rule: **continue** if production shows the same discrepancy classes with counts within ±10 % or lower; **STOP and call the Owner** if a new class appears, a count is higher by more than 10 %, or consistency ≠ 0. The Owner's decisions on the five items are recorded at P67-ACCEPT and copied into the runbook as the pre-ruled answer.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+      "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+      "within": "D-R101-RATINGS (R101-2)",
+      "amended_by": "D-GATE-DECISIONS-1a"
+    },
+    {
+      "id": "D-OQ-P67-R1-ANSWERS-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-23T10:53:17.000Z",
+      "date": "2026-10-23",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief §3 line 25 + REVIEW-104.md lines 7-11 + §3 line 28, verbatim)",
+      "decision": "Named in the brief (P67-ACCEPT brief §3 line 25), verbatim:\n- From `P67-R1.md`: **D-R101-RATINGS**, **D-GATE-DECISIONS-1**; from `REVIEW-104.md`: DD-1/DD-2 acceptance, OQ-P67-R1-6 ruling (answers filled here).\nOwner answers (REVIEW-104.md lines 7-11, SHA-256 A20FF72DBD551C8B6E828B8FF4E311B376ACE4C4419C81F2DCAA9AD55E4E5753), verbatim:\nAs `C:\\dev\\jf-briefs\\P67-MERGE.md` §Step 0. Pending-record rulings the implementer was bound by: `P67-R1.md` §Step 0 (D-R101-RATINGS, D-GATE-DECISIONS-1). Owner answers to OQ-P67-R1 (recorded at P67-ACCEPT):\n- **DD-1 accepted**: the Ops account check is `ops_get_session_authority_v1` as the account → `ok: true` (equivalent to `auth_is_ops()`, which is service_role-only by design). Verify the equivalence yourself on your stack: a non-Ops account → `ok: false` / refused; an account with flag + MFA but **no** `ops_identities_v1` row → not ok (the review 101 case).\n- **DD-2 accepted**: all four gates under `tools/jf028e-edge/gates/`.\n- **OQ-P67-R1-6**: the five \"Owner's answer\" lines are filled at **P67-ACCEPT** by the records session as a doc-only commit on the Packet C head (identity note in the ledger); the boxes already carry the DECISIONS ids. For this review they may read \"pending P67-ACCEPT\".\n- The Owner's five gate answers (for your plant tests, from D-OQ-P67-BATCH-1): G1 accept (36), G3 accept (1 chain), G4-a accept (42), G4-b let expire (6), G4-c process after cron unpause (35); rule: same classes within +10 % → continue; new class / > +10 % / consistency ≠ 0 → STOP.\nApplied here: the five answer lines filled by the doc-only commit 5badfa810136651869148af936da3ec354d95211 (P67-ACCEPT-ANSWERS) on p67 (brief §3 line 28), verbatim:\n- **The five \"Owner's answer\" lines** in `PACKET_C_RUNBOOK.md` boxes 2.4 / 2.6 / 2.8 / 2.10 / 2.13 filled with the decisions above → **one doc-only commit on p67** (`P67-ACCEPT-ANSWERS`), hash recorded; identity note in the ledger (D-FILE-IDENTITY-2: runbook text only; 028E hash unchanged — print it).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+      "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+      "includes": "DD-1 accepted, DD-2 accepted, OQ-P67-R1-6 (answers filled at P67-ACCEPT as a doc-only commit)",
+      "answers_commit": "5badfa810136651869148af936da3ec354d95211",
+      "name_note": "the brief names \"DD-1/DD-2 acceptance, OQ-P67-R1-6 ruling\" without an id; recorded as D-OQ-P67-R1-ANSWERS-1"
+    },
+    {
+      "id": "D-R104-RATINGS",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-23T10:53:17.000Z",
+      "date": "2026-10-23",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief §3 line 26 + P67-R2.md lines 9-14, verbatim)",
+      "decision": "Named in the brief (P67-ACCEPT brief §3 line 26), verbatim:\n- From `P67-R2.md`: **D-R104-RATINGS**, **D-GATE-DECISIONS-1a**, **D-RECONCILE-SCHEDULE** routing to P8-LIVE (+ PC-POST-1), **D-RUNBOOK-VERIFY-1**.\nPending-record text (P67-R2.md lines 9-14, SHA-256 9148005D417D33CC58E410D7842F572CDDE910D31F598B295E8DAF54416A268B), verbatim:\nPending-record Owner rulings (recorded at P67-ACCEPT as D-R104-RATINGS):\n- **R104-1 (P2) → fix, D-GATE-DECISIONS-1a**: each OWNER DECIDES HERE box parses the gate's **complete** output: every class the gate can print is listed with its ruled count (0 where none expected); the rule is **\"any row whose class is not in this list → STOP\"**, then the ±10 % ceilings per listed class, then consistency ≠ 0 → STOP; gate 2's \"O2 paid\" rows → STOP (Owner decides) as its own rule says. Provide a small parser command per box (grep/awk over the gate output) so the operator doesn't count by eye. Verify with review 104's 25 plant cases → 25/25 correct, plus 5 new cases of your own (a new class per gate, an \"O2 paid\" row).\n- **R104-2 (P2) → fix (text) + route**: G4-c's mechanism is **not** cron unpause. **P8-LIVE** adds migration 204: a `pg_cron` job every 15 min calling `payments-reconcile` through `pg_net` with the vault secret (the push-dispatch pattern), and the pending-order expiry step inside it; the open ledger gate \"reconcile scheduler\" is closed by P8-LIVE. The runbook: G4-c box says \"processed by the P8-LIVE schedule within 24 h\"; new **PC-POST-1** (24 h after the window: expired pending count → 0, reconcile job runs seen in `cron.job_run_details`, Stripe events applied) in the post-window section; the Packet C precondition list says the Platform head must include P8-LIVE (D-G6 Packet C head = P8-LIVE head).\n- **R104-3 (P3)**: the payment-environment text offers no test-mode launch: \"Packet C deploys functions from the P8-LIVE head with `JOINFOLK_PAYMENT_ENVIRONMENT=live`; if P8-LIVE is not accepted, paid ticketing is off (products hidden by `public_cta`), never test mode\" (D-OQ-P67-BATCH-1 item 7).\n- **R104-4..6 (P4)**: announce the 14 ERROR lines of the 2.8 gate run as expected output (or filter them in the gate copy if they are noise — say which); remove the duplicated header; note that the seeded Ops identity `b69dec43` owns gate 3's chain (so G3's \"accept\" also means that identity's chain is reconciled post-launch).\n- OQ-P67-R1-3 and -7 (needs Owner): quote in the record; `Owner-pending · P67-ACCEPT`. OQ-R104-1..3 → answer.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+      "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+      "includes": "R104-1 (D-GATE-DECISIONS-1a), R104-2 (D-RECONCILE-SCHEDULE), R104-3 (D-OQ-P67-BATCH-1 item 7), R104-4..6 text; OQ-P67-R1-3 / -7 Owner-pending (OWNER_QUEUE_P67B.md)"
+    },
+    {
+      "id": "D-GATE-DECISIONS-1a",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-23T10:53:17.000Z",
+      "date": "2026-10-23",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief §3 line 26 + P67-R2.md lines 9, 10, verbatim)",
+      "decision": "Named in the brief (P67-ACCEPT brief §3 line 26), verbatim:\n- From `P67-R2.md`: **D-R104-RATINGS**, **D-GATE-DECISIONS-1a**, **D-RECONCILE-SCHEDULE** routing to P8-LIVE (+ PC-POST-1), **D-RUNBOOK-VERIFY-1**.\nText (P67-R2.md line 10, SHA-256 9148005D417D33CC58E410D7842F572CDDE910D31F598B295E8DAF54416A268B; heading line 9), verbatim:\nPending-record Owner rulings (recorded at P67-ACCEPT as D-R104-RATINGS):\n- **R104-1 (P2) → fix, D-GATE-DECISIONS-1a**: each OWNER DECIDES HERE box parses the gate's **complete** output: every class the gate can print is listed with its ruled count (0 where none expected); the rule is **\"any row whose class is not in this list → STOP\"**, then the ±10 % ceilings per listed class, then consistency ≠ 0 → STOP; gate 2's \"O2 paid\" rows → STOP (Owner decides) as its own rule says. Provide a small parser command per box (grep/awk over the gate output) so the operator doesn't count by eye. Verify with review 104's 25 plant cases → 25/25 correct, plus 5 new cases of your own (a new class per gate, an \"O2 paid\" row).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+      "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+      "within": "D-R104-RATINGS (R104-1)",
+      "amends": "D-GATE-DECISIONS-1"
+    },
+    {
+      "id": "D-RECONCILE-SCHEDULE",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-23T10:53:17.000Z",
+      "date": "2026-10-23",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief §3 line 26 + P67-R2.md lines 9, 11, verbatim)",
+      "decision": "Named in the brief (P67-ACCEPT brief §3 line 26), verbatim:\n- From `P67-R2.md`: **D-R104-RATINGS**, **D-GATE-DECISIONS-1a**, **D-RECONCILE-SCHEDULE** routing to P8-LIVE (+ PC-POST-1), **D-RUNBOOK-VERIFY-1**.\nText (P67-R2.md line 11, SHA-256 9148005D417D33CC58E410D7842F572CDDE910D31F598B295E8DAF54416A268B; heading line 9), verbatim:\nPending-record Owner rulings (recorded at P67-ACCEPT as D-R104-RATINGS):\n- **R104-2 (P2) → fix (text) + route**: G4-c's mechanism is **not** cron unpause. **P8-LIVE** adds migration 204: a `pg_cron` job every 15 min calling `payments-reconcile` through `pg_net` with the vault secret (the push-dispatch pattern), and the pending-order expiry step inside it; the open ledger gate \"reconcile scheduler\" is closed by P8-LIVE. The runbook: G4-c box says \"processed by the P8-LIVE schedule within 24 h\"; new **PC-POST-1** (24 h after the window: expired pending count → 0, reconcile job runs seen in `cron.job_run_details`, Stripe events applied) in the post-window section; the Packet C precondition list says the Platform head must include P8-LIVE (D-G6 Packet C head = P8-LIVE head).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+      "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+      "within": "D-R104-RATINGS (R104-2)",
+      "routes_to": "P8-LIVE (migration 204; P8-LIVE.md names its pending-record id D-RECONCILE-SCHEDULE-1, recorded at P8-ACCEPT)",
+      "amends": "D-OQ-P67-BATCH-1 item 5 (G4-c: the P8-LIVE schedule, not the cron unpause); PC-POST-1"
+    },
+    {
+      "id": "D-RUNBOOK-VERIFY-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-23T10:53:17.000Z",
+      "date": "2026-10-23",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief §3 line 26 + P67-R2.md line 4 + §2 line 19, verbatim)",
+      "decision": "Named in the brief (P67-ACCEPT brief §3 line 26), verbatim:\n- From `P67-R2.md`: **D-R104-RATINGS**, **D-GATE-DECISIONS-1a**, **D-RECONCILE-SCHEDULE** routing to P8-LIVE (+ PC-POST-1), **D-RUNBOOK-VERIFY-1**.\nText (P67-R2.md line 4, SHA-256 9148005D417D33CC58E410D7842F572CDDE910D31F598B295E8DAF54416A268B), verbatim:\nRole: implementer. `p67-platform`, branch p67, base **`59236d01`**. Subagents: 0. Runbook text + the plant script only; **no migration, pin, gate file content or function change**. Closure path: P67-ACCEPT verifies this repair directly (the records session re-runs review 104's plant cases), no separate review — D-RUNBOOK-VERIFY-1 (pending-record).\nThe verification step (brief §2 line 19), verbatim:\n2. **D-RUNBOOK-VERIFY-1 (verification step, not a rebuild)**: run review 104's `plants_r104.py` and P67-R2's extended plant set (30) against P67-R2's gate boxes/parser (`gate_box`) on the gate outputs in the evidence folders → **30/30** correct, incl. review 104's 7 former misses now STOP; confirm `git diff --stat 59236d01..c329d852` = runbook files + plant script only; 028E hash unchanged; gate pins 4/4. Any miss → STOP: `VERIFY_FAILED` (no acceptance; P67-R3).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+      "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+      "result": "VERIFIED (see the record §2 check 2): plants 30/30 (review 104 cases 25/25 identical and correct, its 7 former misses now STOP 7/7) on two record sets; diff 59236d01..c329d852 = runbook files + the plant script; 028E E006CBCB unchanged; gate pins 4/4"
+    },
+    {
+      "id": "D-OQ-P67-BATCH-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-23T10:53:17.000Z",
+      "date": "2026-10-23",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief §3 line 27 + D-OQ-P67-BATCH-1.md lines 1-32, verbatim)",
+      "decision": "- **D-OQ-P67-BATCH-1** — the 22 dispositions from `D-OQ-P67-BATCH-1.md` verbatim (gate answers G1 accept / G3 accept / G4-a accept / G4-b let expire / G4-c P8-LIVE schedule; items 6–22 as written; item 13 closed as answered). **D-F028D3B-9a**: the 2 refusal rows pinned (item 14).\nThe 22 dispositions (D-OQ-P67-BATCH-1.md, SHA-256 EAEEEAF07D65C8E4A0B195BF2FC286AD916D0E8B23A270D6B5F68E768B22D5A2, lines 1-32), verbatim:\n# D-OQ-P67-BATCH-1 — Owner dispositions of OWNER_QUEUE_P67 (22 rows) · 2026-10-23 (pending-record; recorded at P67-ACCEPT; rows 1–5 copied into PACKET_C_RUNBOOK's OWNER DECIDES HERE blocks by P67-R1 if it is still running, else at P67-ACCEPT)\n\n**Gate decisions (D-GATE-DECISIONS-1 values):**\n1. G1 → **accept** the 36 `C5_OWNER_OWN_EVENT` rows as data; post-launch clean-up item `DATA-G1-1`.\n2. G3 → **accept**; record the host chain id; reconcile post-launch `DATA-G3-1`.\n3. G4-a → **accept**: 42 paid products without a ready payment account stay published; checkout refuses them; Hosts are told (post-launch notice list with the 10 poster events).\n4. G4-b → **let the 6 seated gift orders expire** normally; ids in the record.\n5. G4-c → **yes**: the 35 expired pending orders are processed by the reconcile/expiry jobs after the cron unpause; the runbook's smoke checks the count reaches 0 within 24 h (PC-POST-1).\n\n**Platform / 028E:**\n6. OQ-P67-1 → **accept the rule** (no client path into `net`; operator check that `net` is not exposed); optional Supabase support ticket post-launch `OPS-NET-1`.\n7. OQ-P67-2 → **live mode is required for launch**: new packet **P8-LIVE** (Platform, small, reviewed): `environment.ts` accepts `live` with a live key; Connect onboarding/return URLs per environment; webhook secrets per environment; nothing else. Scheduled right after P67-ACCEPT; Packet C deploys functions from the P8-LIVE head. If P8-LIVE is not accepted before Packet C, launch goes with paid ticketing **off** (products hidden by `public_cta`), not with test mode.\n8. OQ-P67-3 → **yes**: the 5 items stay; post-launch retire packet `RETIRE-2` after Web/Mobile move to the RPCs.\n9. OQ-P67-4 → **the application fee is refunded with a full refund** (`refund_application_fee: true`); partial refunds pro-rata. Decided now so the fee can be enabled later without a second decision; implemented in P8-LIVE (small).\n10. OQ-P67-5 → **`ops_set_platform_fee_bps_v1(p_bps, p_reason)`**, class `ops_required`, audited; Platform side in P8-LIVE; the Ops field in S-PW-R2 if time allows, else post-launch.\n11. OQ-P67-6 → **a sold-out product leaves the price** (price = lowest purchasable with remaining > 0; if none → no price line, `sold_out` true). One more term; P8-LIVE or a later Platform packet before Packet C only if ≤ 10 lines — else post-launch `FEED-PRICE-2`.\n12. OQ-P67-7 → **accept the seconds**; maintenance window announced; no traffic pause.\n13. OQ-P67-8 → **answered**: S-DE-C created the staging Connect endpoint `we_1UTJm4…` after the Owner's approval; row closed.\n14. OQ-P67-9 → **pin the 2 rows** in REFUSED_PINS (the direct path fails closed; no client uses it) at P67-ACCEPT as `D-F028D3B-9a`; V4 fixtures → post-launch 028E packet `028E-FIX-1`.\n\n**Web / S-PW-R2 (D-P67-ADD-1):**\n15. OQ-P67-10 → yes, Web calls `{ p_q }`.\n16. OQ-P67-11 → map in S-PW-R2 (id→user_id, handle→username, status→suspended, masked e-mail shown); **no tier** on the list.\n17. OQ-P67-12 → exact uuid match added to the RPC in **P8-LIVE** (one line); until then the Web keeps its id lookup.\n18. OQ-P67-13 → confirmed as implemented (≥ 2 chars, whole-value prefix, deleted excluded, newest first, limit 1..100, one audit row, mask format).\n19. OQ-P67-14 → confirmed (holds count as taken; not-on-sale ≠ sold out); \"Tükendi\" rendering → Mobile (D-12 done for detail; feed card in a later pass) and Web S-PW-R2.\n\n**Mobile:**\n20. OQ-P67-15 → yes, Mobile follow-up (delete the scratch script; relic test reads the configured URL) → folded into the **S-DE-C phase-B Mobile pass**.\n21–22. Already ruled.\n\n**New packets created by this batch:** P8-LIVE (Platform), S-PW-R2 (Web), RETIRE-2 / 028E-FIX-1 / FEED-PRICE-2 / DATA-G1-1 / DATA-G3-1 / OPS-NET-1 (post-launch register).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+      "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+      "disposes": "OWNER_QUEUE_P67.md (22 rows; item 13 closed as answered; items 21-22 already ruled)",
+      "amended_by": "D-RECONCILE-SCHEDULE (item 5, G4-c mechanism)"
+    },
+    {
+      "id": "D-F028D3B-9a",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-23T10:53:17.000Z",
+      "date": "2026-10-23",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief §3 line 27 + D-OQ-P67-BATCH-1.md line 19, verbatim)",
+      "decision": "Named in the brief (P67-ACCEPT brief §3 line 27), verbatim:\n- **D-OQ-P67-BATCH-1** — the 22 dispositions from `D-OQ-P67-BATCH-1.md` verbatim (gate answers G1 accept / G3 accept / G4-a accept / G4-b let expire / G4-c P8-LIVE schedule; items 6–22 as written; item 13 closed as answered). **D-F028D3B-9a**: the 2 refusal rows pinned (item 14).\nItem 14 of D-OQ-P67-BATCH-1 (D-OQ-P67-BATCH-1.md line 19), verbatim:\n14. OQ-P67-9 → **pin the 2 rows** in REFUSED_PINS (the direct path fails closed; no client uses it) at P67-ACCEPT as `D-F028D3B-9a`; V4 fixtures → post-launch 028E packet `028E-FIX-1`.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md",
+      "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
+      "within": "D-OQ-P67-BATCH-1 (item 14)",
+      "rows": "the two 42501 refusals of review 101 R101-8: a direct SELECT of professional_applications_v1 / professional_application_events_v1 as authenticated (their policies call auth_is_ops(); no client reads them directly)",
+      "implementation": "ruling recorded here; the code pin in tools/jf028e-edge (RUNTIME_LOCK_PROBE_028E.sh REFUSED_PINS / lock_check_pins_028e.mjs) is not made by this records session (read-only except the five answer lines): routed to P8-LIVE (P8-PINS), else 028E-FIX-1"
     }
   ],
   "scope_dispositions": [
@@ -271516,8 +272036,8 @@
     "next_checkpoint_by_track": {
       "AE": {
         "task_id": "JF-CLOSE-027",
-        "check_id": "P67-MERGE",
-        "scope": "P67-MERGE: one Platform head carrying the accepted P7 train (#45-#201, p7 53a8d79a, Baseline V4) and the accepted 202 (p6 6ed3da7e); P6-B (203) folded in (D-P6-B-GO); MERGE_ITEMS.md 13 rows + 2 notes; R99-1 (P3) fix + R99-2..4; D-OQ-P6-BATCH-1 items 1 / 2 / 4; D-PLATFORM-FEE-1; OWNER_QUEUE_P7.md ruled at the P67-MERGE rulings; proof D-PROOF-V4-CHAINS; the merge brief is issued by the Owner. G6 per D-G6-MINIMUMS-15. PRODUCTION NOT_APPLIED for migrations 121–202.",
+        "check_id": "P8-LIVE",
+        "scope": "P8-LIVE: Platform packet built on the accepted P67 head (c329d852 + answers commit 5badfa81): live payments mode (D-OQ-P67-BATCH-1 item 7; else paid ticketing off at Packet C), migration 204 reconcile schedule (D-RECONCILE-SCHEDULE; PC-POST-1), fee refund + ops_set_platform_fee_bps_v1 (items 9 / 10), feed price sold-out (item 11), search by uuid (item 17), capacity semantics (D-CAPACITY-1b), D-F028D3B-9a pin; brief C:/dev/jf-briefs/P8-LIVE.md issued; review 106; the Packet C Platform head = the accepted P8-LIVE head (D-G6-MINIMUMS-16). PRODUCTION NOT_APPLIED for migrations 121–204.",
         "decision_dependencies": [
           "D-027S-OQ-ALL",
           "D-027S-F031-FIRST",
@@ -271838,8 +272358,8 @@
           "D-P1A-LOCK-WINDOWS-2",
           "D-P3-RENUMBER"
         ],
-        "rederived_at": "2026-10-22T10:31:51.000Z",
-        "rederived_after": "JF027-P6-ACCEPT (P6 + P6-R1 ACCEPTED by the Owner at Platform p6 6ed3da7e; P67-MERGE node RULED)",
+        "rederived_at": "2026-10-23T10:53:17.000Z",
+        "rederived_after": "JF027-P67-ACCEPT (P67-MERGE + R1 + R2 ACCEPTED by the Owner at Platform p67 c329d852 + answers commit 5badfa81; P8-LIVE node RULED · brief issued)",
         "check_id_before_20261016_jf027_p2a": "JF027-P2A-WEB-EDITOR-1",
         "scope_before_20261016_jf027_p2a": "JF027-P2A-WEB-EDITOR-1: packet scope per the Owner's P2A brief (C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p2a-20261016/BRIEF_P2A.md, SHA-256 C62A2A79F9E7CB1A7C0C1F76B495E781F523B51A4E35FA0D39A6E11532C4BCBB). PRODUCTION NOT_APPLIED for migrations 121-185.",
         "rederived_at_before_20261016_jf027_p2a": "2026-10-16T00:40:50.000Z",
@@ -273782,7 +274302,11 @@
         "check_id_before_20261022_p6_accept": "P6",
         "scope_before_20261022_p6_accept": "P6: the P6 Platform packet on the accepted P5 head 9f872e3a (D-P6-SCOPE / -1A / -1B: additive 202 `20270219120000`, retire 203 `20270220120000`; -1E cloudflare-stream.ts errorReasonCode; -1F state:169 strip only on authenticated-role policies + [r90-1] plant; D-EVENTS-GRANT-1 + state:202 events UPDATE column-list pin); P6 rulings brief first (D-OQ-P5-BATCH-1 rules the 19 OQs of OWNER_QUEUE_P5.md); S-DE-B (migrations 121-201 on staging, then steps 6 and 7) runs on the S track. PRODUCTION NOT_APPLIED for migrations 121–201.",
         "rederived_at_before_20261022_p6_accept": "2026-10-21T11:55:22.000Z",
-        "rederived_after_before_20261022_p6_accept": "JF027-P5-ACCEPT (P5 + P5-R1 ACCEPTED by the Owner at Platform p5 9f872e3a)"
+        "rederived_after_before_20261022_p6_accept": "JF027-P5-ACCEPT (P5 + P5-R1 ACCEPTED by the Owner at Platform p5 9f872e3a)",
+        "check_id_before_20261023_p67_accept": "P67-MERGE",
+        "scope_before_20261023_p67_accept": "P67-MERGE: one Platform head carrying the accepted P7 train (#45-#201, p7 53a8d79a, Baseline V4) and the accepted 202 (p6 6ed3da7e); P6-B (203) folded in (D-P6-B-GO); MERGE_ITEMS.md 13 rows + 2 notes; R99-1 (P3) fix + R99-2..4; D-OQ-P6-BATCH-1 items 1 / 2 / 4; D-PLATFORM-FEE-1; OWNER_QUEUE_P7.md ruled at the P67-MERGE rulings; proof D-PROOF-V4-CHAINS; the merge brief is issued by the Owner. G6 per D-G6-MINIMUMS-15. PRODUCTION NOT_APPLIED for migrations 121–202.",
+        "rederived_at_before_20261023_p67_accept": "2026-10-22T10:31:51.000Z",
+        "rederived_after_before_20261023_p67_accept": "JF027-P6-ACCEPT (P6 + P6-R1 ACCEPTED by the Owner at Platform p6 6ed3da7e; P67-MERGE node RULED)"
       },
       "S": {
         "task_id": "JF-CLOSE-027",
@@ -285005,5 +285529,6 @@
   "updated_at_before_20261023_d_12_r1": "2026-10-23T06:56:54.000Z",
   "execution_checkpoint_before_20261023_p67_r2": "JF027_P67R1_REVIEW104_REPAIR_REQUIRED_P_59236d01",
   "checkpoint_evidence_before_20261023_p67_r2": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review104-20261023/INDEPENDENT_REVIEW_104.md",
-  "updated_at_before_20261023_p67_r2": "2026-10-23T09:24:36.000Z"
+  "updated_at_before_20261023_p67_r2": "2026-10-23T09:24:36.000Z",
+  "updated_at_before_20261023_p67_accept": "2026-10-23T10:10:46.000Z"
 }
