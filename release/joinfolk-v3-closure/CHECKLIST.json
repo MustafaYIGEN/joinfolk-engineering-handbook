@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-23T06:56:54.000Z",
+  "updated_at": "2026-10-23T09:24:36.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34012,6 +34012,13 @@
           "status": "OPEN",
           "reason": "Independent review 104 of JF027-P67-R1 (Platform p67 59236d01): REPAIR_REQUIRED. Repair holds (R101-1..12 closed; 73/73 steps; train 159/159; 028E 108/5/3 -> 114/0/2; PC-OPS-6 live ok:true, DD-1 equivalence 11/11; pins 4/4) but two P2 in the new gate boxes: R104-1 box counts miss new classes (plants 18/25), R104-2 G4-c mechanism / PC-POST-1 missing. P67-MERGE -> REPAIR_REQUIRED; P67-MERGE node pointer -> P67-R2; AE pointer unchanged (the brief); task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-203.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review104-20261023/INDEPENDENT_REVIEW_104.md"
+        },
+        {
+          "at": "2026-10-23T09:24:36.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-12-R1: review 103 repaired at Mobile d12 f3c7cd63 (6ff3f10c + 6 commits, 0 sub-agents, not pushed): R103-1 capacity sentinel 0 = Sınırsız (kept in invitation_config.participation; the column CHECK 1..500 cannot hold 0), personal 1-30 required; R103-2 the draft keeps every Katılım choice (module, audience, list, price, layout) and reopens identically; R103-3 one publish path (D-EC step 4; old screen deleted; stored cover kept; event-level Manager publish-only); P3 wording, step-3 price + seat layout, MemoryWall 17 layers, Üyeler / Ekip on tokens; P4 local birthdate, cold deep link at step 1. Proof on the d12-* stack (p6-platform 6ed3da7e): D-12-R1 rows 25/25 (capacity 4/4, draft 8/8, publish 5/5, wording 2/2, fields 2/2, deep link 1/1, birthdate 1/1, contrast 2/2), D-12 rows 48/48, matrix 52/52 (ui_d10 103/103), unit D-12-R1 5/5, D-12 17/17, D-10 7/7, D-8 54/54, D-2 42/42, S-FEED 38/38, LANG 23/23, suite worktree 983/983; archives HEAD 971/983 = base 966/978 failset (same 12), behaviour 22/24 (B2 x2 declared) + 10/10 on d8r1tp / d8r1t0 (= D-12); d12tw 8/12 + 4/5 information, e2e 10/10 x2, narrow D-12 24/24, D-8 8/8, closed-sale 10/10, export EXIT 0 (archive + clean clone), frozen install exit 0, contrast min 4.82 (incl. Üyeler / Ekip; CT1 / CT2 5.58 light, 8.19 dark), fails-before unit 3/3; rendered capacity 1/4 on 6ff3f10c, draft 0/8 on 42583b7, publish 1/5 on c3f8b04 (M0 weak, DEV-D12R1-20); 21 declared deviations, OQ-D12-R1-1..9, OWNER_QUEUE_D12.md 14 rows; D-12 node +d-12-r1, node pointer REVIEW-105; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-203.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-12-r1-20261023/TASK_RECORD_JF027_D12_R1.md"
         }
       ],
       "execution_subgates": [
@@ -55325,9 +55332,9 @@
         "pointer_before_20261023_review104": "REVIEW-104"
       },
       "d_12_20261022_d_12": {
-        "node": "+d-12 +review-103",
-        "status": "REPAIR_REQUIRED",
-        "pointer": "D-12-R1",
+        "node": "+d-12 +review-103 +d-12-r1",
+        "status": "REPAIRED · awaiting review 105",
+        "pointer": "REVIEW-105",
         "at": "2026-10-23T02:03:09.000Z",
         "date": "2026-10-22",
         "packet": "JF027-D-12 (D track; Mobile device-run fixes before the TestFlight phase-B build)",
@@ -55472,6 +55479,17 @@
           "report_sha256": "52D3BBD88AEDAA6FBC25D74F8BA0A22FA8F622B2F41A7CE4BB8654192FD106FA",
           "next": "D-12-R1",
           "see": "d12_independent_review103_20261023_review103"
+        },
+        "node_before_20261023_d_12_r1": "+d-12 +review-103",
+        "status_before_20261023_d_12_r1": "REPAIR_REQUIRED",
+        "pointer_before_20261023_d_12_r1": "D-12-R1",
+        "repaired_in_d_12_r1_20261023_d_12_r1": {
+          "at": "2026-10-23T09:24:36.000Z",
+          "head": "f3c7cd63d94f5cb2d1609398e73de6a6417c8828",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-12-r1-20261023/TASK_RECORD_JF027_D12_R1.md",
+          "record_sha256": "7CE41DD2C139859E16941D29D4A4FFA7E568985B7EA675FBB5627AC6F6CCA290",
+          "next": "REVIEW-105",
+          "see": "d_12_r1_20261023_d_12_r1"
         }
       },
       "p67merge_independent_review101_20261023_review101": {
@@ -56019,6 +56037,108 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-203",
         "jf027_verified": false
+      },
+      "d_12_r1_20261023_d_12_r1": {
+        "at": "2026-10-23T09:24:36.000Z",
+        "date": "2026-10-23",
+        "packet": "JF027-D-12-R1 (D track; Mobile repair after review 103)",
+        "node": "+d-12-r1",
+        "status": "REPAIRED · awaiting review 105",
+        "pointer": "REVIEW-105",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-12-r1.md (sha256 0B2E927420A8D95348E81A6EEA9591819DD531CF8337E67E219F193BF0AE94EF)",
+        "step0": "21/21 ruling ids present in DECISIONS.md (start and record time, handbook f372de8); pending-record D-R103-RATINGS / D-CAPACITY-1 / D-DESIGN-D12 / D-SDE-C-RATINGS / D-SOCIAL-MODEL-1 applied as written (0 hits); review 103 hashes match; brief numbering R103-4..7 / P4 mapped to findings R103-4/-5/-6/-12 and R103-7/-8 (DEV-D12R1-1)",
+        "review103": "review103-20261023: FINDINGS_103.md 739FBB0C8BCD68287CF2D1F58C9D2F5BEB23D990368136A77B9D9C7D26EE442C, INDEPENDENT_REVIEW_103.md 52D3BBD88AEDAA6FBC25D74F8BA0A22FA8F622B2F41A7CE4BB8654192FD106FA",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d12",
+          "base": "6ff3f10c9cf39c94dce8a9e262bc2552af90fc5d",
+          "head": "f3c7cd63d94f5cb2d1609398e73de6a6417c8828",
+          "commits": [
+            "D12R1-CAPACITY 42583b7f7e2e2badd77f15341ca234579383a951",
+            "D12R1-DRAFT-KATILIM c3f8b0451fa5d80ed30cf829e8f23f57ea18cbb3",
+            "D12R1-ONE-PUBLISH 98e6a7a30cbb21da6785777e1bc0b0ad370d2370",
+            "D12R1-P3 d5c760a60f0270002951aaac983a4569f5643047",
+            "D12R1-P4 a8c60ace54479b69c3fb5756e6ecbe4ab6b9c003",
+            "D12R1-DOC f3c7cd63d94f5cb2d1609398e73de6a6417c8828"
+          ],
+          "pushed": false
+        },
+        "platform": "p6-platform 6ed3da7e (202) on the d12-* stack (the D-12 volumes; worlds d12tw, d8r1tp, d8r1t0); P67 c3b5fff3 not used (OQ-R103-1 accepted)",
+        "findings": {
+          "R103-1": "fixed: sentinel 0 = Sınırsız in invitation_config.participation (column CHECK 1..500); personal 1-30 required; column never read back",
+          "R103-2": "fixed: draft save writes the record + modules + share links + event audience + layout link; hydration restores them; rows 8/8",
+          "R103-3": "fixed: publishDraftParams -> create-event step 4 from Etkinliklerim / Taslaklar / event detail / deep link; /(tabs)/publish/[id] deleted (app grep 0); stored cover kept; event-level Manager publish-only",
+          "R103-4": "fixed: Sunucuya ulaşılamıyor online; Bağlantı yok only when the OS is offline",
+          "R103-5": "fixed: step-3 price (intent) + seat-layout select",
+          "R103-6": "done: MemoryWall 17 relic pill + QR tile + n / total counter (38 lines)",
+          "R103-12": "fixed: Üyeler / Ekip on D-0 tokens, Phosphor icons, per-mode empty states; contrast min 4.82",
+          "R103-7": "fixed: birthdate local day",
+          "R103-8": "fixed: hydration waits for persona + Host access; step 1",
+          "R103-9..11": "notes (OQ-D12-R1-7)"
+        },
+        "proof": {
+          "d12r1_rows": "25/25 (capacity 4/4, draft 8/8, publish 5/5, wording 2/2, fields 2/2, deep link 1/1, birthdate 1/1, contrast 2/2)",
+          "d12_rows": "48/48",
+          "matrix": "52/52 (ui_d10 103/103)",
+          "r4_d10_rows": "R96-1 1/1, R94-1 5/5, R94-2 3/3, airplane 4/4 + loaders 6/6",
+          "unit": "D-12-R1 5/5, D-12 17/17, D-10 7/7, D-8 54/54, D-2 42/42, S-FEED 38/38, LANG 23/23",
+          "suite": "worktree 983/983; archives HEAD 971/983 = base 966/978 failset (same 12)",
+          "tsc": "0 / nodom 0",
+          "eslint": "errors 20 = 20; warnings 650 -> 651 (DEV-D12R1-14)",
+          "behaviour": "22/24 (B2 x2 declared) + 10/10 on d8r1tp / d8r1t0 (= D-12); d12tw 8/12 + 4/5 information",
+          "e2e": "10/10 x2",
+          "narrow": "D-12 24/24, D-8 8/8, closed-sale 10/10",
+          "export": "EXIT 0 (archive + clean clone)",
+          "frozen_install": "exit 0",
+          "contrast_min": "4.82 (incl. Üyeler / Ekip; CT1 / CT2 5.58 light, 8.19 dark)",
+          "fails_before": "unit 3/3; rendered capacity 1/4 on 6ff3f10c, draft 0/8 on 42583b7, publish 1/5 on c3f8b04 (M0 weak, DEV-D12R1-20)"
+        },
+        "dependencies_added": "none (package.json / yarn.lock unchanged)",
+        "open_questions": [
+          "OQ-D12-R1-1",
+          "OQ-D12-R1-2",
+          "OQ-D12-R1-3",
+          "OQ-D12-R1-4",
+          "OQ-D12-R1-5",
+          "OQ-D12-R1-6",
+          "OQ-D12-R1-7",
+          "OQ-D12-R1-8",
+          "OQ-D12-R1-9"
+        ],
+        "declared_deviations": 21,
+        "owner_queue": {
+          "file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-12-r1-20261023/OWNER_QUEUE_D12.md",
+          "sha256": "B850E92F06228866D82B46FECDF3B04CD6175B47D80357CF385413C91337C589",
+          "rows": 14,
+          "ids": [
+            "OQ-D12-1",
+            "OQ-D12-3",
+            "OQ-D12-4",
+            "OQ-D12-6",
+            "OQ-D12-7",
+            "OQ-D12-8",
+            "OQ-D12-9",
+            "OQ-D12-12",
+            "OQ-D12-13",
+            "OQ-D12-14",
+            "OQ-D12-15",
+            "OQ-D12-16",
+            "OQ-D12-17",
+            "OQ-D12-22"
+          ],
+          "ruled_at": "S-DE-C rulings session"
+        },
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-12-r1-20261023/TASK_RECORD_JF027_D12_R1.md",
+        "record_sha256": "7CE41DD2C139859E16941D29D4A4FFA7E568985B7EA675FBB5627AC6F6CCA290",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-12-r1-20261023/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 105 next",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-203"
       }
     },
     {
@@ -139456,6 +139576,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 104 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-104 verdict REPAIR_REQUIRED on JF027-P67-R1 (Platform p67 59236d01); the P67-MERGE node only (D-LEDGER-POINTERS-1), AE / global / S / D pointers kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-203."
+    },
+    {
+      "at": "2026-10-23T09:24:36.000Z",
+      "kind": "JF027_D12R1_REPAIRED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-12-R1 brief; pending-record D-R103-RATINGS / D-CAPACITY-1 as given; 0 sub-agents)",
+      "reason": "JF027-D-12-R1: review 103 repaired at Mobile d12 f3c7cd63 (6ff3f10c + 6 commits, 0 sub-agents, not pushed): R103-1 capacity sentinel 0 = Sınırsız (kept in invitation_config.participation; the column CHECK 1..500 cannot hold 0), personal 1-30 required; R103-2 the draft keeps every Katılım choice (module, audience, list, price, layout) and reopens identically; R103-3 one publish path (D-EC step 4; old screen deleted; stored cover kept; event-level Manager publish-only); P3 wording, step-3 price + seat layout, MemoryWall 17 layers, Üyeler / Ekip on tokens; P4 local birthdate, cold deep link at step 1. Proof on the d12-* stack (p6-platform 6ed3da7e): D-12-R1 rows 25/25 (capacity 4/4, draft 8/8, publish 5/5, wording 2/2, fields 2/2, deep link 1/1, birthdate 1/1, contrast 2/2), D-12 rows 48/48, matrix 52/52 (ui_d10 103/103), unit D-12-R1 5/5, D-12 17/17, D-10 7/7, D-8 54/54, D-2 42/42, S-FEED 38/38, LANG 23/23, suite worktree 983/983; archives HEAD 971/983 = base 966/978 failset (same 12), behaviour 22/24 (B2 x2 declared) + 10/10 on d8r1tp / d8r1t0 (= D-12); d12tw 8/12 + 4/5 information, e2e 10/10 x2, narrow D-12 24/24, D-8 8/8, closed-sale 10/10, export EXIT 0 (archive + clean clone), frozen install exit 0, contrast min 4.82 (incl. Üyeler / Ekip; CT1 / CT2 5.58 light, 8.19 dark), fails-before unit 3/3; rendered capacity 1/4 on 6ff3f10c, draft 0/8 on 42583b7, publish 1/5 on c3f8b04 (M0 weak, DEV-D12R1-20); 21 declared deviations, OQ-D12-R1-1..9, OWNER_QUEUE_D12.md 14 rows; D-12 node +d-12-r1, node pointer REVIEW-105; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-203."
     }
   ],
   "delegated_decision_policy": {
@@ -268020,6 +268150,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 104 of JF027-P67-R1 at Platform p67 59236d01: REPAIR_REQUIRED; P67-MERGE node pointer P67-R2; AE / global / S / D pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review104-20261023/INDEPENDENT_REVIEW_104.md"
+    },
+    {
+      "at": "2026-10-23T09:24:36.000Z",
+      "previous": "JF027_P67R1_REVIEW104_REPAIR_REQUIRED_P_59236d01",
+      "current": "JF027_P67R1_REVIEW104_REPAIR_REQUIRED_P_59236d01",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-12-R1 repaired (Mobile d12 f3c7cd63, REPAIRED · awaiting review 105; D-12 node pointer REVIEW-105); execution checkpoint and track pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-12-r1-20261023/TASK_RECORD_JF027_D12_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -284760,5 +284898,6 @@
   "updated_at_before_20261023_review103": "2026-10-23T04:12:43.000Z",
   "execution_checkpoint_before_20261023_review104": "JF027_P67_R1_REPAIRED_RUNBOOK_REVIEW_104_NEXT_P_59236d01",
   "checkpoint_evidence_before_20261023_review104": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-r1-20261023/TASK_RECORD_JF027_P67_R1.md",
-  "updated_at_before_20261023_review104": "2026-10-23T05:04:33.000Z"
+  "updated_at_before_20261023_review104": "2026-10-23T05:04:33.000Z",
+  "updated_at_before_20261023_d_12_r1": "2026-10-23T06:56:54.000Z"
 }
