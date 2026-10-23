@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-23T10:53:17.000Z",
+  "updated_at": "2026-10-23T11:46:37.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34033,6 +34033,13 @@
           "status": "OPEN",
           "reason": "JF027-P67-ACCEPT recorded (21 Owner decisions: D-P67-OWNER-ACCEPTANCE, D-G6-MINIMUMS-16, D-SDE-B2-RATINGS, PC-OPS-6, PC-OPS-7, PC-OPS-2, D-MERGE-RULES, D-P6-B-SCOPE, D-R99-P67-FIXES, D-P67-ADD-1, D-STORAGE-BASE-1, D-AGE-16-SERVER, D-R101-RATINGS, D-GATE-DECISIONS-1, D-OQ-P67-R1-ANSWERS-1, D-R104-RATINGS, D-GATE-DECISIONS-1a, D-RECONCILE-SCHEDULE, D-RUNBOOK-VERIFY-1, D-OQ-P67-BATCH-1, D-F028D3B-9a): P67-MERGE (+R1, R2) ACCEPTED (Owner) at Platform p67 c329d852 (+ the doc-only answers commit 5badfa81): the Packet C code head for #45-#203 and the runbook, after D-RUNBOOK-VERIFY-1 (plants 30/30, review 104 misses 7/7 STOP, diff runbook-only, 028E unchanged, pins 4/4, retired-name grep 0); OWNER_QUEUE_P67.md 22/22 disposed (D-OQ-P67-BATCH-1); OWNER_QUEUE_P67B.md 5 rows (ruled at P8-ACCEPT); POST_LAUNCH +6; G6 -> D-G6-MINIMUMS-16 (G6 NOT_DONE); P67-MERGE node pointer and AE pointer -> P8-LIVE (new node RULED · brief issued); global / S / D unchanged; task status unchanged; PRODUCTION NOT_APPLIED for migrations 121–203.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-accept-20261023/OWNER_DECISIONS_P67_ACCEPT.md"
+        },
+        {
+          "at": "2026-10-23T11:46:37.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 105 of JF027-D-12-R1 (Mobile d12 f3c7cd63): REPAIR_REQUIRED. R103-1 4/4, R103-2 8/8, R103-3 entries 3/3 and Manager edit refused, but a Host-chosen cover is not stored with the draft so a Manager publish uses the placeholder (R105-1, P2); P3/P4 items hold; regression equal to the claims (D-12 48/48, matrix 52/52, behaviour 22/24 + 10/10, e2e 10/10 x2, narrow 24/24, export, frozen, fails-before 3/3) D-12 -> REPAIR_REQUIRED; D-12 node pointer -> D-12-R2; track / global pointers and the execution checkpoint unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-203.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review105-20261023/INDEPENDENT_REVIEW_105.md"
         }
       ],
       "execution_subgates": [
@@ -55488,9 +55495,9 @@
         "accepted_in_20261023_p67_accept": "ACCEPTED (Owner) with P67-MERGE + R1 + R2 at Platform p67 c329d852 (+ answers commit 5badfa81; D-P67-OWNER-ACCEPTANCE); see p67_merge_20261022_p6_accept/p67-accept; this entry's status leaf is history (left as written)"
       },
       "d_12_20261022_d_12": {
-        "node": "+d-12 +review-103 +d-12-r1",
-        "status": "REPAIRED · awaiting review 105",
-        "pointer": "REVIEW-105",
+        "node": "+d-12 +review-103 +d-12-r1 +review-105",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "D-12-R2",
         "at": "2026-10-23T02:03:09.000Z",
         "date": "2026-10-22",
         "packet": "JF027-D-12 (D track; Mobile device-run fixes before the TestFlight phase-B build)",
@@ -55646,6 +55653,20 @@
           "record_sha256": "7CE41DD2C139859E16941D29D4A4FFA7E568985B7EA675FBB5627AC6F6CCA290",
           "next": "REVIEW-105",
           "see": "d_12_r1_20261023_d_12_r1"
+        },
+        "node_before_20261023_review105": "+d-12 +review-103 +d-12-r1",
+        "status_before_20261023_review105": "REPAIRED · awaiting review 105",
+        "pointer_before_20261023_review105": "REVIEW-105",
+        "reviewed_in_review105_20261023_review105": {
+          "at": "2026-10-23T11:46:37.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R105-1"
+          ],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review105-20261023/INDEPENDENT_REVIEW_105.md",
+          "report_sha256": "5AB7E662E8277A2212944E93F89CA146613B18C396A3EB3BFBD3611346F80EBC",
+          "next": "D-12-R2",
+          "see": "d12r1_independent_review105_20261023_review105"
         }
       },
       "p67merge_independent_review101_20261023_review101": {
@@ -56426,6 +56447,159 @@
         "record_sha256": "B25E3CDD3302ABB08001B20637FB6A8581F11EF0B47459AA5873311B973C1A72",
         "evidence_id": "EV-JF027-P67-ACCEPT-20261023",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–204"
+      },
+      "d12r1_independent_review105_20261023_review105": {
+        "at": "2026-10-23T11:46:37.000Z",
+        "date": "2026-10-23",
+        "packet": "JF027-REVIEW-105 (D track, Mobile; independent review of JF027-D-12-R1)",
+        "node": "+review-105",
+        "review": "independent review 105 of JF027-D-12-R1 at Mobile d12 f3c7cd63 (6ff3f10c + 6 commits) against the REVIEW-103 Step 0 rulings, the pending-record D-R103-RATINGS / D-CAPACITY-1, and the Owner answers of the Review-105 brief (capacity sentinel in invitation_config.participation accepted; Manager publish-only accepted; OQ-D12-R1-8 P3; OQ-D12-R1-9 P4; DEV-D12R1-22 accepted with a note; the first NOT_COUNTED run accepted)",
+        "brief": "C:/dev/jf-briefs/Review-105.md (sha256 2B10A525549D1A8B816FA1150356CD10830071DA0274CE7AB4B8854831BCAE16)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-12-r1-20261023/TASK_RECORD_JF027_D12_R1.md (sha256 7CE41DD2C139859E16941D29D4A4FFA7E568985B7EA675FBB5627AC6F6CCA290)",
+        "record_evidence_sha256": "AA8E653157AFC3083EBA3F47146535B41ABF7D89E8AE129B173CDBE5201F484B (d-12-r1-20261023/SHA256_EVIDENCE.txt)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review105-20261023/INDEPENDENT_REVIEW_105.md",
+        "report_sha256": "5AB7E662E8277A2212944E93F89CA146613B18C396A3EB3BFBD3611346F80EBC",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review105-20261023/FINDINGS_105.md",
+        "findings_sha256": "50F6AA4B6868AD642850031EEC1EE2EB44D89BB22331B267B31F7D63548F47D5",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review105-20261023",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of D-12, D-12-R1 or review 103; 0 sub-agents (D-SUBAGENT-LIMIT); procedural AI-session independence, not an external professional audit",
+        "bound": "REVIEW-103 Step 0 (21 ids present); pending-record D-R103-RATINGS / D-CAPACITY-1 as written; Owner answers of the Review-105 brief (capacity sentinel accepted, Manager publish-only accepted, OQ-8 P3, OQ-9 P4, DEV-22 accepted with note, first NOT_COUNTED run accepted)",
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R105-1"
+        ],
+        "items": {
+          "scope": {
+            "r1_files_only": true,
+            "old_route_gone": true,
+            "eslint_warnings_delta": "+2 (-1 deleted screen; 650 -> 651)",
+            "errors_unchanged": true
+          },
+          "r103_1": {
+            "rows": "4/4",
+            "twenty_kisi_nowhere": true,
+            "server_rows_as_declared": true
+          },
+          "r103_2": {
+            "round_trips": "8/8"
+          },
+          "r103_3": {
+            "entries": "3/3",
+            "cover_preserved": false,
+            "manager_edit_refused": true
+          },
+          "p3_p4": {
+            "wording": true,
+            "step3_fields": true,
+            "wall_layers": true,
+            "uyeler_ekip_contrast_min": 5.58,
+            "birthdate_local": true,
+            "draft_deep_link": true
+          },
+          "regression": {
+            "d12_rows": "48/48",
+            "matrix": "52/52",
+            "behaviour": "22/24 + 10/10",
+            "e2e": "10/10 x2",
+            "narrow": "24/24",
+            "export": true,
+            "frozen": true,
+            "fails_before": "3/3"
+          },
+          "reviewer_rows": "19/22 (MG2 = R105-1; WL1 / CTR harness defects R105-H-3 / R105-H-2)"
+        },
+        "findings": [
+          {
+            "id": "R105-1",
+            "proposed_rating": "P2",
+            "title": "A cover the Host chooses is never stored with the draft; a Manager publish (any entry) publishes the placeholder instead (MG2)"
+          },
+          {
+            "id": "R105-2",
+            "proposed_rating": "P3",
+            "title": "MemoryWall 17 layers drawn but stacked at bottom-left over the author row and caption (board: pill left, QR right, above the caption)"
+          },
+          {
+            "id": "R105-3",
+            "proposed_rating": "P3",
+            "title": "Manager Duzenle refusal copy tells a Manager already in organizer mode to switch to organizer mode; publish-only reason not said"
+          },
+          {
+            "id": "R105-4",
+            "proposed_rating": "P3",
+            "title": "CityWallView openViewer misses wall?.media_count in deps (OQ-D12-R1-8, Owner-rated P3; carry S-DE-C phase B)"
+          },
+          {
+            "id": "R105-5",
+            "proposed_rating": "P4",
+            "title": "Two inert allow-list literals name the deleted publish screen (OQ-D12-R1-9, Owner-rated P4)"
+          },
+          {
+            "id": "R105-6",
+            "proposed_rating": "P4",
+            "title": "Host / Manager publish sends p_group_ids [] which deletes share-group links; NULL would keep them (OQ-D12-R1-6)"
+          },
+          {
+            "id": "R105-7",
+            "proposed_rating": "P4",
+            "title": "Switching Biletli to Rezervasyonlu / Serbest keeps the hidden layout link and price_cents"
+          },
+          {
+            "id": "R105-8",
+            "proposed_rating": "P4",
+            "title": "events.capacity keeps legacy values (empty 20, cleared 120 stays 120); never rendered; P8-LIVE D-CAPACITY-1b reads the record"
+          },
+          {
+            "id": "R105-9",
+            "proposed_rating": "P4",
+            "title": "Unreachable-strip text and step-3 layout differ from the D-EC board (same meaning, all fields present)"
+          },
+          {
+            "id": "R105-10",
+            "proposed_rating": "P4",
+            "title": "Harness notes: D8 chained comparison; Uyeler / Ekip contrast measured on empty-state screens only"
+          }
+        ],
+        "open_questions": [
+          "OQ-R105-1: where a draft keeps its chosen cover (draft still in poster_snapshot_url vs an event_media cover row); decides what a Manager step 4 reads; the video cover (OQ-SDE-C-11) needs the same answer"
+        ],
+        "answers_to_record_oqs": {
+          "OQ-D12-R1-1": "answered (P8 note, R105-8)",
+          "OQ-D12-R1-2": "needs Owner",
+          "OQ-D12-R1-3": "answered (Owner accepted; server matches MG4; copy R105-3)",
+          "OQ-D12-R1-4": "answered (defect R105-1, P2)",
+          "OQ-D12-R1-5": "answered (carry to the Mobile P67 move; 0 copy today)",
+          "OQ-D12-R1-6": "answered ([] deletes links, NULL keeps; R105-6 P4)",
+          "OQ-D12-R1-7": "needs Owner",
+          "OQ-D12-R1-8": "answered (P3, R105-4)",
+          "OQ-D12-R1-9": "answered (P4, R105-5)"
+        },
+        "oq_d12_counts": {
+          "answered": 7,
+          "needs_owner": 2
+        },
+        "deviations_of_this_review": {
+          "reviewed": 22,
+          "hiding_failures": [
+            "DEV-D12R1-16 / H-R1-4: planted draft still makes M3/M4 cover preserved pass; the real flow fails (R105-1)"
+          ],
+          "dev22_live_equals_dry_run": true,
+          "reviewer_harness_edits": [
+            "R105-H-1",
+            "R105-H-2",
+            "R105-H-3",
+            "R105-H-4"
+          ]
+        },
+        "stacks": "r105-* stopped, not removed",
+        "item_states": {
+          "D-12": "REPAIR_REQUIRED"
+        },
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-203"
       }
     },
     {
@@ -139895,6 +140069,16 @@
       "change_request": "none",
       "authority": "OWNER_EXPLICIT_MESSAGE (P67-ACCEPT brief, RECORDS SESSION): D-P67-OWNER-ACCEPTANCE, D-G6-MINIMUMS-16, D-SDE-B2-RATINGS, PC-OPS-6, PC-OPS-7, PC-OPS-2, D-MERGE-RULES, D-P6-B-SCOPE, D-R99-P67-FIXES, D-P67-ADD-1, D-STORAGE-BASE-1, D-AGE-16-SERVER, D-R101-RATINGS, D-GATE-DECISIONS-1, D-OQ-P67-R1-ANSWERS-1, D-R104-RATINGS, D-GATE-DECISIONS-1a, D-RECONCILE-SCHEDULE, D-RUNBOOK-VERIFY-1, D-OQ-P67-BATCH-1, D-F028D3B-9a",
       "reason": "P67-MERGE + R1 + R2 ACCEPTED (Owner) at Platform p67 c329d852 + answers commit 5badfa81 (new platform_accepted_head leaves on the P67-MERGE node); new node p8_live_20261023_p67_accept (P8-LIVE, RULED · brief issued); P67-MERGE node pointer and AE pointer -> P8-LIVE; G6 proof leaf per D-G6-MINIMUMS-16 (the only G6 proof change) + amendment leaf; D-G6-MINIMUMS-15 superseded_by note; accepted_in notes on the P67-MERGE / P67-R1 / P67-R2 / review 101 / review 104 entries; global / S / D pointers and execution_checkpoint unchanged; no task status change; PRODUCTION NOT_APPLIED for migrations 121–203."
+    },
+    {
+      "at": "2026-10-23T11:46:37.000Z",
+      "kind": "JF027_D12R1_REVIEW105_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 105 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-105 verdict REPAIR_REQUIRED on JF027-D-12-R1 (Mobile d12 f3c7cd63); the D-12 node only (D-LEDGER-POINTERS-1), every pointer and the execution checkpoint kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-203."
     }
   ],
   "delegated_decision_policy": {
@@ -159066,6 +159250,66 @@
       "within": "D-OQ-P67-BATCH-1 (item 14)",
       "rows": "the two 42501 refusals of review 101 R101-8: a direct SELECT of professional_applications_v1 / professional_application_events_v1 as authenticated (their policies call auth_is_ops(); no client reads them directly)",
       "implementation": "ruling recorded here; the code pin in tools/jf028e-edge (RUNTIME_LOCK_PROBE_028E.sh REFUSED_PINS / lock_check_pins_028e.mjs) is not made by this records session (read-only except the five answer lines): routed to P8-LIVE (P8-PINS), else 028E-FIX-1"
+    },
+    {
+      "id": "D-027-D12R1-REVIEW105",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-10-23T11:46:37.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "D",
+      "findings": [
+        {
+          "id": "R105-1",
+          "proposed_rating": "P2",
+          "title": "A cover the Host chooses is never stored with the draft; a Manager publish (any entry) publishes the placeholder instead (MG2)"
+        },
+        {
+          "id": "R105-2",
+          "proposed_rating": "P3",
+          "title": "MemoryWall 17 layers drawn but stacked at bottom-left over the author row and caption (board: pill left, QR right, above the caption)"
+        },
+        {
+          "id": "R105-3",
+          "proposed_rating": "P3",
+          "title": "Manager Duzenle refusal copy tells a Manager already in organizer mode to switch to organizer mode; publish-only reason not said"
+        },
+        {
+          "id": "R105-4",
+          "proposed_rating": "P3",
+          "title": "CityWallView openViewer misses wall?.media_count in deps (OQ-D12-R1-8, Owner-rated P3; carry S-DE-C phase B)"
+        },
+        {
+          "id": "R105-5",
+          "proposed_rating": "P4",
+          "title": "Two inert allow-list literals name the deleted publish screen (OQ-D12-R1-9, Owner-rated P4)"
+        },
+        {
+          "id": "R105-6",
+          "proposed_rating": "P4",
+          "title": "Host / Manager publish sends p_group_ids [] which deletes share-group links; NULL would keep them (OQ-D12-R1-6)"
+        },
+        {
+          "id": "R105-7",
+          "proposed_rating": "P4",
+          "title": "Switching Biletli to Rezervasyonlu / Serbest keeps the hidden layout link and price_cents"
+        },
+        {
+          "id": "R105-8",
+          "proposed_rating": "P4",
+          "title": "events.capacity keeps legacy values (empty 20, cleared 120 stays 120); never rendered; P8-LIVE D-CAPACITY-1b reads the record"
+        },
+        {
+          "id": "R105-9",
+          "proposed_rating": "P4",
+          "title": "Unreachable-strip text and step-3 layout differ from the D-EC board (same meaning, all fields present)"
+        },
+        {
+          "id": "R105-10",
+          "proposed_rating": "P4",
+          "title": "Harness notes: D8 chained comparison; Uyeler / Ekip contrast measured on empty-state screens only"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review105-20261023/INDEPENDENT_REVIEW_105.md"
     }
   ],
   "scope_dispositions": [
@@ -268781,6 +269025,14 @@
       "kind": "REPAIR_RECORDED",
       "detail": "P67-R2 runbook repair of review 104 (Platform p67 c329d852; REPAIRED (runbook) · awaiting P67-ACCEPT (D-RUNBOOK-VERIFY-1)); node pointer P67-ACCEPT; AE / global / S / D pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-r2-20261023/TASK_RECORD_JF027_P67_R2.md"
+    },
+    {
+      "at": "2026-10-23T11:46:37.000Z",
+      "previous": "JF027_P67_R2_REPAIRED_RUNBOOK_P67_ACCEPT_NEXT_P_c329d852",
+      "current": "JF027_P67_R2_REPAIRED_RUNBOOK_P67_ACCEPT_NEXT_P_c329d852",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 105 of JF027-D-12-R1 at Mobile d12 f3c7cd63: REPAIR_REQUIRED; D-12 node pointer D-12-R2; execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review105-20261023/INDEPENDENT_REVIEW_105.md"
     }
   ],
   "next_checkpoint": {
@@ -285530,5 +285782,6 @@
   "execution_checkpoint_before_20261023_p67_r2": "JF027_P67R1_REVIEW104_REPAIR_REQUIRED_P_59236d01",
   "checkpoint_evidence_before_20261023_p67_r2": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review104-20261023/INDEPENDENT_REVIEW_104.md",
   "updated_at_before_20261023_p67_r2": "2026-10-23T09:24:36.000Z",
-  "updated_at_before_20261023_p67_accept": "2026-10-23T10:10:46.000Z"
+  "updated_at_before_20261023_p67_accept": "2026-10-23T10:10:46.000Z",
+  "updated_at_before_20261023_review105": "2026-10-23T10:53:17.000Z"
 }
