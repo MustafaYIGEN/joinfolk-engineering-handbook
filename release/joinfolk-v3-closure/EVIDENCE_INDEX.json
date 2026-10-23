@@ -84074,6 +84074,27 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; independent review 103 pending; web-export rows in headless Chrome with declared stand-ins for native-only modules (file info, view capture, video thumbnails, Alert); no device / emulator (expo export only); PRODUCTION NOT_APPLIED for migrations 121-202"
+    },
+    {
+      "evidence_id": "EV-JF027-P67MERGE-REVIEW101-20261023",
+      "class": "INDEPENDENT_REVIEW+OWN_V4_CHAINS_FULL_DRIFT_RUNBOOK+MERGE_REDERIVATION+028E_AND_PLANTS+BEHAVIOUR_BATTERY+RUNBOOK_OPERATOR_DRY_RUN+CLIENT_PROBERS+LOCK_PROBE+TIMING+CONTRACTS+FUNCTION_TESTS+CLIENT_CALLER_GREP",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review101-20261023/INDEPENDENT_REVIEW_101.md",
+      "sha256": "434BB2EF6A50E28251CC93AADE69AFC6B75F9426CEDA4651F589DA7F9FE2FC5F",
+      "observed_at": "2026-10-23T02:57:22.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review101-20261023/scripts (rederive_merge.py, diff202.py, lib101.sh, dryrun_modeB.sh, client_prober.sh, smoke_modeB.sql, smoke3_holder.sql, modeA_part2.sh, plants_rerun.sh, states_c.sh, battery_r101.sh + battery_resume.sh, cells_r101.py, catalog_checks_v203.sql, storage_update_roles.sql, time_vls_r101.sql, timing_r101.sh; the Platform tools chain.sh / load_baseline.sh / apply_022s_migration.sh / NEGATIVE_CONTROLS_028E.sh / RUNTIME_LOCK_PROBE_028E.sh from the LF export; ledger_review101.py --dry-run first); logs under C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review101-20261023/logs",
+      "exit_code": 0,
+      "scope": "JF027-P67-MERGE at Platform p67 c3b5fff3; own disposable stacks r101-a..d (stopped, not removed); p67 / p7 / p6 worktrees and Mobile sdec-mobile e889147e / d12-mobile a517ffe0 / Web spw-web 5914f490 read only; other sessions stacks not touched",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_101.md": "1A39D78C751F56D0B457EA076C9EC92972981F2047FBCBC5B003B94A79340A16",
+        "RUNBOOK_DRYRUN.md": "748EA3B4BC9427C608BE01CA8E4361FD9A6A4D1A8AA59E9DA2871D3ADFB2A005",
+        "VERDICT_R101.json": "A8DBF41447CF1303D7BC198BD6CFA52A643734B330F8FA84612DCB52FBAA9F5F",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Local disposable V4 databases only (no GoTrue / Storage / PostgREST served them); Dashboard / GoTrue admin / Stripe / Cloudflare / deploy steps simulated; local hardware timings (hosted staging applied the train faster); PRODUCTION NOT_APPLIED for migrations 121-203"
     }
   ],
   "source_references": [
@@ -84565,8 +84586,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P67_MERGE_IMPLEMENTED_REVIEW_101_NEXT_P_c3b5fff3",
-  "updated_at": "2026-10-23T02:03:09.000Z",
+  "execution_checkpoint": "JF027_P67MERGE_REVIEW101_REPAIR_REQUIRED_P_c3b5fff3",
+  "updated_at": "2026-10-23T02:57:22.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -84823,5 +84844,7 @@
   "updated_at_before_20261022_s_de_c_a": "2026-10-22T15:06:09.000Z",
   "updated_at_before_20261022_p67_merge": "2026-10-22T17:22:55.000Z",
   "execution_checkpoint_before_20261022_p67_merge": "JF027_P6R1_REVIEW99_PASS_AWAITING_OWNER_ACCEPTANCE_P_6ed3da7e",
-  "updated_at_before_20261022_d_12": "2026-10-22T20:48:01.000Z"
+  "updated_at_before_20261022_d_12": "2026-10-22T20:48:01.000Z",
+  "updated_at_before_20261023_review101": "2026-10-23T02:03:09.000Z",
+  "execution_checkpoint_before_20261023_review101": "JF027_P67_MERGE_IMPLEMENTED_REVIEW_101_NEXT_P_c3b5fff3"
 }

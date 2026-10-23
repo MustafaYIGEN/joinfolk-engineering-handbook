@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-23T02:03:09.000Z",
+  "updated_at": "2026-10-23T02:57:22.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -33984,6 +33984,13 @@
           "status": "OPEN",
           "reason": "JF027-D-12: device-run fixes before the TestFlight phase-B build at Mobile d12 6ff3f10c (e889147e + 17 commits, 0 sub-agents): create flow = D-EC 1-4 (old form removed), the chosen video kept to publish (uploaded first; a failure is loud), no default background, one CTA, gallery-save own only, every \"Bileti göster\" to the ticket, payment return per D-12 6/7, notification entry, Friends, Fotoğraflar tab, the closed-session path, sign-up 16+, persona social menus, poster never a photo, relics, city geo. Proof on the own d12-* stack (p6-platform 6ed3da7e, 202): matrix 52/52, R4 / D-10 rows ui_d10 103/103, R96-1 1/1 (4/4 cells), auth 5/5, budget 3/3, airplane 4/4 + loaders 6/6, D-12 rows 48/48, unit D-12 17/17 (+ D-10 7/7, D-8 54/54, D-2 42/42, S-FEED 38/38, LANG 23/23), suite worktree 978/978; archive 966/978 = base 949/961 (same 12), behaviour 22/24 (only B2, declared) + 10/10, e2e 10/10 x2, narrow D-12 24/24, D-8 8/8, closed-sale 10/10, expo export EXIT 0 (archive and clean clone), frozen install exit 0 (yarn 1.22.22, clean clone), contrast min 4.82; 24 declared deviations, OQ-D12-1..24; new node D-12 +d-12, node pointer REVIEW-103; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-202.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-12-20261022/TASK_RECORD_JF027_D12.md"
+        },
+        {
+          "at": "2026-10-23T02:57:22.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 101 of JF027-P67-MERGE (Platform p67 c3b5fff3): REPAIR_REQUIRED. P1 0 / P2 3 / P3 3 / P4 6: mode A (code and proof) holds on own V4 chains (159/0/0 34:07, re-run 0 refusals, drift x2, 028E 114/0/2, plants 583/570/0/5/8, behaviour 3528 cells 0 regressions, contracts 1398/1406 3 pre-existing, functions 55/55 + 272/2 pre-existing; 203 retires nothing a client at Mobile e889147e / Web 5914f490 calls); mode B (operator dry run of PACKET_C_RUNBOOK.md) finds three steps the operator cannot execute from the text alone: R101-1 PC-OPS-6 omits the ops_identities_v1 row and asks for a check the person's session may not run; R101-2 no 'Owner decides here' / continue-stop rule at the gate steps; R101-3 gates 1/3/4 outside the export at an unnamed root without hash pins. Repair is runbook text only (P67-R1). P67-MERGE -> REPAIR_REQUIRED; P67-MERGE node pointer -> P67-R1; AE pointer unchanged (the brief); task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-203.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review101-20261023/INDEPENDENT_REVIEW_101.md"
         }
       ],
       "execution_subgates": [
@@ -54682,9 +54689,9 @@
         }
       },
       "p67_merge_20261022_p6_accept": {
-        "node": "P67-MERGE +p67-merge",
-        "status": "IMPLEMENTED · awaiting review 101",
-        "pointer": "REVIEW-101",
+        "node": "P67-MERGE +p67-merge +review-101",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "P67-R1",
         "at": "2026-10-22T10:31:51.000Z",
         "date": "2026-10-22",
         "ruled_by": "JF027-P6-ACCEPT (records session, AE track)",
@@ -54738,6 +54745,22 @@
           "next": "REVIEW-101",
           "see": "p67_merge_implemented_20261022_p67_merge",
           "ae_pointer": "unchanged (P67-MERGE; the P67-MERGE brief: AE pointer unchanged)"
+        },
+        "node_before_20261023_review101": "P67-MERGE +p67-merge",
+        "status_before_20261023_review101": "IMPLEMENTED · awaiting review 101",
+        "pointer_before_20261023_review101": "REVIEW-101",
+        "reviewed_in_review101_20261023_review101": {
+          "at": "2026-10-23T02:57:22.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R101-1",
+            "R101-2",
+            "R101-3"
+          ],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review101-20261023/INDEPENDENT_REVIEW_101.md",
+          "report_sha256": "434BB2EF6A50E28251CC93AADE69AFC6B75F9426CEDA4651F589DA7F9FE2FC5F",
+          "next": "P67-R1",
+          "see": "p67merge_independent_review101_20261023_review101"
         }
       },
       "spw_independent_review100_20261022_review100": {
@@ -55147,8 +55170,8 @@
         "date": "2026-10-22",
         "packet": "JF027-P67-MERGE (AE track; implementer: one Platform head carrying the P7 train #45-#201 and 202, 203 folded in, R99 fixes, runbook fixes, Owner addenda 1-3)",
         "node": "+p67-merge",
-        "status": "IMPLEMENTED · awaiting review 101",
-        "pointer": "REVIEW-101",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "P67-R1",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/P67-MERGE.md (sha256 1DAB7B19FA2DD94F1300FE67120C2839166D0F7117035F702A21A31A4188E0A1)",
         "addenda": [
@@ -55245,7 +55268,9 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121–203"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–203",
+        "status_before_20261023_review101": "IMPLEMENTED · awaiting review 101",
+        "pointer_before_20261023_review101": "REVIEW-101"
       },
       "d_12_20261022_d_12": {
         "node": "+d-12",
@@ -55380,6 +55405,149 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-202"
+      },
+      "p67merge_independent_review101_20261023_review101": {
+        "at": "2026-10-23T02:57:22.000Z",
+        "date": "2026-10-23",
+        "packet": "JF027-REVIEW-101 (AE track; independent review of JF027-P67-MERGE)",
+        "node": "+review-101",
+        "review": "independent review 101 of JF027-P67-MERGE at Platform p67 c3b5fff3 (53a8d79a + p6 6ed3da7e (merge e1a6983f) + 64d12f88 / d0e281ee / a36c7fb9 / 11d81597 / 120a03ef / aa75ee38 / 03b18e87 / 6c0a9b8f / c3b5fff3; 202 20270219120000 edited in place, 203 20270220120000 new) against the P67-MERGE Step 0 rulings, the pending-record rulings and Owner addenda (ADDENDA_P67.md) and the Owner answers of the REVIEW-101 brief; mode A (code and proof on own V4 chains) and mode B (operator dry run of PACKET_C_RUNBOOK.md on a second fresh V4)",
+        "brief": "C:/dev/jf-briefs/REVIEW-101.md (sha256 53533A2F429646C123707D0709C7D05797B75B81EDBBC6C689B61AA74F4A0749)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-merge-20261022/TASK_RECORD_JF027_P67_MERGE.md (sha256 E220102AD3CD907A6C3169B0ACCB70909B566B9D5064D32392BDDC541904C820)",
+        "record_evidence_sha256": "1A50BFB0198451361B0BE1B48474071F6D7A98B3ADC44BE6AF94823ADA304DF3 (p67-merge-20261022/SHA256_EVIDENCE.txt)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review101-20261023/INDEPENDENT_REVIEW_101.md",
+        "report_sha256": "434BB2EF6A50E28251CC93AADE69AFC6B75F9426CEDA4651F589DA7F9FE2FC5F",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review101-20261023/FINDINGS_101.md",
+        "findings_sha256": "1A39D78C751F56D0B457EA076C9EC92972981F2047FBCBC5B003B94A79340A16",
+        "dryrun_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review101-20261023/RUNBOOK_DRYRUN.md",
+        "dryrun_sha256": "748EA3B4BC9427C608BE01CA8E4361FD9A6A4D1A8AA59E9DA2871D3ADFB2A005",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review101-20261023",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of P6, P7, their repairs, P67-MERGE or reviews 93 / 95 / 98 / 99; 0 sub-agents (D-SUBAGENT-LIMIT); procedural AI-session independence, not an external professional audit",
+        "bound": "Independent review of P67-MERGE at c3b5fff3 on Baseline V4 (D-PROOF-V4-CHAINS), own disposable containers r101-a (full chain + 028E + plants), r101-b (mode B dry run), r101-c (w201 / w202 / x203 + behaviour + timing), r101-d (drift chain + lock probe); every chain as postgres from an LF git archive of the head; clients read-only by git grep at their commits; no hosted project touched",
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R101-1",
+          "R101-2",
+          "R101-3"
+        ],
+        "items": {
+          "inputs": "HEAD c3b5fff3 = 53a8d79a + 6ed3da7e + 9 commits yes; proof commit 6c0a9b8f -> HEAD doc-only yes (PACKET_C_RUNBOOK.md +10); records sha match yes (manifest 5,091/5,091 verify); evidence sha 1A50BFB0198451361B0BE1B48474071F6D7A98B3ADC44BE6AF94823ADA304DF3; V4 dump sha yes",
+          "merge": "ancestry p7 + p6 yes; conflicts 46 re-derived 46 (44 line rule = e1a6983f, 2 append conflicts provenance-checked; 59 p7 + 44 p6 lines); class (a) re-pins 36/36 in 028E match own V4 trace; eol LF yes",
+          "chains": "full 159/159 stops 0 warnings 0 34:07; re-run 159/159 refusals 0 (#55 / #56 verified_present); drift x2 yes (exit 2, catalogue unchanged); unplanted 0; #203 catalogue identical on three chains; mode B end state = mode A + operator steps",
+          "028E": "114 PASS / 0 FAIL / 2 MANUAL (config.toml deployed; end-to-end password notice) after the runbook operator steps; before 107 / 6 / 3; lock_check contracts 125/125",
+          "plants": "583 run / 570 caught / 0 missed / 5 silent / 8 n/a (the 8 target bodies replaced by #181-#185)",
+          "behaviour": "3528 cells, regressions 0 (201->202, 202->203), new 168 at 202 (54 p67) + 6 at 203 = 174, 3 pre-existing f",
+          "202": "diff vs p6 = edit log; holder policy yes; public state (+sold_out, anon, no PII) yes; feed price yes; platform_fee_bps 0 / 500 yes; ops_search_users_v1 yes (ops_required 8/8); storage base no literal yes (train grep 0); age trigger 5 rows yes",
+          "203": "retired 10 (4 client EXECUTE revoked, 6 dropped) + user_city_memory_access DML; callers 0 at Mobile e889147e / Web 5914f490 (and d12-mobile a517ffe0); kept 5 justified (still called); audits dropped yes; DML revoke safe yes",
+          "functions": "E1 yes; delete idempotent yes; dual secret yes; mutation: old code fails the 4 E1/E2 + 2 dual-secret tests; frozen 55/55; all 272 pass + 2 pre-existing",
+          "timing": "v5 +1.3 % (99.9 -> 101.2 ms, budget 500); cursor 17.47 ms (first page 39.1); T185 x203 3-run median 74.5 ms (budget 150); venue_layout_seats 63.6-69.4 ms x5; wall-clock full 34:07, mode B train 17:07 apply / 20:00",
+          "runbook": "sections 8, steps 70, ambiguous 11 -> R101-1..7; gate items 5 with recommendations yes, 'Owner decides here' no; PC-OPS-2 n/a yes; PC-OPS-3 / -5 exact yes, -6 no, -7 partly; schedules at positions yes; rollback thresholds yes; window estimate ~25 min DB, 60-75 min end to end",
+          "contracts": "168 files / 1406 tests / 1398 pass / 3 fail pre-existing (identical at p7) / 5 skipped",
+          "deviations": "21 reviewed; none hides a failing row; commits outside the brief's order map to D-P67-ADD-1, D-STORAGE-BASE-1, D-AGE-16-SERVER, OQ-P67-17"
+        },
+        "findings": [
+          {
+            "id": "R101-1",
+            "proposed_rating": "P2",
+            "title": "PACKET_C_RUNBOOK.md 0.3 (PC-OPS-6): auth_is_ops() also needs an active public.ops_identities_v1 row (V4: 2 rows) and is EXECUTE service_role only; the step names neither, its check SELECT public.auth_is_ops() is refused 42501 in the person's session, and a flagged aal2 account without the row gets OPS_MFA_SESSION_REQUIRED. Fix: add the ops_identities_v1 INSERT (as postgres) per named account and check with rpc/ops_get_session_authority_v1"
+          },
+          {
+            "id": "R101-2",
+            "proposed_rating": "P2",
+            "title": "PACKET_C_RUNBOOK.md 2.4 / 2.6 / 2.13: the gate steps name the decision items (G1, G3, G4-a/-b/-c) but carry no 'Owner decides here' marker and no continue / stop rule when the production output differs from the ruled values (36 / b69dec43 / 42 / 6 / 35, reproduced exactly on V4)"
+          },
+          {
+            "id": "R101-3",
+            "proposed_rating": "P2",
+            "title": "Gates 1, 3, 4 are given as JF-CLOSE-012/..., JF-CLOSE-009/..., JF-CLOSE-015/... paths relative to an unnamed evidence root, are not in the head export the runbook says every file comes from, and carry no hash pin (gate 2 is in tools/jf028e-edge/gates/ with its LF sha256). Fix: copy them next to gate 2 with pins, or name the root and pin"
+          },
+          {
+            "id": "R101-4",
+            "proposed_rating": "P3",
+            "title": "0.4 (PC-OPS-7): the 14 Stripe events are not listed (13 handled types + payment_intent.payment_failed) and 'live account' conflicts with §6.7 (test mode only at this head)"
+          },
+          {
+            "id": "R101-5",
+            "proposed_rating": "P3",
+            "title": "The sign-in settings note ('confirm an Auth config change on an issued token, exp - iat; ~10 min delay', S-DE-C OQ-SDE-C-23) is absent from PACKET_C_RUNBOOK.md"
+          },
+          {
+            "id": "R101-6",
+            "proposed_rating": "P3",
+            "title": "No expected wall-clock per section (only the 53a8d79a staging train time 10:27); measured local train 17:07 apply / 20:00 with gates"
+          },
+          {
+            "id": "R101-7",
+            "proposed_rating": "P4",
+            "title": "Runbook wording: 3.1's expected FAIL list (vault rows already PASS after 1.5; the paused reconcile cron row FAILs), 1.5's elided TARGET_* command, 1.4's missing CLI line, 198 creates a missing cron job active, 'previous release' of the functions unnamed, the vault check header vs the runbook positions, the client minimums vs e889147e / 5914f490"
+          },
+          {
+            "id": "R101-8",
+            "proposed_rating": "P4",
+            "title": "OQ-P67-9 characterised: the two unpinned refusals are 42501 auth_is_ops from the professional-application tables' policies on a direct SELECT (permission artefact, no client reads them); venue_layout_seats 63.6-69.4 ms x5 quiet (probe timeouts are load artefacts); client-shaped probers during the whole train: max wait 1.41 s (#193), 201 <= 1.12 s, 202 <= 1.04 s, nothing over 2 s"
+          },
+          {
+            "id": "R101-9",
+            "proposed_rating": "P4",
+            "title": "A direct UPDATE of storage.objects as the bare supabase_storage_admin role is refused 42501 (shared_media_quarantine_v1) since #169 (pre-existing train file); service_role / authenticated pass; confirm on hosted Storage in S-DE-D"
+          },
+          {
+            "id": "R101-10",
+            "proposed_rating": "P4",
+            "title": "Functions: platform_fee_bps 10000 is allowed by the CHECK but the Stripe adapter throws when the fee equals the amount; Cloudflare delete treats any 404 as already deleted without checking the error code"
+          },
+          {
+            "id": "R101-11",
+            "proposed_rating": "P4",
+            "title": "Outside the train: apps/web/app/auth/reset-password/page.tsx:25 falls back to the production project URL literal when NEXT_PUBLIC_SUPABASE_URL is unset (pre-existing, not in S-DE-A's list)"
+          },
+          {
+            "id": "R101-12",
+            "proposed_rating": "P4",
+            "title": "Mobile sign-up sends date_of_birth via toISOString() (UTC), so a UTC+ local midnight becomes the previous day and the server's 16-year rule can accept one day early (route to Mobile)"
+          }
+        ],
+        "open_questions": [
+          "OQ-R101-1 (R101-2): the Owner's in-window rule when a production gate value differs from the ruled value (stop, or a tolerance)?",
+          "OQ-R101-2 (R101-9): S-DE-D's hosted Storage smoke should replace / move an object to show the Storage API never updates storage.objects as the bare supabase_storage_admin role",
+          "OQ-R101-3 (R101-1): are the named launch Ops accounts the two identities already in ops_identities_v1, or new ones?"
+        ],
+        "answers_to_record_oqs": {
+          "OQ-P67-1": "needs Owner (pg_net hosted rule); evidence: 028E section 7 rule PASS at #203, plants p67_client_path_into_net CAUGHT / trigger silence SILENT",
+          "OQ-P67-2": "needs Owner (payment environment test-only); also R101-4",
+          "OQ-P67-3": "answered: the 5 kept items are still called at Mobile e889147e / Web 5914f490 (EventDetailPage:323, seating.ts:521, product-section-coverage.ts, ProductsPage direct seat mode / buyer cap writes, api.ts linked_venue_id): correct to keep",
+          "OQ-P67-4": "needs Owner (fee refund)",
+          "OQ-P67-5": "needs Owner (Ops fee RPC)",
+          "OQ-P67-6": "needs Owner (sold-out product and the feed price)",
+          "OQ-P67-7": "needs Owner; evidence: measured client waits during 201 <= 1.12 s and 202 <= 1.04 s, max 1.41 s (#193)",
+          "OQ-P67-8": "needs Owner (who creates the staging Connect endpoint)",
+          "OQ-P67-9": "answered (characterised per the Owner): R101-8, P4 with the numbers",
+          "OQ-P67-10": "answered (Owner: S-PW-R2 aligns to the Platform shape; note only)",
+          "OQ-P67-11": "answered (Owner: S-PW-R2 aligns to the Platform shape; note only)",
+          "OQ-P67-12": "answered (Owner: note only)",
+          "OQ-P67-13": "needs Owner (confirm the search choices); evidence: verified as implemented (2 chars, literal wildcards, prefix, newest first, clamp, audit row, mask)",
+          "OQ-P67-14": "needs Owner (sold_out semantics)",
+          "OQ-P67-15": "needs Owner (Mobile hard-coded refs, Mobile packet)",
+          "OQ-P67-16": "answered (RULED by the Owner; AUTH-HOOK-1 in POST_LAUNCH.md)",
+          "OQ-P67-17": "answered (RULED by the Owner; BIRTHDATE_REQUIRED verified)"
+        },
+        "deviations_of_this_review": [
+          "D-1 host restart at ~01:30 UTC: plant battery re-run in full from a fresh clone (the interrupted output kept); behaviour battery resumed at suite 64/83 on the same states",
+          "D-2 mode B ran six client probers and a read-only md5 trace during the train (not runbook steps)",
+          "D-3 mode B set the local vault joinfolk_project_url to the hosted shape before 1.5",
+          "D-4 mode A operator steps / plants ran in parallel with other own chains; timing only after all of them, alone",
+          "D-5 another session's d12-* stack (and before the restart p67-db) was up; not touched"
+        ],
+        "stacks": "r101-a / r101-b / r101-c / r101-d (local disposable Postgres containers, Baseline V4) stopped, not removed; no hosted project touched",
+        "item_states": {
+          "P67-MERGE": "REPAIR_REQUIRED"
+        },
+        "ae_pointer": "unchanged (the brief)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-203",
+        "jf027_verified": false
       }
     },
     {
@@ -134860,7 +135028,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P67_MERGE_IMPLEMENTED_REVIEW_101_NEXT_P_c3b5fff3",
+  "execution_checkpoint": "JF027_P67MERGE_REVIEW101_REPAIR_REQUIRED_P_c3b5fff3",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -138777,6 +138945,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-12 brief; pending-record Owner rulings D-DESIGN-D12 / D-SDE-C-RATINGS / D-SOCIAL-MODEL-1 as given; 0 sub-agents)",
       "reason": "JF027-D-12: device-run fixes before the TestFlight phase-B build at Mobile d12 6ff3f10c (e889147e + 17 commits, 0 sub-agents): create flow = D-EC 1-4 (old form removed), the chosen video kept to publish (uploaded first; a failure is loud), no default background, one CTA, gallery-save own only, every \"Bileti göster\" to the ticket, payment return per D-12 6/7, notification entry, Friends, Fotoğraflar tab, the closed-session path, sign-up 16+, persona social menus, poster never a photo, relics, city geo. Proof on the own d12-* stack (p6-platform 6ed3da7e, 202): matrix 52/52, R4 / D-10 rows ui_d10 103/103, R96-1 1/1 (4/4 cells), auth 5/5, budget 3/3, airplane 4/4 + loaders 6/6, D-12 rows 48/48, unit D-12 17/17 (+ D-10 7/7, D-8 54/54, D-2 42/42, S-FEED 38/38, LANG 23/23), suite worktree 978/978; archive 966/978 = base 949/961 (same 12), behaviour 22/24 (only B2, declared) + 10/10, e2e 10/10 x2, narrow D-12 24/24, D-8 8/8, closed-sale 10/10, expo export EXIT 0 (archive and clean clone), frozen install exit 0 (yarn 1.22.22, clean clone), contrast min 4.82; 24 declared deviations, OQ-D12-1..24; new node D-12 +d-12, node pointer REVIEW-103; track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-202."
+    },
+    {
+      "at": "2026-10-23T02:57:22.000Z",
+      "kind": "JF027_P67MERGE_REVIEW101_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 101 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-101 verdict REPAIR_REQUIRED on JF027-P67-MERGE (Platform p67 c3b5fff3); the P67-MERGE node only (D-LEDGER-POINTERS-1), AE / global / S / D pointers kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-203."
     }
   ],
   "delegated_decision_policy": {
@@ -157462,6 +157640,76 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review102-20261022/INDEPENDENT_REVIEW_102.md"
+    },
+    {
+      "id": "D-027-P67MERGE-REVIEW101",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-10-23T02:57:22.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "AE",
+      "findings": [
+        {
+          "id": "R101-1",
+          "proposed_rating": "P2",
+          "title": "PACKET_C_RUNBOOK.md 0.3 (PC-OPS-6): auth_is_ops() also needs an active public.ops_identities_v1 row (V4: 2 rows) and is EXECUTE service_role only; the step names neither, its check SELECT public.auth_is_ops() is refused 42501 in the person's session, and a flagged aal2 account without the row gets OPS_MFA_SESSION_REQUIRED. Fix: add the ops_identities_v1 INSERT (as postgres) per named account and check with rpc/ops_get_session_authority_v1"
+        },
+        {
+          "id": "R101-2",
+          "proposed_rating": "P2",
+          "title": "PACKET_C_RUNBOOK.md 2.4 / 2.6 / 2.13: the gate steps name the decision items (G1, G3, G4-a/-b/-c) but carry no 'Owner decides here' marker and no continue / stop rule when the production output differs from the ruled values (36 / b69dec43 / 42 / 6 / 35, reproduced exactly on V4)"
+        },
+        {
+          "id": "R101-3",
+          "proposed_rating": "P2",
+          "title": "Gates 1, 3, 4 are given as JF-CLOSE-012/..., JF-CLOSE-009/..., JF-CLOSE-015/... paths relative to an unnamed evidence root, are not in the head export the runbook says every file comes from, and carry no hash pin (gate 2 is in tools/jf028e-edge/gates/ with its LF sha256). Fix: copy them next to gate 2 with pins, or name the root and pin"
+        },
+        {
+          "id": "R101-4",
+          "proposed_rating": "P3",
+          "title": "0.4 (PC-OPS-7): the 14 Stripe events are not listed (13 handled types + payment_intent.payment_failed) and 'live account' conflicts with §6.7 (test mode only at this head)"
+        },
+        {
+          "id": "R101-5",
+          "proposed_rating": "P3",
+          "title": "The sign-in settings note ('confirm an Auth config change on an issued token, exp - iat; ~10 min delay', S-DE-C OQ-SDE-C-23) is absent from PACKET_C_RUNBOOK.md"
+        },
+        {
+          "id": "R101-6",
+          "proposed_rating": "P3",
+          "title": "No expected wall-clock per section (only the 53a8d79a staging train time 10:27); measured local train 17:07 apply / 20:00 with gates"
+        },
+        {
+          "id": "R101-7",
+          "proposed_rating": "P4",
+          "title": "Runbook wording: 3.1's expected FAIL list (vault rows already PASS after 1.5; the paused reconcile cron row FAILs), 1.5's elided TARGET_* command, 1.4's missing CLI line, 198 creates a missing cron job active, 'previous release' of the functions unnamed, the vault check header vs the runbook positions, the client minimums vs e889147e / 5914f490"
+        },
+        {
+          "id": "R101-8",
+          "proposed_rating": "P4",
+          "title": "OQ-P67-9 characterised: the two unpinned refusals are 42501 auth_is_ops from the professional-application tables' policies on a direct SELECT (permission artefact, no client reads them); venue_layout_seats 63.6-69.4 ms x5 quiet (probe timeouts are load artefacts); client-shaped probers during the whole train: max wait 1.41 s (#193), 201 <= 1.12 s, 202 <= 1.04 s, nothing over 2 s"
+        },
+        {
+          "id": "R101-9",
+          "proposed_rating": "P4",
+          "title": "A direct UPDATE of storage.objects as the bare supabase_storage_admin role is refused 42501 (shared_media_quarantine_v1) since #169 (pre-existing train file); service_role / authenticated pass; confirm on hosted Storage in S-DE-D"
+        },
+        {
+          "id": "R101-10",
+          "proposed_rating": "P4",
+          "title": "Functions: platform_fee_bps 10000 is allowed by the CHECK but the Stripe adapter throws when the fee equals the amount; Cloudflare delete treats any 404 as already deleted without checking the error code"
+        },
+        {
+          "id": "R101-11",
+          "proposed_rating": "P4",
+          "title": "Outside the train: apps/web/app/auth/reset-password/page.tsx:25 falls back to the production project URL literal when NEXT_PUBLIC_SUPABASE_URL is unset (pre-existing, not in S-DE-A's list)"
+        },
+        {
+          "id": "R101-12",
+          "proposed_rating": "P4",
+          "title": "Mobile sign-up sends date_of_birth via toISOString() (UTC), so a UTC+ local midnight becomes the previous day and the server's 16-year rule can accept one day early (route to Mobile)"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review101-20261023/INDEPENDENT_REVIEW_101.md"
     }
   ],
   "scope_dispositions": [
@@ -157557,7 +157805,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-merge-20261022/TASK_RECORD_JF027_P67_MERGE.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review101-20261023/INDEPENDENT_REVIEW_101.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -267129,6 +267377,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "D-12 implemented (Mobile d12 6ff3f10c, IMPLEMENTED · awaiting review 103); new node D-12, node pointer REVIEW-103; track pointers and execution checkpoint unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-12-20261022/TASK_RECORD_JF027_D12.md"
+    },
+    {
+      "at": "2026-10-23T02:57:22.000Z",
+      "previous": "JF027_P67_MERGE_IMPLEMENTED_REVIEW_101_NEXT_P_c3b5fff3",
+      "current": "JF027_P67MERGE_REVIEW101_REPAIR_REQUIRED_P_c3b5fff3",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 101 of JF027-P67-MERGE at Platform p67 c3b5fff3: REPAIR_REQUIRED; P67-MERGE node pointer P67-R1; AE / global / S / D pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review101-20261023/INDEPENDENT_REVIEW_101.md"
     }
   ],
   "next_checkpoint": {
@@ -283859,5 +284115,8 @@
   "execution_checkpoint_before_20261022_p67_merge": "JF027_P6R1_REVIEW99_PASS_AWAITING_OWNER_ACCEPTANCE_P_6ed3da7e",
   "checkpoint_evidence_before_20261022_p67_merge": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review99-20261022/INDEPENDENT_REVIEW_99.md",
   "updated_at_before_20261022_p67_merge": "2026-10-22T17:22:55.000Z",
-  "updated_at_before_20261022_d_12": "2026-10-22T20:48:01.000Z"
+  "updated_at_before_20261022_d_12": "2026-10-22T20:48:01.000Z",
+  "execution_checkpoint_before_20261023_review101": "JF027_P67_MERGE_IMPLEMENTED_REVIEW_101_NEXT_P_c3b5fff3",
+  "checkpoint_evidence_before_20261023_review101": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p67-merge-20261022/TASK_RECORD_JF027_P67_MERGE.md",
+  "updated_at_before_20261023_review101": "2026-10-23T02:03:09.000Z"
 }
