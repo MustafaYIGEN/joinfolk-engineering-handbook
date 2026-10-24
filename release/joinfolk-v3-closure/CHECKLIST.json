@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-23T21:36:19.000Z",
+  "updated_at": "2026-10-24T00:06:31.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34087,6 +34087,13 @@
           "status": "OPEN",
           "reason": "S-PW-R2 implemented (Web spw d32e64f7 = 5914f490 + 9 commits) on Platform p8 163fddd9 (204): legal citations / placeholders / processors and the § 312g notice, the public account-deletion page, the DSA organizer identity block (gate; the fields need P9), Ops platform fee + paid-ticketing switch + audit detail (fallback), the P67 user search, sold_out / price mirrored, capacity NULL, local-date age, one Event type list, no third-party origin; S-PW -> IMPLEMENTED · awaiting review 109, S-PW node pointer -> REVIEW-109; track / global pointers and the execution checkpoint unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-204.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r2-20261023/TASK_RECORD_JF027_SPW_R2.md"
+        },
+        {
+          "at": "2026-10-24T00:06:31.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 109 of JF027-S-PW-R2 (Web spw d32e64f7): PASS. P1 0 · P2 0 · P3 4 · P4 4 (R109-1..8); every ruled S-PW-R2 item delivered and reproduced on the reviewer's own r109-* world (V4 #201 + 202..204 of 163fddd9) and clean clone; the four FLOW-FIXES defects fail before the fix (c364f071) and pass at HEAD; P3: the sign-up age refusal shown as 'server did not respond' at the local-date boundary, the seat-plan sold-out price not mirrored, one dark-mode contrast regression, pre-existing contrast debt on dashboard pages S-PW -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; S-PW node pointer -> S-PW-ACCEPT; track / global pointers and the execution checkpoint unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-204.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review109-20261024/INDEPENDENT_REVIEW_109.md"
         }
       ],
       "execution_subgates": [
@@ -54644,9 +54651,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2",
-        "status": "IMPLEMENTED · awaiting review 109",
-        "pointer": "REVIEW-109",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109",
+        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer": "S-PW-ACCEPT",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -54793,6 +54800,18 @@
           "record_sha256": "FA87E12B2B9336B181D3C91A7C59A8CD7EBD9C6808F5710FD1F9892EAA33F211",
           "next": "REVIEW-109",
           "see": "spw_r2_20261023_spwr2"
+        },
+        "node_before_20261024_review109": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2",
+        "status_before_20261024_review109": "IMPLEMENTED · awaiting review 109",
+        "pointer_before_20261024_review109": "REVIEW-109",
+        "reviewed_in_review109_20261024_review109": {
+          "at": "2026-10-24T00:06:31.000Z",
+          "verdict": "PASS",
+          "repair_items": [],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review109-20261024/INDEPENDENT_REVIEW_109.md",
+          "report_sha256": "72407C095162151AD87F5546EDCAAA1C0B4E0AF8E5D3C283200602ED5DF4C4AC",
+          "next": "S-PW-ACCEPT",
+          "see": "spw_independent_review109_20261024_review109"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -57410,6 +57429,125 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r2-20261023/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "review": "independent review 109 next",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-204"
+      },
+      "spw_independent_review109_20261024_review109": {
+        "at": "2026-10-24T00:06:31.000Z",
+        "date": "2026-10-24",
+        "packet": "JF027-REVIEW-109 (D track, Web; independent review of JF027-S-PW-R2)",
+        "node": "+review-109",
+        "review": "independent review 109 of JF027-S-PW-R2 at Web spw d32e64f7 (5914f490 + 9 commits) against the S-PW / S-PW-R1 / S-PW-R2 Step 0 rulings (recorded ids present; D-R102-RATINGS / D-SPW-R2-SCOPE and the earlier pending ids pending-record) and the Owner answers of the REVIEW-109 brief (9 commits; the V4 #201 rebuilt worlds; the DSA block as a declared plant; no Ops settings read; the signed-out mailto; implementer legal wording; OQ-SPW-R2-5 / -11 Platform; the prior 9/10 judged on the reviewer run)",
+        "brief": "C:/dev/jf-briefs/REVIEW-109.md (sha256 E61A97120F9CD6D1D95BA411B28DCF9EDC40678967EDEFEC6E5D6FAF3E64640D)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r2-20261023/TASK_RECORD_JF027_SPW_R2.md (sha256 FA87E12B2B9336B181D3C91A7C59A8CD7EBD9C6808F5710FD1F9892EAA33F211)",
+        "record_evidence_sha256": "CBF0197E7E63C51459139BDEED5F0BE296A115CAE09D1DBBD5597D90A194C139 (s-pw-r2-20261023/SHA256_EVIDENCE.txt)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review109-20261024/INDEPENDENT_REVIEW_109.md",
+        "report_sha256": "72407C095162151AD87F5546EDCAAA1C0B4E0AF8E5D3C283200602ED5DF4C4AC",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review109-20261024/FINDINGS_109.md",
+        "findings_sha256": "C42EDCA301F2EC0810D86C2AE5EFD7B107831E3781507B7171FA143A2DAEDC3F",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review109-20261024",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of S-PW, S-PW-R1, S-PW-R2 or reviews 100 / 102; 0 sub-agents (D-SUBAGENT-LIMIT); procedural AI-session independence, not an external professional audit",
+        "bound": {
+          "web": "spw-web d32e64f7f663f7dcfd898a8b8d1185580c9126a5 = 5914f4903f3688b2b6113cc5ded3818febd28245 + [8367659f SPWR2-LEGAL, c90e0a42 SPWR2-DELETE-PAGE, 4e3771b8 SPWR2-ORG-IDENTITY, 4a1b2662 SPWR2-OPS-FEE-SWITCH, 4b121fbd SPWR2-CONTRACTS, 6cb583db SPWR2-EVENT-TYPES, c364f071 SPWR2-NO-THIRD-PARTY, c0413632 SPWR2-FLOW-FIXES, d32e64f7 SPWR2-DOC]",
+          "record_sha256": "FA87E12B2B9336B181D3C91A7C59A8CD7EBD9C6808F5710FD1F9892EAA33F211",
+          "evidence_sha256": "CBF0197E7E63C51459139BDEED5F0BE296A115CAE09D1DBBD5597D90A194C139",
+          "platform": "p8-platform 163fddd9 (committed blobs; P8-R1 pre-addendum branch e5fae186 noted, not reviewed against)",
+          "world": "r109-* rebuilt: V4 #201 dump 875d4db1 + seeds + 202/203/204 (9c8418cf / 9e57340f / 093863da) as postgres"
+        },
+        "verdict": "PASS",
+        "repair_items": [],
+        "items": {
+          "step0": "recorded ids present in DECISIONS.md (204D2853); D-DESIGN-D11, D-SPW-SCOPE, D-LEGAL-DRAFT-1, D-R100-RATINGS, D-LEGAL-GATE-1, D-R102-RATINGS, D-SPW-R2-SCOPE, D-LEGAL-CITATIONS-1, D-EVENT-TYPES-1 pending-record as the briefs say",
+          "inputs": "web HEAD = 5914f490 + 9 yes; record sha match yes; evidence sha match yes; platform 163fddd9; world rebuilt yes; no real secret in evidence yes (storage base = the public project URL only)",
+          "scope": "9 commits web-only yes; tsc 0; eslint n/a (no ESLint in the repo; scanners / sweep = baseline)",
+          "legal": "grep 0 yes; placeholders 10/10 + none other yes; processors yes; 312g 4/4 yes; gate Yakinda 16/16 + bundle clean (12 sentences, 0 files) yes",
+          "deletion": "signed-in yes; blocked-by-host copy yes; deleted screen persists yes; signed-out mailto page yes (no data / retention line, R109-6); linked yes",
+          "identity": "planted host yes; personal none yes; real contract none + no placeholders yes (P3 needs P9)",
+          "ops": "fee bounds / reason / audit yes; detail fallback; switch off -> no price + no 'bilet gerekmez' yes; reservation not 'satis kapali' yes; search p_q + uuid yes; unreadable -> unknown after reload yes ('okunamiyor', R109-5)",
+          "contracts": "sold_out / price = 204 drops only when every product is exhausted; seat-plan sold-out keeps a price the Web drops (R109-2); capacity NULL yes; local-date yes (server UTC, R109-1); event-type single module yes",
+          "third_party": "origins 127.0.0.1:5970 (app), 127.0.0.1:5980 (web), 127.0.0.1:65109 (Supabase gateway), file:// (fixture posters); no Stripe; fonts self-hosted = Mobile hashes yes",
+          "regression": "vitest 996 (+11); node 669; public 130/131; builds yes; flows 9/9 + prior counted 9/10 (rerun after 00:00 UTC 10/10) + 10/10 + 8/8; four defects fail-before 4/4 on c364f071 (3/4 on 5914f490, DEF4 not present at base); contrast primary min 5.58, all text min 1.11; lighthouse 100; npm ci yes"
+        },
+        "findings": [
+          {
+            "id": "R109-1",
+            "proposed_rating": "P3",
+            "title": "At the local-date age boundary the Web admits the visitor, the server (UTC date) refuses with AGE_BELOW_MINIMUM 500, and the sign-up page says 'Sunucu yanit vermedi' (SignupPage.tsx:94)"
+          },
+          {
+            "id": "R109-2",
+            "proposed_rating": "P3",
+            "title": "Seat plan full with a product left: 204 answers sold_out true with a price; the Web shows 'Tukendi' without it (publicSaleState.ts:73, EventSharePage.tsx:274); the record's premise 'fully sold out = price null' is incomplete (OQ-SPW-R2-5)"
+          },
+          {
+            "id": "R109-3",
+            "proposed_rating": "P3",
+            "title": "FLOW-FIXES' eyebrow colour change on the Event definition panel drops dark-mode contrast from 4.17 to 1.88 (EventDefinitionPanel.css; the panel stays white in dark mode)"
+          },
+          {
+            "id": "R109-4",
+            "proposed_rating": "P3",
+            "title": "'No dashboard page below 4.5' holds for primary buttons (5.58) only: 66 pre-existing text failures remain (raw --accent buttons 3.62, chips 3.21/3.8, dark legacy panels 1.11); carry"
+          },
+          {
+            "id": "R109-5",
+            "proposed_rating": "P4",
+            "title": "The Ops settings unknown line reads 'okunamiyor ... kaynak yok' (not 'bilinmiyor') and prints the launch default beside it"
+          },
+          {
+            "id": "R109-6",
+            "proposed_rating": "P4",
+            "title": "The signed-out deletion page does not say which data is deleted or kept; the privacy page that would is gated 'Yakinda'"
+          },
+          {
+            "id": "R109-7",
+            "proposed_rating": "P4",
+            "title": "Harness: the prior battery's R87-1 row uses the local date while the app uses UTC days, so it fails 00:00-02:00 CEST"
+          },
+          {
+            "id": "R109-8",
+            "proposed_rating": "P4",
+            "title": "The brief's 'ESLint errors unchanged' does not apply: no ESLint in the repo; the repo's scanners and sweep used instead"
+          }
+        ],
+        "open_questions": [
+          "OQ-R109-1 (R109-1): map AGE_BELOW_MINIMUM / BIRTHDATE_* on sign-up to the age message (Web); should the server trigger use the visitor's local date (P9)?",
+          "OQ-R109-2 (R109-2): seat-plan sold-out with a server price: show it ('sold-out keeps the price') or not? (answers OQ-SPW-R2-5)",
+          "OQ-R109-3 (R109-4): is the contrast condition 'primary buttons >= 4.5' (met) or 'every text on every dashboard page' (66 pre-existing failures)?",
+          "OQ-R109-4 (R109-6): before the Play submission, privacy text final or the data / retention line on the signed-out deletion page"
+        ],
+        "answers_to_record_oqs": {
+          "OQ-SPW-R2-1": "needs P9: confirmed, no host business fields; get_event_share keys have no persona / organizer_identity",
+          "OQ-SPW-R2-2": "needs P9: confirmed, only the two setters are executable by authenticated; the table has no grants",
+          "OQ-SPW-R2-3": "needs P9 (anonymous intake); the mailto accepted for launch by the Owner",
+          "OQ-SPW-R2-4": "needs Owner (lawyer): implementer drafts marked lawyer to confirm",
+          "OQ-SPW-R2-5": "needs Owner; factual part answered: 204 drops the price only when every product is exhausted; a seat-plan sold-out keeps it (R109-2)",
+          "OQ-SPW-R2-6": "answered: switch off on 163fddd9 returns a price with public_cta none; the Web shows none; no Web change after P8-R1",
+          "OQ-SPW-R2-7": "needs P9 / P8-R1: detail fallback on 163fddd9; P8-R1 d45e93f7 (pre-addendum branch) adds detail as the last column, read by presence; confirm on the P8-R1 head",
+          "OQ-SPW-R2-8": "answered: Mobile still has its own list (app/(tabs)/event/[id].tsx:2356); it copies the module in D-13",
+          "OQ-SPW-R2-9": "needs Owner (store review of the joinfolk://host/transfer deep link)",
+          "OQ-SPW-R2-10": "answered: the global button change accepted by the Owner; 5.58 on every page with a primary Button",
+          "OQ-SPW-R2-11": "needs P9 (Platform: item10_cleanup_host_assets_v1 parses other subjects' URLs; runbook line for storage_base_url)"
+        },
+        "oq_spw_r2_counts": {
+          "answered": 3,
+          "needs_owner": 3,
+          "needs_p9": 5
+        },
+        "deviations_of_this_review": [
+          "DEV-R109-1: harness ported from s-pw-r2-20261023/scripts by renames only (_port_r109.sh; sources hashed in out/PORT_R109_SOURCES.txt); implementer authoring scripts moved to scripts/_not_run",
+          "DEV-R109-2: own rows r109/r109_checks.mjs + r109_run.sh (plumbing as the R2 harness, assertions the reviewer's), run on d32e64f7, 5914f490 and c364f071",
+          "DEV-R109-3: not counted and kept: the stack try on ports above 65535, the first world with the services on 'postgres'; one GoTrue signup probe (2010-10-23) landed in spww during the pipeline (wiped by the next world switch)",
+          "DEV-R109-4: the prior battery counted 9/10 at 22:16 UTC (R109-7) and rerun after 00:00 UTC, tagged prior_rerun; both kept",
+          "DEV-R109-5: DEF2 first tries hit a GoTrue 'fetch failed' right after a world switch (HEAD and c364f071); the tagged reruns are the counted DEF2 rows"
+        ],
+        "stacks": "r109-* (db 65100, GoTrue 65101, Storage 65103, PostgREST 65105, proxy 65109, function 65111, subnet 10.249.109.0/24; volumes r109-db / r109-files = byte copies of the stopped r102 volumes; worlds rebuilt from the V4 #201 dump + 202..204 of 163fddd9 as postgres) stopped, not removed",
+        "item_states": {
+          "S-PW": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE"
+        },
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -140943,6 +141081,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-PW-R2 brief; 0 sub-agents)",
       "reason": "S-PW-R2 implemented (Web spw d32e64f7 = 5914f490 + 9 commits) on Platform p8 163fddd9 (204): legal citations / placeholders / processors and the § 312g notice, the public account-deletion page, the DSA organizer identity block (gate; the fields need P9), Ops platform fee + paid-ticketing switch + audit detail (fallback), the P67 user search, sold_out / price mirrored, capacity NULL, local-date age, one Event type list, no third-party origin; S-PW -> IMPLEMENTED · awaiting review 109, S-PW node pointer -> REVIEW-109; track / global pointers and the execution checkpoint unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-204."
+    },
+    {
+      "at": "2026-10-24T00:06:31.000Z",
+      "kind": "JF027_SPW_REVIEW109_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 109 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-109 verdict PASS on JF027-S-PW-R2 (Web spw d32e64f7); the S-PW node only (D-LEDGER-POINTERS-1), every pointer and the execution checkpoint kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-204."
     }
   ],
   "delegated_decision_policy": {
@@ -160254,6 +160402,56 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review106-20261023/INDEPENDENT_REVIEW_106.md"
+    },
+    {
+      "id": "D-027-SPW-REVIEW109",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "at": "2026-10-24T00:06:31.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "D",
+      "findings": [
+        {
+          "id": "R109-1",
+          "proposed_rating": "P3",
+          "title": "At the local-date age boundary the Web admits the visitor, the server (UTC date) refuses with AGE_BELOW_MINIMUM 500, and the sign-up page says 'Sunucu yanit vermedi' (SignupPage.tsx:94)"
+        },
+        {
+          "id": "R109-2",
+          "proposed_rating": "P3",
+          "title": "Seat plan full with a product left: 204 answers sold_out true with a price; the Web shows 'Tukendi' without it (publicSaleState.ts:73, EventSharePage.tsx:274); the record's premise 'fully sold out = price null' is incomplete (OQ-SPW-R2-5)"
+        },
+        {
+          "id": "R109-3",
+          "proposed_rating": "P3",
+          "title": "FLOW-FIXES' eyebrow colour change on the Event definition panel drops dark-mode contrast from 4.17 to 1.88 (EventDefinitionPanel.css; the panel stays white in dark mode)"
+        },
+        {
+          "id": "R109-4",
+          "proposed_rating": "P3",
+          "title": "'No dashboard page below 4.5' holds for primary buttons (5.58) only: 66 pre-existing text failures remain (raw --accent buttons 3.62, chips 3.21/3.8, dark legacy panels 1.11); carry"
+        },
+        {
+          "id": "R109-5",
+          "proposed_rating": "P4",
+          "title": "The Ops settings unknown line reads 'okunamiyor ... kaynak yok' (not 'bilinmiyor') and prints the launch default beside it"
+        },
+        {
+          "id": "R109-6",
+          "proposed_rating": "P4",
+          "title": "The signed-out deletion page does not say which data is deleted or kept; the privacy page that would is gated 'Yakinda'"
+        },
+        {
+          "id": "R109-7",
+          "proposed_rating": "P4",
+          "title": "Harness: the prior battery's R87-1 row uses the local date while the app uses UTC days, so it fails 00:00-02:00 CEST"
+        },
+        {
+          "id": "R109-8",
+          "proposed_rating": "P4",
+          "title": "The brief's 'ESLint errors unchanged' does not apply: no ESLint in the repo; the repo's scanners and sweep used instead"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review109-20261024/INDEPENDENT_REVIEW_109.md"
     }
   ],
   "scope_dispositions": [
@@ -270017,6 +270215,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "S-PW-R2 (Web spw d32e64f7, IMPLEMENTED · awaiting review 109; S-PW node pointer REVIEW-109); execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r2-20261023/TASK_RECORD_JF027_SPW_R2.md"
+    },
+    {
+      "at": "2026-10-24T00:06:31.000Z",
+      "previous": "JF027_P8LIVE_REVIEW106_PASS_AWAITING_OWNER_ACCEPTANCE_P_163fddd9",
+      "current": "JF027_P8LIVE_REVIEW106_PASS_AWAITING_OWNER_ACCEPTANCE_P_163fddd9",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 109 of JF027-S-PW-R2 at Web spw d32e64f7: PASS; S-PW node pointer S-PW-ACCEPT; execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review109-20261024/INDEPENDENT_REVIEW_109.md"
     }
   ],
   "next_checkpoint": {
@@ -286776,5 +286982,6 @@
   "execution_checkpoint_before_20261023_review106": "JF027_P8_LIVE_IMPLEMENTED_REVIEW_106_NEXT_P_163fddd9",
   "checkpoint_evidence_before_20261023_review106": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p8-live-20261023/TASK_RECORD_JF027_P8_LIVE.md",
   "updated_at_before_20261023_review106": "2026-10-23T18:10:37.000Z",
-  "updated_at_before_20261023_spwr2": "2026-10-23T18:45:02.000Z"
+  "updated_at_before_20261023_spwr2": "2026-10-23T18:45:02.000Z",
+  "updated_at_before_20261024_review109": "2026-10-23T21:36:19.000Z"
 }

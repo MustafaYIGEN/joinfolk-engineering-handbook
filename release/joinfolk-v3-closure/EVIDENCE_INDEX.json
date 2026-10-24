@@ -84333,6 +84333,33 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; independent review 109 pending; stack on p8 163fddd9 with worlds rebuilt on P7's V4 #201 dump (seeded at #201); the identity block \"on\" shown only with a planted answer; legal texts are drafts (D-LEGAL-DRAFT-1); local stack only, no staging; PRODUCTION NOT_APPLIED for migrations 121-204"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW109-20261024",
+      "class": "INDEPENDENT_REVIEW+CLEAN_CLONE_GATES+OWN_STACK_E2E+OWN_SCREENSHOTS+OWN_CONTRAST+OWN_LIGHTHOUSE+DIAGNOSTICS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review109-20261024/INDEPENDENT_REVIEW_109.md",
+      "sha256": "72407C095162151AD87F5546EDCAAA1C0B4E0AF8E5D3C283200602ED5DF4C4AC",
+      "observed_at": "2026-10-24T00:06:31.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review109-20261024/scripts (the S-PW-R2 harness ported by renames, _port_r109.sh, sources hashed in out/PORT_R109_SOURCES.txt: stack/stack_up.sh spww, world/world_spwr2.sh base + seed + chain + build2 + storagebase, proof_all.sh d32e64f (npm ci, proof_gates.sh, e2e/gates_web.sh, servers.sh, fn_up.sh, run_all.sh flows, run_spw.sh prior + spw + r2, e2e/lighthouse.sh), the prior rerun after 00:00 UTC; own: r109/r109_checks.mjs + r109_run.sh on d32e64f7, 5914f490 and c364f071 (DEF1-4, OPSRELOAD, MIXED, SOLDSEAT, SOLDPROD, AGE, IDENT, NETALL, LEGALWEB, CONTRAST), the bundle sentence grep, the secret scan, the storage-base check, the 204 sold-out reads; ledger_review109.py --dry-run first); logs under C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review109-20261024/logs and C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review109-20261024/out",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R2 at Web spw d32e64f7 (5914f490 + 9 commits); own disposable stack r109-* (stopped, not removed); spw-web, p8-platform (163fddd9 blobs only), d12-mobile / final-integrated-mobile-v1 read only; other sessions stacks (p8-db, spw-*, r10x-*) not touched",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_109.md": "C42EDCA301F2EC0810D86C2AE5EFD7B107831E3781507B7171FA143A2DAEDC3F",
+        "VERDICT_R109.json": "A5A374F33BE09385398B57E8C172D362735F3E67119D1E9B1D50BFFC62E55DF4",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": [
+        "procedural AI-session independence (clean session, 0 sub-agents), not an external professional or legal review",
+        "legal texts read for the ruled content, not for legal sufficiency",
+        "the DSA 'on' state exists only as a plant",
+        "the P8-R1 head was not reviewed (163fddd9 as ruled)",
+        "CONTRAST routes = those reachable from the two navigations + fixed routes (24 distinct), not every parameterised route",
+        "the account-deletion function served by local Deno, reached through Playwright forwarding, as the implementer did"
+      ]
     }
   ],
   "source_references": [
@@ -84825,7 +84852,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P8LIVE_REVIEW106_PASS_AWAITING_OWNER_ACCEPTANCE_P_163fddd9",
-  "updated_at": "2026-10-23T21:36:19.000Z",
+  "updated_at": "2026-10-24T00:06:31.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -85101,5 +85128,6 @@
   "updated_at_before_20261023_review107": "2026-10-23T15:44:41.000Z",
   "updated_at_before_20261023_review106": "2026-10-23T18:10:37.000Z",
   "execution_checkpoint_before_20261023_review106": "JF027_P8_LIVE_IMPLEMENTED_REVIEW_106_NEXT_P_163fddd9",
-  "updated_at_before_20261023_spwr2": "2026-10-23T18:45:02.000Z"
+  "updated_at_before_20261023_spwr2": "2026-10-23T18:45:02.000Z",
+  "updated_at_before_20261024_review109": "2026-10-23T21:36:19.000Z"
 }
