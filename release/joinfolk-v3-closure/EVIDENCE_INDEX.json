@@ -84497,6 +84497,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; review 110 follows; local disposable database only (Baseline V4, container p9-db); no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–205"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-REVIEW110-20261025",
+      "class": "INDEPENDENT_REVIEW+OWN_V4_CHAINS_FULL_DRIFT+028E_BEFORE_AFTER_OPERATOR_STEPS+FULL_PLANT_SET+LOCK_PROBE+BEHAVIOUR_BATTERY+OWN_SQL_ROWS_FAILS_BEFORE+REAL_PG_CRON+CLEAR_BINDINGS+SEAT_PLAN_CASE+FUNCTION_TESTS+CONTRACTS+TIMING+RUNBOOK_READ+GATE_BOX_PLANTS+LEDGER_DIFF",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review110-20261024/INDEPENDENT_REVIEW_110.md",
+      "sha256": "26FCCFE422804E16AC2B2B2998339251219E59661BD18C8E6DE523DE1F7277A1",
+      "observed_at": "2026-10-24T23:01:46.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review110-20261024/scripts (h/lib.sh, chains_r110.sh, stack2_r110.sh, proof_b_r110.sh, operator_steps_local_r110.sh, battery_behaviour_r110.sh, fn_contracts_r110.sh, proof_c_r110.sh, r110_own_block.sql, r110_cross.sh, fails_before_p9_reused.sql; the Platform tools load_baseline.sh / chain.sh / apply_022s_migration.sh / 028E / plants / lock probe / gate_box plants_r104.py from the HEAD LF export; ledger_review110.py --dry-run first); logs under C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review110-20261024/out",
+      "exit_code": 0,
+      "scope": "JF027-P9 at Platform p9 f492fc5a; own disposable stacks r110-db / r110-db2 (stopped, not removed); p9-platform worktree read only; other sessions stacks not touched",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_110.md": "F425B97AF81FE9771BD4C6C28CFA06D3FEDE77746D6B95DF333E2AB661625733",
+        "VERDICT_R110.json": "3B9BD14F8ADB3571E6FDCD02D7983AE6E6426A6D45718958C8C58BB5A0578369",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Local disposable containers r110-db / r110-db2 (Baseline V4, Postgres 17.6 supabase image) only; pg_net queued, never sent; Stripe and Expo not contacted; no live key; production and staging untouched; the implementer's p9-db ran during the reviewer's runs (not touched); procedural AI-session independence, not an external audit"
     }
   ],
   "source_references": [
@@ -84988,8 +85008,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_IMPLEMENTED_REVIEW_110_NEXT_P_f492fc5a",
-  "updated_at": "2026-10-24T20:28:03.000Z",
+  "execution_checkpoint": "JF027_P9_REVIEW110_REPAIR_REQUIRED_P_f492fc5a",
+  "updated_at": "2026-10-24T23:01:46.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -85276,5 +85296,7 @@
   "updated_at_before_20261024_s_de_c_b": "2026-10-24T09:19:09.000Z",
   "updated_at_before_20261024_s_de_c_b_filed": "2026-10-24T10:02:29.000Z",
   "updated_at_before_20261024_p9": "2026-10-24T14:02:42.000Z",
-  "execution_checkpoint_before_20261024_p9": "JF027_P8R1_REVIEW108_PASS_AWAITING_OWNER_ACCEPTANCE_P_c14254f6"
+  "execution_checkpoint_before_20261024_p9": "JF027_P8R1_REVIEW108_PASS_AWAITING_OWNER_ACCEPTANCE_P_c14254f6",
+  "updated_at_before_20261025_review110": "2026-10-24T20:28:03.000Z",
+  "execution_checkpoint_before_20261025_review110": "JF027_P9_IMPLEMENTED_REVIEW_110_NEXT_P_f492fc5a"
 }
