@@ -84439,6 +84439,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "staging only; Edge logs not readable (token scope); Ops RPCs not exercisable (no Ops aal2 session, S-OPS-2); push delivery off on staging (D-SDE-D-PUSH-1); implementer self-check; PRODUCTION NOT_APPLIED for migrations 121–204"
+    },
+    {
+      "evidence_id": "EV-JF027-S-DE-C-B-20261024",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-c-b-20261024/TASK_RECORD_JF027_S_DE_C_B.md",
+      "sha256": "A2BB4B373B59E1281F50CA9505A9AB429490A0E74739723882C308CBB386D008",
+      "observed_at": "2026-10-24T10:02:29.000Z",
+      "status": "BUILD 34 READY · device run 2 pending",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "s-de-c-b-20261024/scripts: ro_state.sql, seed_sdecb.sql (dry run first), eas_run.py (eas-cli 18.7.0 env:list / build / build:view), eas_submission_status.py, adb_type_secret.py (emulator smoke), psql_run.sh, row10_revoke_a.sql, paid_switch.sql, row38_manager.sql, secret_scan.py, hash_evidence.py, ledger_sdecb.py (--dry-run first); psql 17.11 (docker postgres:17)",
+      "exit_code": 0,
+      "scope": "JF027-S-DE-C-B (build)",
+      "verdict": "BUILD 34 READY · device run 2 pending",
+      "files": {
+        "TASK_RECORD_JF027_S_DE_C_B.md": "A2BB4B373B59E1281F50CA9505A9AB429490A0E74739723882C308CBB386D008",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "staging only; the device run is the Owner's (D-SDE-C-DEVICE); smoke on the Android emulator only; push off on staging (D-SDE-D-PUSH-1); PRODUCTION NOT_APPLIED for migrations 121–204"
     }
   ],
   "source_references": [
@@ -84931,7 +84950,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P8R1_REVIEW108_PASS_AWAITING_OWNER_ACCEPTANCE_P_c14254f6",
-  "updated_at": "2026-10-24T09:19:09.000Z",
+  "updated_at": "2026-10-24T10:02:29.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -85214,5 +85233,6 @@
   "updated_at_before_20261024_review108": "2026-10-24T00:48:45.000Z",
   "execution_checkpoint_before_20261024_review108": "JF027_P8_R1_REPAIRED_REVIEW_108_NEXT_P_c14254f6",
   "updated_at_before_20261024_records_1": "2026-10-24T07:48:45.000Z",
-  "updated_at_before_20261024_s_de_d": "2026-10-24T08:29:40.000Z"
+  "updated_at_before_20261024_s_de_d": "2026-10-24T08:29:40.000Z",
+  "updated_at_before_20261024_s_de_c_b": "2026-10-24T09:19:09.000Z"
 }
