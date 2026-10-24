@@ -84420,6 +84420,25 @@
         "SHA256_EVIDENCE.txt": "written after this record"
       },
       "limitations": "records session; read-only on every repository (rev-parse / log / show only); no database, no build, no test re-run; the reviews' results are quoted, not reproduced; procedural AI-session independence, not an external audit; PRODUCTION NOT_APPLIED for migrations 121–204"
+    },
+    {
+      "evidence_id": "EV-JF027-S-DE-D-20261024",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-d-20261024/TASK_RECORD_JF027_S_DE_D.md",
+      "sha256": "4E79F806D6C63A10C02BD5A344AEFE069776E1C41DD14EF9E632B64C1A3AE22A",
+      "observed_at": "2026-10-24T09:19:09.000Z",
+      "status": "DONE",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "s-de-d-20261024/scripts: train_sded.sh (apply_022s_migration.sh 202-204), staging_item10_host_revert.sql, vault_*.sql, op_settings.sql, cron_activate.sql, PACKET_C_VAULT_CHECK.sql, RELEASE_PREFLIGHT_028E.sql, runbook 3.5 schedule scripts, fn_secrets_envfile.py, boot_probe.py, order_flow.py, pay_4242.cjs, paid_switch.py/.sql, token_lifetime.py, residue_cleanup.sql (dry run first), ops_identity.sql, secret_scan.py, ledger_sded.py (--dry-run first); supabase CLI 2.116.0 (functions deploy / secrets); psql / pg_dump 17.11 (docker postgres:17)",
+      "exit_code": 0,
+      "scope": "JF027-S-DE-D (staging at 204, functions c14254f6)",
+      "verdict": "DONE",
+      "files": {
+        "TASK_RECORD_JF027_S_DE_D.md": "4E79F806D6C63A10C02BD5A344AEFE069776E1C41DD14EF9E632B64C1A3AE22A",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "staging only; Edge logs not readable (token scope); Ops RPCs not exercisable (no Ops aal2 session, S-OPS-2); push delivery off on staging (D-SDE-D-PUSH-1); implementer self-check; PRODUCTION NOT_APPLIED for migrations 121–204"
     }
   ],
   "source_references": [
@@ -84912,7 +84931,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P8R1_REVIEW108_PASS_AWAITING_OWNER_ACCEPTANCE_P_c14254f6",
-  "updated_at": "2026-10-24T08:29:40.000Z",
+  "updated_at": "2026-10-24T09:19:09.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -85194,5 +85213,6 @@
   "execution_checkpoint_before_20261024_p8_r1": "JF027_P8LIVE_REVIEW106_PASS_AWAITING_OWNER_ACCEPTANCE_P_163fddd9",
   "updated_at_before_20261024_review108": "2026-10-24T00:48:45.000Z",
   "execution_checkpoint_before_20261024_review108": "JF027_P8_R1_REPAIRED_REVIEW_108_NEXT_P_c14254f6",
-  "updated_at_before_20261024_records_1": "2026-10-24T07:48:45.000Z"
+  "updated_at_before_20261024_records_1": "2026-10-24T07:48:45.000Z",
+  "updated_at_before_20261024_s_de_d": "2026-10-24T08:29:40.000Z"
 }

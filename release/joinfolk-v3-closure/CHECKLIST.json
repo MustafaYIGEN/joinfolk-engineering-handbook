@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-24T08:29:40.000Z",
+  "updated_at": "2026-10-24T09:19:09.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34115,6 +34115,13 @@
           "status": "OPEN",
           "reason": "JF027-RECORDS-1 recorded (75 Owner decisions): P8-LIVE (+R1, addendum 1) ACCEPTED (Owner) at Platform p8 c14254f6 = the Packet C Platform head (#45-#204); S-PW (+R1, R2) ACCEPTED at Web d32e64f7; Mobile minimum 7238b028 -> 5d781858 (D-10, D-8-R4 folded); D-12 chain REPAIRED · awaiting D-13, pointer D-13; G6 -> D-G6-MINIMUMS-17 (NOT_DONE); nodes D-13 / P9 / S-DE-D / RECORDS-1; AE -> S-DE-D, D -> D-13; global / S unchanged; task status unchanged; PRODUCTION NOT_APPLIED for migrations 121–204.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-1-20261024/TASK_RECORD_JF027_RECORDS_1.md"
+        },
+        {
+          "at": "2026-10-24T09:19:09.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-S-DE-D (0 sub-agents; Owner addenda 1-3): staging otzfwilsiqrvbpcyahuv rehearsed the accepted Packet C Platform head p8 c14254f6 (PACKET_C_RUNBOOK DB and function steps, staging values). Preflight: head #201, item10 staging patch reverted (= 202 pre-image), pre dump 784D7EAD0303D1A5; vault 6 entries (joinfolk_payments_reconcile_secret created); #202 / #203 / #204 applied 3/3, 0 stops, 0 warnings, 00:17, head 20270221120000, 160 rows after #44, 204 DEBD1019…; payment mode test (1 test binding kept), paid ticketing on, fee 0, storage_base_url = the staging URL; 13/13 functions from c14254f6 (--import-map) v4, 9 secrets incl. dual webhook secrets, no PAYMENT_ENV_MISMATCH; runbook 3.5 jobs 13/14; jobs payments_reconcile_15m / payments_expire_orders_15m active (08:34:26Z); 028E at 204: PASS 121, FAIL 1 ruled PASS for staging (D-SDE-D-PUSH-1, pending record), MANUAL 2; reconcile ticks succeeded, planted app-flow order expired 09:15:00Z; token exp-iat 3600 (OQ-SDE-C-23 closed); paid smoke: order 8b23732e paid via Connect evt_1UU0ajLmP3okkYXDyJ8HPSuA, ticket 78ed63db; switch off -> no price, PAID_TICKETING_OFF; restored; residue removed (Minimal: 9 Events, 1 PII photo); Ops identities 2 rows, no flag / MFA (S-OPS-2); post dump 74DD7096972D4C6D. Node S-DE-D -> DONE · staging at 204 / functions c14254f6, pointer S-DE-C-B; S pointer -> S-DE-C-B; PRODUCTION NOT_APPLIED for migrations 121–204.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-d-20261024/TASK_RECORD_JF027_S_DE_D.md"
         }
       ],
       "execution_subgates": [
@@ -58088,9 +58095,9 @@
         "production": "PRODUCTION NOT_APPLIED for migrations 121–204"
       },
       "s_de_d_20261024_records_1": {
-        "node": "S-DE-D",
-        "status": "RULED · brief pending",
-        "pointer": "S-DE-D",
+        "node": "S-DE-D +s-de-d",
+        "status": "DONE · staging at 204 / functions c14254f6",
+        "pointer": "S-DE-C-B",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -58108,12 +58115,86 @@
           "build 34 may be cut from Mobile 3eccd110 for the internal TestFlight only; device run 2 (D-13-MODEL §5: D-13 after S-DE-D and the build-34 device run)",
           "vault entry joinfolk_payments_reconcile_secret and the 204 jobs (payments_reconcile_15m, payments_expire_orders_15m) on staging; Stripe Connect endpoint (PC-OPS-7 staging half exists)"
         ],
-        "brief": "pending (the brief's status text)",
+        "brief": "C:/dev/jf-briefs/S-DE-D.md (sha256 8F702A27C8075B8D3343A5276F3DEE9EC5D2BB3EACDF95A27AA98773C228BF4D)",
         "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-1-20261024/TASK_RECORD_JF027_RECORDS_1.md",
         "record_sha256": "6B217B12747556A5D51EFA8C4D5378AC2345F15E5194242ABA10E9DE28B1DE8F",
         "evidence_id": "EV-JF027-RECORDS-1-20261024",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–204",
-        "note_brief_on_disk_20261024_records_1": "at record time C:/dev/jf-briefs/S-DE-D.md exists (SHA-256 8F702A27C8075B8D3343A5276F3DEE9EC5D2BB3EACDF95A27AA98773C228BF4D) and a first S-DE-D run stopped at its input check before any staging command (C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-d-20261024/BLOCKED_S_DE_D.md, SHA-256 C546AAAFE3C9846E4D3143AC312FBC8DB527C897C33616BF182D6A26B87A77A6: missing secret JOINFOLK_PAYMENT_RETURN_BASE_URL_STAGING, secret-name aliases); status written as the brief says"
+        "note_brief_on_disk_20261024_records_1": "at record time C:/dev/jf-briefs/S-DE-D.md exists (SHA-256 8F702A27C8075B8D3343A5276F3DEE9EC5D2BB3EACDF95A27AA98773C228BF4D) and a first S-DE-D run stopped at its input check before any staging command (C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-d-20261024/BLOCKED_S_DE_D.md, SHA-256 C546AAAFE3C9846E4D3143AC312FBC8DB527C897C33616BF182D6A26B87A77A6: missing secret JOINFOLK_PAYMENT_RETURN_BASE_URL_STAGING, secret-name aliases); status written as the brief says",
+        "node_before_20261024_s_de_d": "S-DE-D",
+        "status_before_20261024_s_de_d": "RULED · brief pending",
+        "pointer_before_20261024_s_de_d": "S-DE-D",
+        "brief_before_20261024_s_de_d": "pending (the brief's status text)",
+        "s-de-d": {
+          "at": "2026-10-24T09:19:09.000Z",
+          "date": "2026-10-24",
+          "packet": "JF027-S-DE-D (S track): staging to the Packet C Platform head (202-204, functions c14254f6, payment env test, dual webhook secrets, cron activation, token lifetime, residue cleanup)",
+          "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT); staging-only credentials",
+          "owner_addenda": [
+            "1: OQ-SDE-D-1 six secret-name aliases equivalent; return base appended (http://localhost:5173, S-DE-A value); pending-record covers the 4 RECORDS-1 ids",
+            "2: run runbook 3.5 schedules; NOTIFICATION_DELIVERY_MODE non-sending mode (local_sink is refused on hosted: LOCAL_SINK_FORBIDDEN_FOR_LIVE_PROJECT)",
+            "3: outcomes:last_24h ruled PASS for staging (D-SDE-D-PUSH-1; real gate for production, PC-POST-1); P9 item PUSH-STAGING-1; delivery mode unset again",
+            "step 10 scope: Minimal (Owner answer)"
+          ],
+          "step0": "24/24 ids in DECISIONS.md at ledger time (the 4 pending-record ids were recorded by RECORDS-1 during the run)",
+          "platform_source": "p8-platform c14254f6c3ea33d2b67c55aed447a534b2056126 (LF archive; 202/203/204 pins match; gates 4 OK; contract test 38/38)",
+          "migrations": "202 7.388 s, 203 3.732 s, 204 5.122 s; committed attempt 1; stops 0; warnings 0 (3 documented 25001); 00:17; head 20270221120000; 160 after #44; 204 DEBD1019ED6903A71A108EC69EC177DEAF2D171FCC2D199633691B33BB503F69",
+          "preflight": {
+            "head": "20270218120000 (#201)",
+            "pre_dump_sha256": "784D7EAD0303D1A57782263D4448F6FEC0C4140EF6F92BF80F8DDCC028BA2D2E",
+            "backup_sha256": "942F9AC563AC9D0C6D71D9440C0933F0FBFD461A93216D15442F1F3B4AF3B25E",
+            "item10_patch_reverted": "yes (3de1e767… = 202 pre-image)"
+          },
+          "vault": "joinfolk_payments_reconcile_secret created (value = the function secret, DEV-SDE-D-2); joinfolk_shared_media_deletion_secret + joinfolk_transactional_email_secret created (runbook 1.5); joinfolk_project_url once; PACKET_C_VAULT_CHECK 9/9 true (twice)",
+          "operator": "payment_livemode false (test; 1 test binding kept); paid_ticketing_enabled true; platform_fee_bps 0; storage_base_url = staging URL; jobs 11 / 12 active 08:34:26Z; jobs 1/4/8/9/10 untouched; runbook 3.5 jobs 13 (deletion worker) / 14 (orphan sweep) active",
+          "functions": "13/13 from c14254f6 (--use-api --import-map supabase/functions/deno.json), v4, verify_jwt = config.toml; secrets 9 set (JOINFOLK_PAYMENT_ENVIRONMENT=test, STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET platform, STRIPE_CONNECT_WEBHOOK_SECRET Connect, JOINFOLK_PAYMENT_RETURN_BASE_URL, PAYMENTS_RECONCILE_SECRET, CLOUDFLARE_*); digests match 12/12; boot probes 9, 0 x 503 / PAYMENT_ENV_MISMATCH; Edge logs 403 (token scope, S-OPS-2)",
+          "028e_204": "first run PASS 118 / FAIL 3 / MANUAL 3; final PASS 121 / FAIL 1 (outcomes:last_24h: FAIL · ruled PASS for staging, D-SDE-D-PUSH-1) / MANUAL 2",
+          "reconcile": "jobs payments_expire_orders_15m / payments_reconcile_15m succeeded at 08:45, 09:00, 09:15Z; payments-reconcile dispatches delivered; planted stale order 705640f1 (created by the app flow, create_commerce_order_v2 as user+4, no SQL; plant declared) and the off-check order 27ca5164 expired by the 09:15:00Z tick; expired pending 0",
+          "token": "exp - iat 3600 on an issued token; refresh 200; no 429 (OQ-SDE-C-23 closed)",
+          "paid_smoke": "order 8b23732e paid 08:46:20Z via the Connect webhook (evt_1UU0ajLmP3okkYXDyJ8HPSuA applied), attempt succeeded fee 0, ticket 78ed63db valid; public state tickets / 300 EUR / sold_out false, feed price 300 EUR; switch off (postgres UPDATE, DEV-SDE-D-10): public_cta none, price null, feed price null, checkout 409 PAID_TICKETING_OFF; restored true",
+          "cleanup": "Minimal (Owner answer): 9 Events (Hahah 85af6706, Demiz 80209d85, Babana 5322f104, Aznn 293b48bc + 5 soft-deleted drafts 1f097773 / 9e98e2d1 / cd471b86 / ff648d32 / 5fa372fb), event_media 0dce1c8a (Owner personal photo, D-SDE-PII), 1 participant row; 6 storage objects deleted by the governed worker (job 13); seeded Events 5dec..01-06, orders, tickets kept; 48th user: 3 of 48 never signed in (note, not changed)",
+          "ops": "ops_identities_v1 2 active rows (b69dec43 user+2, 4593bdf3 user+18), plane flag none, verified MFA factors 0; ops_get_session_authority_v1 as user+2 -> 400 OPS_MFA_SESSION_REQUIRED (S-OPS-2 provisions)",
+          "post": {
+            "post_dump_sha256": "74DD7096972D4C6DFD5A3C4C92498DA945123520F617C21C3853EEC73440F58B",
+            "row_counts": "events 624 -> 615, event_media 103 -> 102, commerce_orders 75 -> 78, payment_attempts 38 -> 41, tickets 238 -> 239, user_profiles 48 -> 48, auth.users 48 -> 48, host_payment_accounts 1 -> 1 (every change explained in the record)"
+          },
+          "deviations": [
+            "DEV-SDE-D-1: Step 0 pending-record extended to D-LIVE-1 / D-RECONCILE-SCHEDULE-1 / D-SDE-C-SECRETS (Owner addendum 1; recorded by RECORDS-1 during the run)",
+            "DEV-SDE-D-2: reconcile vault value = the existing STAGING_FN_PAYMENTS_RECONCILE_SECRET (32 random bytes, S-DE-A) so vault = function secret = staging.env",
+            "DEV-SDE-D-3: storage_base_url set after #202 (table created by 202); staging URL where runbook 3.4 expects NULL",
+            "DEV-SDE-D-4: cron activation after the function deploy (runbook 3.6 order with its vault re-check)",
+            "DEV-SDE-D-5: two absent Edge vault entries created (runbook 1.5)",
+            "DEV-SDE-D-6: boot check by response codes (no health / version path); Edge logs 403",
+            "DEV-SDE-D-7: extra full -Fc backup (runbook 1.1), outside the evidence",
+            "DEV-SDE-D-8: runbook 3.5 event-cancel fan-out script not run (it recreates job 10, kept untouched; job 10 already correct)",
+            "DEV-SDE-D-9: NOTIFICATION_DELIVERY_MODE=local_sink 08:39-08:44Z (Owner addendum 2), unset again (addendum 3) - CLOSED",
+            "DEV-SDE-D-10: paid-ticketing switch as a postgres UPDATE (no Ops aal2 session until S-OPS-2), no audit row written"
+          ],
+          "open_questions": [
+            "OQ-SDE-D-1",
+            "OQ-SDE-D-2",
+            "OQ-SDE-D-3",
+            "OQ-SDE-D-4",
+            "OQ-SDE-D-5",
+            "OQ-SDE-D-6",
+            "OQ-SDE-D-7"
+          ],
+          "pending_record": [
+            "OQ-SDE-D-1 (secret name aliases, Owner addendum 1)",
+            "D-SDE-D-PUSH-1 (outcomes:last_24h PASS-for-staging, Owner addendum 3 (a))",
+            "PUSH-STAGING-1 (P9 item: delivery mode allowlist, Owner addendum 3 (c))",
+            "step 10 scope \"Minimal\" (Owner answer 2026-10-24)"
+          ],
+          "note_phase_b": "build 34 from 3eccd110 runs against this staging (S-DE-C phase B)",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-d-20261024/TASK_RECORD_JF027_S_DE_D.md",
+          "record_sha256": "4E79F806D6C63A10C02BD5A344AEFE069776E1C41DD14EF9E632B64C1A3AE22A",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-d-20261024/SHA256_EVIDENCE.txt",
+          "evidence_sha256": "written after this ledger write (hash in the bridge)",
+          "evidence_id": "EV-JF027-S-DE-D-20261024",
+          "g6": "unchanged",
+          "accepted_heads": "unchanged",
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–204"
+        }
       },
       "records_1_20261024_records_1": {
         "node": "RECORDS-1",
@@ -141835,6 +141916,16 @@
       "change_request": "none",
       "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-1 brief, RECORDS SESSION): D-P8-OWNER-ACCEPTANCE, D-SPW-OWNER-ACCEPTANCE, D-10-OWNER-ACCEPTANCE, D-8-R4-OWNER-ACCEPTANCE, D-G6-MINIMUMS-17, D-OQ-D8-BATCH-1, D-10-PARALLEL, D-DESIGN-D11, D-DESIGN-D12, D-SOCIAL-MODEL-1, D-SDE-C-PHASES, D-SDE-C-DEVICE, D-SDE-C-SECRETS, D-SDE-C-RATINGS, D-CLOSED-SALE-1D, D-R96-RATINGS, D-R97-RATINGS, D-R103-RATINGS, D-CAPACITY-1, D-R105-RATINGS, D-DRAFT-COVER-1, D-BRIDGE-HONESTY-1, D-R107-RATINGS, D-OWNER-QUEUE-D12, D-R100-RATINGS, D-LEGAL-GATE-1, D-LEGAL-DRAFT-1, D-SPW-SCOPE, D-R102-RATINGS, D-SPW-R2-SCOPE, D-LEGAL-CITATIONS-1, D-REVIEW-ACCOUNT-1, D-STORE-READY-1, D-PRICING-LAUNCH-1, D-R109-RATINGS, D-OWNER-QUEUE-SPW, D-LIVE-1, D-RECONCILE-SCHEDULE-1, D-FEE-REFUND-1, D-FEE-OPS-1, D-FEED-PRICE-3, D-SEARCH-ID-1, D-CAPACITY-1b, D-P8-ADD-1, D-P8-ADD-1a, D-R106-RATINGS, D-OQ-P8-BATCH-1, D-R108-RATINGS, D-OWNER-QUEUE-P9, D-EVENT-DETAIL-1, D-WALL-MODEL-1, D-CITY-WALL-1, D-FEED-CARD-1, D-D13-SCOPE-1, D-VOTING-BUDGET-1, D-CITY-LIST-1, D-FEED-CARD-1a, D-LEGACY-KEEP-1, D-P9-TIMING-1, D-VENUE-DETAIL-1, D-EVENT-TYPES-1, D-EVENT-TYPES-2, D-DISCOVER-SEARCH-1, D-IMAGE-URL-1, D-MEDIA-UNAVAILABLE-1, PC-DATA-2, D-PHOTO-SURFACES-1, D-AVATAR-1, D-PERSONA-LABEL-1, TRANSFER-STRIPE-1, D-WEB-PROFILE-1, D-PHOTO-FEED-1, D-TAB-ICONS-1, D-EVENT-MANAGE-1, D-DESIGN-D13",
       "reason": "P8 / S-PW / D-10 Owner acceptances (new accepted-head leaves on the P8-LIVE, S-PW and D-10 nodes); D-8 / D-12 node status + pointer; new nodes d_13_20261024_records_1, p9_platform_20261024_records_1, s_de_d_20261024_records_1, records_1_20261024_records_1; G6 proof leaf per D-G6-MINIMUMS-17 (the only G6 proof change) + amendment leaf; D-G6-MINIMUMS-16 superseded_by note; D-VIEWER-1 add-key note; accepted_in notes; AE -> S-DE-D, D -> D-13; global / S and execution_checkpoint unchanged; no task status change; PRODUCTION NOT_APPLIED for migrations 121–204."
+    },
+    {
+      "at": "2026-10-24T09:19:09.000Z",
+      "kind": "JF027_S_DE_D_DONE",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-DE-D brief; Owner addenda 1-3 and the step-10 answer as given, pending record; 0 sub-agents)",
+      "reason": "JF027-S-DE-D (0 sub-agents; Owner addenda 1-3): staging otzfwilsiqrvbpcyahuv rehearsed the accepted Packet C Platform head p8 c14254f6 (PACKET_C_RUNBOOK DB and function steps, staging values). Preflight: head #201, item10 staging patch reverted (= 202 pre-image), pre dump 784D7EAD0303D1A5; vault 6 entries (joinfolk_payments_reconcile_secret created); #202 / #203 / #204 applied 3/3, 0 stops, 0 warnings, 00:17, head 20270221120000, 160 rows after #44, 204 DEBD1019…; payment mode test (1 test binding kept), paid ticketing on, fee 0, storage_base_url = the staging URL; 13/13 functions from c14254f6 (--import-map) v4, 9 secrets incl. dual webhook secrets, no PAYMENT_ENV_MISMATCH; runbook 3.5 jobs 13/14; jobs payments_reconcile_15m / payments_expire_orders_15m active (08:34:26Z); 028E at 204: PASS 121, FAIL 1 ruled PASS for staging (D-SDE-D-PUSH-1, pending record), MANUAL 2; reconcile ticks succeeded, planted app-flow order expired 09:15:00Z; token exp-iat 3600 (OQ-SDE-C-23 closed); paid smoke: order 8b23732e paid via Connect evt_1UU0ajLmP3okkYXDyJ8HPSuA, ticket 78ed63db; switch off -> no price, PAID_TICKETING_OFF; restored; residue removed (Minimal: 9 Events, 1 PII photo); Ops identities 2 rows, no flag / MFA (S-OPS-2); post dump 74DD7096972D4C6D. Node S-DE-D -> DONE · staging at 204 / functions c14254f6, pointer S-DE-C-B; S pointer -> S-DE-C-B; PRODUCTION NOT_APPLIED for migrations 121–204."
     }
   ],
   "delegated_decision_policy": {
@@ -277644,7 +277735,7 @@
       },
       "S": {
         "task_id": "JF-CLOSE-027",
-        "check_id": "D-8",
+        "check_id": "S-DE-C-B",
         "decision_dependencies": [
           "D-027S-OQ-ALL",
           "D-027S-ORDER",
@@ -277811,13 +277902,13 @@
           "D-P6-SCOPE",
           "D-D8-SCOPE"
         ],
-        "scope": "D-8: Mobile packet on base 5492b357 per D-D8-SCOPE (D-EC create flow with cover as event_media via create_event_media_v2 + focal + cover_time_ms probe; Bildirimler; Mesajlar list / thread / request / empty + reporter-side hidden messages; seven legacy v3/v4 sites -> v5 + repo-wide guard (R85-1) + stale comments (R85-2); 195/196 client moves; Keşfet scheme; P6-contract consumers behind probes; locale cleanup; D-3 carried items; R84-5..9 client-side). Implementer brief next; review after implementation; then S-DE (staging + TestFlight). P6 (D-P6-SCOPE: 201 additive + 202 retire) RULED, after P5 and D-8 acceptance. D8-RULINGS: 31 OQs disposed (closed 14, post-launch 4, routed P6 10, routed D-8 3). AE: P5 (unchanged). PRODUCTION NOT_APPLIED for migrations 121–200.",
+        "scope": "S-DE-C-B: S-DE-C phase B (D-SDE-C-PHASES) on staging at 204 with functions c14254f6 (S-DE-D DONE): build 34 from Mobile 3eccd110 (internal TestFlight), video rows, row 23, final device run; notifications in-app only until PUSH-STAGING-1 (P9); the paid return on a real device (return base localhost, OQ-SDE-D-4). PRODUCTION NOT_APPLIED for migrations 121–204.",
         "scope_before_20261014_jf027_s_io_addendum": "Independent review of JF027-S-IO at Web 652e38fb / Mobile 7e67c669 (21 surfaces, F-024 / F-026 / F-029, CAP-01 / 17 / 19 / 20; checklist PASS 18, OQ 13; OQ-027S-IO-1..7); then S-WT per D-027S-ORDER.",
         "scope_before_20261014_jf027_s_io_addendum2": "Independent review of JF027-S-IO at Web 652e38fb / Mobile 7e67c669 (21 surfaces, F-024 / F-026 / F-029, CAP-01 / 17 / 19 / 20; checklist PASS 18, OQ 13; OQ-027S-IO-1..7); then S-WT per D-027S-ORDER. Includes the S-IO addendum at Platform 2aa4e718 (K-001 / K-010 / K-012 / K-014; marketing app files only).",
         "check_id_before_20261015_review49": "JF027-S-IO-INDEPENDENT-REVIEW",
         "scope_before_20261015_review49": "Independent review of JF027-S-IO at Web 652e38fb / Mobile 7e67c669 (21 surfaces, F-024 / F-026 / F-029, CAP-01 / 17 / 19 / 20; checklist PASS 18, OQ 13; OQ-027S-IO-1..7); then S-WT per D-027S-ORDER. Includes the S-IO addendum at Platform 2aa4e718 (K-001 / K-010 / K-012 / K-014; marketing app files only). Includes S-IO addendum 2 at Platform f2cfdb71 (F-024 / X-001 password-changed mail localized; supabase/functions only).",
-        "rederived_at": "2026-10-20T18:58:17.000Z",
-        "rederived_after": "JF027-D8-RULINGS (4 Owner decisions; D-8 and P6 nodes RULED)",
+        "rederived_at": "2026-10-24T09:19:09.000Z",
+        "rederived_after": "JF027-S-DE-D (staging at 204 / functions c14254f6)",
         "check_id_before_20261015_s_io_r": "JF027-S-IO-R49-REPAIR-THEN-DELTA-REVIEW",
         "scope_before_20261015_s_io_r": "JF027-S-IO repair pass for review 49: R49-1 (Mobile transfer.transfer_not_ready missing in tr / en / de / es: the M-063 not-ready alert shows the raw key) and R49-2 (Mobile sign-in one language: events:deep_link.sign_in_context in tr / en / de / es; auth.forgot_password.* in tr / de / es and error_message in all four); the Owner rates R49-1..7 (R49-3..7 observations: Dashboard venueLayout keys en / de / es, document lang attribute, 5xx class on the Dashboard, du / Sie and Şifre / Parola register, marketing root layout + English reset-password titles); then a delta independent review of the repair; then Owner acceptance of S-IO (G6 client minimums proposed only on a CLOSED verdict); then S-WT per D-027S-ORDER. PRODUCTION NOT_APPLIED for migrations 121-181.",
         "rederived_at_before_20261015_s_io_r": "2026-10-14T22:57:22.000Z",
@@ -278672,7 +278763,11 @@
           "by": "JF027-D-8-R1 (R88-6 repair, D-LEDGER-POINTERS-1)",
           "restored_from": "<leaf>_before_20261021_d_8",
           "replaced_kept_as": "<leaf>_before_20261021_d_8_r1"
-        }
+        },
+        "check_id_before_20261024_s_de_d": "D-8",
+        "scope_before_20261024_s_de_d": "D-8: Mobile packet on base 5492b357 per D-D8-SCOPE (D-EC create flow with cover as event_media via create_event_media_v2 + focal + cover_time_ms probe; Bildirimler; Mesajlar list / thread / request / empty + reporter-side hidden messages; seven legacy v3/v4 sites -> v5 + repo-wide guard (R85-1) + stale comments (R85-2); 195/196 client moves; Keşfet scheme; P6-contract consumers behind probes; locale cleanup; D-3 carried items; R84-5..9 client-side). Implementer brief next; review after implementation; then S-DE (staging + TestFlight). P6 (D-P6-SCOPE: 201 additive + 202 retire) RULED, after P5 and D-8 acceptance. D8-RULINGS: 31 OQs disposed (closed 14, post-launch 4, routed P6 10, routed D-8 3). AE: P5 (unchanged). PRODUCTION NOT_APPLIED for migrations 121–200.",
+        "rederived_at_before_20261024_s_de_d": "2026-10-20T18:58:17.000Z",
+        "rederived_after_before_20261024_s_de_d": "JF027-D8-RULINGS (4 Owner decisions; D-8 and P6 nodes RULED)"
       },
       "D": {
         "task_id": "JF-CLOSE-027",
@@ -288886,5 +288981,6 @@
   "execution_checkpoint_before_20261024_review108": "JF027_P8_R1_REPAIRED_REVIEW_108_NEXT_P_c14254f6",
   "checkpoint_evidence_before_20261024_review108": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p8-r1-20261023/TASK_RECORD_JF027_P8_R1.md",
   "updated_at_before_20261024_review108": "2026-10-24T00:48:45.000Z",
-  "updated_at_before_20261024_records_1": "2026-10-24T07:48:45.000Z"
+  "updated_at_before_20261024_records_1": "2026-10-24T07:48:45.000Z",
+  "updated_at_before_20261024_s_de_d": "2026-10-24T08:29:40.000Z"
 }
