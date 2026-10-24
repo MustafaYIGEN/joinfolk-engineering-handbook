@@ -84477,6 +84477,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "staging only; the device run is the Owner's (D-SDE-C-DEVICE); smoke on the Android emulator only; push off on staging (D-SDE-D-PUSH-1); PRODUCTION NOT_APPLIED for migrations 121–204"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-20261024",
+      "class": "IMPLEMENTATION_RECORD+V4_CHAINS+028E+PLANTS+LOCK_PROBE+BEHAVIOUR+FUNCTION_TESTS+TIMING",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-20261024/TASK_RECORD_JF027_P9.md",
+      "sha256": "CC81AF04D9B1FA837109309320722C94ACA60F1FC663F9A3B0837F15B9E513C0",
+      "observed_at": "2026-10-24T20:28:03.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "p9-20261024/scripts: dev205.sh, stage_commits.sh (stages 1..9), proof_chains.sh, proof_p9.sh S / B / R / C, battery_behaviour_p9.sh, ledger_p9.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-P9 (Platform p9 f492fc5a = c14254f6 + 11 commits; migration 205; push-dispatch allowlist; 028E, plants, runbook, docs/P9_SERVER_CONTRACTS.md)",
+      "verdict": "IMPLEMENTED_AWAITING_REVIEW_110",
+      "files": {
+        "TASK_RECORD_JF027_P9.md": "CC81AF04D9B1FA837109309320722C94ACA60F1FC663F9A3B0837F15B9E513C0",
+        "OWNER_ADDENDUM_1.txt": "5F25AF7FCCCC4241BFD20228B958F2DA7D6AED496FA466F88BB17EF4EDB4E89E",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; review 110 follows; local disposable database only (Baseline V4, container p9-db); no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–205"
     }
   ],
   "source_references": [
@@ -84968,8 +84988,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P8R1_REVIEW108_PASS_AWAITING_OWNER_ACCEPTANCE_P_c14254f6",
-  "updated_at": "2026-10-24T14:02:42.000Z",
+  "execution_checkpoint": "JF027_P9_IMPLEMENTED_REVIEW_110_NEXT_P_f492fc5a",
+  "updated_at": "2026-10-24T20:28:03.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -85254,5 +85274,7 @@
   "updated_at_before_20261024_records_1": "2026-10-24T07:48:45.000Z",
   "updated_at_before_20261024_s_de_d": "2026-10-24T08:29:40.000Z",
   "updated_at_before_20261024_s_de_c_b": "2026-10-24T09:19:09.000Z",
-  "updated_at_before_20261024_s_de_c_b_filed": "2026-10-24T10:02:29.000Z"
+  "updated_at_before_20261024_s_de_c_b_filed": "2026-10-24T10:02:29.000Z",
+  "updated_at_before_20261024_p9": "2026-10-24T14:02:42.000Z",
+  "execution_checkpoint_before_20261024_p9": "JF027_P8R1_REVIEW108_PASS_AWAITING_OWNER_ACCEPTANCE_P_c14254f6"
 }
