@@ -84400,6 +84400,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "Local disposable container r108-db (Baseline V4, Postgres 17.6 supabase image) only; pg_net requests queued, never sent; Stripe not contacted; no live key; production and staging untouched; procedural AI-session independence, not an external audit"
+    },
+    {
+      "evidence_id": "EV-JF027-RECORDS-1-20261024",
+      "class": "OWNER_DECISION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-1-20261024/TASK_RECORD_JF027_RECORDS_1.md",
+      "sha256": "6B217B12747556A5D51EFA8C4D5378AC2345F15E5194242ABA10E9DE28B1DE8F",
+      "observed_at": "2026-10-24T08:29:40.000Z",
+      "status": "OWNER_DECISIONS_RECORDED",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "records-1-20261024/scripts/record_records_1.py (--dry-run first); git rev-parse / log / show / merge-base on p8-platform, spw-web, d10-mobile, d12-mobile; sha256 of every listed input file; render-checklist, evaluate-gates, evaluate-gates.test",
+      "exit_code": 0,
+      "scope": "JF-CLOSE-027 RECORDS-1: P8-LIVE accepted at p8 c14254f6 (Packet C Platform head), S-PW at d32e64f7, Mobile minimum 5d781858; 75 ids; OWNER_QUEUE_RECORDS1 (D-13 11, S-PW-R3 9, P9 8); POST_LAUNCH +13; nodes D-13 / P9 / S-DE-D / RECORDS-1; AE -> S-DE-D, D -> D-13",
+      "files": {
+        "TASK_RECORD_JF027_RECORDS_1.md": "6B217B12747556A5D51EFA8C4D5378AC2345F15E5194242ABA10E9DE28B1DE8F",
+        "OWNER_QUEUE_RECORDS1.md": "written by this script (hash in SHA256_EVIDENCE.txt)",
+        "brief RECORDS-1.md": "691FF853E771413DDA8BCB9DBADB04F0911BECCC8150C6AB293F5EE396F5D408",
+        "SHA256_EVIDENCE.txt": "written after this record"
+      },
+      "limitations": "records session; read-only on every repository (rev-parse / log / show only); no database, no build, no test re-run; the reviews' results are quoted, not reproduced; procedural AI-session independence, not an external audit; PRODUCTION NOT_APPLIED for migrations 121–204"
     }
   ],
   "source_references": [
@@ -84892,7 +84912,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P8R1_REVIEW108_PASS_AWAITING_OWNER_ACCEPTANCE_P_c14254f6",
-  "updated_at": "2026-10-24T07:48:45.000Z",
+  "updated_at": "2026-10-24T08:29:40.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -85173,5 +85193,6 @@
   "updated_at_before_20261024_p8_r1": "2026-10-24T00:06:31.000Z",
   "execution_checkpoint_before_20261024_p8_r1": "JF027_P8LIVE_REVIEW106_PASS_AWAITING_OWNER_ACCEPTANCE_P_163fddd9",
   "updated_at_before_20261024_review108": "2026-10-24T00:48:45.000Z",
-  "execution_checkpoint_before_20261024_review108": "JF027_P8_R1_REPAIRED_REVIEW_108_NEXT_P_c14254f6"
+  "execution_checkpoint_before_20261024_review108": "JF027_P8_R1_REPAIRED_REVIEW_108_NEXT_P_c14254f6",
+  "updated_at_before_20261024_records_1": "2026-10-24T07:48:45.000Z"
 }
