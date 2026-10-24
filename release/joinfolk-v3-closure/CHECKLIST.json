@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-24T00:06:31.000Z",
+  "updated_at": "2026-10-24T00:48:45.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34094,6 +34094,13 @@
           "status": "OPEN",
           "reason": "Independent review 109 of JF027-S-PW-R2 (Web spw d32e64f7): PASS. P1 0 · P2 0 · P3 4 · P4 4 (R109-1..8); every ruled S-PW-R2 item delivered and reproduced on the reviewer's own r109-* world (V4 #201 + 202..204 of 163fddd9) and clean clone; the four FLOW-FIXES defects fail before the fix (c364f071) and pass at HEAD; P3: the sign-up age refusal shown as 'server did not respond' at the local-date boundary, the seat-plan sold-out price not mirrored, one dark-mode contrast regression, pre-existing contrast debt on dashboard pages S-PW -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; S-PW node pointer -> S-PW-ACCEPT; track / global pointers and the execution checkpoint unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-204.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review109-20261024/INDEPENDENT_REVIEW_109.md"
+        },
+        {
+          "at": "2026-10-24T00:48:45.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-P8-R1 (Platform repair after review 106: R106-1 feed price under the paid-ticketing switch, R106-3 expiry its own cron job, OQ-P8-2 audit detail, R106-2 PAID_TICKETING_OFF pinned, OQ-P8-3 clear-bindings script, runbook lines; Owner addendum 1 A1 sold-out keeps its price, A2 account deletion scoped to own references) at Platform p8 c14254f6 (163fddd9 + 5 commits, 0 sub-agents, no live key used); 204 amended 093863DA -> DEBD1019; V4 as postgres at 5d2e8b9f: full #45-#204 160/160, 0 stops, 0 warnings, 25:16; re-run 160/160, 0 refusals; drift #87 / #164 caught, catalogue unchanged, continuation 160/0/0; 028E at 204 122 PASS / 0 FAIL / 2 MANUAL / 1 INFO after the local operator steps (before: 112 / 9 FAIL (3 vault + 6 cron, active=false) / 3 MANUAL); plants 617: 603 caught, 0 missed, 8 n/a, 0 errors, 6 silence controls; [p8-204] 33 + 1 silent; runbook gate-box plants 30/30; 14 declared deviations, OQ-P8-R1-1..7; P8-LIVE REPAIRED · awaiting review 108, node pointer -> REVIEW-108; AE pointer unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121–204.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p8-r1-20261023/TASK_RECORD_JF027_P8_R1.md"
         }
       ],
       "execution_subgates": [
@@ -56489,9 +56496,9 @@
         "accepted_in_20261023_p67_accept": "ACCEPTED (Owner) with P67-MERGE + R1 + R2 at Platform p67 c329d852 (+ answers commit 5badfa81; D-P67-OWNER-ACCEPTANCE); see p67_merge_20261022_p6_accept/p67-accept; this entry's status leaf is history (left as written)"
       },
       "p8_live_20261023_p67_accept": {
-        "node": "P8-LIVE +p8-live +review-106",
-        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
-        "pointer": "P8-ACCEPT",
+        "node": "P8-LIVE +p8-live +review-106 +p8-r1",
+        "status": "REPAIRED · awaiting review 108",
+        "pointer": "REVIEW-108",
         "at": "2026-10-23T10:53:17.000Z",
         "date": "2026-10-23",
         "ruled_by": "JF027-P67-ACCEPT (records session, AE track)",
@@ -56578,6 +56585,18 @@
           "report_sha256": "0875655D04812660C8992042687774E6B36622A7D5A75EFC27164B0AC7A9364E",
           "next": "P8-ACCEPT",
           "see": "p8live_independent_review106_20261023_review106"
+        },
+        "node_before_20261024_p8_r1": "P8-LIVE +p8-live +review-106",
+        "status_before_20261024_p8_r1": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer_before_20261024_p8_r1": "P8-ACCEPT",
+        "repaired_in_p8_r1_20261024_p8_r1": {
+          "at": "2026-10-24T00:48:45.000Z",
+          "head": "c14254f6c3ea33d2b67c55aed447a534b2056126",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p8-r1-20261023/TASK_RECORD_JF027_P8_R1.md",
+          "record_sha256": "0DC1227491DA19EECB292065437F941E2384CD34F8B7B9ECB3B76DC58D269490",
+          "next": "REVIEW-108",
+          "see": "p8_r1_repaired_20261024_p8_r1",
+          "ae_pointer": "unchanged (the P8-R1 brief: AE pointer unchanged)"
         }
       },
       "d12r1_independent_review105_20261023_review105": {
@@ -57552,6 +57571,99 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-204"
+      },
+      "p8_r1_repaired_20261024_p8_r1": {
+        "at": "2026-10-24T00:48:45.000Z",
+        "date": "2026-10-24",
+        "packet": "JF027-P8-R1 (AE track; implementer; repair after review 106)",
+        "node": "+p8-r1",
+        "status": "REPAIRED · awaiting review 108",
+        "pointer": "REVIEW-108",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/P8-r1.md (sha256 0286053BB4608966FF24C0CC0AE64D0E98CE19FFD2288C6698F678754E69B3E0)",
+        "addenda": [
+          "Owner addendum 1 (A1 D-FEED-PRICE-3 clarified: a sold-out product keeps its price; A2 OQ-SPW-R2-11: account deletion scoped to own references) (sha256 305FE85D064D709A20E30B4F5B0200CB462DC80256BBB189D1844468C5E9700B): applied in this packet (work phase open)"
+        ],
+        "review": "review 106 (FINDINGS_106.md BE3CCA0A..., INDEPENDENT_REVIEW_106.md 0875655D...): R106-1, R106-3 fixed; R106-2, R106-6 no change; R106-4, R106-5 record notes",
+        "pending_record_rulings": "D-R106-RATINGS, D-OQ-P8-BATCH-1, Owner addendum 1 (A1, A2), D-P8-ADD-1a named PAID_TICKETING_OFF: recorded at P8-ACCEPT",
+        "owner_pending": [
+          "OQ-P67-R1-3",
+          "OQ-P67-R1-7",
+          "OQ-P67-R2-1",
+          "OQ-P67-R2-2",
+          "OQ-P67-R2-5"
+        ],
+        "platform": {
+          "worktree": "C:/dev/joinfolk-worktrees/p8-platform",
+          "branch": "p8",
+          "base": "163fddd9bf3ba83313e82bc3374221e70e6237b3",
+          "head": "c14254f6c3ea33d2b67c55aed447a534b2056126",
+          "commits": [
+            "71bc5ac10428c7333db8b71ea74948c8f850b696 P8R1-FEED-PRICE-SWITCH (+ addendum 1 A1)",
+            "5ceb31c039192adce1c1fb1002e0a6478ba1cfd6 P8R1-EXPIRY-INDEPENDENT",
+            "b0cb5b380edde158fc3f3cec8c05b7f5a7015c42 P8R1-OPS-AUDIT-DETAIL (+ addendum 1 A2)",
+            "5d2e8b9f49ad4be6e784639fd439e73628dbe224 P8R1-PINS-RUNBOOK",
+            "c14254f6c3ea33d2b67c55aed447a534b2056126 P8R1-DOC"
+          ],
+          "pushed": false,
+          "superseded_local_builds": [
+            "p8r1-pre-addendum1 (e5fae186)",
+            "p8r1-faulty-stage3 (77651c56)"
+          ]
+        },
+        "migration_204": {
+          "file": "supabase/migrations/20270221120000_p8_live.sql (amended; applied nowhere but local disposable databases)",
+          "sha256_lf_old": "093863DAF25CF4A5B2FEDCF58D81C5A393D2680642AA477CD8E45D8660B06443",
+          "sha256_lf_new": "DEBD1019ED6903A71A108EC69EC177DEAF2D171FCC2D199633691B33BB503F69",
+          "pins": "manifest = mode 204 PIN = PACKET_C_RUNBOOK 0.7 = contract test; 028E state:204 re-pinned"
+        },
+        "no_live_key_used": true,
+        "reconcile_schedule": {
+          "jobs": [
+            "payments_expire_orders_15m */15 SELECT public.expire_stale_orders_v1(); (the expiry, own transaction)",
+            "payments_reconcile_15m */15 SELECT public.payments_reconcile_tick_v1(); (the dispatch only)"
+          ],
+          "created": "paused (active = false); activated at PACKET_C_RUNBOOK 3.6",
+          "vault_entry": "joinfolk_payments_reconcile_secret (missing / duplicated: the reconcile run fails, the expiry does not)"
+        },
+        "proof": {
+          "chains": "V4 as postgres at 5d2e8b9f: full #45-#204 160/160, 0 stops, 0 warnings, 25:16; re-run 160/160, 0 refusals; drift #87 / #164 caught, catalogue unchanged, continuation 160/0/0",
+          "028e_204": "122 PASS / 0 FAIL / 2 MANUAL / 1 INFO after the local operator steps (before: 112 / 9 FAIL (3 vault + 6 cron, active=false) / 3 MANUAL)",
+          "plants": "617: 603 caught, 0 missed, 8 n/a, 0 errors, 6 silence controls; [p8-204] 33 + 1 silent; runbook gate-box plants 30/30",
+          "lock_check": "plain + sentinel: refused rows 9 / pinned 9 / mismatches 0; sentinel blocked 0, control seen; lock set of 204 unchanged",
+          "behaviour": "0 regressions 203 -> 204 (battery identical to P8-LIVE but p8_live_v1); p8_live_v1 33/33 (FS8 4, XI8 3, AD8 1, DL8 3, A1 P8 rows 2 changed); clear-bindings dry run 1/1",
+          "fails_before": "P8-LIVE #204 (163fddd9 state): FS8 off 2 + on 1, XI8 3, AD8 1, A1 2, DL8 3 f; real cron: 35 stayed 35",
+          "r106_3_real_cron": "vault removed: payments_expire_orders_15m succeeded, payments_reconcile_15m failed (Missing or duplicate Vault secret), 35 -> 0; restored -> dispatched",
+          "g4c_one_tick": "35 -> 0, 4 holds released, one request queued, second run 0; no error line (scripts/g4c_one_tick_r1.sh, out/proof_5d2e8b9f/G4C_ONE_TICK.txt)",
+          "functions": "frozen 81/81 (deno.lock unchanged); all 286 / 2 failed (the 2 pre-existing)",
+          "contracts": "1417 / 1409 / 3 (the 3 pre-existing)",
+          "timing": "v5 and home feed cursor pass every run; plan stamp <= 500 ms every run; the T185 exponent rows (150 ms) missed once in 3 on both v203 and v204 (rerun: v204 3/3, v203 2/3; OQ-P8-R1-6)",
+          "git_status": "clean",
+          "dirs": [
+            "out/proof_5d2e8b9f",
+            "out/battery/behaviour_5d2e8b9f_proof",
+            "out/plants_r104_r1_doc"
+          ]
+        },
+        "open_questions": [
+          "OQ-P8-R1-1",
+          "OQ-P8-R1-2",
+          "OQ-P8-R1-3",
+          "OQ-P8-R1-4",
+          "OQ-P8-R1-5",
+          "OQ-P8-R1-6",
+          "OQ-P8-R1-7"
+        ],
+        "declared_deviations": 14,
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p8-r1-20261023/TASK_RECORD_JF027_P8_R1.md",
+        "record_sha256": "0DC1227491DA19EECB292065437F941E2384CD34F8B7B9ECB3B76DC58D269490",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p8-r1-20261023/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "next": "review 108 (independent); PASS is not closure; then P8-ACCEPT",
+        "g6": "unchanged (D-G6: the Packet C head = the accepted P8-LIVE head, recorded at P8-ACCEPT)",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–204"
       }
     },
     {
@@ -137034,7 +137146,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P8LIVE_REVIEW106_PASS_AWAITING_OWNER_ACCEPTANCE_P_163fddd9",
+  "execution_checkpoint": "JF027_P8_R1_REPAIRED_REVIEW_108_NEXT_P_c14254f6",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -141091,6 +141203,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 109 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-109 verdict PASS on JF027-S-PW-R2 (Web spw d32e64f7); the S-PW node only (D-LEDGER-POINTERS-1), every pointer and the execution checkpoint kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-204."
+    },
+    {
+      "at": "2026-10-24T00:48:45.000Z",
+      "kind": "JF027_P8_R1_REPAIRED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (P8-R1 brief + Owner addendum 1; pending-record Owner rulings; 0 sub-agents)",
+      "reason": "JF027-P8-R1 (Platform repair after review 106: R106-1 feed price under the paid-ticketing switch, R106-3 expiry its own cron job, OQ-P8-2 audit detail, R106-2 PAID_TICKETING_OFF pinned, OQ-P8-3 clear-bindings script, runbook lines; Owner addendum 1 A1 sold-out keeps its price, A2 account deletion scoped to own references) at Platform p8 c14254f6 (163fddd9 + 5 commits, 0 sub-agents, no live key used); 204 amended 093863DA -> DEBD1019; V4 as postgres at 5d2e8b9f: full #45-#204 160/160, 0 stops, 0 warnings, 25:16; re-run 160/160, 0 refusals; drift #87 / #164 caught, catalogue unchanged, continuation 160/0/0; 028E at 204 122 PASS / 0 FAIL / 2 MANUAL / 1 INFO after the local operator steps (before: 112 / 9 FAIL (3 vault + 6 cron, active=false) / 3 MANUAL); plants 617: 603 caught, 0 missed, 8 n/a, 0 errors, 6 silence controls; [p8-204] 33 + 1 silent; runbook gate-box plants 30/30; 14 declared deviations, OQ-P8-R1-1..7; P8-LIVE REPAIRED · awaiting review 108, node pointer -> REVIEW-108; AE pointer unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121–204."
     }
   ],
   "delegated_decision_policy": {
@@ -160547,7 +160669,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review106-20261023/INDEPENDENT_REVIEW_106.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p8-r1-20261023/TASK_RECORD_JF027_P8_R1.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -270223,6 +270345,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 109 of JF027-S-PW-R2 at Web spw d32e64f7: PASS; S-PW node pointer S-PW-ACCEPT; execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review109-20261024/INDEPENDENT_REVIEW_109.md"
+    },
+    {
+      "at": "2026-10-24T00:48:45.000Z",
+      "previous": "JF027_P8LIVE_REVIEW106_PASS_AWAITING_OWNER_ACCEPTANCE_P_163fddd9",
+      "current": "JF027_P8_R1_REPAIRED_REVIEW_108_NEXT_P_c14254f6",
+      "kind": "REPAIR_RECORDED",
+      "detail": "P8-R1 repaired review 106 (Platform p8 c14254f6; REPAIRED · awaiting review 108); node pointer REVIEW-108; AE / global / S / D pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p8-r1-20261023/TASK_RECORD_JF027_P8_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -286983,5 +287113,8 @@
   "checkpoint_evidence_before_20261023_review106": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p8-live-20261023/TASK_RECORD_JF027_P8_LIVE.md",
   "updated_at_before_20261023_review106": "2026-10-23T18:10:37.000Z",
   "updated_at_before_20261023_spwr2": "2026-10-23T18:45:02.000Z",
-  "updated_at_before_20261024_review109": "2026-10-23T21:36:19.000Z"
+  "updated_at_before_20261024_review109": "2026-10-23T21:36:19.000Z",
+  "execution_checkpoint_before_20261024_p8_r1": "JF027_P8LIVE_REVIEW106_PASS_AWAITING_OWNER_ACCEPTANCE_P_163fddd9",
+  "checkpoint_evidence_before_20261024_p8_r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review106-20261023/INDEPENDENT_REVIEW_106.md",
+  "updated_at_before_20261024_p8_r1": "2026-10-24T00:06:31.000Z"
 }
