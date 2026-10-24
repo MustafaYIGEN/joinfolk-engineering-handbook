@@ -5196,3 +5196,11 @@ Owner acceptances recorded: P8-LIVE (+R1, addendum 1 A1 / A2) ACCEPTED at Platfo
 - DEVICE_RUN_2.md (66 rows: 42 from run 1, 8 Owner remarks, 16 new checks) is the Owner's sheet; every row names where a failure goes (D-13 section, P9, STORE-READY, note).
 - Live rows with this session: 10 (server-side session close), 31-33 (paid-ticketing switch), 38 (Manager role on a named draft). E-BITTI stays ended until 20:31Z today.
 - Node S-DE-C-B -> BUILD 34 READY · device run 2 pending. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-c-b-20261024/TASK_RECORD_JF027_S_DE_C_B.md (SHA-256 A2BB4B373B59E1281F50CA9505A9AB429490A0E74739723882C308CBB386D008). PRODUCTION NOT_APPLIED for migrations 121–204.
+
+# HANDOFF - JF-CLOSE-027 S-DE-C-B: device run 2 filed (S track, 2026-10-24)
+
+- Device run 2 on build 34 filed: 39 pass / 15 fail (17 items) / 5 skip; rows 9, 10 (401 flows) and 23-27 still need a device result.
+- D-13 input: D13_INPUT_FROM_DEVICE_RUN_2.md (DR2-1..26). P1: seat-picker zoom crash, viewer freeze / stacked layers. P2: video cover never uploads, unclear publish refusal, sales switch off not honoured by the detail / deep link / copy, Manager cannot act on a draft.
+- P9 input: Manager draft authority (OQ-SDE-CB-11), city_catalog radii, order creation refused while the switch is off (OQ-SDE-CB-10), PC-DATA-3 empty-aud count.
+- OQ-SDE-D-4 closed: the paid return completes on a real device. STAGING_USER_PASSWORD was rotated (read it from staging.env); user ca549a29 deleted; user+49 added.
+- Node S-DE-C-B -> DEVICE RUN 2 FILED · 39 pass / 15 fail (17 items) / 5 skip / 7 open (9, 10, 23–27) · D-13 16 · P9 2+2. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-c-b-20261024/TASK_RECORD_JF027_S_DE_C_B.md (SHA-256 98318787A4C53080652A69D2623B8D2BDC99DF2EC45985D21F1F0B65B0920FA0). PRODUCTION NOT_APPLIED for migrations 121–204.

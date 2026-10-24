@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-24T10:02:29.000Z",
+  "updated_at": "2026-10-24T14:02:42.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34129,6 +34129,13 @@
           "status": "OPEN",
           "reason": "JF027-S-DE-C-B part 1 (0 sub-agents): build 34 from Mobile d12 3eccd110 against staging at 204 / functions c14254f6 (state re-read: head 20270221120000, fee 0, paid on, test mode, cron 11/12 active). iOS EAS 75fa5a39 build 34 (fingerprint 288d3ded = build 33), TestFlight submission 0c4f97e8 FINISHED, group JoinFolkTest1 by the Owner (OQ-SDE-CB-1); Android EAS 5605345d versionCode 3, APK link recorded; EAS preview env 4 names (same as build 33); emulator smoke 4/4 (sign-in, feed, Event detail, seeded ticket QR SDECB-FREE-B). Test data refreshed (02 ended until 20:31Z, 05 live, ticket SDECB-FREE-B). DEVICE_RUN_2.md 66 rows (A 42 / B 8 / C 16), routing per row. Node S-DE-C-B -> BUILD 34 READY · device run 2 pending, pointer S-DE-C-B (Owner device run 2); S pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121–204.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-c-b-20261024/TASK_RECORD_JF027_S_DE_C_B.md"
+        },
+        {
+          "at": "2026-10-24T14:02:42.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-S-DE-C-B part 2: the Owner ran build 34 (Mobile 3eccd110) on an iPhone against staging @204 / functions c14254f6 (11 messages, verbatim in DEVICE_RUN_2_RESULTS.md): PASS 39, FAIL 15 (+30b, 32b = 17 items), SKIP 5, NOT RUN 2 (9, 10), NO RESULT 5 (23-27) of 66; P1 seat-picker zoom crash and viewer freeze; P2 video never uploads (Stream direct upload issued, file never sent), unclear publish refusal, sales switch not honoured by the detail (resolveDetailCta treats public_cta none as absent), Manager cannot act on a draft; OQ-SDE-D-4 closed (order fa9874f1 paid via Connect on device, no reconcile). Owner addendum 1: STAGING_USER_PASSWORD rotated (48/48 new, 0 old; 47 via the admin API, 1 by SQL). Rulings: OQ-SDE-CB-7 user ca549a29 deleted + PC-DATA-3 -> P9; OQ-SDE-CB-10 order creation refused while off -> P9; OQ-SDE-CB-11 draft-stage team management -> D-13 section 18 + P9. user+49 created; E-SATIS Berlin point; Manager row planted; switch off 3 windows. Node S-DE-C-B -> DEVICE RUN 2 FILED · 39 pass / 15 fail (17 items) / 5 skip / 7 open (9, 10, 23–27) · D-13 16 · P9 2+2; S pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121–204.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-c-b-20261024/TASK_RECORD_JF027_S_DE_C_B.md"
         }
       ],
       "execution_subgates": [
@@ -58357,8 +58364,8 @@
         "at": "2026-10-24T10:02:29.000Z",
         "date": "2026-10-24",
         "node": "S-DE-C-B +s-de-c-b",
-        "status": "BUILD 34 READY · device run 2 pending",
-        "pointer": "S-DE-C-B (Owner device run 2; then DEVICE RUN 2 FILED)",
+        "status": "DEVICE RUN 2 FILED · 39 pass / 15 fail (17 items) / 5 skip / 7 open (9, 10, 23–27) · D-13 16 · P9 2+2",
+        "pointer": "D-13 (input D13_INPUT_FROM_DEVICE_RUN_2.md: DR2-1..26; P9 items B.1-B.4)",
         "packet": "JF027-S-DE-C-B (S track): staging device run 2 — build 34 from Mobile 3eccd110 against staging at 204; reconciliation list for the Owner; findings routed to D-13",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT); staging credentials + EXPO_TOKEN by name; the Owner runs the phone (D-SDE-C-DEVICE)",
         "brief": "C:/dev/jf-briefs/S-DE-C-B.md (sha256 B7ED3E67D5E95E2742DBFD5154CD6AD358B8B1C0BF1568DAF134396356B99935)",
@@ -58396,13 +58403,31 @@
         "repos_edited": "none",
         "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
         "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-c-b-20261024/TASK_RECORD_JF027_S_DE_C_B.md",
-        "record_sha256": "A2BB4B373B59E1281F50CA9505A9AB429490A0E74739723882C308CBB386D008",
+        "record_sha256": "98318787A4C53080652A69D2623B8D2BDC99DF2EC45985D21F1F0B65B0920FA0",
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-c-b-20261024/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "evidence_id": "EV-JF027-S-DE-C-B-20261024",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121–204"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–204",
+        "status_before_20261024_s_de_c_b_filed": "BUILD 34 READY · device run 2 pending",
+        "pointer_before_20261024_s_de_c_b_filed": "S-DE-C-B (Owner device run 2; then DEVICE RUN 2 FILED)",
+        "record_sha256_before_20261024_s_de_c_b_filed": "A2BB4B373B59E1281F50CA9505A9AB429490A0E74739723882C308CBB386D008",
+        "device_run_2": {
+          "at": "2026-10-24T14:02:42.000Z",
+          "results": "DEVICE_RUN_2_RESULTS.md (11 Owner messages verbatim + server checks + tally)",
+          "d13_input": "D13_INPUT_FROM_DEVICE_RUN_2.md: D-13 DR2-1..26 (P1: DR2-1 seat zoom crash, DR2-2 viewer; P2: DR2-3 video upload, DR2-4 publish refusal reason, DR2-13..15 switch off, DR2-20 Manager); P9 B.1 Manager authority, B.2 city_catalog radii, B.3 order creation while off, B.4 PC-DATA-3",
+          "tally": "PASS 39 · FAIL 15 (+30b, 32b) · SKIP 5 (3, 37, 41, 42, 66) · NOT RUN 2 (9, 10) · NO RESULT 5 (23-27)",
+          "routing": "D-13 16 · P9 2 (38, 45; also D-13) · STORE-READY 0 · note 1 (46); P9 extra: OQ-SDE-CB-10, PC-DATA-3",
+          "oq_sde_d_4": "closed: paid return on device (order fa9874f1 paid 11:49:54Z via Connect evt_1UU3SOLmP3okkYXDFGJoFhk7, no reconcile, ticket 544e852c)",
+          "addendum_1": "STAGING_USER_PASSWORD rotated 10:07Z: staging.env only (backup .bak-20261024T1007Z); admin API 47/47; ca549a29 by SQL bcrypt; census 48 new / 0 old; emulator Gboard + app data cleared; 48 password notices -> transactional-email 503 (no email sent)",
+          "cleanup": "ca549a29 deleted (users 49 -> 48; profiles, user_profiles, share_groups x2 by cascade); empty-aud users 0",
+          "staging_end": "paid_ticketing_enabled true; head 20270221120000; orders af22f731 / 444a7760 expired; residue OQ-SDE-CB-13",
+          "deviations": "DEV-SDECB-1..12",
+          "open_questions": "OQ-SDE-CB-1..14 (status in the record section 6.4)",
+          "pending_record": "addendum 1; OQ-SDE-CB-7, -10, -11 rulings; D-SDE-D-PUSH-1; OQ-SDE-D-4 closure",
+          "evidence_id": "EV-JF027-S-DE-C-B-20261024-FILED"
+        }
       }
     },
     {
@@ -141994,6 +142019,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-DE-C-B brief; pending-record rulings applied as written; 0 sub-agents)",
       "reason": "JF027-S-DE-C-B part 1 (0 sub-agents): build 34 from Mobile d12 3eccd110 against staging at 204 / functions c14254f6 (state re-read: head 20270221120000, fee 0, paid on, test mode, cron 11/12 active). iOS EAS 75fa5a39 build 34 (fingerprint 288d3ded = build 33), TestFlight submission 0c4f97e8 FINISHED, group JoinFolkTest1 by the Owner (OQ-SDE-CB-1); Android EAS 5605345d versionCode 3, APK link recorded; EAS preview env 4 names (same as build 33); emulator smoke 4/4 (sign-in, feed, Event detail, seeded ticket QR SDECB-FREE-B). Test data refreshed (02 ended until 20:31Z, 05 live, ticket SDECB-FREE-B). DEVICE_RUN_2.md 66 rows (A 42 / B 8 / C 16), routing per row. Node S-DE-C-B -> BUILD 34 READY · device run 2 pending, pointer S-DE-C-B (Owner device run 2); S pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121–204."
+    },
+    {
+      "at": "2026-10-24T14:02:42.000Z",
+      "kind": "JF027_S_DE_C_B_DEVICE_RUN_2_FILED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-DE-C-B brief; pending-record rulings applied as written; 0 sub-agents)",
+      "reason": "JF027-S-DE-C-B part 2: the Owner ran build 34 (Mobile 3eccd110) on an iPhone against staging @204 / functions c14254f6 (11 messages, verbatim in DEVICE_RUN_2_RESULTS.md): PASS 39, FAIL 15 (+30b, 32b = 17 items), SKIP 5, NOT RUN 2 (9, 10), NO RESULT 5 (23-27) of 66; P1 seat-picker zoom crash and viewer freeze; P2 video never uploads (Stream direct upload issued, file never sent), unclear publish refusal, sales switch not honoured by the detail (resolveDetailCta treats public_cta none as absent), Manager cannot act on a draft; OQ-SDE-D-4 closed (order fa9874f1 paid via Connect on device, no reconcile). Owner addendum 1: STAGING_USER_PASSWORD rotated (48/48 new, 0 old; 47 via the admin API, 1 by SQL). Rulings: OQ-SDE-CB-7 user ca549a29 deleted + PC-DATA-3 -> P9; OQ-SDE-CB-10 order creation refused while off -> P9; OQ-SDE-CB-11 draft-stage team management -> D-13 section 18 + P9. user+49 created; E-SATIS Berlin point; Manager row planted; switch off 3 windows. Node S-DE-C-B -> DEVICE RUN 2 FILED · 39 pass / 15 fail (17 items) / 5 skip / 7 open (9, 10, 23–27) · D-13 16 · P9 2+2; S pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121–204."
     }
   ],
   "delegated_decision_policy": {
@@ -289051,5 +289086,6 @@
   "updated_at_before_20261024_review108": "2026-10-24T00:48:45.000Z",
   "updated_at_before_20261024_records_1": "2026-10-24T07:48:45.000Z",
   "updated_at_before_20261024_s_de_d": "2026-10-24T08:29:40.000Z",
-  "updated_at_before_20261024_s_de_c_b": "2026-10-24T09:19:09.000Z"
+  "updated_at_before_20261024_s_de_c_b": "2026-10-24T09:19:09.000Z",
+  "updated_at_before_20261024_s_de_c_b_filed": "2026-10-24T10:02:29.000Z"
 }
