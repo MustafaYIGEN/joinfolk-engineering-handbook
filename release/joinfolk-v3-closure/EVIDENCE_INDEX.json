@@ -84595,6 +84595,34 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "Local disposable containers r112-db / r112-db2 (Baseline V4, Postgres 17.6 supabase image) only; pg_net queued, never sent; Stripe and Expo not contacted; no live key; production and staging untouched; the implementer's p9-db not touched; R112-1's notification payload read from code, not counted by a row"
+    },
+    {
+      "evidence_id": "EV-JF027-RECORDS-2A-20261025",
+      "class": "OWNER_DECISION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2a-20261025/TASK_RECORD_JF027_RECORDS_2A.md",
+      "sha256": "E3F9EC02D39F8B89BF41E70134D0C1CB1D005AB1EE7800802B2DA60B225231A0",
+      "observed_at": "2026-10-25T16:05:12.000Z",
+      "status": "OWNER_DECISIONS_RECORDED",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "records-2a-20261025/scripts/record_records_2a.py (--dry-run first); sha256 of every listed input file; git rev-parse on the handbook; render-checklist, evaluate-gates, evaluate-gates.test",
+      "exit_code": 0,
+      "scope": "JF-CLOSE-027 RECORDS-2a: 56 ids (extra 13, not found 3); docs/reference/ 7 files + INDEX.md; S-DE-D / S-DE-C-B DONE; nodes P9-R3 / RECORDS-2a; D-13 RULED · design v1.4; AE -> P9-R3; POST_LAUNCH +6",
+      "files": {
+        "TASK_RECORD_JF027_RECORDS_2A.md": "E3F9EC02D39F8B89BF41E70134D0C1CB1D005AB1EE7800802B2DA60B225231A0",
+        "brief RECORDS-2a.md": "7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54",
+        "docs/reference": {
+          "JOINFOLK-SYSTEM-REFERENCE.md": "1CA7651D2B5DD1E6F7A8AD5AC59C7B492F57C28F3B14A93782B972E81AE43587",
+          "D-REVENUE-MODEL-1.md": "9CFC4EEFB95B6EE62DD058A935D32CB3C3C4C829C66311877B78EEB1FC088920",
+          "D-USER-MODEL-2.md": "8225036AA65DD7504FE4DF508FC2030940A0755CA4600F7465D3D49871FCC3DD",
+          "D-13-MODEL.md": "843C264829305B43E0DE7ADAFF3D7085263C77A2F812001BCE31D299D4B7CC9C",
+          "D-13-DISPOSITIONS.md": "B64533288022B8FE2A3E7077F0FC7258CDD272B31585835E072EC27C5BA07C42",
+          "OWNER-INTENT-1.md": "6E488A3EBA5A8354847D5ACB58C30434384B238221368FF645628682D5A944D6",
+          "EVENT-TAXONOMY-RESEARCH.md": "FC777A0702FE4B9BE30FFA423CA9FD5B22CC6CDE6B9EEEE0AD5C6F4323AB5573"
+        },
+        "SHA256_EVIDENCE.txt": "written after this record"
+      },
+      "limitations": "records session; file reads, quoting and hashing only; no database, no Docker, no Supabase CLI, no proof chain; read-only on every code repository; PRODUCTION NOT_APPLIED for migrations 121–205"
     }
   ],
   "source_references": [
@@ -85087,7 +85115,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_REVIEW112_REPAIR_REQUIRED_P_b37e1355",
-  "updated_at": "2026-10-25T14:24:48.000Z",
+  "updated_at": "2026-10-25T16:05:12.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -85384,5 +85412,6 @@
   "updated_at_before_20261025_p9r2": "2026-10-25T08:55:33.000Z",
   "execution_checkpoint_before_20261025_p9r2": "JF027_P9_REVIEW111_REPAIR_REQUIRED_P_f8d76894",
   "updated_at_before_20261025_review112": "2026-10-25T11:53:33.000Z",
-  "execution_checkpoint_before_20261025_review112": "JF027_P9_R2_REPAIRED_REVIEW_112_NEXT_P_b37e1355"
+  "execution_checkpoint_before_20261025_review112": "JF027_P9_R2_REPAIRED_REVIEW_112_NEXT_P_b37e1355",
+  "updated_at_before_20261025_records_2a": "2026-10-25T14:24:48.000Z"
 }

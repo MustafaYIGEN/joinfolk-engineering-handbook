@@ -6540,3 +6540,620 @@ Effects: P8-LIVE node p8_live_20261023_p67_accept "ACCEPTED (Owner) · c14254f6 
 - Findings: R112-1 (proposed P2): the event-level manager's publish stores its own uploaded poster as the published snapshot (v3 / v4 take p_snapshot_url from the caller; R112_S1 on HEAD and f8d76894; the suite's M9 / R2_V1 / R2_V3 publish with the manager's posters/<05>/ object); contradicts OQ-P9-R2-1 as revised by D-R112-OWNER-NOTE-1 and D-MANAGER-DRAFT-1's cover refusal; R112-2 (proposed P3): two fixed date literals remain in the venue timezone suite (lines 84 / 344, the past anchor 2026-09-20; code, not comments): the brief's grep rule; benign (past instants); R112-3 (proposed P3): TASK_RECORD_JF027_P9_R2.md has no ledger section and no snapshot hash (the brief takes the snapshot from the record); the ledger write itself is correct, snapshot re-derived 98e89900; R112-4 (proposed P4): no plant drifts the v3 publish's audience-group branch (v4 only); 028E pins v3's whole body (58d931d4), so preflight still catches it; R112-5 (proposed P4): the P9-R2 evidence manifest omits 24 files (scripts/gen/**/__pycache__/*.pyc); 1826 / 1826 listed entries verify
 - Open questions: OQ-R112-1 (R112-1): once the manager's snapshot argument is ignored, may the manager publish a draft without a stored snapshot (server render), or does it stay owner-publish-only? | OQ-R112-2 (OQ-P9-R2-2): event-level staff changes are audited on no status (only event_staff_assignments written); should they be audited (as host_staff_operation_audit_v1 for Host staff)?
 - P9 -> REPAIR_REQUIRED (node +review-112); P9 node pointer -> P9-R3; AE pointer unchanged (the brief); JF-CLOSE-015 unchanged. No Owner acceptance; task status, accepted heads and G6 unchanged; global / S / D unchanged; PRODUCTION NOT_APPLIED for migrations 121-205.
+
+## 2026-10-25 · RECORDS-2a
+
+AE track (records session, no acceptance) - OWNER_DECISION_RECORDED (Owner, 2026-10-25; brief C:/dev/jf-briefs/RECORDS-2a.md SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54; recorded 2026-10-25T16:05:12.000Z). 56 ids, each with its text verbatim from the brief and the named source lines (file, line numbers and SHA-256 inside each entry); ids marked extra were found in a listed brief or its record but are not in the brief's expected list (PC-DATA-3, OQ-SDE-D-4, OQ-P9-1, OQ-P9-2, OQ-P9-3, OQ-P9-4, OQ-P9-5, P9-DEVIATIONS-16-20, P9-DEVIATION-19, OQ-R111-1, OQ-R111-2, D-PUSH-PRIVACY-1, D-REVENUE-MODEL-1). Already recorded (skipped): D-LEGAL-CITATIONS-1, D-PRICING-LAUNCH-1, D-REVIEW-ACCOUNT-1, D-STORE-READY-1. Not found: D-R112-RATINGS, D-OQ-R112-1, D-OQ-R112-2 (source `P9-R3.md` not on disk).
+
+### S-DE-D (RECORDS-2a §2)
+
+- OQ-SDE-D-1:
+  > Named in the brief (RECORDS-2a line 19, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > OQ-SDE-D-1 (six secret-name aliases equivalent; `JOINFOLK_PAYMENT_RETURN_BASE_URL_STAGING` public value appended)
+  > From `s-de-d-20261024/TASK_RECORD_JF027_S_DE_D.md` lines 3-6 (SHA-256 4E79F806D6C63A10C02BD5A344AEFE069776E1C41DD14EF9E632B64C1A3AE22A), verbatim:
+  > Brief `C:\dev\jf-briefs\S-DE-D.md` (SHA-256 8F702A27…BF4D); Owner addenda 1–3 and the step-10 answer ("Minimal"). Target: staging `otzfwilsiqrvbpcyahuv`
+  > only (every connection string and API call checked; no command targeted production). Platform source `p8-platform` HEAD
+  > `c14254f6c3ea33d2b67c55aed447a534b2056126`. Subagents 0. Run history: blocked at the input check (`BLOCKED_S_DE_D.md`) → addendum 1 → stopped at step 6
+  > (028E FAIL 3) → addendum 2 → stopped again (FAIL 1, last tick not OK) → addendum 3 → steps 6–12 done.
+  > From `s-de-d-20261024/TASK_RECORD_JF027_S_DE_D.md` lines 11-12 (SHA-256 4E79F806D6C63A10C02BD5A344AEFE069776E1C41DD14EF9E632B64C1A3AE22A), verbatim:
+  > **Pending record (this run's Owner rulings):** OQ-SDE-D-1 (secret aliases, addendum 1), D-SDE-D-PUSH-1 (addendum 3 (a)), PUSH-STAGING-1 (P9 item, addendum 3 (c)),
+  > step-10 scope "Minimal".
+  > From `s-de-d-20261024/TASK_RECORD_JF027_S_DE_D.md` lines 14-24 (SHA-256 4E79F806D6C63A10C02BD5A344AEFE069776E1C41DD14EF9E632B64C1A3AE22A), verbatim:
+  > ## Secret name mapping (OQ-SDE-D-1, ruled by Owner addendum 1; staging.env not renamed)
+  > | Brief name | staging.env name used |
+  > |---|---|
+  > | SUPABASE_STAGING_PROJECT_REF | STAGING_PROJECT_REF |
+  > | SUPABASE_STAGING_DB_URL | STAGING_DB_URL |
+  > | SUPABASE_ACCESS_TOKEN | STAGING_ACCESS_TOKEN |
+  > | STRIPE_TEST_SECRET_KEY | STRIPE_TEST_SECRET |
+  > | STRIPE_TEST_PUBLISHABLE_KEY | STRIPE_TEST_PUBLISHABLE (not deployed: hosted Checkout does not need it) |
+  > | CF_STREAM_SIGNING_JWK | CF_STREAM_SIGNING_KEY (not deployed: no function at c14254f6 reads a signing key, OQ-SDE-D-3) |
+  > | STRIPE_TEST_WEBHOOK_SECRET, STRIPE_TEST_CONNECT_WEBHOOK_SECRET, CF_STREAM_API_TOKEN, CF_STREAM_SIGNING_KEY_ID, STAGING_USER_PASSWORD | same name |
+  > | JOINFOLK_PAYMENT_RETURN_BASE_URL_STAGING | appended (addendum 1 item 2): `http://localhost:5173` = S-DE-A's value (S-DE-A record line 286). Backup `staging.env.bak-20261024T0819Z`; 23 → 24 lines; no other line printed. |
+  > From `s-de-d-20261024/TASK_RECORD_JF027_S_DE_D.md` line 118 (SHA-256 4E79F806D6C63A10C02BD5A344AEFE069776E1C41DD14EF9E632B64C1A3AE22A), verbatim:
+  > - OQ-SDE-D-1: secret aliases — RULED (addendum 1), pending record.
+  > Recorder's note (not Owner text): the brief says the addenda are inside `S-DE-D.md`; that file holds no addendum text (SHA-256 8F702A27C8075B8D3343A5276F3DEE9EC5D2BB3EACDF95A27AA98773C228BF4D); the Owner's addendum text is not on disk, so the ruling is quoted from the record that states it. Secret names only; no value is recorded (the base-URL value quoted is the public localhost return base the record prints).
+- D-SDE-D-PUSH-1:
+  > Named in the brief (RECORDS-2a line 19, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > D-SDE-D-PUSH-1 (push-dispatch 503 = PASS-for-staging; push on staging stays disabled — device tokens cloned from production)
+  > Named in the brief (RECORDS-2a line 19, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > 028E 121/1→PASS/2 ruling, runbook 3.5 jobs 13/14, token lifetime 3600 confirmed. Staging secret **names** only; never values.
+  > From `s-de-d-20261024/TASK_RECORD_JF027_S_DE_D.md` lines 11-12 (SHA-256 4E79F806D6C63A10C02BD5A344AEFE069776E1C41DD14EF9E632B64C1A3AE22A), verbatim:
+  > **Pending record (this run's Owner rulings):** OQ-SDE-D-1 (secret aliases, addendum 1), D-SDE-D-PUSH-1 (addendum 3 (a)), PUSH-STAGING-1 (P9 item, addendum 3 (c)),
+  > step-10 scope "Minimal".
+  > From `s-de-d-20261024/TASK_RECORD_JF027_S_DE_D.md` lines 74-78 (SHA-256 4E79F806D6C63A10C02BD5A344AEFE069776E1C41DD14EF9E632B64C1A3AE22A), verbatim:
+  > 6. **028E at 204** — first run `proofs/028e_204.txt` **118 / 3 / 3**; after addendum 2 `proofs/028e_204_rerun.txt` **121 / 1 / 2**; final `proofs/028e_204_final.txt`
+  >    **PASS 121 · FAIL 1 · MANUAL 2**: `outcomes:last_24h` = **FAIL · ruled PASS for staging (D-SDE-D-PUSH-1)** — push delivery on staging is off by design (device
+  >    tokens cloned from production); it stays a real FAIL gate for production (PC-POST-1). `local_sink` is refused on a hosted project
+  >    (`LOCAL_SINK_FORBIDDEN_FOR_LIVE_PROJECT`, `logs/06b_push_mode_probe.log`). MANUAL: `manual:config.toml deployed` — checked (verify_jwt 13/13 = config.toml, contract
+  >    test); `manual:end-to-end password notice` — not checkable on staging (email delivery off, same reason). All `state:202/203/204` rows PASS.
+  > From `s-de-d-20261024/TASK_RECORD_JF027_S_DE_D.md` line 119 (SHA-256 4E79F806D6C63A10C02BD5A344AEFE069776E1C41DD14EF9E632B64C1A3AE22A), verbatim:
+  > - OQ-SDE-D-2 / OQ-SDE-D-6: 028E FAILs — RULED (addenda 2 / 3: 3.5 run; D-SDE-D-PUSH-1; PUSH-STAGING-1 → P9), pending record.
+  > From `S-DE-C-B.md` line 7 (SHA-256 B7ED3E67D5E95E2742DBFD5154CD6AD358B8B1C0BF1568DAF134396356B99935), verbatim:
+  > As `C:\dev\jf-briefs\S-DE-C.md` §Step 0 + D-10-OWNER-ACCEPTANCE · D-G6-MINIMUMS-17 · D-SDE-C-SECRETS. Pending-record (from `S-DE-D` record): D-SDE-D-PUSH-1 (push disabled on staging; notifications in-app only), OQ-SDE-D-4 (paid return on device = open check).
+  > From `P9.md` line 7 (SHA-256 EC910D0747B8C63FBD88AE1B0DEDE1DCCADEF5FBBE94C6B73282A4C812702527), verbatim clause:
+  > D-SDE-D-PUSH-1 / PUSH-STAGING-1 (`…\s-de-d-20261024\`, `…\s-de-c-b-20261024\`)
+  > Recorder's note (not Owner text): the brief says the addenda are inside `S-DE-D.md`; that file holds no addendum text (SHA-256 8F702A27C8075B8D3343A5276F3DEE9EC5D2BB3EACDF95A27AA98773C228BF4D); the Owner's addendum text is not on disk, so the ruling is quoted from the record that states it.
+- PUSH-STAGING-1:
+  > Named in the brief (RECORDS-2a line 19, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > PUSH-STAGING-1, D-SDE-D-RESIDUE (“Minimal” residue cleanup), 028E 121/1→PASS/2 ruling, runbook 3.5 jobs 13/14, token lifetime 3600 confirmed. Staging secret **names** only; never values.
+  > From `s-de-d-20261024/TASK_RECORD_JF027_S_DE_D.md` lines 11-12 (SHA-256 4E79F806D6C63A10C02BD5A344AEFE069776E1C41DD14EF9E632B64C1A3AE22A), verbatim:
+  > **Pending record (this run's Owner rulings):** OQ-SDE-D-1 (secret aliases, addendum 1), D-SDE-D-PUSH-1 (addendum 3 (a)), PUSH-STAGING-1 (P9 item, addendum 3 (c)),
+  > step-10 scope "Minimal".
+  > From `s-de-d-20261024/TASK_RECORD_JF027_S_DE_D.md` line 119 (SHA-256 4E79F806D6C63A10C02BD5A344AEFE069776E1C41DD14EF9E632B64C1A3AE22A), verbatim:
+  > - OQ-SDE-D-2 / OQ-SDE-D-6: 028E FAILs — RULED (addenda 2 / 3: 3.5 run; D-SDE-D-PUSH-1; PUSH-STAGING-1 → P9), pending record.
+  > From `s-de-d-20261024/TASK_RECORD_JF027_S_DE_D.md` line 128 (SHA-256 4E79F806D6C63A10C02BD5A344AEFE069776E1C41DD14EF9E632B64C1A3AE22A), verbatim:
+  > Build 34 from `3eccd110` runs against this staging. Notifications in-app only until PUSH-STAGING-1. Ops rows need S-OPS-2 (flag + MFA).
+  > From `P9.md` line 7 (SHA-256 EC910D0747B8C63FBD88AE1B0DEDE1DCCADEF5FBBE94C6B73282A4C812702527), verbatim clause:
+  > D-SDE-D-PUSH-1 / PUSH-STAGING-1 (`…\s-de-d-20261024\`, `…\s-de-c-b-20261024\`)
+  > From `P9.md` line 19 (SHA-256 EC910D0747B8C63FBD88AE1B0DEDE1DCCADEF5FBBE94C6B73282A4C812702527), verbatim:
+  > 8. `P9-PUSH` — `NOTIFICATION_DELIVERY_MODE=allowlist`: push-dispatch sends only to tokens whose user is in `push_allowlist_v1` (Ops RPC `ops_push_allowlist_set_v1`), everything else recorded as `skipped_allowlist`; accepted on hosted projects; unit rows 3; runbook: production never uses `allowlist` (PC check row).
+  > Recorder's note (not Owner text): the brief says the addenda are inside `S-DE-D.md`; that file holds no addendum text (SHA-256 8F702A27C8075B8D3343A5276F3DEE9EC5D2BB3EACDF95A27AA98773C228BF4D); the Owner's addendum text is not on disk, so the ruling is quoted from the record that states it.
+- D-SDE-D-RESIDUE:
+  > Named in the brief (RECORDS-2a line 19, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > D-SDE-D-RESIDUE (“Minimal” residue cleanup)
+  > From `S-DE-D.md` line 25 (SHA-256 8F702A27C8075B8D3343A5276F3DEE9EC5D2BB3EACDF95A27AA98773C228BF4D), verbatim:
+  > 10. **Residue cleanup** (OQ-SDE-C-21): remove the S-DE-C test residue listed in that record (names only; counts before/after); 48th user sign-in issue → note.
+  > From `s-de-d-20261024/TASK_RECORD_JF027_S_DE_D.md` lines 11-12 (SHA-256 4E79F806D6C63A10C02BD5A344AEFE069776E1C41DD14EF9E632B64C1A3AE22A), verbatim:
+  > **Pending record (this run's Owner rulings):** OQ-SDE-D-1 (secret aliases, addendum 1), D-SDE-D-PUSH-1 (addendum 3 (a)), PUSH-STAGING-1 (P9 item, addendum 3 (c)),
+  > step-10 scope "Minimal".
+  > From `s-de-d-20261024/TASK_RECORD_JF027_S_DE_D.md` lines 96-100 (SHA-256 4E79F806D6C63A10C02BD5A344AEFE069776E1C41DD14EF9E632B64C1A3AE22A), verbatim:
+  > 10. **Residue cleanup** (OQ-SDE-C-21; Owner: Minimal; `logs/10_*`, dry run then COMMIT, by exact id) — removed 9 Events (Hahah 85af6706, Demiz 80209d85, Babana
+  >     5322f104, Aznn 293b48bc; soft-deleted drafts 1f097773, 9e98e2d1, cd471b86, ff648d32, 5fa372fb), event_media **0dce1c8a** (the Owner's personal photo,
+  >     D-SDE-PII), 1 participant row by cascade; 0 orders / tickets touched; 6 storage objects queued by the reference-release trigger and deleted by the worker
+  >     (deletion audit `deleted: 6`). Kept: seeded Events 5dec…01–06, their orders / tickets / reservation, the Connect binding. A title match also hit an older
+  >     production-cloned "Hahah" (5086ebfa, April) — not touched. 48th user: 3 of 48 users have never signed in (S-DE-B-R2's 47/48 note); not changed.
+  > Recorder's note (not Owner text): the id is the brief's name for the Owner's step-10 answer "Minimal" (OQ-SDE-C-21); the answer text is not on disk beyond the record's quotation.
+- OQ-SDE-D-2:
+  > Named in the brief (RECORDS-2a line 19, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > runbook 3.5 jobs 13/14, token lifetime 3600 confirmed. Staging secret **names** only; never values.
+  > From `s-de-d-20261024/TASK_RECORD_JF027_S_DE_D.md` lines 65-66 (SHA-256 4E79F806D6C63A10C02BD5A344AEFE069776E1C41DD14EF9E632B64C1A3AE22A), verbatim:
+  >    Addendum 2: runbook 3.5 `SCHEDULE_SHARED_MEDIA_DELETION_WORKER.sql` 657 ms → job 13 `* * * * *`; `SCHEDULE_SHARED_MEDIA_ORPHAN_SWEEP.sql` 416 ms → job 14
+  >    `17 * * * *` (`logs/06a_*`); the fan-out script not run (DEV-SDE-D-8).
+  > From `s-de-d-20261024/TASK_RECORD_JF027_S_DE_D.md` line 113 (SHA-256 4E79F806D6C63A10C02BD5A344AEFE069776E1C41DD14EF9E632B64C1A3AE22A), verbatim:
+  > - DEV-SDE-D-8: runbook 3.5 fan-out script not run (it recreates job 10).
+  > From `s-de-d-20261024/TASK_RECORD_JF027_S_DE_D.md` line 119 (SHA-256 4E79F806D6C63A10C02BD5A344AEFE069776E1C41DD14EF9E632B64C1A3AE22A), verbatim:
+  > - OQ-SDE-D-2 / OQ-SDE-D-6: 028E FAILs — RULED (addenda 2 / 3: 3.5 run; D-SDE-D-PUSH-1; PUSH-STAGING-1 → P9), pending record.
+  > Recorder's note (not Owner text): the brief says the addenda are inside `S-DE-D.md`; that file holds no addendum text (SHA-256 8F702A27C8075B8D3343A5276F3DEE9EC5D2BB3EACDF95A27AA98773C228BF4D); the Owner's addendum text is not on disk, so the ruling is quoted from the record that states it. OQ-SDE-D-6 (the remaining 028E FAIL) is answered by D-SDE-D-PUSH-1 (same record line).
+- OQ-SDE-C-23:
+  > Named in the brief (RECORDS-2a line 19, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > token lifetime 3600 confirmed. Staging secret **names** only; never values.
+  > From `S-DE-D.md` line 23 (SHA-256 8F702A27C8075B8D3343A5276F3DEE9EC5D2BB3EACDF95A27AA98773C228BF4D), verbatim:
+  > 8. **Token lifetime**: sign in as a staging user → decode the access token `exp − iat` = **3600** (OQ-SDE-C-23 closed); refresh works; no 429.
+  > From `s-de-d-20261024/TASK_RECORD_JF027_S_DE_D.md` lines 88-89 (SHA-256 4E79F806D6C63A10C02BD5A344AEFE069776E1C41DD14EF9E632B64C1A3AE22A), verbatim:
+  > 8. **Token lifetime** (`logs/08_token_lifetime.log`) — config jwt_exp 3600; user+4 issued token `exp − iat` = **3600**, aal1; refresh 200 (`exp − iat` 3600; the
+  >    refresh within the same second answered the same access token); no 429. **OQ-SDE-C-23 closed.**
+
+### S-DE-C-B (RECORDS-2a §2)
+
+- D-SDE-CB-PASSWORD-ROTATION:
+  > Named in the brief (RECORDS-2a line 20, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > D-SDE-CB-PASSWORD-ROTATION (48 users; value only in staging.env)
+  > From `s-de-c-b-20261024/TASK_RECORD_JF027_S_DE_C_B.md` lines 115-126 (SHA-256 98318787A4C53080652A69D2623B8D2BDC99DF2EC45985D21F1F0B65B0920FA0), verbatim:
+  > ## 5a. Owner addendum 1 — STAGING_USER_PASSWORD rotated (closes OQ-SDE-CB-2), 2026-10-24 10:07–10:10Z
+  > - New value generated locally (`secrets`, 24 characters, upper / lower / digit). It is written **only** to `C:\dev\.secrets\staging.env`, in place of the
+  >   STAGING_USER_PASSWORD line; the other 24 lines are byte-identical (asserted). Backup first: `staging.env.bak-20261024T1007Z`, which holds the old value.
+  >   The value was never printed or logged. A check of the rotation logs found it in none of them.
+  > - GoTrue admin API (`scripts/rotate_user_password.py`, `logs/04_password_rotation.log`): `GET /auth/v1/admin/users` listed **47** users; `PUT /auth/v1/admin/users/<id>`
+  >   gave **47 updated, 0 failed**. Sign-in as user+4 with the new value → 200; with the old value → 400 invalid_credentials.
+  > - The 48th user `ca549a29` is missing from the admin list because its `auth.users.aud` is empty, and GoTrue answers 500 `unexpected_failure` for GET or PUT by id
+  >   (`logs/04_rotate_ca549a29.log`). **DEV-SDECB-7**: its password was set by SQL with bcrypt (`extensions.crypt(…, gen_salt('bf', 10))`, `$2a$`, the same
+  >   hash family GoTrue writes; `scripts/rotate_ca549a29.sql`, dry run ROLLBACK, then COMMIT; the value came from an environment variable and was not echoed).
+  >   This is **OQ-SDE-CB-7**: the row with an empty `aud` is a data defect from the cloned set, so S-DE / P9 should decide whether to fix it or delete it.
+  > - Census (read-only, `scripts/ro_password_check.sql`, `logs/04_password_check.log`): auth.users **48**, matching the new value **48**, matching the old value **0**.
+  > - Emulator `JoinFolk_UAT_12G` (`logs/05_emulator_clear.log`): `pm clear com.google.android.inputmethod.latin` (Gboard learned words, dictionaries, clipboard
+  > Recorder's note (not Owner text): S-DE-C-B.md (SHA-256 B7ED3E67D5E95E2742DBFD5154CD6AD358B8B1C0BF1568DAF134396356B99935) holds no addendum text; the Owner's addendum 1 / rulings are quoted from the S-DE-C-B record that states them. The id is the brief's name for addendum 1. The value is in staging.env only; no value is recorded.
+- OQ-SDE-CB-7:
+  > Named in the brief (RECORDS-2a line 20, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > OQ-SDE-CB-7, OQ-SDE-CB-10 (order creation refused when switch off → P9, done), OQ-SDE-CB-11 (→ narrowed by D-MANAGER-DRAFT-1), DEVICE_RUN_2 disposition (39 PASS / 17 failures: 16 → D-13 via `D13_INPUT_FROM_DEVICE_RUN_2.md`, 2 → P9), user+49 replacement, E-SATIŞ → Berlin.
+  > From `s-de-c-b-20261024/TASK_RECORD_JF027_S_DE_C_B.md` lines 135-140 (SHA-256 98318787A4C53080652A69D2623B8D2BDC99DF2EC45985D21F1F0B65B0920FA0), verbatim:
+  > ## 5b. Owner ruling on OQ-SDE-CB-7 (2026-10-24, pending record)
+  > - **OQ-SDE-CB-7 → RULED**: the auth user `ca549a29` (empty `aud`) is **deleted on staging at the results step**, as a declared deviation (DEV-SDECB-8, to be
+  >   written with its dependency read, dry run and counts in part 2). It is not deleted before the Owner's device run.
+  > - **PC-DATA-3** (Packet C runbook gate, **routed to P9**): a read-only count row "auth.users with empty `aud`" on production before apply, next to PC-DATA-2. P9
+  >   adds it to the runbook. This session does not edit the runbook. It goes into `D13_INPUT_FROM_DEVICE_RUN_2.md`'s P9 section and into the ledger facts at the
+  >   `filed` step.
+  > From `s-de-c-b-20261024/TASK_RECORD_JF027_S_DE_C_B.md` lines 169-170 (SHA-256 98318787A4C53080652A69D2623B8D2BDC99DF2EC45985D21F1F0B65B0920FA0), verbatim:
+  > - **DEV-SDECB-8**: user ca549a29 deleted by SQL (`DELETE FROM auth.users`, cascade to profiles / user_profiles / share_groups ×2), not through GoTrue (admin 500).
+  >   The first committed attempt matched 0 rows (`aud` is NULL, not an empty string) and changed nothing; the corrected one deleted 1.
+  > From `s-de-c-b-20261024/TASK_RECORD_JF027_S_DE_C_B.md` line 182 (SHA-256 98318787A4C53080652A69D2623B8D2BDC99DF2EC45985D21F1F0B65B0920FA0), verbatim:
+  > - OQ-SDE-CB-7: RULED, executed (delete) and PC-DATA-3 → P9. OQ-SDE-CB-8: CLOSED (test set-up: A's session; no defect; cache side note DR2-26).
+  > Recorder's note (not Owner text): S-DE-C-B.md (SHA-256 B7ED3E67D5E95E2742DBFD5154CD6AD358B8B1C0BF1568DAF134396356B99935) holds no addendum text; the Owner's addendum 1 / rulings are quoted from the S-DE-C-B record that states them.
+- PC-DATA-3:
+  > From `P9.md` line 7 (SHA-256 EC910D0747B8C63FBD88AE1B0DEDE1DCCADEF5FBBE94C6B73282A4C812702527), verbatim clause:
+  > PC-DATA-3
+  > From `s-de-c-b-20261024/TASK_RECORD_JF027_S_DE_C_B.md` lines 138-140 (SHA-256 98318787A4C53080652A69D2623B8D2BDC99DF2EC45985D21F1F0B65B0920FA0), verbatim:
+  > - **PC-DATA-3** (Packet C runbook gate, **routed to P9**): a read-only count row "auth.users with empty `aud`" on production before apply, next to PC-DATA-2. P9
+  >   adds it to the runbook. This session does not edit the runbook. It goes into `D13_INPUT_FROM_DEVICE_RUN_2.md`'s P9 section and into the ledger facts at the
+  >   `filed` step.
+  > From `s-de-c-b-20261024/D13_INPUT_FROM_DEVICE_RUN_2.md` line 45 (SHA-256 707AE88354C83ADB49BEA80DA669A8CC6CF98F17240F57936CB3595BCC3F7D43), verbatim:
+  > | B.4 | OQ-SDE-CB-7 (Owner) | **PC-DATA-3**: Packet C runbook read-only count "auth.users with empty `aud`" on production before apply (staging had 1, `ca549a29`: GoTrue admin 500; deleted here) |
+  > From `P9.md` line 20 (SHA-256 EC910D0747B8C63FBD88AE1B0DEDE1DCCADEF5FBBE94C6B73282A4C812702527), verbatim:
+  > 9. `P9-PINS-RUNBOOK` — 028E `state:205` pins + plants (each item above, incl. radii, trgm index, allowlist); `lock_check` for the new RPC classes (ops_required ×3, anon ×1 rate-limited); **PC-DATA-3** runbook row (count `auth.users` with empty `aud`, OWNER DECIDES box per PC-DATA-2 pattern); R108-2 stale texts fixed; **T185**: a timing row for 204's readiness function (R108-1) with its budget; runbook 0.7 adds 205's hash; Packet C head = P9.
+- OQ-SDE-CB-10:
+  > Named in the brief (RECORDS-2a line 20, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > OQ-SDE-CB-10 (order creation refused when switch off → P9, done)
+  > From `P9.md` line 7 (SHA-256 EC910D0747B8C63FBD88AE1B0DEDE1DCCADEF5FBBE94C6B73282A4C812702527), verbatim clause:
+  > OQ-SDE-CB-10 (order creation refused when the switch is off)
+  > From `s-de-c-b-20261024/TASK_RECORD_JF027_S_DE_C_B.md` lines 149-151 (SHA-256 98318787A4C53080652A69D2623B8D2BDC99DF2EC45985D21F1F0B65B0920FA0), verbatim:
+  > **PASS 39 · FAIL 15 (+ sub-rows 30b, 32b = 17 fail items) · SKIP 5 · NOT RUN 2 (rows 9, 10; pending with the Owner) · NO RESULT 5 (rows 23–27, not reported) = 66.**
+  > Routing of the fail items: D-13 16 · P9 2 (38, 45; both also D-13) · STORE-READY 0 · note 1 (46). P9 also gets OQ-SDE-CB-10 (order creation while the switch
+  > is off) and PC-DATA-3. **OQ-SDE-D-4 closed**: paid return on a real device (row 30; order fa9874f1 paid via the Connect webhook 11:49:54Z, no reconcile).
+  > From `s-de-c-b-20261024/TASK_RECORD_JF027_S_DE_C_B.md` line 184 (SHA-256 98318787A4C53080652A69D2623B8D2BDC99DF2EC45985D21F1F0B65B0920FA0), verbatim:
+  > - OQ-SDE-CB-10: RULED → P9 (B.3). OQ-SDE-CB-11: RULED → D-13 §18 + P9 (B.1). OQ-SDE-CB-12: answered → client (D-13 P2, DR2-3).
+  > From `s-de-c-b-20261024/D13_INPUT_FROM_DEVICE_RUN_2.md` line 44 (SHA-256 707AE88354C83ADB49BEA80DA669A8CC6CF98F17240F57936CB3595BCC3F7D43), verbatim:
+  > | B.3 | OQ-SDE-CB-10 (Owner) | With `paid_ticketing_enabled` false, `create_commerce_order_v2` refuses too (409 PAID_TICKETING_OFF at the start of checkout). Evidence: order 444a7760 created at 12:08:27Z while off. Related server fact: `get_event_ticket_products_v1` stays priced and active while off (DR2-13) |
+- OQ-SDE-CB-11:
+  > Named in the brief (RECORDS-2a line 20, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > OQ-SDE-CB-11 (→ narrowed by D-MANAGER-DRAFT-1)
+  > From `P9.md` line 7 (SHA-256 EC910D0747B8C63FBD88AE1B0DEDE1DCCADEF5FBBE94C6B73282A4C812702527), verbatim clause:
+  > OQ-SDE-CB-11 (Manager may act on a draft)
+  > From `s-de-c-b-20261024/D13_INPUT_FROM_DEVICE_RUN_2.md` line 31 (SHA-256 707AE88354C83ADB49BEA80DA669A8CC6CF98F17240F57936CB3595BCC3F7D43), verbatim:
+  > | DR2-20 | 38 | P2 | Event-level Manager cannot publish or edit the draft; "Detay" → "etkinlik bulunamadı"; checklist and access assignment are the owner's only. **Owner ruling (OQ-SDE-CB-11):** in the draft stage the team can do minimum management (publish, cover, content) | Manager opens the draft, edits cover / content, publishes (client part); server authority in P9 (B.1) | §18 | message 11, `logs/24_final_checks.log` |
+  > From `s-de-c-b-20261024/TASK_RECORD_JF027_S_DE_C_B.md` line 184 (SHA-256 98318787A4C53080652A69D2623B8D2BDC99DF2EC45985D21F1F0B65B0920FA0), verbatim:
+  > - OQ-SDE-CB-10: RULED → P9 (B.3). OQ-SDE-CB-11: RULED → D-13 §18 + P9 (B.1). OQ-SDE-CB-12: answered → client (D-13 P2, DR2-3).
+  > From `s-de-c-b-20261024/D13_INPUT_FROM_DEVICE_RUN_2.md` line 42 (SHA-256 707AE88354C83ADB49BEA80DA669A8CC6CF98F17240F57936CB3595BCC3F7D43), verbatim:
+  > | B.1 | Row 38, OQ-SDE-CB-11 (Owner) | Event-level Manager authority in the draft stage: read the draft, edit cover and content, publish (`can_manage_event_row_v1` / publish path) |
+  > Recorder's note (not Owner text): narrowed by D-R110-RATINGS R110-5, then by D-MANAGER-DRAFT-1 (a draft manager may publish and edit the checklist only) - both recorded in this session.
+- D-SDE-CB-DEVICE-RUN-2:
+  > Named in the brief (RECORDS-2a line 20, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > DEVICE_RUN_2 disposition (39 PASS / 17 failures: 16 → D-13 via `D13_INPUT_FROM_DEVICE_RUN_2.md`, 2 → P9)
+  > From `s-de-c-b-20261024/TASK_RECORD_JF027_S_DE_C_B.md` lines 149-154 (SHA-256 98318787A4C53080652A69D2623B8D2BDC99DF2EC45985D21F1F0B65B0920FA0), verbatim:
+  > **PASS 39 · FAIL 15 (+ sub-rows 30b, 32b = 17 fail items) · SKIP 5 · NOT RUN 2 (rows 9, 10; pending with the Owner) · NO RESULT 5 (rows 23–27, not reported) = 66.**
+  > Routing of the fail items: D-13 16 · P9 2 (38, 45; both also D-13) · STORE-READY 0 · note 1 (46). P9 also gets OQ-SDE-CB-10 (order creation while the switch
+  > is off) and PC-DATA-3. **OQ-SDE-D-4 closed**: paid return on a real device (row 30; order fa9874f1 paid via the Connect webhook 11:49:54Z, no reconcile).
+  > P1 findings: seat-picker zoom crash (DR2-1); viewer freeze / stacked old + new layers (DR2-2). P2: video never uploads (DR2-3), unclear publish refusal (DR2-4),
+  > the sales switch off is not honoured by the detail / deep link / refusal copy (DR2-13..15), Manager cannot act on a draft (DR2-20).
+  > 
+  > From `s-de-c-b-20261024/D13_INPUT_FROM_DEVICE_RUN_2.md` line 8 (SHA-256 707AE88354C83ADB49BEA80DA669A8CC6CF98F17240F57936CB3595BCC3F7D43), verbatim:
+  > ## A. D-13 (Mobile)
+  > From `s-de-c-b-20261024/D13_INPUT_FROM_DEVICE_RUN_2.md` line 39 (SHA-256 707AE88354C83ADB49BEA80DA669A8CC6CF98F17240F57936CB3595BCC3F7D43), verbatim:
+  > ## B. P9 (Platform)
+  > From `s-de-c-b-20261024/D13_INPUT_FROM_DEVICE_RUN_2.md` line 47 (SHA-256 707AE88354C83ADB49BEA80DA669A8CC6CF98F17240F57936CB3595BCC3F7D43), verbatim:
+  > ## C. Notes (no fix routed)
+  > Recorder's note (not Owner text): the brief's "17 failures: 16 → D-13, 2 → P9" counts rows 38 and 45 in both; the record: FAIL 15 + sub-rows 30b / 32b = 17 items, D-13 16 · P9 2 (both also D-13) · note 1 (46); 7 rows open (9, 10, 23-27, OQ-SDE-CB-14).
+- D-SDE-CB-USER-49:
+  > Named in the brief (RECORDS-2a line 20, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > user+49 replacement
+  > From `s-de-c-b-20261024/TASK_RECORD_JF027_S_DE_C_B.md` line 159 (SHA-256 98318787A4C53080652A69D2623B8D2BDC99DF2EC45985D21F1F0B65B0920FA0), verbatim:
+  > | 11:35:58 | user+49 created (Owner) | `logs/10_*` |
+  > From `s-de-c-b-20261024/TASK_RECORD_JF027_S_DE_C_B.md` line 171 (SHA-256 98318787A4C53080652A69D2623B8D2BDC99DF2EC45985D21F1F0B65B0920FA0), verbatim:
+  > - **DEV-SDECB-9**: staging test user user+49 created (Owner); kept.
+  > Recorder's note (not Owner text): the id is the brief's name; the record states the creation by the Owner and that the user is kept.
+- D-SDE-CB-ESATIS-BERLIN:
+  > Named in the brief (RECORDS-2a line 20, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > E-SATIŞ → Berlin.
+  > From `s-de-c-b-20261024/TASK_RECORD_JF027_S_DE_C_B.md` line 162 (SHA-256 98318787A4C53080652A69D2623B8D2BDC99DF2EC45985D21F1F0B65B0920FA0), verbatim:
+  > | 12:16 | E-SATIŞ given the Berlin catalog point (row 8, Owner) | `logs/19_*` |
+  > From `s-de-c-b-20261024/TASK_RECORD_JF027_S_DE_C_B.md` line 173 (SHA-256 98318787A4C53080652A69D2623B8D2BDC99DF2EC45985D21F1F0B65B0920FA0), verbatim:
+  > - **DEV-SDECB-11**: E-SATIŞ test point moved to the Berlin catalog centre (kept; the revert values are in `logs/19_berlin_COMMIT.log`).
+  > Recorder's note (not Owner text): the id is the brief's name; kept; revert values in `s-de-c-b-20261024/logs/19_berlin_COMMIT.log`.
+- OQ-SDE-D-4:
+  > From `S-DE-C-B.md` line 7 (SHA-256 B7ED3E67D5E95E2742DBFD5154CD6AD358B8B1C0BF1568DAF134396356B99935), verbatim:
+  > As `C:\dev\jf-briefs\S-DE-C.md` §Step 0 + D-10-OWNER-ACCEPTANCE · D-G6-MINIMUMS-17 · D-SDE-C-SECRETS. Pending-record (from `S-DE-D` record): D-SDE-D-PUSH-1 (push disabled on staging; notifications in-app only), OQ-SDE-D-4 (paid return on device = open check).
+  > From `s-de-c-b-20261024/TASK_RECORD_JF027_S_DE_C_B.md` line 151 (SHA-256 98318787A4C53080652A69D2623B8D2BDC99DF2EC45985D21F1F0B65B0920FA0), verbatim clause:
+  > **OQ-SDE-D-4 closed**: paid return on a real device (row 30; order fa9874f1 paid via the Connect webhook 11:49:54Z, no reconcile).
+
+### P9 chain (RECORDS-2a §2)
+
+- P9-ADDENDUM-1-A1:
+  > Named in the brief (RECORDS-2a line 21, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > addendum 1 A1–A5 (A3 Pro reservations removed, A4 venue location lock, A5 go-live reminder cron)
+  > From `p9-20261024/OWNER_ADDENDUM_1.txt` line 1 (SHA-256 5F25AF7FCCCC4241BFD20228B958F2DA7D6AED496FA466F88BB17EF4EDB4E89E), verbatim:
+  > Owner addendum 1 to P9 (from D13-INVENTORY-8; texts in D-13-DISPOSITIONS.md §19):
+  > From `p9-20261024/OWNER_ADDENDUM_1.txt` line 2 (SHA-256 5F25AF7FCCCC4241BFD20228B958F2DA7D6AED496FA466F88BB17EF4EDB4E89E), verbatim:
+  > A1 personal-persona drafts readable by the draft's invitees (event_share_groups) — detail/checklist/poll only, media closed until publish; host drafts unchanged.
+  > From `D-13-DISPOSITIONS.md` line 188 (SHA-256 B64533288022B8FE2A3E7077F0FC7258CDD272B31585835E072EC27C5BA07C42), verbatim:
+  > | 02 draft visible to invitees | **Yes for personal-persona Events**: invitees in the draft's audience may read the draft (detail, checklist, poll) — `_event_caller_in_audience_v1` allows `draft` when the Event is personal and the caller is in `event_share_groups`; media stays closed until publish. Host drafts: team only (unchanged). | P9 addendum A1 |
+  > Recorder's note (not Owner text): one entry per addendum item (the brief: "addendum 1 A1–A5"); D-INTENT-1 (§19) carries the same rows.
+- P9-ADDENDUM-1-A2:
+  > Named in the brief (RECORDS-2a line 21, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > addendum 1 A1–A5 (A3 Pro reservations removed, A4 venue location lock, A5 go-live reminder cron)
+  > From `p9-20261024/OWNER_ADDENDUM_1.txt` line 1 (SHA-256 5F25AF7FCCCC4241BFD20228B958F2DA7D6AED496FA466F88BB17EF4EDB4E89E), verbatim:
+  > Owner addendum 1 to P9 (from D13-INVENTORY-8; texts in D-13-DISPOSITIONS.md §19):
+  > From `p9-20261024/OWNER_ADDENDUM_1.txt` line 3 (SHA-256 5F25AF7FCCCC4241BFD20228B958F2DA7D6AED496FA466F88BB17EF4EDB4E89E), verbatim:
+  > A2 host_members role 'member' rows (no capabilities) as the society roster; 4-year cap on expires_at for member rows.
+  > From `D-13-DISPOSITIONS.md` line 190 (SHA-256 B64533288022B8FE2A3E7077F0FC7258CDD272B31585835E072EC27C5BA07C42), verbatim:
+  > | 04 society members vs staff | Launch keeps `host_members` with `role='member'` rows (no capabilities) as the roster; **4-year cap** enforced on `expires_at` for `member` rows; bulk add (CSV/e-mail list) and a separate `host_club_members` table → P10 (CLUB-1). | P9 addendum A2 (cap) · P10 |
+  > Recorder's note (not Owner text): one entry per addendum item (the brief: "addendum 1 A1–A5"); D-INTENT-1 (§19) carries the same rows.
+- P9-ADDENDUM-1-A3:
+  > Named in the brief (RECORDS-2a line 21, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > addendum 1 A1–A5 (A3 Pro reservations removed, A4 venue location lock, A5 go-live reminder cron)
+  > From `p9-20261024/OWNER_ADDENDUM_1.txt` line 1 (SHA-256 5F25AF7FCCCC4241BFD20228B958F2DA7D6AED496FA466F88BB17EF4EDB4E89E), verbatim:
+  > Owner addendum 1 to P9 (from D13-INVENTORY-8; texts in D-13-DISPOSITIONS.md §19):
+  > From `p9-20261024/OWNER_ADDENDUM_1.txt` line 4 (SHA-256 5F25AF7FCCCC4241BFD20228B958F2DA7D6AED496FA466F88BB17EF4EDB4E89E), verbatim:
+  > A3 reservation entitlement for semi_pro only; dual-commerce lock stays; existing Pro Events with reservation on are grandfathered (count them).
+  > From `D-13-DISPOSITIONS.md` line 193 (SHA-256 B64533288022B8FE2A3E7077F0FC7258CDD272B31585835E072EC27C5BA07C42), verbatim:
+  > | 07 Pro reservations | **Removed from Pro**: server entitlement `reservation` only for `semi_pro`; dual-commerce lock stays; existing Pro Events with reservation on keep working (grandfathered, counted in the record). Mobile/Web toggles hidden for Pro. | P9 addendum A3 · D-13 · S-PW-R3 |
+  > Recorder's note (not Owner text): one entry per addendum item (the brief: "addendum 1 A1–A5"); D-INTENT-1 (§19) carries the same rows.
+- P9-ADDENDUM-1-A4:
+  > Named in the brief (RECORDS-2a line 21, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > addendum 1 A1–A5 (A3 Pro reservations removed, A4 venue location lock, A5 go-live reminder cron)
+  > From `p9-20261024/OWNER_ADDENDUM_1.txt` line 1 (SHA-256 5F25AF7FCCCC4241BFD20228B958F2DA7D6AED496FA466F88BB17EF4EDB4E89E), verbatim:
+  > Owner addendum 1 to P9 (from D13-INVENTORY-8; texts in D-13-DISPOSITIONS.md §19):
+  > From `p9-20261024/OWNER_ADDENDUM_1.txt` line 5 (SHA-256 5F25AF7FCCCC4241BFD20228B958F2DA7D6AED496FA466F88BB17EF4EDB4E89E), verbatim:
+  > A4 set_event_linked_venue_v1 copies venue lat/lng/address into the Event; location edits refused while linked (EVENT_LOCATION_LOCKED_TO_VENUE).
+  > From `D-13-DISPOSITIONS.md` line 194 (SHA-256 B64533288022B8FE2A3E7077F0FC7258CDD272B31585835E072EC27C5BA07C42), verbatim:
+  > | 08 venue address = Event centre | **Locked**: `set_event_linked_venue_v1` copies venue lat/lng/address into the Event and later edits of location are refused while linked (`EVENT_LOCATION_LOCKED_TO_VENUE`); Dashboard/Mobile map pin disabled when a venue is linked. | P9 addendum A4 · S-PW-R3 · D-13 |
+  > Recorder's note (not Owner text): one entry per addendum item (the brief: "addendum 1 A1–A5"); D-INTENT-1 (§19) carries the same rows.
+- P9-ADDENDUM-1-A5:
+  > Named in the brief (RECORDS-2a line 21, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > addendum 1 A1–A5 (A3 Pro reservations removed, A4 venue location lock, A5 go-live reminder cron)
+  > From `p9-20261024/OWNER_ADDENDUM_1.txt` line 1 (SHA-256 5F25AF7FCCCC4241BFD20228B958F2DA7D6AED496FA466F88BB17EF4EDB4E89E), verbatim:
+  > Owner addendum 1 to P9 (from D13-INVENTORY-8; texts in D-13-DISPOSITIONS.md §19):
+  > From `p9-20261024/OWNER_ADDENDUM_1.txt` line 6 (SHA-256 5F25AF7FCCCC4241BFD20228B958F2DA7D6AED496FA466F88BB17EF4EDB4E89E), verbatim:
+  > A5 go-live reminder: pg_cron 15-min job over list_planning_reminder_candidates_v1 → in-app + push to the creator (host persona for host Events) at T−2h and at start if not live.
+  > From `D-13-DISPOSITIONS.md` line 195 (SHA-256 B64533288022B8FE2A3E7077F0FC7258CDD272B31585835E072EC27C5BA07C42), verbatim:
+  > | 09 go-live reminder | Schedule it: `pg_cron` job (every 15 min) over `list_planning_reminder_candidates_v1` → in-app notification + push "Etkinliğin bugün — canlıya al" to the creator (host persona for host Events) at T−2h and at start if not live. | P9 addendum A5 |
+  > Recorder's note (not Owner text): one entry per addendum item (the brief: "addendum 1 A1–A5"); D-INTENT-1 (§19) carries the same rows.
+- OQ-P9-1:
+  > From `REVIEW-110.md` line 7 (SHA-256 EAE1F3913DF1E6B85494841C55E928D51BC273CFE31A05B06D2A04B67D1B8701), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-108.md` §Step 0 + D-P8-OWNER-ACCEPTANCE · D-G6-MINIMUMS-17 · D-P9-TIMING-1 · D-EVENT-TYPES-2 · D-CITY-WALL-1 · D-DISCOVER-SEARCH-1 · D-WEB-PROFILE-1 · D-EVENT-MANAGE-1. Pending-record texts the implementer was bound by: `P9.md` §Step 0/§1, `D-13-DISPOSITIONS.md` §19 (A1–A5), S-DE-D/S-DE-C-B records (OQ-SDE-CB-10/11, PC-DATA-3, PUSH-STAGING-1). Owner answers for this review (recorded at P9-ACCEPT):
+  > From `REVIEW-110.md` line 8 (SHA-256 EAE1F3913DF1E6B85494841C55E928D51BC273CFE31A05B06D2A04B67D1B8701), verbatim:
+  > - **80 keys, not 78** (OQ-P9-1): accepted — the research mis-totalled; D-EVENT-TYPES-2 is amended to 13 groups / 80 keys. Verify the lookup equals the research's key list + `family_kids` 6 exactly (diff the ids; any key not in those sources is a finding).
+  > From `p9-20261024/TASK_RECORD_JF027_P9.md` line 103 (SHA-256 CC81AF04D9B1FA837109309320722C94ACA60F1FC663F9A3B0837F15B9E513C0), verbatim:
+  > - **OQ-P9-1** taxonomy v1 holds 80 keys (the research's 74 + family_kids 6), not 78: confirm, or name the two to drop (the lookup is frozen and md5-pinned in 028E).
+  > Recorder's note (not Owner text): REVIEW-110.md §Step 0 says these answers are "recorded at P9-ACCEPT"; the RECORDS-2a rule (every Step 0 id / disposition not yet in DECISIONS.md) records them now (extra). Amends D-EVENT-TYPES-2 -> D-EVENT-TYPES-2a.
+- OQ-P9-2:
+  > From `REVIEW-110.md` line 7 (SHA-256 EAE1F3913DF1E6B85494841C55E928D51BC273CFE31A05B06D2A04B67D1B8701), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-108.md` §Step 0 + D-P8-OWNER-ACCEPTANCE · D-G6-MINIMUMS-17 · D-P9-TIMING-1 · D-EVENT-TYPES-2 · D-CITY-WALL-1 · D-DISCOVER-SEARCH-1 · D-WEB-PROFILE-1 · D-EVENT-MANAGE-1. Pending-record texts the implementer was bound by: `P9.md` §Step 0/§1, `D-13-DISPOSITIONS.md` §19 (A1–A5), S-DE-D/S-DE-C-B records (OQ-SDE-CB-10/11, PC-DATA-3, PUSH-STAGING-1). Owner answers for this review (recorded at P9-ACCEPT):
+  > From `REVIEW-110.md` line 10 (SHA-256 EAE1F3913DF1E6B85494841C55E928D51BC273CFE31A05B06D2A04B67D1B8701), verbatim:
+  > - **A1 via a read policy** (draft detail/checklist/poll readable by invitees; canonical audience function unchanged; media closed until publish) → accepted and preferred; verify media of a draft is **not** readable by an invitee (row) and host drafts are unchanged.
+  > From `p9-20261024/TASK_RECORD_JF027_P9.md` line 104 (SHA-256 CC81AF04D9B1FA837109309320722C94ACA60F1FC663F9A3B0837F15B9E513C0), verbatim:
+  > - **OQ-P9-2** A1: confirm the invitee read through the SELECT policy + checklist + poll (canonical audience unchanged) instead of the §19 wording; D-13 reads the draft detail from `events` (policy), not from a projection RPC.
+  > Recorder's note (not Owner text): REVIEW-110.md §Step 0 says these answers are "recorded at P9-ACCEPT"; the RECORDS-2a rule (every Step 0 id / disposition not yet in DECISIONS.md) records them now (extra).
+- OQ-P9-3:
+  > From `REVIEW-110.md` line 7 (SHA-256 EAE1F3913DF1E6B85494841C55E928D51BC273CFE31A05B06D2A04B67D1B8701), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-108.md` §Step 0 + D-P8-OWNER-ACCEPTANCE · D-G6-MINIMUMS-17 · D-P9-TIMING-1 · D-EVENT-TYPES-2 · D-CITY-WALL-1 · D-DISCOVER-SEARCH-1 · D-WEB-PROFILE-1 · D-EVENT-MANAGE-1. Pending-record texts the implementer was bound by: `P9.md` §Step 0/§1, `D-13-DISPOSITIONS.md` §19 (A1–A5), S-DE-D/S-DE-C-B records (OQ-SDE-CB-10/11, PC-DATA-3, PUSH-STAGING-1). Owner answers for this review (recorded at P9-ACCEPT):
+  > From `REVIEW-110.md` line 12 (SHA-256 EAE1F3913DF1E6B85494841C55E928D51BC273CFE31A05B06D2A04B67D1B8701), verbatim:
+  > - **A5 with a sibling list function** and the job **created paused** → accepted; activation step must be in the runbook (and noted for staging S-DE-E); verify one simulated tick after activation produces the T−2h and at-start notifications once each (idempotent).
+  > From `p9-20261024/TASK_RECORD_JF027_P9.md` line 105 (SHA-256 CC81AF04D9B1FA837109309320722C94ACA60F1FC663F9A3B0837F15B9E513C0), verbatim:
+  > - **OQ-P9-3** A5: confirm the sibling list function, the 2-hour windows (`t_minus_2h`: start within 2 h; `at_start`: started < 2 h ago), the Turkish title / body written by the server (the client renders by type), and the recipient of a host Event = the Host owner (persona host).
+  > Recorder's note (not Owner text): REVIEW-110.md §Step 0 says these answers are "recorded at P9-ACCEPT"; the RECORDS-2a rule (every Step 0 id / disposition not yet in DECISIONS.md) records them now (extra). The answer covers the sibling function and the paused job; review 112 still lists OQ-P9-3 among "needs Owner" (windows / text / recipient) - those parts stay open for P9-ACCEPT.
+- OQ-P9-4:
+  > From `REVIEW-110.md` line 7 (SHA-256 EAE1F3913DF1E6B85494841C55E928D51BC273CFE31A05B06D2A04B67D1B8701), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-108.md` §Step 0 + D-P8-OWNER-ACCEPTANCE · D-G6-MINIMUMS-17 · D-P9-TIMING-1 · D-EVENT-TYPES-2 · D-CITY-WALL-1 · D-DISCOVER-SEARCH-1 · D-WEB-PROFILE-1 · D-EVENT-MANAGE-1. Pending-record texts the implementer was bound by: `P9.md` §Step 0/§1, `D-13-DISPOSITIONS.md` §19 (A1–A5), S-DE-D/S-DE-C-B records (OQ-SDE-CB-10/11, PC-DATA-3, PUSH-STAGING-1). Owner answers for this review (recorded at P9-ACCEPT):
+  > From `REVIEW-110.md` line 11 (SHA-256 EAE1F3913DF1E6B85494841C55E928D51BC273CFE31A05B06D2A04B67D1B8701), verbatim:
+  > - **A4 via trigger** (location copied on link; edits refused while linked; 3 pre-existing divergent rows kept, OQ-P9-4) → accepted; verify the 3 are listed with ids and the lock refuses an update.
+  > From `p9-20261024/TASK_RECORD_JF027_P9.md` line 106 (SHA-256 CC81AF04D9B1FA837109309320722C94ACA60F1FC663F9A3B0837F15B9E513C0), verbatim:
+  > - **OQ-P9-4** A4: 3 linked Events on the V4 chain have a location that differs from their venue; 205 keeps them (a location edit is refused until it equals the venue, or the venue is unlinked / re-linked). Backfill-copy them instead?
+  > Recorder's note (not Owner text): REVIEW-110.md §Step 0 says these answers are "recorded at P9-ACCEPT"; the RECORDS-2a rule (every Step 0 id / disposition not yet in DECISIONS.md) records them now (extra).
+- OQ-P9-5:
+  > From `REVIEW-110.md` line 7 (SHA-256 EAE1F3913DF1E6B85494841C55E928D51BC273CFE31A05B06D2A04B67D1B8701), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-108.md` §Step 0 + D-P8-OWNER-ACCEPTANCE · D-G6-MINIMUMS-17 · D-P9-TIMING-1 · D-EVENT-TYPES-2 · D-CITY-WALL-1 · D-DISCOVER-SEARCH-1 · D-WEB-PROFILE-1 · D-EVENT-MANAGE-1. Pending-record texts the implementer was bound by: `P9.md` §Step 0/§1, `D-13-DISPOSITIONS.md` §19 (A1–A5), S-DE-D/S-DE-C-B records (OQ-SDE-CB-10/11, PC-DATA-3, PUSH-STAGING-1). Owner answers for this review (recorded at P9-ACCEPT):
+  > From `REVIEW-110.md` line 13 (SHA-256 EAE1F3913DF1E6B85494841C55E928D51BC273CFE31A05B06D2A04B67D1B8701), verbatim:
+  > - **Free products stay purchasable when the switch is off** (OQ-P9-5) → accepted (D-P8-ADD-1 scope = paid); verify paid order creation refused, free order allowed.
+  > From `p9-20261024/TASK_RECORD_JF027_P9.md` line 107 (SHA-256 CC81AF04D9B1FA837109309320722C94ACA60F1FC663F9A3B0837F15B9E513C0), verbatim:
+  > - **OQ-P9-5** with paid ticketing off, free products stay purchasable (D-P8-ADD-1) — confirm against the brief's "all products".
+  > Recorder's note (not Owner text): REVIEW-110.md §Step 0 says these answers are "recorded at P9-ACCEPT"; the RECORDS-2a rule (every Step 0 id / disposition not yet in DECISIONS.md) records them now (extra).
+- P9-DEVIATIONS-16-20:
+  > From `REVIEW-110.md` line 7 (SHA-256 EAE1F3913DF1E6B85494841C55E928D51BC273CFE31A05B06D2A04B67D1B8701), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-108.md` §Step 0 + D-P8-OWNER-ACCEPTANCE · D-G6-MINIMUMS-17 · D-P9-TIMING-1 · D-EVENT-TYPES-2 · D-CITY-WALL-1 · D-DISCOVER-SEARCH-1 · D-WEB-PROFILE-1 · D-EVENT-MANAGE-1. Pending-record texts the implementer was bound by: `P9.md` §Step 0/§1, `D-13-DISPOSITIONS.md` §19 (A1–A5), S-DE-D/S-DE-C-B records (OQ-SDE-CB-10/11, PC-DATA-3, PUSH-STAGING-1). Owner answers for this review (recorded at P9-ACCEPT):
+  > From `REVIEW-110.md` line 9 (SHA-256 EAE1F3913DF1E6B85494841C55E928D51BC273CFE31A05B06D2A04B67D1B8701), verbatim:
+  > - **11 commits** (addendum 1 as `P9-ADDENDUM-1`) and the **rebuild** (superseded series on `p9-superseded-1`) → accepted; verify the side branch is unmerged and `c14254f6..f492fc5a` is exactly the 11.
+  > From `p9-20261024/TASK_RECORD_JF027_P9.md` line 94 (SHA-256 CC81AF04D9B1FA837109309320722C94ACA60F1FC663F9A3B0837F15B9E513C0), verbatim:
+  > 16. **Eleven commits** (P9-ADDENDUM-1 after P9-PUSH); the stage commits 1–9 carry 205 as generated at that stage; the tests, 028E, plants and runbook are in P9-PINS-RUNBOOK (the single suite needs the whole of 205).
+  > From `p9-20261024/TASK_RECORD_JF027_P9.md` line 98 (SHA-256 CC81AF04D9B1FA837109309320722C94ACA60F1FC663F9A3B0837F15B9E513C0), verbatim:
+  > 20. **Branch rebuilt once before the proof**: the first commit series (backup branch `p9-superseded-1`, 04542e5c, kept, not pushed) was regenerated after the first full battery found 17–19; the counted proof is at the rebuilt head.
+  > Recorder's note (not Owner text): REVIEW-110.md §Step 0 says these answers are "recorded at P9-ACCEPT"; the RECORDS-2a rule (every Step 0 id / disposition not yet in DECISIONS.md) records them now (extra). Id chosen by the recorder: P9 record deviations 16 / 20.
+- P9-DEVIATION-19:
+  > From `REVIEW-110.md` line 7 (SHA-256 EAE1F3913DF1E6B85494841C55E928D51BC273CFE31A05B06D2A04B67D1B8701), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-108.md` §Step 0 + D-P8-OWNER-ACCEPTANCE · D-G6-MINIMUMS-17 · D-P9-TIMING-1 · D-EVENT-TYPES-2 · D-CITY-WALL-1 · D-DISCOVER-SEARCH-1 · D-WEB-PROFILE-1 · D-EVENT-MANAGE-1. Pending-record texts the implementer was bound by: `P9.md` §Step 0/§1, `D-13-DISPOSITIONS.md` §19 (A1–A5), S-DE-D/S-DE-C-B records (OQ-SDE-CB-10/11, PC-DATA-3, PUSH-STAGING-1). Owner answers for this review (recorded at P9-ACCEPT):
+  > From `REVIEW-110.md` line 14 (SHA-256 EAE1F3913DF1E6B85494841C55E928D51BC273CFE31A05B06D2A04B67D1B8701), verbatim:
+  > - **Older suites re-pinned to the new shapes** (6 rows) → accepted only if each row passes on both #204 and #205 and the change is limited to the shape 205 rules (list them).
+  > From `p9-20261024/TASK_RECORD_JF027_P9.md` line 97 (SHA-256 CC81AF04D9B1FA837109309320722C94ACA60F1FC663F9A3B0837F15B9E513C0), verbatim clause:
+  > 19. **Earlier behaviour rows widened** (205's ruled shapes;
+  > Recorder's note (not Owner text): REVIEW-110.md §Step 0 says these answers are "recorded at P9-ACCEPT"; the RECORDS-2a rule (every Step 0 id / disposition not yet in DECISIONS.md) records them now (extra). Id chosen by the recorder: P9 record deviation 19.
+- D-R110-RATINGS:
+  > Named in the brief (RECORDS-2a line 21, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > D-R110-RATINGS (`P9-R1.md` §Step 0), OQ-P9-R1-1/-2 answers + deviation 1/6/9 acceptances (`REVIEW-111.md` §Step 0), D-R111-RATINGS + **D-MANAGER-DRAFT-1** (`P9-R2.md` §Step 0), P9-R2 addendum 1 (ADD1-VIDEO-ABANDON → P9-R3, migration 206), OQ-P9-R2-2/-3 answers + beyond-brief 1/2 + “f by design” acceptance (`REVIEW-112.md` §Step 0; **OQ-P9-R2-1 recorded in its revised form only**), **D-R112-RATINGS**, **D-R112-OWNER-NOTE-1**, **D-OQ-R112-1**, **D-OQ-R112-2** (`P9-R3.md` §Step 0). OQ-P9-R1-3 (label trims) → `Owner-pending · P9-ACCEPT`.
+  > From `P9-R1.md` lines 9-16 (SHA-256 076DBEF6295F9E01CBF57C596A01F09A8E9363FF3AACC0F9082AC2E0875CCCC7), verbatim:
+  > Pending-record Owner rulings (recorded at P9-ACCEPT as D-R110-RATINGS):
+  > - **R110-1 (P2, fix)**: the paid-ticketing-off guard compares product ids **as uuid** (cast both sides), not as text; rows: canonical id refused, UPPERCASE id refused, un-hyphenated id refused, free product allowed; fails-before on `f492fc5a` for the two variant spellings.
+  > - **R110-2 (P3, fix)**: all 320 labels (80 keys × 4 languages) ≤ 24 characters, no `/`; key ids unchanged; a test pins the rule; the 96 offenders listed old → new in the record.
+  > - **R110-3 (P3, fix)**: runbook step 3.6 and `P9_SERVER_CONTRACTS.md` note that the go-live job (`planning_go_live_15m` or its actual name) is created paused and activated by the operator step **on staging too (S-DE-E)**.
+  > - **R110-4 (P4, fix)**: deletion-intake rate limit keyed on the gateway-provided client IP only (never a client-chosen header); per-IP cap (e.g. 5/hour) + a global cap as a second guard; rows 2.
+  > - **R110-5 (P4, fix)**: an event-level `manager` editing a **draft** may change content, cover, modules, info blocks; **visibility, audience/share lists and capacity stay owner/host-owner only**; rows 2 (manager refused on visibility/capacity).
+  > - **R110-6..8**: record corrections as the findings state.
+  > - OQ-R110-n and OQ-P9-1..11 (needs Owner) → quote, `Owner-pending · P9-ACCEPT`.
+- OQ-P9-R1-1:
+  > Named in the brief (RECORDS-2a line 21, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > OQ-P9-R1-1/-2 answers + deviation 1/6/9 acceptances (`REVIEW-111.md` §Step 0)
+  > From `REVIEW-111.md` line 7 (SHA-256 588228AC3998DBFD5C9B23A6D7A8DA74A41B192A242A83339676748BE74718B7), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-110.md` §Step 0. Pending-record rulings the implementer was bound by: `P9-R1.md` §Step 0 (D-R110-RATINGS). Owner answers for this review (recorded at P9-ACCEPT):
+  > From `REVIEW-111.md` line 10 (SHA-256 588228AC3998DBFD5C9B23A6D7A8DA74A41B192A242A83339676748BE74718B7), verbatim:
+  > - **OQ-P9-R1-1** (gateway IP header): accepted as fail-safe (shared 5/hour bucket when absent); S-DE-E verifies the header on staging; note only.
+  > From `p9-r1-20261025/TASK_RECORD_JF027_P9_R1.md` line 107 (SHA-256 B58EB951BA5A15E7089C449B36179A1B2B97AEC3007DB0A95E7887CC245A140C), verbatim:
+  > - **OQ-P9-R1-1** (R110-4): does the hosted Supabase edge always set `cf-connecting-ip` and replace a client-sent one? Proposed check at S-DE-E: one anonymous call with a forged `cf-connecting-ip`, then read which bucket counted it. Until then, a missing header is the single `unknown` bucket.
+- OQ-P9-R1-2:
+  > Named in the brief (RECORDS-2a line 21, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > OQ-P9-R1-1/-2 answers + deviation 1/6/9 acceptances (`REVIEW-111.md` §Step 0)
+  > From `REVIEW-111.md` line 7 (SHA-256 588228AC3998DBFD5C9B23A6D7A8DA74A41B192A242A83339676748BE74718B7), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-110.md` §Step 0. Pending-record rulings the implementer was bound by: `P9-R1.md` §Step 0 (D-R110-RATINGS). Owner answers for this review (recorded at P9-ACCEPT):
+  > From `REVIEW-111.md` line 9 (SHA-256 588228AC3998DBFD5C9B23A6D7A8DA74A41B192A242A83339676748BE74718B7), verbatim:
+  > - **OQ-P9-R1-2** (Manager scope on drafts): D-OQ027-36-IMPL stands — an event-level manager may **publish** a draft and edit poll/checklist; content, cover, modules, visibility, audience and capacity stay with the owner. Verify `set_event_modules_v1` and `save_event_definition_v1` still refuse the manager and that publish succeeds.
+  > From `p9-r1-20261025/TASK_RECORD_JF027_P9_R1.md` line 108 (SHA-256 B58EB951BA5A15E7089C449B36179A1B2B97AEC3007DB0A95E7887CC245A140C), verbatim:
+  > - **OQ-P9-R1-2** (R110-5 / OQ-SDE-CB-11): the ruling says the draft manager "may change … modules, info blocks", but `set_event_modules_v1` (NOT_HOST, D-OQ027-36-IMPL) and `save_event_definition_v1` (owner only) refuse an event-level manager today. Widen both for drafts in a later pass, or keep them as they are?
+  > Recorder's note (not Owner text): superseded in scope by D-MANAGER-DRAFT-1 (publish + checklist only), recorded in this session.
+- P9-R1-DEVIATION-1:
+  > Named in the brief (RECORDS-2a line 21, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > OQ-P9-R1-1/-2 answers + deviation 1/6/9 acceptances (`REVIEW-111.md` §Step 0)
+  > From `REVIEW-111.md` line 7 (SHA-256 588228AC3998DBFD5C9B23A6D7A8DA74A41B192A242A83339676748BE74718B7), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-110.md` §Step 0. Pending-record rulings the implementer was bound by: `P9-R1.md` §Step 0 (D-R110-RATINGS). Owner answers for this review (recorded at P9-ACCEPT):
+  > From `REVIEW-111.md` line 8 (SHA-256 588228AC3998DBFD5C9B23A6D7A8DA74A41B192A242A83339676748BE74718B7), verbatim:
+  > - **Deviation 1** (second bypass: a basket line naming only `event_layout_area_id` on a section-priced product created a paid order with the switch off; the guard now evaluates the basket as `create_commerce_order_v1` prices it) → accepted and **required**; verify both bypass shapes are refused and the fails-before on `f492fc5a` for the area-id shape.
+  > Recorder's note (not Owner text): id chosen by the recorder: P9-R1 record deviation 1.
+- P9-R1-DEVIATION-6:
+  > Named in the brief (RECORDS-2a line 21, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > OQ-P9-R1-1/-2 answers + deviation 1/6/9 acceptances (`REVIEW-111.md` §Step 0)
+  > From `REVIEW-111.md` line 7 (SHA-256 588228AC3998DBFD5C9B23A6D7A8DA74A41B192A242A83339676748BE74718B7), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-110.md` §Step 0. Pending-record rulings the implementer was bound by: `P9-R1.md` §Step 0 (D-R110-RATINGS). Owner answers for this review (recorded at P9-ACCEPT):
+  > From `REVIEW-111.md` line 12 (SHA-256 588228AC3998DBFD5C9B23A6D7A8DA74A41B192A242A83339676748BE74718B7), verbatim:
+  > - **Deviation 6** (runbook §7 row points to the record for counted values) → accepted.
+  > Recorder's note (not Owner text): id chosen by the recorder: P9-R1 record deviation 6.
+- P9-R1-DEVIATION-9:
+  > Named in the brief (RECORDS-2a line 21, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > OQ-P9-R1-1/-2 answers + deviation 1/6/9 acceptances (`REVIEW-111.md` §Step 0)
+  > From `REVIEW-111.md` line 7 (SHA-256 588228AC3998DBFD5C9B23A6D7A8DA74A41B192A242A83339676748BE74718B7), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-110.md` §Step 0. Pending-record rulings the implementer was bound by: `P9-R1.md` §Step 0 (D-R110-RATINGS). Owner answers for this review (recorded at P9-ACCEPT):
+  > From `REVIEW-111.md` line 13 (SHA-256 588228AC3998DBFD5C9B23A6D7A8DA74A41B192A242A83339676748BE74718B7), verbatim:
+  > - **Deviation 9** (`venue_booking_windows_timezone_authority` row varies with time of day) → accepted if you reproduce the time dependence; else finding.
+  > Recorder's note (not Owner text): id chosen by the recorder: P9-R1 record deviation 9.
+- OQ-P9-R1-3:
+  > Named in the brief (RECORDS-2a line 21, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > OQ-P9-R1-3 (label trims) → `Owner-pending · P9-ACCEPT`
+  > From `REVIEW-111.md` line 11 (SHA-256 588228AC3998DBFD5C9B23A6D7A8DA74A41B192A242A83339676748BE74718B7), verbatim:
+  > - **OQ-P9-R1-3** (96 label trims by the implementer) → Owner reviews at P9-ACCEPT; you verify only the rule (≤ 24 chars, no `/`, keys unchanged) and that no label became ambiguous within its group (two identical labels in one group = P3).
+  > From `p9-r1-20261025/TASK_RECORD_JF027_P9_R1.md` line 109 (SHA-256 B58EB951BA5A15E7089C449B36179A1B2B97AEC3007DB0A95E7887CC245A140C), verbatim:
+  > - **OQ-P9-R1-3** (R110-2): review the wording of the 96 trimmed labels (§8), especially tr / de.
+  > From `JOINFOLK-SYSTEM-REFERENCE.md` line 119 (SHA-256 1CA7651D2B5DD1E6F7A8AD5AC59C7B492F57C28F3B14A93782B972E81AE43587), verbatim:
+  > | OQ-P9-R1-3 | 96 trimmed labels | Owner skims at P9-ACCEPT |
+- D-R111-RATINGS:
+  > Named in the brief (RECORDS-2a line 21, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > D-R111-RATINGS + **D-MANAGER-DRAFT-1** (`P9-R2.md` §Step 0)
+  > From `P9-R2.md` lines 9-15 (SHA-256 2E582C30848AF1F6693DAC7CD56B24B757B11F15DBC12FF0EEDB1F5671CAB16C), verbatim:
+  > Pending-record Owner rulings (recorded at P9-ACCEPT as D-R111-RATINGS; they **amend** D-R110-RATINGS R110-5 and §19 OQ-11):
+  > - **D-MANAGER-DRAFT-1**: an event-level `manager` on a draft may **publish** it and edit the **checklist**; nothing else — `save_event_definition_v1`, cover/poster writes, `set_event_modules_v1`, poll (`upsert_event_poll_v1`), visibility, audience, capacity all refuse the manager (`NOT_HOST`/`OWNER_ONLY`). **R111-1 (P2, fix)**: close the definition and cover paths (the pre-P9 admission of event-level managers in `save_event_definition_v1`'s check is removed for drafts; for published Events the pre-existing rule stays as it was — say what it is). **R111-2 (P3)**: poll stays owner-only; record corrected.
+  > - **R111-3 (P3, fix)**: the publish RPC **ignores/refuses** a visibility argument from a manager; the draft's stored visibility is used; owner may still set it. Rows: manager publish with `invite_only` on a public draft → published public.
+  > - **R111-6 (fix, treated as P2)**: the basket normalizer's `min(uuid)` on Postgres 17 — replace with an explicit ordering (`(array_agg(id ORDER BY id))[1]` or `min(id::text)::uuid` — pick the one that preserves the intended semantics and say why); rows: the two purchase paths that failed now create orders; fails-before on `f8d76894`.
+  > - **R111-5 (P4, fix)**: `venue_booking_windows_timezone_authority` suite uses dates relative to `now()` (next DST change computed), so it never expires again; 6 rows pass.
+  > - **R111-4**: record corrections (definition claim, suite count 85).
+  > - OQ-R111-1 = stored visibility; OQ-R111-2 = publish + checklist only. OQ-P9-R1-3 (labels) stays Owner-pending.
+- D-MANAGER-DRAFT-1:
+  > Named in the brief (RECORDS-2a line 21, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > D-R111-RATINGS + **D-MANAGER-DRAFT-1** (`P9-R2.md` §Step 0)
+  > From `P9-R2.md` line 9 (SHA-256 2E582C30848AF1F6693DAC7CD56B24B757B11F15DBC12FF0EEDB1F5671CAB16C), verbatim:
+  > Pending-record Owner rulings (recorded at P9-ACCEPT as D-R111-RATINGS; they **amend** D-R110-RATINGS R110-5 and §19 OQ-11):
+  > From `P9-R2.md` line 10 (SHA-256 2E582C30848AF1F6693DAC7CD56B24B757B11F15DBC12FF0EEDB1F5671CAB16C), verbatim:
+  > - **D-MANAGER-DRAFT-1**: an event-level `manager` on a draft may **publish** it and edit the **checklist**; nothing else — `save_event_definition_v1`, cover/poster writes, `set_event_modules_v1`, poll (`upsert_event_poll_v1`), visibility, audience, capacity all refuse the manager (`NOT_HOST`/`OWNER_ONLY`). **R111-1 (P2, fix)**: close the definition and cover paths (the pre-P9 admission of event-level managers in `save_event_definition_v1`'s check is removed for drafts; for published Events the pre-existing rule stays as it was — say what it is). **R111-2 (P3)**: poll stays owner-only; record corrected.
+- OQ-R111-1:
+  > From `P9-R2.md` line 15 (SHA-256 2E582C30848AF1F6693DAC7CD56B24B757B11F15DBC12FF0EEDB1F5671CAB16C), verbatim clause:
+  > OQ-R111-1 = stored visibility
+- OQ-R111-2:
+  > From `P9-R2.md` line 15 (SHA-256 2E582C30848AF1F6693DAC7CD56B24B757B11F15DBC12FF0EEDB1F5671CAB16C), verbatim clause:
+  > OQ-R111-2 = publish + checklist only
+- ADD1-VIDEO-ABANDON:
+  > Named in the brief (RECORDS-2a line 21, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > P9-R2 addendum 1 (ADD1-VIDEO-ABANDON → P9-R3, migration 206)
+  > From `REVIEW-112.md` line 14 (SHA-256 CACFAA5828097121E4B838409535BBC435EFF9E890D7D92D04828685BF930B96), verbatim:
+  > - **ADD1-VIDEO-ABANDON** (Owner addendum 1 to P9-R2, abandoned-upload sweep cron) → correctly routed to **P9-R3** (new migration 206, after P9-ACCEPT, before S-DE-E). Not in scope of this review; absence is not a finding.
+  > From `p9-r2-20261025/TASK_RECORD_JF027_P9_R2.md` lines 108-111 (SHA-256 894B0641CDDB46D6A881BD45C2EA8329A64D9472F30C024A7ADF098B2ABA166E), verbatim:
+  > ## 6b. Routed to P9-R3 — Owner addendum 1 to P9-R2 (D-CREATE-1 C05, from D13-INVENTORY-9)
+  > 
+  > - **Received during the proof, not implemented here.** The work phase was closed: the four commits the brief allows were made, and the counted proof was already running at `b37e1355`. A fifth commit, or an amended one, would break the commit limit and invalidate that proof. Following the addendum's own fallback, it is routed as a **P9-R3 item**: *ADD1-VIDEO-ABANDON*.
+  > - **The item, as the Owner wrote it:** abandoned video uploads leave `events.poster_video_status = 'processing'` forever. Add the pg_cron job `event_video_abandon_sweep_15m` (every 15 minutes): `event_video_assets_v1` rows in `upload_pending` for more than 2 h → `failed`, and the Event's `poster_video_status` → `failed`. The Edge `create_upload` refuses a new upload for the same Event while one is `upload_pending` and under 2 h old, unless `replace = true`. Needs rows, a plant and a 028E pin.
+  > From `D-13-DISPOSITIONS.md` line 211 (SHA-256 B64533288022B8FE2A3E7077F0FC7258CDD272B31585835E072EC27C5BA07C42), verbatim:
+  > | C05 abandoned "processing" | **Server**: cron `event_video_abandon_sweep_15m`: assets `upload_pending` older than 2 h → `failed`; `events.poster_video_status` → `failed` (card badge "Video oynatılamadı", host can re-pick); Edge `create_upload` refuses a new upload while one is `upload_pending` < 2 h for the same Event unless `replace=true`. | **P9-R2 addendum A1** (else P9-R3) |
+- OQ-P9-R2-1:
+  > Named in the brief (RECORDS-2a line 21, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > **OQ-P9-R2-1 recorded in its revised form only**
+  > From `review112-20261025/logs/OWNER_NOTE_D-R112-OWNER-NOTE-1.txt` line 1 (SHA-256 9F3D4CCA19B89BEC6F89AEFD2543AA523FF497AB2B3FF606F86EFFD43494A81E), verbatim:
+  > 2026-10-25T12:14:35Z Owner note D-R112-OWNER-NOTE-1 received (pasted in session): OQ-P9-R2-1 revised (manager publish must not store a manager-supplied snapshot URL; keep the stored snapshot; expected P2 -> P9-R3); venue past-date literals per the brief's rule (P3; P4 if comments only), carry P9-R3; record missing ledger section / snapshot hash (expected P3), carry P9-R3; 205 brief hash BB045592 is a garbled bridge copy, not a finding; REPAIR_REQUIRED -> P9-R3.
+  > From `review112-20261025/INDEPENDENT_REVIEW_112.md` lines 46-51 (SHA-256 762C6E199A9D81F35CB59688B078306CA55C3939DE606F12475862B771937CB4), verbatim:
+  > - **Owner note D-R112-OWNER-NOTE-1** (pending-record, received in this session; `logs/OWNER_NOTE_D-R112-OWNER-NOTE-1.txt`):
+  >   - OQ-P9-R2-1 revised (keep the stored snapshot; manager argument ignored);
+  >   - venue literals per the brief's rule;
+  >   - record defect rated on evidence;
+  >   - the brief's `BB045592…` is a garbled bridge copy (not a finding);
+  >   - REPAIR_REQUIRED → P9-R3.
+  > From `review112-20261025/FINDINGS_112.md` lines 11-13 (SHA-256 98B9267AE3B8B14CB647C40A088E9FC2608B160115CA59A73D27C524FFB089B5), verbatim:
+  > - **Answer in force:** REVIEW-112 Step 0 kept deviation 2 on the premise "the snapshot is a render of the stored definition … no manager-supplied
+  >   content reaches it". D-R112-OWNER-NOTE-1 then revised it: the manager's snapshot argument must be ignored, and the draft's stored snapshot kept
+  >   (or one rendered on the server from the owner's stored definition).
+  > Recorder's note (not Owner text): revised form only (the brief): REVIEW-112.md line 8 (the first answer, "keep") is superseded by D-R112-OWNER-NOTE-1 and not quoted as a ruling.
+- OQ-P9-R2-2:
+  > Named in the brief (RECORDS-2a line 21, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > OQ-P9-R2-2/-3 answers + beyond-brief 1/2 + “f by design” acceptance (`REVIEW-112.md` §Step 0;
+  > From `REVIEW-112.md` line 7 (SHA-256 CACFAA5828097121E4B838409535BBC435EFF9E890D7D92D04828685BF930B96), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-111.md` §Step 0. Pending-record rulings the implementer was bound by: `P9-R2.md` §Step 0 (D-R111-RATINGS, D-MANAGER-DRAFT-1). Owner answers for this review (recorded at P9-ACCEPT):
+  > From `REVIEW-112.md` line 9 (SHA-256 CACFAA5828097121E4B838409535BBC435EFF9E890D7D92D04828685BF930B96), verbatim:
+  > - **OQ-P9-R2-2** (manager on a draft may manage staff and read the definition) → **keep**. D-MANAGER-DRAFT-1 refuses writes to content/cover/modules/poll/visibility/audience/capacity; staff and reads are the manager's job. Verify staff changes on a draft are audited like on a published Event.
+- OQ-P9-R2-3:
+  > Named in the brief (RECORDS-2a line 21, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > OQ-P9-R2-2/-3 answers + beyond-brief 1/2 + “f by design” acceptance (`REVIEW-112.md` §Step 0;
+  > From `REVIEW-112.md` line 7 (SHA-256 CACFAA5828097121E4B838409535BBC435EFF9E890D7D92D04828685BF930B96), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-111.md` §Step 0. Pending-record rulings the implementer was bound by: `P9-R2.md` §Step 0 (D-R111-RATINGS, D-MANAGER-DRAFT-1). Owner answers for this review (recorded at P9-ACCEPT):
+  > From `REVIEW-112.md` line 10 (SHA-256 CACFAA5828097121E4B838409535BBC435EFF9E890D7D92D04828685BF930B96), verbatim:
+  > - **OQ-P9-R2-3** (`DRAFT_MANAGER_FIELD_FORBIDDEN` now covers every column) → **keep the name**; Mobile maps it. No rename.
+- P9-R2-BEYOND-BRIEF-1:
+  > Named in the brief (RECORDS-2a line 21, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > beyond-brief 1/2 + “f by design” acceptance
+  > From `REVIEW-112.md` line 7 (SHA-256 CACFAA5828097121E4B838409535BBC435EFF9E890D7D92D04828685BF930B96), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-111.md` §Step 0. Pending-record rulings the implementer was bound by: `P9-R2.md` §Step 0 (D-R111-RATINGS, D-MANAGER-DRAFT-1). Owner answers for this review (recorded at P9-ACCEPT):
+  > From `REVIEW-112.md` line 11 (SHA-256 CACFAA5828097121E4B838409535BBC435EFF9E890D7D92D04828685BF930B96), verbatim:
+  > - **Beyond-brief 1** (manager publish ignores its audience-group argument as well as visibility; previously an empty list deleted the owner's groups) → accepted and **required**; verify fails-before on `f8d76894` (empty list from manager deletes groups) and that owner publish still honours its argument.
+  > Recorder's note (not Owner text): id chosen by the recorder (REVIEW-112 Step 0 label).
+- P9-R2-BEYOND-BRIEF-2:
+  > Named in the brief (RECORDS-2a line 21, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > beyond-brief 1/2 + “f by design” acceptance
+  > From `REVIEW-112.md` line 7 (SHA-256 CACFAA5828097121E4B838409535BBC435EFF9E890D7D92D04828685BF930B96), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-111.md` §Step 0. Pending-record rulings the implementer was bound by: `P9-R2.md` §Step 0 (D-R111-RATINGS, D-MANAGER-DRAFT-1). Owner answers for this review (recorded at P9-ACCEPT):
+  > From `REVIEW-112.md` line 12 (SHA-256 CACFAA5828097121E4B838409535BBC435EFF9E890D7D92D04828685BF930B96), verbatim:
+  > - **Beyond-brief 2** (venue suite rewritten relative for all future dates, not only the fall-back day) → accepted; verify no fixed date remains in the suite (grep `20[2-9][0-9]-[01][0-9]-[0-3][0-9]` in the suite file; hits other than comments = P3).
+  > Recorder's note (not Owner text): id chosen by the recorder (REVIEW-112 Step 0 label).
+- P9-R2-DEVIATION-F-BY-DESIGN:
+  > Named in the brief (RECORDS-2a line 21, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > beyond-brief 1/2 + “f by design” acceptance
+  > From `REVIEW-112.md` line 7 (SHA-256 CACFAA5828097121E4B838409535BBC435EFF9E890D7D92D04828685BF930B96), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-111.md` §Step 0. Pending-record rulings the implementer was bound by: `P9-R2.md` §Step 0 (D-R111-RATINGS, D-MANAGER-DRAFT-1). Owner answers for this review (recorded at P9-ACCEPT):
+  > From `REVIEW-112.md` line 13 (SHA-256 CACFAA5828097121E4B838409535BBC435EFF9E890D7D92D04828685BF930B96), verbatim:
+  > - **Deviation "fails-before row f by design"** (P9's evidence-only script still expects a manager to edit a draft) → accepted; verify it is exactly one row, that row only, and that P9-R2's own fails-before covers the new behaviour.
+  > Recorder's note (not Owner text): id chosen by the recorder (REVIEW-112 Step 0 label).
+- D-R112-OWNER-NOTE-1:
+  > Named in the brief (RECORDS-2a line 21, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > **D-R112-OWNER-NOTE-1**
+  > From `review112-20261025/logs/OWNER_NOTE_D-R112-OWNER-NOTE-1.txt` line 1 (SHA-256 9F3D4CCA19B89BEC6F89AEFD2543AA523FF497AB2B3FF606F86EFFD43494A81E), verbatim:
+  > 2026-10-25T12:14:35Z Owner note D-R112-OWNER-NOTE-1 received (pasted in session): OQ-P9-R2-1 revised (manager publish must not store a manager-supplied snapshot URL; keep the stored snapshot; expected P2 -> P9-R3); venue past-date literals per the brief's rule (P3; P4 if comments only), carry P9-R3; record missing ledger section / snapshot hash (expected P3), carry P9-R3; 205 brief hash BB045592 is a garbled bridge copy, not a finding; REPAIR_REQUIRED -> P9-R3.
+  > From `review112-20261025/INDEPENDENT_REVIEW_112.md` lines 46-51 (SHA-256 762C6E199A9D81F35CB59688B078306CA55C3939DE606F12475862B771937CB4), verbatim:
+  > - **Owner note D-R112-OWNER-NOTE-1** (pending-record, received in this session; `logs/OWNER_NOTE_D-R112-OWNER-NOTE-1.txt`):
+  >   - OQ-P9-R2-1 revised (keep the stored snapshot; manager argument ignored);
+  >   - venue literals per the brief's rule;
+  >   - record defect rated on evidence;
+  >   - the brief's `BB045592…` is a garbled bridge copy (not a finding);
+  >   - REPAIR_REQUIRED → P9-R3.
+  > Recorder's note (not Owner text): the brief names `P9-R3.md` §Step 0 as the source; that file is not in `C:\dev\jf-briefs\`; the note is quoted from review 112's session log (listed in its SHA256_EVIDENCE.txt) and report.
+
+### D-13 family v9 / v10 (RECORDS-2a §2)
+
+- D-INTENT-1:
+  > Named in the brief (RECORDS-2a line 22, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > **D-INTENT-1** (§19, all sub-items)
+  > From `D-13-DISPOSITIONS.md` lines 183-199 (SHA-256 B64533288022B8FE2A3E7077F0FC7258CDD272B31585835E072EC27C5BA07C42), verbatim:
+  > ## 19. Inventory-8 dispositions (intent vs code, ten surfaces) — D-INTENT-1
+  > Rulings on OQ-D13-01..12 of `D13-INVENTORY-8.md`; scope: **P9 addendum** (server, small, now), **D-13** (client), **S-PW-R3** (web), **P10** (first post-launch product packet), **PL** (later).
+  > | OQ | Ruling | Scope |
+  > |---|---|---|
+  > | 01 relics 120 vs 25 | Client shows only relics the server can award (25) + the city relics; the 95 un-awardable definitions are removed from the client registry; new award rules later. | D-13 (purge) · P10 (new rules) |
+  > | 02 draft visible to invitees | **Yes for personal-persona Events**: invitees in the draft's audience may read the draft (detail, checklist, poll) — `_event_caller_in_audience_v1` allows `draft` when the Event is personal and the caller is in `event_share_groups`; media stays closed until publish. Host drafts: team only (unchanged). | P9 addendum A1 |
+  > | 03 `ready` state | No new status. "Yayına hazır" = client-computed (checklist complete + required fields) shown as a badge on the draft row/manage screen; the creator still publishes. | D-13 |
+  > | 04 society members vs staff | Launch keeps `host_members` with `role='member'` rows (no capabilities) as the roster; **4-year cap** enforced on `expires_at` for `member` rows; bulk add (CSV/e-mail list) and a separate `host_club_members` table → P10 (CLUB-1). | P9 addendum A2 (cap) · P10 |
+  > | 05 wallet gifting | Launch keeps the existing path (buy → pending claim → gift/transfer). Wallet-to-wallet gifting of an issued ticket (`gift_ticket_from_wallet_v1`, reassigns the ticket with an audit row, blocked after check-in) → P10 (GIFT-1). Mobile wording in D-13: "Hediye et" on the claim, not on an issued ticket. | P10 |
+  > | 06 `is_giftable` flag | Keep for launch (Dashboard); removed with GIFT-1. | P10 |
+  > | 07 Pro reservations | **Removed from Pro**: server entitlement `reservation` only for `semi_pro`; dual-commerce lock stays; existing Pro Events with reservation on keep working (grandfathered, counted in the record). Mobile/Web toggles hidden for Pro. | P9 addendum A3 · D-13 · S-PW-R3 |
+  > | 08 venue address = Event centre | **Locked**: `set_event_linked_venue_v1` copies venue lat/lng/address into the Event and later edits of location are refused while linked (`EVENT_LOCATION_LOCKED_TO_VENUE`); Dashboard/Mobile map pin disabled when a venue is linked. | P9 addendum A4 · S-PW-R3 · D-13 |
+  > | 09 go-live reminder | Schedule it: `pg_cron` job (every 15 min) over `list_planning_reminder_candidates_v1` → in-app notification + push "Etkinliğin bugün — canlıya al" to the creator (host persona for host Events) at T−2h and at start if not live. | P9 addendum A5 |
+  > | 10 push avatar | **No** — lock-screen privacy masking stays; the persona avatar appears in the in-app notification row (exists). Push shows only the persona label ("JoinFolk · Plak Evi"). Recorded as D-PUSH-PRIVACY-1. | ruled |
+  > | 11 contact details → profile edit | Yes: profile edit becomes the single minimum-profile screen (name, @handle, avatar, bio, city, phone/contact, birthdate read-only) on `theme/d0`; Settings keeps privacy, notifications, addresses, blocked users, account. New board **26 ProfileEdit** in design package v1.4. | D-13 |
+  > | 12 Ops surfaces | Web Ops gets: settings read (OpsSettingsPage shows current values), city wall ops page (list/rename/merge/disable/poster upload), push allow-list page; support export RPCs stay unexposed (PL SUPPORT-EXPORT-1). Dead v1 RPCs (approve/reject transfer v1, lookup v1) → RETIRE-3 (PL). | S-PW-R3 · PL |
+  > Also: `events.status` vs `events.event_state` dual columns → P10 (LIFECYCLE-1, single source); web `ProfileCompletePage` dual upsert → S-PW-R3 hygiene; orphan draft audiences cleanup → P10.
+  > From `D-13-DISPOSITIONS.md` lines 201-202 (SHA-256 B64533288022B8FE2A3E7077F0FC7258CDD272B31585835E072EC27C5BA07C42), verbatim:
+  > ### P9 addendum text (paste into the running P9 session; if its work phase is closed, these become P9-R1)
+  > A1 draft invitee read for personal Events (OQ-02) · A2 `member` role rows + 4-year cap (OQ-04) · A3 reservation entitlement semi_pro only, grandfather counted (OQ-07) · A4 venue-linked location lock (OQ-08) · A5 go-live reminder cron + notification (OQ-09). Rows, plants and 028E pins for each; contract table updated.
+  > From `D-13-DISPOSITIONS.md` line 1 (SHA-256 B64533288022B8FE2A3E7077F0FC7258CDD272B31585835E072EC27C5BA07C42), verbatim:
+  > # JF027-D-13-DISPOSITIONS (v10) — Owner dispositions on D13-INVENTORY.md and D13-INVENTORY-2.md; D-13 vs P9 scope split
+- D-PUSH-PRIVACY-1:
+  > From `D-13-DISPOSITIONS.md` line 196 (SHA-256 B64533288022B8FE2A3E7077F0FC7258CDD272B31585835E072EC27C5BA07C42), verbatim:
+  > | 10 push avatar | **No** — lock-screen privacy masking stays; the persona avatar appears in the in-app notification row (exists). Push shows only the persona label ("JoinFolk · Plak Evi"). Recorded as D-PUSH-PRIVACY-1. | ruled |
+- D-CREATE-1:
+  > Named in the brief (RECORDS-2a line 22, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > **D-CREATE-1** (§20), D-EVENT-TYPES-2 **corrected to 80 keys** (supersedes the 78 recorded by RECORDS-1 — record as D-EVENT-TYPES-2a), D-FIRST-USE-1, MULTI-TICKET-1, **D-USER-MODEL-2** (P10 framework; P10-a/b/c), **D-DESIGN-D13 v1.4** (hashes above; supersedes v1.3 entry, 14 boards). Any §1–§18 id RECORDS-1 missed → record (`extra`).
+  > From `D-13-DISPOSITIONS.md` lines 204-216 (SHA-256 B64533288022B8FE2A3E7077F0FC7258CDD272B31585835E072EC27C5BA07C42), verbatim:
+  > ## 20. Inventory-9 dispositions (create flow + cover/video pipeline) — D-CREATE-1
+  > | OQ | Ruling | Scope |
+  > |---|---|---|
+  > | C01 sessions for personal | Sessions rendered only for `persona === "host"`; personal drafts never create sessions. | D-13 |
+  > | C02 date/time pickers | `DateRow` presents the native picker in the standard bottom sheet (the sign-up pattern), full width, with a confirm action; value shown as `HH:mm` / `d MMM yyyy` via the app's own formatter (no `toLocale*` on Hermes). Session editor: each session row opens the same sheet (start, optional end/title); remove allowed for unsaved and saved-but-unpublished sessions. | D-13 |
+  > | C03 video transport | Replace `fetch`+`FormData` with `FileSystem.uploadAsync` (multipart, `file://` only; `ph://` assets copied to cache first), progress callback, timeout, retry ×2; the direct-upload URL's expiry honoured. | D-13 |
+  > | C04 re-hydrated video draft | Reopening a draft keeps the video state: `coverMedia.kind="video"` with `poster_video_path`/asset status from the server; local URI absent → "Video hazırlanıyor / yüklenmedi" strip with a re-pick action; never silently downgraded to an image cover. | D-13 |
+  > | C05 abandoned "processing" | **Server**: cron `event_video_abandon_sweep_15m`: assets `upload_pending` older than 2 h → `failed`; `events.poster_video_status` → `failed` (card badge "Video oynatılamadı", host can re-pick); Edge `create_upload` refuses a new upload while one is `upload_pending` < 2 h for the same Event unless `replace=true`. | **P9-R2 addendum A1** (else P9-R3) |
+  > | C06 Pro reservation in create | "Rezervasyonlu" radio hidden for Pro (semi_pro only); server entitlement already refuses (P9 A3). | D-13 |
+  > | C07 publish refusal detail | Step 4 strip shows the classified server reason (map: INVITE_LIMIT_EXCEEDED, CHECKLIST_NOT_READY, group-ownership, TICKET_PRODUCTS_REQUIRED, EXACT_SEAT_*, ILLEGAL_DUAL_COMMERCE_MODE, EVENT_DELETED, PAID_TICKETING_OFF) with a "Düzenle" link to the step that owns it; generic text only for unknown codes. The DR2-36e case (list + friends): the client builds `p_group_ids` from owned groups only and the audience group it created — fix the ownership mismatch. | D-13 |
+  > | C08 local draft store | One key per draft `jf.draft.v1:<draftId|new>` written on every field change (debounced 500 ms) with the model + cover URIs + focal; restored on open; cleared on publish/trash; synced on the next online save. | D-13 (R107-1) |
+  > Also: publish never proceeds without the chosen video — `coverPlan` evaluates the **server** video state, not the local `coverMedia.kind`; a failed upload blocks publish with "Video yüklenemedi" + re-pick (Root Cause 4 closed). Crop: aspect from the poster config (4:5 default) with a lighter base scale and a visible "kaydırarak ayarla" hint; landscape sources may be used as 4:5 with a blurred fill **only if** the host chooses "Doldur" (no silent letterbox). Two save buttons → one: header "Kaydet" stays on step 4 only as "Taslak olarak kaydet"; elsewhere auto-save (strip states).
+  > Pending-record: D-CREATE-1 (C01–C08 + the three rules); P9 += video abandon sweep.
+- D-EVENT-TYPES-2a:
+  > Named in the brief (RECORDS-2a line 22, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > D-EVENT-TYPES-2 **corrected to 80 keys** (supersedes the 78 recorded by RECORDS-1 — record as D-EVENT-TYPES-2a)
+  > From `REVIEW-110.md` line 8 (SHA-256 EAE1F3913DF1E6B85494841C55E928D51BC273CFE31A05B06D2A04B67D1B8701), verbatim:
+  > - **80 keys, not 78** (OQ-P9-1): accepted — the research mis-totalled; D-EVENT-TYPES-2 is amended to 13 groups / 80 keys. Verify the lookup equals the research's key list + `family_kids` 6 exactly (diff the ids; any key not in those sources is a finding).
+  > From `p9-20261024/TASK_RECORD_JF027_P9.md` line 79 (SHA-256 CC81AF04D9B1FA837109309320722C94ACA60F1FC663F9A3B0837F15B9E513C0), verbatim:
+  > 1. **80 keys, not 78** (item 1): the research's group tables hold 74 keys (its own total says 72) + family_kids 6 = 80; every key of the research is seeded (OQ-P9-1).
+  > From `D-13.md` line 28 (SHA-256 918FB71D0B299C3D0D6FB38A76B7AD1065109767829C25CEE6516F20F1AD8B7A), verbatim clause:
+  > event type picker (13 groups / 80 keys from `event_types_v1` via the P9 read — if no read RPC, the shared constant copied from Web's module byte-for-byte;
+  > Recorder's note (not Owner text): D-13-DISPOSITIONS.md §16 (v10, line 158) still reads "78 keys total"; this entry supersedes the 78 of D-EVENT-TYPES-2 (add-key note there).
+- D-FIRST-USE-1:
+  > Named in the brief (RECORDS-2a line 22, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > D-FIRST-USE-1, MULTI-TICKET-1, **D-USER-MODEL-2** (P10 framework; P10-a/b/c), **D-DESIGN-D13 v1.4** (hashes above; supersedes v1.3 entry, 14 boards). Any §1–§18 id RECORDS-1 missed → record (`extra`).
+  > From `D-13.md` line 36 (SHA-256 918FB71D0B299C3D0D6FB38A76B7AD1065109767829C25CEE6516F20F1AD8B7A), verbatim:
+  > Progressive disclosure rule (D-FIRST-USE-1, pending-record): walls, relics and modules show no empty-state prompts before the user's first attended Event; the Fotoğraflar tab's empty state says "İlk etkinliğine git, anıların burada birikir". No gating logic beyond copy/visibility of prompts.
+- MULTI-TICKET-1:
+  > Named in the brief (RECORDS-2a line 22, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > MULTI-TICKET-1, **D-USER-MODEL-2** (P10 framework; P10-a/b/c), **D-DESIGN-D13 v1.4** (hashes above; supersedes v1.3 entry, 14 boards). Any §1–§18 id RECORDS-1 missed → record (`extra`).
+  > From `JOINFOLK-SYSTEM-REFERENCE.md` lines 115-118 (SHA-256 1CA7651D2B5DD1E6F7A8AD5AC59C7B492F57C28F3B14A93782B972E81AE43587), verbatim:
+  > ## 15. Open product decisions (Owner-pending, with defaults)
+  > | Id | Question | Default |
+  > |---|---|---|
+  > | MULTI-TICKET-1 | more than one ticket per account per Event | no at launch; P10 |
+- D-USER-MODEL-2:
+  > Named in the brief (RECORDS-2a line 22, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > **D-USER-MODEL-2** (P10 framework; P10-a/b/c)
+  > From `D-USER-MODEL-2.md` lines 1-3 (SHA-256 8225036AA65DD7504FE4DF508FC2030940A0755CA4600F7465D3D49871FCC3DD), verbatim:
+  > # JF027-D-USER-MODEL-2 — Post-launch user model: two identities, four organizer kinds, revenue follows the money (P10 framework)
+  > 
+  > Reference file (Owner-proposed, pending-record). Scope: **P10**, after Packet C and the store release. Nothing here changes launch; `JOINFOLK-SYSTEM-REFERENCE.md` §15 links to this file as the P10 framework. Companion: `D-REVENUE-MODEL-1.md` (product kinds).
+  > From `D-USER-MODEL-2.md` lines 28-35 (SHA-256 8225036AA65DD7504FE4DF508FC2030940A0755CA4600F7465D3D49871FCC3DD), verbatim:
+  > ## 3. Packets
+  > - **P10-a** data model: `kind` + capability lookup + backfill + capability reads switched; no UI change except labels ("Topluluk / Mekân / Promotor").
+  > - **P10-b** product kinds: contribution, donation (+ `donation_fee_bps`), membership dues, reservation deposit; Dashboard + Mobile band states.
+  > - **P10-c** service kind: `event_service_assignments`, invitation packages, guest-list tools, RSVP.
+  > - **PRICING-1** sets bps per product kind after 30 days of data.
+  > 
+  > ## 4. What stays decided at launch
+  > Launch runs with tiers as today (semi_pro = venue behaviour, pro = promoter behaviour, Pro without reservations per P9 A3), commission 0, four product kinds absent. The model above is the direction, validated with the first 30 organizers before P10-a is briefed.
+  > From `JOINFOLK-SYSTEM-REFERENCE.md` line 123 (SHA-256 1CA7651D2B5DD1E6F7A8AD5AC59C7B492F57C28F3B14A93782B972E81AE43587), verbatim:
+  > | USER-MODEL-2 | organizer kinds Topluluk / Mekân / Promotor / Hizmet replacing tiers as the user-facing concept; capability lookup; product kinds | **P10 framework** — `D-USER-MODEL-2.md` (P10-a data model, P10-b product kinds, P10-c service kind); launch unchanged |
+- D-DESIGN-D13-V1-4:
+  > Named in the brief (RECORDS-2a line 22, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim clause:
+  > **D-DESIGN-D13 v1.4** (hashes above; supersedes v1.3 entry, 14 boards)
+  > Named in the brief (RECORDS-2a line 13, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim:
+  > - Design package v1.4: `C:\dev\joinfolk-audits\design\jf027-d13-20261024\` — zip `jf027-d13-design-v1_4-20261025.zip` `D981BECE613825E37AAA05C1E7312C42C142A3C82B6AE991300789BA2F3F1A0B`, spec v1.4 `F6D4F2FED73E67117DCAB7630323F229BFBC0CD24A38D19C64D9D7EE250E86EC` (print both; mismatch → note, not STOP — the Owner re-delivers).
+  > From `D-13.md` line 11 (SHA-256 918FB71D0B299C3D0D6FB38A76B7AD1065109767829C25CEE6516F20F1AD8B7A), verbatim:
+  > 2. Design package `C:\dev\joinfolk-audits\design\jf027-d13-20261024\d13\` — zip `jf027-d13-design-v1_4-20261025.zip` `D981BECE613825E37AAA05C1E7312C42C142A3C82B6AE991300789BA2F3F1A0B`; `DESIGN_SPEC_D13.md` v1.4 `F6D4F2FED73E67117DCAB7630323F229BFBC0CD24A38D19C64D9D7EE250E86EC`; 14 boards (28 mobile frames + W1–W3 web, web not yours).
+  > From `design/jf027-d13-20261024/d13/DESIGN_SPEC_D13.md` line 1 (SHA-256 F6D4F2FED73E67117DCAB7630323F229BFBC0CD24A38D19C64D9D7EE250E86EC), verbatim:
+  > # JoinFolk D-13 — Phase-B surfaces: event detail with modules, share flow, photo viewer, photo surfaces, venue detail, event types, Discover filters, city wall, feed card, host transfer, web profiles · Design specification v1.4 (2026-10-25)
+  > From `design/jf027-d13-20261024/d13/DESIGN_SPEC_D13.md` line 3 (SHA-256 F6D4F2FED73E67117DCAB7630323F229BFBC0CD24A38D19C64D9D7EE250E86EC), verbatim:
+  > Companion to `DESIGN_SPEC_D0_D4.md` v1.4.1 (D-EC, D-2, D-4), `DESIGN_SPEC_D9.md`, `DESIGN_SPEC_D11.md`, `DESIGN_SPEC_D12.md`. Package `d13/`. Decisions: `C:\dev\jf-briefs\D-13-DISPOSITIONS.md` v6 (binding where this spec is silent). Implemented by Mobile packet **D-13** and Web packet **S-PW-R3** (W1–W3 after P9). Boards are the reviewer's measure: side-by-side captures, same copy, same order; tokens from `theme/d0`; light and dark both shipped.
+  > Recorder's note (not Owner text): D-DESIGN-D13 (v1.3) is already recorded (RECORDS-1), so the idempotency rule keeps it; this entry (id chosen by the recorder) records v1.4 and supersedes the v1.3 package (add-key note on D-DESIGN-D13). The spec header still names "D-13-DISPOSITIONS.md v6".
+- D-REVENUE-MODEL-1:
+  > From `D-REVENUE-MODEL-1.md` lines 1-4 (SHA-256 9CFC4EEFB95B6EE62DD058A935D32CB3C3C4C829C66311877B78EEB1FC088920), verbatim:
+  > # JF027-D-REVENUE-MODEL-1 — Owner note: who opens which Event type, how they earn, what JoinFolk collects (basis for post-launch packet P10)
+  > 
+  > Packet: JF-CLOSE-027 · Reference file (pending-record) · Date: 2026-10-24
+  > Status: product decision note. Launch runs with commission 0 (D-PLATFORM-FEE-1); nothing here changes Packet C. P10 (first post-launch product packet) implements the two new product kinds.
+  > From `D-REVENUE-MODEL-1.md` lines 30-33 (SHA-256 9CFC4EEFB95B6EE62DD058A935D32CB3C3C4C829C66311877B78EEB1FC088920), verbatim:
+  > ## 4. Rulings (pending-record)
+  > - **D-REVENUE-MODEL-1**: the table above is the product's revenue map; the type picker may show a one-line hint per group ("Bu tür için: bilet / rezervasyon / katkı / bağış") in a later design pass (not D-13).
+  > - **P10 scope**: deposit reservation, paid membership dues, contribution ticket, donation product (+ `donation_fee_bps` setting), Ops report per product kind. Server + Web + Mobile; after Packet C.
+  > - **PRICING-1** (POST_LAUNCH) decides the bps per kind after 30 days of data; launch 0.
+  > Recorder's note (not Owner text): RECORDS-1 could not record it (file missing then); the file is on disk now; recorded as a §1-§18 id RECORDS-1 missed (brief §2, extra).
+
+### Reference files (RECORDS-2a §3)
+
+- D-REFERENCE-FILES-1:
+  > Named in the brief (RECORDS-2a line 26, SHA-256 7F377D6188E36CBE2FA55AC2CFAF39DF43B4C34BAAAACEF32D74AA9407034A54), verbatim:
+  > Create `docs/reference/` under the closure folder and copy, unchanged: `JOINFOLK-SYSTEM-REFERENCE.md`, `D-REVENUE-MODEL-1.md`, `D-USER-MODEL-2.md`, `D-13-MODEL.md`, `D-13-DISPOSITIONS.md`, `OWNER-INTENT-1.md`, `EVENT-TAXONOMY-RESEARCH.md`. Add `docs/reference/INDEX.md` (file, version line, sha256 on its own line, source path). Inventories 1–9 are **not** copied (secondary sources); INDEX lists them by name as “held in jf-briefs”. Record each sha256 in DECISIONS.md under a single entry **D-REFERENCE-FILES-1**.
+  > Recorder's note (not Owner text): copied unchanged to `release/joinfolk-v3-closure/docs/reference/`; INDEX.md lists file, version line, sha256, source path. SHA-256 per file: JOINFOLK-SYSTEM-REFERENCE.md 1CA7651D2B5DD1E6F7A8AD5AC59C7B492F57C28F3B14A93782B972E81AE43587; D-REVENUE-MODEL-1.md 9CFC4EEFB95B6EE62DD058A935D32CB3C3C4C829C66311877B78EEB1FC088920; D-USER-MODEL-2.md 8225036AA65DD7504FE4DF508FC2030940A0755CA4600F7465D3D49871FCC3DD; D-13-MODEL.md 843C264829305B43E0DE7ADAFF3D7085263C77A2F812001BCE31D299D4B7CC9C; D-13-DISPOSITIONS.md B64533288022B8FE2A3E7077F0FC7258CDD272B31585835E072EC27C5BA07C42; OWNER-INTENT-1.md 6E488A3EBA5A8354847D5ACB58C30434384B238221368FF645628682D5A944D6; EVENT-TAXONOMY-RESEARCH.md FC777A0702FE4B9BE30FFA423CA9FD5B22CC6CDE6B9EEEE0AD5C6F4323AB5573.
+
+Chains: D-EVENT-TYPES-2a supersedes the 78-key count of D-EVENT-TYPES-2 (13 groups / 80 keys; OQ-P9-1); D-DESIGN-D13-V1-4 supersedes the v1.3 package of D-DESIGN-D13 (superseded_by notes on both); OQ-SDE-CB-11 is narrowed by R110-5 (D-R110-RATINGS) and then by D-MANAGER-DRAFT-1 (D-R111-RATINGS), which also supersedes OQ-P9-R1-2; OQ-P9-R2-1 is recorded in its revised form (D-R112-OWNER-NOTE-1); ADD1-VIDEO-ABANDON is D-CREATE-1 C05, routed to P9-R3 (migration 206); P9-ADDENDUM-1-A1..A5 are D-INTENT-1 rows 02 / 04 / 07 / 08 / 09; D-PUSH-PRIVACY-1 is D-INTENT-1 row 10; PUSH-STAGING-1 is P9 item 8; PC-DATA-3 is P9 item 9 (runbook 1.9).
+
+Effects: S-DE-D node s_de_d_20261024_records_1 "DONE (Owner) · staging 204 · snapshot d7591d0b"; S-DE-C-B node s_de_c_b_20261024_s_de_c_b "DONE · build 34 · DEVICE_RUN_2 filed · ef89aa36"; S-DE-C-A node done note; D-13 node d_13_20261024_records_1 "RULED · design v1.4 · brief draft v2 · awaiting P9 head"; P9 node p9_platform_20261024_records_1 unchanged (REPAIR_REQUIRED, pointer P9-R3); new nodes P9-R3 (RULED · brief issued) / RECORDS-2a; AE track pointer P9 -> P9-R3; D track pointer stays D-13 (scope refreshed); global / S unchanged (D-LEDGER-POINTERS-1); G6, accepted heads and task statuses unchanged (no acceptance); docs/reference/ 7 files + INDEX.md (D-REFERENCE-FILES-1); POST_LAUNCH.md +6 (+ PRICING-1 / P10 status lines). PRODUCTION NOT_APPLIED for migrations 121–205. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2a-20261025/TASK_RECORD_JF027_RECORDS_2A.md (SHA-256 E3F9EC02D39F8B89BF41E70134D0C1CB1D005AB1EE7800802B2DA60B225231A0)

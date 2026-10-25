@@ -31,3 +31,11 @@ Items ruled out of the launch scope by the Owner; one line each.
 - P10 — revenue-model packet (D-REVENUE-MODEL-1; its ruling file is not on disk at RECORDS-1, so the text is not recorded; Owner-pending) (recorded 2026-10-24, RECORDS-1).
 - TRANSFER-STRIPE-1 — Stripe Connect is not transferred with a host: the recipient re-onboards Connect before any paid Event pays out; Ops checklist line in the PACKET_C_RUNBOOK Ops section (TRANSFER-STRIPE-1; recorded 2026-10-24, RECORDS-1).
 - FEED-PRICE-2 (status) — closed at P8-ACCEPT: P8-LIVE landed D-FEED-PRICE-3 in 204, clarified by addendum 1 A1 (a sold-out product keeps its price with sold_out=true) (D-P8-OWNER-ACCEPTANCE; recorded 2026-10-24, RECORDS-1).
+- OQ-R112-2 — event-level staff changes are audited on no status; audit them (as Host staff in `host_staff_operation_audit_v1`) in P10 (review 112 OQ-R112-2; RECORDS-2a brief §4.4; recorded 2026-10-25, RECORDS-2a).
+- P10-a — organizer kind data model: `hosts.kind` (community / venue / promoter / service) + `organizer_kind_capabilities_v1` + backfill + capability reads switched; labels only (D-USER-MODEL-2 §3; recorded 2026-10-25, RECORDS-2a).
+- P10-b — product kinds: contribution, donation (+ `donation_fee_bps`), membership dues, reservation deposit; Dashboard + Mobile band states (D-USER-MODEL-2 §3, D-REVENUE-MODEL-1; recorded 2026-10-25, RECORDS-2a).
+- P10-c — service kind: `event_service_assignments`, invitation packages, guest-list tools, RSVP (D-USER-MODEL-2 §3; recorded 2026-10-25, RECORDS-2a).
+- GIFT-1 — wallet-to-wallet gifting of an issued ticket (`gift_ticket_from_wallet_v1`, audit row, blocked after check-in); the `is_giftable` flag stays for launch and is removed with GIFT-1 (D-INTENT-1 OQ-D13-05 / -06; recorded 2026-10-25, RECORDS-2a).
+- OQ-P9-R1-3 — Owner review of the 96 trimmed event-type labels (tr / de first), if not done at P9-ACCEPT (OQ-P9-R1-3; recorded 2026-10-25, RECORDS-2a).
+- PRICING-1 (status) — after 30 days of data PRICING-1 sets the bps per product kind (D-USER-MODEL-2 §3, D-REVENUE-MODEL-1 §4); launch commission 0 unchanged (recorded 2026-10-25, RECORDS-2a).
+- P10 (status) — D-REVENUE-MODEL-1 is now recorded (its file is on disk); P10 is framed by D-USER-MODEL-2 as P10-a / P10-b / P10-c (recorded 2026-10-25, RECORDS-2a).
