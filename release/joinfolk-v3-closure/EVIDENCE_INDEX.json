@@ -84517,6 +84517,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "Local disposable containers r110-db / r110-db2 (Baseline V4, Postgres 17.6 supabase image) only; pg_net queued, never sent; Stripe and Expo not contacted; no live key; production and staging untouched; the implementer's p9-db ran during the reviewer's runs (not touched); procedural AI-session independence, not an external audit"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R1-20261025",
+      "class": "REPAIR_RECORD+V4_CHAINS+028E+PLANTS+LOCK_PROBE+BEHAVIOUR+FUNCTION_TESTS+TIMING+FAILS_BEFORE",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r1-20261025/TASK_RECORD_JF027_P9_R1.md",
+      "sha256": "B58EB951BA5A15E7089C449B36179A1B2B97AEC3007DB0A95E7887CC245A140C",
+      "observed_at": "2026-10-25T02:27:41.000Z",
+      "status": "REPAIRED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "p9-r1-20261025/scripts: r1_commits.sh (repair stages 1..4), the commit-5 tools (edit_028e_p9.py, gen/r108_2_pf.py, insert_negctl_p9.py, sync_lockpin.py, register_205.py --repin, mk_contract205.py, edit_docs_r1.py), proof_all_p9.sh (chains, S, drift, R, B, C, F), ledger_p9r1.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-P9-R1 (Platform p9 f8d76894 = f492fc5a + 5 commits; migration 205 amended in place; 028E, plants, runbook, docs/P9_SERVER_CONTRACTS.md)",
+      "verdict": "REPAIRED_AWAITING_REVIEW_111",
+      "files": {
+        "TASK_RECORD_JF027_P9_R1.md": "B58EB951BA5A15E7089C449B36179A1B2B97AEC3007DB0A95E7887CC245A140C",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; review 111 follows; local disposable database only (Baseline V4, container p9-db); no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–205"
     }
   ],
   "source_references": [
@@ -85008,8 +85027,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_REVIEW110_REPAIR_REQUIRED_P_f492fc5a",
-  "updated_at": "2026-10-24T23:01:46.000Z",
+  "execution_checkpoint": "JF027_P9_R1_REPAIRED_REVIEW_111_NEXT_P_f8d76894",
+  "updated_at": "2026-10-25T02:27:41.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -85298,5 +85317,7 @@
   "updated_at_before_20261024_p9": "2026-10-24T14:02:42.000Z",
   "execution_checkpoint_before_20261024_p9": "JF027_P8R1_REVIEW108_PASS_AWAITING_OWNER_ACCEPTANCE_P_c14254f6",
   "updated_at_before_20261025_review110": "2026-10-24T20:28:03.000Z",
-  "execution_checkpoint_before_20261025_review110": "JF027_P9_IMPLEMENTED_REVIEW_110_NEXT_P_f492fc5a"
+  "execution_checkpoint_before_20261025_review110": "JF027_P9_IMPLEMENTED_REVIEW_110_NEXT_P_f492fc5a",
+  "updated_at_before_20261025_p9r1": "2026-10-24T23:01:46.000Z",
+  "execution_checkpoint_before_20261025_p9r1": "JF027_P9_REVIEW110_REPAIR_REQUIRED_P_f492fc5a"
 }
