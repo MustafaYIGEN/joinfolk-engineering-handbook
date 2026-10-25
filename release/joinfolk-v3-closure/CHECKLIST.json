@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-25T02:27:41.000Z",
+  "updated_at": "2026-10-25T08:55:33.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34157,6 +34157,13 @@
           "status": "OPEN",
           "reason": "JF027-P9-R1 (repair after review 110: R110-1 uuid order refusal, R110-2 label rule, R110-3 S-DE-E note, R110-4 gateway IP bucket, R110-5 draft manager scope, R110-6..8 record corrections) at Platform p9 f8d76894 (f492fc5a + 5 commits, 0 sub-agents, no live key used); migration 205 amended in place E338919F -> 6F6D3E2C; V4 as postgres at f8d76894: full #45-#205 161/161, 0 stops, 0 warnings, 17:43; re-run 0 refusals; drift x2 caught, unplanted 0 (161/0/0, 9:41); 028E at 205 128 PASS / 0 FAIL / 2 MANUAL / 1 INFO; plants 669: 653 caught, 0 missed, 0 errors, 8 n/a, 8 silent ([p9-205] 50 + 2 silent); 10 declared deviations, OQ-P9-R1-1..4 (+ OQ-R110-1 / -2, OQ-P9-3 / -8 / -9 quoted); P9 REPAIRED · awaiting review 111, node pointer -> REVIEW-111; AE pointer unchanged (P9); no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121–205.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r1-20261025/TASK_RECORD_JF027_P9_R1.md"
+        },
+        {
+          "at": "2026-10-25T08:55:33.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 111 of JF027-P9-R1 (Platform p9 f8d76894): REPAIR_REQUIRED. P1 0, P2 1, P3 2, P4 3 (R111-1..6); R111-1: the draft manager still edits content / cover and the definition against the Owner's answer for OQ-P9-R1-2; the R110 repairs hold on own runs: id shapes 3/3 + 3 more refused, area-id refused, fails-before 3/3, labels 320/320 no in-group duplicates, intake gateway-keyed / spoof ignored / shared bucket, visibility / audience / capacity 3/3 refused; chains 161/161 0/0 (20:27) re-run 0 refusals, drift x2, unplanted 0, 028E 128/0/2/1, plants 669: 653/0/0, lock 9/9, behaviour 0 regressions + 93/93, functions 84/84, contracts 3 pre-existing, timing in budget P9 -> REPAIR_REQUIRED; P9 node pointer -> P9-R2; AE pointer unchanged (the brief); JF-CLOSE-015 unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-205.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review111-20261025/INDEPENDENT_REVIEW_111.md"
         }
       ],
       "execution_subgates": [
@@ -58094,9 +58101,9 @@
         "production": "PRODUCTION NOT_APPLIED for migrations 121–204"
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1",
-        "status": "REPAIRED · awaiting review 111",
-        "pointer": "REVIEW-111",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "P9-R2",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -58169,6 +58176,24 @@
           "next": "REVIEW-111",
           "see": "p9_repaired_20261025_p9r1",
           "ae_pointer": "unchanged (P9)"
+        },
+        "node_before_20261025_review111": "P9 +p9 +review-110 +p9-r1",
+        "status_before_20261025_review111": "REPAIRED · awaiting review 111",
+        "pointer_before_20261025_review111": "REVIEW-111",
+        "reviewed_in_review111_20261025_review111": {
+          "at": "2026-10-25T08:55:33.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R111-1"
+          ],
+          "p3": [
+            "R111-2",
+            "R111-3"
+          ],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review111-20261025/INDEPENDENT_REVIEW_111.md",
+          "report_sha256": "A9BA61738E0BAA2B567E1D08F45C605559EFA8DA03E42C05954680A07F95E598",
+          "next": "P9-R2",
+          "see": "p9_independent_review111_20261025_review111"
         }
       },
       "s_de_d_20261024_records_1": {
@@ -58497,8 +58522,8 @@
         "date": "2026-10-24",
         "packet": "JF027-P9 (AE track; implementer)",
         "node": "+p9",
-        "status": "REPAIRED · awaiting review 111",
-        "pointer": "REVIEW-111",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "P9-R2",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/P9.md (sha256 EC910D0747B8C63FBD88AE1B0DEDE1DCCADEF5FBBE94C6B73282A4C812702527)",
         "addenda": [
@@ -58592,7 +58617,9 @@
         "status_before_20261025_review110": "IMPLEMENTED · awaiting review 110",
         "pointer_before_20261025_review110": "REVIEW-110",
         "status_before_20261025_p9r1": "REPAIR_REQUIRED",
-        "pointer_before_20261025_p9r1": "P9-R1"
+        "pointer_before_20261025_p9r1": "P9-R1",
+        "status_before_20261025_review111": "REPAIRED · awaiting review 111",
+        "pointer_before_20261025_review111": "REVIEW-111"
       },
       "p9_independent_review110_20261025_review110": {
         "at": "2026-10-24T23:01:46.000Z",
@@ -58720,8 +58747,8 @@
         "date": "2026-10-25",
         "packet": "JF027-P9-R1 (AE track; implementer, repair after review 110)",
         "node": "+p9-r1",
-        "status": "REPAIRED · awaiting review 111",
-        "pointer": "REVIEW-111",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "P9-R2",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/P9-R1.md (sha256 076DBEF6295F9E01CBF57C596A01F09A8E9363FF3AACC0F9082AC2E0875CCCC7)",
         "review": "review 110 (FINDINGS_110.md F425B97A, INDEPENDENT_REVIEW_110.md 26FCCFE4): REPAIR_REQUIRED, R110-1..8",
@@ -58797,7 +58824,114 @@
         "g6": "unchanged (the Packet C head is recorded at P9-ACCEPT)",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121–205"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–205",
+        "status_before_20261025_review111": "REPAIRED · awaiting review 111",
+        "pointer_before_20261025_review111": "REVIEW-111"
+      },
+      "p9_independent_review111_20261025_review111": {
+        "at": "2026-10-25T08:55:33.000Z",
+        "date": "2026-10-25",
+        "packet": "JF027-REVIEW-111 (AE track; independent review of JF027-P9-R1: migration 205 amended in place after review 110 (R110-1 uuid order refusal on the normalized basket, R110-2 labels, R110-3 S-DE-E note, R110-4 gateway-keyed intake, R110-5 draft manager scope, R110-6..8 record corrections))",
+        "node": "+review-111",
+        "review": "independent review 111 of JF027-P9-R1 at Platform p9 f8d76894 (f492fc5a + 5 commits): own chains / drift / 028E / full plant set / lock probe / behaviour battery / timing on Baseline V4 as postgres (HEAD LF export), a second stack (#204, #205 of HEAD and of f492fc5a) for own SQL rows, fails-before and the catalog delta, label parse, function tests / contracts, runbook / record read, ledger before/after diff",
+        "brief": "C:/dev/jf-briefs/REVIEW-111.md (sha256 588228AC3998DBFD5C9B23A6D7A8DA74A41B192A242A83339676748BE74718B7)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r1-20261025/TASK_RECORD_JF027_P9_R1.md (sha256 B58EB951BA5A15E7089C449B36179A1B2B97AEC3007DB0A95E7887CC245A140C)",
+        "record_evidence_sha256": "86C3E28528067032C0685C2CDEB07577D593CFB183A3D024427300BB3621E192 (p9-20261024/SHA256_EVIDENCE.txt)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review111-20261025/INDEPENDENT_REVIEW_111.md",
+        "report_sha256": "A9BA61738E0BAA2B567E1D08F45C605559EFA8DA03E42C05954680A07F95E598",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review111-20261025/FINDINGS_111.md",
+        "findings_sha256": "CAB41DF26660B6E27F4B05117694A8CB160D15CAFFBCC62158D68D76C12DD095",
+        "verdict_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review111-20261025/VERDICT_R111.json",
+        "verdict_sha256": "BBD36154C33AA59BCF906D6B72A2D377D011A039B8366E5464ACFAACE82FCA46",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review111-20261025",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of P8, P9 or reviews 106 / 108; 0 sub-agents (D-SUBAGENT-LIMIT); procedural AI-session independence, not an external professional audit",
+        "bound": "f8d76894 (HEAD; everything run at HEAD's LF export); fails-before at f492fc5a's LF export (205 E338919F with its own mode 205)",
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R111-1"
+        ],
+        "items": {
+          "inputs": "HEAD f8d76894 = f492fc5a + [1e6c71ee, ef21c3b9, 083573be, 08e2765b, f8d76894] linear, clean, not pushed; record B58EB951BA5A15E7089C449B36179A1B2B97AEC3007DB0A95E7887CC245A140C match; evidence 86C3E28528067032C0685C2CDEB07577D593CFB183A3D024427300BB3621E192 match; 205 new 6F6D3E2CD45AEC48DF4F944BDEE6CDDDD4570675252B576BDFAE1C6E67F94726 in manifest / runbook 0.7 / contract test / mode 205, state:205 body pins PASS; V4 loaded (2b29c66f)",
+          "scope": "5 commits; 205 the only migration changed; #1-#204 475/475 identical to c14254f6; manifest 205/205; hunks: header, pre-image list, uuid guard + normalized basket pricing, 96 labels, intake keying, manager scope (23b), post-image; functions touched create_commerce_order_v2, submit_account_deletion_request_v1, new _events_draft_manager_scope_guard_v1 (+ trg_06); policies 0; edge functions none",
+          "r110_1": "canonical / UPPER / un-hyphenated refused 3/3, braced / mixed / 4-digit hyphen 3/3; area-id-only line refused; free allowed; switch on -> created (1000 / 1000 / 1500); fails-before 3/3 on f492fc5a (pending_payment 1000 / 1000 / 1500); mapped-area / seat paths no order (normalizer min(uuid), R111-6)",
+          "r110_2": "320/320 <= 24 no slash; keys / groups / sort unchanged (80 / 13); 96 changed = the record's table; duplicates in group none",
+          "r110_4": "gateway-keyed yes; XFF / x-real-ip / true-client-ip / x-client-ip / forwarded spoof ignored yes; per-ip 6th refused yes; absent / blank header shared bucket yes; fails-before O2 / O3 f",
+          "r110_5": "publish yes; poll no (R111-2) / checklist yes; visibility / audience / capacity refused 3/3; modules refused, definition NOT refused (1/2, R111-1); content / cover not refused (R111-1); publish with another visibility accepted (R111-3)",
+          "r110_3_6_7_8": "yes (runbook 3.6 + contracts doc S-DE-E note; record section 6 corrections; own runs agree)",
+          "chains": "full 161/161 0 stops 0 warnings 20:27, re-run 161 reapplied 0 refusals; to-204 160/160 8:57; drift x2 caught, catalogue unchanged; unplanted 161/0/0 9:15; 028E v205op 128/0/2/1 (before 117/10/3/1), v204op 122/0/2/6/1; plants 669: 653 caught 0 missed 0 errors 8 n/a 8 silence ([p9-205] 50+2); lock 9/9/0 plain + sentinel; behaviour 85 suites 0 regressions + 93/93 (deviation 9 reproduced: venue 169/8 both states; 6 FAIL rows at 06:44Z; 0 at 21:33Z 24 Oct; 3 at 00:57Z); functions 84/84 frozen (289/2 = R110-6's); contracts 1428/1420/3 pre-existing; timing all within budget (search worst median 26.1 ms)",
+          "deviations": "10 read, none hides a failure; deviation 5 (definition) and 9 (cause) state wrong reasons (R111-4, R111-5)",
+          "ledger": "P9 node P9 +p9 +review-110 +p9-r1, REPAIRED awaiting review 111, pointer REVIEW-111; live = after-copies 19/19; = dry run 19/19 masked; snapshot 38ec43f0"
+        },
+        "findings": [
+          {
+            "id": "R111-1",
+            "proposed_rating": "P2",
+            "title": "under the Owner's answer for OQ-P9-R1-2 (D-OQ027-36-IMPL stands: content, cover, modules, visibility, audience, capacity stay with the owner) an event-level manager of a draft still edits title / description and the cover by a direct row update (R111_G1) and passes save_event_definition_v1 (R111_G6, pre-existing: _assert_event_definition_owner_v1 gates on can_manage_event_v1); modules / definition refused 1/2"
+          },
+          {
+            "id": "R111-2",
+            "proposed_rating": "P3",
+            "title": "the draft manager cannot edit the poll (upsert_event_poll_v1 host_id only, event_polls_v1 no policy; R111_G7), which the Owner's answer allows; checklist via save_event_checklist_v4 holds; pre-existing"
+          },
+          {
+            "id": "R111-3",
+            "proposed_rating": "P3",
+            "title": "the draft manager chooses the visibility at publish (publish_event_with_groups_and_snapshot_v4 with invite_only on a public draft accepted; definer RPC outside trg_06; R111_G10)"
+          },
+          {
+            "id": "R111-4",
+            "proposed_rating": "P4",
+            "title": "record statements: save_event_definition_v1 said to refuse the manager (it does not); contracts doc 'content and cover unchanged'; '86 suites' where the battery has 85"
+          },
+          {
+            "id": "R111-5",
+            "proposed_rating": "P4",
+            "title": "deviation 9: the venue suite fails on fixed fall-back instants 2026-10-25T00:00Z / 01:00Z now past (6 rows on every state from 01:00Z), not on the time of day; reproduced, identical on both states"
+          },
+          {
+            "id": "R111-6",
+            "proposed_rating": "P4",
+            "title": "_normalize_event_layout_basket_v2 raises min(uuid) on PG 17 for the single-mapped-area and seat-derived paths (pre-existing, same on f492fc5a); v1 fails identically, so no order and no bypass; no r1 plant re-opens the area-id shape (the body md5 pin covers it)"
+          }
+        ],
+        "totals": {
+          "P1": 0,
+          "P2": 1,
+          "P3": 2,
+          "P4": 3
+        },
+        "open_questions": [
+          "OQ-R111-1 (R111-3): must a manager's publish keep the draft's stored visibility, or may the manager choose it at publish?",
+          "OQ-R111-2 (R111-1): for the fix, the draft manager's direct row update changes nothing (publish by RPC), or which columns does the manager keep?"
+        ],
+        "answers_to_record_oqs": {
+          "OQ-P9-R1-1": "answered (Owner: fail-safe shared bucket; S-DE-E verifies the hosted header); verified locally R111_O1..O3",
+          "OQ-P9-R1-2": "answered (Owner: D-OQ027-36-IMPL stands); the code does not match yet (R111-1, R111-2)",
+          "OQ-P9-R1-3": "needs Owner (wording at P9-ACCEPT); rule 320/320 and no in-group duplicates verified",
+          "OQ-P9-R1-4": "needs Owner; becomes OQ-R111-2 under the OQ-P9-R1-2 answer",
+          "OQ-R110-1": "answered by the R110-5 ruling, narrowed for this review by the OQ-P9-R1-2 answer",
+          "OQ-R110-2": "answered by the R110-4 ruling (cf only, per-IP 5 + global 200); verified",
+          "OQ-P9-3": "needs Owner",
+          "OQ-P9-8": "needs Owner (5 / 200 implemented)",
+          "OQ-P9-9": "needs Owner"
+        },
+        "deviations_of_this_review": [
+          "Second disposable stack r111-db2 (#204 chain, #205 of HEAD and of f492fc5a through each head's own mode 205) for own rows, fails-before and the catalog delta, run while the counted chains ran on r111-db",
+          "Own rows: three runs not counted (own fixture / type / variable errors; a revoked RPC in a mid-chain grant listing), kept as out/own/*_not_counted*",
+          "Deviation 9 reproduced by an extra run of the venue file on v204b / v205b at 06:44Z besides the battery",
+          "The HEAD P9 suite run on v205b / v205o (stack 2) for the R1 fails-before besides the counted battery"
+        ],
+        "stacks": "r111-db and r111-db2 (local disposable Postgres, Baseline V4) stopped, not removed; no hosted project touched; other sessions stacks (p9-db) not touched",
+        "item_states": {
+          "P9": "REPAIR_REQUIRED"
+        },
+        "ae_pointer": "unchanged (the brief)",
+        "jf_close_015": "unchanged",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-205",
+        "jf027_verified": false
       }
     },
     {
@@ -138282,7 +138416,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P9_R1_REPAIRED_REVIEW_111_NEXT_P_f8d76894",
+  "execution_checkpoint": "JF027_P9_REVIEW111_REPAIR_REQUIRED_P_f8d76894",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -142429,6 +142563,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (P9-R1 brief; review 110; 0 sub-agents)",
       "reason": "JF027-P9-R1 (repair after review 110: R110-1 uuid order refusal, R110-2 label rule, R110-3 S-DE-E note, R110-4 gateway IP bucket, R110-5 draft manager scope, R110-6..8 record corrections) at Platform p9 f8d76894 (f492fc5a + 5 commits, 0 sub-agents, no live key used); migration 205 amended in place E338919F -> 6F6D3E2C; V4 as postgres at f8d76894: full #45-#205 161/161, 0 stops, 0 warnings, 17:43; re-run 0 refusals; drift x2 caught, unplanted 0 (161/0/0, 9:41); 028E at 205 128 PASS / 0 FAIL / 2 MANUAL / 1 INFO; plants 669: 653 caught, 0 missed, 0 errors, 8 n/a, 8 silent ([p9-205] 50 + 2 silent); 10 declared deviations, OQ-P9-R1-1..4 (+ OQ-R110-1 / -2, OQ-P9-3 / -8 / -9 quoted); P9 REPAIRED · awaiting review 111, node pointer -> REVIEW-111; AE pointer unchanged (P9); no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121–205."
+    },
+    {
+      "at": "2026-10-25T08:55:33.000Z",
+      "kind": "JF027_P9_REVIEW111_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 111 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-111 verdict REPAIR_REQUIRED on JF027-P9-R1 (Platform p9 f8d76894); the P9 node only (D-LEDGER-POINTERS-1), AE / global / S / D pointers kept; JF-CLOSE-015 untouched; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-205."
     }
   ],
   "delegated_decision_policy": {
@@ -162968,6 +163112,46 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review110-20261024/INDEPENDENT_REVIEW_110.md"
+    },
+    {
+      "id": "D-027-P9-REVIEW111",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-10-25T08:55:33.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "AE",
+      "findings": [
+        {
+          "id": "R111-1",
+          "proposed_rating": "P2",
+          "title": "under the Owner's answer for OQ-P9-R1-2 (D-OQ027-36-IMPL stands: content, cover, modules, visibility, audience, capacity stay with the owner) an event-level manager of a draft still edits title / description and the cover by a direct row update (R111_G1) and passes save_event_definition_v1 (R111_G6, pre-existing: _assert_event_definition_owner_v1 gates on can_manage_event_v1); modules / definition refused 1/2"
+        },
+        {
+          "id": "R111-2",
+          "proposed_rating": "P3",
+          "title": "the draft manager cannot edit the poll (upsert_event_poll_v1 host_id only, event_polls_v1 no policy; R111_G7), which the Owner's answer allows; checklist via save_event_checklist_v4 holds; pre-existing"
+        },
+        {
+          "id": "R111-3",
+          "proposed_rating": "P3",
+          "title": "the draft manager chooses the visibility at publish (publish_event_with_groups_and_snapshot_v4 with invite_only on a public draft accepted; definer RPC outside trg_06; R111_G10)"
+        },
+        {
+          "id": "R111-4",
+          "proposed_rating": "P4",
+          "title": "record statements: save_event_definition_v1 said to refuse the manager (it does not); contracts doc 'content and cover unchanged'; '86 suites' where the battery has 85"
+        },
+        {
+          "id": "R111-5",
+          "proposed_rating": "P4",
+          "title": "deviation 9: the venue suite fails on fixed fall-back instants 2026-10-25T00:00Z / 01:00Z now past (6 rows on every state from 01:00Z), not on the time of day; reproduced, identical on both states"
+        },
+        {
+          "id": "R111-6",
+          "proposed_rating": "P4",
+          "title": "_normalize_event_layout_basket_v2 raises min(uuid) on PG 17 for the single-mapped-area and seat-derived paths (pre-existing, same on f492fc5a); v1 fails identically, so no order and no bypass; no r1 plant re-opens the area-id shape (the body md5 pin covers it)"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review111-20261025/INDEPENDENT_REVIEW_111.md"
     }
   ],
   "scope_dispositions": [
@@ -163063,7 +163247,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r1-20261025/TASK_RECORD_JF027_P9_R1.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review111-20261025/INDEPENDENT_REVIEW_111.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -272779,6 +272963,14 @@
       "kind": "REPAIR_RECORDED",
       "detail": "P9-R1 repaired review 110 (Platform p9 f8d76894; REPAIRED · awaiting review 111); P9 node pointer REVIEW-111; AE / global / S / D pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r1-20261025/TASK_RECORD_JF027_P9_R1.md"
+    },
+    {
+      "at": "2026-10-25T08:55:33.000Z",
+      "previous": "JF027_P9_R1_REPAIRED_REVIEW_111_NEXT_P_f8d76894",
+      "current": "JF027_P9_REVIEW111_REPAIR_REQUIRED_P_f8d76894",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 111 of JF027-P9-R1 at Platform p9 f8d76894: REPAIR_REQUIRED; P9 node pointer P9-R2; AE / global / S / D pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review111-20261025/INDEPENDENT_REVIEW_111.md"
     }
   ],
   "next_checkpoint": {
@@ -291850,5 +292042,8 @@
   "updated_at_before_20261025_review110": "2026-10-24T20:28:03.000Z",
   "execution_checkpoint_before_20261025_p9r1": "JF027_P9_REVIEW110_REPAIR_REQUIRED_P_f492fc5a",
   "checkpoint_evidence_before_20261025_p9r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review110-20261024/INDEPENDENT_REVIEW_110.md",
-  "updated_at_before_20261025_p9r1": "2026-10-24T23:01:46.000Z"
+  "updated_at_before_20261025_p9r1": "2026-10-24T23:01:46.000Z",
+  "execution_checkpoint_before_20261025_review111": "JF027_P9_R1_REPAIRED_REVIEW_111_NEXT_P_f8d76894",
+  "checkpoint_evidence_before_20261025_review111": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r1-20261025/TASK_RECORD_JF027_P9_R1.md",
+  "updated_at_before_20261025_review111": "2026-10-25T02:27:41.000Z"
 }
