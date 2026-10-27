@@ -84793,6 +84793,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "web export in headless Chrome for every rendered row (declared stand-ins of the D-12/D-13 harness); one native check (R107-1 kill on an Android emulator, release APK of ecd58d9, x86_64); the 206 sweep run once by its cron command on a planted-age asset (SW1); procedural AI-session independence, not an external audit"
+    },
+    {
+      "evidence_id": "EV-JF027-D-13-R1-20261027",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-13-r1-20261027/TASK_RECORD_JF027_D13_R1.md",
+      "sha256": "A7B3717AC3E304CDB5A23A9F96D975BAA1F691C2170F6911AA8BDAE096C1F371",
+      "observed_at": "2026-10-27T23:01:02.000Z",
+      "status": "REPAIRED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "d-13-r1-20261027/scripts: db_chain_d13r1.sh, bringup_d13r1.sh, upper_tr_d13r1.py, tokens_d13r1.py, colour_delta_d13r1.py, phosphor_vendor_d13r1.py, edit_rp1b_d13r1.py, edit_frames3_d13r1.py, edit_rows2_d13r1.py, ledger_d13r1.py (--dry-run first), sha256_evidence_d13r1.py; h-out/scripts: port_d13r1.py, e2e/make_ui_d13r1.py, run_proof_chain_d13r1.sh (counted once), e2e/run_fails_before_d13r1.sh, frozen_d13.sh, run_fixture_supplement_d13r1.sh (NOT_COUNTED), native_android_d13r1.sh + adb_d13r1.sh (draft-kill); render-checklist, evaluate-gates, evaluate-gates.test",
+      "exit_code": 0,
+      "scope": "JF027-D-13-R1 (Mobile d12 d8e98ad6 = ecd58d9 + 8 commits)",
+      "verdict": "REPAIRED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_D13_R1.md": "A7B3717AC3E304CDB5A23A9F96D975BAA1F691C2170F6911AA8BDAE096C1F371",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; independent review 116 pending; web-export rows in headless Chrome with the D-12 / D-13 stand-ins for native-only modules; the draft-kill test on an Android 16 x86_64 emulator (no physical device, no iOS; DEVICE_RUN_3.md for the Owner); counted MN8 FAIL (row expectation, record section 6.1), counted behaviour / e2e without the fixture (NOT_COUNTED supplement = review 115), archive suite +1 git-dependent test failure, ESLint warnings +5 (record section 6); planted preconditions declared in the record section 7; PRODUCTION NOT_APPLIED for migrations 121-206"
     }
   ],
   "source_references": [
@@ -85285,7 +85304,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
-  "updated_at": "2026-10-27T18:01:12.000Z",
+  "updated_at": "2026-10-27T23:01:02.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -85595,5 +85614,6 @@
   "updated_at_before_20261027_records_2b": "2026-10-27T13:26:23.000Z",
   "updated_at_before_20261027_s_de_e": "2026-10-27T13:42:46.000Z",
   "updated_at_before_20261027_d_13": "2026-10-27T14:12:04.000Z",
-  "updated_at_before_20261027_review115": "2026-10-27T14:38:34.000Z"
+  "updated_at_before_20261027_review115": "2026-10-27T14:38:34.000Z",
+  "updated_at_before_20261027_d_13_r1": "2026-10-27T18:01:12.000Z"
 }

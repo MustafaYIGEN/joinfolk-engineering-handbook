@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-27T18:01:12.000Z",
+  "updated_at": "2026-10-27T23:01:02.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34241,6 +34241,13 @@
           "status": "OPEN",
           "reason": "Independent review 115 of JF027-D-13 (Mobile d12 ecd58d9b): REPAIR_REQUIRED. D-13 holds on every counted battery at the accepted Platform head (D-13 rows 122/123 with RP1 superseded by the reviewer's RP1b, D-12 48/48, matrix 52/52, R1 25/25, R2 13/13, narrow 24/24, suite 1041/1041, export, frozen, ESLint 0 new, fails-before 14/14 sampled, the R107-1 kill test on the emulator); four P2: D-FIRST-USE-1 not implemented on city walls, two board frames off in structure (profile menu, pending host transfer) and the light-mode video-cover detail illegible at the board's frame-3 state D-13 -> REPAIR_REQUIRED; D-13 node pointer -> D-13-R1; track / global pointers and the execution checkpoint unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review115-20261027/INDEPENDENT_REVIEW_115.md"
+        },
+        {
+          "at": "2026-10-27T23:01:02.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-13-R1: review 115 repaired at Mobile d12 d8e98ad6 (ecd58d9 + 8 commits, 0 sub-agents, not pushed): R115-1 first-use walls (neutral line before the first attended Event), R115-2 the 4-entry profile menu + the six moved entries (envelope, stats counts, Listeler segment, Taslaklar / Hatirlatmalar rows), R115-3 the transfer-in-progress state, R115-4 the video-hero scrim (pixel probe), R115-5 Turkish capitals, R115-6 26 literals -> tokens, R115-7 board details (5 declared), R115-8..12 doc / Stream stub 0619e58a / RP1b / class (a) / device run 3. Stack d13-* rebuilt on Platform 0619e58a (206). Proof (counted once): new rows 135/136 (123 D-13 rows with RP1b + 13 R1 rows; FAIL MN8: the row assumed +1 on an existing unread conversation, the badge = server count of unread conversations (1 before, 1 after); page exceptions 0); D-12 48/48; matrix 52/52 (all ui_d10 rows 103/103); R1 25/25; R2 13/13; narrow 24/24; suite worktree 1053/1053 (1041 + 12 new); clean archive HEAD 1040/1053 vs base 1029/1041: base's 12 archive-only calibration failures + 1 new (D13R1-TR-UPPERCASE allow-list test reads git ls-files; no repo in the archive); tsc tsconfig + nodom exit 0; ESLint errors 20 = 20 (same multiset, 0 new); warnings 628 vs 624 (+5: profile.tsx import/first x2, share.tsx import/no-duplicates x2, d13r1.test.mjs no-unused-vars x1; -1 ControlScreen); behaviour counted 8/12 + 3/5 (class (a) B2 B8 B9 BR4 + B1 / BN1 harness fixture missing); NOT_COUNTED after the fixture copy 9/12 + 4/5 = review 115; e2e counted 3/4 x2 (harness error: fixture missing); NOT_COUNTED after the fixture copy 9/10 x2 (X7 class (a)) = review 115; export iOS + Android EXIT 0 (logs/native_export_full.log); frozen clean clone d8e98ad6 yarn 1.22.22 --frozen-lockfile exit 0, lockfile unchanged; expo export android + ios EXIT 0; contrast 28 frames light + dark, 0 failing: body 4.69 (F15 light), accent label 5.58, hero text over video (pixel probe) 4.95 (F01 light; dark 6.52); frames 28/28 PASS (light + dark, pixel probe), 28 side-by-side captures re-taken (captures/); fails-before on ecd58d9: R1 rows 1/13 (FW1, MN1-MN8, TS1, UP1, UP2 FAIL; FW2 the control PASS), frames 1-3 2/3 (F03 FAIL light hero 1.16:1); draft-kill PASS on the emulator (Small_Phone, Android 16 x86_64, release APK of d8e98ad6 sha256 D16D2FD1...): offline typed, kept-on-device strip, force-stop pid gone, relaunch offline restored, 0 server rows, online Continue -> saved, server row status draft; device run 3 69 rows (+9; rows 19 / 31 / 54 / 57 amended; header Platform 0619e58a); 14 declared deviations, OQ-D13R1-1..7 (needs P10: 2). D-13 node +d-13-r1, node pointer REVIEW-116; D track pointer D-13 (unchanged); no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-206.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-13-r1-20261027/TASK_RECORD_JF027_D13_R1.md"
         }
       ],
       "execution_subgates": [
@@ -58128,9 +58135,9 @@
         "accepted_in_20261024_records_1": "ACCEPTED (Owner) with P8-LIVE + R1 + addendum 1 at Platform p8 c14254f6 (D-P8-OWNER-ACCEPTANCE); see p8_live_20261023_p67_accept/p8-accept; this entry's status leaf is history (left as written; R108-4)"
       },
       "d_13_20261024_records_1": {
-        "node": "D-13 +records-2a +d-13 +review-115",
-        "status": "REPAIR_REQUIRED",
-        "pointer": "D-13-R1",
+        "node": "D-13 +records-2a +d-13 +review-115 +d-13-r1",
+        "status": "REPAIRED · awaiting review 116",
+        "pointer": "REVIEW-116",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -58239,6 +58246,17 @@
           "report_sha256": "B103FE53F104DD60781485D2BFC324580FCE79DBB1495B9288394C42C3CCC98B",
           "next": "D-13-R1",
           "see": "d13_independent_review115_20261027_review115"
+        },
+        "node_before_20261027_d_13_r1": "D-13 +records-2a +d-13 +review-115",
+        "status_before_20261027_d_13_r1": "REPAIR_REQUIRED",
+        "pointer_before_20261027_d_13_r1": "D-13-R1",
+        "repaired_in_d_13_r1_20261027_d_13_r1": {
+          "at": "2026-10-27T23:01:02.000Z",
+          "head": "d8e98ad68f7c3338b1933b3824d6ac48938c7e0f",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-13-r1-20261027/TASK_RECORD_JF027_D13_R1.md",
+          "record_sha256": "A7B3717AC3E304CDB5A23A9F96D975BAA1F691C2170F6911AA8BDAE096C1F371",
+          "next": "REVIEW-116",
+          "see": "d_13_r1_20261027_d_13_r1"
         }
       },
       "p9_platform_20261024_records_1": {
@@ -60467,6 +60485,85 @@
           "D-13": "REPAIR_REQUIRED"
         },
         "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-206"
+      },
+      "d_13_r1_20261027_d_13_r1": {
+        "at": "2026-10-27T23:01:02.000Z",
+        "date": "2026-10-27",
+        "packet": "JF027-D-13-R1 (D track; Mobile repair after review 115)",
+        "node": "+d-13-r1",
+        "status": "REPAIRED · awaiting review 116",
+        "pointer": "REVIEW-116",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-13-R1.md (sha256 AB5ABD20137B85EDEF7FDF526BAA6C1D1A2361EE9A6175594FDB80237DCB2E49)",
+        "inputs": "FINDINGS_115.md 14A45A5E..., INDEPENDENT_REVIEW_115.md B103FE53... (review115-20261027)",
+        "step0": "D-13 Step 0 ids + Addendum A1/A2 present in DECISIONS.md; D-R115-RATINGS / D-OQ-R115-1..4 pending-record (0 hits), binding per the brief: PASS",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d12",
+          "base": "ecd58d9ba6a61b021ffc69720e5e5e03f9ba96a4",
+          "head": "d8e98ad68f7c3338b1933b3824d6ac48938c7e0f",
+          "commits": [
+            "D13R1-FIRST-USE-WALLS 18bc0b65335aeb295f64ac504fb6b89805a5b3d0",
+            "D13R1-PROFILE-MENU b00bd4b28ec3aee4d459baa5a7c07e788db944f4",
+            "D13R1-TRANSFER-STATE 9372285b34276cdb3fb2d1751061523aaadc2be7",
+            "D13R1-HERO-SCRIM d7f51d6a62af94b74c3e43654c99fd68b00b940f",
+            "D13R1-TR-UPPERCASE d0e9a754a7ea63fea998de2a0e9cee11a9631f5d",
+            "D13R1-TOKENS 5b333790f978753e6680594a642ac72475344c7b",
+            "D13R1-FRAME-DETAILS 3e6e683d09cee862533f18f982f3009e23c6d5a1",
+            "D13R1-DOC d8e98ad68f7c3338b1933b3824d6ac48938c7e0f"
+          ],
+          "pushed": false
+        },
+        "platform": "p9 0619e58a (206; read-only, git archive); d13-* stack rebuilt in place: V4 + #45..#206 162/162, 0 stops; functions + the Stream stub from 0619e58a (R115-9); world d13tw",
+        "proof": {
+          "chain": "counted once: h-out/logs/proof_chain_final.log 2026-10-27T20:34:35Z..22:20:48Z at d8e98ad6 (worktree clean; build tree = commit, 1445 files, 0 differing)",
+          "d13_rows": "135/136 (123 D-13 rows with RP1b + 13 R1 rows; FAIL MN8: the row assumed +1 on an existing unread conversation, the badge = server count of unread conversations (1 before, 1 after); page exceptions 0)",
+          "r1_rows": "12/13 (FW1 FW2 MN1-MN7 TS1 UP1 UP2 PASS; MN8 FAIL as above)",
+          "rp1b": "PASS (kind comment, target_comment_id = the comment, no fallback)",
+          "d12_rows": "48/48",
+          "matrix": "52/52 (all ui_d10 rows 103/103)",
+          "d12r1_rows": "25/25",
+          "d12r2_rows": "13/13",
+          "narrow_d12": "24/24",
+          "suite": "worktree 1053/1053 (1041 + 12 new); clean archive HEAD 1040/1053 vs base 1029/1041: base's 12 archive-only calibration failures + 1 new (D13R1-TR-UPPERCASE allow-list test reads git ls-files; no repo in the archive); tsc tsconfig + nodom exit 0",
+          "eslint": "errors 20 = 20 (same multiset, 0 new); warnings 628 vs 624 (+5: profile.tsx import/first x2, share.tsx import/no-duplicates x2, d13r1.test.mjs no-unused-vars x1; -1 ControlScreen)",
+          "behaviour": "counted 8/12 + 3/5 (class (a) B2 B8 B9 BR4 + B1 / BN1 harness fixture missing); NOT_COUNTED after the fixture copy 9/12 + 4/5 = review 115",
+          "e2e": "counted 3/4 x2 (harness error: fixture missing); NOT_COUNTED after the fixture copy 9/10 x2 (X7 class (a)) = review 115",
+          "narrow": "D8 8/8, D8R3 10/10, D12 24/24",
+          "other_rows": "R96-1 7/7, auth R94-1 6/6, budget R94-2 4/4, airplane 11/11",
+          "export": "iOS + Android EXIT 0 (logs/native_export_full.log)",
+          "frozen_install": "clean clone d8e98ad6 yarn 1.22.22 --frozen-lockfile exit 0, lockfile unchanged; expo export android + ios EXIT 0",
+          "contrast_min": "28 frames light + dark, 0 failing: body 4.69 (F15 light), accent label 5.58, hero text over video (pixel probe) 4.95 (F01 light; dark 6.52)",
+          "frames": "28/28 PASS (light + dark, pixel probe), 28 side-by-side captures re-taken (captures/)",
+          "fails_before": "on ecd58d9: R1 rows 1/13 (FW1, MN1-MN8, TS1, UP1, UP2 FAIL; FW2 the control PASS), frames 1-3 2/3 (F03 FAIL light hero 1.16:1)",
+          "draft_kill": "PASS on the emulator (Small_Phone, Android 16 x86_64, release APK of d8e98ad6 sha256 D16D2FD1...): offline typed, kept-on-device strip, force-stop pid gone, relaunch offline restored, 0 server rows, online Continue -> saved, server row status draft",
+          "device_run_3": "69 rows (+9; rows 19 / 31 / 54 / 57 amended; header Platform 0619e58a)"
+        },
+        "dependencies_added": "none (package.json / yarn.lock unchanged)",
+        "open_questions": [
+          "OQ-D13R1-1",
+          "OQ-D13R1-2",
+          "OQ-D13R1-3",
+          "OQ-D13R1-4",
+          "OQ-D13R1-5",
+          "OQ-D13R1-6",
+          "OQ-D13R1-7"
+        ],
+        "needs_p10": [
+          "OQ-D13R1-1 (transfer requester name)",
+          "OQ-D13R1-4 (friend / follow counts read)"
+        ],
+        "declared_deviations": 14,
+        "track_pointers": "D stays D-13 (asserted, unchanged); others unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-13-r1-20261027/TASK_RECORD_JF027_D13_R1.md",
+        "record_sha256": "A7B3717AC3E304CDB5A23A9F96D975BAA1F691C2170F6911AA8BDAE096C1F371",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-13-r1-20261027/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 116 next (brief: D-13 -> REVIEW-116; STORE-READY review becomes 117)",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -144224,6 +144321,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 115 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-115 verdict REPAIR_REQUIRED on JF027-D-13 (Mobile d12 ecd58d9b); the D-13 node only (D-LEDGER-POINTERS-1), every pointer and the execution checkpoint kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-206."
+    },
+    {
+      "at": "2026-10-27T23:01:02.000Z",
+      "kind": "JF027_D13_R1_REPAIRED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-13-R1 brief, pending-record rulings D-R115-RATINGS / D-OQ-R115-1..4; 0 sub-agents)",
+      "reason": "JF027-D-13-R1: review 115 repaired at Mobile d12 d8e98ad6 (ecd58d9 + 8 commits, 0 sub-agents, not pushed): R115-1 first-use walls (neutral line before the first attended Event), R115-2 the 4-entry profile menu + the six moved entries (envelope, stats counts, Listeler segment, Taslaklar / Hatirlatmalar rows), R115-3 the transfer-in-progress state, R115-4 the video-hero scrim (pixel probe), R115-5 Turkish capitals, R115-6 26 literals -> tokens, R115-7 board details (5 declared), R115-8..12 doc / Stream stub 0619e58a / RP1b / class (a) / device run 3. Stack d13-* rebuilt on Platform 0619e58a (206). Proof (counted once): new rows 135/136 (123 D-13 rows with RP1b + 13 R1 rows; FAIL MN8: the row assumed +1 on an existing unread conversation, the badge = server count of unread conversations (1 before, 1 after); page exceptions 0); D-12 48/48; matrix 52/52 (all ui_d10 rows 103/103); R1 25/25; R2 13/13; narrow 24/24; suite worktree 1053/1053 (1041 + 12 new); clean archive HEAD 1040/1053 vs base 1029/1041: base's 12 archive-only calibration failures + 1 new (D13R1-TR-UPPERCASE allow-list test reads git ls-files; no repo in the archive); tsc tsconfig + nodom exit 0; ESLint errors 20 = 20 (same multiset, 0 new); warnings 628 vs 624 (+5: profile.tsx import/first x2, share.tsx import/no-duplicates x2, d13r1.test.mjs no-unused-vars x1; -1 ControlScreen); behaviour counted 8/12 + 3/5 (class (a) B2 B8 B9 BR4 + B1 / BN1 harness fixture missing); NOT_COUNTED after the fixture copy 9/12 + 4/5 = review 115; e2e counted 3/4 x2 (harness error: fixture missing); NOT_COUNTED after the fixture copy 9/10 x2 (X7 class (a)) = review 115; export iOS + Android EXIT 0 (logs/native_export_full.log); frozen clean clone d8e98ad6 yarn 1.22.22 --frozen-lockfile exit 0, lockfile unchanged; expo export android + ios EXIT 0; contrast 28 frames light + dark, 0 failing: body 4.69 (F15 light), accent label 5.58, hero text over video (pixel probe) 4.95 (F01 light; dark 6.52); frames 28/28 PASS (light + dark, pixel probe), 28 side-by-side captures re-taken (captures/); fails-before on ecd58d9: R1 rows 1/13 (FW1, MN1-MN8, TS1, UP1, UP2 FAIL; FW2 the control PASS), frames 1-3 2/3 (F03 FAIL light hero 1.16:1); draft-kill PASS on the emulator (Small_Phone, Android 16 x86_64, release APK of d8e98ad6 sha256 D16D2FD1...): offline typed, kept-on-device strip, force-stop pid gone, relaunch offline restored, 0 server rows, online Continue -> saved, server row status draft; device run 3 69 rows (+9; rows 19 / 31 / 54 / 57 amended; header Platform 0619e58a); 14 declared deviations, OQ-D13R1-1..7 (needs P10: 2). D-13 node +d-13-r1, node pointer REVIEW-116; D track pointer D-13 (unchanged); no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-206."
     }
   ],
   "delegated_decision_policy": {
@@ -276402,6 +276509,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 115 of JF027-D-13 at Mobile d12 ecd58d9b: REPAIR_REQUIRED; D-13 node pointer D-13-R1; execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review115-20261027/INDEPENDENT_REVIEW_115.md"
+    },
+    {
+      "at": "2026-10-27T23:01:02.000Z",
+      "previous": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "current": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "kind": "REPAIR_RECORDED",
+      "detail": "D-13-R1 repaired (Mobile d12 d8e98ad6, REPAIRED · awaiting review 116; D-13 node pointer REVIEW-116); execution checkpoint and track pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-13-r1-20261027/TASK_RECORD_JF027_D13_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -295517,5 +295632,6 @@
   "updated_at_before_20261027_records_2b": "2026-10-27T13:26:23.000Z",
   "updated_at_before_20261027_s_de_e": "2026-10-27T13:42:46.000Z",
   "updated_at_before_20261027_d_13": "2026-10-27T14:12:04.000Z",
-  "updated_at_before_20261027_review115": "2026-10-27T14:38:34.000Z"
+  "updated_at_before_20261027_review115": "2026-10-27T14:38:34.000Z",
+  "updated_at_before_20261027_d_13_r1": "2026-10-27T18:01:12.000Z"
 }
