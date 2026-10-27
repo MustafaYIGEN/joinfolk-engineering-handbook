@@ -84662,6 +84662,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "Local disposable containers r113-db / r113-db2 (Baseline V4, supabase Postgres image) only; pg_net queued, never sent; Stripe, Cloudflare and Expo not contacted; no live key (out/SK_LIVE_GREP.txt); production and staging untouched; the implementer p9r3-db and other sessions d13-* not touched"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R4-20261027",
+      "class": "REPAIR_RECORD+V4_CHAINS+028E+PLANTS+LOCK_PROBE+BEHAVIOUR+FUNCTION_TESTS+TIMING+FAILS_BEFORE",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r4-20261027/TASK_RECORD_JF027_P9_R4.md",
+      "sha256": "96BADC6BD85BDD7F2EA23D6DFEC11ACCA9AA694D7AF08D3375CDF054BE8BCA37",
+      "observed_at": "2026-10-27T10:13:55.000Z",
+      "status": "REPAIRED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "p9-r4-20261027/scripts: gen/ (mk_ddl206_r4.py P9R4_STAGE, gen_p9.py 206 with P9_CONFIG=p9r4_config), suite/suite_r4.py, mk_fails_before_r4.py, pins_r4.py, sync_lockpin.py, proof_all_r4.sh (chains, S, drift, R, B, C, F), mk_p9r3_addendum.py, ledger_p9r4.py (--dry-run first), manifest_r4.py",
+      "exit_code": 0,
+      "scope": "JF027-P9-R4 (Platform p9 0619e58a = 5b51c232 + 4 commits; migration 206 amended in place; the event-video-stream Edge change; 028E, plants, runbook, docs/P9_SERVER_CONTRACTS.md)",
+      "verdict": "REPAIRED_AWAITING_REVIEW_114",
+      "files": {
+        "TASK_RECORD_JF027_P9_R4.md (final, all sections)": "96BADC6BD85BDD7F2EA23D6DFEC11ACCA9AA694D7AF08D3375CDF054BE8BCA37",
+        "TASK_RECORD_JF027_P9_R3_ADDENDUM.md": "3E84C8B856D18ECC916CEFB5110C80A58975D12C11159DF340060213EF0504E2",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; review 114 follows; local disposable database only (Baseline V4, container p9r4-db); no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–206"
     }
   ],
   "source_references": [
@@ -85153,8 +85173,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_REVIEW113_REPAIR_REQUIRED_P_5b51c232",
-  "updated_at": "2026-10-27T05:53:00.000Z",
+  "execution_checkpoint": "JF027_P9_R4_REPAIRED_REVIEW_114_NEXT_P_0619e58a",
+  "updated_at": "2026-10-27T10:13:55.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -85456,5 +85476,7 @@
   "updated_at_before_20261027_p9r3": "2026-10-25T16:05:12.000Z",
   "execution_checkpoint_before_20261027_p9r3": "JF027_P9_REVIEW112_REPAIR_REQUIRED_P_b37e1355",
   "updated_at_before_20261027_review113": "2026-10-27T01:42:07.000Z",
-  "execution_checkpoint_before_20261027_review113": "JF027_P9_R3_REPAIRED_REVIEW_113_NEXT_P_5b51c232"
+  "execution_checkpoint_before_20261027_review113": "JF027_P9_R3_REPAIRED_REVIEW_113_NEXT_P_5b51c232",
+  "updated_at_before_20261027_p9r4": "2026-10-27T05:53:00.000Z",
+  "execution_checkpoint_before_20261027_p9r4": "JF027_P9_REVIEW113_REPAIR_REQUIRED_P_5b51c232"
 }
