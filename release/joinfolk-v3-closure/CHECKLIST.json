@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-27T14:12:04.000Z",
+  "updated_at": "2026-10-27T14:38:34.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34227,6 +34227,13 @@
           "status": "OPEN",
           "reason": "JF027-S-DE-E (0 sub-agents; stopped at step 2, resumed under Owner rulings D-SDE-E-1..3): staging otzfwilsiqrvbpcyahuv at the Packet C Platform head p9 0619e58a. Preflight ref proof (CLI functions list + DB session + vault URL), head clean, 204 before, schema dump; paid ticketing set off (was on; D-ENTITY-1); #205 14.404 s / #206 7.950 s committed attempt 1, 0 warnings, 00:23, head 20270223120000, 162 after #44; 028E at 206: 131 PASS / 2 FAIL ruled PASS-for-staging (push last_24h D-SDE-D-PUSH-1, password notice 7d D-SDE-E-1) / 2 MANUAL / 1 INFO; 13/13 functions from 0619e58a v7 (--import-map), event-video-stream non-owner create_upload 403 CREATOR_AUTHORITY_REQUIRED 4/4; cron 11/11 active, event_video_abandon_sweep_15m + go-live reminder enabled, 14:00 tick: aged plant failed + poster failed, young untouched; flags anon/user false, on -> true +0.5 s, off -> false +0.5 s, final off; host profile owner update + updated_at + audit, no-op silent, non-owner 403, legal fields unchanged; comment report accepted, Ops get shows the author (simulated Ops claims, rolled back), unknown kind refused; timing x3 on staging: T185 save 335.1 ms (500), buyer read 135.6 ms (150), readiness 112.9 ms (150), seat v5 158.6 ms, home feed 55.5 / 26.6 ms, search 16.8 ms, all within (paid search 0 rows: paid off); push mode unset = closed, non-allowlisted dispatch 503. Node S-DE-E -> DONE (Owner) · staging 206 · 0619e58a, pointer STORE-READY; AE pointer -> STORE-READY; PRODUCTION NOT_APPLIED for migrations 121–206.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-e-20261027/TASK_RECORD_JF027_S_DE_E.md"
+        },
+        {
+          "at": "2026-10-27T14:38:34.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-13: the phase-B pass implemented at Mobile d12 ecd58d9b (3eccd110 + 25 commits, 0 sub-agents, not pushed): tab icons, the image-URL helper, the Avatar component + 60 s identity cache, the local draft store (R107-1), the viewer per spec 7c, the hero-first Event detail, purchase (DR2-1 zoom crash), the share interstitial + QR (relics 165 -> 70), the photo feed, venue detail, the type picker 13/80 + Discover filters / search, the city-wall list + first opener, the feed card, persona leaks 6/6, the management page, the profile shell, the create fixes (D-CREATE-1 / D-TICKET-CREATE-1, video upload path), the entry screens; DR2 26/26 mapped. Platform base b37e1355 -> P9-R3 5b51c232 (Owner 2026-10-27; DB to 206). Proof on the d13-* stack: new rows 123/123, D-12 rows 48/48, matrix 52/52, R1 25/25, R2 13/13 (final3; final 12/13 C5, final2 12/13 C3 kept: capture stand-in, DEV-D13-22), suite 1041/1041 (worktree); clean archive head = base: the same 12 git-history calibration fails, behaviour real206:d13tw:p6 9/12 + new rows 4/5 (B2, B8, B9, BR4 = server answers on 206, DEV-D13-17), e2e 9/10 x2 (X7, DEV-D13-17), narrow 24/24 (D-12); 8/8 (D-8); 10/10 (D-8-R3), export iOS + Android EXIT 0, archive files differing 0, frozen install yarn 1.22.22 --frozen-lockfile exit 0, lockfile 0 lines; clean-clone export android + ios EXIT 0, contrast min body 4.69, accent button label 5.58 (bound 4.5), frames 28 light + dark, side by side with the board, fails-before 32 rows fail at 3eccd110 and pass at HEAD (39 run, detail group cannot start at base); DR2-1 worklet scan 1 -> 0; 22 declared deviations, OQ-D13-1..20 (needs P10: 14; OQ-D13-1 routed to P9-R4); D-13 node +d-13, node pointer REVIEW-115; D track pointer already D-13 (unchanged); no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-206.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-13-20261026/TASK_RECORD_JF027_D13.md"
         }
       ],
       "execution_subgates": [
@@ -58114,9 +58121,9 @@
         "accepted_in_20261024_records_1": "ACCEPTED (Owner) with P8-LIVE + R1 + addendum 1 at Platform p8 c14254f6 (D-P8-OWNER-ACCEPTANCE); see p8_live_20261023_p67_accept/p8-accept; this entry's status leaf is history (left as written; R108-4)"
       },
       "d_13_20261024_records_1": {
-        "node": "D-13 +records-2a",
-        "status": "RULED · design v1.4 · brief draft v2 · awaiting P9 head",
-        "pointer": "D-13",
+        "node": "D-13 +records-2a +d-13",
+        "status": "IMPLEMENTED · awaiting review 115",
+        "pointer": "REVIEW-115",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -58197,7 +58204,18 @@
           ],
           "device_run_2_input": "s-de-c-b-20261024/D13_INPUT_FROM_DEVICE_RUN_2.md (DR2-1..26)"
         },
-        "note_20261027_records_2b": "RECORDS-2b leaves this node as written (brief: \"D-13 node unchanged (RUNNING · review 115 next)\"; the node reads \"RULED · design v1.4 · brief draft v2 · awaiting P9 head\" because the D-13 implementer has not written the ledger yet); D-13 runs on d12-mobile (record d-13-20261026), review 115 next, then D-13-ACCEPT; design v1.5 = D-DESIGN-D13-V1-5"
+        "note_20261027_records_2b": "RECORDS-2b leaves this node as written (brief: \"D-13 node unchanged (RUNNING · review 115 next)\"; the node reads \"RULED · design v1.4 · brief draft v2 · awaiting P9 head\" because the D-13 implementer has not written the ledger yet); D-13 runs on d12-mobile (record d-13-20261026), review 115 next, then D-13-ACCEPT; design v1.5 = D-DESIGN-D13-V1-5",
+        "node_before_20261027_d_13": "D-13 +records-2a",
+        "status_before_20261027_d_13": "RULED · design v1.4 · brief draft v2 · awaiting P9 head",
+        "pointer_before_20261027_d_13": "D-13",
+        "implemented_in_d_13_20261027_d_13": {
+          "at": "2026-10-27T14:38:34.000Z",
+          "head": "ecd58d9ba6a61b021ffc69720e5e5e03f9ba96a4",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-13-20261026/TASK_RECORD_JF027_D13.md",
+          "record_sha256": "D16E788E862BE86FBA250DEC77967283A0711370B63BA8585F4371D94845EF8D",
+          "next": "REVIEW-115",
+          "see": "d_13_20261027_d_13"
+        }
       },
       "p9_platform_20261024_records_1": {
         "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept",
@@ -60204,6 +60222,122 @@
           "10_Status/Wave01ScopedReleaseProjectionFreeze.md": "22FE17C7EDA374CD948706A92D097468A0E50B6AB80FBDE09937A70AA31426BD"
         },
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027"
+      },
+      "d_13_20261027_d_13": {
+        "at": "2026-10-27T14:38:34.000Z",
+        "date": "2026-10-27",
+        "packet": "JF027-D-13 (D track; Mobile phase-B pass)",
+        "node": "+d-13",
+        "status": "IMPLEMENTED · awaiting review 115",
+        "pointer": "REVIEW-115",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-13.md (sha256 F5C8B7F595D6E8A67E9B12391D6D037DA255EA7E463913D11AC5ADEF9795C5B3)",
+        "step0": "Step 0 ids present except D-P9-OWNER-ACCEPTANCE (session stopped BLOCKED); Owner option 2 (2026-10-26): proceed, the ruling is recorded at RECORDS-2b after review 113 (DEV-D13-1); DISPOSITIONS v12 used, brief text v9 stale (Owner; DEV-D13-3); Addendum A2 platform-flags guard",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d12",
+          "base": "3eccd110098e5a7a47cd864d55fb90a6cbbb5669",
+          "head": "ecd58d9ba6a61b021ffc69720e5e5e03f9ba96a4",
+          "commits": [
+            "D13-TOKENS-ICONS 9d949b3a5d54bb87c80e4efb3f7b87d844b393e5",
+            "D13-DRAFT-STORE 2ba9ffe4bc7d92556031c06048fac50b9af0ad49",
+            "D13-VIEWER 227d75b1d2eef8af15e09168dbae4135b46a7643",
+            "D13-EVENT-DETAIL 51f200ce85084f167bc3652cad2f8e2582c5030d",
+            "D13-PURCHASE e1aeedb09fae16ffefae4b905d0c6ee464c3e679",
+            "D13-SHARE 855b2e4cfea10526c7a06d8435a319bdee886275",
+            "D13-PHOTOS 09bfd071c500e7cd963883e87b24c33c870bd142",
+            "D13-VENUE a5ed416d5bfdc610516c02693491df46d009710d",
+            "D13-TYPES-DISCOVER 776daf5a21f87347e9274c1312a04b3e52a3c547",
+            "D13-CITYWALL 1283466ff3ddb6dc6f463fc41cf56ccecf0bd2df",
+            "D13-FEED-CARD 61fc7aec3ad6abb3d9c891f761b71880f67d67e4",
+            "D13-PERSONA eeeddf4fa2a8442bd0f0accbdd8e695efc888709",
+            "D13-EVENT-MANAGE b1529fab7fa6bdffda3487056f3b510ad4a1b709",
+            "D13-PROFILE 18a21c967f2fb609747e3d33ed25cd17e17f3f9c",
+            "D13-CREATE-FIXES 60d7149d857833805cfdc82040f26410b65d14b7",
+            "D13-ENTRY 2045abc52c74d58fc1afa4c3f8ecd4e9ff12159e",
+            "D13-P9R3 ab32a74ed10d000e990f0d051fb8a04870a86942",
+            "D13-MANAGE-FIX 0161949076051a7e5f45935456b26866e89e46d9",
+            "D13-PROFILE-MENU 19c70e7f34ac939ee289ce5ab021d4a4c8401f8b",
+            "D13-CONTRAST-FIX e2e2946d7f6689bbcb48c574305ff69aed75bec0",
+            "D13-WALL-AVATAR 617c2e6590c5e853882f7f3d8e9088cb9ddeb69d",
+            "D13-COMMENT-REPORT 8d981c4129ef5b43cf34abba3fd9d72da628a594",
+            "D13-ACCENT-FILL bbecea76228d634ee66b618cf5cf5692509e891c",
+            "D13-MANAGER-ROW cc1c20d92d6630a5e5e3f27b855e58e10c010a31",
+            "D13-RELIC-TESTID ecd58d9ba6a61b021ffc69720e5e5e03f9ba96a4"
+          ],
+          "pushed": false
+        },
+        "platform": "P9-R3 head 5b51c232 (Owner 2026-10-27; switched from b37e1355; P9_SERVER_CONTRACTS re-read, no consumed signature moved); own d13-* stack, DB to 206 by the V4 chain (162/162), world d13tw",
+        "proof": {
+          "d13_rows": "123/123",
+          "d12_rows": "48/48",
+          "matrix": "52/52",
+          "d12r1_rows": "25/25",
+          "d12r2_rows": "13/13 (final3; final 12/13 C5, final2 12/13 C3 kept: capture stand-in, DEV-D13-22)",
+          "suite": "1041/1041 (worktree); clean archive head = base: the same 12 git-history calibration fails",
+          "behaviour": "real206:d13tw:p6 9/12 + new rows 4/5 (B2, B8, B9, BR4 = server answers on 206, DEV-D13-17)",
+          "e2e": "9/10 x2 (X7, DEV-D13-17)",
+          "narrow": "24/24 (D-12); 8/8 (D-8); 10/10 (D-8-R3)",
+          "export": "iOS + Android EXIT 0, archive files differing 0",
+          "frozen_install": "yarn 1.22.22 --frozen-lockfile exit 0, lockfile 0 lines; clean-clone export android + ios EXIT 0",
+          "contrast_min": "body 4.69, accent button label 5.58 (bound 4.5)",
+          "frames": "28 light + dark, side by side with the board",
+          "fails_before": "32 rows fail at 3eccd110 and pass at HEAD (39 run, detail group cannot start at base); DR2-1 worklet scan 1 -> 0"
+        },
+        "dr2": "26/26 mapped (DR2_MAP_D13.md; the brief said 17, DEV-D13-4); device run 3 list DEVICE_RUN_3.md (60 rows)",
+        "dependencies_added": "none (package.json / yarn.lock unchanged)",
+        "open_questions": [
+          "OQ-D13-1",
+          "OQ-D13-2",
+          "OQ-D13-3",
+          "OQ-D13-4",
+          "OQ-D13-5",
+          "OQ-D13-6",
+          "OQ-D13-7",
+          "OQ-D13-8",
+          "OQ-D13-9",
+          "OQ-D13-10",
+          "OQ-D13-11",
+          "OQ-D13-12",
+          "OQ-D13-13",
+          "OQ-D13-14",
+          "OQ-D13-15",
+          "OQ-D13-16",
+          "OQ-D13-17",
+          "OQ-D13-18",
+          "OQ-D13-19",
+          "OQ-D13-20"
+        ],
+        "needs_p10": [
+          "OQ-D13-2",
+          "OQ-D13-3",
+          "OQ-D13-4",
+          "OQ-D13-5",
+          "OQ-D13-6",
+          "OQ-D13-7",
+          "OQ-D13-8",
+          "OQ-D13-9",
+          "OQ-D13-10",
+          "OQ-D13-11",
+          "OQ-D13-12",
+          "OQ-D13-13",
+          "OQ-D13-14",
+          "OQ-D13-15"
+        ],
+        "routed_p9_r4": [
+          "OQ-D13-1 (comment report kind; Owner 2026-10-27)"
+        ],
+        "declared_deviations": 22,
+        "track_pointers": "D already D-13 (asserted, unchanged); others unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-13-20261026/TASK_RECORD_JF027_D13.md",
+        "record_sha256": "D16E788E862BE86FBA250DEC77967283A0711370B63BA8585F4371D94845EF8D",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-13-20261026/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 115 next (Owner 2026-10-27; DEV-D13-12)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-206"
       }
     },
     {
@@ -143937,6 +144071,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-DE-E brief; Owner rulings D-SDE-E-1..3 as given, pending record; 0 sub-agents)",
       "reason": "JF027-S-DE-E (0 sub-agents; stopped at step 2, resumed under Owner rulings D-SDE-E-1..3): staging otzfwilsiqrvbpcyahuv at the Packet C Platform head p9 0619e58a. Preflight ref proof (CLI functions list + DB session + vault URL), head clean, 204 before, schema dump; paid ticketing set off (was on; D-ENTITY-1); #205 14.404 s / #206 7.950 s committed attempt 1, 0 warnings, 00:23, head 20270223120000, 162 after #44; 028E at 206: 131 PASS / 2 FAIL ruled PASS-for-staging (push last_24h D-SDE-D-PUSH-1, password notice 7d D-SDE-E-1) / 2 MANUAL / 1 INFO; 13/13 functions from 0619e58a v7 (--import-map), event-video-stream non-owner create_upload 403 CREATOR_AUTHORITY_REQUIRED 4/4; cron 11/11 active, event_video_abandon_sweep_15m + go-live reminder enabled, 14:00 tick: aged plant failed + poster failed, young untouched; flags anon/user false, on -> true +0.5 s, off -> false +0.5 s, final off; host profile owner update + updated_at + audit, no-op silent, non-owner 403, legal fields unchanged; comment report accepted, Ops get shows the author (simulated Ops claims, rolled back), unknown kind refused; timing x3 on staging: T185 save 335.1 ms (500), buyer read 135.6 ms (150), readiness 112.9 ms (150), seat v5 158.6 ms, home feed 55.5 / 26.6 ms, search 16.8 ms, all within (paid search 0 rows: paid off); push mode unset = closed, non-allowlisted dispatch 503. Node S-DE-E -> DONE (Owner) · staging 206 · 0619e58a, pointer STORE-READY; AE pointer -> STORE-READY; PRODUCTION NOT_APPLIED for migrations 121–206."
+    },
+    {
+      "at": "2026-10-27T14:38:34.000Z",
+      "kind": "JF027_D13_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-13 brief + Addenda A1 / A2; Owner answers 2026-10-26 / 2026-10-27; 0 sub-agents)",
+      "reason": "JF027-D-13: the phase-B pass implemented at Mobile d12 ecd58d9b (3eccd110 + 25 commits, 0 sub-agents, not pushed): tab icons, the image-URL helper, the Avatar component + 60 s identity cache, the local draft store (R107-1), the viewer per spec 7c, the hero-first Event detail, purchase (DR2-1 zoom crash), the share interstitial + QR (relics 165 -> 70), the photo feed, venue detail, the type picker 13/80 + Discover filters / search, the city-wall list + first opener, the feed card, persona leaks 6/6, the management page, the profile shell, the create fixes (D-CREATE-1 / D-TICKET-CREATE-1, video upload path), the entry screens; DR2 26/26 mapped. Platform base b37e1355 -> P9-R3 5b51c232 (Owner 2026-10-27; DB to 206). Proof on the d13-* stack: new rows 123/123, D-12 rows 48/48, matrix 52/52, R1 25/25, R2 13/13 (final3; final 12/13 C5, final2 12/13 C3 kept: capture stand-in, DEV-D13-22), suite 1041/1041 (worktree); clean archive head = base: the same 12 git-history calibration fails, behaviour real206:d13tw:p6 9/12 + new rows 4/5 (B2, B8, B9, BR4 = server answers on 206, DEV-D13-17), e2e 9/10 x2 (X7, DEV-D13-17), narrow 24/24 (D-12); 8/8 (D-8); 10/10 (D-8-R3), export iOS + Android EXIT 0, archive files differing 0, frozen install yarn 1.22.22 --frozen-lockfile exit 0, lockfile 0 lines; clean-clone export android + ios EXIT 0, contrast min body 4.69, accent button label 5.58 (bound 4.5), frames 28 light + dark, side by side with the board, fails-before 32 rows fail at 3eccd110 and pass at HEAD (39 run, detail group cannot start at base); DR2-1 worklet scan 1 -> 0; 22 declared deviations, OQ-D13-1..20 (needs P10: 14; OQ-D13-1 routed to P9-R4); D-13 node +d-13, node pointer REVIEW-115; D track pointer already D-13 (unchanged); no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-206."
     }
   ],
   "delegated_decision_policy": {
@@ -276029,6 +276173,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 114 of JF027-P9-R4 at Platform p9 0619e58a: PASS; P9 node pointer P9-ACCEPT; AE / global / S / D pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review114-20261027/INDEPENDENT_REVIEW_114.md"
+    },
+    {
+      "at": "2026-10-27T14:38:34.000Z",
+      "previous": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "current": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-13 implemented (Mobile d12 ecd58d9b, IMPLEMENTED · awaiting review 115; D-13 node pointer REVIEW-115); execution checkpoint and track pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-13-20261026/TASK_RECORD_JF027_D13.md"
     }
   ],
   "next_checkpoint": {
@@ -295142,5 +295294,6 @@
   "checkpoint_evidence_before_20261027_review114": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r4-20261027/TASK_RECORD_JF027_P9_R4.md",
   "updated_at_before_20261027_review114": "2026-10-27T10:13:55.000Z",
   "updated_at_before_20261027_records_2b": "2026-10-27T13:26:23.000Z",
-  "updated_at_before_20261027_s_de_e": "2026-10-27T13:42:46.000Z"
+  "updated_at_before_20261027_s_de_e": "2026-10-27T13:42:46.000Z",
+  "updated_at_before_20261027_d_13": "2026-10-27T14:12:04.000Z"
 }
