@@ -7171,3 +7171,508 @@ Effects: S-DE-D node s_de_d_20261024_records_1 "DONE (Owner) · staging 204 · s
 - Findings: R114-1 (proposed P3): content_reports_media_event_and_ops_media_moderation_v1 (the 193 suite) uses comment as its example of an invalid kind (lines 111 and 115); A1 makes comment valid, so R193_invalid_kind_refused and R193_kind_checked_before_reason fail on #206 (43/2; 45/45 on #205; 45/45 on #206 with the two examples swapped to thread, uncounted). Owner Step 0 (OQ-P9-R4-1): accepted as the intended change of A1; the two-line test fix is P3, carried to the next Platform packet; R114-2 (proposed P4): REVIEW-114 brief section 1 prints the truncated new 206 hash as 5366FFD8...0C3FE0675669..., which splices in 205 (30675669...); the file, the record and the four pins carry 5366FFD862B69083889251FFA69DF117AA180CD0B7828A4F0C3FEA50498C6D6B. Brief typing artefact, no evidence mismatch; R114-3 (proposed P4): Timing on this review host: the counted proof C had T185 f=1 in 2 of 6 plan-stamp runs (v205 run3 save 614.3 ms > 500; v206 run1 readiness 247.9 ms > 150) and an uncounted re-run 4 of 6, equally on #205 (without 206) and #206; the host ran about 2x slower than at review 113 (T185 readiness ~78 ms then, 160-250 ms now) beside other sessions' stacks (d13-*, p9r3-db, p9r4-db). 206 touches no plan-stamp or readiness code; not attributable to P9-R4. Seat v5, home feed and P9 search x3 within budget
 - Open questions: OQ-R114-1 (R114-3): T185 timing on a shared host: is the implementer's counted within-budget run (73.8-91.7 ms) with review 113's enough, or does P9-ACCEPT want a re-run on an idle host? Reviewer suggests: enough (equal on #205; 206 touches no plan-stamp code).
 - P9 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE (node +review-114); P9 node pointer -> P9-ACCEPT; AE pointer unchanged (the brief); JF-CLOSE-015 unchanged. No Owner acceptance; task status, accepted heads and G6 unchanged; global / S / D unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.
+
+## 2026-10-27 · RECORDS-2b
+
+AE track (records / acceptance session) - OWNER_DECISION_RECORDED (Owner, 2026-10-27; brief C:/dev/jf-briefs/RECORDS-2b.md SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D; recorded 2026-10-27T13:42:46.000Z). 47 ids, each with its text verbatim from the brief and the named source lines (file, line numbers and SHA-256 inside each entry); ids marked extra were found in a listed brief or its record but are not in the brief's expected list (D-13-COMMENT-KIND-FALLBACK, OQ-TC-1, OQ-TC-2, OQ-TU-1, OQ-TU-2, OQ-R113-1). Already recorded (skipped): none. Not found: none.
+
+**Ledger hash correction (R113-3):** the P9-R3 entry `p9_repaired_20261027_p9r3` (and the P9 node block `repaired_in_p9r3_20261027_p9r3`, and EV-JF027-P9-R3-20261027) carry record_sha256 57C203C55204839E541DD57D5A216891FA50B95D64E4D5D817AACF620AC8A92D, the pre-§9 hash; the final hash of `p9-r3-20261026/TASK_RECORD_JF027_P9_R3.md` as committed is:
+
+A43DA2846184F82FC7CF324ED0A3BACA1B5C1EB3EC7E6B9D84155319AD73AEAE
+
+The old values stay as written; correction keys `record_sha256_final_20261027_records_2b` carry the final hash.
+
+### Acceptance (RECORDS-2b §2)
+
+- D-P9-OWNER-ACCEPTANCE:
+  > Named in the brief (RECORDS-2b line 16, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim:
+  > 1. **D-P9-OWNER-ACCEPTANCE** — P9 (+R1, R2, R3, R4; addenda A1–A5, P9-R2 A1, P9-R3 A1/A2, P9-R4 A1) accepted at Platform p9 **`0619e58a`** = **the Packet C Platform head** (#45–#206; 205 `30675669…`, 206 `5366FFD8…0C3FEA50498C6D6B`; runbook incl. 3.5 jobs 15m/disabled, 028E state:206 = 133/0/2/1). Reviews 110–113 repairs re-verified in 114 (quote the PASS line). Carried: R114-1 (193-suite two-line test fix) → next Platform packet; R114-3 / OQ-R114-1 (T185 timing on a loaded machine) → **no re-run for acceptance** (D-R108-RATINGS already treats T185 as noise for Packet C; S-DE-E measures it on staging); OQ-P9-R4-2 (comment delete does not resolve reports) → runbook Ops line + POST_LAUNCH `REPORTS-AUTORESOLVE-1`; OQ-P9-R4-3 → P10; OQ-P9-R4-4 → intended behaviour; OQ-R112-2 → P10; OQ-P9-R1-3 label trims → **accepted as shipped** (Owner reviewed the 80-key list in D-13's picker; no label change).
+  > From `review114-20261027/INDEPENDENT_REVIEW_114.md` line 9 (SHA-256 9D5A201AA8362C68FC5C01016FEC1BF93441D3AC15EE9AB54E87244CCF27C287), verbatim:
+  > **Verdict: PASS.** Findings: P1 0 · P2 0 · P3 1 · P4 2 (`FINDINGS_114.md`).
+  > From `review114-20261027/BRIDGE_R114.txt` lines 11-13 (SHA-256 D0BE41E468F4172A47323A22A427B3184D0C9EE6C563BDF81A7E2300E605CF1D), verbatim:
+  > findings: P1 0 P2 0 P3 1 P4 2 | ids R114-1..3
+  > open_questions: OQ-R114-1 (+ OQ-P9-R4-1..4 per Owner)
+  > verdict: PASS
+  > Recorder's note (not Owner text): reviews 110-113 repairs: R110 by P9-R1, R111 by P9-R2, R112 by P9-R3 (re-verified in review 113), R113-1..3 by P9-R4 (re-verified in review 114: R113-1 / R113-2 / R113-3 "holds"); R113-4 (P4) is D-13's (D-R113-RATINGS). OQ-P9-R1-3 is resolved by this acceptance ("accepted as shipped"); its ledger entry gets a resolved_by note, the id is not re-recorded.
+- D-G6-MINIMUMS-18:
+  > Named in the brief (RECORDS-2b line 17, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim:
+  > 2. **D-G6-MINIMUMS-18** — Platform **`0619e58a`** (Packet C head, supersedes `c14254f6`), Web `d32e64f7` (unchanged; S-PW-R3 pending), Mobile `5d781858` (unchanged; D-13 in flight → D-13-ACCEPT after review 115).
+- OQ-R114-1:
+  > Named in the brief (RECORDS-2b line 16, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > R114-3 / OQ-R114-1 (T185 timing on a loaded machine) → **no re-run for acceptance** (D-R108-RATINGS already treats T185 as noise for Packet C; S-DE-E measures it on staging)
+  > From `review114-20261027/FINDINGS_114.md` line 33 (SHA-256 E57512EB32AA7CA36EC6D37178AA63850E170D50B92F8665B853290FF1D7E5A8), verbatim:
+  > ## R114-3 (P4) — T185 plan-stamp timing over budget on this review host (under load; not attributable to P9-R4)
+- D-R113-3-LEDGER-HASH-CORRECTION:
+  > Named in the brief (RECORDS-2b line 18, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim:
+  > 3. **Ledger hash correction** (R113-3): the P9-R3 entry carries the final record hash `A43DA284…` (append a correction line; never rewrite).
+  > From `review113-20261027/FINDINGS_113.md` line 45 (SHA-256 1860EDE49FA3939FEE5544DA171F12290CC5B6E83D7FDB3B4C2D4EDD7168DABF), verbatim:
+  > ## R113-3 (P3) — the ledger carries the record's pre-§9 SHA-256, not the hash of the record as committed
+  > From `review113-20261027/logs/OWNER_NOTE_R113_1.txt` line 6 (SHA-256 9706E6B7704E1FE1D0502A79A540FC5BA6D2D58E43F1E667BB1B6AA63B7B3483), verbatim:
+  > - Ledger hash P3 accepted; RECORDS-2b corrects the ledger to the final record hash.
+  > Recorder's note (not Owner text): id chosen by the recorder for the brief's item 3; the P9-R3 entry and node keep record_sha256 57C203C55204839E541DD57D5A216891FA50B95D64E4D5D817AACF620AC8A92D (pre-§9) as written; a correction key carrying A43DA2846184F82FC7CF324ED0A3BACA1B5C1EB3EC7E6B9D84155319AD73AEAE is added beside each, and DECISIONS.md gets a correction line. Nothing is rewritten.
+
+### Platform chain (RECORDS-2b §3)
+
+- D-R112-RATINGS:
+  > Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > D-R112-RATINGS, D-OQ-R112-1, D-OQ-R112-2 (RECORDS-2a "not found", now in `P9-R3.md`)
+  > From `P9-R3.md` line 8 (SHA-256 6A1599F547F4D5E70343BC40461B4A27E5E89E8B8B33D48DA8D34D0536153009), verbatim:
+  > - **D-R112-RATINGS** (pending-record): review 112 ratings accepted as given — R112-1 P2, R112-2 P3, R112-3 P3, R112-4 P4, R112-5 P4. All five are fixed here (P4s are cheap).
+- D-OQ-R112-1:
+  > Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > D-R112-RATINGS, D-OQ-R112-1, D-OQ-R112-2 (RECORDS-2a "not found", now in `P9-R3.md`)
+  > From `P9-R3.md` line 10 (SHA-256 6A1599F547F4D5E70343BC40461B4A27E5E89E8B8B33D48DA8D34D0536153009), verbatim:
+  > - **D-OQ-R112-1** (pending-record): a manager publishing a draft that has **no stored snapshot** is refused with the existing publish refusal reason for a missing cover (use the code D-CREATE-1 §20 already assigns; if none exists, `COVER_REQUIRED`). The owner must set the cover first. The owner's own publish is unchanged.
+- D-OQ-R112-2:
+  > Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > D-R112-RATINGS, D-OQ-R112-1, D-OQ-R112-2 (RECORDS-2a "not found", now in `P9-R3.md`)
+  > From `P9-R3.md` line 11 (SHA-256 6A1599F547F4D5E70343BC40461B4A27E5E89E8B8B33D48DA8D34D0536153009), verbatim:
+  > - **D-OQ-R112-2** (pending-record): staff changes are not audited on drafts or published Events today; this is **not** changed in P9-R3 — add it to the P10 list in the record (`OQ-R112-2 → P10`).
+- D-P9R3-206-1:
+  > Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > D-P9R3-206-1, D-SWITCH-READ-1, D-HOST-PROFILE-1, D-R113-RATINGS, D-OQ-R113-1, P9-R4 addendum A1 (`D-COMMENT-REPORT-1`), D-R114-RATINGS (R114-1 P3 carried, R114-2 P4, R114-3 P4), review 113/114 Step 0 answers (proof-head-docs-only rule, Mobile-at-accepted-head rule → record as **D-REVIEW-ACCEPTED-HEAD-1**: reviewers read other repos only at their accepted heads).
+  > From `p9-r3-20261026/logs/OWNER_RULINGS_SESSION.txt` line 1 (SHA-256 DB8266FF7DD8458741CD456262A8FF17284FBD1E810B20466D0C20E2ADD9B8C4), verbatim:
+  > JF027-P9-R3 session, 2026-10-26 / 27 (pending-record; recorded at P9-ACCEPT). Verbatim as received in the session.
+  > From `p9-r3-20261026/logs/OWNER_RULINGS_SESSION.txt` lines 3-5 (SHA-256 DB8266FF7DD8458741CD456262A8FF17284FBD1E810B20466D0C20E2ADD9B8C4), verbatim:
+  > [1] The implementer stopped before any change: the brief's section 2 item 5 (ADD1, migration 206: a table "exactly as record 6b", completed_at, 24 h, abandoned, deleting the reference row, job video_uploads_abandon_sweep_1h 0 * * * *) conflicted with D-CREATE-1 section 20 C05 as recorded in DECISIONS.md (event_video_assets_v1 upload_pending > 2 h -> failed, events.poster_video_status -> failed, job event_video_abandon_sweep_15m every 15 minutes, the Edge create_upload refusal) and with record 6b, which defines no table; the Owner was asked which spec 206 follows. Answer:
+  > 
+  > Owner ruling D-P9R3-206-1: migration 206 follows D-CREATE-1 §20 C05 as recorded in DECISIONS.md, not the brief's item 5 wording (the brief's table/columns/24 h/hourly text was wrong; DECISIONS wins). So: event_video_assets_v1 rows in upload_pending older than 2 h → failed, and events.poster_video_status → failed; job event_video_abandon_sweep_15m (*/15), created disabled, runbook 3.5 enable line. Include the Edge create_upload refusal (upload_pending < 2 h for the same Event refused unless replace=true) in this packet: one declared edge-function change (event-video-stream), functions frozen set 84 → state the delta. Commit budget 5 → 6. Record the brief/ruling conflict as deviation 1.
+  > From `REVIEW-113.md` line 7 (SHA-256 B18FF9B9242F9FF0934BD79F25F17260F5B69189DAE50D646276473519270FE8), verbatim clause:
+  > **D-P9R3-206-1** (206 follows D-CREATE-1 C05: `event_video_assets_v1` `upload_pending` > 2 h → `failed` + `events.poster_video_status = failed`; job `event_video_abandon_sweep_15m` created disabled; Edge `create_upload` refuses a second upload < 2 h unless `replace=true`; commit budget 6)
+  > Recorder's note (not Owner text): the brief says the session messages are quoted in the P9-R3 record §6; the P9-R3 record §2 points to `logs/OWNER_RULINGS_SESSION.txt` (listed in its SHA256_EVIDENCE.txt), quoted here.
+- D-SWITCH-READ-1:
+  > Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > D-SWITCH-READ-1, D-HOST-PROFILE-1, D-R113-RATINGS, D-OQ-R113-1, P9-R4 addendum A1 (`D-COMMENT-REPORT-1`), D-R114-RATINGS (R114-1 P3 carried, R114-2 P4, R114-3 P4), review 113/114 Step 0 answers (proof-head-docs-only rule, Mobile-at-accepted-head rule → record as **D-REVIEW-ACCEPTED-HEAD-1**: reviewers read other repos only at their accepted heads).
+  > From `p9-r3-20261026/logs/OWNER_RULINGS_SESSION.txt` line 6 (SHA-256 DB8266FF7DD8458741CD456262A8FF17284FBD1E810B20466D0C20E2ADD9B8C4), verbatim:
+  > Owner addendum A1 (D-SWITCH-READ-1): add a host/anon-readable RPC get_public_platform_flags_v1() returning jsonb {paid_ticketing: bool} (SECURITY DEFINER, stable, no args, reads the same source as the Ops read; no other flags). Consumers: Dashboard (S-PW-R3) and Mobile (D-13) hide ticket surfaces when false. Contract row in P9_SERVER_CONTRACTS.md; 028E pin; plant "RPC exposes a second flag" caught. Same migration 206, same proof. PRODUCTION NOT_APPLIED for migrations 121–206.
+  > From `REVIEW-113.md` line 7 (SHA-256 B18FF9B9242F9FF0934BD79F25F17260F5B69189DAE50D646276473519270FE8), verbatim clause:
+  > **D-SWITCH-READ-1** (A1: `get_public_platform_flags_v1() → {paid_ticketing}` only)
+  > From `D-DASHBOARD-1.md` line 8 (SHA-256 10C1A4AD1FF0A02F9C6C07AD8F5AC09957008E218C90870EEE5DF1EA8FF38525), verbatim:
+  > | DI-1 | Platform adds `get_public_platform_flags_v1() → {paid_ticketing}` (P9-R3 addendum A1, D-SWITCH-READ-1). Dashboard reads it once per session (react-query, 60 s); missing RPC = `false`. No build-time flag. |
+- D-HOST-PROFILE-1:
+  > Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > D-HOST-PROFILE-1, D-R113-RATINGS, D-OQ-R113-1, P9-R4 addendum A1 (`D-COMMENT-REPORT-1`), D-R114-RATINGS (R114-1 P3 carried, R114-2 P4, R114-3 P4), review 113/114 Step 0 answers (proof-head-docs-only rule, Mobile-at-accepted-head rule → record as **D-REVIEW-ACCEPTED-HEAD-1**: reviewers read other repos only at their accepted heads).
+  > From `p9-r3-20261026/logs/OWNER_RULINGS_SESSION.txt` lines 8-10 (SHA-256 DB8266FF7DD8458741CD456262A8FF17284FBD1E810B20466D0C20E2ADD9B8C4), verbatim:
+  > [2] Received while working:
+  > 
+  > Owner addendum A2 (D-HOST-PROFILE-1, from D-DASHBOARD-1 DI-6): in migration 206 add additive columns hosts.cover_url text null, hosts.city text null, and RPC update_host_public_profile_v1(p_host_id uuid, p_display_name text, p_bio text, p_avatar_url text, p_cover_url text, p_city text) — caller must be the host owner or a Host manager; length limits (display_name ≤ 60, bio ≤ 500, city ≤ 80); URLs must be storage paths/https; writes only these five columns (legal fields untouched); audit row. Contract row in P9_SERVER_CONTRACTS.md (consumers: S-PW-R3 Settings › Organizatör, W1 page); 028E pin; plants: non-owner write caught, legal field write via this RPC caught. Same migration, same proof, commit budget stays 6. PRODUCTION NOT_APPLIED for migrations 121–206.
+  > From `REVIEW-113.md` line 7 (SHA-256 B18FF9B9242F9FF0934BD79F25F17260F5B69189DAE50D646276473519270FE8), verbatim clause:
+  > **D-HOST-PROFILE-1** (A2: `hosts.cover_url`, `hosts.city`, `update_host_public_profile_v1` five columns, owner/manager, lengths, audit; legal fields untouched)
+  > From `D-DASHBOARD-1.md` line 13 (SHA-256 10C1A4AD1FF0A02F9C6C07AD8F5AC09957008E218C90870EEE5DF1EA8FF38525), verbatim:
+  > | DI-6 | **P9-R3 addendum A2 (D-HOST-PROFILE-1)**: additive columns `hosts.cover_url text`, `hosts.city text`; RPC `update_host_public_profile_v1(p_host_id, p_display_name, p_bio, p_avatar_url, p_cover_url, p_city)` (owner or Host manager; validation lengths; audit row); contract row; 028E pin; plants (non-owner write caught; legal fields untouched). S-PW-R3 builds the Settings › Organizatör edit form; W1 renders what exists (cover optional). |
+- D-R113-RATINGS:
+  > Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > D-R113-RATINGS, D-OQ-R113-1, P9-R4 addendum A1 (`D-COMMENT-REPORT-1`), D-R114-RATINGS (R114-1 P3 carried, R114-2 P4, R114-3 P4), review 113/114 Step 0 answers (proof-head-docs-only rule, Mobile-at-accepted-head rule → record as **D-REVIEW-ACCEPTED-HEAD-1**: reviewers read other repos only at their accepted heads).
+  > From `P9-R4.md` line 8 (SHA-256 00091B75C616B97094B275488C3B06C14E77B5A8449EDCBA6E36890B92355AF4), verbatim:
+  > - **D-R113-RATINGS** (pending-record): R113-1 P2, R113-2 P3, R113-3 P3, R113-4 P4 — accepted as given; R113-1/2/3 fixed here, R113-4 is D-13's.
+- D-OQ-R113-1:
+  > Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > D-OQ-R113-1, P9-R4 addendum A1 (`D-COMMENT-REPORT-1`), D-R114-RATINGS (R114-1 P3 carried, R114-2 P4, R114-3 P4), review 113/114 Step 0 answers (proof-head-docs-only rule, Mobile-at-accepted-head rule → record as **D-REVIEW-ACCEPTED-HEAD-1**: reviewers read other repos only at their accepted heads).
+  > From `P9-R4.md` line 9 (SHA-256 00091B75C616B97094B275488C3B06C14E77B5A8449EDCBA6E36890B92355AF4), verbatim:
+  > - **D-OQ-R113-1** (pending-record): `update_host_public_profile_v1` sets `hosts.updated_at = now()` **only when at least one of the five columns actually changes**; a no-op call writes **no** audit row and leaves `updated_at` untouched (returns ok with `changed_fields = []`).
+- D-COMMENT-REPORT-1:
+  > Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > P9-R4 addendum A1 (`D-COMMENT-REPORT-1`), D-R114-RATINGS (R114-1 P3 carried, R114-2 P4, R114-3 P4), review 113/114 Step 0 answers (proof-head-docs-only rule, Mobile-at-accepted-head rule → record as **D-REVIEW-ACCEPTED-HEAD-1**: reviewers read other repos only at their accepted heads).
+  > From `p9-r4-20261027/logs/OWNER_ADDENDUM_A1_P9R4.txt` lines 1-3 (SHA-256 10FCDAD5F3E83627B9CEC85A4642EF125FA91FB3BAAE2986FF0FF03D0C1D58C8), verbatim:
+  > JF027-P9-R4 session, 2026-10-27 (pending-record; recorded at P9-ACCEPT). Verbatim as received in the session, after Step 0 and before any change:
+  > 
+  > Owner addendum A1 (P9-R4): add target_kind 'comment' to content_reports_v1 (check constraint + submit_report_v1 validation + ops_list/get/transition handle it; report row stores comment id, resolves to the comment's author for Ops); migration 206 amended in place; 028E pin; plant "unknown kind accepted" caught; fails-before on 5b51c232 (kind comment refused). Commit budget 3 → 4. Contract row: consumer D-13 (comment ⋯ → report). PRODUCTION NOT_APPLIED for migrations 121–206.
+  > From `D-STORE-READY-2.md` line 14 (SHA-256 0EEEB91A0B8C2D2538EAD602DC50E75A9010AD3D35653E8FC8F41BCD8650ABDF), verbatim:
+  > | SRP-7 | **Add comment reporting before submission.** Platform: `content_reports_v1.target_kind` gains `comment` (+ the Ops list/get/transition already generic) — **P9-R3 item 8** (205 amended in place, fails-before = `comment` kind refused). Mobile: ⋯ on a comment row in `MemoryCommentsSheet` / `PhotoCommentsSheet` → existing report sheet with kind `comment` — **D-13 commit `D13-PHOTOS`/`D13-EVENT-DETAIL`** (one device row). |
+  > Recorder's note (not Owner text): the id is the brief's name for P9-R4 Owner addendum A1 (the addendum text names no id); SRP-7 routed it to "P9-R3 item 8 (205 amended in place)", it landed in 206 at P9-R4.
+- D-R114-RATINGS:
+  > Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > D-R114-RATINGS (R114-1 P3 carried, R114-2 P4, R114-3 P4)
+  > From `REVIEW-114.md` line 8 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim:
+  > - **OQ-P9-R4-1** (2 behaviour regressions in the migration-193 suite: `comment` used as an invalid-kind example, now valid by A1) → **accepted as A1's intended change** provided you reproduce: the suite is 43/2 on #206 with the two failing assertions being exactly the invalid-kind examples, 45/45 on #205, and 45/45 on #206 with `comment` swapped for an unknown kind (uncounted diagnostic, as the implementer did). The two-line test fix is **P3 carried** to the next Platform packet (recorded expectation "193 suite 43/2 until fixed"). Any other regression → finding.
+  > From `review114-20261027/FINDINGS_114.md` line 9 (SHA-256 E57512EB32AA7CA36EC6D37178AA63850E170D50B92F8665B853290FF1D7E5A8), verbatim:
+  > ## R114-1 (P3, carried) — the 193 suite's invalid-kind example is now a valid kind
+  > From `review114-20261027/FINDINGS_114.md` line 23 (SHA-256 E57512EB32AA7CA36EC6D37178AA63850E170D50B92F8665B853290FF1D7E5A8), verbatim:
+  > ## R114-2 (P4) — the brief's truncated new 206 hash is garbled
+  > From `review114-20261027/FINDINGS_114.md` line 33 (SHA-256 E57512EB32AA7CA36EC6D37178AA63850E170D50B92F8665B853290FF1D7E5A8), verbatim:
+  > ## R114-3 (P4) — T185 plan-stamp timing over budget on this review host (under load; not attributable to P9-R4)
+  > Recorder's note (not Owner text): the id appears only in RECORDS-2b; the ratings are the reviewer's proposed ratings as the brief accepts them.
+- D-REVIEW-ACCEPTED-HEAD-1:
+  > Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > Mobile-at-accepted-head rule → record as **D-REVIEW-ACCEPTED-HEAD-1**: reviewers read other repos only at their accepted heads)
+  > From `REVIEW-114.md` line 4 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim clause:
+  > **Read Mobile only at its accepted head `3eccd110`; the d12 worktree HEAD is D-13 in flight and is not evidence.**
+  > From `review113-20261027/logs/OWNER_NOTE_R113_1.txt` lines 1-4 (SHA-256 9706E6B7704E1FE1D0502A79A540FC5BA6D2D58E43F1E667BB1B6AA63B7B3483), verbatim:
+  > JF027-REVIEW-113, Owner note received in the review session 2026-10-27 (verbatim; pending-record):
+  > 
+  > Owner note for review 113:
+  > - Mobile mapping check: read d12-mobile at the accepted head 3eccd110, not the moving HEAD — D-13 is in flight on that worktree (not accepted); its commits are not evidence for this review. D-13 is briefed to map COVER_REQUIRED (D-CREATE-1 §20), so "neither mapped at 3eccd110" is expected → P4 note stands.
+- D-PROOF-HEAD-DOCS-ONLY-1:
+  > Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > review 113/114 Step 0 answers (proof-head-docs-only rule
+  > From `REVIEW-113.md` line 11 (SHA-256 B18FF9B9242F9FF0934BD79F25F17260F5B69189DAE50D646276473519270FE8), verbatim:
+  > - Proof head `c5b7e6a6` vs HEAD `5b51c232`: accepted **only if** the diff between them is docs/pins/record only (no migration, function or test change); otherwise P1 (uncounted code).
+  > Recorder's note (not Owner text): id chosen by the recorder (the brief names the rule, not an id).
+- OQ-P9-R3-1:
+  > Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > review 113/114 Step 0 answers
+  > From `REVIEW-113.md` line 7 (SHA-256 B18FF9B9242F9FF0934BD79F25F17260F5B69189DAE50D646276473519270FE8), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-112.md` §Step 0. Pending-record rulings the implementer was bound by (in `P9-R3.md` §Step 0 and the Owner messages quoted in the record): D-R112-RATINGS, D-R112-OWNER-NOTE-1, D-OQ-R112-1 (`COVER_REQUIRED`), D-OQ-R112-2 (→ P10), **D-P9R3-206-1** (206 follows D-CREATE-1 C05: `event_video_assets_v1` `upload_pending` > 2 h → `failed` + `events.poster_video_status = failed`; job `event_video_abandon_sweep_15m` created disabled; Edge `create_upload` refuses a second upload < 2 h unless `replace=true`; commit budget 6), **D-SWITCH-READ-1** (A1: `get_public_platform_flags_v1() → {paid_ticketing}` only), **D-HOST-PROFILE-1** (A2: `hosts.cover_url`, `hosts.city`, `update_host_public_profile_v1` five columns, owner/manager, lengths, audit; legal fields untouched). Owner answers for this review:
+  > From `REVIEW-113.md` line 8 (SHA-256 B18FF9B9242F9FF0934BD79F25F17260F5B69189DAE50D646276473519270FE8), verbatim:
+  > - **OQ-P9-R3-1** → `COVER_REQUIRED` stands (D-OQ-R112-1). Verify the code is the one Mobile maps for a missing cover (D-CREATE-1 §20 publish refusals); if Mobile maps `PUBLISH_REQUIRES_SNAPSHOT` instead, that is P3 with the mapping named.
+- OQ-P9-R3-2:
+  > Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > review 113/114 Step 0 answers
+  > From `REVIEW-113.md` line 7 (SHA-256 B18FF9B9242F9FF0934BD79F25F17260F5B69189DAE50D646276473519270FE8), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-112.md` §Step 0. Pending-record rulings the implementer was bound by (in `P9-R3.md` §Step 0 and the Owner messages quoted in the record): D-R112-RATINGS, D-R112-OWNER-NOTE-1, D-OQ-R112-1 (`COVER_REQUIRED`), D-OQ-R112-2 (→ P10), **D-P9R3-206-1** (206 follows D-CREATE-1 C05: `event_video_assets_v1` `upload_pending` > 2 h → `failed` + `events.poster_video_status = failed`; job `event_video_abandon_sweep_15m` created disabled; Edge `create_upload` refuses a second upload < 2 h unless `replace=true`; commit budget 6), **D-SWITCH-READ-1** (A1: `get_public_platform_flags_v1() → {paid_ticketing}` only), **D-HOST-PROFILE-1** (A2: `hosts.cover_url`, `hosts.city`, `update_host_public_profile_v1` five columns, owner/manager, lengths, audit; legal fields untouched). Owner answers for this review:
+  > From `REVIEW-113.md` line 9 (SHA-256 B18FF9B9242F9FF0934BD79F25F17260F5B69189DAE50D646276473519270FE8), verbatim:
+  > - **OQ-P9-R3-2** (`update_host_public_profile_v1` not touching `hosts.updated_at`) → **required**: verify whether the avatar cache-bust (D-AVATAR-1, `?v=updated_at`) or any identity read keys on `hosts.updated_at`; if yes → **P2** (stale avatars after a profile edit); if nothing reads it → P3 carried.
+- P9-R3-DEVIATIONS-ACCEPTED:
+  > Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > review 113/114 Step 0 answers
+  > From `REVIEW-113.md` line 7 (SHA-256 B18FF9B9242F9FF0934BD79F25F17260F5B69189DAE50D646276473519270FE8), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-112.md` §Step 0. Pending-record rulings the implementer was bound by (in `P9-R3.md` §Step 0 and the Owner messages quoted in the record): D-R112-RATINGS, D-R112-OWNER-NOTE-1, D-OQ-R112-1 (`COVER_REQUIRED`), D-OQ-R112-2 (→ P10), **D-P9R3-206-1** (206 follows D-CREATE-1 C05: `event_video_assets_v1` `upload_pending` > 2 h → `failed` + `events.poster_video_status = failed`; job `event_video_abandon_sweep_15m` created disabled; Edge `create_upload` refuses a second upload < 2 h unless `replace=true`; commit budget 6), **D-SWITCH-READ-1** (A1: `get_public_platform_flags_v1() → {paid_ticketing}` only), **D-HOST-PROFILE-1** (A2: `hosts.cover_url`, `hosts.city`, `update_host_public_profile_v1` five columns, owner/manager, lengths, audit; legal fields untouched). Owner answers for this review:
+  > From `REVIEW-113.md` line 10 (SHA-256 B18FF9B9242F9FF0934BD79F25F17260F5B69189DAE50D646276473519270FE8), verbatim:
+  > - Deviation "functions 87 not 85" (+3 tests for the Edge change) → accepted. Deviation "ledger guard expected P9, pointer stays P9-R3" → accepted (implementer never moves a track pointer); verify the pointer was not moved.
+  > Recorder's note (not Owner text): id chosen by the recorder (REVIEW-113 Step 0 label).
+- OQ-P9-R4-1:
+  > Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > review 113/114 Step 0 answers
+  > From `REVIEW-114.md` line 7 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-113.md` §Step 0 (session rulings D-P9R3-206-1, D-SWITCH-READ-1, D-HOST-PROFILE-1, D-R113-RATINGS, D-OQ-R113-1 and P9-R4 addendum A1 "comment kind" are pending-record, quoted in the P9-R3/R4 records — binding). Owner answers for this review:
+  > From `REVIEW-114.md` line 8 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim:
+  > - **OQ-P9-R4-1** (2 behaviour regressions in the migration-193 suite: `comment` used as an invalid-kind example, now valid by A1) → **accepted as A1's intended change** provided you reproduce: the suite is 43/2 on #206 with the two failing assertions being exactly the invalid-kind examples, 45/45 on #205, and 45/45 on #206 with `comment` swapped for an unknown kind (uncounted diagnostic, as the implementer did). The two-line test fix is **P3 carried** to the next Platform packet (recorded expectation "193 suite 43/2 until fixed"). Any other regression → finding.
+- REVIEW-114-EDGE-BEHAVIOURAL:
+  > Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > review 113/114 Step 0 answers
+  > From `REVIEW-114.md` line 7 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-113.md` §Step 0 (session rulings D-P9R3-206-1, D-SWITCH-READ-1, D-HOST-PROFILE-1, D-R113-RATINGS, D-OQ-R113-1 and P9-R4 addendum A1 "comment kind" are pending-record, quoted in the P9-R3/R4 records — binding). Owner answers for this review:
+  > From `REVIEW-114.md` line 9 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim:
+  > - **Edge fails-before = compile failure only** → verify the R113-2 leak **behaviourally** on `5b51c232`: call the old `create_upload` handler (not the new test) as a non-owner for an Event with a pending upload and show the probe result differs from the no-pending case; on `0619e58a` the two are identical. If the old code cannot be exercised, say so (P4), do not skip silently.
+  > Recorder's note (not Owner text): id chosen by the recorder (REVIEW-114 Step 0 label "Edge fails-before = compile failure only").
+- OQ-P9-R4-2:
+  > Named in the brief (RECORDS-2b line 16, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > OQ-P9-R4-2 (comment delete does not resolve reports) → runbook Ops line + POST_LAUNCH `REPORTS-AUTORESOLVE-1`
+  > From `REVIEW-114.md` line 7 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-113.md` §Step 0 (session rulings D-P9R3-206-1, D-SWITCH-READ-1, D-HOST-PROFILE-1, D-R113-RATINGS, D-OQ-R113-1 and P9-R4 addendum A1 "comment kind" are pending-record, quoted in the P9-R3/R4 records — binding). Owner answers for this review:
+  > From `REVIEW-114.md` line 10 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim clause:
+  > **OQ-P9-R4-2** (deleting/hiding a comment does not resolve its reports) → Ops process at launch (runbook Ops line), auto-resolve P10.
+- OQ-P9-R4-3:
+  > Named in the brief (RECORDS-2b line 16, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > OQ-P9-R4-3 → P10
+  > From `REVIEW-114.md` line 7 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-113.md` §Step 0 (session rulings D-P9R3-206-1, D-SWITCH-READ-1, D-HOST-PROFILE-1, D-R113-RATINGS, D-OQ-R113-1 and P9-R4 addendum A1 "comment kind" are pending-record, quoted in the P9-R3/R4 records — binding). Owner answers for this review:
+  > From `REVIEW-114.md` line 10 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim clause:
+  > **OQ-P9-R4-3** (list lacks comment id) → P10.
+- OQ-P9-R4-4:
+  > Named in the brief (RECORDS-2b line 16, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > OQ-P9-R4-4 → intended behaviour
+  > From `REVIEW-114.md` line 7 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-113.md` §Step 0 (session rulings D-P9R3-206-1, D-SWITCH-READ-1, D-HOST-PROFILE-1, D-R113-RATINGS, D-OQ-R113-1 and P9-R4 addendum A1 "comment kind" are pending-record, quoted in the P9-R3/R4 records — binding). Owner answers for this review:
+  > From `REVIEW-114.md` line 10 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim clause:
+  > **OQ-P9-R4-4** (block does not refuse a report) → intended: reporting a blocked user's comment is legitimate.
+- REVIEW-114-028E-133-TIMING:
+  > Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > review 113/114 Step 0 answers
+  > From `REVIEW-114.md` line 7 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-113.md` §Step 0 (session rulings D-P9R3-206-1, D-SWITCH-READ-1, D-HOST-PROFILE-1, D-R113-RATINGS, D-OQ-R113-1 and P9-R4 addendum A1 "comment kind" are pending-record, quoted in the P9-R3/R4 records — binding). Owner answers for this review:
+  > From `REVIEW-114.md` line 11 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim:
+  > - 028E 133 (= 132 + comment row) → accepted. Chain 21:58 with other stacks running → accepted if thresholds met.
+  > Recorder's note (not Owner text): id chosen by the recorder (REVIEW-114 Step 0 label).
+- OQ-R113-1:
+  > From `P9-R4.md` line 9 (SHA-256 00091B75C616B97094B275488C3B06C14E77B5A8449EDCBA6E36890B92355AF4), verbatim:
+  > - **D-OQ-R113-1** (pending-record): `update_host_public_profile_v1` sets `hosts.updated_at = now()` **only when at least one of the five columns actually changes**; a no-op call writes **no** audit row and leaves `updated_at` untouched (returns ok with `changed_fields = []`).
+  > From `review113-20261027/FINDINGS_113.md` line 10 (SHA-256 1860EDE49FA3939FEE5544DA171F12290CC5B6E83D7FDB3B4C2D4EDD7168DABF), verbatim:
+  > ## R113-1 (P2) — `update_host_public_profile_v1` leaves `hosts.updated_at` unchanged, and the Mobile club-invite Host avatar keys its `?v=` on it (OQ-P9-R3-2)
+
+### Launch model (RECORDS-2b §3)
+
+- D-ENTITY-1:
+  > Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > **D-ENTITY-1** (free launch, natural person, UG in parallel, PAYMENTS-ON packet, D-LEGAL-ROUTE-1 generator route)
+  > From `D-ENTITY-1.md` lines 1-11 (SHA-256 F13DEC6C7FBF1F76E98A27FE1C2D2E2C5C719B87FD78A3C3DAA2371757712F1F), verbatim:
+  > # JF027-D-ENTITY-1 — Free launch, legal entity in parallel (Owner ruling 2026-10-25, pending-record · RECORDS-2b)
+  > 
+  > ## Ruling
+  > 1. **Launch is free.** Packet C goes live with `paid_ticketing = off` (D-P8-ADD-1a). No Stripe account is opened for the platform before the legal entity exists. Everything else ships: Events (free entry, reservations without deposit), invitations, memories, walls, photos, friends, messages, organizer pages, follows.
+  > 2. **Operator at launch = the Owner as a natural person** (Impressum: name, address, e-mail; no Gewerbe required while there is no revenue, no ads, no paid feature). A UG (haftungsbeschränkt) is founded in parallel; Gewerbeanmeldung happens before the first paid advertising spend or before PAYMENTS-ON, whichever comes first. Impressum and store seller data are updated when the UG is registered; the apps are transferred to the organization developer accounts afterwards (Apple D-U-N-S requested at registration).
+  > 3. **PAYMENTS-ON** is a separate packet after UG registration + Stripe platform verification (account opened in the UG's name from the start, so no Connect migration): switch on (runbook 3.3b OWNER DECIDES), Connect onboarding visible, Organisator-AGB, DSA organizer identity mandatory for paid Events, live Stripe key (Owner operator secret), D-TICKET-CREATE-1 §3. Until then the Connect onboarding entry and every "sell tickets" surface stay hidden (STORE-READY verifies with the switch off).
+  > 4. **Consequences recorded elsewhere**: D-STORE-READY-2 SRP-12 (DSA fill UI → PAYMENTS-ON, not a submission gate), SRP-13 (review = case b, paid off); D-TICKET-CREATE-1 §2/§3; marketing copy carries no ticket/pricing/payout promises (MARKETING-INVENTORY-1 §6 rewrites → S-PW-R3).
+  > 5. **Legal texts route (D-LEGAL-ROUTE-1)**: launch texts from a generator subscription with Abmahnung cost coverage (IT-Recht Kanzlei Premium chosen pending their written scope answer); Organisator-AGB and payment clauses deferred to PAYMENTS-ON with individual lawyer review; `LEGAL-REVIEW-1` POST_LAUNCH after the first 30 organizers.
+  > 
+  > ## Not changed
+  > Platform, Web, Mobile code paths; P9's switch semantics; D-REVENUE-MODEL-1 / D-USER-MODEL-2 (P10 direction).
+- D-LEGAL-ROUTE-1:
+  > Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > D-LEGAL-ROUTE-1 generator route
+  > From `D-ENTITY-1.md` line 8 (SHA-256 F13DEC6C7FBF1F76E98A27FE1C2D2E2C5C719B87FD78A3C3DAA2371757712F1F), verbatim:
+  > 5. **Legal texts route (D-LEGAL-ROUTE-1)**: launch texts from a generator subscription with Abmahnung cost coverage (IT-Recht Kanzlei Premium chosen pending their written scope answer); Organisator-AGB and payment clauses deferred to PAYMENTS-ON with individual lawyer review; `LEGAL-REVIEW-1` POST_LAUNCH after the first 30 organizers.
+- D-STORE-READY-2:
+  > Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > **D-STORE-READY-2** (SRP-1..17 with SRP-12/13 as amended by D-ENTITY-1 §4)
+  > From `D-STORE-READY-2.md` lines 1-36 (SHA-256 0EEEB91A0B8C2D2538EAD602DC50E75A9010AD3D35653E8FC8F41BCD8650ABDF), verbatim:
+  > # JF027-D-STORE-READY-2 — Owner dispositions on STORE_READY_CHECKLIST.md (OQ-SRP-1..17) and routing of its 137 rows
+  > 
+  > Pending-record (RECORDS-2b). Source: `C:\dev\jf-briefs\STORE_READY_CHECKLIST.md` sha256 `ba0f2ca5755dc18878e17d832a6f1bc5dd694600e277be636227b4286c2a87b5` (2026-10-25). Supersedes the OTP assumption in `JF027-LAUNCH-RESEARCH-1.md` and the brief `STORE-READY-PREP.md` (auth is e-mail + password).
+  > 
+  > ## A. Answers
+  > | OQ | Disposition |
+  > |---|---|
+  > | SRP-1 | Confirmed: repos are the worktrees under `C:\dev\joinfolk-worktrees\` (`spw-web`, `d12-mobile`, `p9-platform`). All later briefs name these paths. |
+  > | SRP-2 | Confirmed. D-REVIEW-ACCOUNT-1 as written in A-27: dedicated pre-verified production user created in PC-OPS-6, ≥ 16, owns a host persona with one published Event; password only in ASC/Play "sign-in information"; no bypass. Same text for Play App access (G-27). |
+  > | SRP-3 | **One mailbox: `support@join-folk.com`** is the published contact, deletion-request inbox and review contact. `destek@join-folk.com` stays as an alias delivering to the same inbox. Web (imprint, AccountDeleteRedirect, accountDeletion.ts) switches to `support@` in S-PW-R3; Mobile unchanged. |
+  > | SRP-4 | **16+.** Alcohol/nightlife references are "infrequent/mild"; 18+ is not chosen. If ASC's scheme cannot express 16+, take the next tier above 13+ that it offers and record the choice. |
+  > | SRP-5 | **`supportsTablet: false` for v1.0** (iPhone-only; no iPad screenshots, no iPad review). STORE-READY sets it. Tablet support is POST_LAUNCH `TABLET-1`. |
+  > | SRP-6 | **No pre-post filter at launch.** Report + local hide + Ops moderation (24 h) + the terms clause "no tolerance for objectionable content or abusive users" (A-23, lawyer adds). Keyword filter is POST_LAUNCH `UGC-FILTER-1`. Review notes state the moderation path. |
+  > | SRP-7 | **Add comment reporting before submission.** Platform: `content_reports_v1.target_kind` gains `comment` (+ the Ops list/get/transition already generic) — **P9-R3 item 8** (205 amended in place, fails-before = `comment` kind refused). Mobile: ⋯ on a comment row in `MemoryCommentsSheet` / `PhotoCommentsSheet` → existing report sheet with kind `comment` — **D-13 commit `D13-PHOTOS`/`D13-EVENT-DETAIL`** (one device row). |
+  > | SRP-8 | **Links, single source.** Mobile's `privacy.tsx` / `terms.tsx` are replaced by entries that open the Web legal pages (`/privacy`, `/terms`, `/imprint`, `/organizer-terms`) in the in-app browser (`expo-web-browser`), language from the app locale; Settings gains "Yasal" with the four links (L-17/L-18); sign-up consent links point to the same pages. Rendering markdown in-app is not done. STORE-READY. |
+  > | SRP-9 | **Block** `READ_MEDIA_IMAGES`, `READ_MEDIA_VIDEO`, `READ_MEDIA_AUDIO`, `READ_EXTERNAL_STORAGE`, `WRITE_EXTERNAL_STORAGE` via `android.blockedPermissions`; the system picker and `READ_MEDIA_VISUAL_USER_SELECTED` + save path are verified on build 35 (device run 3 rows: pick photo, pick video, save photo). No Play declaration. |
+  > | SRP-10 | **Yes.** `microphonePermission: false` on expo-camera / expo-image-picker / expo-av plugin config; `RECORD_AUDIO`, `MODIFY_AUDIO_SETTINGS` blocked; reminders string removed (`expo-calendar` `remindersPermission: false` or equivalent). Scan sound must still play (device row). |
+  > | SRP-11 | Owner checks the Supabase Auth SMTP setting (dashboard, no secrets printed) and reports the provider name only; lawyer adds **Resend** and **Expo Updates** (and the Auth SMTP provider if not Supabase) to the processor list in all 4 languages. |
+  > | SRP-12 | **Submission gate, split**: Dashboard fill UI (`update_host_profile_v1`: legal name, address, e-mail, phone, mandatory before the first paid Event is published — refusal code `ORGANIZER_IDENTITY_REQUIRED` already in P9? if not, Dashboard-side gate only) → **S-PW-R3**; Mobile display = one "Organizatör" row on event detail and in the band sheet before purchase (`organizer_identity` from `get_event_share` / event read) → **D-13** (`D13-EVENT-DETAIL`, text only, no board). Web display exists (E-06). Store trader declaration → Owner (S-17). |
+  > | SRP-13 | **Review with paid ticketing ON** (case a) if Stripe live activation is complete at build 35; otherwise OFF (case b) and ON after approval via the switch. Both review-notes variants are prepared in S-OPS-2; the Data safety purchase answer is "collected" in both. |
+  > | SRP-14 | **Yes, itemised deleted/kept list** on the deletion page (R109-6, already S-PW-R3). Privacy policy carries the same list (lawyer). |
+  > | SRP-15 | Location string names all three uses; 4 languages via `locales`; **owner = STORE-READY** (app.json/plugin strings), not D-13. Same for camera, photos, save, calendar. |
+  > | SRP-16 | **P9-R3 record answers** (read-only check): whether feed/discover/city-wall RPCs persist `p_user_lat/lng` anywhere (tables, logs). Expected ephemeral → Data safety "precise location: collected (ephemeral processing), not stored"; privacy label "Location – app functionality, not linked". If persisted, Owner decides retention before S-OPS-2. |
+  > | SRP-17 | Buyer → organizer data for admission is a **user-initiated transfer necessary for the service** (specific action: purchase), not "sharing" under Play's definition; lawyer confirms and the privacy policy states it explicitly (organizer sees name + ticket, not e-mail unless the organizer terms say so — lawyer decides the field list). |
+  > 
+  > ## B. Routing of the 137 rows
+  > - **P9-R3** (+2 items): comment report kind (SRP-7); lat/lng persistence check (SRP-16, record only).
+  > - **D-13** (+3 rows): comment ⋯ report; organizer identity row on event detail + band sheet; D-ENTRY-1 (already §21).
+  > - **S-PW-R3** (+4): `support@` everywhere; itemised deletion list (R109-6); DSA fill UI in Dashboard; App Store id `6763148887` (L-14); plus review 109's R109-1..4 and the 66 contrast failures.
+  > - **STORE-READY (new Mobile packet after D-13, before build 35)**: E-02 § 312g in Mobile checkout ×4; legal links model (SRP-8) + Settings "Yasal"; purpose strings ×4 languages + `locales`; `supportsTablet: false`; blocked permissions (SRP-9/10); `googleServicesFile` wiring (file from Owner, not committed — EAS secret file); L-20 checkout terms text (lawyer's); A-25 retention sentence (lawyer's). Proof: `aapt dump permissions` on build 35, Info.plist strings diff, device rows.
+  > - **S-OPS-2 / Owner**: all 54 OWNER rows; Firebase project + FCM V1 key; review user (PC-OPS-6); trader status in ASC/Play; store listing texts (4 languages) + iPhone 6.9" screenshots from build 35 + Play graphics; support URL = `https://join-folk.com/support` (new static page with the mailbox — S-PW-R3 adds the route, S-07).
+  > - **LAWYER**: 12 LAWYER rows + the 16 drafts' final text with the processor additions and the objectionable-content clause; then Owner sets `status: final` and the legal gate opens (L-13).
+  > - **POST_LAUNCH**: TABLET-1, UGC-FILTER-1, AUTH-SIWA-1 (exists), CONSENT-1 (exists), REFUND-2 (exists).
+  > 
+  > ## C. Order (unchanged target: Packet C ~3–4 Nov)
+  > P9-R3 → review 113 → RECORDS-2b (P9-ACCEPT + this file) → D-13 → review 114 → STORE-READY (Mobile) → S-PW-R3 → review → S-DE-E → build 35 + device run 3 → S-OPS-2 → Packet C. Lawyer work runs in parallel from now; the legal gate (L-13) is the only item that can slip the date.
+  > From `D-ENTITY-1.md` line 7 (SHA-256 F13DEC6C7FBF1F76E98A27FE1C2D2E2C5C719B87FD78A3C3DAA2371757712F1F), verbatim:
+  > 4. **Consequences recorded elsewhere**: D-STORE-READY-2 SRP-12 (DSA fill UI → PAYMENTS-ON, not a submission gate), SRP-13 (review = case b, paid off); D-TICKET-CREATE-1 §2/§3; marketing copy carries no ticket/pricing/payout promises (MARKETING-INVENTORY-1 §6 rewrites → S-PW-R3).
+- D-TICKET-CREATE-1:
+  > Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > **D-TICKET-CREATE-1**
+  > From `D-TICKET-CREATE-1.md` lines 1-23 (SHA-256 8326F15A83ED4663FD13B6E28CC1D2E18EEF7B0C73EA8F23CC3FE38BE8FCC734), verbatim:
+  > # JF027-D-TICKET-CREATE-1 — Owner ruling on D13-INVENTORY-10 (Mobile create: entry modes, capacity, price vs products)
+  > 
+  > Pending-record (RECORDS-2b). Sources: `D13-INVENTORY-10.md` (primary, with the verifier's corrections saved as `D13-INVENTORY-10-CORRECTIONS.md` — the six table names in §2.3/§3.2/§5.1 are wrong; the real names are `event_ticket_products_v1`, `event_ticket_product_areas`, `event_layout_areas`, `event_layout_seats`, `event_layout_snapshots`, `event_area_plan_requests_v1`; order RPCs `create_commerce_order_v1/v2`, `create_ticket_order_v1`; publish path = `publish_event_with_groups_and_snapshot_v3` → `_event_publish_readiness_guard_v1` → `TICKET_PRODUCTS_REQUIRED` at `20260606_publish_readiness_guard.sql:89`). Context: D-ENTITY-1 (free launch, `paid_ticketing` off).
+  > 
+  > ## 1. Model confirmed (Owner intent stands)
+  > Ticketing = multiple products per Event (`event_ticket_products_v1`, section overrides, area products); sales capacity comes from products/areas; `events.capacity` is informational only. The **Dashboard is the product workstation**; Mobile create does not get a product editor (P10 `MOBILE-PRODUCTS-1` at the earliest).
+  > 
+  > ## 2. Launch scope (switch off) — D-13 + S-PW-R3
+  > - **D-13 `D13-CREATE-FIXES`**: (a) "Rezervasyonlu" shown only when the active host is `semi_pro` — fix all three client spots: `CreateFlowSteps.tsx:228`, `lib/event-modules.v1.ts:82` (`isEventModuleEntitled`), `HostEventControlCard.tsx:233`; existing Events with reservation already on keep it (server rule); (b) "Biletli" hidden when `paid_ticketing` is off (read via the P9 switch read; if no client read exists, the band's existing "switch off" signal), shown disabled with the Pro hint only when on; (c) `capacityColumnPatch` writes `capacity: null` explicitly when the host clears to "Sınırsız" (bug: field dropped, old value stays); (d) host capacity stepper keeps 1..500 or empty = unlimited for free/reservation events (server CHECK 1..500 stays; > 500 means "Sınırsız" at launch; copy says so).
+  > - **S-PW-R3 Dashboard**: `ModulesPage.tsx:40-43` hides the reservation toggle for non-semi_pro hosts (same rule as Mobile).
+  > 
+  > ## 3. PAYMENTS-ON scope (switch on, after UG + Stripe)
+  > - Mobile "Biletli": **no price input, no capacity stepper**. Selecting it sets `ticketSales`, offers the layout picker (existing), and shows one row "Bilet ürünleri Dashboard'da tanımlanır" with a deep link to `/events/:id/products`. Step 4 summary shows "Biletli · ürünler Dashboard'da" (not `price · capacity`).
+  > - Publish from Mobile with `ticketSales` and no products → the readiness refusal `TICKET_PRODUCTS_REQUIRED` is mapped to its own copy ("Önce Dashboard'da en az bir bilet ürünü ekle") per D-CREATE-1's refusal-reason rule — never the generic strip.
+  > - `invitation_config.participation.price_cents` is removed from the write path (dead field); feed/detail price comes from products (D-FEED-PRICE-3 unchanged).
+  > - Capacity for ticketed Events = sum of active product capacities / area plan; `events.capacity` not written for ticketed Events. The 1..500 CHECK is reviewed then (free Events > 500 with a real number → raise or drop the CHECK; OQ-TC-1).
+  > 
+  > ## 4. Not changed
+  > Server product model, Dashboard products page, area plan editor, `link_event_venue_layout_v1`, order RPCs, P9's `RESERVATION_REQUIRES_SEMI_PRO`.
+  > 
+  > ## 5. Open
+  > - OQ-TC-1: 500 CHECK for free host Events (raise to e.g. 100 000 or drop) — decided in PAYMENTS-ON with real data.
+  > - OQ-TC-2: Mobile product editor (P10) — not before 30 organizers.
+  > From `D-13-DISPOSITIONS.md` lines 228-229 (SHA-256 727663439669CCF90DE77B39465FB645EAEC1693A1A4C51A1E43021B176CE9F5), verbatim:
+  > ## §22 — Ticketing in Mobile create (D-TICKET-CREATE-1, pending-record · Owner 2026-10-25)
+  > See `D-TICKET-CREATE-1.md`. Launch (D-13): reservation only for semi_pro (three client spots), Biletli hidden while the switch is off, capacity null written explicitly. PAYMENTS-ON: Biletli = products in Dashboard, no price/capacity inputs, `TICKET_PRODUCTS_REQUIRED` mapped to its own copy, `price_cents` write removed.
+- D-TICKET-UX-1:
+  > Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > **D-TICKET-UX-1**
+  > From `D-TICKET-UX-1.md` lines 1-22 (SHA-256 61CA8A813946FD588CCE59F26D8AE221CF0F301E4093F447B828312607D088B5), verbatim:
+  > # JF027-D-TICKET-UX-1 — Owner ruling on TICKETING-UX-RESEARCH.md: organizer ticket setup = Luma-simple, plan optional and reversible (PAYMENTS-ON design input; launch unaffected)
+  > 
+  > Pending-record (RECORDS-2b). Sources: `C:\dev\jf-briefs\TICKETING-UX-RESEARCH.md` (Gemini, secondary; ⚠️ items unverified), `OWNER_WALK_DASHBOARD_1.md` W-03/W-12..16/W-19, `D-TICKET-CREATE-1.md`, `D-ENTITY-1.md`.
+  > 
+  > ## 1. Launch (free only) — nothing new to build
+  > A free Event today = "Serbest giriş": join without products, capacity on the Event (NULL = unlimited). That is already the Luma pattern. S-PW-R3 only **hides** every product/commerce surface while `paid_ticketing` is off (D-DASHBOARD-1 will list them) and makes readiness reach 4/4 without products for free Events.
+  > 
+  > ## 2. PAYMENTS-ON — adopted flow (research §3, adapted)
+  > 1. **Default ticket**: when the host turns the **Bilet Satışı** module on, the server creates one product "Giriş" (free, unlimited, on sale now → event start, per-person 1) if the Event has none. Dashboard shows it as a ready card; name pre-filled and editable; only one ticket → guests never see its name (band shows "Katıl"/"Bilet al").
+  > 2. **Free/Paid as a mode**, not a number: chip "Ücretsiz" → switch "Ücretsiz / Ücretli"; price field only in Ücretli, entered as `12,50` in **EUR** (platform is German; TRY not offered at launch), never in cents. Currency picker hidden.
+  > 3. **More ticket types**: inline row "+ Bilet türü ekle"; required = name only (suggestion chips: Erken kayıt, Öğrenci, Davetli, Gönüllü, Masa); capacity optional (unlimited default); everything else under **Gelişmiş** (sale window, per-person, description, visibility, approval, "Öncekisi bitince açılır").
+  > 4. **Venue plan optional, either order, always reversible** (OQ-DW-1): areas = name + capacity (chips: Salon, Bahçe, Balkon, Bar önü, Teras), "Numaralı koltuk" switch per area (rows numbered, not lettered). Linking: one ticket → linked to all areas automatically; several → per-area checkbox question; plan before tickets → offer "Her alan için bir bilet oluştur". Unlinked area = inline warning, never a block. Removing the plan deletes no tickets.
+  > 5. **Validation**: block only the impossible (sale end before start, sale end after event end, missing name restored to "Giriş"); everything else is an inline warning (capacity sums, unlinked areas).
+  > 6. **Vocabulary** (research §4/§5 glossary adopted as the TR/EN key set): Giriş, Bilet türü, Ücretsiz/Ücretli, Kapasite, Sınırsız, Kişi başı bilet, Satış başlar/biter, Mekân planı, Alan, Serbest giriş, Numaralı koltuk, Davetli listesi, Gelişmiş. Banned in UI: GA, quota, allocation, tier, inventory, SKU, product (user-facing), minor units, A–E section letters, lettered rows by default.
+  > 7. **Server impact** (PAYMENTS-ON Platform item, forward-only): `create default product on ticketSales on` RPC/trigger; readiness rule = "ticketSales on ⇒ ≥ 1 active product" (auto-satisfied by 1); area plan save allowed with zero products (client + server gate lifted); per-area link table already exists (`event_ticket_product_areas`).
+  > 
+  > ## 3. Not adopted
+  > Approval gates before tickets (RA/DICE); required category pickers; upfront "seated or not" fork (Eventbrite/Billetto); exposing quotas (Pretix).
+  > 
+  > ## 4. Open
+  > - OQ-TU-1: default per-person limit for free Events — 1 (research) vs 2–4 for cafés; decide with the first 30 organizers (PRICING-1 window).
+  > - OQ-TU-2: "Onay gerekli" (organizer approves each sign-up) — exists server-side? If not, P10.
+- D-MARKETING-1:
+  > Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > **D-MARKETING-1** (MI-1..15; D-WEB-SERVE-1; D-STORE-AFTER-WEB-1)
+  > From `D-MARKETING-1.md` lines 1-34 (SHA-256 454EE0C63C3F0FEB11452F2EFD438453680F9577362D41DBFF0B0F55B0E0A30E), verbatim:
+  > # JF027-D-MARKETING-1 — Owner dispositions on MARKETING-INVENTORY-1 (OQ-MI-1..15); scope of `SPW-MARKETING` in S-PW-R3; design boards W4–W6
+  > 
+  > Pending-record (RECORDS-2b). Source: `C:\dev\jf-briefs\MARKETING-INVENTORY-1.md` (report sha256 `d1577bd0c4148982c620bdaf369b2ffd39d8bf9c8ca9aef4f778b5776b8f58c7` before the bridge line). Context: D-ENTITY-1 (free launch), D-ENTRY-1 §21.4, D-WEB-PROFILE-1, D-STORE-READY-2 (SRP-3 `support@`, S-07).
+  > 
+  > ## A. Answers
+  > | OQ | Disposition |
+  > |---|---|
+  > | MI-1 | **D-WEB-SERVE-1**: at launch every join-folk.com route family is served by `spw-web` (W public site + D dashboard). Platform `apps/web` (Next) is **retired**; its only reusable material is `/{lang}/support` FAQ copy (port to W `/support`). The Cloudflare router cutover (MARKETING → W, PUBLIC_WEB → W S-PW build, app.join-folk.com → D S-PW build) becomes a **Packet C runbook step `PC-WEB-1`** with the router version string recorded before/after and a rollback line. Staging rehearsal in S-DE-E only where a staging router exists; otherwise a dry-run checklist. |
+  > | MI-2 | Live PW pages **stay as they are** until PC-WEB-1 — no production deploy before Packet C (standing rule), no corrections to `apps/web`. If Packet C slips past **7 Nov**, the Owner puts a Cloudflare holding page (Impressum + one sentence + support@) in front of the MARKETING family; decision on that date. |
+  > | MI-3 | **Yes**: white text on accent uses `--jf-accent-fill #A94D19` (5.58:1). Design spec v1.5 adopts it; boards repaint their accent buttons. `#D2692E` stays for accent text/icons on bg. |
+  > | MI-4 | **Dark by default** on the public site regardless of system setting; a manual light/dark toggle in the footer; choice stored per viewer (localStorage, try/catch). Legal pages follow the same. Dashboard unchanged (system-following). |
+  > | MI-5 | Official Apple/Google badge artwork, per language (TR/EN/DE/ES), with the vendors' usage rules. Pre-launch state: badges **hidden**, one "Yakında" line; `STORE_LINKS_ENABLED` flips at store approval (asset/config change only, no code). |
+  > | MI-6 | Mapping (D-USER-MODEL-2 §2): **Topluluk** = host without commerce (any tier), **Mekân** = semi_pro, **Promotor** = pro. Semi_pro **keeps** dashboard access (`web_dashboard` capability as today, ED-4 accepted). The site's organizer block uses the three words with no tier names and no pricing. |
+  > | MI-7 | Keep **"16 yaş ve üzeri · Reklam yok"** (D-REVENUE-MODEL-1: bps on payments only, never ads — an Owner commitment). Keep "Relik kazan" (feature exists). |
+  > | MI-8 | Paid tickets and seat plans are **absent** from the site at launch — no "yakında". |
+  > | MI-9 | Nav carries a general **"Giriş yap"** (central login). No "Hesap oluştur" on web; account creation is in the app (badges). The organizer block's CTA is the same "Giriş yap" (WC-5). |
+  > | MI-10 | Keep **last context** (OQ-027S-3 stands); §21.4 is read as "personal on first login". |
+  > | MI-11 | Web persona switch label = **"Hesap değiştir"** (as Mobile §12.2 G5). Raw "Semi Pro"/"Pro" labels on `/workspace` are **removed**; host cards show "Organizatör" (+ venue name where applicable), no tier word — consistent with D-PERSONA-LABEL-1. |
+  > | MI-12 | **Real screenshots** from the D-13 head (captured in S-DE-C phase on the simulator, delivered as assets in S-OPS-2). S-PW-R3 ships the frame component with a placeholder asset path; the real images go in at PC-WEB-1 as an asset-only change. No illustration. |
+  > | MI-13 | Confirmed; `D-ENTITY-1.md` is now on disk. |
+  > | MI-14 | Owner supplies the Play App Signing SHA-256 after the first Play upload (Packet C item `PC-OPS-ANDROID-LINKS`); `assetlinks.json` placeholder until then, noted as a known gap (App Links fall back to the browser). |
+  > | MI-15 | Store forms name **W URLs**: `https://join-folk.com/privacy`, `/terms`, `/imprint`, `/support`, `/account/delete`. Sequencing ruling **D-STORE-AFTER-WEB-1**: store submission happens **after** PC-WEB-1 (web cutover first, then App Store / Play submission), so the review-time router is W. |
+  > 
+  > ## B. `SPW-MARKETING` scope (S-PW-R3 commit; implementation after boards W4–W6)
+  > 1. New dark-first Home per boards W4 (desktop) / W5 (mobile): 8 sections as the report §7 (nav, hero with large SVG butterfly mark + one sentence + badges, three people values, organizers Topluluk/Mekân/Promotor, memories visual, 3 steps, FAQ, footer); marketing type scale from the board; ≤860 px nav shows links (sheet or row), not hidden.
+  > 2. Central web login + interstitials on tokens per board W6 (`/login` interstitial localised, `/download` localised with store links, real 404 using `notFound`).
+  > 3. Housekeeping (no board): `support@` everywhere (W + D LoginPage); L-14 id `6763148887`; badges = real links behind the flag; `/support` route (FAQ ported from PW); `@font-face` Jakarta woff2 400–800 in W; SVG mark + favicon + apple-touch-icon + manifest; OG/meta/hreflang per language + OG image; lazy routes; copy rewrites WC-1..5 ×4 languages (WC-6 kept); 7 legacy components to tokens (OrganizerPage split per D-WEB-PROFILE-1 counts); "Hesap değiştir" + tier labels removed on `/workspace`; `assetlinks` stays placeholder.
+  > 4. Proof: parity tests for the 4 languages, computed contrast on every Home pair ≥ 4.5 both modes, no third-party request (network capture), Lighthouse a11y ≥ 95 on `/`, `/support`, `/login`, 404 returns 404, OG preview check for `/` and `/e/:id`.
+  > 
+  > ## C. Design package v1.5 (Owner-side, before S-PW-R3)
+  > Boards **W4** Home desktop (dark + light), **W5** Home mobile (dark + light, open nav), **W6** central login + interstitials + 404; spec adds the marketing type scale, badge treatment, hero mark rule, accent-fill rule (MI-3), dark-default + toggle (MI-4).
+  > 
+  > ## D. Order
+  > P9-R3 → review 113 → RECORDS-2b → D-13 → review 114 → STORE-READY (Mobile) → **S-PW-R3 (incl. SPW-MARKETING)** → review → S-DE-E → build 35 + device run 3 → S-OPS-2 → Packet C (PC-WEB-1 first, then store submission).
+- D-WEB-SERVE-1:
+  > Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > D-WEB-SERVE-1
+  > From `D-MARKETING-1.md` line 8 (SHA-256 454EE0C63C3F0FEB11452F2EFD438453680F9577362D41DBFF0B0F55B0E0A30E), verbatim:
+  > | MI-1 | **D-WEB-SERVE-1**: at launch every join-folk.com route family is served by `spw-web` (W public site + D dashboard). Platform `apps/web` (Next) is **retired**; its only reusable material is `/{lang}/support` FAQ copy (port to W `/support`). The Cloudflare router cutover (MARKETING → W, PUBLIC_WEB → W S-PW build, app.join-folk.com → D S-PW build) becomes a **Packet C runbook step `PC-WEB-1`** with the router version string recorded before/after and a rollback line. Staging rehearsal in S-DE-E only where a staging router exists; otherwise a dry-run checklist. |
+- D-STORE-AFTER-WEB-1:
+  > Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > D-STORE-AFTER-WEB-1
+  > From `D-MARKETING-1.md` line 22 (SHA-256 454EE0C63C3F0FEB11452F2EFD438453680F9577362D41DBFF0B0F55B0E0A30E), verbatim:
+  > | MI-15 | Store forms name **W URLs**: `https://join-folk.com/privacy`, `/terms`, `/imprint`, `/support`, `/account/delete`. Sequencing ruling **D-STORE-AFTER-WEB-1**: store submission happens **after** PC-WEB-1 (web cutover first, then App Store / Play submission), so the review-time router is W. |
+- D-DASHBOARD-1:
+  > Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > **D-DASHBOARD-1** (DI-1..10; SPW-DASH scope)
+  > From `D-DASHBOARD-1.md` lines 1-24 (SHA-256 10C1A4AD1FF0A02F9C6C07AD8F5AC09957008E218C90870EEE5DF1EA8FF38525), verbatim:
+  > # JF027-D-DASHBOARD-1 — Owner dispositions on DASHBOARD-INVENTORY-1 (OQ-DI-1..10) and OWNER_WALK_DASHBOARD_1; S-PW-R3 dashboard scope
+  > 
+  > Pending-record (RECORDS-2b). Sources: `DASHBOARD-INVENTORY-1.md` (sha256 `1b9cd9538129ee103cd5fc990c92628f051f681c304b6309946d464330c25853`), `OWNER_WALK_DASHBOARD_1.md`, D-ENTITY-1, D-TICKET-CREATE-1, D-TICKET-UX-1, D-MARKETING-1.
+  > 
+  > ## A. Answers
+  > | OQ | Disposition |
+  > |---|---|
+  > | DI-1 | Platform adds `get_public_platform_flags_v1() → {paid_ticketing}` (P9-R3 addendum A1, D-SWITCH-READ-1). Dashboard reads it once per session (react-query, 60 s); missing RPC = `false`. No build-time flag. |
+  > | DI-2 | Five tabs: **Genel** (Özet + İçerik + Analitik as sections/links), **Modüller** (rows per module as spec 7l: Galeri · Anket · Kontrol listesi · Katılımcı listesi · Rezervasyon (semi_pro) · Bilet Satışı (only when the flag is on and tier allows) — each row toggles and opens its existing route), **Katılımcılar**, **Ekip** (Personel), **Paylaş** (invites). Routes unchanged. |
+  > | DI-3 | **Web publish removed at launch** (D-CREATE-1: publish in the app). Web keeps draft create/edit; "Yayımla" actions on web become "Uygulamada yayınla" (deep link / copy). Consistent with the create footer. |
+  > | DI-4 | Yes: readiness for an Event without commerce = basicInfo + description (+ checklist when on); the `commerceMode` and `ticketSetup` items exist only when the flag is on and `ticketSales` is on; the header passes the real product count. A free Event reaches "Yayına hazır". |
+  > | DI-5 | Server raise removal (`create_event_area_plan_v1` `TICKET_PRODUCTS_REQUIRED`) → **PAYMENTS-ON** Platform item (with D-TICKET-UX-1 §2.7). No client relaxation now (surface hidden at launch). |
+  > | DI-6 | **P9-R3 addendum A2 (D-HOST-PROFILE-1)**: additive columns `hosts.cover_url text`, `hosts.city text`; RPC `update_host_public_profile_v1(p_host_id, p_display_name, p_bio, p_avatar_url, p_cover_url, p_city)` (owner or Host manager; validation lengths; audit row); contract row; 028E pin; plants (non-owner write caught; legal fields untouched). S-PW-R3 builds the Settings › Organizatör edit form; W1 renders what exists (cover optional). |
+  > | DI-7 | Hide behind the flag: `/host/payments` and `/checkout/return` redirect to `/host` when the flag is false; "Ödemeler" button hidden. Routes stay (PAYMENTS-ON flips them on without code). |
+  > | DI-8 | English accepted for the Ops applications page at launch (operator-only); noted for P10 hygiene. |
+  > | DI-9 | PAYMENTS-ON: new products default **Aktif on** when free; own copy for `PAYMENT_ACCOUNT_NOT_READY`, `EVENT_BUYER_TICKET_LIMIT_REQUIRED`, `INVALID_CATEGORY`, `PRODUCT_SECTION_MAPPING_ORPHANED`; the always-on "Unsaved changes" banner removed. Nothing now. |
+  > | DI-10 | Yes, delete `TicketSetupWorkstation.tsx` in S-PW-R3. |
+  > 
+  > ## B. S-PW-R3 dashboard scope (commit `SPW-DASH`, besides `SPW-MARKETING` and the R109 items)
+  > Cheapest-first, all in: (1) alias the 10 undefined CSS vars onto `--jf-*` (W-18 + dead-var fallbacks); (2) locale copy W-01 "Hesap değiştir", W-11 "Önizle", W-24 "Etkinliği aç", tier words removed on `/workspace` (MI-11); (3) `EventDefinitionPanel` not mounted (W-22); (4) commerce labels keyed, none for mode `none` (W-02); (5) readiness per DI-4 (W-03); (6) reservation toggle semi_pro-only in `ModulesPage` + `event-modules` entitlement (W-10); (7) counters + chips Canlı · Yayında · Taslak · Bitti (W-06); (8) poster placeholder on `--jf-img-*`, ghost terminal buttons, accent-fill on the 21 listed buttons (W-04/W-05, MI-3); (9) module icons → PIcon, Açık/Kapalı, emoji removed from host surfaces (W-09, §7 list); (10) single-level navigation per DI-2 (W-08); (11) flag read + hiding of C-1..C-22 when false (DI-1/DI-7) incl. tabs Biletler/Koltuk düzeni, `ticketSales` card, CTA/chip, Ödemeler; (12) 13-group / 80-key type picker + list filter from `event_types_v1` (W-07/W-20; "Hedef kitle" relabelled as visibility, W-21); (13) web publish removed (DI-3, W-23); (14) Settings › Organizatör edit form on `update_host_public_profile_v1` (DI-6) and W1 reads cover/city; (15) `TicketSetupWorkstation.tsx` deleted; (16) checklist row a11y labels (W-17). **Not in S-PW-R3** (hidden at launch): ProductsPage keying/money input/giftable (W-12..15), plan-before-products (W-19), Ops English page.
+  > Proof additions: flag off ⇒ 0 commerce surfaces rendered on `/host`, `/host/events/:id/*`, `/host/settings` (DOM scan per route); free Event readiness reaches "hazır"; type picker 13/80; profile edit round-trip on staging.
+  > 
+  > ## C. Order (unchanged)
+  > P9-R3 (+A1 flags, +A2 host profile) → review 113 → RECORDS-2b → D-13 → review 114 → STORE-READY → **S-PW-R3** (SPW-MARKETING + SPW-DASH + R109) → review → S-DE-E → build 35 + device run 3 → S-OPS-2 → Packet C.
+- D-ENTRY-1:
+  > Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > **D-ENTRY-1** (§21)
+  > From `D-13-DISPOSITIONS.md` lines 220-226 (SHA-256 727663439669CCF90DE77B39465FB645EAEC1693A1A4C51A1E43021B176CE9F5), verbatim:
+  > ## §21 — Entry: splash and login (D-ENTRY-1, pending-record · Owner 2026-10-25)
+  > Owner intent: the old build's splash (butterfly with a short wing-flap) stays; the loading bar under it is removed. Mobile has no login screen in the D-13 language yet.
+  > 1. **Splash**: butterfly mark + wing-flap only, on the background token; **no progress bar, no spinner, no text**. If the session check takes longer, the mark keeps animating. Nothing is added to the splash.
+  > 2. **Login**: auth is **e-mail + password** (STORE_READY_CHECKLIST, 2026-10-25; the OTP wording in LAUNCH-RESEARCH-1 was wrong). Rebuilt on D-13 tokens — brand mark, e-mail + password inputs, one primary button, forgot-password link (existing flow), legal line (Gizlilik / Kullanım / Impressum) linking the legal screens; error state inline (no alert). Sheet/picker pattern as D-CREATE-1. Copy Turkish; existing English strings get Turkish copies, no new wording.
+  > 3. **Flow**: unchanged — splash → session check → login or home; persona choice after login as today. No auth logic change, no Sign in with Apple here (STORE-READY decides from the checklist's SIWA row).
+  > 4. **Web** (for the record, already ruled, not D-13): marketing page → one central login → personal persona by default → Pro accounts reach the dashboard; the business "web-page-like" profile is the public organizer page (D-WEB-PROFILE-1). Status checked in S-PW-R3.
+  > D-13 commit `D13-ENTRY`; device rows in run 3: cold start shows no bar; login renders on tokens; wrong-password error inline. No design board (text spec is sufficient; the login is one screen on existing tokens).
+  > From `D-13.md` line 36 (SHA-256 F5C8B7F595D6E8A67E9B12391D6D037DA255EA7E463913D11AC5ADEF9795C5B3), verbatim:
+  > 16. `D13-ENTRY` — **D-ENTRY-1** (pending-record; `D-13-DISPOSITIONS.md` §21): splash = butterfly wing-flap mark on the background token only, **no progress bar** and no spinner (if a wait > 1.5 s is unavoidable, the mark keeps animating; nothing else appears); login screens rebuilt on the D-13 tokens (brand mark, e-mail + password fields, one primary button, forgot-password link, legal line; same sheet pattern as D-CREATE-1 pickers — auth is e-mail + password per STORE_READY_CHECKLIST, not OTP); entry order unchanged: splash → session check → login or home; no new auth logic, no new strings beyond Turkish copies of the existing ones. Device rows: cold start (no bar visible), login on tokens, wrong-password error inline.
+- D-ACCENT-FILL-1:
+  > Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > **D-ACCENT-FILL-1** (accentFill `#A94D19` for white-text buttons on Web and Mobile; `#D2692E` for text/icons)
+  > From `d-13-20261026/TASK_RECORD_JF027_D13.md` lines 21-25 (SHA-256 F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F), verbatim:
+  > - Owner answers (2026-10-27 08:10): (1) P9-R4 takes REVIEW-114, D-13's pointer is **REVIEW-115**; (2) the comment report kind goes into
+  >   P9-R4 addendum A1: Mobile sends kind `comment` first and falls back to the author report on the invalid-kind refusal (RP1 = the fallback
+  >   test, RP1b "kind comment accepted" = device run 3), not needs-P10, no stack rebuild; (3) ruling **D-ACCENT-FILL-1** for Mobile as for Web
+  >   (D-MARKETING-1 MI-3): token `accentFill` #A94D19 (both modes) is the fill of every button that carries white text, #D2692E stays for accent
+  >   text / icons / outlines; the frame index must show body ≥ 4.5 and accent label ≥ 4.5; a re-capture is expected (declared).
+  > From `D-MARKETING-1.md` line 10 (SHA-256 454EE0C63C3F0FEB11452F2EFD438453680F9577362D41DBFF0B0F55B0E0A30E), verbatim:
+  > | MI-3 | **Yes**: white text on accent uses `--jf-accent-fill #A94D19` (5.58:1). Design spec v1.5 adopts it; boards repaint their accent buttons. `#D2692E` stays for accent text/icons on bg. |
+  > Recorder's note (not Owner text): `d-13-20261026/TASK_RECORD_JF027_D13.md` is the D-13 implementer's working record (D-13 in flight, not frozen; SHA-256 at this read F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F); the Owner's message is quoted from it because `D-13.md` (SHA-256 F5C8B7F595D6E8A67E9B12391D6D037DA255EA7E463913D11AC5ADEF9795C5B3) holds Addendum A1 only. The ruling text is clause (3) of that message; the record's 6.40:1 for #A94D19 under white (Mobile) differs from MI-3's 5.58:1 (Web) - both quoted, not reconciled here.
+- D-DESIGN-D13-V1-5:
+  > Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > **D-DESIGN-D13-V1-5** (hashes above; supersedes V1-4)
+  > Named in the brief (RECORDS-2b line 12, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > Design package v1.5: zip `15913246AC0CFB64BD9776D8EC8F66CBB36F7D993635AA3392E75A0D91055EB2`, spec `AC880969EC60B8AAE080FB1E455D5A2C294E7617A724348FF3FB2EE0DFD03148`.
+  > From `D-13.md` line 11 (SHA-256 F5C8B7F595D6E8A67E9B12391D6D037DA255EA7E463913D11AC5ADEF9795C5B3), verbatim:
+  > 2. Design package `C:\dev\joinfolk-audits\design\jf027-d13-20261024\d13\` — zip `jf027-d13-design-v1_5-20261026.zip` `15913246AC0CFB64BD9776D8EC8F66CBB36F7D993635AA3392E75A0D91055EB2`; `DESIGN_SPEC_D13.md` v1.5 `AC880969EC60B8AAE080FB1E455D5A2C294E7617A724348FF3FB2EE0DFD03148`; 17 boards (28 mobile frames + W1–W6 web, web not yours).
+  > From `design/jf027-d13-20261024/d13/DESIGN_SPEC_D13.md` line 1 (SHA-256 AC880969EC60B8AAE080FB1E455D5A2C294E7617A724348FF3FB2EE0DFD03148), verbatim:
+  > # JoinFolk D-13 — Phase-B surfaces (v1.5, 2026-10-26): event detail with modules, share flow, photo viewer, photo surfaces, venue detail, event types, Discover filters, city wall, feed card, host transfer, web profiles · Design specification v1.4 (2026-10-25)
+  > Recorder's note (not Owner text): the spec header line 1 says v1.5 and still carries "Design specification v1.4 (2026-10-25)" and "D-13-DISPOSITIONS.md v6" in line 3; the package also holds W1-W6 (web).
+- D-13-ADDENDUM-A1:
+  > Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > D-13 Addendum A1/A2 (parallel start on an unaccepted P9 head, declared deviation)
+  > From `D-13.md` lines 79-83 (SHA-256 F5C8B7F595D6E8A67E9B12391D6D037DA255EA7E463913D11AC5ADEF9795C5B3), verbatim:
+  > ## Addendum A1 — parallel run with P9-R3 (Owner, 2026-10-26)
+  > - Start on Platform `b37e1355` (P9-R2). **P9-R3** runs at the same time and adds: `content_reports_v1.target_kind = 'comment'` (comment reporting), migration 206 (video abandon sweep, server-only), manager-publish snapshot rule (server-only). Only the first touches Mobile.
+  > - Implement the comment ⋯ → report action (D-TICKET-CREATE-1 is unrelated; source: D-STORE-READY-2 SRP-7) in `D13-PHOTOS`/`D13-EVENT-DETAIL` against kind `comment`; until the P9-R3 head is given, the row is `device-only (run 3)` and the stack stays on 205. When the Owner posts the P9-R3 head, rebuild the stack on it (`205 amended + 206`), re-read `P9_SERVER_CONTRACTS.md` at that head, and record the switch in the record (`platform base: b37e1355 → <R3 head>`). If the P9-R3 head never arrives before your proof, run the proof on `b37e1355` and declare it.
+  > - Nothing else in P9-R3 changes a Mobile contract; if the contracts table at the R3 head shows a signature change you consume, stop with `OQ-D13-n · contract moved` instead of adapting silently.
+  > - `D13-ENTRY` (commit 16) is in scope per DISPOSITIONS §21; `D13-CREATE-FIXES` per §22.
+  > From `d-13-20261026/TASK_RECORD_JF027_D13.md` lines 13-14 (SHA-256 F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F), verbatim:
+  > - Owner answer (2026-10-26): "option 2 — proceed on P9-R2 head b37e1355 per Addendum A1; D-P9-OWNER-ACCEPTANCE is recorded at RECORDS-2b
+  >   after review 113. Log it as declared deviation 1." → **DEV-D13-1**.
+  > Recorder's note (not Owner text): id chosen by the recorder. `d-13-20261026/TASK_RECORD_JF027_D13.md` is the D-13 implementer's working record (D-13 in flight, not frozen; SHA-256 at this read F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F); the Owner's message is quoted from it because `D-13.md` (SHA-256 F5C8B7F595D6E8A67E9B12391D6D037DA255EA7E463913D11AC5ADEF9795C5B3) holds Addendum A1 only.
+- D-13-ADDENDUM-A2:
+  > Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > D-13 Addendum A1/A2 (parallel start on an unaccepted P9 head, declared deviation)
+  > From `d-13-20261026/TASK_RECORD_JF027_D13.md` lines 17-18 (SHA-256 F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F), verbatim:
+  > - Owner Addendum A2 (2026-10-26): P9-R3 adds `get_public_platform_flags_v1()` → `{paid_ticketing}`; "Biletli" is hidden when it returns false;
+  >   until the R3 head, a missing RPC reads as false.
+  > From `d-13-20261026/WORKING_NOTES_D13.md` lines 19-21 (SHA-256 32BE84B50AD5B8995C7937C78CC0AB45E6943D6C27E2035A2F92D13F09DF7CC1), verbatim:
+  > ## Owner Addendum A2 (chat, 2026-10-26)
+  > - P9-R3 adds `get_public_platform_flags_v1()` → `{paid_ticketing}`; D13-CREATE-FIXES hides "Biletli" when it returns false.
+  >   Until the R3 head arrives: read behind a feature guard that treats a missing RPC as **false**.
+  > From `d-13-20261026/TASK_RECORD_JF027_D13.md` lines 19-20 (SHA-256 F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F), verbatim:
+  > - Owner (2026-10-27): "the P9-R3 head is 5b51c232 — build the stack on it now (205 amended + 206) instead of b37e1355 … record platform base
+  >   = 5b51c232." → §1, DEV-D13-2.
+  > Recorder's note (not Owner text): id chosen by the recorder. `d-13-20261026/TASK_RECORD_JF027_D13.md` is the D-13 implementer's working record (D-13 in flight, not frozen; SHA-256 at this read F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F); the Owner's message is quoted from it because `D-13.md` (SHA-256 F5C8B7F595D6E8A67E9B12391D6D037DA255EA7E463913D11AC5ADEF9795C5B3) holds Addendum A1 only. A2 is not in D-13.md; the D-13 working notes call it "chat".
+- D-13-REVIEW-115:
+  > Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:
+  > the REVIEW-115 numbering
+  > From `d-13-20261026/TASK_RECORD_JF027_D13.md` line 21 (SHA-256 F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F), verbatim clause:
+  > (1) P9-R4 takes REVIEW-114, D-13's pointer is **REVIEW-115**;
+  > From `d-13-20261026/TASK_RECORD_JF027_D13.md` line 115 (SHA-256 F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F), verbatim:
+  > | DEV-D13-12 | ledger node pointer **REVIEW-115**, not REVIEW-113 | review 113 was issued for P9-R3 (`review113-20261027`) and P9-R4 takes 114 (Owner 2026-10-27) |
+  > Recorder's note (not Owner text): id chosen by the recorder. `d-13-20261026/TASK_RECORD_JF027_D13.md` is the D-13 implementer's working record (D-13 in flight, not frozen; SHA-256 at this read F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F); the Owner's message is quoted from it because `D-13.md` (SHA-256 F5C8B7F595D6E8A67E9B12391D6D037DA255EA7E463913D11AC5ADEF9795C5B3) holds Addendum A1 only.
+- D-13-COMMENT-KIND-FALLBACK:
+  > From `d-13-20261026/TASK_RECORD_JF027_D13.md` line 21 (SHA-256 F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F), verbatim clause:
+  > (2) the comment report kind goes into
+  > From `d-13-20261026/TASK_RECORD_JF027_D13.md` lines 22-23 (SHA-256 F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F), verbatim:
+  >   P9-R4 addendum A1: Mobile sends kind `comment` first and falls back to the author report on the invalid-kind refusal (RP1 = the fallback
+  >   test, RP1b "kind comment accepted" = device run 3), not needs-P10, no stack rebuild; (3) ruling **D-ACCENT-FILL-1** for Mobile as for Web
+  > Recorder's note (not Owner text): the brief lists "comment-kind fallback" among the Owner answers of 2026-10-27 08:10 in §1 but not in §3 (extra). `d-13-20261026/TASK_RECORD_JF027_D13.md` is the D-13 implementer's working record (D-13 in flight, not frozen; SHA-256 at this read F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F); the Owner's message is quoted from it because `D-13.md` (SHA-256 F5C8B7F595D6E8A67E9B12391D6D037DA255EA7E463913D11AC5ADEF9795C5B3) holds Addendum A1 only.
+- OQ-TC-1:
+  > From `D-TICKET-CREATE-1.md` line 22 (SHA-256 8326F15A83ED4663FD13B6E28CC1D2E18EEF7B0C73EA8F23CC3FE38BE8FCC734), verbatim:
+  > - OQ-TC-1: 500 CHECK for free host Events (raise to e.g. 100 000 or drop) — decided in PAYMENTS-ON with real data.
+- OQ-TC-2:
+  > From `D-TICKET-CREATE-1.md` line 23 (SHA-256 8326F15A83ED4663FD13B6E28CC1D2E18EEF7B0C73EA8F23CC3FE38BE8FCC734), verbatim:
+  > - OQ-TC-2: Mobile product editor (P10) — not before 30 organizers.
+- OQ-TU-1:
+  > From `D-TICKET-UX-1.md` line 21 (SHA-256 61CA8A813946FD588CCE59F26D8AE221CF0F301E4093F447B828312607D088B5), verbatim:
+  > - OQ-TU-1: default per-person limit for free Events — 1 (research) vs 2–4 for cafés; decide with the first 30 organizers (PRICING-1 window).
+- OQ-TU-2:
+  > From `D-TICKET-UX-1.md` line 22 (SHA-256 61CA8A813946FD588CCE59F26D8AE221CF0F301E4093F447B828312607D088B5), verbatim:
+  > - OQ-TU-2: "Onay gerekli" (organizer approves each sign-up) — exists server-side? If not, P10.
+
+### Reference files (RECORDS-2b §4)
+
+- D-REFERENCE-FILES-2:
+  > Named in the brief (RECORDS-2b line 26, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim:
+  > `docs/reference/`: add `D-ENTITY-1.md`, `D-MARKETING-1.md`, `D-DASHBOARD-1.md`, `D-TICKET-CREATE-1.md`, `D-TICKET-UX-1.md`, `D-STORE-READY-2.md`, `STORE_READY_CHECKLIST.md`, and replace `D-13-DISPOSITIONS.md` with v12 (keep v10 as `D-13-DISPOSITIONS.v10.md`); INDEX.md updated with sha256 lines; entry **D-REFERENCE-FILES-2**. Inventories (marketing, dashboard, 10) listed in INDEX as held in jf-briefs, not copied.
+  > Recorder's note (not Owner text): copied unchanged to `release/joinfolk-v3-closure/docs/reference/`; D-13-DISPOSITIONS.md replaced by v12 (v10 kept as D-13-DISPOSITIONS.v10.md, byte-equal to the v10 copy); INDEX.md appended (file, version line, sha256 on its own line, source path; inventories listed as held in jf-briefs). SHA-256 per file: D-ENTITY-1.md F13DEC6C7FBF1F76E98A27FE1C2D2E2C5C719B87FD78A3C3DAA2371757712F1F; D-MARKETING-1.md 454EE0C63C3F0FEB11452F2EFD438453680F9577362D41DBFF0B0F55B0E0A30E; D-DASHBOARD-1.md 10C1A4AD1FF0A02F9C6C07AD8F5AC09957008E218C90870EEE5DF1EA8FF38525; D-TICKET-CREATE-1.md 8326F15A83ED4663FD13B6E28CC1D2E18EEF7B0C73EA8F23CC3FE38BE8FCC734; D-TICKET-UX-1.md 61CA8A813946FD588CCE59F26D8AE221CF0F301E4093F447B828312607D088B5; D-STORE-READY-2.md 0EEEB91A0B8C2D2538EAD602DC50E75A9010AD3D35653E8FC8F41BCD8650ABDF; STORE_READY_CHECKLIST.md BA0F2CA5755DC18878E17D832A6F1BC5DD694600E277BE636227B4286C2A87B5; D-13-DISPOSITIONS.md 727663439669CCF90DE77B39465FB645EAEC1693A1A4C51A1E43021B176CE9F5.
+
+Chains: D-P9-OWNER-ACCEPTANCE makes p9 0619e58a the Packet C Platform head (supersedes p8 c14254f6); D-G6-MINIMUMS-18 supersedes D-G6-MINIMUMS-17; D-DESIGN-D13-V1-5 supersedes D-DESIGN-D13-V1-4; D-OQ-R113-1 amends D-HOST-PROFILE-1 and answers OQ-P9-R3-2 / OQ-R113-1; D-OQ-R112-1 answers OQ-P9-R3-1; D-ENTITY-1 §4 amends D-STORE-READY-2 SRP-12 / SRP-13; D-WEB-SERVE-1 / D-STORE-AFTER-WEB-1 are D-MARKETING-1 MI-1 / MI-15; D-LEGAL-ROUTE-1 is D-ENTITY-1 §5; D-COMMENT-REPORT-1 is P9-R4 addendum A1 (SRP-7); OQ-P9-R1-3 is resolved (resolved_by note; the id is not re-recorded).
+
+Effects: P9 node p9_platform_20261024_records_1 "ACCEPTED (Owner) · 0619e58a · Packet C Platform head", pointer S-DE-E, platform_accepted_head 0619e58a1105c99425778cb884a74408f5f4e42c; accepted_in notes on the ten P9 entries; G6 proof Platform part -> p9 0619e58a (NOT_DONE); new nodes S-DE-E / STORE-READY / S-PW-R3 / PAYMENTS-ON / RECORDS-2b; D-13 node unchanged; AE track pointer P9-R3 -> S-DE-E; D track pointer stays D-13 (scope refreshed); global / S unchanged (D-LEDGER-POINTERS-1); task statuses unchanged; docs/reference/ +7 + v12 (v10 kept) + INDEX appended (D-REFERENCE-FILES-2); POST_LAUNCH.md +7 (+ OQ-P9-R1-3 status line); the Owner's uncommitted 10_Status files untouched. PRODUCTION NOT_APPLIED for migrations 121–206. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md (SHA-256 09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785)

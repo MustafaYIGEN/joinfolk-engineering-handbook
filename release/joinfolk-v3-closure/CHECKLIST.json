@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-27T13:26:23.000Z",
+  "updated_at": "2026-10-27T13:42:46.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34213,6 +34213,13 @@
           "status": "OPEN",
           "reason": "Independent review 114 of JF027-P9-R4 (Platform p9 0619e58a): PASS. P1 0, P2 0, P3 1, P4 2 (R114-1..3); R113-1 holds on own rows (avatar change moves updated_at, the invite row follows, a no-op writes nothing, legal fields untouched; fails-before 2/7 -> 9/0); R113-2 holds (authority first; the old order leaks pending vs none behaviourally, the new one answers 403 without the probe; 88/88); R113-3 holds (final record hash in entry, evidence and node); A1 holds (media and memory comments accepted with comment id and author, Ops get resolves the author, unknown kinds refused by RPC and CHECK, plants 3/3, 028E row); chains 162/162 0/0, 028E 133/0/2/1, plants 700 682/0/0, behaviour identical to the implementer (only the 193 suite 43/2, A1-intended), 107/107, 29/29, venue 174/174 x2 P9 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; P9 node pointer -> P9-ACCEPT; AE pointer unchanged (the brief); JF-CLOSE-015 unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review114-20261027/INDEPENDENT_REVIEW_114.md"
+        },
+        {
+          "at": "2026-10-27T13:42:46.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-RECORDS-2b recorded (47 Owner decisions): P9 (+R1..R4, addenda) ACCEPTED (Owner) at Platform p9 0619e58a = the Packet C Platform head (#45-#206; supersedes p8 c14254f6); G6 -> D-G6-MINIMUMS-18 (NOT_DONE); R113-3 hash correction (add-key); Platform chain rulings since RECORDS-2a; launch model (D-ENTITY-1, D-STORE-READY-2, D-TICKET-CREATE-1, D-TICKET-UX-1, D-MARKETING-1, D-DASHBOARD-1, D-ENTRY-1, D-ACCENT-FILL-1, D-DESIGN-D13-V1-5); D-REFERENCE-FILES-2; nodes S-DE-E / STORE-READY / S-PW-R3 / PAYMENTS-ON / RECORDS-2b; AE -> S-DE-E, D stays D-13; global / S unchanged; task status unchanged; PRODUCTION NOT_APPLIED for migrations 121–206.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md"
         }
       ],
       "execution_subgates": [
@@ -58182,12 +58189,13 @@
             "D-MANAGER-DRAFT-1"
           ],
           "device_run_2_input": "s-de-c-b-20261024/D13_INPUT_FROM_DEVICE_RUN_2.md (DR2-1..26)"
-        }
+        },
+        "note_20261027_records_2b": "RECORDS-2b leaves this node as written (brief: \"D-13 node unchanged (RUNNING · review 115 next)\"; the node reads \"RULED · design v1.4 · brief draft v2 · awaiting P9 head\" because the D-13 implementer has not written the ledger yet); D-13 runs on d12-mobile (record d-13-20261026), review 115 next, then D-13-ACCEPT; design v1.5 = D-DESIGN-D13-V1-5"
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114",
-        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
-        "pointer": "P9-ACCEPT",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept",
+        "status": "ACCEPTED (Owner) · 0619e58a · Packet C Platform head",
+        "pointer": "S-DE-E",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -58319,7 +58327,9 @@
           "record_sha256": "57C203C55204839E541DD57D5A216891FA50B95D64E4D5D817AACF620AC8A92D",
           "next": "REVIEW-113",
           "see": "p9_repaired_20261027_p9r3",
-          "ae_pointer": "unchanged (P9-R3, RECORDS-2a)"
+          "ae_pointer": "unchanged (P9-R3, RECORDS-2a)",
+          "record_sha256_final_20261027_records_2b": "A43DA2846184F82FC7CF324ED0A3BACA1B5C1EB3EC7E6B9D84155319AD73AEAE",
+          "record_sha256_correction_20261027_records_2b": "final record hash A43DA2846184F82FC7CF324ED0A3BACA1B5C1EB3EC7E6B9D84155319AD73AEAE (R113-3; review 113 FINDINGS_113 R113-3 + Owner note; corrected at RECORDS-2b): the record_sha256 leaf beside it (57C203C55204839E541DD57D5A216891FA50B95D64E4D5D817AACF620AC8A92D) is the pre-§9 hash of the first 21062 bytes, left as written"
         },
         "node_before_20261027_review113": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3",
         "status_before_20261027_review113": "REPAIRED · awaiting review 113",
@@ -58365,7 +58375,71 @@
           "report_sha256": "9D5A201AA8362C68FC5C01016FEC1BF93441D3AC15EE9AB54E87244CCF27C287",
           "next": "P9-ACCEPT",
           "see": "p9_independent_review114_20261027_review114"
-        }
+        },
+        "node_before_20261027_records_2b": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114",
+        "status_before_20261027_records_2b": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer_before_20261027_records_2b": "P9-ACCEPT",
+        "owner_acceptance": "ACCEPTED_BY_OWNER (D-P9-OWNER-ACCEPTANCE, 2026-10-27)",
+        "accepted_date": "2026-10-27",
+        "platform_accepted_head": "0619e58a1105c99425778cb884a74408f5f4e42c",
+        "platform_accepted_head_scope": "the Packet C Platform head: #45-#206 (#45-#204 of the accepted P8 head c14254f6 + migration 205 SHA-256 306756696D510E38C34A341EDA2EDB712B98B4D2E34B6F3CA8BB88879C1836AA + migration 206 SHA-256 5366FFD862B69083889251FFA69DF117AA180CD0B7828A4F0C3FEA50498C6D6B, both never applied anywhere) and PACKET_C_RUNBOOK.md (3.5 jobs created disabled incl. event_video_abandon_sweep_15m; 028E state:206 133 / 0 / 2 / 1)",
+        "platform_accepted_head_before_note_20261027_records_2b": "no platform_accepted_head leaf existed on the P9 node; the P8-LIVE node keeps c14254f6 as written (superseded as Packet C head by this one)",
+        "p9-accept": {
+          "at": "2026-10-27T13:42:46.000Z",
+          "date": "2026-10-27",
+          "packet": "JF027-RECORDS-2b (AE track, records / acceptance session)",
+          "status": "ACCEPTED (Owner) · 0619e58a · Packet C Platform head",
+          "decision": "D-P9-OWNER-ACCEPTANCE",
+          "brief": "C:/dev/jf-briefs/RECORDS-2b.md",
+          "brief_sha256": "73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+          "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027",
+          "evidence_id": "EV-JF027-RECORDS-2B-20261027",
+          "platform_head": "0619e58a1105c99425778cb884a74408f5f4e42c",
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–206",
+          "pass_is_not_closure": "implementer and reviewer PASS were not closure; D-P9-OWNER-ACCEPTANCE is",
+          "chain": "P9 f492fc5a -> P9-R1 f8d76894 -> P9-R2 b37e1355 -> P9-R3 5b51c232 -> P9-R4 0619e58a",
+          "commits_5b51c232_0619e58a": [
+            "0619e58a P9R4-PINS-DOC: amended 206 registered (A9552EA0 -> 5366FFD8; manifest, mode 206 PIN and prelude + content_reports_v1, runbook 0.7, contract test); 028E state:206 profile row re-pinned, new row state:206 P9-R4 comment reports, 193/197/201/202 admit the 206 report bodies; four [p9r4-206] plants; contracts doc; lock_check pin",
+            "f8226cb6 P9R4-COMMENT-REPORTS: content_reports_v1 takes the target kind comment (target_comment_id, kind / shape CHECKs); submit_report_v1 validates a readable media or memory comment and reports its author; ops_get_report_v1 returns the comment (Owner addendum A1 of P9-R4; 206 amended in place)",
+            "77c84c7f P9R4-EDGE-AUTHORITY-FIRST: event-video-stream create_upload checks the creator authority before the pending-upload probe; a non-owner gets CREATOR_AUTHORITY_REQUIRED whether or not an upload is pending (R113-2; upload-pending.test.ts C05-4)",
+            "bcedda04 P9R4-PROFILE-UPDATED-AT: update_host_public_profile_v1 writes the five columns, hosts.updated_at and the audit row only when a column changes; a no-op writes nothing (R113-1, D-OQ-R113-1; 206 amended in place)"
+          ],
+          "addenda": [
+            "P9 addendum 1 A1-A5",
+            "P9-R2 addendum 1 (ADD1-VIDEO-ABANDON)",
+            "P9-R3 A1 (D-SWITCH-READ-1) / A2 (D-HOST-PROFILE-1)",
+            "P9-R4 A1 (D-COMMENT-REPORT-1)"
+          ],
+          "migrations": {
+            "supabase/migrations/20270222120000_p9_store_build_server_items.sql": "306756696D510E38C34A341EDA2EDB712B98B4D2E34B6F3CA8BB88879C1836AA",
+            "supabase/migrations/20270223120000_p9_video_upload_abandon_sweep.sql": "5366FFD862B69083889251FFA69DF117AA180CD0B7828A4F0C3FEA50498C6D6B"
+          },
+          "runbook_2_38b_line": "| 2.38b | #206 (JF027-P9-R3: `sweep_abandoned_video_uploads_v1` and the job `event_video_abandon_sweep_15m` (*/15) created **paused** — `SELECT jobname, active FROM cron.job WHERE jobname = 'event_video_abandon_sweep_15m';` → one row, `f`; it runs from 3.6; `get_public_platform_flags_v1` (anon / authenticated: `{paid_ticketing}`); `hosts.cover_url` / `city`, `host_profile_audit_v1`, `update_host_public_profile_v1`) | prelude `public.hosts` (ACCESS EXCLUSIVE; measured, `logs/LOCKSET_206_p9r3.txt`); no policy statement (no supautils lock set); `NOTICE JF027P9206_POSTIMAGE_OK first apply` |",
+          "preflight_state_206_mentions": 10,
+          "reviews": {
+            "110": "REPAIR_REQUIRED (D-R110-RATINGS)",
+            "111": "REPAIR_REQUIRED (D-R111-RATINGS)",
+            "112": "REPAIR_REQUIRED (D-R112-RATINGS)",
+            "113": "REPAIR_REQUIRED (D-R113-RATINGS)",
+            "114": "PASS (P3 R114-1, P4 R114-2 / R114-3; D-R114-RATINGS)"
+          },
+          "pass_line": "**Verdict: PASS.** Findings: P1 0 · P2 0 · P3 1 · P4 2 (`FINDINGS_114.md`).",
+          "carried": {
+            "R114-1": "P3: 193-suite two-line test fix -> next Platform packet (recorded expectation \"193 suite 43/2 until fixed\")",
+            "R114-3 / OQ-R114-1": "no re-run for acceptance (D-R108-RATINGS treats T185 as noise for Packet C; S-DE-E measures it on staging)",
+            "OQ-P9-R4-2": "runbook Ops line (next Platform packet; the repo is read-only here) + POST_LAUNCH REPORTS-AUTORESOLVE-1",
+            "OQ-P9-R4-3": "P10",
+            "OQ-P9-R4-4": "intended behaviour",
+            "OQ-R112-2": "P10",
+            "OQ-P9-R1-3": "accepted as shipped (no label change)"
+          },
+          "g6": "D-G6-MINIMUMS-18",
+          "pushed": false,
+          "final_integrated_platform_v1": "not touched (integration is a Packet C step)"
+        },
+        "pointer_rule_20261027_records_2b": "node pointer -> S-DE-E (the staging rehearsal of 205 + 206); AE track pointer -> S-DE-E"
       },
       "s_de_d_20261024_records_1": {
         "node": "S-DE-D +s-de-d +s-de-d-done",
@@ -58858,7 +58932,8 @@
         "status_before_20261027_p9r4": "REPAIR_REQUIRED",
         "pointer_before_20261027_p9r4": "P9-R4",
         "status_before_20261027_review114": "REPAIRED · awaiting review 114",
-        "pointer_before_20261027_review114": "REVIEW-114"
+        "pointer_before_20261027_review114": "REVIEW-114",
+        "accepted_in_20261027_records_2b": "ACCEPTED (Owner) with P9 + R1..R4 and addenda at Platform p9 0619e58a (D-P9-OWNER-ACCEPTANCE); see p9_platform_20261024_records_1/p9-accept; this entry's status leaf is history (left as written)"
       },
       "p9_independent_review110_20261025_review110": {
         "at": "2026-10-24T23:01:46.000Z",
@@ -58979,7 +59054,8 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-205",
-        "jf027_verified": false
+        "jf027_verified": false,
+        "accepted_in_20261027_records_2b": "ACCEPTED (Owner) with P9 + R1..R4 and addenda at Platform p9 0619e58a (D-P9-OWNER-ACCEPTANCE); see p9_platform_20261024_records_1/p9-accept; this entry's status leaf is history (left as written)"
       },
       "p9_repaired_20261025_p9r1": {
         "at": "2026-10-25T02:27:41.000Z",
@@ -59065,7 +59141,8 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–205",
         "status_before_20261025_review111": "REPAIRED · awaiting review 111",
-        "pointer_before_20261025_review111": "REVIEW-111"
+        "pointer_before_20261025_review111": "REVIEW-111",
+        "accepted_in_20261027_records_2b": "ACCEPTED (Owner) with P9 + R1..R4 and addenda at Platform p9 0619e58a (D-P9-OWNER-ACCEPTANCE); see p9_platform_20261024_records_1/p9-accept; this entry's status leaf is history (left as written)"
       },
       "p9_independent_review111_20261025_review111": {
         "at": "2026-10-25T08:55:33.000Z",
@@ -59170,7 +59247,8 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-205",
-        "jf027_verified": false
+        "jf027_verified": false,
+        "accepted_in_20261027_records_2b": "ACCEPTED (Owner) with P9 + R1..R4 and addenda at Platform p9 0619e58a (D-P9-OWNER-ACCEPTANCE); see p9_platform_20261024_records_1/p9-accept; this entry's status leaf is history (left as written)"
       },
       "p9_repaired_20261025_p9r2": {
         "at": "2026-10-25T11:53:33.000Z",
@@ -59249,7 +59327,8 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–205",
         "status_before_20261025_review112": "REPAIRED · awaiting review 112",
-        "pointer_before_20261025_review112": "REVIEW-112"
+        "pointer_before_20261025_review112": "REVIEW-112",
+        "accepted_in_20261027_records_2b": "ACCEPTED (Owner) with P9 + R1..R4 and addenda at Platform p9 0619e58a (D-P9-OWNER-ACCEPTANCE); see p9_platform_20261024_records_1/p9-accept; this entry's status leaf is history (left as written)"
       },
       "p9_independent_review112_20261025_review112": {
         "at": "2026-10-25T14:24:48.000Z",
@@ -59350,7 +59429,8 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-205",
-        "jf027_verified": false
+        "jf027_verified": false,
+        "accepted_in_20261027_records_2b": "ACCEPTED (Owner) with P9 + R1..R4 and addenda at Platform p9 0619e58a (D-P9-OWNER-ACCEPTANCE); see p9_platform_20261024_records_1/p9-accept; this entry's status leaf is history (left as written)"
       },
       "p9_r3_20261025_records_2a": {
         "node": "P9-R3",
@@ -59380,7 +59460,8 @@
         "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2a-20261025/TASK_RECORD_JF027_RECORDS_2A.md",
         "record_sha256": "E3F9EC02D39F8B89BF41E70134D0C1CB1D005AB1EE7800802B2DA60B225231A0",
         "evidence_id": "EV-JF027-RECORDS-2A-20261025",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121–205"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–205",
+        "done_20261027_records_2b": "P9-R3 done at p9 5b51c232 (review 113 REPAIR_REQUIRED -> P9-R4 0619e58a, review 114 PASS); accepted inside D-P9-OWNER-ACCEPTANCE (RECORDS-2b)"
       },
       "records_2a_20261025_records_2a": {
         "node": "RECORDS-2a",
@@ -59499,7 +59580,8 @@
         "record_sha256": "E3F9EC02D39F8B89BF41E70134D0C1CB1D005AB1EE7800802B2DA60B225231A0",
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2a-20261025",
         "evidence_id": "EV-JF027-RECORDS-2A-20261025",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121–205"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–205",
+        "next_done_20261027_records_2b": "RECORDS-2b recorded P9-ACCEPT (2026-10-27)"
       },
       "p9_repaired_20261027_p9r3": {
         "at": "2026-10-27T01:42:07.000Z",
@@ -59584,7 +59666,10 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–206",
         "status_before_20261027_review113": "REPAIRED · awaiting review 113",
-        "pointer_before_20261027_review113": "REVIEW-113"
+        "pointer_before_20261027_review113": "REVIEW-113",
+        "record_sha256_final_20261027_records_2b": "A43DA2846184F82FC7CF324ED0A3BACA1B5C1EB3EC7E6B9D84155319AD73AEAE",
+        "record_sha256_correction_20261027_records_2b": "final record hash A43DA2846184F82FC7CF324ED0A3BACA1B5C1EB3EC7E6B9D84155319AD73AEAE (R113-3; review 113 FINDINGS_113 R113-3 + Owner note; corrected at RECORDS-2b): the record_sha256 leaf beside it (57C203C55204839E541DD57D5A216891FA50B95D64E4D5D817AACF620AC8A92D) is the pre-§9 hash of the first 21062 bytes, left as written",
+        "accepted_in_20261027_records_2b": "ACCEPTED (Owner) with P9 + R1..R4 and addenda at Platform p9 0619e58a (D-P9-OWNER-ACCEPTANCE); see p9_platform_20261024_records_1/p9-accept; this entry's status leaf is history (left as written)"
       },
       "p9_independent_review113_20261027_review113": {
         "at": "2026-10-27T05:53:00.000Z",
@@ -59672,7 +59757,8 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-206",
-        "jf027_verified": false
+        "jf027_verified": false,
+        "accepted_in_20261027_records_2b": "ACCEPTED (Owner) with P9 + R1..R4 and addenda at Platform p9 0619e58a (D-P9-OWNER-ACCEPTANCE); see p9_platform_20261024_records_1/p9-accept; this entry's status leaf is history (left as written)"
       },
       "p9_repaired_20261027_p9r4": {
         "at": "2026-10-27T10:13:55.000Z",
@@ -59755,7 +59841,8 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–206",
         "status_before_20261027_review114": "REPAIRED · awaiting review 114",
-        "pointer_before_20261027_review114": "REVIEW-114"
+        "pointer_before_20261027_review114": "REVIEW-114",
+        "accepted_in_20261027_records_2b": "ACCEPTED (Owner) with P9 + R1..R4 and addenda at Platform p9 0619e58a (D-P9-OWNER-ACCEPTANCE); see p9_platform_20261024_records_1/p9-accept; this entry's status leaf is history (left as written)"
       },
       "p9_independent_review114_20261027_review114": {
         "at": "2026-10-27T13:26:23.000Z",
@@ -59838,7 +59925,222 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-206",
-        "jf027_verified": false
+        "jf027_verified": false,
+        "accepted_in_20261027_records_2b": "ACCEPTED (Owner) with P9 + R1..R4 and addenda at Platform p9 0619e58a (D-P9-OWNER-ACCEPTANCE); see p9_platform_20261024_records_1/p9-accept; this entry's status leaf is history (left as written)"
+      },
+      "s_de_e_20261027_records_2b": {
+        "node": "S-DE-E",
+        "status": "RULED · brief pending · staging 205+206, cron 15m enable, flags RPC check",
+        "pointer": "S-DE-E",
+        "at": "2026-10-27T13:42:46.000Z",
+        "date": "2026-10-27",
+        "ruled_by": "JF027-RECORDS-2b (records / acceptance session, AE track)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+        "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+        "evidence_id": "EV-JF027-RECORDS-2B-20261027",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–206",
+        "track": "S",
+        "packet": "JF027-S-DE-E (staging rehearsal of the accepted P9 head)",
+        "base": "Platform p9 0619e58a (D-P9-OWNER-ACCEPTANCE); staging at 204 (S-DE-D)",
+        "items": [
+          "apply 205 + 206 on staging (forward-only; mode 205 / 206 pins)",
+          "runbook 3.5: enable event_video_abandon_sweep_15m (*/15) on staging",
+          "get_public_platform_flags_v1() check as anon and authenticated",
+          "T185 timing measured on staging (OQ-R114-1)",
+          "D-WEB-SERVE-1 router rehearsal only where a staging router exists, else dry-run checklist"
+        ],
+        "decisions": [
+          "D-P9-OWNER-ACCEPTANCE",
+          "D-P9R3-206-1",
+          "D-SWITCH-READ-1",
+          "D-HOST-PROFILE-1",
+          "D-COMMENT-REPORT-1",
+          "OQ-R114-1",
+          "D-WEB-SERVE-1"
+        ],
+        "brief": "pending"
+      },
+      "store_ready_20261027_records_2b": {
+        "node": "STORE-READY",
+        "status": "RULED · D-STORE-READY-2 · brief pending",
+        "pointer": "STORE-READY",
+        "at": "2026-10-27T13:42:46.000Z",
+        "date": "2026-10-27",
+        "ruled_by": "JF027-RECORDS-2b (records / acceptance session, AE track)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+        "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+        "evidence_id": "EV-JF027-RECORDS-2B-20261027",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–206",
+        "track": "D",
+        "packet": "JF027-STORE-READY (Mobile, after D-13, before build 35)",
+        "items": [
+          "D-STORE-READY-2 §B STORE-READY row (E-02 § 312g, SRP-8 legal links + Settings \"Yasal\", purpose strings x4 + locales, supportsTablet false, blocked permissions SRP-9 / SRP-10, googleServicesFile, L-20, A-25)",
+          "verified with paid_ticketing off (D-ENTITY-1 §3)"
+        ],
+        "decisions": [
+          "D-STORE-READY-2",
+          "D-ENTITY-1"
+        ],
+        "brief": "pending"
+      },
+      "s_pw_r3_20261027_records_2b": {
+        "node": "S-PW-R3",
+        "status": "RULED · D-MARKETING-1 + D-DASHBOARD-1 + R109 · brief pending",
+        "pointer": "S-PW-R3",
+        "at": "2026-10-27T13:42:46.000Z",
+        "date": "2026-10-27",
+        "ruled_by": "JF027-RECORDS-2b (records / acceptance session, AE track)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+        "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+        "evidence_id": "EV-JF027-RECORDS-2B-20261027",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–206",
+        "track": "D",
+        "packet": "JF027-S-PW-R3 (Web spw on d32e64f7: SPW-MARKETING + SPW-DASH + R109)",
+        "base": "Web spw d32e64f7 (D-SPW-OWNER-ACCEPTANCE)",
+        "items": [
+          "SPW-MARKETING (D-MARKETING-1 §B; boards W4-W6, design v1.5)",
+          "SPW-DASH (D-DASHBOARD-1 §B)",
+          "R109-1..4 + R109-6 + 66 contrast failures (D-R109-RATINGS)",
+          "D-STORE-READY-2 S-PW-R3 rows (support@, DSA fill UI -> PAYMENTS-ON per D-ENTITY-1 §4, App Store id 6763148887)",
+          "D-TICKET-CREATE-1 §2 ModulesPage reservation toggle",
+          "D-ACCENT-FILL-1 (Web)"
+        ],
+        "decisions": [
+          "D-MARKETING-1",
+          "D-DASHBOARD-1",
+          "D-WEB-SERVE-1",
+          "D-STORE-AFTER-WEB-1",
+          "D-TICKET-CREATE-1",
+          "D-TICKET-UX-1",
+          "D-ACCENT-FILL-1",
+          "D-HOST-PROFILE-1",
+          "D-SWITCH-READ-1"
+        ],
+        "brief": "pending"
+      },
+      "payments_on_20261027_records_2b": {
+        "node": "PAYMENTS-ON",
+        "status": "RULED · D-ENTITY-1 §3 · after UG + Stripe",
+        "pointer": "PAYMENTS-ON",
+        "at": "2026-10-27T13:42:46.000Z",
+        "date": "2026-10-27",
+        "ruled_by": "JF027-RECORDS-2b (records / acceptance session, AE track)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+        "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+        "evidence_id": "EV-JF027-RECORDS-2B-20261027",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–206",
+        "track": "AE",
+        "packet": "JF027-PAYMENTS-ON (after UG registration + Stripe platform verification; after Packet C)",
+        "items": [
+          "see POST_LAUNCH.md PAYMENTS-ON line"
+        ],
+        "decisions": [
+          "D-ENTITY-1",
+          "D-TICKET-CREATE-1",
+          "D-TICKET-UX-1",
+          "D-DASHBOARD-1",
+          "D-STORE-READY-2"
+        ],
+        "brief": "pending (after UG + Stripe)"
+      },
+      "records_2b_20261027_records_2b": {
+        "node": "RECORDS-2b",
+        "status": "RECORDED (P9-ACCEPT + rulings + reference files)",
+        "pointer": "S-DE-E",
+        "at": "2026-10-27T13:42:46.000Z",
+        "date": "2026-10-27",
+        "ruled_by": "JF027-RECORDS-2b (records / acceptance session, AE track)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+        "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+        "evidence_id": "EV-JF027-RECORDS-2B-20261027",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–206",
+        "track": "AE",
+        "packet": "JF027-RECORDS-2b (records / acceptance session)",
+        "brief": "C:/dev/jf-briefs/RECORDS-2b.md",
+        "brief_sha256": "73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D",
+        "decisions": [
+          "D-P9-OWNER-ACCEPTANCE",
+          "D-G6-MINIMUMS-18",
+          "OQ-R114-1",
+          "D-R113-3-LEDGER-HASH-CORRECTION",
+          "D-R112-RATINGS",
+          "D-OQ-R112-1",
+          "D-OQ-R112-2",
+          "D-P9R3-206-1",
+          "D-SWITCH-READ-1",
+          "D-HOST-PROFILE-1",
+          "D-R113-RATINGS",
+          "D-OQ-R113-1",
+          "D-COMMENT-REPORT-1",
+          "D-R114-RATINGS",
+          "D-REVIEW-ACCEPTED-HEAD-1",
+          "D-PROOF-HEAD-DOCS-ONLY-1",
+          "OQ-P9-R3-1",
+          "OQ-P9-R3-2",
+          "P9-R3-DEVIATIONS-ACCEPTED",
+          "OQ-P9-R4-1",
+          "REVIEW-114-EDGE-BEHAVIOURAL",
+          "OQ-P9-R4-2",
+          "OQ-P9-R4-3",
+          "OQ-P9-R4-4",
+          "REVIEW-114-028E-133-TIMING",
+          "D-ENTITY-1",
+          "D-LEGAL-ROUTE-1",
+          "D-STORE-READY-2",
+          "D-TICKET-CREATE-1",
+          "D-TICKET-UX-1",
+          "D-MARKETING-1",
+          "D-WEB-SERVE-1",
+          "D-STORE-AFTER-WEB-1",
+          "D-DASHBOARD-1",
+          "D-ENTRY-1",
+          "D-ACCENT-FILL-1",
+          "D-DESIGN-D13-V1-5",
+          "D-13-ADDENDUM-A1",
+          "D-13-ADDENDUM-A2",
+          "D-13-REVIEW-115",
+          "D-13-COMMENT-KIND-FALLBACK",
+          "D-REFERENCE-FILES-2",
+          "OQ-TC-1",
+          "OQ-TC-2",
+          "OQ-TU-1",
+          "OQ-TU-2",
+          "OQ-R113-1"
+        ],
+        "already_recorded": [],
+        "not_found": [],
+        "extra": [
+          "D-13-COMMENT-KIND-FALLBACK",
+          "OQ-TC-1",
+          "OQ-TC-2",
+          "OQ-TU-1",
+          "OQ-TU-2",
+          "OQ-R113-1"
+        ],
+        "owner_pending": [
+          "OQ-TC-1",
+          "OQ-TC-2",
+          "OQ-TU-1",
+          "OQ-TU-2"
+        ],
+        "reference_files": "docs/reference/ +7 (+ v10 kept, D-13-DISPOSITIONS v12, INDEX appended)",
+        "post_launch_added": [
+          "PAYMENTS-ON",
+          "REPORTS-AUTORESOLVE-1",
+          "TABLET-1",
+          "UGC-FILTER-1",
+          "LEGAL-REVIEW-1",
+          "OQ-P9-R4-3",
+          "MOBILE-PRODUCTS-1",
+          "OQ-P9-R1-3 (status)"
+        ],
+        "untouched_10_status": {
+          "10_Status/CurrentStatus.md": "2DEBF341F98FB48E1C9024957E036C22E12011D65F6885E4AF0BF1E887C23D27",
+          "10_Status/Item10AccountDeletionDataRetentionCloseout.md": "AC4C48B01A7898ED8B333AD3CE2B813ABA3EBF07EEDF823F8505CB08A27DBBB9",
+          "10_Status/Wave01NonVideoProductionPartialState.md": "DB49810B7E1A250E43DEADA1F12E594E5F11A7CF467B62586BC99F2791145ECF",
+          "10_Status/Wave01ScopedReleaseProjectionFreeze.md": "22FE17C7EDA374CD948706A92D097468A0E50B6AB80FBDE09937A70AA31426BD"
+        },
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027"
       }
     },
     {
@@ -108673,7 +108975,7 @@
         {
           "gate": "G6",
           "migrations": "client minimums; every earlier gate for 121-159",
-          "proof": "Platform: Packet C Platform head >= p8 c14254f6 (p8 branch, P8-LIVE + R1 + Owner addendum 1 A1 / A2: #45-#204 = the accepted P67 code head c329d852 + the answers commit 5badfa81 + migration 204 20270221120000 SHA-256 DEBD1019ED6903A71A108EC69EC177DEAF2D171FCC2D199633691B33BB503F69 and the runbook; D-P8-OWNER-ACCEPTANCE); integration into final-integrated-platform-v1 is a Packet C step, Web >= d32e64f7 (spw branch, S-PW + R1 + R2 on D-5 5e255284; D-SPW-OWNER-ACCEPTANCE; S-PW-R3 follows after P9; integration into final-integrated-web-v1 is a Packet C step), Mobile >= 5d781858 (d10 branch, D-10 on D-8-R4 eacef31d; reviews 96 / 97 PASS; D-10-OWNER-ACCEPTANCE, recorded at RECORDS-1; the D-12 chain 6ff3f10c -> f3c7cd63 -> 3eccd110 is not accepted (REPAIRED · awaiting D-13); the store build is cut from the accepted D-13 head; build 34 from 3eccd110 is for the internal TestFlight only; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
+          "proof": "Platform: Packet C Platform head >= p9 0619e58a (p9 branch, P9 + R1 + R2 + R3 + R4 with addenda on the accepted P8 head c14254f6: #45-#206 = #45-#204 of c14254f6 + migration 205 20270222120000 SHA-256 306756696D510E38C34A341EDA2EDB712B98B4D2E34B6F3CA8BB88879C1836AA + migration 206 20270223120000 SHA-256 5366FFD862B69083889251FFA69DF117AA180CD0B7828A4F0C3FEA50498C6D6B and the runbook (3.5 jobs created disabled incl. event_video_abandon_sweep_15m; 028E state:206 133 / 0 / 2 / 1); D-P9-OWNER-ACCEPTANCE; supersedes p8 c14254f6); integration into final-integrated-platform-v1 is a Packet C step, Web >= d32e64f7 (spw branch, S-PW + R1 + R2 on D-5 5e255284; D-SPW-OWNER-ACCEPTANCE; S-PW-R3 follows after P9; integration into final-integrated-web-v1 is a Packet C step), Mobile >= 5d781858 (d10 branch, D-10 on D-8-R4 eacef31d; reviews 96 / 97 PASS; D-10-OWNER-ACCEPTANCE, recorded at RECORDS-1; the D-12 chain 6ff3f10c -> f3c7cd63 -> 3eccd110 is not accepted (REPAIRED · awaiting D-13); the store build is cut from the accepted D-13 head; build 34 from 3eccd110 is for the internal TestFlight only; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
           "owner_amendment_d3b": "D-D3B-REACCEPTANCE-SCOPE-NOTE: minimums unchanged; F027-WEB-P1 (EventDetailPage.tsx:298) is not part of this reacceptance, routed to a separate Web pass before Ring 3",
           "owner_amendment_ring3": "D-G6-CLIENT-MINIMUMS-2: minimums move from Web ab3ee1c2 / Mobile cf257dc6 to Web 51a05cc0 / Mobile ae43f377 (F027-WEB-P1 fix + Packet A2 included)",
           "status": "NOT_DONE",
@@ -108712,7 +109014,9 @@
           "proof_before_20261023_p67_accept": "Platform: train #45-#201 >= 53a8d79a (p7 branch, P7 + R1 + R2 + R3, re-pinned on Baseline V4); 202 >= 6ed3da7e (p6 branch, P6 + R1, migration 202; D-P6-OWNER-ACCEPTANCE); the Packet C Platform head is the P67-MERGE head (pending; no single Platform head yet carries both; integration into final-integrated-platform-v1 is a Packet C step), Web >= 5e255284 (d5 branch; integration into final-integrated-web-v1 is a Packet C step), Mobile >= 5d781858 (d10 branch, D-10 on D-8-R4 eacef31d; review 97 PASS; acceptance recorded at S-DE-C; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
           "owner_amendment_p67_accept": "D-G6-MINIMUMS-16 (with D-P67-OWNER-ACCEPTANCE; supersedes D-G6-MINIMUMS-15): Platform code head = p67 c329d852 + the answers commit 5badfa81 (train #45-#201, 202, 203 and the runbook in one head); the Packet C Platform head = the accepted P8-LIVE head (pending); Mobile -> f3c7cd63 on review 105 PASS and Web -> 5914f490 (S-PW), both recorded at the S-DE-C rulings session (the leaf keeps 5d781858 / 5e255284 until then). G6 stays NOT_DONE.",
           "proof_before_20261024_records_1": "Platform: code head for #45-#203 + runbook >= p67 c329d852 + the answers commit 5badfa81 (p67 branch, P67-MERGE + R1 + R2: the re-pinned train #45-#201 of p7 53a8d79a, 202 of p6 6ed3da7e edited in place, 203; D-P67-OWNER-ACCEPTANCE); the Packet C Platform head is the accepted P8-LIVE head (pending; built on this one; integration into final-integrated-platform-v1 is a Packet C step), Web >= 5e255284 (d5 branch; -> 5914f490 (S-PW) per D-G6-MINIMUMS-16, recorded at the S-DE-C rulings session; integration into final-integrated-web-v1 is a Packet C step), Mobile >= 5d781858 (d10 branch, D-10 on D-8-R4 eacef31d; review 97 PASS; acceptance recorded at S-DE-C; -> f3c7cd63 (d12) on review 105 PASS per D-G6-MINIMUMS-16, recorded at the S-DE-C rulings session; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
-          "owner_amendment_records_1": "D-G6-MINIMUMS-17 (with D-P8-OWNER-ACCEPTANCE, D-SPW-OWNER-ACCEPTANCE, D-10-OWNER-ACCEPTANCE; supersedes D-G6-MINIMUMS-16): Platform = p8 c14254f6, the Packet C Platform head (#45-#204); Web = d32e64f7; Mobile = 5d781858 (the store build from the accepted D-13 head); Packet C head = P8 accepted. The D-12 chain does not move the Mobile line (review 107 REPAIR_REQUIRED; routed to D-13). G6 stays NOT_DONE."
+          "owner_amendment_records_1": "D-G6-MINIMUMS-17 (with D-P8-OWNER-ACCEPTANCE, D-SPW-OWNER-ACCEPTANCE, D-10-OWNER-ACCEPTANCE; supersedes D-G6-MINIMUMS-16): Platform = p8 c14254f6, the Packet C Platform head (#45-#204); Web = d32e64f7; Mobile = 5d781858 (the store build from the accepted D-13 head); Packet C head = P8 accepted. The D-12 chain does not move the Mobile line (review 107 REPAIR_REQUIRED; routed to D-13). G6 stays NOT_DONE.",
+          "proof_before_20261027_records_2b": "Platform: Packet C Platform head >= p8 c14254f6 (p8 branch, P8-LIVE + R1 + Owner addendum 1 A1 / A2: #45-#204 = the accepted P67 code head c329d852 + the answers commit 5badfa81 + migration 204 20270221120000 SHA-256 DEBD1019ED6903A71A108EC69EC177DEAF2D171FCC2D199633691B33BB503F69 and the runbook; D-P8-OWNER-ACCEPTANCE); integration into final-integrated-platform-v1 is a Packet C step, Web >= d32e64f7 (spw branch, S-PW + R1 + R2 on D-5 5e255284; D-SPW-OWNER-ACCEPTANCE; S-PW-R3 follows after P9; integration into final-integrated-web-v1 is a Packet C step), Mobile >= 5d781858 (d10 branch, D-10 on D-8-R4 eacef31d; reviews 96 / 97 PASS; D-10-OWNER-ACCEPTANCE, recorded at RECORDS-1; the D-12 chain 6ff3f10c -> f3c7cd63 -> 3eccd110 is not accepted (REPAIRED · awaiting D-13); the store build is cut from the accepted D-13 head; build 34 from 3eccd110 is for the internal TestFlight only; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
+          "owner_amendment_records_2b": "D-G6-MINIMUMS-18 (with D-P9-OWNER-ACCEPTANCE; supersedes D-G6-MINIMUMS-17): Platform = p9 0619e58a, the Packet C Platform head (#45-#206), superseding p8 c14254f6; Web = d32e64f7 (unchanged; S-PW-R3 pending); Mobile = 5d781858 (unchanged; D-13 in flight -> D-13-ACCEPT after review 115); Packet C head = P9 accepted. G6 stays NOT_DONE."
         },
         {
           "gate": "G7",
@@ -143550,6 +143854,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 114 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-114 verdict PASS on JF027-P9-R4 (Platform p9 0619e58a); the P9 node only (D-LEDGER-POINTERS-1), AE / global / S / D pointers kept; JF-CLOSE-015 untouched; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-206."
+    },
+    {
+      "at": "2026-10-27T13:42:46.000Z",
+      "kind": "JF027_RECORDS_2B_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief, RECORDS SESSION): D-P9-OWNER-ACCEPTANCE, D-G6-MINIMUMS-18, OQ-R114-1, D-R113-3-LEDGER-HASH-CORRECTION, D-R112-RATINGS, D-OQ-R112-1, D-OQ-R112-2, D-P9R3-206-1, D-SWITCH-READ-1, D-HOST-PROFILE-1, D-R113-RATINGS, D-OQ-R113-1, D-COMMENT-REPORT-1, D-R114-RATINGS, D-REVIEW-ACCEPTED-HEAD-1, D-PROOF-HEAD-DOCS-ONLY-1, OQ-P9-R3-1, OQ-P9-R3-2, P9-R3-DEVIATIONS-ACCEPTED, OQ-P9-R4-1, REVIEW-114-EDGE-BEHAVIOURAL, OQ-P9-R4-2, OQ-P9-R4-3, OQ-P9-R4-4, REVIEW-114-028E-133-TIMING, D-ENTITY-1, D-LEGAL-ROUTE-1, D-STORE-READY-2, D-TICKET-CREATE-1, D-TICKET-UX-1, D-MARKETING-1, D-WEB-SERVE-1, D-STORE-AFTER-WEB-1, D-DASHBOARD-1, D-ENTRY-1, D-ACCENT-FILL-1, D-DESIGN-D13-V1-5, D-13-ADDENDUM-A1, D-13-ADDENDUM-A2, D-13-REVIEW-115, D-13-COMMENT-KIND-FALLBACK, D-REFERENCE-FILES-2, OQ-TC-1, OQ-TC-2, OQ-TU-1, OQ-TU-2, OQ-R113-1",
+      "reason": "P9 Owner acceptance (new accepted-head leaf on the P9 node); G6 proof leaf per D-G6-MINIMUMS-18 (the only G6 proof change) + amendment leaf; R113-3 correction keys; superseded_by / resolved_by / note keys on D-G6-MINIMUMS-17, D-DESIGN-D13-V1-4, OQ-P9-R1-3, D-REFERENCE-FILES-1; new nodes s_de_e_20261027_records_2b, store_ready_20261027_records_2b, s_pw_r3_20261027_records_2b, payments_on_20261027_records_2b, records_2b_20261027_records_2b; accepted_in notes; AE -> S-DE-E, D scope refreshed; global / S and execution_checkpoint unchanged; no task status change; PRODUCTION NOT_APPLIED for migrations 121–206."
     }
   ],
   "delegated_decision_policy": {
@@ -163026,7 +163340,8 @@
       "track": "AE",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-1-20261024/TASK_RECORD_JF027_RECORDS_1.md",
       "record_sha256": "6B217B12747556A5D51EFA8C4D5378AC2345F15E5194242ABA10E9DE28B1DE8F",
-      "supersedes": "D-G6-MINIMUMS-16"
+      "supersedes": "D-G6-MINIMUMS-16",
+      "superseded_by_20261027_records_2b": "D-G6-MINIMUMS-18 (recorded 2026-10-27, RECORDS-2b): Platform p9 0619e58a (Packet C head, supersedes p8 c14254f6), Web d32e64f7, Mobile 5d781858"
     },
     {
       "id": "D-OQ-D8-BATCH-1",
@@ -164649,7 +164964,8 @@
       "track": "AE",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2a-20261025/TASK_RECORD_JF027_RECORDS_2A.md",
       "record_sha256": "E3F9EC02D39F8B89BF41E70134D0C1CB1D005AB1EE7800802B2DA60B225231A0",
-      "owner_pending": "P9-ACCEPT"
+      "owner_pending": "P9-ACCEPT",
+      "resolved_by_20261027_records_2b": "D-P9-OWNER-ACCEPTANCE (recorded 2026-10-27, RECORDS-2b): label trims accepted as shipped (the Owner reviewed the 80-key list in D-13's picker; no label change); status leaf left as written"
     },
     {
       "id": "D-R111-RATINGS",
@@ -164936,7 +165252,8 @@
       "spec_version": "v1.4",
       "boards": 14,
       "supersedes": "D-DESIGN-D13 (v1.3)",
-      "package_dir": "C:/dev/joinfolk-audits/design/jf027-d13-20261024"
+      "package_dir": "C:/dev/joinfolk-audits/design/jf027-d13-20261024",
+      "superseded_by_20261027_records_2b": "D-DESIGN-D13-V1-5 (recorded 2026-10-27, RECORDS-2b): zip 15913246AC0CFB64BD9776D8EC8F66CBB36F7D993635AA3392E75A0D91055EB2, spec AC880969EC60B8AAE080FB1E455D5A2C294E7617A724348FF3FB2EE0DFD03148, 17 boards; supersedes v1.4"
     },
     {
       "id": "D-REVENUE-MODEL-1",
@@ -164983,7 +165300,8 @@
         "D13-INVENTORY-7.md",
         "D13-INVENTORY-8.md",
         "D13-INVENTORY-9.md"
-      ]
+      ],
+      "note_20261027_records_2b": "D-REFERENCE-FILES-2 (recorded 2026-10-27, RECORDS-2b): docs/reference/D-13-DISPOSITIONS.md replaced by v12 (SHA-256 727663439669CCF90DE77B39465FB645EAEC1693A1A4C51A1E43021B176CE9F5); the v10 copy is kept as D-13-DISPOSITIONS.v10.md (SHA-256 B64533288022B8FE2A3E7077F0FC7258CDD272B31585835E072EC27C5BA07C42)"
     },
     {
       "id": "D-027-P9-REVIEW113",
@@ -165039,6 +165357,738 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review114-20261027/INDEPENDENT_REVIEW_114.md"
+    },
+    {
+      "id": "D-P9-OWNER-ACCEPTANCE",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 16; review114-20261027/INDEPENDENT_REVIEW_114.md line 9; review114-20261027/BRIDGE_R114.txt lines 11-13, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 16, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim:\n1. **D-P9-OWNER-ACCEPTANCE** — P9 (+R1, R2, R3, R4; addenda A1–A5, P9-R2 A1, P9-R3 A1/A2, P9-R4 A1) accepted at Platform p9 **`0619e58a`** = **the Packet C Platform head** (#45–#206; 205 `30675669…`, 206 `5366FFD8…0C3FEA50498C6D6B`; runbook incl. 3.5 jobs 15m/disabled, 028E state:206 = 133/0/2/1). Reviews 110–113 repairs re-verified in 114 (quote the PASS line). Carried: R114-1 (193-suite two-line test fix) → next Platform packet; R114-3 / OQ-R114-1 (T185 timing on a loaded machine) → **no re-run for acceptance** (D-R108-RATINGS already treats T185 as noise for Packet C; S-DE-E measures it on staging); OQ-P9-R4-2 (comment delete does not resolve reports) → runbook Ops line + POST_LAUNCH `REPORTS-AUTORESOLVE-1`; OQ-P9-R4-3 → P10; OQ-P9-R4-4 → intended behaviour; OQ-R112-2 → P10; OQ-P9-R1-3 label trims → **accepted as shipped** (Owner reviewed the 80-key list in D-13's picker; no label change).\nFrom `review114-20261027/INDEPENDENT_REVIEW_114.md` line 9 (SHA-256 9D5A201AA8362C68FC5C01016FEC1BF93441D3AC15EE9AB54E87244CCF27C287), verbatim:\n**Verdict: PASS.** Findings: P1 0 · P2 0 · P3 1 · P4 2 (`FINDINGS_114.md`).\nFrom `review114-20261027/BRIDGE_R114.txt` lines 11-13 (SHA-256 D0BE41E468F4172A47323A22A427B3184D0C9EE6C563BDF81A7E2300E605CF1D), verbatim:\nfindings: P1 0 P2 0 P3 1 P4 2 | ids R114-1..3\nopen_questions: OQ-R114-1 (+ OQ-P9-R4-1..4 per Owner)\nverdict: PASS\nRecorder's note (not Owner text): reviews 110-113 repairs: R110 by P9-R1, R111 by P9-R2, R112 by P9-R3 (re-verified in review 113), R113-1..3 by P9-R4 (re-verified in review 114: R113-1 / R113-2 / R113-3 \"holds\"); R113-4 (P4) is D-13's (D-R113-RATINGS). OQ-P9-R1-3 is resolved by this acceptance (\"accepted as shipped\"); its ledger entry gets a resolved_by note, the id is not re-recorded.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "platform_accepted_head": "0619e58a1105c99425778cb884a74408f5f4e42c",
+      "packet_c_platform_head": "0619e58a1105c99425778cb884a74408f5f4e42c",
+      "supersedes_packet_c_head": "p8 c14254f6 (D-P8-OWNER-ACCEPTANCE)",
+      "migration_205_sha256": "306756696D510E38C34A341EDA2EDB712B98B4D2E34B6F3CA8BB88879C1836AA",
+      "migration_206_sha256": "5366FFD862B69083889251FFA69DF117AA180CD0B7828A4F0C3FEA50498C6D6B",
+      "preflight_028e_state_206": "133 / 0 / 2 / 1",
+      "runbook_3_5": "jobs created disabled (15 min sweep event_video_abandon_sweep_15m); enable lines for S-DE-E",
+      "carried": {
+        "R114-1": "P3: 193-suite two-line test fix -> next Platform packet (recorded expectation \"193 suite 43/2 until fixed\")",
+        "R114-3 / OQ-R114-1": "no re-run for acceptance (D-R108-RATINGS treats T185 as noise for Packet C; S-DE-E measures it on staging)",
+        "OQ-P9-R4-2": "runbook Ops line (next Platform packet; the repo is read-only here) + POST_LAUNCH REPORTS-AUTORESOLVE-1",
+        "OQ-P9-R4-3": "P10",
+        "OQ-P9-R4-4": "intended behaviour",
+        "OQ-R112-2": "P10",
+        "OQ-P9-R1-3": "accepted as shipped (no label change)"
+      }
+    },
+    {
+      "id": "D-G6-MINIMUMS-18",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 17, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 17, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim:\n2. **D-G6-MINIMUMS-18** — Platform **`0619e58a`** (Packet C head, supersedes `c14254f6`), Web `d32e64f7` (unchanged; S-PW-R3 pending), Mobile `5d781858` (unchanged; D-13 in flight → D-13-ACCEPT after review 115).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "supersedes": "D-G6-MINIMUMS-17",
+      "platform": "0619e58a1105c99425778cb884a74408f5f4e42c",
+      "web": "d32e64f7",
+      "mobile": "5d781858"
+    },
+    {
+      "id": "OQ-R114-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 16 (clause); review114-20261027/FINDINGS_114.md line 33, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 16, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nR114-3 / OQ-R114-1 (T185 timing on a loaded machine) → **no re-run for acceptance** (D-R108-RATINGS already treats T185 as noise for Packet C; S-DE-E measures it on staging)\nFrom `review114-20261027/FINDINGS_114.md` line 33 (SHA-256 E57512EB32AA7CA36EC6D37178AA63850E170D50B92F8665B853290FF1D7E5A8), verbatim:\n## R114-3 (P4) — T185 plan-stamp timing over budget on this review host (under load; not attributable to P9-R4)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "answers": "OQ-R114-1 (T185 timing re-run: no)"
+    },
+    {
+      "id": "D-R113-3-LEDGER-HASH-CORRECTION",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 18; review113-20261027/FINDINGS_113.md line 45; review113-20261027/logs/OWNER_NOTE_R113_1.txt line 6, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 18, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim:\n3. **Ledger hash correction** (R113-3): the P9-R3 entry carries the final record hash `A43DA284…` (append a correction line; never rewrite).\nFrom `review113-20261027/FINDINGS_113.md` line 45 (SHA-256 1860EDE49FA3939FEE5544DA171F12290CC5B6E83D7FDB3B4C2D4EDD7168DABF), verbatim:\n## R113-3 (P3) — the ledger carries the record's pre-§9 SHA-256, not the hash of the record as committed\nFrom `review113-20261027/logs/OWNER_NOTE_R113_1.txt` line 6 (SHA-256 9706E6B7704E1FE1D0502A79A540FC5BA6D2D58E43F1E667BB1B6AA63B7B3483), verbatim:\n- Ledger hash P3 accepted; RECORDS-2b corrects the ledger to the final record hash.\nRecorder's note (not Owner text): id chosen by the recorder for the brief's item 3; the P9-R3 entry and node keep record_sha256 57C203C55204839E541DD57D5A216891FA50B95D64E4D5D817AACF620AC8A92D (pre-§9) as written; a correction key carrying A43DA2846184F82FC7CF324ED0A3BACA1B5C1EB3EC7E6B9D84155319AD73AEAE is added beside each, and DECISIONS.md gets a correction line. Nothing is rewritten.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "corrects": "p9_repaired_20261027_p9r3",
+      "record_sha256_ledger": "57C203C55204839E541DD57D5A216891FA50B95D64E4D5D817AACF620AC8A92D",
+      "record_sha256_final": "A43DA2846184F82FC7CF324ED0A3BACA1B5C1EB3EC7E6B9D84155319AD73AEAE"
+    },
+    {
+      "id": "D-R112-RATINGS",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 21 (clause); P9-R3.md line 8, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nD-R112-RATINGS, D-OQ-R112-1, D-OQ-R112-2 (RECORDS-2a \"not found\", now in `P9-R3.md`)\nFrom `P9-R3.md` line 8 (SHA-256 6A1599F547F4D5E70343BC40461B4A27E5E89E8B8B33D48DA8D34D0536153009), verbatim:\n- **D-R112-RATINGS** (pending-record): review 112 ratings accepted as given — R112-1 P2, R112-2 P3, R112-3 P3, R112-4 P4, R112-5 P4. All five are fixed here (P4s are cheap).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785"
+    },
+    {
+      "id": "D-OQ-R112-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 21 (clause); P9-R3.md line 10, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nD-R112-RATINGS, D-OQ-R112-1, D-OQ-R112-2 (RECORDS-2a \"not found\", now in `P9-R3.md`)\nFrom `P9-R3.md` line 10 (SHA-256 6A1599F547F4D5E70343BC40461B4A27E5E89E8B8B33D48DA8D34D0536153009), verbatim:\n- **D-OQ-R112-1** (pending-record): a manager publishing a draft that has **no stored snapshot** is refused with the existing publish refusal reason for a missing cover (use the code D-CREATE-1 §20 already assigns; if none exists, `COVER_REQUIRED`). The owner must set the cover first. The owner's own publish is unchanged.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "refusal_code": "COVER_REQUIRED"
+    },
+    {
+      "id": "D-OQ-R112-2",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 21 (clause); P9-R3.md line 11, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nD-R112-RATINGS, D-OQ-R112-1, D-OQ-R112-2 (RECORDS-2a \"not found\", now in `P9-R3.md`)\nFrom `P9-R3.md` line 11 (SHA-256 6A1599F547F4D5E70343BC40461B4A27E5E89E8B8B33D48DA8D34D0536153009), verbatim:\n- **D-OQ-R112-2** (pending-record): staff changes are not audited on drafts or published Events today; this is **not** changed in P9-R3 — add it to the P10 list in the record (`OQ-R112-2 → P10`).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "post_launch": "OQ-R112-2 (P10; line exists since RECORDS-2a)"
+    },
+    {
+      "id": "D-P9R3-206-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 21 (clause); p9-r3-20261026/logs/OWNER_RULINGS_SESSION.txt line 1; p9-r3-20261026/logs/OWNER_RULINGS_SESSION.txt lines 3-5; REVIEW-113.md line 7 (clause), verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nD-P9R3-206-1, D-SWITCH-READ-1, D-HOST-PROFILE-1, D-R113-RATINGS, D-OQ-R113-1, P9-R4 addendum A1 (`D-COMMENT-REPORT-1`), D-R114-RATINGS (R114-1 P3 carried, R114-2 P4, R114-3 P4), review 113/114 Step 0 answers (proof-head-docs-only rule, Mobile-at-accepted-head rule → record as **D-REVIEW-ACCEPTED-HEAD-1**: reviewers read other repos only at their accepted heads).\nFrom `p9-r3-20261026/logs/OWNER_RULINGS_SESSION.txt` line 1 (SHA-256 DB8266FF7DD8458741CD456262A8FF17284FBD1E810B20466D0C20E2ADD9B8C4), verbatim:\nJF027-P9-R3 session, 2026-10-26 / 27 (pending-record; recorded at P9-ACCEPT). Verbatim as received in the session.\nFrom `p9-r3-20261026/logs/OWNER_RULINGS_SESSION.txt` lines 3-5 (SHA-256 DB8266FF7DD8458741CD456262A8FF17284FBD1E810B20466D0C20E2ADD9B8C4), verbatim:\n[1] The implementer stopped before any change: the brief's section 2 item 5 (ADD1, migration 206: a table \"exactly as record 6b\", completed_at, 24 h, abandoned, deleting the reference row, job video_uploads_abandon_sweep_1h 0 * * * *) conflicted with D-CREATE-1 section 20 C05 as recorded in DECISIONS.md (event_video_assets_v1 upload_pending > 2 h -> failed, events.poster_video_status -> failed, job event_video_abandon_sweep_15m every 15 minutes, the Edge create_upload refusal) and with record 6b, which defines no table; the Owner was asked which spec 206 follows. Answer:\n\nOwner ruling D-P9R3-206-1: migration 206 follows D-CREATE-1 §20 C05 as recorded in DECISIONS.md, not the brief's item 5 wording (the brief's table/columns/24 h/hourly text was wrong; DECISIONS wins). So: event_video_assets_v1 rows in upload_pending older than 2 h → failed, and events.poster_video_status → failed; job event_video_abandon_sweep_15m (*/15), created disabled, runbook 3.5 enable line. Include the Edge create_upload refusal (upload_pending < 2 h for the same Event refused unless replace=true) in this packet: one declared edge-function change (event-video-stream), functions frozen set 84 → state the delta. Commit budget 5 → 6. Record the brief/ruling conflict as deviation 1.\nFrom `REVIEW-113.md` line 7 (SHA-256 B18FF9B9242F9FF0934BD79F25F17260F5B69189DAE50D646276473519270FE8), verbatim clause:\n**D-P9R3-206-1** (206 follows D-CREATE-1 C05: `event_video_assets_v1` `upload_pending` > 2 h → `failed` + `events.poster_video_status = failed`; job `event_video_abandon_sweep_15m` created disabled; Edge `create_upload` refuses a second upload < 2 h unless `replace=true`; commit budget 6)\nRecorder's note (not Owner text): the brief says the session messages are quoted in the P9-R3 record §6; the P9-R3 record §2 points to `logs/OWNER_RULINGS_SESSION.txt` (listed in its SHA256_EVIDENCE.txt), quoted here.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785"
+    },
+    {
+      "id": "D-SWITCH-READ-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 21 (clause); p9-r3-20261026/logs/OWNER_RULINGS_SESSION.txt line 6; REVIEW-113.md line 7 (clause); D-DASHBOARD-1.md line 8, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nD-SWITCH-READ-1, D-HOST-PROFILE-1, D-R113-RATINGS, D-OQ-R113-1, P9-R4 addendum A1 (`D-COMMENT-REPORT-1`), D-R114-RATINGS (R114-1 P3 carried, R114-2 P4, R114-3 P4), review 113/114 Step 0 answers (proof-head-docs-only rule, Mobile-at-accepted-head rule → record as **D-REVIEW-ACCEPTED-HEAD-1**: reviewers read other repos only at their accepted heads).\nFrom `p9-r3-20261026/logs/OWNER_RULINGS_SESSION.txt` line 6 (SHA-256 DB8266FF7DD8458741CD456262A8FF17284FBD1E810B20466D0C20E2ADD9B8C4), verbatim:\nOwner addendum A1 (D-SWITCH-READ-1): add a host/anon-readable RPC get_public_platform_flags_v1() returning jsonb {paid_ticketing: bool} (SECURITY DEFINER, stable, no args, reads the same source as the Ops read; no other flags). Consumers: Dashboard (S-PW-R3) and Mobile (D-13) hide ticket surfaces when false. Contract row in P9_SERVER_CONTRACTS.md; 028E pin; plant \"RPC exposes a second flag\" caught. Same migration 206, same proof. PRODUCTION NOT_APPLIED for migrations 121–206.\nFrom `REVIEW-113.md` line 7 (SHA-256 B18FF9B9242F9FF0934BD79F25F17260F5B69189DAE50D646276473519270FE8), verbatim clause:\n**D-SWITCH-READ-1** (A1: `get_public_platform_flags_v1() → {paid_ticketing}` only)\nFrom `D-DASHBOARD-1.md` line 8 (SHA-256 10C1A4AD1FF0A02F9C6C07AD8F5AC09957008E218C90870EEE5DF1EA8FF38525), verbatim:\n| DI-1 | Platform adds `get_public_platform_flags_v1() → {paid_ticketing}` (P9-R3 addendum A1, D-SWITCH-READ-1). Dashboard reads it once per session (react-query, 60 s); missing RPC = `false`. No build-time flag. |",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785"
+    },
+    {
+      "id": "D-HOST-PROFILE-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 21 (clause); p9-r3-20261026/logs/OWNER_RULINGS_SESSION.txt lines 8-10; REVIEW-113.md line 7 (clause); D-DASHBOARD-1.md line 13, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nD-HOST-PROFILE-1, D-R113-RATINGS, D-OQ-R113-1, P9-R4 addendum A1 (`D-COMMENT-REPORT-1`), D-R114-RATINGS (R114-1 P3 carried, R114-2 P4, R114-3 P4), review 113/114 Step 0 answers (proof-head-docs-only rule, Mobile-at-accepted-head rule → record as **D-REVIEW-ACCEPTED-HEAD-1**: reviewers read other repos only at their accepted heads).\nFrom `p9-r3-20261026/logs/OWNER_RULINGS_SESSION.txt` lines 8-10 (SHA-256 DB8266FF7DD8458741CD456262A8FF17284FBD1E810B20466D0C20E2ADD9B8C4), verbatim:\n[2] Received while working:\n\nOwner addendum A2 (D-HOST-PROFILE-1, from D-DASHBOARD-1 DI-6): in migration 206 add additive columns hosts.cover_url text null, hosts.city text null, and RPC update_host_public_profile_v1(p_host_id uuid, p_display_name text, p_bio text, p_avatar_url text, p_cover_url text, p_city text) — caller must be the host owner or a Host manager; length limits (display_name ≤ 60, bio ≤ 500, city ≤ 80); URLs must be storage paths/https; writes only these five columns (legal fields untouched); audit row. Contract row in P9_SERVER_CONTRACTS.md (consumers: S-PW-R3 Settings › Organizatör, W1 page); 028E pin; plants: non-owner write caught, legal field write via this RPC caught. Same migration, same proof, commit budget stays 6. PRODUCTION NOT_APPLIED for migrations 121–206.\nFrom `REVIEW-113.md` line 7 (SHA-256 B18FF9B9242F9FF0934BD79F25F17260F5B69189DAE50D646276473519270FE8), verbatim clause:\n**D-HOST-PROFILE-1** (A2: `hosts.cover_url`, `hosts.city`, `update_host_public_profile_v1` five columns, owner/manager, lengths, audit; legal fields untouched)\nFrom `D-DASHBOARD-1.md` line 13 (SHA-256 10C1A4AD1FF0A02F9C6C07AD8F5AC09957008E218C90870EEE5DF1EA8FF38525), verbatim:\n| DI-6 | **P9-R3 addendum A2 (D-HOST-PROFILE-1)**: additive columns `hosts.cover_url text`, `hosts.city text`; RPC `update_host_public_profile_v1(p_host_id, p_display_name, p_bio, p_avatar_url, p_cover_url, p_city)` (owner or Host manager; validation lengths; audit row); contract row; 028E pin; plants (non-owner write caught; legal fields untouched). S-PW-R3 builds the Settings › Organizatör edit form; W1 renders what exists (cover optional). |",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "amended_by": "D-OQ-R113-1 (updated_at only on a change)"
+    },
+    {
+      "id": "D-R113-RATINGS",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 21 (clause); P9-R4.md line 8, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nD-R113-RATINGS, D-OQ-R113-1, P9-R4 addendum A1 (`D-COMMENT-REPORT-1`), D-R114-RATINGS (R114-1 P3 carried, R114-2 P4, R114-3 P4), review 113/114 Step 0 answers (proof-head-docs-only rule, Mobile-at-accepted-head rule → record as **D-REVIEW-ACCEPTED-HEAD-1**: reviewers read other repos only at their accepted heads).\nFrom `P9-R4.md` line 8 (SHA-256 00091B75C616B97094B275488C3B06C14E77B5A8449EDCBA6E36890B92355AF4), verbatim:\n- **D-R113-RATINGS** (pending-record): R113-1 P2, R113-2 P3, R113-3 P3, R113-4 P4 — accepted as given; R113-1/2/3 fixed here, R113-4 is D-13's.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785"
+    },
+    {
+      "id": "D-OQ-R113-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 21 (clause); P9-R4.md line 9, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nD-OQ-R113-1, P9-R4 addendum A1 (`D-COMMENT-REPORT-1`), D-R114-RATINGS (R114-1 P3 carried, R114-2 P4, R114-3 P4), review 113/114 Step 0 answers (proof-head-docs-only rule, Mobile-at-accepted-head rule → record as **D-REVIEW-ACCEPTED-HEAD-1**: reviewers read other repos only at their accepted heads).\nFrom `P9-R4.md` line 9 (SHA-256 00091B75C616B97094B275488C3B06C14E77B5A8449EDCBA6E36890B92355AF4), verbatim:\n- **D-OQ-R113-1** (pending-record): `update_host_public_profile_v1` sets `hosts.updated_at = now()` **only when at least one of the five columns actually changes**; a no-op call writes **no** audit row and leaves `updated_at` untouched (returns ok with `changed_fields = []`).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "answers": "OQ-R113-1 (review 113) and OQ-P9-R3-2"
+    },
+    {
+      "id": "D-COMMENT-REPORT-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 21 (clause); p9-r4-20261027/logs/OWNER_ADDENDUM_A1_P9R4.txt lines 1-3; D-STORE-READY-2.md line 14, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nP9-R4 addendum A1 (`D-COMMENT-REPORT-1`), D-R114-RATINGS (R114-1 P3 carried, R114-2 P4, R114-3 P4), review 113/114 Step 0 answers (proof-head-docs-only rule, Mobile-at-accepted-head rule → record as **D-REVIEW-ACCEPTED-HEAD-1**: reviewers read other repos only at their accepted heads).\nFrom `p9-r4-20261027/logs/OWNER_ADDENDUM_A1_P9R4.txt` lines 1-3 (SHA-256 10FCDAD5F3E83627B9CEC85A4642EF125FA91FB3BAAE2986FF0FF03D0C1D58C8), verbatim:\nJF027-P9-R4 session, 2026-10-27 (pending-record; recorded at P9-ACCEPT). Verbatim as received in the session, after Step 0 and before any change:\n\nOwner addendum A1 (P9-R4): add target_kind 'comment' to content_reports_v1 (check constraint + submit_report_v1 validation + ops_list/get/transition handle it; report row stores comment id, resolves to the comment's author for Ops); migration 206 amended in place; 028E pin; plant \"unknown kind accepted\" caught; fails-before on 5b51c232 (kind comment refused). Commit budget 3 → 4. Contract row: consumer D-13 (comment ⋯ → report). PRODUCTION NOT_APPLIED for migrations 121–206.\nFrom `D-STORE-READY-2.md` line 14 (SHA-256 0EEEB91A0B8C2D2538EAD602DC50E75A9010AD3D35653E8FC8F41BCD8650ABDF), verbatim:\n| SRP-7 | **Add comment reporting before submission.** Platform: `content_reports_v1.target_kind` gains `comment` (+ the Ops list/get/transition already generic) — **P9-R3 item 8** (205 amended in place, fails-before = `comment` kind refused). Mobile: ⋯ on a comment row in `MemoryCommentsSheet` / `PhotoCommentsSheet` → existing report sheet with kind `comment` — **D-13 commit `D13-PHOTOS`/`D13-EVENT-DETAIL`** (one device row). |\nRecorder's note (not Owner text): the id is the brief's name for P9-R4 Owner addendum A1 (the addendum text names no id); SRP-7 routed it to \"P9-R3 item 8 (205 amended in place)\", it landed in 206 at P9-R4.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785"
+    },
+    {
+      "id": "D-R114-RATINGS",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 21 (clause); REVIEW-114.md line 8; review114-20261027/FINDINGS_114.md line 9; review114-20261027/FINDINGS_114.md line 23; review114-20261027/FINDINGS_114.md line 33, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nD-R114-RATINGS (R114-1 P3 carried, R114-2 P4, R114-3 P4)\nFrom `REVIEW-114.md` line 8 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim:\n- **OQ-P9-R4-1** (2 behaviour regressions in the migration-193 suite: `comment` used as an invalid-kind example, now valid by A1) → **accepted as A1's intended change** provided you reproduce: the suite is 43/2 on #206 with the two failing assertions being exactly the invalid-kind examples, 45/45 on #205, and 45/45 on #206 with `comment` swapped for an unknown kind (uncounted diagnostic, as the implementer did). The two-line test fix is **P3 carried** to the next Platform packet (recorded expectation \"193 suite 43/2 until fixed\"). Any other regression → finding.\nFrom `review114-20261027/FINDINGS_114.md` line 9 (SHA-256 E57512EB32AA7CA36EC6D37178AA63850E170D50B92F8665B853290FF1D7E5A8), verbatim:\n## R114-1 (P3, carried) — the 193 suite's invalid-kind example is now a valid kind\nFrom `review114-20261027/FINDINGS_114.md` line 23 (SHA-256 E57512EB32AA7CA36EC6D37178AA63850E170D50B92F8665B853290FF1D7E5A8), verbatim:\n## R114-2 (P4) — the brief's truncated new 206 hash is garbled\nFrom `review114-20261027/FINDINGS_114.md` line 33 (SHA-256 E57512EB32AA7CA36EC6D37178AA63850E170D50B92F8665B853290FF1D7E5A8), verbatim:\n## R114-3 (P4) — T185 plan-stamp timing over budget on this review host (under load; not attributable to P9-R4)\nRecorder's note (not Owner text): the id appears only in RECORDS-2b; the ratings are the reviewer's proposed ratings as the brief accepts them.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "ratings": {
+        "R114-1": "P3 carried (next Platform packet)",
+        "R114-2": "P4 (brief typing artefact)",
+        "R114-3": "P4 (no re-run, OQ-R114-1)"
+      }
+    },
+    {
+      "id": "D-REVIEW-ACCEPTED-HEAD-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 21 (clause); REVIEW-114.md line 4 (clause); review113-20261027/logs/OWNER_NOTE_R113_1.txt lines 1-4, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nMobile-at-accepted-head rule → record as **D-REVIEW-ACCEPTED-HEAD-1**: reviewers read other repos only at their accepted heads)\nFrom `REVIEW-114.md` line 4 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim clause:\n**Read Mobile only at its accepted head `3eccd110`; the d12 worktree HEAD is D-13 in flight and is not evidence.**\nFrom `review113-20261027/logs/OWNER_NOTE_R113_1.txt` lines 1-4 (SHA-256 9706E6B7704E1FE1D0502A79A540FC5BA6D2D58E43F1E667BB1B6AA63B7B3483), verbatim:\nJF027-REVIEW-113, Owner note received in the review session 2026-10-27 (verbatim; pending-record):\n\nOwner note for review 113:\n- Mobile mapping check: read d12-mobile at the accepted head 3eccd110, not the moving HEAD — D-13 is in flight on that worktree (not accepted); its commits are not evidence for this review. D-13 is briefed to map COVER_REQUIRED (D-CREATE-1 §20), so \"neither mapped at 3eccd110\" is expected → P4 note stands.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "rule": "reviewers read other repos only at their accepted heads"
+    },
+    {
+      "id": "D-PROOF-HEAD-DOCS-ONLY-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 21 (clause); REVIEW-113.md line 11, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nreview 113/114 Step 0 answers (proof-head-docs-only rule\nFrom `REVIEW-113.md` line 11 (SHA-256 B18FF9B9242F9FF0934BD79F25F17260F5B69189DAE50D646276473519270FE8), verbatim:\n- Proof head `c5b7e6a6` vs HEAD `5b51c232`: accepted **only if** the diff between them is docs/pins/record only (no migration, function or test change); otherwise P1 (uncounted code).\nRecorder's note (not Owner text): id chosen by the recorder (the brief names the rule, not an id).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785"
+    },
+    {
+      "id": "OQ-P9-R3-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 21 (clause); REVIEW-113.md line 7; REVIEW-113.md line 8, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nreview 113/114 Step 0 answers\nFrom `REVIEW-113.md` line 7 (SHA-256 B18FF9B9242F9FF0934BD79F25F17260F5B69189DAE50D646276473519270FE8), verbatim:\nAs `C:\\dev\\jf-briefs\\REVIEW-112.md` §Step 0. Pending-record rulings the implementer was bound by (in `P9-R3.md` §Step 0 and the Owner messages quoted in the record): D-R112-RATINGS, D-R112-OWNER-NOTE-1, D-OQ-R112-1 (`COVER_REQUIRED`), D-OQ-R112-2 (→ P10), **D-P9R3-206-1** (206 follows D-CREATE-1 C05: `event_video_assets_v1` `upload_pending` > 2 h → `failed` + `events.poster_video_status = failed`; job `event_video_abandon_sweep_15m` created disabled; Edge `create_upload` refuses a second upload < 2 h unless `replace=true`; commit budget 6), **D-SWITCH-READ-1** (A1: `get_public_platform_flags_v1() → {paid_ticketing}` only), **D-HOST-PROFILE-1** (A2: `hosts.cover_url`, `hosts.city`, `update_host_public_profile_v1` five columns, owner/manager, lengths, audit; legal fields untouched). Owner answers for this review:\nFrom `REVIEW-113.md` line 8 (SHA-256 B18FF9B9242F9FF0934BD79F25F17260F5B69189DAE50D646276473519270FE8), verbatim:\n- **OQ-P9-R3-1** → `COVER_REQUIRED` stands (D-OQ-R112-1). Verify the code is the one Mobile maps for a missing cover (D-CREATE-1 §20 publish refusals); if Mobile maps `PUBLISH_REQUIRES_SNAPSHOT` instead, that is P3 with the mapping named.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "answered_by": "D-OQ-R112-1"
+    },
+    {
+      "id": "OQ-P9-R3-2",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 21 (clause); REVIEW-113.md line 7; REVIEW-113.md line 9, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nreview 113/114 Step 0 answers\nFrom `REVIEW-113.md` line 7 (SHA-256 B18FF9B9242F9FF0934BD79F25F17260F5B69189DAE50D646276473519270FE8), verbatim:\nAs `C:\\dev\\jf-briefs\\REVIEW-112.md` §Step 0. Pending-record rulings the implementer was bound by (in `P9-R3.md` §Step 0 and the Owner messages quoted in the record): D-R112-RATINGS, D-R112-OWNER-NOTE-1, D-OQ-R112-1 (`COVER_REQUIRED`), D-OQ-R112-2 (→ P10), **D-P9R3-206-1** (206 follows D-CREATE-1 C05: `event_video_assets_v1` `upload_pending` > 2 h → `failed` + `events.poster_video_status = failed`; job `event_video_abandon_sweep_15m` created disabled; Edge `create_upload` refuses a second upload < 2 h unless `replace=true`; commit budget 6), **D-SWITCH-READ-1** (A1: `get_public_platform_flags_v1() → {paid_ticketing}` only), **D-HOST-PROFILE-1** (A2: `hosts.cover_url`, `hosts.city`, `update_host_public_profile_v1` five columns, owner/manager, lengths, audit; legal fields untouched). Owner answers for this review:\nFrom `REVIEW-113.md` line 9 (SHA-256 B18FF9B9242F9FF0934BD79F25F17260F5B69189DAE50D646276473519270FE8), verbatim:\n- **OQ-P9-R3-2** (`update_host_public_profile_v1` not touching `hosts.updated_at`) → **required**: verify whether the avatar cache-bust (D-AVATAR-1, `?v=updated_at`) or any identity read keys on `hosts.updated_at`; if yes → **P2** (stale avatars after a profile edit); if nothing reads it → P3 carried.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "led_to": "R113-1 (P2), repaired by D-OQ-R113-1 in P9-R4"
+    },
+    {
+      "id": "P9-R3-DEVIATIONS-ACCEPTED",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 21 (clause); REVIEW-113.md line 7; REVIEW-113.md line 10, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nreview 113/114 Step 0 answers\nFrom `REVIEW-113.md` line 7 (SHA-256 B18FF9B9242F9FF0934BD79F25F17260F5B69189DAE50D646276473519270FE8), verbatim:\nAs `C:\\dev\\jf-briefs\\REVIEW-112.md` §Step 0. Pending-record rulings the implementer was bound by (in `P9-R3.md` §Step 0 and the Owner messages quoted in the record): D-R112-RATINGS, D-R112-OWNER-NOTE-1, D-OQ-R112-1 (`COVER_REQUIRED`), D-OQ-R112-2 (→ P10), **D-P9R3-206-1** (206 follows D-CREATE-1 C05: `event_video_assets_v1` `upload_pending` > 2 h → `failed` + `events.poster_video_status = failed`; job `event_video_abandon_sweep_15m` created disabled; Edge `create_upload` refuses a second upload < 2 h unless `replace=true`; commit budget 6), **D-SWITCH-READ-1** (A1: `get_public_platform_flags_v1() → {paid_ticketing}` only), **D-HOST-PROFILE-1** (A2: `hosts.cover_url`, `hosts.city`, `update_host_public_profile_v1` five columns, owner/manager, lengths, audit; legal fields untouched). Owner answers for this review:\nFrom `REVIEW-113.md` line 10 (SHA-256 B18FF9B9242F9FF0934BD79F25F17260F5B69189DAE50D646276473519270FE8), verbatim:\n- Deviation \"functions 87 not 85\" (+3 tests for the Edge change) → accepted. Deviation \"ledger guard expected P9, pointer stays P9-R3\" → accepted (implementer never moves a track pointer); verify the pointer was not moved.\nRecorder's note (not Owner text): id chosen by the recorder (REVIEW-113 Step 0 label).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785"
+    },
+    {
+      "id": "OQ-P9-R4-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 21 (clause); REVIEW-114.md line 7; REVIEW-114.md line 8, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nreview 113/114 Step 0 answers\nFrom `REVIEW-114.md` line 7 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim:\nAs `C:\\dev\\jf-briefs\\REVIEW-113.md` §Step 0 (session rulings D-P9R3-206-1, D-SWITCH-READ-1, D-HOST-PROFILE-1, D-R113-RATINGS, D-OQ-R113-1 and P9-R4 addendum A1 \"comment kind\" are pending-record, quoted in the P9-R3/R4 records — binding). Owner answers for this review:\nFrom `REVIEW-114.md` line 8 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim:\n- **OQ-P9-R4-1** (2 behaviour regressions in the migration-193 suite: `comment` used as an invalid-kind example, now valid by A1) → **accepted as A1's intended change** provided you reproduce: the suite is 43/2 on #206 with the two failing assertions being exactly the invalid-kind examples, 45/45 on #205, and 45/45 on #206 with `comment` swapped for an unknown kind (uncounted diagnostic, as the implementer did). The two-line test fix is **P3 carried** to the next Platform packet (recorded expectation \"193 suite 43/2 until fixed\"). Any other regression → finding.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "carried": "R114-1 (P3)"
+    },
+    {
+      "id": "REVIEW-114-EDGE-BEHAVIOURAL",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 21 (clause); REVIEW-114.md line 7; REVIEW-114.md line 9, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nreview 113/114 Step 0 answers\nFrom `REVIEW-114.md` line 7 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim:\nAs `C:\\dev\\jf-briefs\\REVIEW-113.md` §Step 0 (session rulings D-P9R3-206-1, D-SWITCH-READ-1, D-HOST-PROFILE-1, D-R113-RATINGS, D-OQ-R113-1 and P9-R4 addendum A1 \"comment kind\" are pending-record, quoted in the P9-R3/R4 records — binding). Owner answers for this review:\nFrom `REVIEW-114.md` line 9 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim:\n- **Edge fails-before = compile failure only** → verify the R113-2 leak **behaviourally** on `5b51c232`: call the old `create_upload` handler (not the new test) as a non-owner for an Event with a pending upload and show the probe result differs from the no-pending case; on `0619e58a` the two are identical. If the old code cannot be exercised, say so (P4), do not skip silently.\nRecorder's note (not Owner text): id chosen by the recorder (REVIEW-114 Step 0 label \"Edge fails-before = compile failure only\").",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785"
+    },
+    {
+      "id": "OQ-P9-R4-2",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 16 (clause); REVIEW-114.md line 7; REVIEW-114.md line 10 (clause), verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 16, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nOQ-P9-R4-2 (comment delete does not resolve reports) → runbook Ops line + POST_LAUNCH `REPORTS-AUTORESOLVE-1`\nFrom `REVIEW-114.md` line 7 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim:\nAs `C:\\dev\\jf-briefs\\REVIEW-113.md` §Step 0 (session rulings D-P9R3-206-1, D-SWITCH-READ-1, D-HOST-PROFILE-1, D-R113-RATINGS, D-OQ-R113-1 and P9-R4 addendum A1 \"comment kind\" are pending-record, quoted in the P9-R3/R4 records — binding). Owner answers for this review:\nFrom `REVIEW-114.md` line 10 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim clause:\n**OQ-P9-R4-2** (deleting/hiding a comment does not resolve its reports) → Ops process at launch (runbook Ops line), auto-resolve P10.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "post_launch": "REPORTS-AUTORESOLVE-1",
+      "runbook": "Ops line in PACKET_C_RUNBOOK (next Platform packet; the Platform repo is read-only in this session)"
+    },
+    {
+      "id": "OQ-P9-R4-3",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 16 (clause); REVIEW-114.md line 7; REVIEW-114.md line 10 (clause), verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 16, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nOQ-P9-R4-3 → P10\nFrom `REVIEW-114.md` line 7 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim:\nAs `C:\\dev\\jf-briefs\\REVIEW-113.md` §Step 0 (session rulings D-P9R3-206-1, D-SWITCH-READ-1, D-HOST-PROFILE-1, D-R113-RATINGS, D-OQ-R113-1 and P9-R4 addendum A1 \"comment kind\" are pending-record, quoted in the P9-R3/R4 records — binding). Owner answers for this review:\nFrom `REVIEW-114.md` line 10 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim clause:\n**OQ-P9-R4-3** (list lacks comment id) → P10.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "post_launch": "OQ-P9-R4-3"
+    },
+    {
+      "id": "OQ-P9-R4-4",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 16 (clause); REVIEW-114.md line 7; REVIEW-114.md line 10 (clause), verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 16, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nOQ-P9-R4-4 → intended behaviour\nFrom `REVIEW-114.md` line 7 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim:\nAs `C:\\dev\\jf-briefs\\REVIEW-113.md` §Step 0 (session rulings D-P9R3-206-1, D-SWITCH-READ-1, D-HOST-PROFILE-1, D-R113-RATINGS, D-OQ-R113-1 and P9-R4 addendum A1 \"comment kind\" are pending-record, quoted in the P9-R3/R4 records — binding). Owner answers for this review:\nFrom `REVIEW-114.md` line 10 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim clause:\n**OQ-P9-R4-4** (block does not refuse a report) → intended: reporting a blocked user's comment is legitimate.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785"
+    },
+    {
+      "id": "REVIEW-114-028E-133-TIMING",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 21 (clause); REVIEW-114.md line 7; REVIEW-114.md line 11, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 21, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nreview 113/114 Step 0 answers\nFrom `REVIEW-114.md` line 7 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim:\nAs `C:\\dev\\jf-briefs\\REVIEW-113.md` §Step 0 (session rulings D-P9R3-206-1, D-SWITCH-READ-1, D-HOST-PROFILE-1, D-R113-RATINGS, D-OQ-R113-1 and P9-R4 addendum A1 \"comment kind\" are pending-record, quoted in the P9-R3/R4 records — binding). Owner answers for this review:\nFrom `REVIEW-114.md` line 11 (SHA-256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10), verbatim:\n- 028E 133 (= 132 + comment row) → accepted. Chain 21:58 with other stacks running → accepted if thresholds met.\nRecorder's note (not Owner text): id chosen by the recorder (REVIEW-114 Step 0 label).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785"
+    },
+    {
+      "id": "D-ENTITY-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 22 (clause); D-ENTITY-1.md lines 1-11, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\n**D-ENTITY-1** (free launch, natural person, UG in parallel, PAYMENTS-ON packet, D-LEGAL-ROUTE-1 generator route)\nFrom `D-ENTITY-1.md` lines 1-11 (SHA-256 F13DEC6C7FBF1F76E98A27FE1C2D2E2C5C719B87FD78A3C3DAA2371757712F1F), verbatim:\n# JF027-D-ENTITY-1 — Free launch, legal entity in parallel (Owner ruling 2026-10-25, pending-record · RECORDS-2b)\n\n## Ruling\n1. **Launch is free.** Packet C goes live with `paid_ticketing = off` (D-P8-ADD-1a). No Stripe account is opened for the platform before the legal entity exists. Everything else ships: Events (free entry, reservations without deposit), invitations, memories, walls, photos, friends, messages, organizer pages, follows.\n2. **Operator at launch = the Owner as a natural person** (Impressum: name, address, e-mail; no Gewerbe required while there is no revenue, no ads, no paid feature). A UG (haftungsbeschränkt) is founded in parallel; Gewerbeanmeldung happens before the first paid advertising spend or before PAYMENTS-ON, whichever comes first. Impressum and store seller data are updated when the UG is registered; the apps are transferred to the organization developer accounts afterwards (Apple D-U-N-S requested at registration).\n3. **PAYMENTS-ON** is a separate packet after UG registration + Stripe platform verification (account opened in the UG's name from the start, so no Connect migration): switch on (runbook 3.3b OWNER DECIDES), Connect onboarding visible, Organisator-AGB, DSA organizer identity mandatory for paid Events, live Stripe key (Owner operator secret), D-TICKET-CREATE-1 §3. Until then the Connect onboarding entry and every \"sell tickets\" surface stay hidden (STORE-READY verifies with the switch off).\n4. **Consequences recorded elsewhere**: D-STORE-READY-2 SRP-12 (DSA fill UI → PAYMENTS-ON, not a submission gate), SRP-13 (review = case b, paid off); D-TICKET-CREATE-1 §2/§3; marketing copy carries no ticket/pricing/payout promises (MARKETING-INVENTORY-1 §6 rewrites → S-PW-R3).\n5. **Legal texts route (D-LEGAL-ROUTE-1)**: launch texts from a generator subscription with Abmahnung cost coverage (IT-Recht Kanzlei Premium chosen pending their written scope answer); Organisator-AGB and payment clauses deferred to PAYMENTS-ON with individual lawyer review; `LEGAL-REVIEW-1` POST_LAUNCH after the first 30 organizers.\n\n## Not changed\nPlatform, Web, Mobile code paths; P9's switch semantics; D-REVENUE-MODEL-1 / D-USER-MODEL-2 (P10 direction).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "packet": "PAYMENTS-ON (§3)",
+      "amends": "D-STORE-READY-2 SRP-12 / SRP-13 (§4)"
+    },
+    {
+      "id": "D-LEGAL-ROUTE-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 22 (clause); D-ENTITY-1.md line 8, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nD-LEGAL-ROUTE-1 generator route\nFrom `D-ENTITY-1.md` line 8 (SHA-256 F13DEC6C7FBF1F76E98A27FE1C2D2E2C5C719B87FD78A3C3DAA2371757712F1F), verbatim:\n5. **Legal texts route (D-LEGAL-ROUTE-1)**: launch texts from a generator subscription with Abmahnung cost coverage (IT-Recht Kanzlei Premium chosen pending their written scope answer); Organisator-AGB and payment clauses deferred to PAYMENTS-ON with individual lawyer review; `LEGAL-REVIEW-1` POST_LAUNCH after the first 30 organizers.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "post_launch": "LEGAL-REVIEW-1",
+      "within": "D-ENTITY-1 §5"
+    },
+    {
+      "id": "D-STORE-READY-2",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 22 (clause); D-STORE-READY-2.md lines 1-36; D-ENTITY-1.md line 7, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\n**D-STORE-READY-2** (SRP-1..17 with SRP-12/13 as amended by D-ENTITY-1 §4)\nFrom `D-STORE-READY-2.md` lines 1-36 (SHA-256 0EEEB91A0B8C2D2538EAD602DC50E75A9010AD3D35653E8FC8F41BCD8650ABDF), verbatim:\n# JF027-D-STORE-READY-2 — Owner dispositions on STORE_READY_CHECKLIST.md (OQ-SRP-1..17) and routing of its 137 rows\n\nPending-record (RECORDS-2b). Source: `C:\\dev\\jf-briefs\\STORE_READY_CHECKLIST.md` sha256 `ba0f2ca5755dc18878e17d832a6f1bc5dd694600e277be636227b4286c2a87b5` (2026-10-25). Supersedes the OTP assumption in `JF027-LAUNCH-RESEARCH-1.md` and the brief `STORE-READY-PREP.md` (auth is e-mail + password).\n\n## A. Answers\n| OQ | Disposition |\n|---|---|\n| SRP-1 | Confirmed: repos are the worktrees under `C:\\dev\\joinfolk-worktrees\\` (`spw-web`, `d12-mobile`, `p9-platform`). All later briefs name these paths. |\n| SRP-2 | Confirmed. D-REVIEW-ACCOUNT-1 as written in A-27: dedicated pre-verified production user created in PC-OPS-6, ≥ 16, owns a host persona with one published Event; password only in ASC/Play \"sign-in information\"; no bypass. Same text for Play App access (G-27). |\n| SRP-3 | **One mailbox: `support@join-folk.com`** is the published contact, deletion-request inbox and review contact. `destek@join-folk.com` stays as an alias delivering to the same inbox. Web (imprint, AccountDeleteRedirect, accountDeletion.ts) switches to `support@` in S-PW-R3; Mobile unchanged. |\n| SRP-4 | **16+.** Alcohol/nightlife references are \"infrequent/mild\"; 18+ is not chosen. If ASC's scheme cannot express 16+, take the next tier above 13+ that it offers and record the choice. |\n| SRP-5 | **`supportsTablet: false` for v1.0** (iPhone-only; no iPad screenshots, no iPad review). STORE-READY sets it. Tablet support is POST_LAUNCH `TABLET-1`. |\n| SRP-6 | **No pre-post filter at launch.** Report + local hide + Ops moderation (24 h) + the terms clause \"no tolerance for objectionable content or abusive users\" (A-23, lawyer adds). Keyword filter is POST_LAUNCH `UGC-FILTER-1`. Review notes state the moderation path. |\n| SRP-7 | **Add comment reporting before submission.** Platform: `content_reports_v1.target_kind` gains `comment` (+ the Ops list/get/transition already generic) — **P9-R3 item 8** (205 amended in place, fails-before = `comment` kind refused). Mobile: ⋯ on a comment row in `MemoryCommentsSheet` / `PhotoCommentsSheet` → existing report sheet with kind `comment` — **D-13 commit `D13-PHOTOS`/`D13-EVENT-DETAIL`** (one device row). |\n| SRP-8 | **Links, single source.** Mobile's `privacy.tsx` / `terms.tsx` are replaced by entries that open the Web legal pages (`/privacy`, `/terms`, `/imprint`, `/organizer-terms`) in the in-app browser (`expo-web-browser`), language from the app locale; Settings gains \"Yasal\" with the four links (L-17/L-18); sign-up consent links point to the same pages. Rendering markdown in-app is not done. STORE-READY. |\n| SRP-9 | **Block** `READ_MEDIA_IMAGES`, `READ_MEDIA_VIDEO`, `READ_MEDIA_AUDIO`, `READ_EXTERNAL_STORAGE`, `WRITE_EXTERNAL_STORAGE` via `android.blockedPermissions`; the system picker and `READ_MEDIA_VISUAL_USER_SELECTED` + save path are verified on build 35 (device run 3 rows: pick photo, pick video, save photo). No Play declaration. |\n| SRP-10 | **Yes.** `microphonePermission: false` on expo-camera / expo-image-picker / expo-av plugin config; `RECORD_AUDIO`, `MODIFY_AUDIO_SETTINGS` blocked; reminders string removed (`expo-calendar` `remindersPermission: false` or equivalent). Scan sound must still play (device row). |\n| SRP-11 | Owner checks the Supabase Auth SMTP setting (dashboard, no secrets printed) and reports the provider name only; lawyer adds **Resend** and **Expo Updates** (and the Auth SMTP provider if not Supabase) to the processor list in all 4 languages. |\n| SRP-12 | **Submission gate, split**: Dashboard fill UI (`update_host_profile_v1`: legal name, address, e-mail, phone, mandatory before the first paid Event is published — refusal code `ORGANIZER_IDENTITY_REQUIRED` already in P9? if not, Dashboard-side gate only) → **S-PW-R3**; Mobile display = one \"Organizatör\" row on event detail and in the band sheet before purchase (`organizer_identity` from `get_event_share` / event read) → **D-13** (`D13-EVENT-DETAIL`, text only, no board). Web display exists (E-06). Store trader declaration → Owner (S-17). |\n| SRP-13 | **Review with paid ticketing ON** (case a) if Stripe live activation is complete at build 35; otherwise OFF (case b) and ON after approval via the switch. Both review-notes variants are prepared in S-OPS-2; the Data safety purchase answer is \"collected\" in both. |\n| SRP-14 | **Yes, itemised deleted/kept list** on the deletion page (R109-6, already S-PW-R3). Privacy policy carries the same list (lawyer). |\n| SRP-15 | Location string names all three uses; 4 languages via `locales`; **owner = STORE-READY** (app.json/plugin strings), not D-13. Same for camera, photos, save, calendar. |\n| SRP-16 | **P9-R3 record answers** (read-only check): whether feed/discover/city-wall RPCs persist `p_user_lat/lng` anywhere (tables, logs). Expected ephemeral → Data safety \"precise location: collected (ephemeral processing), not stored\"; privacy label \"Location – app functionality, not linked\". If persisted, Owner decides retention before S-OPS-2. |\n| SRP-17 | Buyer → organizer data for admission is a **user-initiated transfer necessary for the service** (specific action: purchase), not \"sharing\" under Play's definition; lawyer confirms and the privacy policy states it explicitly (organizer sees name + ticket, not e-mail unless the organizer terms say so — lawyer decides the field list). |\n\n## B. Routing of the 137 rows\n- **P9-R3** (+2 items): comment report kind (SRP-7); lat/lng persistence check (SRP-16, record only).\n- **D-13** (+3 rows): comment ⋯ report; organizer identity row on event detail + band sheet; D-ENTRY-1 (already §21).\n- **S-PW-R3** (+4): `support@` everywhere; itemised deletion list (R109-6); DSA fill UI in Dashboard; App Store id `6763148887` (L-14); plus review 109's R109-1..4 and the 66 contrast failures.\n- **STORE-READY (new Mobile packet after D-13, before build 35)**: E-02 § 312g in Mobile checkout ×4; legal links model (SRP-8) + Settings \"Yasal\"; purpose strings ×4 languages + `locales`; `supportsTablet: false`; blocked permissions (SRP-9/10); `googleServicesFile` wiring (file from Owner, not committed — EAS secret file); L-20 checkout terms text (lawyer's); A-25 retention sentence (lawyer's). Proof: `aapt dump permissions` on build 35, Info.plist strings diff, device rows.\n- **S-OPS-2 / Owner**: all 54 OWNER rows; Firebase project + FCM V1 key; review user (PC-OPS-6); trader status in ASC/Play; store listing texts (4 languages) + iPhone 6.9\" screenshots from build 35 + Play graphics; support URL = `https://join-folk.com/support` (new static page with the mailbox — S-PW-R3 adds the route, S-07).\n- **LAWYER**: 12 LAWYER rows + the 16 drafts' final text with the processor additions and the objectionable-content clause; then Owner sets `status: final` and the legal gate opens (L-13).\n- **POST_LAUNCH**: TABLET-1, UGC-FILTER-1, AUTH-SIWA-1 (exists), CONSENT-1 (exists), REFUND-2 (exists).\n\n## C. Order (unchanged target: Packet C ~3–4 Nov)\nP9-R3 → review 113 → RECORDS-2b (P9-ACCEPT + this file) → D-13 → review 114 → STORE-READY (Mobile) → S-PW-R3 → review → S-DE-E → build 35 + device run 3 → S-OPS-2 → Packet C. Lawyer work runs in parallel from now; the legal gate (L-13) is the only item that can slip the date.\nFrom `D-ENTITY-1.md` line 7 (SHA-256 F13DEC6C7FBF1F76E98A27FE1C2D2E2C5C719B87FD78A3C3DAA2371757712F1F), verbatim:\n4. **Consequences recorded elsewhere**: D-STORE-READY-2 SRP-12 (DSA fill UI → PAYMENTS-ON, not a submission gate), SRP-13 (review = case b, paid off); D-TICKET-CREATE-1 §2/§3; marketing copy carries no ticket/pricing/payout promises (MARKETING-INVENTORY-1 §6 rewrites → S-PW-R3).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "amended_by": "D-ENTITY-1 §4 (SRP-12: DSA fill UI -> PAYMENTS-ON, not a submission gate; SRP-13: review = case b, paid off)",
+      "supersedes_assumption": "OTP wording of JF027-LAUNCH-RESEARCH-1 / STORE-READY-PREP",
+      "source_checklist_sha256": "BA0F2CA5755DC18878E17D832A6F1BC5DD694600E277BE636227B4286C2A87B5",
+      "post_launch": [
+        "TABLET-1",
+        "UGC-FILTER-1"
+      ]
+    },
+    {
+      "id": "D-TICKET-CREATE-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 22 (clause); D-TICKET-CREATE-1.md lines 1-23; D-13-DISPOSITIONS.md lines 228-229, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\n**D-TICKET-CREATE-1**\nFrom `D-TICKET-CREATE-1.md` lines 1-23 (SHA-256 8326F15A83ED4663FD13B6E28CC1D2E18EEF7B0C73EA8F23CC3FE38BE8FCC734), verbatim:\n# JF027-D-TICKET-CREATE-1 — Owner ruling on D13-INVENTORY-10 (Mobile create: entry modes, capacity, price vs products)\n\nPending-record (RECORDS-2b). Sources: `D13-INVENTORY-10.md` (primary, with the verifier's corrections saved as `D13-INVENTORY-10-CORRECTIONS.md` — the six table names in §2.3/§3.2/§5.1 are wrong; the real names are `event_ticket_products_v1`, `event_ticket_product_areas`, `event_layout_areas`, `event_layout_seats`, `event_layout_snapshots`, `event_area_plan_requests_v1`; order RPCs `create_commerce_order_v1/v2`, `create_ticket_order_v1`; publish path = `publish_event_with_groups_and_snapshot_v3` → `_event_publish_readiness_guard_v1` → `TICKET_PRODUCTS_REQUIRED` at `20260606_publish_readiness_guard.sql:89`). Context: D-ENTITY-1 (free launch, `paid_ticketing` off).\n\n## 1. Model confirmed (Owner intent stands)\nTicketing = multiple products per Event (`event_ticket_products_v1`, section overrides, area products); sales capacity comes from products/areas; `events.capacity` is informational only. The **Dashboard is the product workstation**; Mobile create does not get a product editor (P10 `MOBILE-PRODUCTS-1` at the earliest).\n\n## 2. Launch scope (switch off) — D-13 + S-PW-R3\n- **D-13 `D13-CREATE-FIXES`**: (a) \"Rezervasyonlu\" shown only when the active host is `semi_pro` — fix all three client spots: `CreateFlowSteps.tsx:228`, `lib/event-modules.v1.ts:82` (`isEventModuleEntitled`), `HostEventControlCard.tsx:233`; existing Events with reservation already on keep it (server rule); (b) \"Biletli\" hidden when `paid_ticketing` is off (read via the P9 switch read; if no client read exists, the band's existing \"switch off\" signal), shown disabled with the Pro hint only when on; (c) `capacityColumnPatch` writes `capacity: null` explicitly when the host clears to \"Sınırsız\" (bug: field dropped, old value stays); (d) host capacity stepper keeps 1..500 or empty = unlimited for free/reservation events (server CHECK 1..500 stays; > 500 means \"Sınırsız\" at launch; copy says so).\n- **S-PW-R3 Dashboard**: `ModulesPage.tsx:40-43` hides the reservation toggle for non-semi_pro hosts (same rule as Mobile).\n\n## 3. PAYMENTS-ON scope (switch on, after UG + Stripe)\n- Mobile \"Biletli\": **no price input, no capacity stepper**. Selecting it sets `ticketSales`, offers the layout picker (existing), and shows one row \"Bilet ürünleri Dashboard'da tanımlanır\" with a deep link to `/events/:id/products`. Step 4 summary shows \"Biletli · ürünler Dashboard'da\" (not `price · capacity`).\n- Publish from Mobile with `ticketSales` and no products → the readiness refusal `TICKET_PRODUCTS_REQUIRED` is mapped to its own copy (\"Önce Dashboard'da en az bir bilet ürünü ekle\") per D-CREATE-1's refusal-reason rule — never the generic strip.\n- `invitation_config.participation.price_cents` is removed from the write path (dead field); feed/detail price comes from products (D-FEED-PRICE-3 unchanged).\n- Capacity for ticketed Events = sum of active product capacities / area plan; `events.capacity` not written for ticketed Events. The 1..500 CHECK is reviewed then (free Events > 500 with a real number → raise or drop the CHECK; OQ-TC-1).\n\n## 4. Not changed\nServer product model, Dashboard products page, area plan editor, `link_event_venue_layout_v1`, order RPCs, P9's `RESERVATION_REQUIRES_SEMI_PRO`.\n\n## 5. Open\n- OQ-TC-1: 500 CHECK for free host Events (raise to e.g. 100 000 or drop) — decided in PAYMENTS-ON with real data.\n- OQ-TC-2: Mobile product editor (P10) — not before 30 organizers.\nFrom `D-13-DISPOSITIONS.md` lines 228-229 (SHA-256 727663439669CCF90DE77B39465FB645EAEC1693A1A4C51A1E43021B176CE9F5), verbatim:\n## §22 — Ticketing in Mobile create (D-TICKET-CREATE-1, pending-record · Owner 2026-10-25)\nSee `D-TICKET-CREATE-1.md`. Launch (D-13): reservation only for semi_pro (three client spots), Biletli hidden while the switch is off, capacity null written explicitly. PAYMENTS-ON: Biletli = products in Dashboard, no price/capacity inputs, `TICKET_PRODUCTS_REQUIRED` mapped to its own copy, `price_cents` write removed.",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "launch": "D-13 D13-CREATE-FIXES + S-PW-R3 ModulesPage",
+      "payments_on": "§3",
+      "post_launch": "MOBILE-PRODUCTS-1 (OQ-TC-2)"
+    },
+    {
+      "id": "D-TICKET-UX-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 22 (clause); D-TICKET-UX-1.md lines 1-22, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\n**D-TICKET-UX-1**\nFrom `D-TICKET-UX-1.md` lines 1-22 (SHA-256 61CA8A813946FD588CCE59F26D8AE221CF0F301E4093F447B828312607D088B5), verbatim:\n# JF027-D-TICKET-UX-1 — Owner ruling on TICKETING-UX-RESEARCH.md: organizer ticket setup = Luma-simple, plan optional and reversible (PAYMENTS-ON design input; launch unaffected)\n\nPending-record (RECORDS-2b). Sources: `C:\\dev\\jf-briefs\\TICKETING-UX-RESEARCH.md` (Gemini, secondary; ⚠️ items unverified), `OWNER_WALK_DASHBOARD_1.md` W-03/W-12..16/W-19, `D-TICKET-CREATE-1.md`, `D-ENTITY-1.md`.\n\n## 1. Launch (free only) — nothing new to build\nA free Event today = \"Serbest giriş\": join without products, capacity on the Event (NULL = unlimited). That is already the Luma pattern. S-PW-R3 only **hides** every product/commerce surface while `paid_ticketing` is off (D-DASHBOARD-1 will list them) and makes readiness reach 4/4 without products for free Events.\n\n## 2. PAYMENTS-ON — adopted flow (research §3, adapted)\n1. **Default ticket**: when the host turns the **Bilet Satışı** module on, the server creates one product \"Giriş\" (free, unlimited, on sale now → event start, per-person 1) if the Event has none. Dashboard shows it as a ready card; name pre-filled and editable; only one ticket → guests never see its name (band shows \"Katıl\"/\"Bilet al\").\n2. **Free/Paid as a mode**, not a number: chip \"Ücretsiz\" → switch \"Ücretsiz / Ücretli\"; price field only in Ücretli, entered as `12,50` in **EUR** (platform is German; TRY not offered at launch), never in cents. Currency picker hidden.\n3. **More ticket types**: inline row \"+ Bilet türü ekle\"; required = name only (suggestion chips: Erken kayıt, Öğrenci, Davetli, Gönüllü, Masa); capacity optional (unlimited default); everything else under **Gelişmiş** (sale window, per-person, description, visibility, approval, \"Öncekisi bitince açılır\").\n4. **Venue plan optional, either order, always reversible** (OQ-DW-1): areas = name + capacity (chips: Salon, Bahçe, Balkon, Bar önü, Teras), \"Numaralı koltuk\" switch per area (rows numbered, not lettered). Linking: one ticket → linked to all areas automatically; several → per-area checkbox question; plan before tickets → offer \"Her alan için bir bilet oluştur\". Unlinked area = inline warning, never a block. Removing the plan deletes no tickets.\n5. **Validation**: block only the impossible (sale end before start, sale end after event end, missing name restored to \"Giriş\"); everything else is an inline warning (capacity sums, unlinked areas).\n6. **Vocabulary** (research §4/§5 glossary adopted as the TR/EN key set): Giriş, Bilet türü, Ücretsiz/Ücretli, Kapasite, Sınırsız, Kişi başı bilet, Satış başlar/biter, Mekân planı, Alan, Serbest giriş, Numaralı koltuk, Davetli listesi, Gelişmiş. Banned in UI: GA, quota, allocation, tier, inventory, SKU, product (user-facing), minor units, A–E section letters, lettered rows by default.\n7. **Server impact** (PAYMENTS-ON Platform item, forward-only): `create default product on ticketSales on` RPC/trigger; readiness rule = \"ticketSales on ⇒ ≥ 1 active product\" (auto-satisfied by 1); area plan save allowed with zero products (client + server gate lifted); per-area link table already exists (`event_ticket_product_areas`).\n\n## 3. Not adopted\nApproval gates before tickets (RA/DICE); required category pickers; upfront \"seated or not\" fork (Eventbrite/Billetto); exposing quotas (Pretix).\n\n## 4. Open\n- OQ-TU-1: default per-person limit for free Events — 1 (research) vs 2–4 for cafés; decide with the first 30 organizers (PRICING-1 window).\n- OQ-TU-2: \"Onay gerekli\" (organizer approves each sign-up) — exists server-side? If not, P10.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "payments_on": "§2",
+      "launch": "S-PW-R3 hides product / commerce surfaces while paid_ticketing is off"
+    },
+    {
+      "id": "D-MARKETING-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 22 (clause); D-MARKETING-1.md lines 1-34, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\n**D-MARKETING-1** (MI-1..15; D-WEB-SERVE-1; D-STORE-AFTER-WEB-1)\nFrom `D-MARKETING-1.md` lines 1-34 (SHA-256 454EE0C63C3F0FEB11452F2EFD438453680F9577362D41DBFF0B0F55B0E0A30E), verbatim:\n# JF027-D-MARKETING-1 — Owner dispositions on MARKETING-INVENTORY-1 (OQ-MI-1..15); scope of `SPW-MARKETING` in S-PW-R3; design boards W4–W6\n\nPending-record (RECORDS-2b). Source: `C:\\dev\\jf-briefs\\MARKETING-INVENTORY-1.md` (report sha256 `d1577bd0c4148982c620bdaf369b2ffd39d8bf9c8ca9aef4f778b5776b8f58c7` before the bridge line). Context: D-ENTITY-1 (free launch), D-ENTRY-1 §21.4, D-WEB-PROFILE-1, D-STORE-READY-2 (SRP-3 `support@`, S-07).\n\n## A. Answers\n| OQ | Disposition |\n|---|---|\n| MI-1 | **D-WEB-SERVE-1**: at launch every join-folk.com route family is served by `spw-web` (W public site + D dashboard). Platform `apps/web` (Next) is **retired**; its only reusable material is `/{lang}/support` FAQ copy (port to W `/support`). The Cloudflare router cutover (MARKETING → W, PUBLIC_WEB → W S-PW build, app.join-folk.com → D S-PW build) becomes a **Packet C runbook step `PC-WEB-1`** with the router version string recorded before/after and a rollback line. Staging rehearsal in S-DE-E only where a staging router exists; otherwise a dry-run checklist. |\n| MI-2 | Live PW pages **stay as they are** until PC-WEB-1 — no production deploy before Packet C (standing rule), no corrections to `apps/web`. If Packet C slips past **7 Nov**, the Owner puts a Cloudflare holding page (Impressum + one sentence + support@) in front of the MARKETING family; decision on that date. |\n| MI-3 | **Yes**: white text on accent uses `--jf-accent-fill #A94D19` (5.58:1). Design spec v1.5 adopts it; boards repaint their accent buttons. `#D2692E` stays for accent text/icons on bg. |\n| MI-4 | **Dark by default** on the public site regardless of system setting; a manual light/dark toggle in the footer; choice stored per viewer (localStorage, try/catch). Legal pages follow the same. Dashboard unchanged (system-following). |\n| MI-5 | Official Apple/Google badge artwork, per language (TR/EN/DE/ES), with the vendors' usage rules. Pre-launch state: badges **hidden**, one \"Yakında\" line; `STORE_LINKS_ENABLED` flips at store approval (asset/config change only, no code). |\n| MI-6 | Mapping (D-USER-MODEL-2 §2): **Topluluk** = host without commerce (any tier), **Mekân** = semi_pro, **Promotor** = pro. Semi_pro **keeps** dashboard access (`web_dashboard` capability as today, ED-4 accepted). The site's organizer block uses the three words with no tier names and no pricing. |\n| MI-7 | Keep **\"16 yaş ve üzeri · Reklam yok\"** (D-REVENUE-MODEL-1: bps on payments only, never ads — an Owner commitment). Keep \"Relik kazan\" (feature exists). |\n| MI-8 | Paid tickets and seat plans are **absent** from the site at launch — no \"yakında\". |\n| MI-9 | Nav carries a general **\"Giriş yap\"** (central login). No \"Hesap oluştur\" on web; account creation is in the app (badges). The organizer block's CTA is the same \"Giriş yap\" (WC-5). |\n| MI-10 | Keep **last context** (OQ-027S-3 stands); §21.4 is read as \"personal on first login\". |\n| MI-11 | Web persona switch label = **\"Hesap değiştir\"** (as Mobile §12.2 G5). Raw \"Semi Pro\"/\"Pro\" labels on `/workspace` are **removed**; host cards show \"Organizatör\" (+ venue name where applicable), no tier word — consistent with D-PERSONA-LABEL-1. |\n| MI-12 | **Real screenshots** from the D-13 head (captured in S-DE-C phase on the simulator, delivered as assets in S-OPS-2). S-PW-R3 ships the frame component with a placeholder asset path; the real images go in at PC-WEB-1 as an asset-only change. No illustration. |\n| MI-13 | Confirmed; `D-ENTITY-1.md` is now on disk. |\n| MI-14 | Owner supplies the Play App Signing SHA-256 after the first Play upload (Packet C item `PC-OPS-ANDROID-LINKS`); `assetlinks.json` placeholder until then, noted as a known gap (App Links fall back to the browser). |\n| MI-15 | Store forms name **W URLs**: `https://join-folk.com/privacy`, `/terms`, `/imprint`, `/support`, `/account/delete`. Sequencing ruling **D-STORE-AFTER-WEB-1**: store submission happens **after** PC-WEB-1 (web cutover first, then App Store / Play submission), so the review-time router is W. |\n\n## B. `SPW-MARKETING` scope (S-PW-R3 commit; implementation after boards W4–W6)\n1. New dark-first Home per boards W4 (desktop) / W5 (mobile): 8 sections as the report §7 (nav, hero with large SVG butterfly mark + one sentence + badges, three people values, organizers Topluluk/Mekân/Promotor, memories visual, 3 steps, FAQ, footer); marketing type scale from the board; ≤860 px nav shows links (sheet or row), not hidden.\n2. Central web login + interstitials on tokens per board W6 (`/login` interstitial localised, `/download` localised with store links, real 404 using `notFound`).\n3. Housekeeping (no board): `support@` everywhere (W + D LoginPage); L-14 id `6763148887`; badges = real links behind the flag; `/support` route (FAQ ported from PW); `@font-face` Jakarta woff2 400–800 in W; SVG mark + favicon + apple-touch-icon + manifest; OG/meta/hreflang per language + OG image; lazy routes; copy rewrites WC-1..5 ×4 languages (WC-6 kept); 7 legacy components to tokens (OrganizerPage split per D-WEB-PROFILE-1 counts); \"Hesap değiştir\" + tier labels removed on `/workspace`; `assetlinks` stays placeholder.\n4. Proof: parity tests for the 4 languages, computed contrast on every Home pair ≥ 4.5 both modes, no third-party request (network capture), Lighthouse a11y ≥ 95 on `/`, `/support`, `/login`, 404 returns 404, OG preview check for `/` and `/e/:id`.\n\n## C. Design package v1.5 (Owner-side, before S-PW-R3)\nBoards **W4** Home desktop (dark + light), **W5** Home mobile (dark + light, open nav), **W6** central login + interstitials + 404; spec adds the marketing type scale, badge treatment, hero mark rule, accent-fill rule (MI-3), dark-default + toggle (MI-4).\n\n## D. Order\nP9-R3 → review 113 → RECORDS-2b → D-13 → review 114 → STORE-READY (Mobile) → **S-PW-R3 (incl. SPW-MARKETING)** → review → S-DE-E → build 35 + device run 3 → S-OPS-2 → Packet C (PC-WEB-1 first, then store submission).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "scope": "S-PW-R3 commit SPW-MARKETING; design boards W4-W6 (v1.5)",
+      "packet_c_steps": [
+        "PC-WEB-1",
+        "PC-OPS-ANDROID-LINKS"
+      ],
+      "holding_page_date": "7 Nov (MI-2)"
+    },
+    {
+      "id": "D-WEB-SERVE-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 22 (clause); D-MARKETING-1.md line 8, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nD-WEB-SERVE-1\nFrom `D-MARKETING-1.md` line 8 (SHA-256 454EE0C63C3F0FEB11452F2EFD438453680F9577362D41DBFF0B0F55B0E0A30E), verbatim:\n| MI-1 | **D-WEB-SERVE-1**: at launch every join-folk.com route family is served by `spw-web` (W public site + D dashboard). Platform `apps/web` (Next) is **retired**; its only reusable material is `/{lang}/support` FAQ copy (port to W `/support`). The Cloudflare router cutover (MARKETING → W, PUBLIC_WEB → W S-PW build, app.join-folk.com → D S-PW build) becomes a **Packet C runbook step `PC-WEB-1`** with the router version string recorded before/after and a rollback line. Staging rehearsal in S-DE-E only where a staging router exists; otherwise a dry-run checklist. |",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "within": "D-MARKETING-1 MI-1",
+      "packet_c_step": "PC-WEB-1"
+    },
+    {
+      "id": "D-STORE-AFTER-WEB-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 22 (clause); D-MARKETING-1.md line 22, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nD-STORE-AFTER-WEB-1\nFrom `D-MARKETING-1.md` line 22 (SHA-256 454EE0C63C3F0FEB11452F2EFD438453680F9577362D41DBFF0B0F55B0E0A30E), verbatim:\n| MI-15 | Store forms name **W URLs**: `https://join-folk.com/privacy`, `/terms`, `/imprint`, `/support`, `/account/delete`. Sequencing ruling **D-STORE-AFTER-WEB-1**: store submission happens **after** PC-WEB-1 (web cutover first, then App Store / Play submission), so the review-time router is W. |",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "within": "D-MARKETING-1 MI-15"
+    },
+    {
+      "id": "D-DASHBOARD-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 22 (clause); D-DASHBOARD-1.md lines 1-24, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\n**D-DASHBOARD-1** (DI-1..10; SPW-DASH scope)\nFrom `D-DASHBOARD-1.md` lines 1-24 (SHA-256 10C1A4AD1FF0A02F9C6C07AD8F5AC09957008E218C90870EEE5DF1EA8FF38525), verbatim:\n# JF027-D-DASHBOARD-1 — Owner dispositions on DASHBOARD-INVENTORY-1 (OQ-DI-1..10) and OWNER_WALK_DASHBOARD_1; S-PW-R3 dashboard scope\n\nPending-record (RECORDS-2b). Sources: `DASHBOARD-INVENTORY-1.md` (sha256 `1b9cd9538129ee103cd5fc990c92628f051f681c304b6309946d464330c25853`), `OWNER_WALK_DASHBOARD_1.md`, D-ENTITY-1, D-TICKET-CREATE-1, D-TICKET-UX-1, D-MARKETING-1.\n\n## A. Answers\n| OQ | Disposition |\n|---|---|\n| DI-1 | Platform adds `get_public_platform_flags_v1() → {paid_ticketing}` (P9-R3 addendum A1, D-SWITCH-READ-1). Dashboard reads it once per session (react-query, 60 s); missing RPC = `false`. No build-time flag. |\n| DI-2 | Five tabs: **Genel** (Özet + İçerik + Analitik as sections/links), **Modüller** (rows per module as spec 7l: Galeri · Anket · Kontrol listesi · Katılımcı listesi · Rezervasyon (semi_pro) · Bilet Satışı (only when the flag is on and tier allows) — each row toggles and opens its existing route), **Katılımcılar**, **Ekip** (Personel), **Paylaş** (invites). Routes unchanged. |\n| DI-3 | **Web publish removed at launch** (D-CREATE-1: publish in the app). Web keeps draft create/edit; \"Yayımla\" actions on web become \"Uygulamada yayınla\" (deep link / copy). Consistent with the create footer. |\n| DI-4 | Yes: readiness for an Event without commerce = basicInfo + description (+ checklist when on); the `commerceMode` and `ticketSetup` items exist only when the flag is on and `ticketSales` is on; the header passes the real product count. A free Event reaches \"Yayına hazır\". |\n| DI-5 | Server raise removal (`create_event_area_plan_v1` `TICKET_PRODUCTS_REQUIRED`) → **PAYMENTS-ON** Platform item (with D-TICKET-UX-1 §2.7). No client relaxation now (surface hidden at launch). |\n| DI-6 | **P9-R3 addendum A2 (D-HOST-PROFILE-1)**: additive columns `hosts.cover_url text`, `hosts.city text`; RPC `update_host_public_profile_v1(p_host_id, p_display_name, p_bio, p_avatar_url, p_cover_url, p_city)` (owner or Host manager; validation lengths; audit row); contract row; 028E pin; plants (non-owner write caught; legal fields untouched). S-PW-R3 builds the Settings › Organizatör edit form; W1 renders what exists (cover optional). |\n| DI-7 | Hide behind the flag: `/host/payments` and `/checkout/return` redirect to `/host` when the flag is false; \"Ödemeler\" button hidden. Routes stay (PAYMENTS-ON flips them on without code). |\n| DI-8 | English accepted for the Ops applications page at launch (operator-only); noted for P10 hygiene. |\n| DI-9 | PAYMENTS-ON: new products default **Aktif on** when free; own copy for `PAYMENT_ACCOUNT_NOT_READY`, `EVENT_BUYER_TICKET_LIMIT_REQUIRED`, `INVALID_CATEGORY`, `PRODUCT_SECTION_MAPPING_ORPHANED`; the always-on \"Unsaved changes\" banner removed. Nothing now. |\n| DI-10 | Yes, delete `TicketSetupWorkstation.tsx` in S-PW-R3. |\n\n## B. S-PW-R3 dashboard scope (commit `SPW-DASH`, besides `SPW-MARKETING` and the R109 items)\nCheapest-first, all in: (1) alias the 10 undefined CSS vars onto `--jf-*` (W-18 + dead-var fallbacks); (2) locale copy W-01 \"Hesap değiştir\", W-11 \"Önizle\", W-24 \"Etkinliği aç\", tier words removed on `/workspace` (MI-11); (3) `EventDefinitionPanel` not mounted (W-22); (4) commerce labels keyed, none for mode `none` (W-02); (5) readiness per DI-4 (W-03); (6) reservation toggle semi_pro-only in `ModulesPage` + `event-modules` entitlement (W-10); (7) counters + chips Canlı · Yayında · Taslak · Bitti (W-06); (8) poster placeholder on `--jf-img-*`, ghost terminal buttons, accent-fill on the 21 listed buttons (W-04/W-05, MI-3); (9) module icons → PIcon, Açık/Kapalı, emoji removed from host surfaces (W-09, §7 list); (10) single-level navigation per DI-2 (W-08); (11) flag read + hiding of C-1..C-22 when false (DI-1/DI-7) incl. tabs Biletler/Koltuk düzeni, `ticketSales` card, CTA/chip, Ödemeler; (12) 13-group / 80-key type picker + list filter from `event_types_v1` (W-07/W-20; \"Hedef kitle\" relabelled as visibility, W-21); (13) web publish removed (DI-3, W-23); (14) Settings › Organizatör edit form on `update_host_public_profile_v1` (DI-6) and W1 reads cover/city; (15) `TicketSetupWorkstation.tsx` deleted; (16) checklist row a11y labels (W-17). **Not in S-PW-R3** (hidden at launch): ProductsPage keying/money input/giftable (W-12..15), plan-before-products (W-19), Ops English page.\nProof additions: flag off ⇒ 0 commerce surfaces rendered on `/host`, `/host/events/:id/*`, `/host/settings` (DOM scan per route); free Event readiness reaches \"hazır\"; type picker 13/80; profile edit round-trip on staging.\n\n## C. Order (unchanged)\nP9-R3 (+A1 flags, +A2 host profile) → review 113 → RECORDS-2b → D-13 → review 114 → STORE-READY → **S-PW-R3** (SPW-MARKETING + SPW-DASH + R109) → review → S-DE-E → build 35 + device run 3 → S-OPS-2 → Packet C.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "scope": "S-PW-R3 commit SPW-DASH",
+      "payments_on": [
+        "DI-5",
+        "DI-9"
+      ]
+    },
+    {
+      "id": "D-ENTRY-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 22 (clause); D-13-DISPOSITIONS.md lines 220-226; D-13.md line 36, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\n**D-ENTRY-1** (§21)\nFrom `D-13-DISPOSITIONS.md` lines 220-226 (SHA-256 727663439669CCF90DE77B39465FB645EAEC1693A1A4C51A1E43021B176CE9F5), verbatim:\n## §21 — Entry: splash and login (D-ENTRY-1, pending-record · Owner 2026-10-25)\nOwner intent: the old build's splash (butterfly with a short wing-flap) stays; the loading bar under it is removed. Mobile has no login screen in the D-13 language yet.\n1. **Splash**: butterfly mark + wing-flap only, on the background token; **no progress bar, no spinner, no text**. If the session check takes longer, the mark keeps animating. Nothing is added to the splash.\n2. **Login**: auth is **e-mail + password** (STORE_READY_CHECKLIST, 2026-10-25; the OTP wording in LAUNCH-RESEARCH-1 was wrong). Rebuilt on D-13 tokens — brand mark, e-mail + password inputs, one primary button, forgot-password link (existing flow), legal line (Gizlilik / Kullanım / Impressum) linking the legal screens; error state inline (no alert). Sheet/picker pattern as D-CREATE-1. Copy Turkish; existing English strings get Turkish copies, no new wording.\n3. **Flow**: unchanged — splash → session check → login or home; persona choice after login as today. No auth logic change, no Sign in with Apple here (STORE-READY decides from the checklist's SIWA row).\n4. **Web** (for the record, already ruled, not D-13): marketing page → one central login → personal persona by default → Pro accounts reach the dashboard; the business \"web-page-like\" profile is the public organizer page (D-WEB-PROFILE-1). Status checked in S-PW-R3.\nD-13 commit `D13-ENTRY`; device rows in run 3: cold start shows no bar; login renders on tokens; wrong-password error inline. No design board (text spec is sufficient; the login is one screen on existing tokens).\nFrom `D-13.md` line 36 (SHA-256 F5C8B7F595D6E8A67E9B12391D6D037DA255EA7E463913D11AC5ADEF9795C5B3), verbatim:\n16. `D13-ENTRY` — **D-ENTRY-1** (pending-record; `D-13-DISPOSITIONS.md` §21): splash = butterfly wing-flap mark on the background token only, **no progress bar** and no spinner (if a wait > 1.5 s is unavoidable, the mark keeps animating; nothing else appears); login screens rebuilt on the D-13 tokens (brand mark, e-mail + password fields, one primary button, forgot-password link, legal line; same sheet pattern as D-CREATE-1 pickers — auth is e-mail + password per STORE_READY_CHECKLIST, not OTP); entry order unchanged: splash → session check → login or home; no new auth logic, no new strings beyond Turkish copies of the existing ones. Device rows: cold start (no bar visible), login on tokens, wrong-password error inline.",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "d13_commit": "D13-ENTRY"
+    },
+    {
+      "id": "D-ACCENT-FILL-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 22 (clause); d-13-20261026/TASK_RECORD_JF027_D13.md lines 21-25; D-MARKETING-1.md line 10, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\n**D-ACCENT-FILL-1** (accentFill `#A94D19` for white-text buttons on Web and Mobile; `#D2692E` for text/icons)\nFrom `d-13-20261026/TASK_RECORD_JF027_D13.md` lines 21-25 (SHA-256 F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F), verbatim:\n- Owner answers (2026-10-27 08:10): (1) P9-R4 takes REVIEW-114, D-13's pointer is **REVIEW-115**; (2) the comment report kind goes into\n  P9-R4 addendum A1: Mobile sends kind `comment` first and falls back to the author report on the invalid-kind refusal (RP1 = the fallback\n  test, RP1b \"kind comment accepted\" = device run 3), not needs-P10, no stack rebuild; (3) ruling **D-ACCENT-FILL-1** for Mobile as for Web\n  (D-MARKETING-1 MI-3): token `accentFill` #A94D19 (both modes) is the fill of every button that carries white text, #D2692E stays for accent\n  text / icons / outlines; the frame index must show body ≥ 4.5 and accent label ≥ 4.5; a re-capture is expected (declared).\nFrom `D-MARKETING-1.md` line 10 (SHA-256 454EE0C63C3F0FEB11452F2EFD438453680F9577362D41DBFF0B0F55B0E0A30E), verbatim:\n| MI-3 | **Yes**: white text on accent uses `--jf-accent-fill #A94D19` (5.58:1). Design spec v1.5 adopts it; boards repaint their accent buttons. `#D2692E` stays for accent text/icons on bg. |\nRecorder's note (not Owner text): `d-13-20261026/TASK_RECORD_JF027_D13.md` is the D-13 implementer's working record (D-13 in flight, not frozen; SHA-256 at this read F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F); the Owner's message is quoted from it because `D-13.md` (SHA-256 F5C8B7F595D6E8A67E9B12391D6D037DA255EA7E463913D11AC5ADEF9795C5B3) holds Addendum A1 only. The ruling text is clause (3) of that message; the record's 6.40:1 for #A94D19 under white (Mobile) differs from MI-3's 5.58:1 (Web) - both quoted, not reconciled here.",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "token": "accentFill",
+      "fill": "#A94D19",
+      "text_icons": "#D2692E",
+      "platforms": [
+        "Web (D-MARKETING-1 MI-3)",
+        "Mobile (D-13 D13-ACCENT-FILL)"
+      ]
+    },
+    {
+      "id": "D-DESIGN-D13-V1-5",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 22 (clause); RECORDS-2b line 12 (clause); D-13.md line 11; design/jf027-d13-20261024/d13/DESIGN_SPEC_D13.md line 1, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\n**D-DESIGN-D13-V1-5** (hashes above; supersedes V1-4)\nNamed in the brief (RECORDS-2b line 12, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nDesign package v1.5: zip `15913246AC0CFB64BD9776D8EC8F66CBB36F7D993635AA3392E75A0D91055EB2`, spec `AC880969EC60B8AAE080FB1E455D5A2C294E7617A724348FF3FB2EE0DFD03148`.\nFrom `D-13.md` line 11 (SHA-256 F5C8B7F595D6E8A67E9B12391D6D037DA255EA7E463913D11AC5ADEF9795C5B3), verbatim:\n2. Design package `C:\\dev\\joinfolk-audits\\design\\jf027-d13-20261024\\d13\\` — zip `jf027-d13-design-v1_5-20261026.zip` `15913246AC0CFB64BD9776D8EC8F66CBB36F7D993635AA3392E75A0D91055EB2`; `DESIGN_SPEC_D13.md` v1.5 `AC880969EC60B8AAE080FB1E455D5A2C294E7617A724348FF3FB2EE0DFD03148`; 17 boards (28 mobile frames + W1–W6 web, web not yours).\nFrom `design/jf027-d13-20261024/d13/DESIGN_SPEC_D13.md` line 1 (SHA-256 AC880969EC60B8AAE080FB1E455D5A2C294E7617A724348FF3FB2EE0DFD03148), verbatim:\n# JoinFolk D-13 — Phase-B surfaces (v1.5, 2026-10-26): event detail with modules, share flow, photo viewer, photo surfaces, venue detail, event types, Discover filters, city wall, feed card, host transfer, web profiles · Design specification v1.4 (2026-10-25)\nRecorder's note (not Owner text): the spec header line 1 says v1.5 and still carries \"Design specification v1.4 (2026-10-25)\" and \"D-13-DISPOSITIONS.md v6\" in line 3; the package also holds W1-W6 (web).",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "package_zip": "C:/dev/joinfolk-audits/design/jf027-d13-design-v1_5-20261026.zip",
+      "package_zip_sha256": "15913246AC0CFB64BD9776D8EC8F66CBB36F7D993635AA3392E75A0D91055EB2",
+      "spec_sha256": "AC880969EC60B8AAE080FB1E455D5A2C294E7617A724348FF3FB2EE0DFD03148",
+      "spec_version": "v1.5",
+      "boards": 17,
+      "supersedes": "D-DESIGN-D13-V1-4"
+    },
+    {
+      "id": "D-13-ADDENDUM-A1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 22 (clause); D-13.md lines 79-83; d-13-20261026/TASK_RECORD_JF027_D13.md lines 13-14, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nD-13 Addendum A1/A2 (parallel start on an unaccepted P9 head, declared deviation)\nFrom `D-13.md` lines 79-83 (SHA-256 F5C8B7F595D6E8A67E9B12391D6D037DA255EA7E463913D11AC5ADEF9795C5B3), verbatim:\n## Addendum A1 — parallel run with P9-R3 (Owner, 2026-10-26)\n- Start on Platform `b37e1355` (P9-R2). **P9-R3** runs at the same time and adds: `content_reports_v1.target_kind = 'comment'` (comment reporting), migration 206 (video abandon sweep, server-only), manager-publish snapshot rule (server-only). Only the first touches Mobile.\n- Implement the comment ⋯ → report action (D-TICKET-CREATE-1 is unrelated; source: D-STORE-READY-2 SRP-7) in `D13-PHOTOS`/`D13-EVENT-DETAIL` against kind `comment`; until the P9-R3 head is given, the row is `device-only (run 3)` and the stack stays on 205. When the Owner posts the P9-R3 head, rebuild the stack on it (`205 amended + 206`), re-read `P9_SERVER_CONTRACTS.md` at that head, and record the switch in the record (`platform base: b37e1355 → <R3 head>`). If the P9-R3 head never arrives before your proof, run the proof on `b37e1355` and declare it.\n- Nothing else in P9-R3 changes a Mobile contract; if the contracts table at the R3 head shows a signature change you consume, stop with `OQ-D13-n · contract moved` instead of adapting silently.\n- `D13-ENTRY` (commit 16) is in scope per DISPOSITIONS §21; `D13-CREATE-FIXES` per §22.\nFrom `d-13-20261026/TASK_RECORD_JF027_D13.md` lines 13-14 (SHA-256 F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F), verbatim:\n- Owner answer (2026-10-26): \"option 2 — proceed on P9-R2 head b37e1355 per Addendum A1; D-P9-OWNER-ACCEPTANCE is recorded at RECORDS-2b\n  after review 113. Log it as declared deviation 1.\" → **DEV-D13-1**.\nRecorder's note (not Owner text): id chosen by the recorder. `d-13-20261026/TASK_RECORD_JF027_D13.md` is the D-13 implementer's working record (D-13 in flight, not frozen; SHA-256 at this read F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F); the Owner's message is quoted from it because `D-13.md` (SHA-256 F5C8B7F595D6E8A67E9B12391D6D037DA255EA7E463913D11AC5ADEF9795C5B3) holds Addendum A1 only.",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "deviation": "DEV-D13-1 (parallel start on an unaccepted P9 head)"
+    },
+    {
+      "id": "D-13-ADDENDUM-A2",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 22 (clause); d-13-20261026/TASK_RECORD_JF027_D13.md lines 17-18; d-13-20261026/WORKING_NOTES_D13.md lines 19-21; d-13-20261026/TASK_RECORD_JF027_D13.md lines 19-20, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nD-13 Addendum A1/A2 (parallel start on an unaccepted P9 head, declared deviation)\nFrom `d-13-20261026/TASK_RECORD_JF027_D13.md` lines 17-18 (SHA-256 F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F), verbatim:\n- Owner Addendum A2 (2026-10-26): P9-R3 adds `get_public_platform_flags_v1()` → `{paid_ticketing}`; \"Biletli\" is hidden when it returns false;\n  until the R3 head, a missing RPC reads as false.\nFrom `d-13-20261026/WORKING_NOTES_D13.md` lines 19-21 (SHA-256 32BE84B50AD5B8995C7937C78CC0AB45E6943D6C27E2035A2F92D13F09DF7CC1), verbatim:\n## Owner Addendum A2 (chat, 2026-10-26)\n- P9-R3 adds `get_public_platform_flags_v1()` → `{paid_ticketing}`; D13-CREATE-FIXES hides \"Biletli\" when it returns false.\n  Until the R3 head arrives: read behind a feature guard that treats a missing RPC as **false**.\nFrom `d-13-20261026/TASK_RECORD_JF027_D13.md` lines 19-20 (SHA-256 F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F), verbatim:\n- Owner (2026-10-27): \"the P9-R3 head is 5b51c232 — build the stack on it now (205 amended + 206) instead of b37e1355 … record platform base\n  = 5b51c232.\" → §1, DEV-D13-2.\nRecorder's note (not Owner text): id chosen by the recorder. `d-13-20261026/TASK_RECORD_JF027_D13.md` is the D-13 implementer's working record (D-13 in flight, not frozen; SHA-256 at this read F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F); the Owner's message is quoted from it because `D-13.md` (SHA-256 F5C8B7F595D6E8A67E9B12391D6D037DA255EA7E463913D11AC5ADEF9795C5B3) holds Addendum A1 only. A2 is not in D-13.md; the D-13 working notes call it \"chat\".",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "deviation": "DEV-D13-2 (stack rebuilt on the P9-R3 head 5b51c232)"
+    },
+    {
+      "id": "D-13-REVIEW-115",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 22 (clause); d-13-20261026/TASK_RECORD_JF027_D13.md line 21 (clause); d-13-20261026/TASK_RECORD_JF027_D13.md line 115, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 22, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim clause:\nthe REVIEW-115 numbering\nFrom `d-13-20261026/TASK_RECORD_JF027_D13.md` line 21 (SHA-256 F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F), verbatim clause:\n(1) P9-R4 takes REVIEW-114, D-13's pointer is **REVIEW-115**;\nFrom `d-13-20261026/TASK_RECORD_JF027_D13.md` line 115 (SHA-256 F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F), verbatim:\n| DEV-D13-12 | ledger node pointer **REVIEW-115**, not REVIEW-113 | review 113 was issued for P9-R3 (`review113-20261027`) and P9-R4 takes 114 (Owner 2026-10-27) |\nRecorder's note (not Owner text): id chosen by the recorder. `d-13-20261026/TASK_RECORD_JF027_D13.md` is the D-13 implementer's working record (D-13 in flight, not frozen; SHA-256 at this read F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F); the Owner's message is quoted from it because `D-13.md` (SHA-256 F5C8B7F595D6E8A67E9B12391D6D037DA255EA7E463913D11AC5ADEF9795C5B3) holds Addendum A1 only.",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "review": "115"
+    },
+    {
+      "id": "D-13-COMMENT-KIND-FALLBACK",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; d-13-20261026/TASK_RECORD_JF027_D13.md line 21 (clause); d-13-20261026/TASK_RECORD_JF027_D13.md lines 22-23, verbatim)",
+      "decision": "From `d-13-20261026/TASK_RECORD_JF027_D13.md` line 21 (SHA-256 F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F), verbatim clause:\n(2) the comment report kind goes into\nFrom `d-13-20261026/TASK_RECORD_JF027_D13.md` lines 22-23 (SHA-256 F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F), verbatim:\n  P9-R4 addendum A1: Mobile sends kind `comment` first and falls back to the author report on the invalid-kind refusal (RP1 = the fallback\n  test, RP1b \"kind comment accepted\" = device run 3), not needs-P10, no stack rebuild; (3) ruling **D-ACCENT-FILL-1** for Mobile as for Web\nRecorder's note (not Owner text): the brief lists \"comment-kind fallback\" among the Owner answers of 2026-10-27 08:10 in §1 but not in §3 (extra). `d-13-20261026/TASK_RECORD_JF027_D13.md` is the D-13 implementer's working record (D-13 in flight, not frozen; SHA-256 at this read F52F6071DD4D34D913D58CE2AE79DD98FE3198BB0FCBE1A23F9B9107D259EC3F); the Owner's message is quoted from it because `D-13.md` (SHA-256 F5C8B7F595D6E8A67E9B12391D6D037DA255EA7E463913D11AC5ADEF9795C5B3) holds Addendum A1 only.",
+      "task": "JF-CLOSE-027",
+      "track": "D",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "listed_in_brief": "extra (found in a listed brief / its source record, not in the brief's expected list)"
+    },
+    {
+      "id": "D-REFERENCE-FILES-2",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; RECORDS-2b line 26, verbatim)",
+      "decision": "Named in the brief (RECORDS-2b line 26, SHA-256 73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D), verbatim:\n`docs/reference/`: add `D-ENTITY-1.md`, `D-MARKETING-1.md`, `D-DASHBOARD-1.md`, `D-TICKET-CREATE-1.md`, `D-TICKET-UX-1.md`, `D-STORE-READY-2.md`, `STORE_READY_CHECKLIST.md`, and replace `D-13-DISPOSITIONS.md` with v12 (keep v10 as `D-13-DISPOSITIONS.v10.md`); INDEX.md updated with sha256 lines; entry **D-REFERENCE-FILES-2**. Inventories (marketing, dashboard, 10) listed in INDEX as held in jf-briefs, not copied.\nRecorder's note (not Owner text): copied unchanged to `release/joinfolk-v3-closure/docs/reference/`; D-13-DISPOSITIONS.md replaced by v12 (v10 kept as D-13-DISPOSITIONS.v10.md, byte-equal to the v10 copy); INDEX.md appended (file, version line, sha256 on its own line, source path; inventories listed as held in jf-briefs). SHA-256 per file: D-ENTITY-1.md F13DEC6C7FBF1F76E98A27FE1C2D2E2C5C719B87FD78A3C3DAA2371757712F1F; D-MARKETING-1.md 454EE0C63C3F0FEB11452F2EFD438453680F9577362D41DBFF0B0F55B0E0A30E; D-DASHBOARD-1.md 10C1A4AD1FF0A02F9C6C07AD8F5AC09957008E218C90870EEE5DF1EA8FF38525; D-TICKET-CREATE-1.md 8326F15A83ED4663FD13B6E28CC1D2E18EEF7B0C73EA8F23CC3FE38BE8FCC734; D-TICKET-UX-1.md 61CA8A813946FD588CCE59F26D8AE221CF0F301E4093F447B828312607D088B5; D-STORE-READY-2.md 0EEEB91A0B8C2D2538EAD602DC50E75A9010AD3D35653E8FC8F41BCD8650ABDF; STORE_READY_CHECKLIST.md BA0F2CA5755DC18878E17D832A6F1BC5DD694600E277BE636227B4286C2A87B5; D-13-DISPOSITIONS.md 727663439669CCF90DE77B39465FB645EAEC1693A1A4C51A1E43021B176CE9F5.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "files": {
+        "D-ENTITY-1.md": "F13DEC6C7FBF1F76E98A27FE1C2D2E2C5C719B87FD78A3C3DAA2371757712F1F",
+        "D-MARKETING-1.md": "454EE0C63C3F0FEB11452F2EFD438453680F9577362D41DBFF0B0F55B0E0A30E",
+        "D-DASHBOARD-1.md": "10C1A4AD1FF0A02F9C6C07AD8F5AC09957008E218C90870EEE5DF1EA8FF38525",
+        "D-TICKET-CREATE-1.md": "8326F15A83ED4663FD13B6E28CC1D2E18EEF7B0C73EA8F23CC3FE38BE8FCC734",
+        "D-TICKET-UX-1.md": "61CA8A813946FD588CCE59F26D8AE221CF0F301E4093F447B828312607D088B5",
+        "D-STORE-READY-2.md": "0EEEB91A0B8C2D2538EAD602DC50E75A9010AD3D35653E8FC8F41BCD8650ABDF",
+        "STORE_READY_CHECKLIST.md": "BA0F2CA5755DC18878E17D832A6F1BC5DD694600E277BE636227B4286C2A87B5",
+        "D-13-DISPOSITIONS.md": "727663439669CCF90DE77B39465FB645EAEC1693A1A4C51A1E43021B176CE9F5"
+      },
+      "replaced": {
+        "D-13-DISPOSITIONS.md": "v10 -> v12",
+        "kept_as": "D-13-DISPOSITIONS.v10.md"
+      },
+      "index": "docs/reference/INDEX.md",
+      "held_not_copied": [
+        "MARKETING-INVENTORY-1.md",
+        "DASHBOARD-INVENTORY-1.md",
+        "D13-INVENTORY-10.md",
+        "D13-INVENTORY-10-CORRECTIONS.md",
+        "TICKETING-UX-RESEARCH.md",
+        "OWNER_WALK_DASHBOARD_1.md"
+      ]
+    },
+    {
+      "id": "OQ-TC-1",
+      "status": "OWNER_QUESTIONS_OPEN",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; D-TICKET-CREATE-1.md line 22, verbatim)",
+      "decision": "From `D-TICKET-CREATE-1.md` line 22 (SHA-256 8326F15A83ED4663FD13B6E28CC1D2E18EEF7B0C73EA8F23CC3FE38BE8FCC734), verbatim:\n- OQ-TC-1: 500 CHECK for free host Events (raise to e.g. 100 000 or drop) — decided in PAYMENTS-ON with real data.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "listed_in_brief": "extra (found in a listed brief / its source record, not in the brief's expected list)",
+      "routed": "PAYMENTS-ON (with real data)"
+    },
+    {
+      "id": "OQ-TC-2",
+      "status": "OWNER_QUESTIONS_OPEN",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; D-TICKET-CREATE-1.md line 23, verbatim)",
+      "decision": "From `D-TICKET-CREATE-1.md` line 23 (SHA-256 8326F15A83ED4663FD13B6E28CC1D2E18EEF7B0C73EA8F23CC3FE38BE8FCC734), verbatim:\n- OQ-TC-2: Mobile product editor (P10) — not before 30 organizers.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "listed_in_brief": "extra (found in a listed brief / its source record, not in the brief's expected list)",
+      "routed": "P10 MOBILE-PRODUCTS-1 (not before 30 organizers)"
+    },
+    {
+      "id": "OQ-TU-1",
+      "status": "OWNER_QUESTIONS_OPEN",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; D-TICKET-UX-1.md line 21, verbatim)",
+      "decision": "From `D-TICKET-UX-1.md` line 21 (SHA-256 61CA8A813946FD588CCE59F26D8AE221CF0F301E4093F447B828312607D088B5), verbatim:\n- OQ-TU-1: default per-person limit for free Events — 1 (research) vs 2–4 for cafés; decide with the first 30 organizers (PRICING-1 window).",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "listed_in_brief": "extra (found in a listed brief / its source record, not in the brief's expected list)",
+      "routed": "first 30 organizers (PRICING-1 window)"
+    },
+    {
+      "id": "OQ-TU-2",
+      "status": "OWNER_QUESTIONS_OPEN",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; D-TICKET-UX-1.md line 22, verbatim)",
+      "decision": "From `D-TICKET-UX-1.md` line 22 (SHA-256 61CA8A813946FD588CCE59F26D8AE221CF0F301E4093F447B828312607D088B5), verbatim:\n- OQ-TU-2: \"Onay gerekli\" (organizer approves each sign-up) — exists server-side? If not, P10.",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "listed_in_brief": "extra (found in a listed brief / its source record, not in the brief's expected list)",
+      "routed": "PAYMENTS-ON check; P10 if absent"
+    },
+    {
+      "id": "OQ-R113-1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-10-27T13:42:46.000Z",
+      "date": "2026-10-27",
+      "author": "Owner",
+      "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief; P9-R4.md line 9; review113-20261027/FINDINGS_113.md line 10, verbatim)",
+      "decision": "From `P9-R4.md` line 9 (SHA-256 00091B75C616B97094B275488C3B06C14E77B5A8449EDCBA6E36890B92355AF4), verbatim:\n- **D-OQ-R113-1** (pending-record): `update_host_public_profile_v1` sets `hosts.updated_at = now()` **only when at least one of the five columns actually changes**; a no-op call writes **no** audit row and leaves `updated_at` untouched (returns ok with `changed_fields = []`).\nFrom `review113-20261027/FINDINGS_113.md` line 10 (SHA-256 1860EDE49FA3939FEE5544DA171F12290CC5B6E83D7FDB3B4C2D4EDD7168DABF), verbatim:\n## R113-1 (P2) — `update_host_public_profile_v1` leaves `hosts.updated_at` unchanged, and the Mobile club-invite Host avatar keys its `?v=` on it (OQ-P9-R3-2)",
+      "task": "JF-CLOSE-027",
+      "track": "AE",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "listed_in_brief": "extra (found in a listed brief / its source record, not in the brief's expected list)",
+      "answered_by": "D-OQ-R113-1"
     }
   ],
   "scope_dispositions": [
@@ -278161,8 +279211,8 @@
     "next_checkpoint_by_track": {
       "AE": {
         "task_id": "JF-CLOSE-027",
-        "check_id": "P9-R3",
-        "scope": "P9-R3: Platform repair after review 112 (R112-1 manager publish snapshot per D-R112-OWNER-NOTE-1, R112-2..5) + ADD1-VIDEO-ABANDON as migration 206, on p9 b37e1355; then review 113 -> RECORDS-2b (P9-ACCEPT) -> D-13 -> review 114 -> S-DE-E (205 + 206 on staging) -> build 35 + device run 3 -> S-PW-R3 -> STORE-READY / S-OPS-2 -> Packet C ~3-4 Nov. PRODUCTION NOT_APPLIED for migrations 121–205.",
+        "check_id": "S-DE-E",
+        "scope": "S-DE-E: staging rehearsal of the accepted Packet C Platform head p9 0619e58a (205 + 206 on staging from 204, cron event_video_abandon_sweep_15m enabled, get_public_platform_flags_v1 checked, T185 measured); in parallel D-13 -> review 115 -> D-13-ACCEPT -> STORE-READY -> S-PW-R3 -> review; then build 35 + device run 3 -> S-OPS-2 -> Packet C (PC-WEB-1 first, then store submission, paid off). PRODUCTION NOT_APPLIED for migrations 121–206.",
         "decision_dependencies": [
           "D-027S-OQ-ALL",
           "D-027S-F031-FIRST",
@@ -278483,8 +279533,8 @@
           "D-P1A-LOCK-WINDOWS-2",
           "D-P3-RENUMBER"
         ],
-        "rederived_at": "2026-10-25T16:05:12.000Z",
-        "rederived_after": "JF027-RECORDS-2a (review 112 REPAIR_REQUIRED -> P9-R3; node P9-R3 created; rulings since RECORDS-1 recorded)",
+        "rederived_at": "2026-10-27T13:42:46.000Z",
+        "rederived_after": "JF027-RECORDS-2b (P9 ACCEPTED at p9 0619e58a = the Packet C Platform head; D-G6-MINIMUMS-18; nodes S-DE-E / STORE-READY / S-PW-R3 / PAYMENTS-ON / RECORDS-2b)",
         "check_id_before_20261016_jf027_p2a": "JF027-P2A-WEB-EDITOR-1",
         "scope_before_20261016_jf027_p2a": "JF027-P2A-WEB-EDITOR-1: packet scope per the Owner's P2A brief (C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p2a-20261016/BRIEF_P2A.md, SHA-256 C62A2A79F9E7CB1A7C0C1F76B495E781F523B51A4E35FA0D39A6E11532C4BCBB). PRODUCTION NOT_APPLIED for migrations 121-185.",
         "rederived_at_before_20261016_jf027_p2a": "2026-10-16T00:40:50.000Z",
@@ -280441,7 +281491,11 @@
         "check_id_before_20261025_records_2a": "P9",
         "scope_before_20261025_records_2a": "P9: the Platform server items D-13 and S-PW-R3 need before the store build (D-P9-TIMING-1 = B): migration 205 at Platform p9 f492fc5a (+ Owner addendum 1 A1-A5), IMPLEMENTED · awaiting review 110 (node pointer REVIEW-110); then P9-ACCEPT, D-13 + review, build 35 + device run, STORE-READY (D-STORE-READY-1), S-PW-R3 + review, the Owner's secrets / Stripe live / lawyer. PRODUCTION NOT_APPLIED for migrations 121–205.",
         "rederived_at_before_20261025_records_2a": "2026-10-24T08:29:40.000Z",
-        "rederived_after_before_20261025_records_2a": "JF027-RECORDS-1 (P8-LIVE ACCEPTED at p8 c14254f6 = the Packet C Platform head; S-PW ACCEPTED at d32e64f7; Mobile minimum 5d781858; nodes D-13 / P9 / S-DE-D / RECORDS-1)"
+        "rederived_after_before_20261025_records_2a": "JF027-RECORDS-1 (P8-LIVE ACCEPTED at p8 c14254f6 = the Packet C Platform head; S-PW ACCEPTED at d32e64f7; Mobile minimum 5d781858; nodes D-13 / P9 / S-DE-D / RECORDS-1)",
+        "check_id_before_20261027_records_2b": "P9-R3",
+        "scope_before_20261027_records_2b": "P9-R3: Platform repair after review 112 (R112-1 manager publish snapshot per D-R112-OWNER-NOTE-1, R112-2..5) + ADD1-VIDEO-ABANDON as migration 206, on p9 b37e1355; then review 113 -> RECORDS-2b (P9-ACCEPT) -> D-13 -> review 114 -> S-DE-E (205 + 206 on staging) -> build 35 + device run 3 -> S-PW-R3 -> STORE-READY / S-OPS-2 -> Packet C ~3-4 Nov. PRODUCTION NOT_APPLIED for migrations 121–205.",
+        "rederived_at_before_20261027_records_2b": "2026-10-25T16:05:12.000Z",
+        "rederived_after_before_20261027_records_2b": "JF027-RECORDS-2a (review 112 REPAIR_REQUIRED -> P9-R3; node P9-R3 created; rulings since RECORDS-1 recorded)"
       },
       "S": {
         "task_id": "JF-CLOSE-027",
@@ -281482,7 +282536,7 @@
       "D": {
         "task_id": "JF-CLOSE-027",
         "check_id": "D-13",
-        "scope": "D-13: Mobile phase-B pass on the D-12 chain head 3eccd110 against the accepted P9 head (D-13.md draft v2, D-13-DISPOSITIONS v10 incl. D-INTENT-1 / D-CREATE-1, design v1.4 D-DESIGN-D13-V1-4, D13_INPUT_FROM_DEVICE_RUN_2 DR2-1..26, D-MANAGER-DRAFT-1); the brief is issued after P9-ACCEPT. PRODUCTION NOT_APPLIED for migrations 121–205.",
+        "scope": "D-13: Mobile phase-B pass on d12-mobile (base 3eccd110; stack on P9-R3 head 5b51c232 per D-13 Addendum A1/A2) - design v1.5 D-DESIGN-D13-V1-5, D-13-DISPOSITIONS v12 (D-ENTRY-1 §21, D-TICKET-CREATE-1 §22), D-ACCENT-FILL-1; review 115 next, then D-13-ACCEPT; then STORE-READY (Mobile) and S-PW-R3 (Web). PRODUCTION NOT_APPLIED for migrations 121–206.",
         "decision_dependencies": [
           "D-LEDGER-TRACKS",
           "D-027-TRACKS",
@@ -281579,8 +282633,8 @@
           "D-P6-SCOPE",
           "D-D8-SCOPE"
         ],
-        "rederived_at": "2026-10-25T16:05:12.000Z",
-        "rederived_after": "JF027-RECORDS-2a (D-13 node: RULED · design v1.4 · brief draft v2 · awaiting P9 head)",
+        "rederived_at": "2026-10-27T13:42:46.000Z",
+        "rederived_after": "JF027-RECORDS-2b (D-13 RUNNING · review 115 next; D-13 node unchanged)",
         "decision_dependencies_before_20261016_jf027_d01a_addendum_worktrees": [
           "D-LEDGER-TRACKS",
           "D-027-TRACKS",
@@ -282233,7 +283287,10 @@
         "rederived_after_before_20261024_records_1": "JF027-D8-RULINGS (4 Owner decisions; D-8 and P6 nodes RULED)",
         "scope_before_20261025_records_2a": "D-13: Mobile phase-B pass before the store build on the D-12 chain head 3eccd110 (D-13-MODEL, D-13-DISPOSITIONS v8 D-13 rows, design v1.3 D-DESIGN-D13, R107-1 local draft store, OWNER_QUEUE_D12 pending rows); brief pending; the store build is cut from the accepted D-13 head. PRODUCTION NOT_APPLIED for migrations 121–204.",
         "rederived_at_before_20261025_records_2a": "2026-10-24T08:29:40.000Z",
-        "rederived_after_before_20261025_records_2a": "JF027-RECORDS-1 (D-12 node pointer -> D-13; D-10 ACCEPTED at 5d781858)"
+        "rederived_after_before_20261025_records_2a": "JF027-RECORDS-1 (D-12 node pointer -> D-13; D-10 ACCEPTED at 5d781858)",
+        "scope_before_20261027_records_2b": "D-13: Mobile phase-B pass on the D-12 chain head 3eccd110 against the accepted P9 head (D-13.md draft v2, D-13-DISPOSITIONS v10 incl. D-INTENT-1 / D-CREATE-1, design v1.4 D-DESIGN-D13-V1-4, D13_INPUT_FROM_DEVICE_RUN_2 DR2-1..26, D-MANAGER-DRAFT-1); the brief is issued after P9-ACCEPT. PRODUCTION NOT_APPLIED for migrations 121–205.",
+        "rederived_at_before_20261027_records_2b": "2026-10-25T16:05:12.000Z",
+        "rederived_after_before_20261027_records_2b": "JF027-RECORDS-2a (D-13 node: RULED · design v1.4 · brief draft v2 · awaiting P9 head)"
       },
       "rule": "D-LEDGER-TRACKS: tracks may run in parallel on different repositories; ledger writes serialized",
       "S_before_20261014_jf027_s_f031_proof": {
@@ -294006,5 +295063,6 @@
   "updated_at_before_20261027_p9r4": "2026-10-27T05:53:00.000Z",
   "execution_checkpoint_before_20261027_review114": "JF027_P9_R4_REPAIRED_REVIEW_114_NEXT_P_0619e58a",
   "checkpoint_evidence_before_20261027_review114": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r4-20261027/TASK_RECORD_JF027_P9_R4.md",
-  "updated_at_before_20261027_review114": "2026-10-27T10:13:55.000Z"
+  "updated_at_before_20261027_review114": "2026-10-27T10:13:55.000Z",
+  "updated_at_before_20261027_records_2b": "2026-10-27T13:26:23.000Z"
 }

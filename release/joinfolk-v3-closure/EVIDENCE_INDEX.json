@@ -84641,7 +84641,9 @@
         "TASK_RECORD_JF027_P9_R3.md (before section 9)": "57C203C55204839E541DD57D5A216891FA50B95D64E4D5D817AACF620AC8A92D",
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
-      "limitations": "implementer self-check; review 113 follows; local disposable database only (Baseline V4, container p9r3-db); no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–206"
+      "limitations": "implementer self-check; review 113 follows; local disposable database only (Baseline V4, container p9r3-db); no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–206",
+      "sha256_final_20261027_records_2b": "A43DA2846184F82FC7CF324ED0A3BACA1B5C1EB3EC7E6B9D84155319AD73AEAE",
+      "sha256_correction_20261027_records_2b": "final record hash A43DA2846184F82FC7CF324ED0A3BACA1B5C1EB3EC7E6B9D84155319AD73AEAE (R113-3; review 113 FINDINGS_113 R113-3 + Owner note; corrected at RECORDS-2b): the record_sha256 leaf beside it (57C203C55204839E541DD57D5A216891FA50B95D64E4D5D817AACF620AC8A92D) is the pre-§9 hash of the first 21062 bytes, left as written"
     },
     {
       "evidence_id": "EV-JF027-P9-REVIEW113-20261027",
@@ -84702,6 +84704,35 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "Local disposable containers r114-db / r114-db2 (Baseline V4, supabase Postgres image) only; pg_net queued, never sent; Stripe, Cloudflare and Expo not contacted; no live key (out/SK_LIVE_GREP.txt); production and staging untouched; the implementer p9r4-db and other sessions p9r3-db / d13-* not touched"
+    },
+    {
+      "evidence_id": "EV-JF027-RECORDS-2B-20261027",
+      "class": "OWNER_DECISION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md",
+      "sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+      "observed_at": "2026-10-27T13:42:46.000Z",
+      "status": "OWNER_DECISIONS_RECORDED",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "records-2b-20261027/scripts/record_records_2b.py (--dry-run first); sha256 of every listed input file; read-only git on the handbook and p9-platform; render-checklist, evaluate-gates, evaluate-gates.test",
+      "exit_code": 0,
+      "scope": "JF-CLOSE-027 RECORDS-2b: P9 ACCEPTED at p9 0619e58a (Packet C Platform head); D-G6-MINIMUMS-18; R113-3 correction; 47 ids (extra 6); docs/reference/ +7, v12, INDEX; nodes S-DE-E / STORE-READY / S-PW-R3 / PAYMENTS-ON / RECORDS-2b; AE -> S-DE-E; POST_LAUNCH +7",
+      "files": {
+        "TASK_RECORD_JF027_RECORDS_2B.md": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
+        "brief RECORDS-2b.md": "73F1EC0DC6740BA59B2253CC06890453CA7FDB0B008C9E5417846E9ADA1F3A1D",
+        "docs/reference": {
+          "D-ENTITY-1.md": "F13DEC6C7FBF1F76E98A27FE1C2D2E2C5C719B87FD78A3C3DAA2371757712F1F",
+          "D-MARKETING-1.md": "454EE0C63C3F0FEB11452F2EFD438453680F9577362D41DBFF0B0F55B0E0A30E",
+          "D-DASHBOARD-1.md": "10C1A4AD1FF0A02F9C6C07AD8F5AC09957008E218C90870EEE5DF1EA8FF38525",
+          "D-TICKET-CREATE-1.md": "8326F15A83ED4663FD13B6E28CC1D2E18EEF7B0C73EA8F23CC3FE38BE8FCC734",
+          "D-TICKET-UX-1.md": "61CA8A813946FD588CCE59F26D8AE221CF0F301E4093F447B828312607D088B5",
+          "D-STORE-READY-2.md": "0EEEB91A0B8C2D2538EAD602DC50E75A9010AD3D35653E8FC8F41BCD8650ABDF",
+          "STORE_READY_CHECKLIST.md": "BA0F2CA5755DC18878E17D832A6F1BC5DD694600E277BE636227B4286C2A87B5",
+          "D-13-DISPOSITIONS.md": "727663439669CCF90DE77B39465FB645EAEC1693A1A4C51A1E43021B176CE9F5"
+        },
+        "SHA256_EVIDENCE.txt": "written after this record"
+      },
+      "limitations": "records session; file reads, quoting and hashing only; no database, no Docker, no proof chain; read-only on every code repository; PRODUCTION NOT_APPLIED for migrations 121–206"
     }
   ],
   "source_references": [
@@ -85194,7 +85225,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
-  "updated_at": "2026-10-27T13:26:23.000Z",
+  "updated_at": "2026-10-27T13:42:46.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -85500,5 +85531,6 @@
   "updated_at_before_20261027_p9r4": "2026-10-27T05:53:00.000Z",
   "execution_checkpoint_before_20261027_p9r4": "JF027_P9_REVIEW113_REPAIR_REQUIRED_P_5b51c232",
   "updated_at_before_20261027_review114": "2026-10-27T10:13:55.000Z",
-  "execution_checkpoint_before_20261027_review114": "JF027_P9_R4_REPAIRED_REVIEW_114_NEXT_P_0619e58a"
+  "execution_checkpoint_before_20261027_review114": "JF027_P9_R4_REPAIRED_REVIEW_114_NEXT_P_0619e58a",
+  "updated_at_before_20261027_records_2b": "2026-10-27T13:26:23.000Z"
 }

@@ -63,3 +63,84 @@ FC777A0702FE4B9BE30FFA423CA9FD5B22CC6CDE6B9EEEE0AD5C6F4323AB5573
 Code inventories; their citations are re-derived before use: `D13-INVENTORY.md`, `D13-INVENTORY-2.md`, `D13-INVENTORY-3.md`, `D13-INVENTORY-5.md`, `D13-INVENTORY-6.md`, `D13-INVENTORY-7.md`, `D13-INVENTORY-8.md`, `D13-INVENTORY-9.md` (D13-INVENTORY-4 is not part of the set).
 
 PRODUCTION NOT_APPLIED for migrations 121–205.
+
+# RECORDS-2b update (JF027-RECORDS-2b, 2026-10-27)
+
+Added byte-for-byte from `C:\dev\jf-briefs\`; `D-13-DISPOSITIONS.md` above is now **v12** (its v10 copy, the one listed above, is kept as `D-13-DISPOSITIONS.v10.md`). The ledger decision is **D-REFERENCE-FILES-2** (DECISIONS.md, 2026-10-27 · RECORDS-2b).
+
+## D-ENTITY-1.md
+
+- Version line: # JF027-D-ENTITY-1 — Free launch, legal entity in parallel (Owner ruling 2026-10-25, pending-record · RECORDS-2b)
+- Source: `C:\dev\jf-briefs\D-ENTITY-1.md` (LF on disk)
+- SHA-256:
+
+F13DEC6C7FBF1F76E98A27FE1C2D2E2C5C719B87FD78A3C3DAA2371757712F1F
+
+## D-MARKETING-1.md
+
+- Version line: # JF027-D-MARKETING-1 — Owner dispositions on MARKETING-INVENTORY-1 (OQ-MI-1..15); scope of `SPW-MARKETING` in S-PW-R3; design boards W4–W6
+- Source: `C:\dev\jf-briefs\D-MARKETING-1.md` (LF on disk)
+- SHA-256:
+
+454EE0C63C3F0FEB11452F2EFD438453680F9577362D41DBFF0B0F55B0E0A30E
+
+## D-DASHBOARD-1.md
+
+- Version line: # JF027-D-DASHBOARD-1 — Owner dispositions on DASHBOARD-INVENTORY-1 (OQ-DI-1..10) and OWNER_WALK_DASHBOARD_1; S-PW-R3 dashboard scope
+- Source: `C:\dev\jf-briefs\D-DASHBOARD-1.md` (LF on disk)
+- SHA-256:
+
+10C1A4AD1FF0A02F9C6C07AD8F5AC09957008E218C90870EEE5DF1EA8FF38525
+
+## D-TICKET-CREATE-1.md
+
+- Version line: # JF027-D-TICKET-CREATE-1 — Owner ruling on D13-INVENTORY-10 (Mobile create: entry modes, capacity, price vs products)
+- Source: `C:\dev\jf-briefs\D-TICKET-CREATE-1.md` (LF on disk)
+- SHA-256:
+
+8326F15A83ED4663FD13B6E28CC1D2E18EEF7B0C73EA8F23CC3FE38BE8FCC734
+
+## D-TICKET-UX-1.md
+
+- Version line: # JF027-D-TICKET-UX-1 — Owner ruling on TICKETING-UX-RESEARCH.md: organizer ticket setup = Luma-simple, plan optional and reversible (PAYMENTS-ON design input; launch unaffected)
+- Source: `C:\dev\jf-briefs\D-TICKET-UX-1.md` (LF on disk)
+- SHA-256:
+
+61CA8A813946FD588CCE59F26D8AE221CF0F301E4093F447B828312607D088B5
+
+## D-STORE-READY-2.md
+
+- Version line: # JF027-D-STORE-READY-2 — Owner dispositions on STORE_READY_CHECKLIST.md (OQ-SRP-1..17) and routing of its 137 rows
+- Source: `C:\dev\jf-briefs\D-STORE-READY-2.md` (LF on disk)
+- SHA-256:
+
+0EEEB91A0B8C2D2538EAD602DC50E75A9010AD3D35653E8FC8F41BCD8650ABDF
+
+## STORE_READY_CHECKLIST.md
+
+- Version line: # STORE_READY_CHECKLIST — JF027-STORE-READY-PREP (read-only inventory; input to STORE-READY / S-OPS-2)
+- Source: `C:\dev\jf-briefs\STORE_READY_CHECKLIST.md` (LF on disk)
+- SHA-256:
+
+BA0F2CA5755DC18878E17D832A6F1BC5DD694600E277BE636227B4286C2A87B5
+
+## D-13-DISPOSITIONS.md (v12, replaces v10)
+
+- Version line: # JF027-D-13-DISPOSITIONS (v12) — Owner dispositions on D13-INVENTORY.md and D13-INVENTORY-2.md; D-13 vs P9 scope split
+- Source: `C:\dev\jf-briefs\D-13-DISPOSITIONS.md` (LF on disk)
+- SHA-256:
+
+727663439669CCF90DE77B39465FB645EAEC1693A1A4C51A1E43021B176CE9F5
+
+## D-13-DISPOSITIONS.v10.md
+
+- The v10 copy made by RECORDS-2a (renamed, bytes unchanged)
+- SHA-256:
+
+B64533288022B8FE2A3E7077F0FC7258CDD272B31585835E072EC27C5BA07C42
+
+## Held in jf-briefs (secondary sources, not copied)
+
+Inventories and research: `MARKETING-INVENTORY-1.md`, `DASHBOARD-INVENTORY-1.md`, `D13-INVENTORY-10.md`, `D13-INVENTORY-10-CORRECTIONS.md`, `TICKETING-UX-RESEARCH.md`, `OWNER_WALK_DASHBOARD_1.md` (marketing, dashboard and inventory 10 with its corrections; their citations are re-derived before use).
+
+PRODUCTION NOT_APPLIED for migrations 121–206.

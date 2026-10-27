@@ -1,4 +1,4 @@
-# JF027-D-13-DISPOSITIONS (v10) — Owner dispositions on D13-INVENTORY.md and D13-INVENTORY-2.md; D-13 vs P9 scope split
+# JF027-D-13-DISPOSITIONS (v12) — Owner dispositions on D13-INVENTORY.md and D13-INVENTORY-2.md; D-13 vs P9 scope split
 
 Packet: JF-CLOSE-027 · Reference file (pending-record) · Date: 2026-10-23
 Inputs: `C:\dev\jf-briefs\D-13-MODEL.md`, `C:\dev\jf-briefs\D13-INVENTORY.md`, `C:\dev\jf-briefs\D13-INVENTORY-2.md`, `C:\dev\jf-briefs\D13-INVENTORY-3.md`, `C:\dev\jf-briefs\D13-INVENTORY-5.md`, `C:\dev\jf-briefs\D13-INVENTORY-6.md` (read-only discovery at Mobile `3eccd110`, Web `5914f490`, Platform `163fddd9`). The inventory is a secondary source: every file:line it cites is re-derived by the D-13 implementer before use; a wrong citation is a note, not a finding.
@@ -216,3 +216,14 @@ Also: publish never proceeds without the chosen video — `coverPlan` evaluates 
 Pending-record: D-CREATE-1 (C01–C08 + the three rules); P9 += video abandon sweep.
 
 PRODUCTION NOT_APPLIED for migrations 121–204.
+
+## §21 — Entry: splash and login (D-ENTRY-1, pending-record · Owner 2026-10-25)
+Owner intent: the old build's splash (butterfly with a short wing-flap) stays; the loading bar under it is removed. Mobile has no login screen in the D-13 language yet.
+1. **Splash**: butterfly mark + wing-flap only, on the background token; **no progress bar, no spinner, no text**. If the session check takes longer, the mark keeps animating. Nothing is added to the splash.
+2. **Login**: auth is **e-mail + password** (STORE_READY_CHECKLIST, 2026-10-25; the OTP wording in LAUNCH-RESEARCH-1 was wrong). Rebuilt on D-13 tokens — brand mark, e-mail + password inputs, one primary button, forgot-password link (existing flow), legal line (Gizlilik / Kullanım / Impressum) linking the legal screens; error state inline (no alert). Sheet/picker pattern as D-CREATE-1. Copy Turkish; existing English strings get Turkish copies, no new wording.
+3. **Flow**: unchanged — splash → session check → login or home; persona choice after login as today. No auth logic change, no Sign in with Apple here (STORE-READY decides from the checklist's SIWA row).
+4. **Web** (for the record, already ruled, not D-13): marketing page → one central login → personal persona by default → Pro accounts reach the dashboard; the business "web-page-like" profile is the public organizer page (D-WEB-PROFILE-1). Status checked in S-PW-R3.
+D-13 commit `D13-ENTRY`; device rows in run 3: cold start shows no bar; login renders on tokens; wrong-password error inline. No design board (text spec is sufficient; the login is one screen on existing tokens).
+
+## §22 — Ticketing in Mobile create (D-TICKET-CREATE-1, pending-record · Owner 2026-10-25)
+See `D-TICKET-CREATE-1.md`. Launch (D-13): reservation only for semi_pro (three client spots), Biletli hidden while the switch is off, capacity null written explicitly. PAYMENTS-ON: Biletli = products in Dashboard, no price/capacity inputs, `TICKET_PRODUCTS_REQUIRED` mapped to its own copy, `price_cents` write removed.
