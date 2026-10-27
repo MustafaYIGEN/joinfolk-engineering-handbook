@@ -84623,6 +84623,25 @@
         "SHA256_EVIDENCE.txt": "written after this record"
       },
       "limitations": "records session; file reads, quoting and hashing only; no database, no Docker, no Supabase CLI, no proof chain; read-only on every code repository; PRODUCTION NOT_APPLIED for migrations 121–205"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R3-20261027",
+      "class": "REPAIR_RECORD+V4_CHAINS+028E+PLANTS+LOCK_PROBE+BEHAVIOUR+FUNCTION_TESTS+TIMING+FAILS_BEFORE",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r3-20261026/TASK_RECORD_JF027_P9_R3.md",
+      "sha256": "57C203C55204839E541DD57D5A216891FA50B95D64E4D5D817AACF620AC8A92D",
+      "observed_at": "2026-10-27T01:42:07.000Z",
+      "status": "REPAIRED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "p9-r3-20261026/scripts: gen/ (mk_ddl205.py P9R3_STAGE, gen_p9.py 205 / 206 with P9_CONFIG=p9r3_config), suite_r3_snapshot.py, suite_r3_venue_dates.py, register_206.py, widen_r3.py, pins_r3.py, contract205_r3.py, proof_all_r3.sh (chains, S, drift, R, B, C, F), ledger_p9r3.py (--dry-run first), manifest_r3.py",
+      "exit_code": 0,
+      "scope": "JF027-P9-R3 (Platform p9 5b51c232 = b37e1355 + 6 commits; migration 205 amended in place; migration 206; the event-video-stream Edge change; 028E, plants, runbooks, docs/P9_SERVER_CONTRACTS.md)",
+      "verdict": "REPAIRED_AWAITING_REVIEW_113",
+      "files": {
+        "TASK_RECORD_JF027_P9_R3.md (before section 9)": "57C203C55204839E541DD57D5A216891FA50B95D64E4D5D817AACF620AC8A92D",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; review 113 follows; local disposable database only (Baseline V4, container p9r3-db); no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–206"
     }
   ],
   "source_references": [
@@ -85114,8 +85133,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_REVIEW112_REPAIR_REQUIRED_P_b37e1355",
-  "updated_at": "2026-10-25T16:05:12.000Z",
+  "execution_checkpoint": "JF027_P9_R3_REPAIRED_REVIEW_113_NEXT_P_5b51c232",
+  "updated_at": "2026-10-27T01:42:07.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -85413,5 +85432,7 @@
   "execution_checkpoint_before_20261025_p9r2": "JF027_P9_REVIEW111_REPAIR_REQUIRED_P_f8d76894",
   "updated_at_before_20261025_review112": "2026-10-25T11:53:33.000Z",
   "execution_checkpoint_before_20261025_review112": "JF027_P9_R2_REPAIRED_REVIEW_112_NEXT_P_b37e1355",
-  "updated_at_before_20261025_records_2a": "2026-10-25T14:24:48.000Z"
+  "updated_at_before_20261025_records_2a": "2026-10-25T14:24:48.000Z",
+  "updated_at_before_20261027_p9r3": "2026-10-25T16:05:12.000Z",
+  "execution_checkpoint_before_20261027_p9r3": "JF027_P9_REVIEW112_REPAIR_REQUIRED_P_b37e1355"
 }
