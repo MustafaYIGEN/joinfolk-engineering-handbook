@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-27T10:13:55.000Z",
+  "updated_at": "2026-10-27T13:26:23.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34206,6 +34206,13 @@
           "status": "OPEN",
           "reason": "JF027-P9-R4 (micro-repair after review 113: R113-1 update_host_public_profile_v1 sets hosts.updated_at and audits only on a change, D-OQ-R113-1; R113-2 event-video-stream create_upload checks the creator authority before the pending-upload probe; R113-3 the final record hash in the ledger; the Owner addendum A1 of P9-R4: content_reports_v1 target kind comment) at Platform p9 0619e58a (5b51c232 + 4 commits, 0 sub-agents, no live key used); migration 206 amended in place A9552EA0 -> 5366FFD8; 205 unchanged 30675669; V4 as postgres at 0619e58a: full #45-#206 162/162, 0 stops, 0 warnings, 21:58; re-run 0 refusals; drift x2 caught, unplanted 0 (162/0/0, 11:30); 028E at 206 133 PASS / 0 FAIL / 2 MANUAL / 1 INFO (132 + the new row); plants 700: 682 caught, 0 missed, 0 errors, 8 n/a, 10 silent ([p9r4-206] 4 caught); 16 declared deviations, OQ-P9-R4-1 the 193 suite's invalid-kind example (comment), OQ-P9-R4-2 auto-resolve comment reports on delete / hide, OQ-P9-R4-3 ops_list_reports_v1 target_comment_id, OQ-P9-R4-4 blocks / pending deletion and comment reports (+ OQ-P9-R1-3 Owner-pending); P9 REPAIRED · awaiting review 114, node pointer -> REVIEW-114; AE pointer unchanged (P9-R3 as RECORDS-2a set it; re-derived by the next records session); no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121–206.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r4-20261027/TASK_RECORD_JF027_P9_R4.md"
+        },
+        {
+          "at": "2026-10-27T13:26:23.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 114 of JF027-P9-R4 (Platform p9 0619e58a): PASS. P1 0, P2 0, P3 1, P4 2 (R114-1..3); R113-1 holds on own rows (avatar change moves updated_at, the invite row follows, a no-op writes nothing, legal fields untouched; fails-before 2/7 -> 9/0); R113-2 holds (authority first; the old order leaks pending vs none behaviourally, the new one answers 403 without the probe; 88/88); R113-3 holds (final record hash in entry, evidence and node); A1 holds (media and memory comments accepted with comment id and author, Ops get resolves the author, unknown kinds refused by RPC and CHECK, plants 3/3, 028E row); chains 162/162 0/0, 028E 133/0/2/1, plants 700 682/0/0, behaviour identical to the implementer (only the 193 suite 43/2, A1-intended), 107/107, 29/29, venue 174/174 x2 P9 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; P9 node pointer -> P9-ACCEPT; AE pointer unchanged (the brief); JF-CLOSE-015 unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review114-20261027/INDEPENDENT_REVIEW_114.md"
         }
       ],
       "execution_subgates": [
@@ -58178,9 +58185,9 @@
         }
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4",
-        "status": "REPAIRED · awaiting review 114",
-        "pointer": "REVIEW-114",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114",
+        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer": "P9-ACCEPT",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -58343,6 +58350,21 @@
           "next": "REVIEW-114",
           "see": "p9_repaired_20261027_p9r4",
           "ae_pointer": "unchanged (P9-R3, RECORDS-2a)"
+        },
+        "node_before_20261027_review114": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4",
+        "status_before_20261027_review114": "REPAIRED · awaiting review 114",
+        "pointer_before_20261027_review114": "REVIEW-114",
+        "reviewed_in_review114_20261027_review114": {
+          "at": "2026-10-27T13:26:23.000Z",
+          "verdict": "PASS",
+          "repair_items": [],
+          "p3": [
+            "R114-1"
+          ],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review114-20261027/INDEPENDENT_REVIEW_114.md",
+          "report_sha256": "9D5A201AA8362C68FC5C01016FEC1BF93441D3AC15EE9AB54E87244CCF27C287",
+          "next": "P9-ACCEPT",
+          "see": "p9_independent_review114_20261027_review114"
         }
       },
       "s_de_d_20261024_records_1": {
@@ -58727,8 +58749,8 @@
         "date": "2026-10-24",
         "packet": "JF027-P9 (AE track; implementer)",
         "node": "+p9",
-        "status": "REPAIRED · awaiting review 114",
-        "pointer": "REVIEW-114",
+        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer": "P9-ACCEPT",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/P9.md (sha256 EC910D0747B8C63FBD88AE1B0DEDE1DCCADEF5FBBE94C6B73282A4C812702527)",
         "addenda": [
@@ -58834,7 +58856,9 @@
         "status_before_20261027_review113": "REPAIRED · awaiting review 113",
         "pointer_before_20261027_review113": "REVIEW-113",
         "status_before_20261027_p9r4": "REPAIR_REQUIRED",
-        "pointer_before_20261027_p9r4": "P9-R4"
+        "pointer_before_20261027_p9r4": "P9-R4",
+        "status_before_20261027_review114": "REPAIRED · awaiting review 114",
+        "pointer_before_20261027_review114": "REVIEW-114"
       },
       "p9_independent_review110_20261025_review110": {
         "at": "2026-10-24T23:01:46.000Z",
@@ -59655,8 +59679,8 @@
         "date": "2026-10-27",
         "packet": "JF027-P9-R4 (AE track; implementer, micro-repair after review 113; migration 206 amended in place)",
         "node": "+p9-r4",
-        "status": "REPAIRED · awaiting review 114",
-        "pointer": "REVIEW-114",
+        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer": "P9-ACCEPT",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/P9-R4.md (sha256 00091B75C616B97094B275488C3B06C14E77B5A8449EDCBA6E36890B92355AF4)",
         "review": "review 113 (review113-20261027, FINDINGS_113 1860EDE4): REPAIR_REQUIRED, R113-1 P2, R113-2 P3, R113-3 P3 (fixed here), R113-4 P4 (D-13); Owner rulings in the brief and the session (D-R113-RATINGS, D-OQ-R113-1, the Owner addendum A1 of P9-R4), recorded at P9-ACCEPT",
@@ -59729,7 +59753,92 @@
         "g6": "unchanged (the Packet C head is recorded at P9-ACCEPT)",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121–206"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–206",
+        "status_before_20261027_review114": "REPAIRED · awaiting review 114",
+        "pointer_before_20261027_review114": "REVIEW-114"
+      },
+      "p9_independent_review114_20261027_review114": {
+        "at": "2026-10-27T13:26:23.000Z",
+        "date": "2026-10-27",
+        "packet": "JF027-REVIEW-114 (AE track; independent review of JF027-P9-R4: migration 206 amended in place after review 113 (R113-1 update_host_public_profile_v1 moves hosts.updated_at only on a change, D-OQ-R113-1) + Owner addendum A1 (content_reports_v1 target kind comment) + the event-video-stream create_upload authority-first order (R113-2) + the final record hash in the ledger (R113-3))",
+        "node": "+review-114",
+        "review": "independent review 114 of JF027-P9-R4 at Platform p9 0619e58a (5b51c232 + 4 commits): own chains / drift / 028E / full plant set / lock probe / behaviour battery / timing on Baseline V4 as postgres (HEAD LF export), a second stack (#204, #205, HEAD 206 and 5b51c232 206) for own SQL rows and fails-before, a behavioural Edge probe of create_upload on both exports, the 193-suite kind diagnostic, function tests / contracts, record / deviation read, ledger before/after diff",
+        "brief": "C:/dev/jf-briefs/REVIEW-114.md (sha256 A365645C2B4C9ECC0A8FAEFEA848144FCEFAF6D880F8B64C5E5B8EC88D32AE10)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r4-20261027/TASK_RECORD_JF027_P9_R4.md (sha256 96BADC6BD85BDD7F2EA23D6DFEC11ACCA9AA694D7AF08D3375CDF054BE8BCA37)",
+        "record_evidence_sha256": "534058F638605A9F8E65CF7B291DE2750810BA7E6FEB63CED32BFB5542470890 (p9-r4-20261027/SHA256_EVIDENCE.txt)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review114-20261027/INDEPENDENT_REVIEW_114.md",
+        "report_sha256": "9D5A201AA8362C68FC5C01016FEC1BF93441D3AC15EE9AB54E87244CCF27C287",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review114-20261027/FINDINGS_114.md",
+        "findings_sha256": "E57512EB32AA7CA36EC6D37178AA63850E170D50B92F8665B853290FF1D7E5A8",
+        "verdict_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review114-20261027/VERDICT_R114.json",
+        "verdict_sha256": "17DE68ADC08823A36BE4A3A1BB39CA2AAB9C21D0E99B94008015B73EEBD2D9B7",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review114-20261027",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of P9, any P9-R or reviews 110 / 111 / 112 / 113; 0 sub-agents (D-SUBAGENT-LIMIT); procedural AI-session independence, not an external professional audit",
+        "bound": "0619e58a (HEAD; everything run at the HEAD LF export); fails-before at the 5b51c232 export (206 A9552EA0 with its own mode 206)",
+        "verdict": "PASS",
+        "repair_items": [],
+        "items": {
+          "inputs": "HEAD 0619e58a = 5b51c232 + [bcedda04, 77c84c7f, f8226cb6, 0619e58a] linear, 0 merges, clean, on no remote; record 96BADC6B...CA37 match, 0 CR; evidence 534058F638605A9F8E65CF7B291DE2750810BA7E6FEB63CED32BFB5542470890 match, manifest 2351/2351 (20 __pycache__ unlisted); 206 5366FFD8...6C6D6B in 4 places, old A9552EA0 full hash nowhere; 205 306756696D51 unchanged; V4 loaded (dump 2b29c66f OK)",
+          "scope": "4 commits, 13 files (549+/62-); migrations changed 206 only (#45..#205 unchanged); 206 14 hunks (header, pins, update_host_public_profile_v1 IF cardinality block, content_reports_v1 comment DDL, submit_report_v1, ops_get_report_v1, post-image checks); functions update_host_public_profile_v1, submit_report_v1, ops_get_report_v1, Edge event-video-stream index.ts + upload-pending.ts gateCreateUpload + test; deno.lock unchanged",
+          "r113_1": "updated_at on change yes, invite row follows yes, no-op silent yes (xmin kept, no audit, changed_fields []), legal untouched yes, stranger refused; own rows 9/0 on v206bop, 2/7 on q206op; implementer fails-before 0/4 -> 4/4 reproduced; plant profile_no_op_writes caught",
+          "r113_2": "order yes (code + behaviour); old code: pending 409 / none 403 / pending+replace 503 after mark_stream_delete_pending (DIFFERS); new code: 403 CREATOR_AUTHORITY_REQUIRED in all three, probe not called (IDENTICAL); 88/88",
+          "r113_3": "final hash 96BADC6B in p9_repaired_20261027_p9r4, EV-JF027-P9-R4-20261027 and the node repaired_in_p9r4 key; my live = dry-run compare of P9-R4 19/19",
+          "a1_comment": "media + memory comments accepted yes; target_comment_id stored yes; author resolved (target_user_id, ops_get comment.author_user_id, display name) yes; unknown kinds thread / Comment / post / NULL refused by RPC and thread by CHECK yes; repeat deduplicated, own comment refused; fails-before q206 comment REPORT_INVALID_TARGET yes; plants 3/3; 028E row state:206 P9-R4 comment reports PASS; contract row docs/P9_SERVER_CONTRACTS.md:78-79",
+          "chains": "full #45..#206 162/162 stops 0 warnings 0 25:48; reapplied 162 refused 0; drift #87 + #164 caught, catalogue unchanged, unplanted 162/0/0; 028E v206op 133/0/2/1; plants 700: 682 caught / 0 missed / 0 errors / 8 n/a / 10 silent; lock 9/9/0, sentinel 219 / 2062 / blocked 0; behaviour 86 suites identical to the implementer (193 suite 43/2 A1-intended, diag 45/45) + 107/107 + 29/29; venue 174/174 x2; functions 84/84 + 88/88 (293/2 pre-existing); contracts 1439/1431/3 the same three; timing: T185 2/6 runs over budget under host load (R114-3), rest within budget",
+          "deviations": "16 read; none hides a failure; deviation 1 = R114-1 (Owner Step 0); deviation 6 (type-level Edge fails-before) superseded by this review's behavioural run; deviation 16 timing not reproduced cleanly on this host (R114-3)",
+          "ledger": "P9 node pointer REVIEW-114 before this write; this write: +review-114, VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE, node pointer P9-ACCEPT; AE pointer P9-R3 unchanged"
+        },
+        "findings": [
+          {
+            "id": "R114-1",
+            "proposed_rating": "P3",
+            "title": "content_reports_media_event_and_ops_media_moderation_v1 (the 193 suite) uses comment as its example of an invalid kind (lines 111 and 115); A1 makes comment valid, so R193_invalid_kind_refused and R193_kind_checked_before_reason fail on #206 (43/2; 45/45 on #205; 45/45 on #206 with the two examples swapped to thread, uncounted). Owner Step 0 (OQ-P9-R4-1): accepted as the intended change of A1; the two-line test fix is P3, carried to the next Platform packet"
+          },
+          {
+            "id": "R114-2",
+            "proposed_rating": "P4",
+            "title": "REVIEW-114 brief section 1 prints the truncated new 206 hash as 5366FFD8...0C3FE0675669..., which splices in 205 (30675669...); the file, the record and the four pins carry 5366FFD862B69083889251FFA69DF117AA180CD0B7828A4F0C3FEA50498C6D6B. Brief typing artefact, no evidence mismatch"
+          },
+          {
+            "id": "R114-3",
+            "proposed_rating": "P4",
+            "title": "Timing on this review host: the counted proof C had T185 f=1 in 2 of 6 plan-stamp runs (v205 run3 save 614.3 ms > 500; v206 run1 readiness 247.9 ms > 150) and an uncounted re-run 4 of 6, equally on #205 (without 206) and #206; the host ran about 2x slower than at review 113 (T185 readiness ~78 ms then, 160-250 ms now) beside other sessions' stacks (d13-*, p9r3-db, p9r4-db). 206 touches no plan-stamp or readiness code; not attributable to P9-R4. Seat v5, home feed and P9 search x3 within budget"
+          }
+        ],
+        "totals": {
+          "P1": 0,
+          "P2": 0,
+          "P3": 1,
+          "P4": 2
+        },
+        "open_questions": [
+          "OQ-R114-1 (R114-3): T185 timing on a shared host: is the implementer's counted within-budget run (73.8-91.7 ms) with review 113's enough, or does P9-ACCEPT want a re-run on an idle host? Reviewer suggests: enough (equal on #205; 206 touches no plan-stamp code)."
+        ],
+        "answers_to_record_oqs": {
+          "OQ-P9-R4-1": "answered (Owner Step 0): reproduced 43/2 on #206 failing exactly the two invalid-kind examples, 45/45 on #205, 45/45 with thread (uncounted) -> R114-1 P3 carried",
+          "OQ-P9-R4-2": "Owner: Ops process + P10; record states it correctly (deviation 10) -> no finding",
+          "OQ-P9-R4-3": "Owner: P10; record states it correctly (deviation 9) -> no finding",
+          "OQ-P9-R4-4": "Owner: intended; record states it correctly (deviation 11) -> no finding",
+          "OQ-P9-R3-1": "carried (record section 7)",
+          "OQ-P9-R1-3": "carried (Owner-pending, P9-ACCEPT)"
+        },
+        "deviations_of_this_review": [
+          "Second disposable stack r114-db2 (#204, v205b, v206b, q206 = #205 + 5b51c232 206, x206 / x206r) for own rows and fails-before, run beside the counted full chain on r114-db (wall 25:48 not comparable to the implementer 21:58)",
+          "R113-2 behavioural check: the real event-video-stream handler of both exports driven under Deno with a fake fetch (out/edge), not a deployed Edge function",
+          "Uncounted diagnostics: the 193 kind swap (out/diag_r193_kind) and a T185 re-run (out/diag_t185); the counted results stand as run",
+          "Mobile not read: nothing in this packet needs it (R113-4 is D-13 per D-R113-RATINGS)"
+        ],
+        "stacks": "r114-db and r114-db2 (local disposable Postgres, Baseline V4) stopped, not removed; no hosted project touched; other sessions stacks (p9r4-db, p9r3-db, d13-*) not touched",
+        "item_states": {
+          "P9": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE"
+        },
+        "ae_pointer": "unchanged (the brief)",
+        "jf_close_015": "unchanged",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-206",
+        "jf027_verified": false
       }
     },
     {
@@ -139214,7 +139323,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P9_R4_REPAIRED_REVIEW_114_NEXT_P_0619e58a",
+  "execution_checkpoint": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -143431,6 +143540,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (P9-R4 brief; review 113; the Owner addendum A1 of the session; 0 sub-agents)",
       "reason": "JF027-P9-R4 (micro-repair after review 113: R113-1 update_host_public_profile_v1 sets hosts.updated_at and audits only on a change, D-OQ-R113-1; R113-2 event-video-stream create_upload checks the creator authority before the pending-upload probe; R113-3 the final record hash in the ledger; the Owner addendum A1 of P9-R4: content_reports_v1 target kind comment) at Platform p9 0619e58a (5b51c232 + 4 commits, 0 sub-agents, no live key used); migration 206 amended in place A9552EA0 -> 5366FFD8; 205 unchanged 30675669; V4 as postgres at 0619e58a: full #45-#206 162/162, 0 stops, 0 warnings, 21:58; re-run 0 refusals; drift x2 caught, unplanted 0 (162/0/0, 11:30); 028E at 206 133 PASS / 0 FAIL / 2 MANUAL / 1 INFO (132 + the new row); plants 700: 682 caught, 0 missed, 0 errors, 8 n/a, 10 silent ([p9r4-206] 4 caught); 16 declared deviations, OQ-P9-R4-1 the 193 suite's invalid-kind example (comment), OQ-P9-R4-2 auto-resolve comment reports on delete / hide, OQ-P9-R4-3 ops_list_reports_v1 target_comment_id, OQ-P9-R4-4 blocks / pending deletion and comment reports (+ OQ-P9-R1-3 Owner-pending); P9 REPAIRED · awaiting review 114, node pointer -> REVIEW-114; AE pointer unchanged (P9-R3 as RECORDS-2a set it; re-derived by the next records session); no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121–206."
+    },
+    {
+      "at": "2026-10-27T13:26:23.000Z",
+      "kind": "JF027_P9_REVIEW114_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 114 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-114 verdict PASS on JF027-P9-R4 (Platform p9 0619e58a); the P9 node only (D-LEDGER-POINTERS-1), AE / global / S / D pointers kept; JF-CLOSE-015 untouched; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-206."
     }
   ],
   "delegated_decision_policy": {
@@ -164895,6 +165014,31 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review113-20261027/INDEPENDENT_REVIEW_113.md"
+    },
+    {
+      "id": "D-027-P9-REVIEW114",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "at": "2026-10-27T13:26:23.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "AE",
+      "findings": [
+        {
+          "id": "R114-1",
+          "proposed_rating": "P3",
+          "title": "content_reports_media_event_and_ops_media_moderation_v1 (the 193 suite) uses comment as its example of an invalid kind (lines 111 and 115); A1 makes comment valid, so R193_invalid_kind_refused and R193_kind_checked_before_reason fail on #206 (43/2; 45/45 on #205; 45/45 on #206 with the two examples swapped to thread, uncounted). Owner Step 0 (OQ-P9-R4-1): accepted as the intended change of A1; the two-line test fix is P3, carried to the next Platform packet"
+        },
+        {
+          "id": "R114-2",
+          "proposed_rating": "P4",
+          "title": "REVIEW-114 brief section 1 prints the truncated new 206 hash as 5366FFD8...0C3FE0675669..., which splices in 205 (30675669...); the file, the record and the four pins carry 5366FFD862B69083889251FFA69DF117AA180CD0B7828A4F0C3FEA50498C6D6B. Brief typing artefact, no evidence mismatch"
+        },
+        {
+          "id": "R114-3",
+          "proposed_rating": "P4",
+          "title": "Timing on this review host: the counted proof C had T185 f=1 in 2 of 6 plan-stamp runs (v205 run3 save 614.3 ms > 500; v206 run1 readiness 247.9 ms > 150) and an uncounted re-run 4 of 6, equally on #205 (without 206) and #206; the host ran about 2x slower than at review 113 (T185 readiness ~78 ms then, 160-250 ms now) beside other sessions' stacks (d13-*, p9r3-db, p9r4-db). 206 touches no plan-stamp or readiness code; not attributable to P9-R4. Seat v5, home feed and P9 search x3 within budget"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review114-20261027/INDEPENDENT_REVIEW_114.md"
     }
   ],
   "scope_dispositions": [
@@ -164990,7 +165134,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r4-20261027/TASK_RECORD_JF027_P9_R4.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review114-20261027/INDEPENDENT_REVIEW_114.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -274754,6 +274898,14 @@
       "kind": "REPAIR_RECORDED",
       "detail": "P9-R4 repaired review 113 and amended migration 206 in place (Platform p9 0619e58a; REPAIRED · awaiting review 114); P9 node pointer REVIEW-114; AE / global / S / D pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r4-20261027/TASK_RECORD_JF027_P9_R4.md"
+    },
+    {
+      "at": "2026-10-27T13:26:23.000Z",
+      "previous": "JF027_P9_R4_REPAIRED_REVIEW_114_NEXT_P_0619e58a",
+      "current": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 114 of JF027-P9-R4 at Platform p9 0619e58a: PASS; P9 node pointer P9-ACCEPT; AE / global / S / D pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review114-20261027/INDEPENDENT_REVIEW_114.md"
     }
   ],
   "next_checkpoint": {
@@ -293851,5 +294003,8 @@
   "updated_at_before_20261027_review113": "2026-10-27T01:42:07.000Z",
   "execution_checkpoint_before_20261027_p9r4": "JF027_P9_REVIEW113_REPAIR_REQUIRED_P_5b51c232",
   "checkpoint_evidence_before_20261027_p9r4": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review113-20261027/INDEPENDENT_REVIEW_113.md",
-  "updated_at_before_20261027_p9r4": "2026-10-27T05:53:00.000Z"
+  "updated_at_before_20261027_p9r4": "2026-10-27T05:53:00.000Z",
+  "execution_checkpoint_before_20261027_review114": "JF027_P9_R4_REPAIRED_REVIEW_114_NEXT_P_0619e58a",
+  "checkpoint_evidence_before_20261027_review114": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r4-20261027/TASK_RECORD_JF027_P9_R4.md",
+  "updated_at_before_20261027_review114": "2026-10-27T10:13:55.000Z"
 }
