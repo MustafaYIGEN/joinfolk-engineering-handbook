@@ -84733,6 +84733,27 @@
         "SHA256_EVIDENCE.txt": "written after this record"
       },
       "limitations": "records session; file reads, quoting and hashing only; no database, no Docker, no proof chain; read-only on every code repository; PRODUCTION NOT_APPLIED for migrations 121–206"
+    },
+    {
+      "evidence_id": "EV-JF027-S-DE-E-20261027",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-e-20261027/TASK_RECORD_JF027_S_DE_E.md",
+      "sha256": "460FD9F7173C662F99DD74409FF4A9FDDFDC6053A4ED8B782FC7CDE1EFD83BAD",
+      "observed_at": "2026-10-27T14:12:04.000Z",
+      "status": "DONE",
+      "track": "AE",
+      "task": "JF-CLOSE-027",
+      "command": "s-de-e-20261027/scripts: train_sdee.sh (apply_022s_migration.sh 205-206), state_read.sql, paid_switch.sql, RELEASE_PREFLIGHT_028E.sql (pre + counted), video_probe.py, sweep_plant.sql / plant_cleanup.sql (dry run first), cron_enable.sql, sweep_check.sql, flags_probe.py, profile_probe.py, report_probe.py, report_tail.py, ops_report_read.sql (rolled back), timing_sdee.sh (4 timing files x3, rolled back), push_probe.py, ledger_sdee.py (--dry-run first); supabase CLI 2.116.0 (migration list / functions download, deploy, list / secrets list); psql / pg_dump 17.11 (docker postgres:17)",
+      "exit_code": 0,
+      "scope": "JF027-S-DE-E (staging 206, functions 0619e58a)",
+      "verdict": "DONE",
+      "files": {
+        "TASK_RECORD_JF027_S_DE_E.md": "460FD9F7173C662F99DD74409FF4A9FDDFDC6053A4ED8B782FC7CDE1EFD83BAD",
+        "BLOCKED_S_DE_E.md": "DFAD988F4B6C408A90CA2A26BB6BF1A41590C0A3EE5687CA4DC8B1FE565160CD",
+        "RESUME_RULINGS.md": "3F911D16B3285C8767465FB39F78B4BC49BA4FBC3D43EFD42364201FC95A8995",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "staging only; Ops RPCs not exercisable with a real Ops session (no aal2 / plane flag, S-OPS-2); push delivery closed on staging (D-SDE-E-2); e-mail off; step 10 (device smoke) the Owner's; implementer self-check; PRODUCTION NOT_APPLIED for migrations 121–206"
     }
   ],
   "source_references": [
@@ -85225,7 +85246,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
-  "updated_at": "2026-10-27T13:42:46.000Z",
+  "updated_at": "2026-10-27T14:12:04.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -85532,5 +85553,6 @@
   "execution_checkpoint_before_20261027_p9r4": "JF027_P9_REVIEW113_REPAIR_REQUIRED_P_5b51c232",
   "updated_at_before_20261027_review114": "2026-10-27T10:13:55.000Z",
   "execution_checkpoint_before_20261027_review114": "JF027_P9_R4_REPAIRED_REVIEW_114_NEXT_P_0619e58a",
-  "updated_at_before_20261027_records_2b": "2026-10-27T13:26:23.000Z"
+  "updated_at_before_20261027_records_2b": "2026-10-27T13:26:23.000Z",
+  "updated_at_before_20261027_s_de_e": "2026-10-27T13:42:46.000Z"
 }

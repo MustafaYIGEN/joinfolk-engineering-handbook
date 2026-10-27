@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-27T13:42:46.000Z",
+  "updated_at": "2026-10-27T14:12:04.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34220,6 +34220,13 @@
           "status": "OPEN",
           "reason": "JF027-RECORDS-2b recorded (47 Owner decisions): P9 (+R1..R4, addenda) ACCEPTED (Owner) at Platform p9 0619e58a = the Packet C Platform head (#45-#206; supersedes p8 c14254f6); G6 -> D-G6-MINIMUMS-18 (NOT_DONE); R113-3 hash correction (add-key); Platform chain rulings since RECORDS-2a; launch model (D-ENTITY-1, D-STORE-READY-2, D-TICKET-CREATE-1, D-TICKET-UX-1, D-MARKETING-1, D-DASHBOARD-1, D-ENTRY-1, D-ACCENT-FILL-1, D-DESIGN-D13-V1-5); D-REFERENCE-FILES-2; nodes S-DE-E / STORE-READY / S-PW-R3 / PAYMENTS-ON / RECORDS-2b; AE -> S-DE-E, D stays D-13; global / S unchanged; task status unchanged; PRODUCTION NOT_APPLIED for migrations 121–206.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-2b-20261027/TASK_RECORD_JF027_RECORDS_2B.md"
+        },
+        {
+          "at": "2026-10-27T14:12:04.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-S-DE-E (0 sub-agents; stopped at step 2, resumed under Owner rulings D-SDE-E-1..3): staging otzfwilsiqrvbpcyahuv at the Packet C Platform head p9 0619e58a. Preflight ref proof (CLI functions list + DB session + vault URL), head clean, 204 before, schema dump; paid ticketing set off (was on; D-ENTITY-1); #205 14.404 s / #206 7.950 s committed attempt 1, 0 warnings, 00:23, head 20270223120000, 162 after #44; 028E at 206: 131 PASS / 2 FAIL ruled PASS-for-staging (push last_24h D-SDE-D-PUSH-1, password notice 7d D-SDE-E-1) / 2 MANUAL / 1 INFO; 13/13 functions from 0619e58a v7 (--import-map), event-video-stream non-owner create_upload 403 CREATOR_AUTHORITY_REQUIRED 4/4; cron 11/11 active, event_video_abandon_sweep_15m + go-live reminder enabled, 14:00 tick: aged plant failed + poster failed, young untouched; flags anon/user false, on -> true +0.5 s, off -> false +0.5 s, final off; host profile owner update + updated_at + audit, no-op silent, non-owner 403, legal fields unchanged; comment report accepted, Ops get shows the author (simulated Ops claims, rolled back), unknown kind refused; timing x3 on staging: T185 save 335.1 ms (500), buyer read 135.6 ms (150), readiness 112.9 ms (150), seat v5 158.6 ms, home feed 55.5 / 26.6 ms, search 16.8 ms, all within (paid search 0 rows: paid off); push mode unset = closed, non-allowlisted dispatch 503. Node S-DE-E -> DONE (Owner) · staging 206 · 0619e58a, pointer STORE-READY; AE pointer -> STORE-READY; PRODUCTION NOT_APPLIED for migrations 121–206.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-e-20261027/TASK_RECORD_JF027_S_DE_E.md"
         }
       ],
       "execution_subgates": [
@@ -59929,9 +59936,9 @@
         "accepted_in_20261027_records_2b": "ACCEPTED (Owner) with P9 + R1..R4 and addenda at Platform p9 0619e58a (D-P9-OWNER-ACCEPTANCE); see p9_platform_20261024_records_1/p9-accept; this entry's status leaf is history (left as written)"
       },
       "s_de_e_20261027_records_2b": {
-        "node": "S-DE-E",
-        "status": "RULED · brief pending · staging 205+206, cron 15m enable, flags RPC check",
-        "pointer": "S-DE-E",
+        "node": "S-DE-E +done",
+        "status": "DONE (Owner) · staging 206 · 0619e58a",
+        "pointer": "STORE-READY",
         "at": "2026-10-27T13:42:46.000Z",
         "date": "2026-10-27",
         "ruled_by": "JF027-RECORDS-2b (records / acceptance session, AE track)",
@@ -59958,7 +59965,63 @@
           "OQ-R114-1",
           "D-WEB-SERVE-1"
         ],
-        "brief": "pending"
+        "brief": "C:/dev/jf-briefs/S-DE-E.md (sha256 FB20CA3744722709326508A1C33764EC4B6E8BC8D6779555327F1054C0F3107E)",
+        "node_before_20261027_s_de_e": "S-DE-E",
+        "status_before_20261027_s_de_e": "RULED · brief pending · staging 205+206, cron 15m enable, flags RPC check",
+        "pointer_before_20261027_s_de_e": "S-DE-E",
+        "brief_before_20261027_s_de_e": "pending",
+        "done": {
+          "at": "2026-10-27T14:12:04.000Z",
+          "date": "2026-10-27",
+          "packet": "JF027-S-DE-E (AE track): staging to the Packet C Platform head p9 0619e58a (205-206, functions, cron, flags / profile / comment-report RPC checks, timing; Packet C rehearsal 2)",
+          "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT); staging-only credentials; no live Stripe key",
+          "run_history": "stopped at step 2 (BLOCKED_S_DE_E.md: unexpected 028E FAIL outcomes:password_notice_failures_7d; delivery mode unset) -> Owner rulings D-SDE-E-1..3 (RESUME_RULINGS.md) -> steps 3-9 done; step 10 is the Owner's",
+          "step0": "10/10 brief ids in DECISIONS.md at ledger time (7 were pending-record at the start; RECORDS-2b recorded them during the run, snapshot 09a4b153)",
+          "platform_source": "p9-platform 0619e58a1105c99425778cb884a74408f5f4e42c (LF archive; 205 306756696D51…36AA / 206 5366FFD8…6C6B pins match; gates 4 OK; contract test 38/38)",
+          "preflight": "ref otzfwilsiqrvbpcyahuv (CLI functions list --project-ref + DB session + vault URL; projects list needs projects_read); head clean; migration list 204 applied, 205/206 local only; PC-DATA-3 0/0/0; pre_205_schema.sql e5e69265…; paid_ticketing true -> false 13:40:49Z (D-ENTITY-1)",
+          "migrations": "205 14.404 s, 206 7.950 s; committed attempt 1; warnings 0; 00:23; head 20270223120000; 162 after #44; NOTICEs CITY_RADII 45/45, EVENT_TYPES_BACKFILL 222, RESERVATION_GRANDFATHERED 3, VENUE_LOCATION_DIVERGENT 3, POSTIMAGE_OK x2",
+          "028e_206": "pre-run 129 / 4 / 2 / 1 (100A4DC3…); counted 131 PASS / 2 FAIL ruled PASS-for-staging (outcomes:last_24h D-SDE-D-PUSH-1 + D-SDE-E-2; outcomes:password_notice_failures_7d D-SDE-E-1) / 2 MANUAL (config.toml checked; password notice not checkable, e-mail off) / 1 INFO (DBFB584C…); state:205 x5 + state:206 x4 PASS",
+          "functions": "13/13 from 0619e58a (--use-api --import-map supabase/functions/deno.json), v7, verify_jwt = config.toml; 5 bundles changed (= source diff); rollback basis functions_before/ (13 v6 sources); event-video-stream non-owner create_upload 403 CREATOR_AUTHORITY_REQUIRED 4/4 (no asset, young pending, aged pending, replace)",
+          "cron": "11/11 present and active; event_video_abandon_sweep_15m + joinfolk-go-live-reminder-v1 enabled 13:58:44Z (runbook 3.5 / 3.6 lines); tick 14:00:00Z succeeded: aged plant failed / UPLOAD_ABANDONED + poster_video_status failed, young plant untouched; real abandoned upload a86851c8 also failed (DEV-SDE-E-7); plants removed",
+          "flags": "anon + user false; on 13:59:45Z -> true +0.5 s; off 13:59:46Z -> false +0.5 s; window ~1 s; final off; Ops RPC OPS_REQUIRED on staging (postgres switch)",
+          "profile_rpc": "host 3702bd92 owner user+12: bio + city -> changed [bio, city], updated_at moved, 1 audit row; no-op -> changed [], no write, no audit; non-owner user+4 403 42501 JF028_AUTHORITY_ENDED; legal / business fields unchanged",
+          "comment_report": "user+4 comment report fa541c4f accepted (target_user_id = author eee7605f); Ops get shows the author (simulated Ops claims, rolled back; real call OPS_REQUIRED); unknown kinds thread / Comment REPORT_INVALID_TARGET",
+          "timing": "staging x3 (rolled back): T185 save 10 paths 335.1 ms (500; run 1 527.9 = noise, D-R108-RATINGS), buyer read 135.6 ms (150), readiness 112.9 / v2 112.1 ms (150); seat v5 158.6 ms (500); home feed first 55.5 / cursor 26.6 ms; search first 16.8 / cursor 30.0 / folded 26.6 / filters 10.0 ms (150); all within; paid search 0 rows (paid off, DEV-SDE-E-8)",
+          "push": "NOTIFICATION_DELIVERY_MODE unset = closed (D-SDE-E-2); EXPO_ACCESS_TOKEN not set; push_allowlist_v1 0 rows; push-dispatch to non-allowlisted user+4 with the secret 503 DELIVERY_MODE_NOT_CONFIGURED, without 401",
+          "post": "post_206_schema.sql d5274fe2…; counts unchanged except content_reports 0 -> 1 and the ledger +2; paid ticketing off; runner removed",
+          "deviations": [
+            "DEV-SDE-E-1",
+            "DEV-SDE-E-2",
+            "DEV-SDE-E-3",
+            "DEV-SDE-E-4",
+            "DEV-SDE-E-5",
+            "DEV-SDE-E-6",
+            "DEV-SDE-E-7",
+            "DEV-SDE-E-8"
+          ],
+          "open_questions": [
+            "OQ-SDE-E-1",
+            "OQ-SDE-E-2",
+            "OQ-SDE-E-3",
+            "OQ-SDE-E-4",
+            "OQ-SDE-E-5",
+            "OQ-SDE-E-6",
+            "OQ-SDE-E-7"
+          ],
+          "pending_record": [
+            "D-SDE-E-1 (028E outcomes:password_notice_failures_7d PASS-for-staging; 131 + 2 ruled / 2 MANUAL / 1 INFO acceptable)",
+            "D-SDE-E-2 (push mode stays UNSET on staging = closed; no EXPO_ACCESS_TOKEN; step 9 records unset = closed)",
+            "D-SDE-E-3 (staging stays at 206, no rollback; paid ticketing off correct; the direct update without an Ops audit row accepted)"
+          ],
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-e-20261027/TASK_RECORD_JF027_S_DE_E.md",
+          "record_sha256": "460FD9F7173C662F99DD74409FF4A9FDDFDC6053A4ED8B782FC7CDE1EFD83BAD",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-de-e-20261027/SHA256_EVIDENCE.txt",
+          "evidence_sha256": "written after this ledger write (hash in the bridge)",
+          "evidence_id": "EV-JF027-S-DE-E-20261027",
+          "g6": "unchanged",
+          "accepted_heads": "unchanged",
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–206"
+        }
       },
       "store_ready_20261027_records_2b": {
         "node": "STORE-READY",
@@ -143864,6 +143927,16 @@
       "change_request": "none",
       "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-2b brief, RECORDS SESSION): D-P9-OWNER-ACCEPTANCE, D-G6-MINIMUMS-18, OQ-R114-1, D-R113-3-LEDGER-HASH-CORRECTION, D-R112-RATINGS, D-OQ-R112-1, D-OQ-R112-2, D-P9R3-206-1, D-SWITCH-READ-1, D-HOST-PROFILE-1, D-R113-RATINGS, D-OQ-R113-1, D-COMMENT-REPORT-1, D-R114-RATINGS, D-REVIEW-ACCEPTED-HEAD-1, D-PROOF-HEAD-DOCS-ONLY-1, OQ-P9-R3-1, OQ-P9-R3-2, P9-R3-DEVIATIONS-ACCEPTED, OQ-P9-R4-1, REVIEW-114-EDGE-BEHAVIOURAL, OQ-P9-R4-2, OQ-P9-R4-3, OQ-P9-R4-4, REVIEW-114-028E-133-TIMING, D-ENTITY-1, D-LEGAL-ROUTE-1, D-STORE-READY-2, D-TICKET-CREATE-1, D-TICKET-UX-1, D-MARKETING-1, D-WEB-SERVE-1, D-STORE-AFTER-WEB-1, D-DASHBOARD-1, D-ENTRY-1, D-ACCENT-FILL-1, D-DESIGN-D13-V1-5, D-13-ADDENDUM-A1, D-13-ADDENDUM-A2, D-13-REVIEW-115, D-13-COMMENT-KIND-FALLBACK, D-REFERENCE-FILES-2, OQ-TC-1, OQ-TC-2, OQ-TU-1, OQ-TU-2, OQ-R113-1",
       "reason": "P9 Owner acceptance (new accepted-head leaf on the P9 node); G6 proof leaf per D-G6-MINIMUMS-18 (the only G6 proof change) + amendment leaf; R113-3 correction keys; superseded_by / resolved_by / note keys on D-G6-MINIMUMS-17, D-DESIGN-D13-V1-4, OQ-P9-R1-3, D-REFERENCE-FILES-1; new nodes s_de_e_20261027_records_2b, store_ready_20261027_records_2b, s_pw_r3_20261027_records_2b, payments_on_20261027_records_2b, records_2b_20261027_records_2b; accepted_in notes; AE -> S-DE-E, D scope refreshed; global / S and execution_checkpoint unchanged; no task status change; PRODUCTION NOT_APPLIED for migrations 121–206."
+    },
+    {
+      "at": "2026-10-27T14:12:04.000Z",
+      "kind": "JF027_S_DE_E_DONE",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-DE-E brief; Owner rulings D-SDE-E-1..3 as given, pending record; 0 sub-agents)",
+      "reason": "JF027-S-DE-E (0 sub-agents; stopped at step 2, resumed under Owner rulings D-SDE-E-1..3): staging otzfwilsiqrvbpcyahuv at the Packet C Platform head p9 0619e58a. Preflight ref proof (CLI functions list + DB session + vault URL), head clean, 204 before, schema dump; paid ticketing set off (was on; D-ENTITY-1); #205 14.404 s / #206 7.950 s committed attempt 1, 0 warnings, 00:23, head 20270223120000, 162 after #44; 028E at 206: 131 PASS / 2 FAIL ruled PASS-for-staging (push last_24h D-SDE-D-PUSH-1, password notice 7d D-SDE-E-1) / 2 MANUAL / 1 INFO; 13/13 functions from 0619e58a v7 (--import-map), event-video-stream non-owner create_upload 403 CREATOR_AUTHORITY_REQUIRED 4/4; cron 11/11 active, event_video_abandon_sweep_15m + go-live reminder enabled, 14:00 tick: aged plant failed + poster failed, young untouched; flags anon/user false, on -> true +0.5 s, off -> false +0.5 s, final off; host profile owner update + updated_at + audit, no-op silent, non-owner 403, legal fields unchanged; comment report accepted, Ops get shows the author (simulated Ops claims, rolled back), unknown kind refused; timing x3 on staging: T185 save 335.1 ms (500), buyer read 135.6 ms (150), readiness 112.9 ms (150), seat v5 158.6 ms, home feed 55.5 / 26.6 ms, search 16.8 ms, all within (paid search 0 rows: paid off); push mode unset = closed, non-allowlisted dispatch 503. Node S-DE-E -> DONE (Owner) · staging 206 · 0619e58a, pointer STORE-READY; AE pointer -> STORE-READY; PRODUCTION NOT_APPLIED for migrations 121–206."
     }
   ],
   "delegated_decision_policy": {
@@ -279211,8 +279284,8 @@
     "next_checkpoint_by_track": {
       "AE": {
         "task_id": "JF-CLOSE-027",
-        "check_id": "S-DE-E",
-        "scope": "S-DE-E: staging rehearsal of the accepted Packet C Platform head p9 0619e58a (205 + 206 on staging from 204, cron event_video_abandon_sweep_15m enabled, get_public_platform_flags_v1 checked, T185 measured); in parallel D-13 -> review 115 -> D-13-ACCEPT -> STORE-READY -> S-PW-R3 -> review; then build 35 + device run 3 -> S-OPS-2 -> Packet C (PC-WEB-1 first, then store submission, paid off). PRODUCTION NOT_APPLIED for migrations 121–206.",
+        "check_id": "STORE-READY",
+        "scope": "STORE-READY: Mobile store-readiness pass (D-STORE-READY-2 §B STORE-READY row; after D-13, before build 35; verified with paid_ticketing off, D-ENTITY-1 §3). Staging is at #206 with the 13 functions from p9 0619e58a (S-DE-E DONE): sweep + go-live jobs active, paid ticketing off, push delivery closed (mode unset, D-SDE-E-2). In parallel D-13 -> review 115 -> D-13-ACCEPT; then S-PW-R3 -> review; build 35 + device run 3 -> S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–206.",
         "decision_dependencies": [
           "D-027S-OQ-ALL",
           "D-027S-F031-FIRST",
@@ -279533,8 +279606,8 @@
           "D-P1A-LOCK-WINDOWS-2",
           "D-P3-RENUMBER"
         ],
-        "rederived_at": "2026-10-27T13:42:46.000Z",
-        "rederived_after": "JF027-RECORDS-2b (P9 ACCEPTED at p9 0619e58a = the Packet C Platform head; D-G6-MINIMUMS-18; nodes S-DE-E / STORE-READY / S-PW-R3 / PAYMENTS-ON / RECORDS-2b)",
+        "rederived_at": "2026-10-27T14:12:04.000Z",
+        "rederived_after": "JF027-S-DE-E (staging 206 · 0619e58a)",
         "check_id_before_20261016_jf027_p2a": "JF027-P2A-WEB-EDITOR-1",
         "scope_before_20261016_jf027_p2a": "JF027-P2A-WEB-EDITOR-1: packet scope per the Owner's P2A brief (C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p2a-20261016/BRIEF_P2A.md, SHA-256 C62A2A79F9E7CB1A7C0C1F76B495E781F523B51A4E35FA0D39A6E11532C4BCBB). PRODUCTION NOT_APPLIED for migrations 121-185.",
         "rederived_at_before_20261016_jf027_p2a": "2026-10-16T00:40:50.000Z",
@@ -281495,7 +281568,11 @@
         "check_id_before_20261027_records_2b": "P9-R3",
         "scope_before_20261027_records_2b": "P9-R3: Platform repair after review 112 (R112-1 manager publish snapshot per D-R112-OWNER-NOTE-1, R112-2..5) + ADD1-VIDEO-ABANDON as migration 206, on p9 b37e1355; then review 113 -> RECORDS-2b (P9-ACCEPT) -> D-13 -> review 114 -> S-DE-E (205 + 206 on staging) -> build 35 + device run 3 -> S-PW-R3 -> STORE-READY / S-OPS-2 -> Packet C ~3-4 Nov. PRODUCTION NOT_APPLIED for migrations 121–205.",
         "rederived_at_before_20261027_records_2b": "2026-10-25T16:05:12.000Z",
-        "rederived_after_before_20261027_records_2b": "JF027-RECORDS-2a (review 112 REPAIR_REQUIRED -> P9-R3; node P9-R3 created; rulings since RECORDS-1 recorded)"
+        "rederived_after_before_20261027_records_2b": "JF027-RECORDS-2a (review 112 REPAIR_REQUIRED -> P9-R3; node P9-R3 created; rulings since RECORDS-1 recorded)",
+        "check_id_before_20261027_s_de_e": "S-DE-E",
+        "scope_before_20261027_s_de_e": "S-DE-E: staging rehearsal of the accepted Packet C Platform head p9 0619e58a (205 + 206 on staging from 204, cron event_video_abandon_sweep_15m enabled, get_public_platform_flags_v1 checked, T185 measured); in parallel D-13 -> review 115 -> D-13-ACCEPT -> STORE-READY -> S-PW-R3 -> review; then build 35 + device run 3 -> S-OPS-2 -> Packet C (PC-WEB-1 first, then store submission, paid off). PRODUCTION NOT_APPLIED for migrations 121–206.",
+        "rederived_at_before_20261027_s_de_e": "2026-10-27T13:42:46.000Z",
+        "rederived_after_before_20261027_s_de_e": "JF027-RECORDS-2b (P9 ACCEPTED at p9 0619e58a = the Packet C Platform head; D-G6-MINIMUMS-18; nodes S-DE-E / STORE-READY / S-PW-R3 / PAYMENTS-ON / RECORDS-2b)"
       },
       "S": {
         "task_id": "JF-CLOSE-027",
@@ -295064,5 +295141,6 @@
   "execution_checkpoint_before_20261027_review114": "JF027_P9_R4_REPAIRED_REVIEW_114_NEXT_P_0619e58a",
   "checkpoint_evidence_before_20261027_review114": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r4-20261027/TASK_RECORD_JF027_P9_R4.md",
   "updated_at_before_20261027_review114": "2026-10-27T10:13:55.000Z",
-  "updated_at_before_20261027_records_2b": "2026-10-27T13:26:23.000Z"
+  "updated_at_before_20261027_records_2b": "2026-10-27T13:26:23.000Z",
+  "updated_at_before_20261027_s_de_e": "2026-10-27T13:42:46.000Z"
 }
