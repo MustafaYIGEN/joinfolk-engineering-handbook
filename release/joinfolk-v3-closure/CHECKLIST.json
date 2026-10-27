@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-27T14:38:34.000Z",
+  "updated_at": "2026-10-27T18:01:12.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34234,6 +34234,13 @@
           "status": "OPEN",
           "reason": "JF027-D-13: the phase-B pass implemented at Mobile d12 ecd58d9b (3eccd110 + 25 commits, 0 sub-agents, not pushed): tab icons, the image-URL helper, the Avatar component + 60 s identity cache, the local draft store (R107-1), the viewer per spec 7c, the hero-first Event detail, purchase (DR2-1 zoom crash), the share interstitial + QR (relics 165 -> 70), the photo feed, venue detail, the type picker 13/80 + Discover filters / search, the city-wall list + first opener, the feed card, persona leaks 6/6, the management page, the profile shell, the create fixes (D-CREATE-1 / D-TICKET-CREATE-1, video upload path), the entry screens; DR2 26/26 mapped. Platform base b37e1355 -> P9-R3 5b51c232 (Owner 2026-10-27; DB to 206). Proof on the d13-* stack: new rows 123/123, D-12 rows 48/48, matrix 52/52, R1 25/25, R2 13/13 (final3; final 12/13 C5, final2 12/13 C3 kept: capture stand-in, DEV-D13-22), suite 1041/1041 (worktree); clean archive head = base: the same 12 git-history calibration fails, behaviour real206:d13tw:p6 9/12 + new rows 4/5 (B2, B8, B9, BR4 = server answers on 206, DEV-D13-17), e2e 9/10 x2 (X7, DEV-D13-17), narrow 24/24 (D-12); 8/8 (D-8); 10/10 (D-8-R3), export iOS + Android EXIT 0, archive files differing 0, frozen install yarn 1.22.22 --frozen-lockfile exit 0, lockfile 0 lines; clean-clone export android + ios EXIT 0, contrast min body 4.69, accent button label 5.58 (bound 4.5), frames 28 light + dark, side by side with the board, fails-before 32 rows fail at 3eccd110 and pass at HEAD (39 run, detail group cannot start at base); DR2-1 worklet scan 1 -> 0; 22 declared deviations, OQ-D13-1..20 (needs P10: 14; OQ-D13-1 routed to P9-R4); D-13 node +d-13, node pointer REVIEW-115; D track pointer already D-13 (unchanged); no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-206.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-13-20261026/TASK_RECORD_JF027_D13.md"
+        },
+        {
+          "at": "2026-10-27T18:01:12.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 115 of JF027-D-13 (Mobile d12 ecd58d9b): REPAIR_REQUIRED. D-13 holds on every counted battery at the accepted Platform head (D-13 rows 122/123 with RP1 superseded by the reviewer's RP1b, D-12 48/48, matrix 52/52, R1 25/25, R2 13/13, narrow 24/24, suite 1041/1041, export, frozen, ESLint 0 new, fails-before 14/14 sampled, the R107-1 kill test on the emulator); four P2: D-FIRST-USE-1 not implemented on city walls, two board frames off in structure (profile menu, pending host transfer) and the light-mode video-cover detail illegible at the board's frame-3 state D-13 -> REPAIR_REQUIRED; D-13 node pointer -> D-13-R1; track / global pointers and the execution checkpoint unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review115-20261027/INDEPENDENT_REVIEW_115.md"
         }
       ],
       "execution_subgates": [
@@ -58121,9 +58128,9 @@
         "accepted_in_20261024_records_1": "ACCEPTED (Owner) with P8-LIVE + R1 + addendum 1 at Platform p8 c14254f6 (D-P8-OWNER-ACCEPTANCE); see p8_live_20261023_p67_accept/p8-accept; this entry's status leaf is history (left as written; R108-4)"
       },
       "d_13_20261024_records_1": {
-        "node": "D-13 +records-2a +d-13",
-        "status": "IMPLEMENTED · awaiting review 115",
-        "pointer": "REVIEW-115",
+        "node": "D-13 +records-2a +d-13 +review-115",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "D-13-R1",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -58215,6 +58222,23 @@
           "record_sha256": "D16E788E862BE86FBA250DEC77967283A0711370B63BA8585F4371D94845EF8D",
           "next": "REVIEW-115",
           "see": "d_13_20261027_d_13"
+        },
+        "node_before_20261027_review115": "D-13 +records-2a +d-13",
+        "status_before_20261027_review115": "IMPLEMENTED · awaiting review 115",
+        "pointer_before_20261027_review115": "REVIEW-115",
+        "reviewed_in_review115_20261027_review115": {
+          "at": "2026-10-27T18:01:12.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R115-1",
+            "R115-2",
+            "R115-3",
+            "R115-4"
+          ],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review115-20261027/INDEPENDENT_REVIEW_115.md",
+          "report_sha256": "B103FE53F104DD60781485D2BFC324580FCE79DBB1495B9288394C42C3CCC98B",
+          "next": "D-13-R1",
+          "see": "d13_independent_review115_20261027_review115"
         }
       },
       "p9_platform_20261024_records_1": {
@@ -60334,6 +60358,115 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-13-20261026/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "review": "independent review 115 next (Owner 2026-10-27; DEV-D13-12)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-206"
+      },
+      "d13_independent_review115_20261027_review115": {
+        "at": "2026-10-27T18:01:12.000Z",
+        "date": "2026-10-27",
+        "packet": "JF027-REVIEW-115 (D track, Mobile; independent review of JF027-D-13)",
+        "node": "+review-115",
+        "review": "independent review 115 of JF027-D-13 at Mobile d12 ecd58d9b (3eccd110 + 25 commits) on Platform 0619e58a (DB 206, own stack r115-*) against the REVIEW-115 Step 0 rulings and Owner answers",
+        "brief": "C:/dev/jf-briefs/REVIEW-115.md (sha256 F2F0B2605045A4746FE372AB3B673DBEEE50C7E0B15F155435D593F011FA0F5B)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-13-20261026/TASK_RECORD_JF027_D13.md (sha256 D16E788E862BE86FBA250DEC77967283A0711370B63BA8585F4371D94845EF8D)",
+        "record_evidence_sha256": "CDF9E5A8BDE356A6CA495DF5A9056422E3BD8C8B9D6236D11DFF9B30E14F9DF6 (d-13-20261026/SHA256_EVIDENCE.txt)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review115-20261027/INDEPENDENT_REVIEW_115.md",
+        "report_sha256": "B103FE53F104DD60781485D2BFC324580FCE79DBB1495B9288394C42C3CCC98B",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review115-20261027/FINDINGS_115.md",
+        "findings_sha256": "14A45A5E2A5B350CB035128C9260BC55266CAA757B9E99F05DE819FE9A597C04",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review115-20261027",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of D-12, D-13 or reviews 105 / 107; 0 sub-agents; procedural AI-session independence, not an external professional audit",
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R115-1",
+          "R115-2",
+          "R115-3",
+          "R115-4"
+        ],
+        "findings": [
+          {
+            "id": "R115-1",
+            "proposed_rating": "P2",
+            "title": "D-FIRST-USE-1 not implemented for walls: an empty city wall prompts a fresh user (FU4)"
+          },
+          {
+            "id": "R115-2",
+            "proposed_rating": "P2",
+            "title": "Frame 10 profile menu: seven extra legacy entries in two sections vs the board's four (undeclared)"
+          },
+          {
+            "id": "R115-3",
+            "proposed_rating": "P2",
+            "title": "Frame 21 owner transfer screen in the pending state lacks Tasinir / Tasinmaz, the Stripe line, the deletion note"
+          },
+          {
+            "id": "R115-4",
+            "proposed_rating": "P2",
+            "title": "Frame 3 at the board state, light, video cover: host row and title 1.16:1 over the hero video layer"
+          },
+          {
+            "id": "R115-5",
+            "proposed_rating": "P3",
+            "title": "Turkish capitals rendered without the Turkish locale (ICIN, POLITIKASI, KITLE, ISTEGE)"
+          },
+          {
+            "id": "R115-6",
+            "proposed_rating": "P3",
+            "title": "26 hard-coded colour literals added in 5 files (scrim duplicated)"
+          },
+          {
+            "id": "R115-7",
+            "proposed_rating": "P3",
+            "title": "Board detail deviations across 20 frames"
+          },
+          {
+            "id": "R115-8",
+            "proposed_rating": "P4",
+            "title": "accentFill contrast is 5.58:1, not the 6.40:1 written in tokens, commit and record"
+          },
+          {
+            "id": "R115-9",
+            "proposed_rating": "P4",
+            "title": "the counted Stream stub imported event-video-stream from b37e1355, not the recorded 5b51c232"
+          },
+          {
+            "id": "R115-10",
+            "proposed_rating": "P4",
+            "title": "row RP1 encodes the 5b51c232 fallback; RP1b proves the direct kind comment on 0619e58a"
+          },
+          {
+            "id": "R115-11",
+            "proposed_rating": "P4",
+            "title": "B2 / B8 / B9 / BR4 / X7 are class (a): harness assumptions from planted D-12 data"
+          },
+          {
+            "id": "R115-12",
+            "proposed_rating": "P4",
+            "title": "device run 3: platform head line and three rows to add"
+          }
+        ],
+        "open_questions": [
+          "OQ-R115-1: if the profile menu follows spec 7d 14, where do Mesajlar / Arkadaslar / Gruplar / Takip / Taslaklar / Hatirlatmalar live?",
+          "OQ-R115-2: D-FIRST-USE-1 vs D-CITY-WALL-1: what may an empty open city wall show before the first attended Event (nothing, or a neutral state line)?",
+          "OQ-R115-3: the brief counts 16 device-run-2 defects routed to D-13; the input file at 707AE883 lists 26 in section A - all 26 were checked; confirm the count",
+          "OQ-R115-4: R115-4 is proven on the web export; is the native video layer clipped (device run 3 row 31)?"
+        ],
+        "bridge": {
+          "inputs": "mobile ecd58d9 = 3eccd110 + [25] yes | record sha match yes | evidence sha match yes | design v1.5 hashes yes (zip one level up, as declared) | stack on 0619e58a (206) yes",
+          "scope": "25 commits mapped yes | platform/web untouched yes | lockfile unchanged",
+          "boards": "frames compared 28/28 | structural deviations 2 | detail deviations 20 | hard-coded colours added 26 | contrast body min 1.16 (frame 3 light, video cover; 4.69 elsewhere) accent min 5.58",
+          "rules": "image-url yes | avatar yes | draft store kill/sync yes | capacity NULL yes | band-only yes | public_cta 4/4 | manager scope yes | persona 6/6 | reservation hidden 3/3 | Biletli follows flag yes | comment report direct yes | entry (splash/login/error) 3/3",
+          "create": "DR2-36 6/6 | video fails-before 2/2 | re-hydrated video kept yes | sweep -> failed yes (reviewer row SW1) | COVER_REQUIRED copy yes",
+          "batteries": "d12 48/48 | matrix 52/52 | r1 25/25 | r2 13/13 | new 122/123 (RP1 superseded by RP1b 1/1) | suite 1041/1041 | narrow 24/24 | export yes | frozen yes | eslint delta 0 | fails-before sampled 14/32",
+          "behaviour_e2e": "B2 a B8 a B9 a BR4 a X7 a | first-use rule P2"
+        },
+        "stacks": "r115-db / r115-auth / r115-storage / r115-rest (network r115-net 10.249.215.0/24), gateways 55341 / 55321, local functions 6547x; stopped, not removed; the implementer's d13-* stack and gateways not touched",
+        "item_states": {
+          "D-13": "REPAIR_REQUIRED"
+        },
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -144081,6 +144214,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-13 brief + Addenda A1 / A2; Owner answers 2026-10-26 / 2026-10-27; 0 sub-agents)",
       "reason": "JF027-D-13: the phase-B pass implemented at Mobile d12 ecd58d9b (3eccd110 + 25 commits, 0 sub-agents, not pushed): tab icons, the image-URL helper, the Avatar component + 60 s identity cache, the local draft store (R107-1), the viewer per spec 7c, the hero-first Event detail, purchase (DR2-1 zoom crash), the share interstitial + QR (relics 165 -> 70), the photo feed, venue detail, the type picker 13/80 + Discover filters / search, the city-wall list + first opener, the feed card, persona leaks 6/6, the management page, the profile shell, the create fixes (D-CREATE-1 / D-TICKET-CREATE-1, video upload path), the entry screens; DR2 26/26 mapped. Platform base b37e1355 -> P9-R3 5b51c232 (Owner 2026-10-27; DB to 206). Proof on the d13-* stack: new rows 123/123, D-12 rows 48/48, matrix 52/52, R1 25/25, R2 13/13 (final3; final 12/13 C5, final2 12/13 C3 kept: capture stand-in, DEV-D13-22), suite 1041/1041 (worktree); clean archive head = base: the same 12 git-history calibration fails, behaviour real206:d13tw:p6 9/12 + new rows 4/5 (B2, B8, B9, BR4 = server answers on 206, DEV-D13-17), e2e 9/10 x2 (X7, DEV-D13-17), narrow 24/24 (D-12); 8/8 (D-8); 10/10 (D-8-R3), export iOS + Android EXIT 0, archive files differing 0, frozen install yarn 1.22.22 --frozen-lockfile exit 0, lockfile 0 lines; clean-clone export android + ios EXIT 0, contrast min body 4.69, accent button label 5.58 (bound 4.5), frames 28 light + dark, side by side with the board, fails-before 32 rows fail at 3eccd110 and pass at HEAD (39 run, detail group cannot start at base); DR2-1 worklet scan 1 -> 0; 22 declared deviations, OQ-D13-1..20 (needs P10: 14; OQ-D13-1 routed to P9-R4); D-13 node +d-13, node pointer REVIEW-115; D track pointer already D-13 (unchanged); no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-206."
+    },
+    {
+      "at": "2026-10-27T18:01:12.000Z",
+      "kind": "JF027_D13_REVIEW115_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 115 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-115 verdict REPAIR_REQUIRED on JF027-D-13 (Mobile d12 ecd58d9b); the D-13 node only (D-LEDGER-POINTERS-1), every pointer and the execution checkpoint kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-206."
     }
   ],
   "delegated_decision_policy": {
@@ -166306,6 +166449,76 @@
       "record_sha256": "09B910F4DB8A7F7E124C8C18587A64B671F339ADA73852381194881B88355785",
       "listed_in_brief": "extra (found in a listed brief / its source record, not in the brief's expected list)",
       "answered_by": "D-OQ-R113-1"
+    },
+    {
+      "id": "D-027-D13-REVIEW115",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-10-27T18:01:12.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "D",
+      "findings": [
+        {
+          "id": "R115-1",
+          "proposed_rating": "P2",
+          "title": "D-FIRST-USE-1 not implemented for walls: an empty city wall prompts a fresh user (FU4)"
+        },
+        {
+          "id": "R115-2",
+          "proposed_rating": "P2",
+          "title": "Frame 10 profile menu: seven extra legacy entries in two sections vs the board's four (undeclared)"
+        },
+        {
+          "id": "R115-3",
+          "proposed_rating": "P2",
+          "title": "Frame 21 owner transfer screen in the pending state lacks Tasinir / Tasinmaz, the Stripe line, the deletion note"
+        },
+        {
+          "id": "R115-4",
+          "proposed_rating": "P2",
+          "title": "Frame 3 at the board state, light, video cover: host row and title 1.16:1 over the hero video layer"
+        },
+        {
+          "id": "R115-5",
+          "proposed_rating": "P3",
+          "title": "Turkish capitals rendered without the Turkish locale (ICIN, POLITIKASI, KITLE, ISTEGE)"
+        },
+        {
+          "id": "R115-6",
+          "proposed_rating": "P3",
+          "title": "26 hard-coded colour literals added in 5 files (scrim duplicated)"
+        },
+        {
+          "id": "R115-7",
+          "proposed_rating": "P3",
+          "title": "Board detail deviations across 20 frames"
+        },
+        {
+          "id": "R115-8",
+          "proposed_rating": "P4",
+          "title": "accentFill contrast is 5.58:1, not the 6.40:1 written in tokens, commit and record"
+        },
+        {
+          "id": "R115-9",
+          "proposed_rating": "P4",
+          "title": "the counted Stream stub imported event-video-stream from b37e1355, not the recorded 5b51c232"
+        },
+        {
+          "id": "R115-10",
+          "proposed_rating": "P4",
+          "title": "row RP1 encodes the 5b51c232 fallback; RP1b proves the direct kind comment on 0619e58a"
+        },
+        {
+          "id": "R115-11",
+          "proposed_rating": "P4",
+          "title": "B2 / B8 / B9 / BR4 / X7 are class (a): harness assumptions from planted D-12 data"
+        },
+        {
+          "id": "R115-12",
+          "proposed_rating": "P4",
+          "title": "device run 3: platform head line and three rows to add"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review115-20261027/INDEPENDENT_REVIEW_115.md"
     }
   ],
   "scope_dispositions": [
@@ -276181,6 +276394,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "D-13 implemented (Mobile d12 ecd58d9b, IMPLEMENTED · awaiting review 115; D-13 node pointer REVIEW-115); execution checkpoint and track pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-13-20261026/TASK_RECORD_JF027_D13.md"
+    },
+    {
+      "at": "2026-10-27T18:01:12.000Z",
+      "previous": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "current": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 115 of JF027-D-13 at Mobile d12 ecd58d9b: REPAIR_REQUIRED; D-13 node pointer D-13-R1; execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review115-20261027/INDEPENDENT_REVIEW_115.md"
     }
   ],
   "next_checkpoint": {
@@ -295295,5 +295516,6 @@
   "updated_at_before_20261027_review114": "2026-10-27T10:13:55.000Z",
   "updated_at_before_20261027_records_2b": "2026-10-27T13:26:23.000Z",
   "updated_at_before_20261027_s_de_e": "2026-10-27T13:42:46.000Z",
-  "updated_at_before_20261027_d_13": "2026-10-27T14:12:04.000Z"
+  "updated_at_before_20261027_d_13": "2026-10-27T14:12:04.000Z",
+  "updated_at_before_20261027_review115": "2026-10-27T14:38:34.000Z"
 }

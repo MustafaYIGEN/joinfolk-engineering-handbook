@@ -84773,6 +84773,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; independent review 115 pending; web-export rows in headless Chrome with the D-12 / D-13 stand-ins for native-only modules (view capture, file system, video frame); no device / emulator (expo export only; DEVICE_RUN_3.md for the Owner); planted preconditions declared in the record section 4b; rows on the P9-R3 head 5b51c232 (DB 206); PRODUCTION NOT_APPLIED for migrations 121-206"
+    },
+    {
+      "evidence_id": "EV-JF027-D13-REVIEW115-20261027",
+      "class": "INDEPENDENT_REVIEW+OWN_STACK_ROWS+OWN_REVIEWER_ROWS+BOARD_CAPTURES+OWN_CONTRAST+FAILS_BEFORE+EMULATOR_KILL+LEDGER_DRYRUN_CHECK",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review115-20261027/INDEPENDENT_REVIEW_115.md",
+      "sha256": "B103FE53F104DD60781485D2BFC324580FCE79DBB1495B9288394C42C3CCC98B",
+      "observed_at": "2026-10-27T18:01:12.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review115-20261027/scripts (port_r115.py, db_chain_r115.sh, bringup_r115.sh, run_chain_r115.sh, ui_r115_*.part.mjs, adb_r115.sh, native_android_r115.sh, ledger_review115.py --dry-run first); logs under C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review115-20261027/logs and C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review115-20261027/h-out/logs",
+      "exit_code": 0,
+      "scope": "JF027-D-13 at Mobile d12 ecd58d9b (3eccd110 + 25 commits); own disposable stack r115-* on Platform 0619e58a (stopped, not removed); d12-mobile, p9-platform and spw-web read only; the implementer d13-* stack not touched",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_115.md": "14A45A5E2A5B350CB035128C9260BC55266CAA757B9E99F05DE819FE9A597C04",
+        "VERDICT_R115.json": "25F530CB10358E1EAD84A26F2C1602C6B328BDB9AF151533055A753045969CCD",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "web export in headless Chrome for every rendered row (declared stand-ins of the D-12/D-13 harness); one native check (R107-1 kill on an Android emulator, release APK of ecd58d9, x86_64); the 206 sweep run once by its cron command on a planted-age asset (SW1); procedural AI-session independence, not an external audit"
     }
   ],
   "source_references": [
@@ -85265,7 +85285,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
-  "updated_at": "2026-10-27T14:38:34.000Z",
+  "updated_at": "2026-10-27T18:01:12.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -85574,5 +85594,6 @@
   "execution_checkpoint_before_20261027_review114": "JF027_P9_R4_REPAIRED_REVIEW_114_NEXT_P_0619e58a",
   "updated_at_before_20261027_records_2b": "2026-10-27T13:26:23.000Z",
   "updated_at_before_20261027_s_de_e": "2026-10-27T13:42:46.000Z",
-  "updated_at_before_20261027_d_13": "2026-10-27T14:12:04.000Z"
+  "updated_at_before_20261027_d_13": "2026-10-27T14:12:04.000Z",
+  "updated_at_before_20261027_review115": "2026-10-27T14:38:34.000Z"
 }
