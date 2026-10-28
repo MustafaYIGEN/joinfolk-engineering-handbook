@@ -5392,3 +5392,11 @@ P9 (+ R1..R4, addenda) is ACCEPTED (Owner) at Platform p9 `0619e58a` = the Packe
 # HANDOFF - JF-CLOSE-027 RECORDS-3 (records session, 2026-10-28)
 
 D-13 + D-13-R1 are ACCEPTED (Owner) at Mobile d12 `d8e98ad6` (review 116 PASS; D-G6-MINIMUMS-19: Mobile d8e98ad6, Platform 0619e58a and Web d32e64f7 unchanged). Recorded: D-R115-RATINGS, D-OQ-R115-1..4, D-R116-RATINGS, D-LEGAL-EMBED-1, D-OQ-SR-1, H-SR-10, D-AREA-EDITOR-1, D-SDE-E-1..3, SRP-11 = Resend; D-OQ-R116-1..4 PENDING. Heads in docs/reference/HEADS.md; legal-final hashes in LEGAL_FINAL.md (12 files, texts not copied); LAWYER_QUESTIONS.md has question 6 only (1-5 NOT_FOUND, Owner to supply). **Next:** review 117 (STORE-READY 50de21ea) -> STORE-READY-ACCEPT -> build 35 + device run 3; S-PW-R3 -> review 118 -> S-PW-R3-ACCEPT; S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–206.
+
+# HANDOFF - JF-CLOSE-027 S-PW-R3 implemented (S-PW track, Web, 2026-10-28)
+
+- Web spw 91d34f32 = d32e64f7 + 20 commits (0 sub-agents; not pushed) on the spw-* stack at Platform p8 163fddd9 (204; worlds rebuilt on the V4 chain).
+- Delivered: S-PW-R3 complete: legal final, flag read + commerce gate, Dashboard alignment, marketing home W4/W5, entry W6 + real 404, legacy pages on tokens, W1/W2 split, the old /{lang} URLs, review-109 items, PC-WEB-1 checklist; + SPW3-ICON-FIX and SPW3-REDIRECTS-FIX (Owner-ruled overruns).
+- Proof: counted on the clean clone of 91d34f3: dashboard tsc 0 / vitest 1028+11 / node 686/687, web tsc 0 / node 148 (+2 skipped) with 3 CRLF-fragile assertions failing on the autocrlf checkout (LF: all pass); legal gate pass / draft fails; parity x4; flag off -> 0 commerce surfaces, on -> back; free Event hazir; 13/80; profile round-trip; contrast all >= need except the declared danger button (3.39 / 4.27); no third-party; Lighthouse 100 / 100 / 96; wrangler: unknown 404, families 200; lang 4/4; fails-before 12/12.
+- Open: OQ-SPW3-4, OQ-SPW3-10, OQ-SPW3-11; carried HOST-PROFILE-READ-1, badges / live 404 / router at PC-WEB-1. Next for S-PW: REVIEW-118. Track / global pointers unchanged.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r3-20261028/TASK_RECORD_JF027_S_PW_R3.md (SHA-256 5E34D22BFA0023F3076D7D1D0D6B6A389A57047A034392A87DC30CA8735C0059). PRODUCTION NOT_APPLIED for migrations 121-206.
