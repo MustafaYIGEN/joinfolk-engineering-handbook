@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-28T12:28:31.000Z",
+  "updated_at": "2026-10-28T12:46:31.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34290,6 +34290,13 @@
           "status": "OPEN",
           "reason": "S-PW-R3-R1 repaired (Web spw d1d42249 = 91d34f3 + 8 commits) after review 118 (R118-1..12; D-R118-RATINGS, D-OQ-R118-1..3): the danger token and a real CSS-variable scan, the client age refusal by the local and the UTC date (UTC+14 browser rows), no web publish anywhere (OQ-SPW3-4 closed), the self-hosted font applied, the active Event tab with aria-current, emoji-free host locale values, CRLF-safe tests, identity ?lang; counted proof on the autocrlf clean clone; S-PW -> REPAIRED · awaiting review 120, S-PW node pointer -> REVIEW-120; track / global pointers and the execution checkpoint unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-206.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r3-r1-20261028/TASK_RECORD_JF027_S_PW_R3_R1.md"
+        },
+        {
+          "at": "2026-10-28T12:46:31.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 117 of JF027-STORE-READY (Mobile 50de21ea): REPAIR_REQUIRED. STORE-READY delivers the legal links (4 pages x 4 languages, Settings Yasal + Destek, drafts removed), the 312g notice verbatim x4 on paid baskets, the iOS purpose strings 30/30 with no forbidden key, Android blocked 7/7 with the own aapt equal to the expected 11, tablet off, the google-services guard and the D-13 polish, on every counted battery at the expected figures; repair items are the seat-picker route that draws the paid checkout with paid ticketing off (R117-1, filed by the implementer as OQ-SR-3), the Android 12-and-older viewer save broken by the SRP-9 storage block (R117-2, Owner decision) and checklist G-04 restated READY before its build-35 aapt (R117-3); P3: the cover sub-line query names a missing column (R117-4), host ticket management shows paid prices with the switch off (R117-5). STORE-READY -> REPAIR_REQUIRED; STORE-READY node pointer -> STORE-READY-R1; track / global pointers and the execution checkpoint unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review117-20261028/INDEPENDENT_REVIEW_117.md"
         }
       ],
       "execution_subgates": [
@@ -60222,9 +60229,9 @@
         }
       },
       "store_ready_20261027_records_2b": {
-        "node": "STORE-READY +done",
-        "status": "IMPLEMENTED · awaiting review 117",
-        "pointer": "REVIEW-117",
+        "node": "STORE-READY +done +review-117",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "STORE-READY-R1",
         "at": "2026-10-27T13:42:46.000Z",
         "date": "2026-10-27",
         "ruled_by": "JF027-RECORDS-2b (records / acceptance session, AE track)",
@@ -60255,7 +60262,23 @@
           "next": "REVIEW-117",
           "see": "store_ready_20261028_store_ready"
         },
-        "note_20261028_records_3": "base d8e98ad6 is now the accepted Mobile head (D-D13-OWNER-ACCEPTANCE, RECORDS-3); node left as written (review 117 running)"
+        "note_20261028_records_3": "base d8e98ad6 is now the accepted Mobile head (D-D13-OWNER-ACCEPTANCE, RECORDS-3); node left as written (review 117 running)",
+        "node_before_20261028_review117": "STORE-READY +done",
+        "status_before_20261028_review117": "IMPLEMENTED · awaiting review 117",
+        "pointer_before_20261028_review117": "REVIEW-117",
+        "reviewed_in_review117_20261028_review117": {
+          "at": "2026-10-28T12:46:31.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R117-1",
+            "R117-2",
+            "R117-3"
+          ],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review117-20261028/INDEPENDENT_REVIEW_117.md",
+          "report_sha256": "9D4FA789C9A14BE89CE3666DE3BF0641558502A9504685895D6D76AB1D1E2E45",
+          "next": "STORE-READY-R1",
+          "see": "store_ready_independent_review117_20261028_review117"
+        }
       },
       "s_pw_r3_20261027_records_2b": {
         "node": "S-PW-R3",
@@ -61357,6 +61380,96 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r3-r1-20261028/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "review": "independent review 120 next (119 is D-14)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-206"
+      },
+      "store_ready_independent_review117_20261028_review117": {
+        "at": "2026-10-28T12:46:31.000Z",
+        "date": "2026-10-28",
+        "packet": "JF027-REVIEW-117 (D track, Mobile; independent review of JF027-STORE-READY)",
+        "node": "+review-117",
+        "review": "independent review 117 of JF027-STORE-READY at Mobile 50de21ea (d8e98ad6 + 10 commits) on Platform 0619e58a (DB 206, own stack r117-*) against the REVIEW-117 Step 0 rulings and Owner answers",
+        "brief": "C:/dev/jf-briefs/REVIEW-117.md (sha256 24760696215010C9B018241EDA28E473CA655BDBF5A66EA4CD4510F827F4CF44)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/store-ready-20261028/TASK_RECORD_JF027_STORE_READY.md (sha256 D05D51358C995CF87BB0264885311F7D0771F5FFD4899882D76D26F14E248830)",
+        "record_evidence_sha256": "8CF0DB1414C26DB31EF584D46B6A3B9A53A2956BD722C0897C6DCB904A5287FC (store-ready-20261028/SHA256_EVIDENCE.txt)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review117-20261028/INDEPENDENT_REVIEW_117.md",
+        "report_sha256": "9D4FA789C9A14BE89CE3666DE3BF0641558502A9504685895D6D76AB1D1E2E45",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review117-20261028/FINDINGS_117.md",
+        "findings_sha256": "8A7A95CA73AE7BDAEC989693AF0A2D7B935E316A7B4BE9DC49018EA7EC8507FF",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review117-20261028",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of D-13, D-13-R1, STORE-READY or reviews 115-116; 0 sub-agents; procedural AI-session independence, not an external professional audit",
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R117-1",
+          "R117-2",
+          "R117-3"
+        ],
+        "findings": [
+          {
+            "id": "R117-1",
+            "proposed_rating": "P2",
+            "title": "Switch guard: /event/<id>/seat-picker with a paid basket line draws the paid summary (EUR 35, Stripe, 312g notice, '€35 öde') with paid ticketing off; reachable by route / deep link (OQ-SR-3 is a failure)"
+          },
+          {
+            "id": "R117-2",
+            "proposed_rating": "P2",
+            "title": "SRP-9 storage block: viewer 'Kaydet' requests READ_EXTERNAL_STORAGE on Android <= 12 (expo-media-library 18.2.1), undeclared -> never granted; Owner decision before build 35 (code-level)"
+          },
+          {
+            "id": "R117-3",
+            "proposed_rating": "P2",
+            "title": "Checklist G-04 restated READY although its own check is aapt dump permissions on build 35 (OQ-SR-9); READY sample 9/10"
+          },
+          {
+            "id": "R117-4",
+            "proposed_rating": "P3",
+            "title": "R116-4 frame 24: 'Kapak ve poster' sub-line never renders - readCoverSub selects events.poster_image_path (no such column) -> HTTP 400; record claims 'Video · 0:22'"
+          },
+          {
+            "id": "R117-5",
+            "proposed_rating": "P3",
+            "title": "Host 'Bilet satışı' management lists paid prices (EUR 35.00 / 20.00) with paid ticketing off (OQ-R117-1)"
+          },
+          {
+            "id": "R117-6",
+            "proposed_rating": "P4",
+            "title": "Record cites Web 00ef5c7 as the 312g copy source instead of d32e64f7 (text identical at both)"
+          },
+          {
+            "id": "R117-7",
+            "proposed_rating": "P4",
+            "title": "History rewrite (commit 7 amended, commit 8 cherry-picked) and commit 5's no-undef ESLint error fixed in commit 9; declared, net delta 0"
+          },
+          {
+            "id": "R117-8",
+            "proposed_rating": "P4",
+            "title": "Declared carries: MN8 (D-13 147/148); iOS evidence class expo-config (prebuild refused on Windows)"
+          }
+        ],
+        "open_questions": [
+          "OQ-R117-1: at a free launch, should host ticket management hide price fields / existing paid products, or is it Dashboard-only (R117-5)?",
+          "OQ-R117-2: R117-2 remedy - storage permissions with maxSdkVersion 32, a save path without them on <= 32, or accept 'Kaydet' off on Android <= 12; and an Android <= 12 device on device row 74?"
+        ],
+        "bridge": {
+          "inputs": "mobile 50de21ea = d8e98ad6 + [10] yes | record sha D05D51358C995CF87BB0264885311F7D0771F5FFD4899882D76D26F14E248830 match yes | evidence sha match yes | stack on 0619e58a yes",
+          "scope": "commits mapped 10/10 | platform/web untouched yes | colours added 0 yes | google-services absent (tree+history) yes | sk_live_ 0 yes",
+          "legal_links": "4/4 pages | settings Yasal+Destek yes | sign-up links yes | drafts removed yes | fails-before yes",
+          "312g": "x4 verbatim yes | paid-only yes | flag off absent no (seat-picker route, R117-1)",
+          "permissions": "ios 6 keys x4 yes | mic/reminders/always off 3/3 | android blocked 7/7 | own aapt = expected yes | scan sound yes (load row; audible = device row 73) | plist evidence expo-config",
+          "tablet_ids": "tablet false yes | app store id yes | google-services guarded yes",
+          "retention": "keyed, no placeholder yes",
+          "switch_guard": "surfaces found 5, hidden 4/5 | deep-link reachable seat-picker (R117-1)",
+          "polish": "R116-1..4 fixed 3/4 (R116-4 partial: R117-4) | captures 5 frames x2 yes | R116-5 archive test passes yes, warnings 0 yes",
+          "batteries": "ui_sr 12/12 (+19 own, 17/19: RSG1, RF24b = findings) | d13 147/148 (MN8) | d12 48/48 | matrix 52/52 | r1 25/25 | r2 13/13 | narrow 24/24 | suite worktree 1077/1077, archive +0 declared yes | export yes | frozen yes | eslint 0/0 | fails-before 5/5 | behaviour/e2e class (a) only yes",
+          "checklist": "READY sample 9/10 (G-04: R117-3)"
+        },
+        "stacks": "r117-db / r117-auth / r117-storage / r117-rest (network r117-net 10.249.217.0/24), gateways 55341 / 55321, local functions 6547x; stopped, not removed; the implementer's d13-* stack not touched; r116-* left stopped",
+        "item_states": {
+          "STORE-READY": "REPAIR_REQUIRED"
+        },
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -145186,6 +145299,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-PW-R3-R1 brief; Owner rulings D-R118-RATINGS, D-OQ-R118-1..3 pending-record; 0 sub-agents)",
       "reason": "S-PW-R3-R1 repaired (Web spw d1d42249 = 91d34f3 + 8 commits) after review 118 (R118-1..12; D-R118-RATINGS, D-OQ-R118-1..3): the danger token and a real CSS-variable scan, the client age refusal by the local and the UTC date (UTC+14 browser rows), no web publish anywhere (OQ-SPW3-4 closed), the self-hosted font applied, the active Event tab with aria-current, emoji-free host locale values, CRLF-safe tests, identity ?lang; counted proof on the autocrlf clean clone; S-PW -> REPAIRED · awaiting review 120, S-PW node pointer -> REVIEW-120; track / global pointers and the execution checkpoint unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-206."
+    },
+    {
+      "at": "2026-10-28T12:46:31.000Z",
+      "kind": "JF027_STORE_READY_REVIEW117_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 117 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-117 verdict REPAIR_REQUIRED on JF027-STORE-READY (Mobile 50de21ea); the STORE-READY node only (D-LEDGER-POINTERS-1), every pointer and the execution checkpoint kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-206."
     }
   ],
   "delegated_decision_policy": {
@@ -168029,6 +168152,56 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review118-20261028/INDEPENDENT_REVIEW_118.md"
+    },
+    {
+      "id": "D-027-STORE-READY-REVIEW117",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-10-28T12:46:31.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "D",
+      "findings": [
+        {
+          "id": "R117-1",
+          "proposed_rating": "P2",
+          "title": "Switch guard: /event/<id>/seat-picker with a paid basket line draws the paid summary (EUR 35, Stripe, 312g notice, '€35 öde') with paid ticketing off; reachable by route / deep link (OQ-SR-3 is a failure)"
+        },
+        {
+          "id": "R117-2",
+          "proposed_rating": "P2",
+          "title": "SRP-9 storage block: viewer 'Kaydet' requests READ_EXTERNAL_STORAGE on Android <= 12 (expo-media-library 18.2.1), undeclared -> never granted; Owner decision before build 35 (code-level)"
+        },
+        {
+          "id": "R117-3",
+          "proposed_rating": "P2",
+          "title": "Checklist G-04 restated READY although its own check is aapt dump permissions on build 35 (OQ-SR-9); READY sample 9/10"
+        },
+        {
+          "id": "R117-4",
+          "proposed_rating": "P3",
+          "title": "R116-4 frame 24: 'Kapak ve poster' sub-line never renders - readCoverSub selects events.poster_image_path (no such column) -> HTTP 400; record claims 'Video · 0:22'"
+        },
+        {
+          "id": "R117-5",
+          "proposed_rating": "P3",
+          "title": "Host 'Bilet satışı' management lists paid prices (EUR 35.00 / 20.00) with paid ticketing off (OQ-R117-1)"
+        },
+        {
+          "id": "R117-6",
+          "proposed_rating": "P4",
+          "title": "Record cites Web 00ef5c7 as the 312g copy source instead of d32e64f7 (text identical at both)"
+        },
+        {
+          "id": "R117-7",
+          "proposed_rating": "P4",
+          "title": "History rewrite (commit 7 amended, commit 8 cherry-picked) and commit 5's no-undef ESLint error fixed in commit 9; declared, net delta 0"
+        },
+        {
+          "id": "R117-8",
+          "proposed_rating": "P4",
+          "title": "Declared carries: MN8 (D-13 147/148); iOS evidence class expo-config (prebuild refused on Windows)"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review117-20261028/INDEPENDENT_REVIEW_117.md"
     }
   ],
   "scope_dispositions": [
@@ -277960,6 +278133,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "S-PW-R3-R1 (Web spw d1d42249, REPAIRED · awaiting review 120; S-PW node pointer REVIEW-120); execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r3-r1-20261028/TASK_RECORD_JF027_S_PW_R3_R1.md"
+    },
+    {
+      "at": "2026-10-28T12:46:31.000Z",
+      "previous": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "current": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 117 of JF027-STORE-READY at Mobile 50de21ea: REPAIR_REQUIRED; STORE-READY node pointer STORE-READY-R1; execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review117-20261028/INDEPENDENT_REVIEW_117.md"
     }
   ],
   "next_checkpoint": {
@@ -297082,5 +297263,6 @@
   "updated_at_before_20261028_records_3": "2026-10-28T05:46:54.000Z",
   "updated_at_before_20261028_spwr3": "2026-10-28T07:23:29.000Z",
   "updated_at_before_20261028_review118": "2026-10-28T09:39:13.000Z",
-  "updated_at_before_20261028_spwr3r1": "2026-10-28T11:22:42.000Z"
+  "updated_at_before_20261028_spwr3r1": "2026-10-28T11:22:42.000Z",
+  "updated_at_before_20261028_review117": "2026-10-28T12:28:31.000Z"
 }
