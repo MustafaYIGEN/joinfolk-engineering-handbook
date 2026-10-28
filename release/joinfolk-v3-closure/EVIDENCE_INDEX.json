@@ -84895,6 +84895,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "local disposable stack (not production); one contrast row and 3 test assertions declared; Lighthouse /login measured on the central login it lands on; live 404 / router at PC-WEB-1; PRODUCTION NOT_APPLIED for migrations 121-206"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW118-20261028",
+      "class": "INDEPENDENT_REVIEW+CLEAN_CLONE_GATES+OWN_STACK_E2E+OWN_SCREENSHOTS+OWN_CONTRAST+OWN_LIGHTHOUSE+DIAGNOSTICS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review118-20261028/INDEPENDENT_REVIEW_118.md",
+      "sha256": "2B32F525A19848504E8AAFA6F4D1AC0854C9E081A6262062A215B99C06B9387C",
+      "observed_at": "2026-10-28T11:22:42.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review118-20261028/scripts (stack/stack_up.sh + world/world_r118.sh (ports of the S-PW-R2 / R3 harness by renames), gates_r118.sh (counted once), flows_r118.mjs (own browser rows), ported/flows-spwr3_r118.mjs (the implementer rows, fails-before), wrangler_r118.sh + wrangler_r118b.sh, legal_text_r118.py, glyph_scan_r118.py, css_vars_r118.py, staff_publish_probe_r118.mjs, login429_route_r118.mjs, pairs_r118.py; ledger_review118.py --dry-run first); logs under C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review118-20261028/logs and C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review118-20261028/out",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R3 at Web spw 91d34f32 (d32e64f7 + 20 commits); own disposable stack r118-* (stopped, not removed); spw-web not used as evidence; p9-platform (0619e58a archive) and final-integrated-mobile-v1 (d8e98ad6) read only; other sessions stacks (spw-*, r117-*, d13-*) not touched",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_118.md": "94BE48361DBBB7B3F572A5F52EC7E1B543156370320CAF34EF4DD37DBA37C428",
+        "VERDICT_R118.json": "31B506CD9E40E18A69F37451C45A57439B7EEEC306890F7C33BEC33C076E3229",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "local disposable stack and dev / wrangler servers, not Cloudflare Pages; the live 404, router and per-language head are PC-WEB-1 checks; procedural AI-session independence, not an external audit"
     }
   ],
   "source_references": [
@@ -85387,7 +85407,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
-  "updated_at": "2026-10-28T09:39:13.000Z",
+  "updated_at": "2026-10-28T11:22:42.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -85702,5 +85722,6 @@
   "updated_at_before_20261028_review116": "2026-10-27T23:01:02.000Z",
   "updated_at_before_20261028_store_ready": "2026-10-28T02:16:17.000Z",
   "updated_at_before_20261028_records_3": "2026-10-28T05:46:54.000Z",
-  "updated_at_before_20261028_spwr3": "2026-10-28T07:23:29.000Z"
+  "updated_at_before_20261028_spwr3": "2026-10-28T07:23:29.000Z",
+  "updated_at_before_20261028_review118": "2026-10-28T09:39:13.000Z"
 }

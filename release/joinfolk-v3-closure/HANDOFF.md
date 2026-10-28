@@ -5400,3 +5400,22 @@ D-13 + D-13-R1 are ACCEPTED (Owner) at Mobile d12 `d8e98ad6` (review 116 PASS; D
 - Proof: counted on the clean clone of 91d34f3: dashboard tsc 0 / vitest 1028+11 / node 686/687, web tsc 0 / node 148 (+2 skipped) with 3 CRLF-fragile assertions failing on the autocrlf checkout (LF: all pass); legal gate pass / draft fails; parity x4; flag off -> 0 commerce surfaces, on -> back; free Event hazir; 13/80; profile round-trip; contrast all >= need except the declared danger button (3.39 / 4.27); no third-party; Lighthouse 100 / 100 / 96; wrangler: unknown 404, families 200; lang 4/4; fails-before 12/12.
 - Open: OQ-SPW3-4, OQ-SPW3-10, OQ-SPW3-11; carried HOST-PROFILE-READ-1, badges / live 404 / router at PC-WEB-1. Next for S-PW: REVIEW-118. Track / global pointers unchanged.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r3-20261028/TASK_RECORD_JF027_S_PW_R3.md (SHA-256 5E34D22BFA0023F3076D7D1D0D6B6A389A57047A034392A87DC30CA8735C0059). PRODUCTION NOT_APPLIED for migrations 121-206.
+
+# HANDOFF - JF-CLOSE-027 independent review 118 of JF027-S-PW-R3 (S-PW track, 2026-10-28)
+
+- Verdict: REPAIR_REQUIRED. P1 0, P2 4 (R118-1 danger-button contrast = OQ-SPW3-12; R118-2 R109-1 not fixed in the real sign-up path; R118-3 Event-manager web publish still reachable; R118-4 Plus Jakarta Sans never applied), P3 4, P4 4 S-PW -> REPAIR_REQUIRED.
+- R118-1 (proposed P2): OQ-SPW3-12: 'Kurulumu duzelt' danger button 3.39 light / 4.27 dark on /host, 8 rows (4 per mode)
+- R118-2 (proposed P2): R109-1 not fixed: supabase-js drops GoTrue's 500 body, the age refusal still reads 'Sunucu yanit vermedi'; the test is source-only
+- R118-3 (proposed P2): DI-3 incomplete: the Event-manager workspace /staff/event/:id still publishes from the web (reproduced: 204, Event published)
+- R118-4 (proposed P2): Plus Jakarta Sans shipped but never applied: index.css body rule wins in the bundle; the public site renders in system-ui
+- R118-5 (proposed P3): DI-2: no tab lit (no aria-current) on content / analytics / gallery / poll / checklist
+- R118-6 (proposed P3): W-09: 44 locale values x4 keep emoji, 30 on launch-visible host surfaces (attendees, staff, invites, scanner, venue categories)
+- R118-7 (proposed P3): undefined CSS variable --danger remains (EventActionCluster); 'undefined vars 0' was a fixed-list check
+- R118-8 (proposed P3): OQ-SPW3-13: 3 CRLF-fragile assertions; product unaffected (verified on the CRLF-built dist)
+- R118-9 (proposed P4): identity SSR ignores ?lang (Accept-Language only), unlike / and the W1/W2 client
+- R118-10 (proposed P4): wrangler: entry.test row hard-codes port 5949; soft 404 below route families; stop the node tree
+- R118-11 (proposed P4): legal notes for the lawyer: IT-Recht credit as plain text, Sie-form in the app policy push section, KVKK no longer named
+- R118-12 (proposed P4): record accuracy: measure variant (no row changes), 3 vs 4 controls, ImageUploadZone strip, preview purchase line, 5 bridge claims not held
+- Open questions: OQ-R118-1: R109-1 fix route - Web only (refuse on the client when the UTC date also says under 16; or read the 500 body) or Platform (a 4xx / structured refusal from the age trigger)? Reviewer: Web, stricter-of-both dates. | OQ-R118-2: the Event-manager publish tab - remove it per DI-3 (replace with 'Uygulamada yayinla') or rule it an exception? Reviewer: remove. | OQ-R118-3: admission-ticket wording with paid ticketing off ('Bilet Kodu' on attendees, the analytics 'bilet' charts) - keep (free tickets exist) or reword? Reviewer: keep.
+- Next on the S-PW node: S-PW-R3-R1: repair of JF027-S-PW-R3 (review 118 REPAIR_REQUIRED: P1 0, P2 4 (R118-1 danger-button contrast = OQ-SPW3-12; R118-2 R109-1 not fixed in the real sign-up path; R118-3 Event-manager web publish still reachable; R118-4 Plus Jakarta Sans never applied), P3 4, P4 4); the Owner rates R118-1..12 and answers OQ-R118-1..3. PRODUCTION NOT_APPLIED for migrations 121-206.
+- Report: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review118-20261028/INDEPENDENT_REVIEW_118.md (SHA-256 2B32F525A19848504E8AAFA6F4D1AC0854C9E081A6262062A215B99C06B9387C); evidence C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review118-20261028.

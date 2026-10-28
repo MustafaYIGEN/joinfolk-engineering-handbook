@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-28T09:39:13.000Z",
+  "updated_at": "2026-10-28T11:22:42.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34276,6 +34276,13 @@
           "status": "OPEN",
           "reason": "S-PW-R3 implemented (Web spw 91d34f32 = d32e64f7 + 20 commits, incl. 2 Owner-ruled budget overruns D-OQ-SPW3-10 / -11) on the S-PW harness at Platform p9 0619e58a (206): legal final texts, the paid-ticketing flag read and commerce gate, the Dashboard alignment (nav, tokens, counters, 13/80 types, organizer profile edit), the marketing home W4/W5, the entry pages W6 with a real 404, the legacy pages on tokens, W1/W2 split, the old /{lang} URLs, review-109 items; counted proof on the clean clone (declared: one contrast row, 3 CRLF-fragile test assertions); S-PW -> IMPLEMENTED · awaiting review 118, S-PW node pointer -> REVIEW-118; track / global pointers and the execution checkpoint unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-206.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r3-20261028/TASK_RECORD_JF027_S_PW_R3.md"
+        },
+        {
+          "at": "2026-10-28T11:22:42.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 118 of JF027-S-PW-R3 (Web spw 91d34f32): REPAIR_REQUIRED. P1 0, P2 4 (R118-1 danger-button contrast = OQ-SPW3-12; R118-2 R109-1 not fixed in the real sign-up path; R118-3 Event-manager web publish still reachable; R118-4 Plus Jakarta Sans never applied), P3 4, P4 4 S-PW -> REPAIR_REQUIRED; S-PW node pointer -> S-PW-R3-R1; track / global pointers and the execution checkpoint unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review118-20261028/INDEPENDENT_REVIEW_118.md"
         }
       ],
       "execution_subgates": [
@@ -54877,9 +54884,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3",
-        "status": "IMPLEMENTED · awaiting review 118",
-        "pointer": "REVIEW-118",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "S-PW-R3-R1",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -55116,6 +55123,23 @@
           "record_sha256": "5E34D22BFA0023F3076D7D1D0D6B6A389A57047A034392A87DC30CA8735C0059",
           "next": "REVIEW-118",
           "see": "spw_r3_20261028_spwr3"
+        },
+        "node_before_20261028_review118": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3",
+        "status_before_20261028_review118": "IMPLEMENTED · awaiting review 118",
+        "pointer_before_20261028_review118": "REVIEW-118",
+        "reviewed_in_review118_20261028_review118": {
+          "at": "2026-10-28T11:22:42.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R118-1",
+            "R118-2",
+            "R118-3",
+            "R118-4"
+          ],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review118-20261028/INDEPENDENT_REVIEW_118.md",
+          "report_sha256": "2B32F525A19848504E8AAFA6F4D1AC0854C9E081A6262062A215B99C06B9387C",
+          "next": "S-PW-R3-R1",
+          "see": "spw_independent_review118_20261028_review118"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -61114,6 +61138,136 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r3-20261028/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "review": "independent review 118 next",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-206"
+      },
+      "spw_independent_review118_20261028_review118": {
+        "at": "2026-10-28T11:22:42.000Z",
+        "date": "2026-10-28",
+        "packet": "JF027-REVIEW-118 (S-PW track, Web; independent review of JF027-S-PW-R3)",
+        "node": "+review-118",
+        "review": "independent review 118 of JF027-S-PW-R3 at Web spw 91d34f32 (d32e64f7 + 20 commits) against the S-PW-R3 / R3b / R3c Step 0 rulings and the Owner answers of the REVIEW-118 brief",
+        "brief": "C:/dev/jf-briefs/REVIEW-118.md (sha256 4EDD7F5124008662F503FB9107AA6C87C19DE6744588CF1E109DA965098462BC)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r3-20261028/TASK_RECORD_JF027_S_PW_R3.md (sha256 5E34D22BFA0023F3076D7D1D0D6B6A389A57047A034392A87DC30CA8735C0059)",
+        "record_evidence_sha256": "0BBA697EC7F6A7A1C2540DBE437E366B178C883D6D99CEB4830E654EA04A53F6 (s-pw-r3-20261028/SHA256_EVIDENCE.txt)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review118-20261028/INDEPENDENT_REVIEW_118.md",
+        "report_sha256": "2B32F525A19848504E8AAFA6F4D1AC0854C9E081A6262062A215B99C06B9387C",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review118-20261028/FINDINGS_118.md",
+        "findings_sha256": "94BE48361DBBB7B3F572A5F52EC7E1B543156370320CAF34EF4DD37DBA37C428",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review118-20261028",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of S-PW / S-PW-R3 or of review 109; 0 sub-agents (D-SUBAGENT-LIMIT); procedural AI-session independence, not an external professional audit",
+        "bound": "the brief REVIEW-118 + the S-PW-R3 / R3b / R3c Step 0 rulings (recorded ids present in DECISIONS.md; D-OQ-SPW3-* pending-record as quoted in the briefs) + the Owner answers of the brief (OQ-SPW3-12 = P2, OQ-SPW3-13 = P3, Lighthouse /login 96 accepted, tsc as lint gate, W1 cover/city carried, badges / organizer terms hidden)",
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R118-1",
+          "R118-2",
+          "R118-3",
+          "R118-4"
+        ],
+        "items": {
+          "inputs": "web 91d34f32 = d32e64f7 + 20 (no merges) yes; record sha match yes; evidence sha match yes; stack r118-* on 0619e58a (202..206 blobs byte-equal to the implementer's) yes",
+          "scope": "20/20 mapped; Platform / Mobile untouched yes; sk_live_ 0; no secret in the diff; 26 pre-existing test files edited, every edit's reason holds (none weakened to pass)",
+          "legal": "DE (5) + vendor EN (2) texts = legal-final modulo wrapper; status final on every published file (organizer-terms draft); TR/ES/EN translations carry the binding line; /privacy/app + /privacy/instagram render x4; organizer-terms Yakinda, unlinked; no iframe / external script; gate passes (17) and fails on a draft fixture; support@ everywhere, destek@ 0 in product text and builds",
+          "flag": "read yes; RPC missing / 500 / malformed / network -> off yes; off: 0 commerce surfaces on 18 routes + 6 direct URLs redirect (brief keywords; admission-ticket words listed); on returns yes",
+          "dash": "nav 5 tabs no chips yes but tab not lit on 5 sub-routes (R118-5); readiness hazir yes; host web publish removed yes, deep link joinfolk://e/<id> yes, but Event-manager publish tab live (R118-3); reservation semi_pro-only yes (own row + tier flip); types byte-equal yes; profile blank-resend + failed-read block yes; glyph scan 0 unknown yes; accent fill 20/20 text locations, rendered min 5.58 both modes; undefined vars 1 (R118-7); emoji 30 launch-visible locale values (R118-6)",
+          "marketing": "W4/W5 pairs x2 modes x2 widths yes (layout); dark default + toggle + blocked storage yes; badges hidden / real links when on yes; fonts self-hosted but never applied (R118-4); OG / hreflang x4 yes; lazy yes; copy WC-1..5 x4 yes; App Store id yes; footer 3 legal links yes",
+          "entry": "interstitial x4 yes; login errors wrong password / unverified / offline provoked, 429 simulated at the hop (GoTrue local does not rate-limit) yes; /download yes; 404 HTTP 404 + noindex under wrangler yes; route families 20/20 200 + shell (identity SSR with bindings); /support FAQ + support@ yes",
+          "legacy": "hex 0 in web/src components + pages; W1/W2 pairs yes; /e forwards yes; lang fallback 4/4 + unknown 404 yes",
+          "r109": "1 NOT fixed (R118-2); 2 fixed (source); 3 yes (panel gone); 6 yes x4 both branches; contrast 125 -> pass 107 gone 10 below 8 (= R118-1); 5 fixed, 7 harness, 8 carried",
+          "third_party": "0 on /, /privacy, /login, /support, /host (signed in)",
+          "batteries": "web node 148/152 pass (2 CRLF fail, 2 skipped); dashboard node 686/687 (1 CRLF); vitest 1028 + 11 skipped; parity 4/4 (3636 keys); Lighthouse 100/100/96; tsc 0/0; fails-before 9/9 (5 implementer rows + 4 own) fail on d32e64f7, 5/5 implementer rows pass at HEAD"
+        },
+        "findings": [
+          {
+            "id": "R118-1",
+            "proposed_rating": "P2",
+            "title": "OQ-SPW3-12: 'Kurulumu duzelt' danger button 3.39 light / 4.27 dark on /host, 8 rows (4 per mode)"
+          },
+          {
+            "id": "R118-2",
+            "proposed_rating": "P2",
+            "title": "R109-1 not fixed: supabase-js drops GoTrue's 500 body, the age refusal still reads 'Sunucu yanit vermedi'; the test is source-only"
+          },
+          {
+            "id": "R118-3",
+            "proposed_rating": "P2",
+            "title": "DI-3 incomplete: the Event-manager workspace /staff/event/:id still publishes from the web (reproduced: 204, Event published)"
+          },
+          {
+            "id": "R118-4",
+            "proposed_rating": "P2",
+            "title": "Plus Jakarta Sans shipped but never applied: index.css body rule wins in the bundle; the public site renders in system-ui"
+          },
+          {
+            "id": "R118-5",
+            "proposed_rating": "P3",
+            "title": "DI-2: no tab lit (no aria-current) on content / analytics / gallery / poll / checklist"
+          },
+          {
+            "id": "R118-6",
+            "proposed_rating": "P3",
+            "title": "W-09: 44 locale values x4 keep emoji, 30 on launch-visible host surfaces (attendees, staff, invites, scanner, venue categories)"
+          },
+          {
+            "id": "R118-7",
+            "proposed_rating": "P3",
+            "title": "undefined CSS variable --danger remains (EventActionCluster); 'undefined vars 0' was a fixed-list check"
+          },
+          {
+            "id": "R118-8",
+            "proposed_rating": "P3",
+            "title": "OQ-SPW3-13: 3 CRLF-fragile assertions; product unaffected (verified on the CRLF-built dist)"
+          },
+          {
+            "id": "R118-9",
+            "proposed_rating": "P4",
+            "title": "identity SSR ignores ?lang (Accept-Language only), unlike / and the W1/W2 client"
+          },
+          {
+            "id": "R118-10",
+            "proposed_rating": "P4",
+            "title": "wrangler: entry.test row hard-codes port 5949; soft 404 below route families; stop the node tree"
+          },
+          {
+            "id": "R118-11",
+            "proposed_rating": "P4",
+            "title": "legal notes for the lawyer: IT-Recht credit as plain text, Sie-form in the app policy push section, KVKK no longer named"
+          },
+          {
+            "id": "R118-12",
+            "proposed_rating": "P4",
+            "title": "record accuracy: measure variant (no row changes), 3 vs 4 controls, ImageUploadZone strip, preview purchase line, 5 bridge claims not held"
+          }
+        ],
+        "open_questions": [
+          "OQ-R118-1: R109-1 fix route - Web only (refuse on the client when the UTC date also says under 16; or read the 500 body) or Platform (a 4xx / structured refusal from the age trigger)? Reviewer: Web, stricter-of-both dates.",
+          "OQ-R118-2: the Event-manager publish tab - remove it per DI-3 (replace with 'Uygulamada yayinla') or rule it an exception? Reviewer: remove.",
+          "OQ-R118-3: admission-ticket wording with paid ticketing off ('Bilet Kodu' on attendees, the analytics 'bilet' charts) - keep (free tickets exist) or reword? Reviewer: keep."
+        ],
+        "answers_to_record_oqs": {
+          "OQ-SPW3-4": "the publish_event_with_groups_and_snapshot_v3 client path is not unused: EventPublishPanel uses it (R118-3). After R118-3, delete publishHostEvent / publishEventDraft / usePublishEventDraft and EventCreatePage's unreachable 'publish' branch; keep the rpc-access entry until the Platform retires the RPC. Not a blocker by itself.",
+          "OQ-SPW3-12 (implementer OQ-SPW3-10)": "P2 confirmed: 3.39 / 4.27, the 8 rows listed in R118-1 (4 per mode, not 3)",
+          "OQ-SPW3-13 (implementer OQ-SPW3-11)": "P3 confirmed: exactly 3 assertions; product unaffected"
+        },
+        "oq_counts": {
+          "record_open": 3,
+          "review_open": 3
+        },
+        "deviations_of_this_review": [
+          "Reviewer stack: volumes r118-db / r118-files are byte copies of the stopped r109-* volumes (review 109's users and Ops TOTP); 202..206 of 0619e58a applied from the reviewer's own git archive (hashes equal the implementer's); world_spwr3_extra.sql reused read-only.",
+          "Test-only SQL on the r118 world: an unconfirmed user r118-unverified (GoTrue admin API); the host tier flipped to semi_pro and back (DASH positive control); an Event-manager assignment + a posters-bucket poster on draft 0c for R118-3 (reverted: status draft, assignment deleted, poster restored); publish side-rows may remain in this disposable world.",
+          "The entry.test wrangler row (port 5949) was not run; route families were checked on the reviewer's own wrangler (5961 / 5964).",
+          "429 at the central login simulated at the network hop with GoTrue's own 429 shape: the local GoTrue answered 400 to 401 consecutive wrong grants.",
+          "R109-2 verified at source (the price line with the sold-out CTA), not rendered (no full-seat-plan world).",
+          "Browser rows FLAG / FLAGFAIL / ENTRY re-run after harness fixes (seeded Event titles excluded from the keyword scan; the interstitial kept on screen with a 204); first runs kept as found in logs/."
+        ],
+        "stacks": "r118-* (db 65500, GoTrue 65501, Storage 65503, PostgREST 65505, proxy 65519, subnet 10.249.118.0/24; volumes r118-db / r118-files = byte copies of the stopped r109 volumes; world r3s = 202..206 of 0619e58a on r2wt0201 + the S-PW-R2 / S-PW-R3 test SQL) stopped, not removed",
+        "item_states": {
+          "S-PW": "REPAIR_REQUIRED"
+        },
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -144923,6 +145077,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-PW-R3 / R3b / R3c briefs; Owner rulings D-OQ-SPW3-10 / -11 for the overruns; 0 sub-agents)",
       "reason": "S-PW-R3 implemented (Web spw 91d34f32 = d32e64f7 + 20 commits, incl. 2 Owner-ruled budget overruns D-OQ-SPW3-10 / -11) on the S-PW harness at Platform p9 0619e58a (206): legal final texts, the paid-ticketing flag read and commerce gate, the Dashboard alignment (nav, tokens, counters, 13/80 types, organizer profile edit), the marketing home W4/W5, the entry pages W6 with a real 404, the legacy pages on tokens, W1/W2 split, the old /{lang} URLs, review-109 items; counted proof on the clean clone (declared: one contrast row, 3 CRLF-fragile test assertions); S-PW -> IMPLEMENTED · awaiting review 118, S-PW node pointer -> REVIEW-118; track / global pointers and the execution checkpoint unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-206."
+    },
+    {
+      "at": "2026-10-28T11:22:42.000Z",
+      "kind": "JF027_SPW_REVIEW118_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 118 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-118 verdict REPAIR_REQUIRED on JF027-S-PW-R3 (Web spw 91d34f32); the S-PW node only (D-LEDGER-POINTERS-1), every pointer and the execution checkpoint kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-206."
     }
   ],
   "delegated_decision_policy": {
@@ -167696,6 +167860,76 @@
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-3-20261028/TASK_RECORD_JF027_RECORDS_3.md",
       "record_sha256": "18AD69D4FE7365E1C5B56F7B17082E381263A9F4816441662DFB2FD19548E390",
       "post_launch": "MATCH-SECURITY-1 (P10)"
+    },
+    {
+      "id": "D-027-SPW-REVIEW118",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-10-28T11:22:42.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "S-PW",
+      "findings": [
+        {
+          "id": "R118-1",
+          "proposed_rating": "P2",
+          "title": "OQ-SPW3-12: 'Kurulumu duzelt' danger button 3.39 light / 4.27 dark on /host, 8 rows (4 per mode)"
+        },
+        {
+          "id": "R118-2",
+          "proposed_rating": "P2",
+          "title": "R109-1 not fixed: supabase-js drops GoTrue's 500 body, the age refusal still reads 'Sunucu yanit vermedi'; the test is source-only"
+        },
+        {
+          "id": "R118-3",
+          "proposed_rating": "P2",
+          "title": "DI-3 incomplete: the Event-manager workspace /staff/event/:id still publishes from the web (reproduced: 204, Event published)"
+        },
+        {
+          "id": "R118-4",
+          "proposed_rating": "P2",
+          "title": "Plus Jakarta Sans shipped but never applied: index.css body rule wins in the bundle; the public site renders in system-ui"
+        },
+        {
+          "id": "R118-5",
+          "proposed_rating": "P3",
+          "title": "DI-2: no tab lit (no aria-current) on content / analytics / gallery / poll / checklist"
+        },
+        {
+          "id": "R118-6",
+          "proposed_rating": "P3",
+          "title": "W-09: 44 locale values x4 keep emoji, 30 on launch-visible host surfaces (attendees, staff, invites, scanner, venue categories)"
+        },
+        {
+          "id": "R118-7",
+          "proposed_rating": "P3",
+          "title": "undefined CSS variable --danger remains (EventActionCluster); 'undefined vars 0' was a fixed-list check"
+        },
+        {
+          "id": "R118-8",
+          "proposed_rating": "P3",
+          "title": "OQ-SPW3-13: 3 CRLF-fragile assertions; product unaffected (verified on the CRLF-built dist)"
+        },
+        {
+          "id": "R118-9",
+          "proposed_rating": "P4",
+          "title": "identity SSR ignores ?lang (Accept-Language only), unlike / and the W1/W2 client"
+        },
+        {
+          "id": "R118-10",
+          "proposed_rating": "P4",
+          "title": "wrangler: entry.test row hard-codes port 5949; soft 404 below route families; stop the node tree"
+        },
+        {
+          "id": "R118-11",
+          "proposed_rating": "P4",
+          "title": "legal notes for the lawyer: IT-Recht credit as plain text, Sie-form in the app policy push section, KVKK no longer named"
+        },
+        {
+          "id": "R118-12",
+          "proposed_rating": "P4",
+          "title": "record accuracy: measure variant (no row changes), 3 vs 4 controls, ImageUploadZone strip, preview purchase line, 5 bridge claims not held"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review118-20261028/INDEPENDENT_REVIEW_118.md"
     }
   ],
   "scope_dispositions": [
@@ -277611,6 +277845,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "S-PW-R3 (Web spw 91d34f32, IMPLEMENTED · awaiting review 118; S-PW node pointer REVIEW-118); execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r3-20261028/TASK_RECORD_JF027_S_PW_R3.md"
+    },
+    {
+      "at": "2026-10-28T11:22:42.000Z",
+      "previous": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "current": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 118 of JF027-S-PW-R3 at Web spw 91d34f32: REPAIR_REQUIRED; S-PW node pointer S-PW-R3-R1; execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review118-20261028/INDEPENDENT_REVIEW_118.md"
     }
   ],
   "next_checkpoint": {
@@ -296731,5 +296973,6 @@
   "updated_at_before_20261028_review116": "2026-10-27T23:01:02.000Z",
   "updated_at_before_20261028_store_ready": "2026-10-28T02:16:17.000Z",
   "updated_at_before_20261028_records_3": "2026-10-28T05:46:54.000Z",
-  "updated_at_before_20261028_spwr3": "2026-10-28T07:23:29.000Z"
+  "updated_at_before_20261028_spwr3": "2026-10-28T07:23:29.000Z",
+  "updated_at_before_20261028_review118": "2026-10-28T09:39:13.000Z"
 }
