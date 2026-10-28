@@ -7690,3 +7690,215 @@ Effects: P9 node p9_platform_20261024_records_1 "ACCEPTED (Owner) · 0619e58a ·
 - Findings: R116-1 (proposed P3): R115-7 declared 'Keşfet header keeps its pills (D-LEGACY-KEEP-1)': the ruling covers the Event detail prev/next pills, not the Keşfet header (frame 15); R116-2 (proposed P3): R115-7 declared 'module sub-lines (no per-module read)': the reads exist in the client (poll, checklist, votes, gallery); frames 24/25; R116-3 (proposed P3): R115-7 remaining, undeclared: F17 current-city row and F24 'QR Tara' first action not shown at the board's state; R116-4 (proposed P3): New detail deviations at frames now structurally right: frame 21 copy/hierarchy; frame 24 'Kapak ve poster' row absent; R116-5 (proposed P3): Carried per Step 0: archive-suite test depends on git ls-files; ESLint +5 warnings (0 new errors) - OQ-D13R1-7; R116-6 (proposed P4): MN8 is a row defect: the envelope badge counts conversations (MB1: two unread conversations -> 2; a 2nd message -> 2); R116-7 (proposed P4): Harness deviation: the implementer's counted behaviour/e2e ran without cover.jpg; with it: 9/12 + 4/5, 9/10 x2, class (a) only; R116-8 (proposed P4): Counted D-12-R2 12/13: C5 failed on the web capture stand-in as in D-13's counted final run; NOT_COUNTED rerun 13/13; R116-9 (proposed P4): Native hero legible at the board's state (18.13); on the AVD the 120 px strip is a blank grey fill and the video draws black; R116-10 (proposed P4): Web hero collapse transition: title passes under the nav buttons, host row fades (avatar initial 2.44 mid-fade); board state 18.13/15.55; R116-11 (proposed P4): Record/harness notes: 'hero dark 6.52' is F01 (frames 1-3 min 5.81); frame 2's board state not in the frames group (reviewer FR2 capture); R116-12 (proposed P4): MessagesListScreen.tsx:84 name initial uses toLocaleUpperCase() without a locale (pre-existing)
 - Open questions: OQ-R116-1: frame 21 copy - the board's compact Taşınır / Taşınmaz + 'Devri geri al' link, or the shipped lists + 'Transferi İptal Et' (R116-4)? | OQ-R116-2: Keşfet header - the board's 'Keşfet · <place> · <radius>' or a ruling that keeps the Etkinlikler / Mekanlar segment (R116-1)? | OQ-R116-3: management page module sub-lines - wire the existing per-module reads, or accept without (R116-2, OQ-D13R1-2)? | OQ-R116-4: device run 3 row 31 - add 'the cover is drawn in the 120 px strip' to the expected result (R116-9)?
 - D-13 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE (node +review-116); D-13 node pointer -> D-13-ACCEPT. No Owner acceptance; task status, accepted heads, G6, the execution checkpoint and every track / global pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.
+
+## 2026-10-28 · RECORDS-3
+
+Records session - OWNER_DECISION_RECORDED (Owner, 2026-10-28; brief C:/dev/jf-briefs/RECORDS-3.md SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285; recorded 2026-10-28T07:23:29.000Z). 22 ids recorded, each with its text verbatim from the brief and the named source lines (file, line numbers and SHA-256 inside each entry); 4 PENDING open questions (D-OQ-R116-1, D-OQ-R116-2, D-OQ-R116-3, D-OQ-R116-4: no Owner answer in REVIEW-117 §Step 0); extra (found in a listed source, not in the candidate list): D-13-REVIEW-116, REVIEW-116-OWNER-ANSWERS, D-SRP-11-ANSWER, REVIEW-117-OWNER-ANSWERS, D-SDE-E-3. Already recorded (verified, skipped): D-ENTITY-1, D-LEGAL-ROUTE-1, D-STORE-READY-2, D-TICKET-CREATE-1, D-TICKET-UX-1, D-MARKETING-1, D-WEB-SERVE-1, D-STORE-AFTER-WEB-1, D-DASHBOARD-1, D-ENTRY-1, D-ACCENT-FILL-1, D-DESIGN-D13-V1-5. NOT_FOUND: LAWYER-QUESTIONS-1..5, RESERVATION-SEATS-1.
+
+### Acceptance
+
+- D-D13-OWNER-ACCEPTANCE:
+  > Named in the brief (RECORDS-3 line 10, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim clause:
+  > **D-D13-OWNER-ACCEPTANCE** (Mobile accepted at `d8e98ad6`, review 116 PASS, snapshot `c8854b3b`)
+  > Named in the brief (RECORDS-3 line 13, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim clause:
+  > Mobile accepted → `d8e98ad6` (D-13-ACCEPT)
+  > From `STORE-READY.md` line 7 (SHA-256 A5FD943EB565B81FA72D70CB4C2E52776A9DF771A587F416A55C546920CE3962), verbatim clause:
+  > D-D13-OWNER-ACCEPTANCE (`d8e98ad6`; pending-record until RECORDS-3 — proceed and declare)
+  > From `review116-20261028/INDEPENDENT_REVIEW_116.md` line 6 (SHA-256 72B49CE7356848962CCF7960D5CD578B6544B7D0FBADD869A6680629BB4D9E42), verbatim:
+  > **Verdict: PASS.** Findings: P1 0 · P2 0 · P3 5 · P4 7 (`FINDINGS_116.md`). Node pointer → D-13-ACCEPT.
+  > From `review116-20261028/BRIDGE_R116.txt` lines 14-16 (SHA-256 7424BE54A6A4FCF2B865C5A9049A3687CB247D2E90AEAC636A40FDD8D33197E3), verbatim:
+  > findings: P1 0 P2 0 P3 5 P4 7 | ids R116-1..12
+  > open_questions: OQ-R116-1..4
+  > verdict: PASS
+  > Recorder's note (not Owner text): D-13 (ecd58d9, review 115 REPAIR_REQUIRED) + D-13-R1 (d8e98ad6 = ecd58d9 + 8, review 116 PASS: P1 0 / P2 0 / P3 5 / P4 7) accepted together at Mobile d12 d8e98ad6. R116-1..4 (P3) are STORE-READY item 9 (SR-D13-POLISH, under review 117), R116-5 (P3 carried) likewise; R116-6..12 are P4 notes (D-R116-RATINGS). final-integrated-mobile-v1 is not touched (integration is a Packet C step).
+- D-G6-MINIMUMS-19:
+  > Named in the brief (RECORDS-3 line 14, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim:
+  > - **G6 minimums**: Mobile `5d781858` → `d8e98ad6` (ruling id `D-G6-MINIMUMS-19`; Platform and Web unchanged).
+
+### D-13 chain (D-13-R1 / REVIEW-116 / STORE-READY / REVIEW-117 §Step 0)
+
+- D-R115-RATINGS:
+  > Named in the brief (RECORDS-3 line 10, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim clause:
+  > D-R115-RATINGS
+  > From `D-13-R1.md` line 7 (SHA-256 AB5ABD20137B85EDEF7FDF526BAA6C1D1A2361EE9A6175594FDB80237DCB2E49), verbatim:
+  > As `C:\dev\jf-briefs\D-13.md` §Step 0 + Addendum A1/A2, plus (pending-record, binding):
+  > From `D-13-R1.md` line 8 (SHA-256 AB5ABD20137B85EDEF7FDF526BAA6C1D1A2361EE9A6175594FDB80237DCB2E49), verbatim:
+  > - **D-R115-RATINGS**: R115-1..4 P2, R115-5..7 P3, R115-8..12 P4 — accepted; all fixed here except where marked carry.
+- D-OQ-R115-1:
+  > Named in the brief (RECORDS-3 line 10, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim clause:
+  > D-OQ-R115-1
+  > From `D-13-R1.md` line 9 (SHA-256 AB5ABD20137B85EDEF7FDF526BAA6C1D1A2361EE9A6175594FDB80237DCB2E49), verbatim:
+  > - **D-OQ-R115-1 (profile ⋯ menu = board frame 10, 4 entries)**: the seven legacy entries move, not vanish — **Mesajlar** = header icon (envelope) on Home and on own Profile (badge for unread); **Arkadaşlar / Takip** = the stat row on own Profile (tap count → list; Gruplar = a segment inside the Arkadaşlar list: "Kişiler · Listeler"); **Taslaklar** = Etkinliklerim › Düzenlediklerim with the "Taslak" chip preselected via a row "Taslaklar (n)" at the top of Düzenlediklerim; **Hatırlatmalar** = a row at the top of Etkinliklerim › Katıldıklarım ("Hatırlatmalar (n)"). Every moved entry gets a device-run-3 row. No entry is reachable from fewer than one place.
+- D-OQ-R115-2:
+  > Named in the brief (RECORDS-3 line 10, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim clause:
+  > D-OQ-R115-2
+  > From `D-13-R1.md` line 10 (SHA-256 AB5ABD20137B85EDEF7FDF526BAA6C1D1A2361EE9A6175594FDB80237DCB2E49), verbatim:
+  > - **D-OQ-R115-2 (empty city wall before the first attended Event)**: header + one neutral line "Bu şehrin duvarı henüz boş." — no CTA, no relic promise, no camera prompt; after the user's first attended Event the current first-opener prompt returns (D-FIRST-USE-1 applies to walls exactly as to relics/modules).
+- D-OQ-R115-3:
+  > Named in the brief (RECORDS-3 line 10, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim clause:
+  > D-OQ-R115-3
+  > From `D-13-R1.md` line 11 (SHA-256 AB5ABD20137B85EDEF7FDF526BAA6C1D1A2361EE9A6175594FDB80237DCB2E49), verbatim:
+  > - **D-OQ-R115-3**: 26 device-run-2 defects confirmed (the brief's "16" was the Owner's miscount; the input file is authoritative).
+- D-OQ-R115-4:
+  > Named in the brief (RECORDS-3 line 10, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim clause:
+  > D-OQ-R115-4
+  > From `D-13-R1.md` line 12 (SHA-256 AB5ABD20137B85EDEF7FDF526BAA6C1D1A2361EE9A6175594FDB80237DCB2E49), verbatim:
+  > - **D-OQ-R115-4 / R115-4**: fix regardless of native behaviour — the hero video layer gets the same bottom scrim/gradient as the image hero (spec 7a rule) so host row + title read ≥ 4.5:1 in both modes at every scroll position; frame-index probe must measure **pixels** under the text, not the parent background. Device run 3 row 31 verifies native.
+- D-13-REVIEW-116:
+  > From `D-13-R1.md` line 13 (SHA-256 AB5ABD20137B85EDEF7FDF526BAA6C1D1A2361EE9A6175594FDB80237DCB2E49), verbatim:
+  > - **D-13 → REVIEW-116**, STORE-READY's review becomes 117.
+  > Recorder's note (not Owner text): id chosen by the recorder (as D-13-REVIEW-115 at RECORDS-2b); the bullet carries no id.
+- REVIEW-116-OWNER-ANSWERS:
+  > From `REVIEW-116.md` line 7 (SHA-256 49B18A1B01C3A406ED640487B7334DC1A06357E117535B75D127D2D8E23F8BDC), verbatim:
+  > As `C:\dev\jf-briefs\REVIEW-115.md` §Step 0, plus (pending-record, binding, quoted in `D-13-R1.md` §Step 0): D-R115-RATINGS, D-OQ-R115-1 (profile menu = 4 entries; Mesajlar header icon; Arkadaşlar/Takip/Gruplar via stat row; Taslaklar row in Düzenlediklerim; Hatırlatmalar row in Katıldıklarım), D-OQ-R115-2 (empty wall neutral line before the first attended Event), D-OQ-R115-3 (26 DR2 defects), D-OQ-R115-4 (video hero scrim; pixel probe). Owner answers for this review:
+  > From `REVIEW-116.md` lines 8-16 (SHA-256 49B18A1B01C3A406ED640487B7334DC1A06357E117535B75D127D2D8E23F8BDC), verbatim:
+  > - R115-7 "20 detail differences": the implementer may declare ≤ 5 with reasons; a declared one you disagree with is P3, an undeclared remaining one is P3, more than 5 declared → P2.
+  > - Native hero (device run 3 row 31) stays the Owner's; you verify on the web export with the pixel probe **and** on the emulator APK if your review-115 native scripts allow a capture (state which).
+  > - Class (a) rows (B2, B8, B9, BR4, X7) remain accepted; a new failing row that is not class (a) → finding.
+  > - **Counted behaviour/e2e ran without `cover.jpg`** (8/12 + 3/5; implementer's uncounted re-run after copying = review 115's numbers). You run **with** the fixture, once, counted; that is the number that stands. The missing-fixture run is a harness deviation (P4), not a Mobile finding.
+  > - **MN8 (unread badge) row failed** because the test message landed in an already-unread conversation and the server counts conversations: verify the badge semantics yourself (two unread conversations → 2); if the app is right, P4 on the row; if the badge counts messages anywhere, P3.
+  > - **Suite on a clean archive**: one new test uses `git ls-files` and fails outside a checkout; 12 base git-history tests fail the same way as before. Accept as declared (P3 carried: the test should fall back to a filesystem walk). ESLint +5 warnings (import order, duplicate import, unused variable) → P3 carried; 0 new errors required.
+  > - **Host-mode ⋯ menu kept** (only the personal menu reduced to 4 entries, declared): verify frame 10 is the personal profile menu; if the board also covers host mode, P3; else accept.
+  > - **R115-7**: 18/20 fixed, 5 declared (F9 4:5 tiles as in D-13, F15 Keşfet header) — within the limit; verify each declared reason.
+  > - OQ-D13R1-1..7: two need P10 (transfer requester name, friend/follow counts) — accepted; OQ-D13R1-7 (test + warnings) → carried.
+  > Recorder's note (not Owner text): id chosen by the recorder: the nine Owner answers of REVIEW-116 §Step 0 (R115-7 declare limit, native hero, class (a) rows, cover.jpg, MN8, clean-archive suite, host-mode menu, R115-7 count, OQ-D13R1-1..7); the brief names REVIEW-116 as a source file but lists no id for them.
+- D-R116-RATINGS:
+  > Named in the brief (RECORDS-3 line 10, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim clause:
+  > D-R116-RATINGS
+  > From `STORE-READY.md` line 18 (SHA-256 A5FD943EB565B81FA72D70CB4C2E52776A9DF771A587F416A55C546920CE3962), verbatim:
+  > 9. `SR-D13-POLISH` — review 116 P3s (D-R116-RATINGS, pending-record): R116-1 Keşfet header pills per frame 15 (D-LEGACY-KEEP-1 does not cover the Keşfet header); R116-2 module sub-lines on the management page from the existing reads (frames 24/25); R116-3 prove frames 17 (current city) and 24 ("QR Tara" first) at the board's state with rows; R116-4 frame 21 copy/layout per board, frame 24 "Kapak ve poster" row. Captures beside boards for 15, 17, 21, 24, 25 light+dark; no other UI change. R116-5 (git-dependent archive test → filesystem fallback; the 5 ESLint warnings) also here if ≤ 20 lines, else carried.
+  > From `REVIEW-117.md` line 7 (SHA-256 24760696215010C9B018241EDA28E473CA655BDBF5A66EA4CD4510F827F4CF44), verbatim clause:
+  > D-ACCENT-FILL-1, D-R116-RATINGS
+  > From `review116-20261028/FINDINGS_116.md` line 6 (SHA-256 C5BCC05F820CC665CF067C403E0A091082B7D5BCA7301D23EB4DD4D9D6FCE3E9), verbatim:
+  > ## R116-1 (P3) — R115-7 declared item "Keşfet header keeps its pills (D-LEGACY-KEEP-1)": the ruling does not cover it
+  > From `review116-20261028/FINDINGS_116.md` line 14 (SHA-256 C5BCC05F820CC665CF067C403E0A091082B7D5BCA7301D23EB4DD4D9D6FCE3E9), verbatim:
+  > ## R116-2 (P3) — R115-7 declared item "module rows' state sub-lines (no per-module read there)": the reads exist in the client
+  > From `review116-20261028/FINDINGS_116.md` line 24 (SHA-256 C5BCC05F820CC665CF067C403E0A091082B7D5BCA7301D23EB4DD4D9D6FCE3E9), verbatim:
+  > ## R116-3 (P3) — R115-7 items not shown at the board's state (undeclared, remaining): F17 current city, F24 first action
+  > From `review116-20261028/FINDINGS_116.md` line 33 (SHA-256 C5BCC05F820CC665CF067C403E0A091082B7D5BCA7301D23EB4DD4D9D6FCE3E9), verbatim:
+  > ## R116-4 (P3) — Detail deviations at frames now structurally right (not in R115-7, which listed F21 as structural)
+  > From `review116-20261028/FINDINGS_116.md` line 41 (SHA-256 C5BCC05F820CC665CF067C403E0A091082B7D5BCA7301D23EB4DD4D9D6FCE3E9), verbatim:
+  > ## R116-5 (P3, carried per Step 0) — archive-suite git dependency and five ESLint warnings (OQ-D13R1-7)
+  > From `review116-20261028/FINDINGS_116.md` line 48 (SHA-256 C5BCC05F820CC665CF067C403E0A091082B7D5BCA7301D23EB4DD4D9D6FCE3E9), verbatim:
+  > ## R116-6 (P4) — MN8 is a row defect; the envelope badge counts conversations (the app is right)
+  > From `review116-20261028/FINDINGS_116.md` line 56 (SHA-256 C5BCC05F820CC665CF067C403E0A091082B7D5BCA7301D23EB4DD4D9D6FCE3E9), verbatim:
+  > ## R116-7 (P4) — Harness deviation: the implementer's counted behaviour / e2e ran without `cover.jpg`
+  > From `review116-20261028/FINDINGS_116.md` line 61 (SHA-256 C5BCC05F820CC665CF067C403E0A091082B7D5BCA7301D23EB4DD4D9D6FCE3E9), verbatim:
+  > ## R116-8 (P4) — Counted D-12-R2 12 / 13: C5 failed on the web capture stand-in (harness), as in D-13's counted `final` run
+  > From `review116-20261028/FINDINGS_116.md` line 67 (SHA-256 C5BCC05F820CC665CF067C403E0A091082B7D5BCA7301D23EB4DD4D9D6FCE3E9), verbatim:
+  > ## R116-9 (P4) — Native hero (emulator, release APK of d8e98ad6, light mode): legible at the board's state; the strip is blank
+  > From `review116-20261028/FINDINGS_116.md` line 73 (SHA-256 C5BCC05F820CC665CF067C403E0A091082B7D5BCA7301D23EB4DD4D9D6FCE3E9), verbatim:
+  > ## R116-10 (P4) — Web hero during the collapse (between the hero and the board's state)
+  > From `review116-20261028/FINDINGS_116.md` line 78 (SHA-256 C5BCC05F820CC665CF067C403E0A091082B7D5BCA7301D23EB4DD4D9D6FCE3E9), verbatim:
+  > ## R116-11 (P4) — Record / harness notes
+  > From `review116-20261028/FINDINGS_116.md` line 85 (SHA-256 C5BCC05F820CC665CF067C403E0A091082B7D5BCA7301D23EB4DD4D9D6FCE3E9), verbatim:
+  > ## R116-12 (P4) — One name initial still upper-cased with the platform locale
+  > Recorder's note (not Owner text): the ruling text is STORE-READY item 9 (R116-1..4 fixed there, R116-5 there if <= 20 lines); the ratings are the reviewer's proposed ratings (headings quoted), which the Owner's brief accepts by routing the P3s; R116-6..12 are P4 notes.
+- D-OQ-R116-1 (PENDING):
+  > Named in the brief (RECORDS-3 line 10, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim clause:
+  > D-OQ-R116-1..4 (Owner answers in REVIEW-117 §Step 0 where given; else `PENDING`)
+  > From `handbook release/joinfolk-v3-closure/DECISIONS.md` line 7691 (SHA-256 170BCE6FD05C49712ADB33E03E213E876BEDF39F0ADC299647CCA2C5CF6520E7), verbatim clause:
+  > OQ-R116-1: frame 21 copy - the board's compact Taşınır / Taşınmaz + 'Devri geri al' link, or the shipped lists + 'Transferi İptal Et' (R116-4)?
+  > Recorder's note (not Owner text): no Owner answer to OQ-R116-1 in REVIEW-117 §Step 0 (lines 7-13) -> PENDING, recorded as an open question; the question text is the review 116 ledger line. STORE-READY item 9 orders "R116-4 frame 21 copy/layout per board" (an instruction, not an answer under the brief's rule).
+- D-OQ-R116-2 (PENDING):
+  > Named in the brief (RECORDS-3 line 10, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim clause:
+  > D-OQ-R116-1..4 (Owner answers in REVIEW-117 §Step 0 where given; else `PENDING`)
+  > From `handbook release/joinfolk-v3-closure/DECISIONS.md` line 7691 (SHA-256 170BCE6FD05C49712ADB33E03E213E876BEDF39F0ADC299647CCA2C5CF6520E7), verbatim clause:
+  > OQ-R116-2: Keşfet header - the board's 'Keşfet · <place> · <radius>' or a ruling that keeps the Etkinlikler / Mekanlar segment (R116-1)?
+  > Recorder's note (not Owner text): no Owner answer to OQ-R116-2 in REVIEW-117 §Step 0 (lines 7-13) -> PENDING, recorded as an open question; the question text is the review 116 ledger line. STORE-READY item 9 orders "R116-1 Keşfet header pills per frame 15 (D-LEGACY-KEEP-1 does not cover the Keşfet header)" (an instruction, not an answer under the brief's rule).
+- D-OQ-R116-3 (PENDING):
+  > Named in the brief (RECORDS-3 line 10, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim clause:
+  > D-OQ-R116-1..4 (Owner answers in REVIEW-117 §Step 0 where given; else `PENDING`)
+  > From `handbook release/joinfolk-v3-closure/DECISIONS.md` line 7691 (SHA-256 170BCE6FD05C49712ADB33E03E213E876BEDF39F0ADC299647CCA2C5CF6520E7), verbatim clause:
+  > OQ-R116-3: management page module sub-lines - wire the existing per-module reads, or accept without (R116-2, OQ-D13R1-2)?
+  > Recorder's note (not Owner text): no Owner answer to OQ-R116-3 in REVIEW-117 §Step 0 (lines 7-13) -> PENDING, recorded as an open question; the question text is the review 116 ledger line. STORE-READY item 9 orders "R116-2 module sub-lines on the management page from the existing reads" (an instruction, not an answer under the brief's rule).
+- D-OQ-R116-4 (PENDING):
+  > Named in the brief (RECORDS-3 line 10, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim clause:
+  > D-OQ-R116-1..4 (Owner answers in REVIEW-117 §Step 0 where given; else `PENDING`)
+  > From `handbook release/joinfolk-v3-closure/DECISIONS.md` line 7691 (SHA-256 170BCE6FD05C49712ADB33E03E213E876BEDF39F0ADC299647CCA2C5CF6520E7), verbatim clause:
+  > OQ-R116-4: device run 3 row 31 - add 'the cover is drawn in the 120 px strip' to the expected result (R116-9)?
+  > Recorder's note (not Owner text): no Owner answer to OQ-R116-4 in REVIEW-117 §Step 0 (lines 7-13) -> PENDING, recorded as an open question; the question text is the review 116 ledger line. POST_LAUNCH carries the device-run-3 row 31 strip item (RECORDS-3 §4).
+
+### Launch, legal, staging
+
+- D-LEGAL-EMBED-1:
+  > Named in the brief (RECORDS-3 line 10, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim clause:
+  > D-LEGAL-EMBED-1
+  > From `S-PW-R3.md` line 7 (SHA-256 DBB77642CB87F8263ED1DC1C476DB383284706783C6F9453A0D37749642F3948), verbatim clause:
+  > D-LEGAL-ROUTE-1 + **D-LEGAL-EMBED-1** (static files, no snippet/iFrame)
+  > From `S-PW-R3.md` line 17 (SHA-256 DBB77642CB87F8263ED1DC1C476DB383284706783C6F9453A0D37749642F3948), verbatim clause:
+  > `status: final` on the 2 + 2 + 1 files; TR/ES = your translations of the DE texts marked with a top line "Bu metnin Almanca sürümü bağlayıcıdır" / "La versión alemana es vinculante"; app privacy at `/privacy/app` (DE + your EN/TR/ES translations, same note); legal gate passes; no snippet/iFrame
+  > From `REVIEW-117.md` line 7 (SHA-256 24760696215010C9B018241EDA28E473CA655BDBF5A66EA4CD4510F827F4CF44), verbatim clause:
+  > D-LEGAL-ROUTE-1, D-LEGAL-EMBED-1
+  > Recorder's note (not Owner text): no ruling file D-LEGAL-EMBED-1.md exists; the only Owner text is the S-PW-R3 clause "(static files, no snippet/iFrame)" and item 1's "no snippet/iFrame" - recorded as that, nothing added.
+- D-SRP-11-ANSWER:
+  > Named in the brief (RECORDS-3 line 10, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim clause:
+  > D-STORE-READY-2 (SRP-1..17; SRP-11 answer: Auth SMTP = Resend
+  > From `D-STORE-READY-2.md` line 18 (SHA-256 0EEEB91A0B8C2D2538EAD602DC50E75A9010AD3D35653E8FC8F41BCD8650ABDF), verbatim:
+  > | SRP-11 | Owner checks the Supabase Auth SMTP setting (dashboard, no secrets printed) and reports the provider name only; lawyer adds **Resend** and **Expo Updates** (and the Auth SMTP provider if not Supabase) to the processor list in all 4 languages. |
+  > Recorder's note (not Owner text): id chosen by the recorder: the Owner's answer to D-STORE-READY-2 SRP-11 (Auth SMTP provider name) given in the RECORDS-3 brief; D-STORE-READY-2 itself is already recorded (RECORDS-2b).
+- D-OQ-SR-1:
+  > Named in the brief (RECORDS-3 line 10, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim clause:
+  > D-OQ-SR-1 (16+ gate stays in app; Web terms unchanged; lawyer question 6)
+  > From `REVIEW-117.md` line 8 (SHA-256 24760696215010C9B018241EDA28E473CA655BDBF5A66EA4CD4510F827F4CF44), verbatim:
+  > - **D-OQ-SR-1 (16+ wording)**: the app keeps the 16-year gate (D-ENTRY-1); the Web terms are not changed; the point goes to the lawyer (question 6). Not a finding against Mobile.
+  > From `store-ready-20261028/TASK_RECORD_JF027_STORE_READY.md` line 94 (SHA-256 D05D51358C995CF87BB0264885311F7D0771F5FFD4899882D76D26F14E248830), verbatim:
+  > - OQ-SR-1 (lawyer / Owner): the Web's final terms (§ 2.1, legal capacity; minors with consent) state no 16+ age, while sign-up enforces 16 and the marketing FAQ says 16. The removed in-app draft was the only "at least 16" text.
+- H-SR-10:
+  > Named in the brief (RECORDS-3 line 10, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim clause:
+  > H-SR-10 accepted
+  > From `REVIEW-117.md` line 9 (SHA-256 24760696215010C9B018241EDA28E473CA655BDBF5A66EA4CD4510F827F4CF44), verbatim:
+  > - **H-SR-10 (AGE1 row rewritten after the counted run)**: accepted as a declared harness edit; write your own AGE row (old in-app terms page gone; sign-up links to the Web terms) and count it.
+- REVIEW-117-OWNER-ANSWERS:
+  > From `REVIEW-117.md` lines 10-13 (SHA-256 24760696215010C9B018241EDA28E473CA655BDBF5A66EA4CD4510F827F4CF44), verbatim:
+  > - **iOS Info.plist via Expo resolved config** (no Xcode on Windows): accepted as proof; the simulator prompts are device-run-3 row 72. If you can prebuild `ios/` on your machine, the generated `InfoPlist.strings` ×4 is the better evidence — state which you used.
+  > - **MN8** stays the declared D-13-R1 row (P4); D-13 battery 147/148 is the expected figure.
+  > - **OQ-SR-2..9**: the Owner has not seen them; summarise each in one line with your view (blocks launch / lawyer / Owner / none). Hiding a failure inside an OQ or a deviation → finding.
+  > - **Ledger pointers**: only the STORE-READY node pointer moving is correct.
+  > Recorder's note (not Owner text): id chosen by the recorder: the remaining REVIEW-117 §Step 0 Owner answers (iOS plist proof / row 72, MN8 147/148, OQ-SR-2..9 summaries, ledger pointers); D-OQ-SR-1 and H-SR-10 are recorded separately.
+- D-AREA-EDITOR-1: Owner ruling on AREA-EDITOR-SCENARIOS-1 - the deterministic area / seat plan model for PAYMENTS-ON: one canonical snapshot, server-generated seat labels (`(area_id, row_no, seat_no)` unique), seat statuses, aisles, table units, not-for-sale areas, visible sale windows, unlimited products, saved designs, deterministic placement after sales, a seat-hold sweep job, door-scanner area display, stadium hierarchy with a 60 000-seat capacity envelope and match-ticket holder names; nothing is a launch item (PAYMENTS-ON; P10 EDITOR-MOBILE-1 / MATCH-SECURITY-1). Full text: [docs/decisions/D-AREA-EDITOR-1.md](docs/decisions/D-AREA-EDITOR-1.md) (SHA-256 F88A1E904A088BCF8E82DF9C715D124C178B047D4C12AEC3536EE9FBA2EE7BC3; the brief calls it v2, the file carries no version line).
+- D-SDE-E-1:
+  > Named in the brief (RECORDS-3 line 10, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim clause:
+  > D-SDE-E-1
+  > From `s-de-e-20261027/RESUME_RULINGS.md` line 1 (SHA-256 3F911D16B3285C8767465FB39F78B4BC49BA4FBC3D43EFD42364201FC95A8995), verbatim:
+  > # Owner rulings for S-DE-E (pasted 2026-10-27, after the step-2 stop; pending-record)
+  > From `s-de-e-20261027/RESUME_RULINGS.md` line 2 (SHA-256 3F911D16B3285C8767465FB39F78B4BC49BA4FBC3D43EFD42364201FC95A8995), verbatim:
+  > 1. D-SDE-E-1: outcomes:password_notice_failures_7d is ruled PASS-for-staging — the 48 failures are artefacts of the S-DE-C-B password rotation while e-mail was off on staging; no code path involved. 028E reads 131 + 2 ruled (push, password) / 2 MANUAL / 1 INFO = acceptable for this packet. Resume now, step 3.
+- D-SDE-E-2:
+  > Named in the brief (RECORDS-3 line 10, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim clause:
+  > D-SDE-E-2
+  > From `s-de-e-20261027/RESUME_RULINGS.md` line 1 (SHA-256 3F911D16B3285C8767465FB39F78B4BC49BA4FBC3D43EFD42364201FC95A8995), verbatim:
+  > # Owner rulings for S-DE-E (pasted 2026-10-27, after the step-2 stop; pending-record)
+  > From `s-de-e-20261027/RESUME_RULINGS.md` line 3 (SHA-256 3F911D16B3285C8767465FB39F78B4BC49BA4FBC3D43EFD42364201FC95A8995), verbatim:
+  > 2. D-SDE-E-2: push mode stays UNSET on staging (fails closed = no delivery; equivalent to allowlist-empty for our purpose; device tokens are production clones). Step 9 records "unset = closed"; the push outcomes row stays ruled PASS (D-SDE-D-PUSH-1). Do not set EXPO_ACCESS_TOKEN. Device run 3 does not test push (already ruled).
+- D-SDE-E-3:
+  > From `s-de-e-20261027/RESUME_RULINGS.md` line 1 (SHA-256 3F911D16B3285C8767465FB39F78B4BC49BA4FBC3D43EFD42364201FC95A8995), verbatim:
+  > # Owner rulings for S-DE-E (pasted 2026-10-27, after the step-2 stop; pending-record)
+  > From `s-de-e-20261027/RESUME_RULINGS.md` lines 4-5 (SHA-256 3F911D16B3285C8767465FB39F78B4BC49BA4FBC3D43EFD42364201FC95A8995), verbatim:
+  > 3. Staging stays at 206; no rollback. Paid-ticketing off is correct (D-ENTITY-1) — the direct update without an Ops audit row is accepted as in S-DE-D; declare it.
+  > Resume with functions (step 3) through step 9; step 10 is mine.
+  > From `s-de-e-20261027/TASK_RECORD_JF027_S_DE_E.md` line 13 (SHA-256 460FD9F7173C662F99DD74409FF4A9FDDFDC6053A4ED8B782FC7CDE1EFD83BAD), verbatim:
+  > D-SDE-E-2 (push mode stays UNSET on staging = closed; no EXPO_ACCESS_TOKEN), D-SDE-E-3 (staging stays at 206; paid ticketing off; the direct update accepted).
+  > Recorder's note (not Owner text): the brief lists D-SDE-E-1 and -2; ruling 3 of the same message carries no id in RESUME_RULINGS.md; the S-DE-E record names it D-SDE-E-3 (id taken from there).
+
+### POST_LAUNCH ids
+
+- LEGAL-UPDATE-1:
+  > Named in the brief (RECORDS-3 line 18, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim clause:
+  > "usable only while the subscription is active; texts replaced when the lawyer/generator issues an update (LEGAL-UPDATE-1)
+  > Named in the brief (RECORDS-3 line 10, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim clause:
+  > LEGAL-UPDATE-1
+- EDITOR-MOBILE-1:
+  > Named in the brief (RECORDS-3 line 10, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim clause:
+  > EDITOR-MOBILE-1
+  > From `D-AREA-EDITOR-1.md` line 20 (SHA-256 F88A1E904A088BCF8E82DF9C715D124C178B047D4C12AEC3536EE9FBA2EE7BC3), verbatim:
+  > 12. **Editor device** [Web]: desktop-only (≥ 768 px) accepted; tablet/phone editing → P10 `EDITOR-MOBILE-1`.
+- MATCH-SECURITY-1:
+  > Named in the brief (RECORDS-3 line 10, SHA-256 08BE13C9478A8715C3DEE48911F2D08EA6E06FA9A23866C3B61CA2A52CC81285), verbatim clause:
+  > MATCH-SECURITY-1
+  > From `D-AREA-EDITOR-1.md` line 29 (SHA-256 F88A1E904A088BCF8E82DF9C715D124C178B047D4C12AEC3536EE9FBA2EE7BC3), verbatim clause:
+  > Away-sector / ID-check features are P10 (`MATCH-SECURITY-1`), not PAYMENTS-ON.
+
+Chains: D-D13-OWNER-ACCEPTANCE makes d12 d8e98ad6 the accepted Mobile head (supersedes 5d781858); D-G6-MINIMUMS-19 supersedes D-G6-MINIMUMS-18; D-SRP-11-ANSWER answers D-STORE-READY-2 SRP-11; D-LEGAL-EMBED-1 sits under D-LEGAL-ROUTE-1; D-OQ-SR-1 opens lawyer question 6 (docs/reference/LAWYER_QUESTIONS.md).
+
+Effects: D-13 node d_13_20261024_records_1 "ACCEPTED (Owner) · d8e98ad6", node pointer STORE-READY, mobile_accepted_head d8e98ad68f7c3338b1933b3824d6ac48938c7e0f; accepted_in notes on the four D-13 entries; G6 proof Mobile part -> d8e98ad6 (NOT_DONE); node RECORDS-3; every track / global pointer unchanged (D-LEDGER-POINTERS-1); task statuses unchanged; docs/reference/ +HEADS.md +LEGAL_FINAL.md +LAWYER_QUESTIONS.md (legal texts not copied, hashes only), docs/decisions/D-AREA-EDITOR-1.md; POST_LAUNCH.md +7; the Owner's uncommitted 10_Status files untouched. PRODUCTION NOT_APPLIED for migrations 121–206. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-3-20261028/TASK_RECORD_JF027_RECORDS_3.md (SHA-256 18AD69D4FE7365E1C5B56F7B17082E381263A9F4816441662DFB2FD19548E390)
