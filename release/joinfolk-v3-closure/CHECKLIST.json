@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-28T02:16:17.000Z",
+  "updated_at": "2026-10-28T05:46:54.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34255,6 +34255,13 @@
           "status": "OPEN",
           "reason": "Independent review 116 of JF027-D-13-R1 (Mobile d12 d8e98ad6): PASS. D-13-R1 fixes the four review-115 P2s (fresh-user wall neutral line, the board's four-entry profile menu with the six moved entries reachable and the badge, the owner transfer screen in the pending state, the hero over the video cover at 18.13 / 15.55 at the board's state, also on the emulator) and the P3/P4 items, on every counted battery at the accepted Platform head with the fixture present; open items are P3 (two declared R115-7 reasons that do not hold, two R115-7 items not shown at the board's state, new detail deviations on frames 21 / 24, the carried archive test and warnings) and P4 notes. D-13 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; D-13 node pointer -> D-13-ACCEPT; track / global pointers and the execution checkpoint unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review116-20261028/INDEPENDENT_REVIEW_116.md"
+        },
+        {
+          "at": "2026-10-28T05:46:54.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-STORE-READY: Mobile store-submission packet at d12 50de21ea (d8e98ad6 + 10 commits, 0 sub-agents, not pushed): SR-LEGAL-LINKS (in-app drafts removed; Web /privacy /terms /imprint /organizer-terms ?lang= in the in-app browser; Settings Yasal + Destek; sign-up links), SR-312G (paid basket only, Web copy x4), SR-PERMISSIONS (purpose strings x4, mic / reminders / location-always off, 7 Android permissions blocked), SR-TABLET-OFF, SR-STORE-IDS (EAS secret name only), SR-COPY-RETENTION, SR-SWITCH-GUARD (+ Bilet al purchasable guard), SR-ANDROID-PERMS-PROOF, SR-D13-POLISH (R116-1..5), SR-DOC. Stack: D-13 harness on Platform 0619e58a (206). Proof (counted once): ui_sr 12/12 (ui_d13 group sr, counted chain final); D-13 ui_d13 147/148 = D-13-R1's 135/136 (same single MN8 FAIL, D-13-R1 record 6.1) + SR 12/12; page exceptions 0; D-12 ui_d12 48/48 after H-SR-10 (counted chain 47/48: AGE1 read the removed in-app /terms; re-run ui_d12_final_hsr10); D-10 ui_d10 103/103, r96_1 7/7, auth 6/6, budget 4/4, airplane 11/11, narrow_d8r3 10/10; behaviour 9/12 + 4/5 (fails B2 B8 B9 BR4 = review 115 class); e2e 9/10 x2 (X7 = review 115 class); frames 28 composed; 15/17/21/24/25 light+dark contrast PASS (min 4.69); fails-before 4/4 at d8e98ad6 (items 1-2: SR1..SR6 FAIL, ui 6/12; items 3-4: config + permissions_base); suite worktree 1077/1077; clean archive HEAD 1065/1077 vs base 1040/1053 (12 git-history calibration tests in both); ESLint errors 20 = base 20 (identical multiset); warnings 622 vs 628 (added 0, removed 6); locales 4/4 (LANG + SR_TESTS 24/24); permissions android expected 11/11, blocked 7/7 absent (aapt, debug APK x86_64); ios 6 keys x 4 = 24, no NSMicrophone / NSReminders / NSLocationAlways (introspected); frozen yarn --frozen-lockfile exit 0, lock unchanged; expo export android + ios EXIT=0, clone clean; export native export 0 files differing; device run 3 rows 70-81 added (12); 15 declared deviations, OQ-SR-1..9. STORE-READY node +done, node pointer REVIEW-117; track pointers unchanged (AE STORE-READY, D D-13); no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-206.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/store-ready-20261028/TASK_RECORD_JF027_STORE_READY.md"
         }
       ],
       "execution_subgates": [
@@ -60103,9 +60110,9 @@
         }
       },
       "store_ready_20261027_records_2b": {
-        "node": "STORE-READY",
-        "status": "RULED · D-STORE-READY-2 · brief pending",
-        "pointer": "STORE-READY",
+        "node": "STORE-READY +done",
+        "status": "IMPLEMENTED · awaiting review 117",
+        "pointer": "REVIEW-117",
         "at": "2026-10-27T13:42:46.000Z",
         "date": "2026-10-27",
         "ruled_by": "JF027-RECORDS-2b (records / acceptance session, AE track)",
@@ -60123,7 +60130,19 @@
           "D-STORE-READY-2",
           "D-ENTITY-1"
         ],
-        "brief": "pending"
+        "brief": "C:/dev/jf-briefs/STORE-READY.md (sha256 A5FD943EB565B81FA72D70CB4C2E52776A9DF771A587F416A55C546920CE3962)",
+        "node_before_20261028_store_ready": "STORE-READY",
+        "brief_before_20261028_store_ready": "pending",
+        "status_before_20261028_store_ready": "RULED · D-STORE-READY-2 · brief pending",
+        "pointer_before_20261028_store_ready": "STORE-READY",
+        "implemented_20261028_store_ready": {
+          "at": "2026-10-28T05:46:54.000Z",
+          "head": "50de21ea5c54c4c0bf371998a14f72a01a7806fe",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/store-ready-20261028/TASK_RECORD_JF027_STORE_READY.md",
+          "record_sha256": "D05D51358C995CF87BB0264885311F7D0771F5FFD4899882D76D26F14E248830",
+          "next": "REVIEW-117",
+          "see": "store_ready_20261028_store_ready"
+        }
       },
       "s_pw_r3_20261027_records_2b": {
         "node": "S-PW-R3",
@@ -60690,6 +60709,84 @@
           "D-13": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE"
         },
         "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-206"
+      },
+      "store_ready_20261028_store_ready": {
+        "at": "2026-10-28T05:46:54.000Z",
+        "date": "2026-10-28",
+        "packet": "JF027-STORE-READY (D track; Mobile store-submission packet on the D-13 head)",
+        "node": "+done",
+        "status": "IMPLEMENTED · awaiting review 117",
+        "pointer": "REVIEW-117",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/STORE-READY.md (sha256 A5FD943EB565B81FA72D70CB4C2E52776A9DF771A587F416A55C546920CE3962)",
+        "inputs": "STORE_READY_CHECKLIST.md BA0F2CA5... (2026-10-25); D-STORE-READY-2 SRP-1..17; Web spw-web 00ef5c7 read-only (spw.public.noWithdrawal copy, legal page set)",
+        "step0": "D-STORE-READY-2, D-ENTITY-1, D-LEGAL-CITATIONS-1, D-REVIEW-ACCOUNT-1, D-STORE-READY-1, D-LEGAL-ROUTE-1, D-SWITCH-READ-1, D-ACCENT-FILL-1 present; D-D13-OWNER-ACCEPTANCE / D-R116-RATINGS pending-record (0 hits), applied per the brief: PASS",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d12",
+          "base": "d8e98ad68f7c3338b1933b3824d6ac48938c7e0f",
+          "head": "50de21ea5c54c4c0bf371998a14f72a01a7806fe",
+          "commits": [
+            "SR-LEGAL-LINKS f7417e33fff3ceb7688025da60f7b79372582b67",
+            "SR-312G 219f4b8bd9ab2903ef4af05a222eebd765076985",
+            "SR-PERMISSIONS 3c2b00381ae96e32d8db09ef31d62c9576a9a08b",
+            "SR-TABLET-OFF b3feac901cc0c224fd5bdc8f75de8e242c94cd90",
+            "SR-STORE-IDS b5692097b8a1a43edf0513cfcc8374752f52d13c",
+            "SR-COPY-RETENTION f44158cd6c8ad532a5443e51abe76bcc64aa9c5d",
+            "SR-SWITCH-GUARD a5cce97f4f01da056192f097b9108035977ab9f6",
+            "SR-ANDROID-PERMS-PROOF 22578d7ab2c1b0495df2644ffccf78cfb11b582f",
+            "SR-D13-POLISH 34e18371cb72ed6c940cd1da100b401ef86ede3b",
+            "SR-DOC 50de21ea5c54c4c0bf371998a14f72a01a7806fe"
+          ],
+          "pushed": false
+        },
+        "platform": "p9 0619e58a (206; read-only, git archive); the D-13 harness stack as D-13-R1 left it (162/162), world d13tw rebuilt, functions from 0619e58a",
+        "proof": {
+          "ui_sr": "12/12 (ui_d13 group sr, counted chain final)",
+          "d13_battery": "ui_d13 147/148 = D-13-R1's 135/136 (same single MN8 FAIL, D-13-R1 record 6.1) + SR 12/12; page exceptions 0",
+          "d12_rows": "ui_d12 48/48 after H-SR-10 (counted chain 47/48: AGE1 read the removed in-app /terms; re-run ui_d12_final_hsr10)",
+          "d12r1_rows": "25/25",
+          "d12r2_rows": "13/13",
+          "narrow_d12": "24/24",
+          "d10": "ui_d10 103/103, r96_1 7/7, auth 6/6, budget 4/4, airplane 11/11, narrow_d8r3 10/10",
+          "behaviour": "9/12 + 4/5 (fails B2 B8 B9 BR4 = review 115 class)",
+          "e2e": "9/10 x2 (X7 = review 115 class)",
+          "frames": "28 composed; 15/17/21/24/25 light+dark contrast PASS (min 4.69)",
+          "fails_before": "4/4 at d8e98ad6 (items 1-2: SR1..SR6 FAIL, ui 6/12; items 3-4: config + permissions_base)",
+          "suite": "worktree 1077/1077; clean archive HEAD 1065/1077 vs base 1040/1053 (12 git-history calibration tests in both)",
+          "tsc": "tsconfig 0, tsconfig.nodom 0",
+          "eslint": "errors 20 = base 20 (identical multiset); warnings 622 vs 628 (added 0, removed 6)",
+          "locales": "4/4 (LANG + SR_TESTS 24/24)",
+          "permissions": "android expected 11/11, blocked 7/7 absent (aapt, debug APK x86_64); ios 6 keys x 4 = 24, no NSMicrophone / NSReminders / NSLocationAlways (introspected)",
+          "frozen_install": "yarn --frozen-lockfile exit 0, lock unchanged; expo export android + ios EXIT=0, clone clean",
+          "export": "native export 0 files differing",
+          "sk_live_added": 0,
+          "device_run_3": "rows 70-81 added (12)"
+        },
+        "checklist_restated": "READY 59 · PLACEHOLDER 3 · MISSING 10 · OWNER 53 · LAWYER 12 (before 41 / 13 / 17 / 54 / 12; docs/store-ready-submission-packet.md)",
+        "dependencies_added": "none (package.json / yarn.lock unchanged)",
+        "open_questions": [
+          "OQ-SR-1",
+          "OQ-SR-2",
+          "OQ-SR-3",
+          "OQ-SR-4",
+          "OQ-SR-5",
+          "OQ-SR-6",
+          "OQ-SR-7",
+          "OQ-SR-8",
+          "OQ-SR-9"
+        ],
+        "declared_deviations": 15,
+        "track_pointers": "AE STORE-READY and D D-13 asserted, unchanged (D-LEDGER-POINTERS-1); node pointer REVIEW-117",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/store-ready-20261028/TASK_RECORD_JF027_STORE_READY.md",
+        "record_sha256": "D05D51358C995CF87BB0264885311F7D0771F5FFD4899882D76D26F14E248830",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/store-ready-20261028/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 117 next (-> STORE-READY-ACCEPT; then build 35)",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -144467,6 +144564,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 116 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-116 verdict PASS on JF027-D-13-R1 (Mobile d12 d8e98ad6); the D-13 node only (D-LEDGER-POINTERS-1), every pointer and the execution checkpoint kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-206."
+    },
+    {
+      "at": "2026-10-28T05:46:54.000Z",
+      "kind": "JF027_STORE_READY_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (STORE-READY brief, D-STORE-READY-2; pending-record D-D13-OWNER-ACCEPTANCE / D-R116-RATINGS; 0 sub-agents)",
+      "reason": "JF027-STORE-READY: Mobile store-submission packet at d12 50de21ea (d8e98ad6 + 10 commits, 0 sub-agents, not pushed): SR-LEGAL-LINKS (in-app drafts removed; Web /privacy /terms /imprint /organizer-terms ?lang= in the in-app browser; Settings Yasal + Destek; sign-up links), SR-312G (paid basket only, Web copy x4), SR-PERMISSIONS (purpose strings x4, mic / reminders / location-always off, 7 Android permissions blocked), SR-TABLET-OFF, SR-STORE-IDS (EAS secret name only), SR-COPY-RETENTION, SR-SWITCH-GUARD (+ Bilet al purchasable guard), SR-ANDROID-PERMS-PROOF, SR-D13-POLISH (R116-1..5), SR-DOC. Stack: D-13 harness on Platform 0619e58a (206). Proof (counted once): ui_sr 12/12 (ui_d13 group sr, counted chain final); D-13 ui_d13 147/148 = D-13-R1's 135/136 (same single MN8 FAIL, D-13-R1 record 6.1) + SR 12/12; page exceptions 0; D-12 ui_d12 48/48 after H-SR-10 (counted chain 47/48: AGE1 read the removed in-app /terms; re-run ui_d12_final_hsr10); D-10 ui_d10 103/103, r96_1 7/7, auth 6/6, budget 4/4, airplane 11/11, narrow_d8r3 10/10; behaviour 9/12 + 4/5 (fails B2 B8 B9 BR4 = review 115 class); e2e 9/10 x2 (X7 = review 115 class); frames 28 composed; 15/17/21/24/25 light+dark contrast PASS (min 4.69); fails-before 4/4 at d8e98ad6 (items 1-2: SR1..SR6 FAIL, ui 6/12; items 3-4: config + permissions_base); suite worktree 1077/1077; clean archive HEAD 1065/1077 vs base 1040/1053 (12 git-history calibration tests in both); ESLint errors 20 = base 20 (identical multiset); warnings 622 vs 628 (added 0, removed 6); locales 4/4 (LANG + SR_TESTS 24/24); permissions android expected 11/11, blocked 7/7 absent (aapt, debug APK x86_64); ios 6 keys x 4 = 24, no NSMicrophone / NSReminders / NSLocationAlways (introspected); frozen yarn --frozen-lockfile exit 0, lock unchanged; expo export android + ios EXIT=0, clone clean; export native export 0 files differing; device run 3 rows 70-81 added (12); 15 declared deviations, OQ-SR-1..9. STORE-READY node +done, node pointer REVIEW-117; track pointers unchanged (AE STORE-READY, D D-13); no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-206."
     }
   ],
   "delegated_decision_policy": {
@@ -276731,6 +276838,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 116 of JF027-D-13-R1 at Mobile d12 d8e98ad6: PASS; D-13 node pointer D-13-ACCEPT; execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review116-20261028/INDEPENDENT_REVIEW_116.md"
+    },
+    {
+      "at": "2026-10-28T05:46:54.000Z",
+      "previous": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "current": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "STORE-READY implemented (Mobile d12 50de21ea, IMPLEMENTED · awaiting review 117; STORE-READY node pointer REVIEW-117); execution checkpoint and track pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/store-ready-20261028/TASK_RECORD_JF027_STORE_READY.md"
     }
   ],
   "next_checkpoint": {
@@ -295848,5 +295963,6 @@
   "updated_at_before_20261027_d_13": "2026-10-27T14:12:04.000Z",
   "updated_at_before_20261027_review115": "2026-10-27T14:38:34.000Z",
   "updated_at_before_20261027_d_13_r1": "2026-10-27T18:01:12.000Z",
-  "updated_at_before_20261028_review116": "2026-10-27T23:01:02.000Z"
+  "updated_at_before_20261028_review116": "2026-10-27T23:01:02.000Z",
+  "updated_at_before_20261028_store_ready": "2026-10-28T02:16:17.000Z"
 }
