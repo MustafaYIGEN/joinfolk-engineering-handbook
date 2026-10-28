@@ -84812,6 +84812,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; independent review 116 pending; web-export rows in headless Chrome with the D-12 / D-13 stand-ins for native-only modules; the draft-kill test on an Android 16 x86_64 emulator (no physical device, no iOS; DEVICE_RUN_3.md for the Owner); counted MN8 FAIL (row expectation, record section 6.1), counted behaviour / e2e without the fixture (NOT_COUNTED supplement = review 115), archive suite +1 git-dependent test failure, ESLint warnings +5 (record section 6); planted preconditions declared in the record section 7; PRODUCTION NOT_APPLIED for migrations 121-206"
+    },
+    {
+      "evidence_id": "EV-JF027-D13-REVIEW116-20261028",
+      "class": "INDEPENDENT_REVIEW+OWN_STACK_ROWS+OWN_REVIEWER_ROWS+BOARD_CAPTURES+OWN_CONTRAST+FAILS_BEFORE+EMULATOR_KILL+LEDGER_DRYRUN_CHECK",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review116-20261028/INDEPENDENT_REVIEW_116.md",
+      "sha256": "72B49CE7356848962CCF7960D5CD578B6544B7D0FBADD869A6680629BB4D9E42",
+      "observed_at": "2026-10-28T02:16:17.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review116-20261028/scripts (port_r116.py, db_chain_r116.sh, bringup_r116.sh, run_chain_r116.sh, ui_r116_rows.part.mjs, run_fails_before_r116.sh, hero_luminance_r116.py, native_android_r116.sh, emulator_r116*.sh, native_hero_r116.py, colour_delta_r116.py, ledger_review116.py --dry-run first); logs under C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review116-20261028/logs and C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review116-20261028/h-out/logs",
+      "exit_code": 0,
+      "scope": "JF027-D-13-R1 at Mobile d12 d8e98ad6 (ecd58d9 + 8 commits); own disposable stack r116-* on Platform 0619e58a (stopped, not removed); d12-mobile, p9-platform and spw-web read only; the implementer d13-* stack not touched",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_116.md": "C5BCC05F820CC665CF067C403E0A091082B7D5BCA7301D23EB4DD4D9D6FCE3E9",
+        "VERDICT_R116.json": "7C7E026C7AF8F429FA357C8A88F9918987F9EB086D15595821F923508F5CF207",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "web export in headless Chrome for every rendered row (declared stand-ins of the D-12/D-13 harness: capture, file info, geo); native checks on one Android emulator (release APK x86_64 of the archive of d8e98ad6): the R107-1 kill test and the hero at the board's state (video not decoded on the AVD); reviewer plants declared per row; H-R116-5 seeds event 01 relative to now; procedural AI-session independence, not an external professional audit"
     }
   ],
   "source_references": [
@@ -85304,7 +85324,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
-  "updated_at": "2026-10-27T23:01:02.000Z",
+  "updated_at": "2026-10-28T02:16:17.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -85615,5 +85635,6 @@
   "updated_at_before_20261027_s_de_e": "2026-10-27T13:42:46.000Z",
   "updated_at_before_20261027_d_13": "2026-10-27T14:12:04.000Z",
   "updated_at_before_20261027_review115": "2026-10-27T14:38:34.000Z",
-  "updated_at_before_20261027_d_13_r1": "2026-10-27T18:01:12.000Z"
+  "updated_at_before_20261027_d_13_r1": "2026-10-27T18:01:12.000Z",
+  "updated_at_before_20261028_review116": "2026-10-27T23:01:02.000Z"
 }
