@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-28T13:26:13.000Z",
+  "updated_at": "2026-10-28T13:44:12.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34304,6 +34304,13 @@
           "status": "OPEN",
           "reason": "Independent review 120 of JF027-S-PW-R3-R1 (Web spw d1d42249): PASS. P1 0, P2 0, P3 1 (R120-1: 4 of the 16 'launch-hidden' emoji values x4 render on the semi_pro venue Media / Services pages with the switch off), P4 4; R118-1..12 repaired or carried as declared S-PW -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; S-PW node pointer -> S-PW-R3-ACCEPT; track / global pointers and the execution checkpoint unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review120-20261028/INDEPENDENT_REVIEW_120.md"
+        },
+        {
+          "at": "2026-10-28T13:44:12.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-14: Mobile first-run interest selection (D-INTERESTS-1, pending-record -> RECORDS-4) at d12 b0ef6042 (50de21ea + 5 commits, 0 sub-agents, not pushed): D14-STORE (device key jf.interests.v1.<uid>, groupsToTypes, defaultFilterFor), D14-SCREEN (once after the profile step; Atla = all; Devam >= 1; back = Atla; copy x4), D14-KESFET (default filter = the stored groups; sheet row; Tumu clears; nothing else filtered), D14-SETTINGS, D14-DOC. Stack: D-13 harness on Platform 0619e58a (206), read-only; no migration, no RPC. Proof (counted once): ui_d14 13/13 (ui_d13 group d14, counted chain final; page exceptions 0); D-13 ui_d13 147/148 = STORE-READY's (same single MN8 FAIL, D-13-R1 record 6.1); page exceptions 0 (ui_sr 12/12 (ui_d13 group sr)); D-12 ui_d12 48/48; D-10 ui_d10 103/103, r96_1 7/7, auth 6/6, budget 4/4, airplane 11/11, narrow_d8r3 10/10, narrow 8/8; behaviour 9/12 + 4/5 (fails B2 B8 B9 BR4 = STORE-READY / review 115 set); e2e 9/10 x2 (X7 = STORE-READY / review 115 set); fails-before 2/2 at 50de21ea (ui 2/13: commit 2 rows D14_1 1b 2 3 5 FAIL, commit 3 rows D14_6..9 FAIL, D14_10 12 FAIL; guards D14_4 D14_11 pass at base); suite worktree 1092/1092 (d14 15/15); clean archive HEAD 1080/1092 vs base 1065/1077 (the same 12 git-history calibration tests in both); ESLint errors 20 = base 20 (identical multiset); warnings 622 = 622 (added 0); locales 4/4 (LANG 23/23 + d14 parity tr/en/de/es); frozen yarn --frozen-lockfile exit 0, lock unchanged; expo export android + ios EXIT=0, clone clean; export native export 0 files differing; chip contrast min 5.58 (selected 5.58 light/dark; unselected 16.78 light, 14.20 dark; chips 44 px); device run 3 rows 82-89 added (8); 16 declared deviations, OQ-D14-1..7. New node D-14 +done, pointer REVIEW-119; STORE-READY / D-13 node pointers and track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-206.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-14-20261028/TASK_RECORD_JF027_D14.md"
         }
       ],
       "execution_subgates": [
@@ -61576,6 +61583,77 @@
           "S-PW": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE"
         },
         "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-206"
+      },
+      "d_14_20261028_d_14": {
+        "at": "2026-10-28T13:44:12.000Z",
+        "date": "2026-10-28",
+        "packet": "JF027-D-14 (D track; Mobile first-run interest selection, D-INTERESTS-1)",
+        "node": "D-14 +done",
+        "status": "IMPLEMENTED · awaiting review 119",
+        "pointer": "REVIEW-119",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-14.md (sha256 FCAFB4326C6935CB390CAFA475331CE972FD803E5DD4346AE0EE7358DAC4FB23)",
+        "ruling": "D-INTERESTS-1 pending-record (RECORDS-4): C:/dev/jf-briefs/D-INTERESTS-1.md (sha256 E88FCA3688F87BC49311C9B4C982AD62DA2C68193316211FE7648164FCA99157); rules 1-10 quoted in the record",
+        "step0": "D-D13-OWNER-ACCEPTANCE, D-STORE-READY-2, D-ENTRY-1, D-EVENT-TYPES-2a, D-ACCENT-FILL-1, D-FIRST-USE-1, D-LEGACY-KEEP-1, D-REVIEW-ACCEPTED-HEAD-1 present; D-INTERESTS-1 0 hits (expected: RECORDS-4): PASS",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d12",
+          "base": "50de21ea5c54c4c0bf371998a14f72a01a7806fe",
+          "head": "b0ef6042ba49df54b96bbcbaee236e2ec2ccdfee",
+          "commits": [
+            "D14-STORE 4c5fa373293f020ca8a611a5ac158f09cc240286",
+            "D14-SCREEN 597e8a6c55ec9308ae237cb570d1c503d3ae75b5",
+            "D14-KESFET f6ad17f006d9ac4c26f1c5231199c163baff46de",
+            "D14-SETTINGS 018d353875860840835e9ff89dfabb1b0a8ad1c9",
+            "D14-DOC b0ef6042ba49df54b96bbcbaee236e2ec2ccdfee"
+          ],
+          "pushed": false
+        },
+        "platform": "p9 0619e58a (206; read-only, git archive); the d13 harness stack as STORE-READY left it; no migration, no RPC, no Platform / Web diff",
+        "proof": {
+          "ui_d14": "13/13 (ui_d13 group d14, counted chain final; page exceptions 0)",
+          "d13_battery": "ui_d13 147/148 = STORE-READY's (same single MN8 FAIL, D-13-R1 record 6.1); page exceptions 0",
+          "ui_sr": "12/12 (ui_d13 group sr)",
+          "d12_rows": "ui_d12 48/48",
+          "d12r1_rows": "25/25",
+          "d12r2_rows": "13/13",
+          "narrow_d12": "24/24",
+          "d10": "ui_d10 103/103, r96_1 7/7, auth 6/6, budget 4/4, airplane 11/11, narrow_d8r3 10/10, narrow 8/8",
+          "behaviour": "9/12 + 4/5 (fails B2 B8 B9 BR4 = STORE-READY / review 115 set)",
+          "e2e": "9/10 x2 (X7 = STORE-READY / review 115 set)",
+          "fails_before": "2/2 at 50de21ea (ui 2/13: commit 2 rows D14_1 1b 2 3 5 FAIL, commit 3 rows D14_6..9 FAIL, D14_10 12 FAIL; guards D14_4 D14_11 pass at base)",
+          "suite": "worktree 1092/1092 (d14 15/15); clean archive HEAD 1080/1092 vs base 1065/1077 (the same 12 git-history calibration tests in both)",
+          "tsc": "tsconfig 0, tsconfig.nodom 0",
+          "eslint": "errors 20 = base 20 (identical multiset); warnings 622 = 622 (added 0)",
+          "locales": "4/4 (LANG 23/23 + d14 parity tr/en/de/es)",
+          "frozen_install": "yarn --frozen-lockfile exit 0, lock unchanged; expo export android + ios EXIT=0, clone clean",
+          "export": "native export 0 files differing",
+          "colours_added": 0,
+          "platform_web_diff": 0,
+          "chip_contrast_min": "5.58 (selected 5.58 light/dark; unselected 16.78 light, 14.20 dark; chips 44 px)",
+          "device_run_3": "rows 82-89 added (8)"
+        },
+        "dependencies_added": "none (package.json / yarn.lock unchanged)",
+        "open_questions": [
+          "OQ-D14-1",
+          "OQ-D14-2",
+          "OQ-D14-3",
+          "OQ-D14-4",
+          "OQ-D14-5",
+          "OQ-D14-6",
+          "OQ-D14-7"
+        ],
+        "declared_deviations": 16,
+        "track_pointers": "D D-13 and AE STORE-READY asserted, unchanged (D-LEDGER-POINTERS-1); STORE-READY node pointers as found (store_ready_20261027_records_2b STORE-READY-R1, store_ready_20261028_store_ready REVIEW-117) and the D-13 node (STORE-READY) unchanged; new node pointer REVIEW-119",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-14-20261028/TASK_RECORD_JF027_D14.md",
+        "record_sha256": "06FDAC6A77FE1A739A03E5E49BBFF7E72AE533C35B59EFB5E9827150D1583F64",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-14-20261028/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 119 next (-> D-14-ACCEPT; then build 35); if review 117 returns REPAIR, D-14 is rebased onto the repaired head",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -145425,6 +145503,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 120 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-120 verdict PASS on JF027-S-PW-R3-R1 (Web spw d1d42249); the S-PW node only (D-LEDGER-POINTERS-1), every pointer and the execution checkpoint kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-206."
+    },
+    {
+      "at": "2026-10-28T13:44:12.000Z",
+      "kind": "JF027_D14_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-14 brief; pending-record D-INTERESTS-1; 0 sub-agents)",
+      "reason": "JF027-D-14: Mobile first-run interest selection (D-INTERESTS-1, pending-record -> RECORDS-4) at d12 b0ef6042 (50de21ea + 5 commits, 0 sub-agents, not pushed): D14-STORE (device key jf.interests.v1.<uid>, groupsToTypes, defaultFilterFor), D14-SCREEN (once after the profile step; Atla = all; Devam >= 1; back = Atla; copy x4), D14-KESFET (default filter = the stored groups; sheet row; Tumu clears; nothing else filtered), D14-SETTINGS, D14-DOC. Stack: D-13 harness on Platform 0619e58a (206), read-only; no migration, no RPC. Proof (counted once): ui_d14 13/13 (ui_d13 group d14, counted chain final; page exceptions 0); D-13 ui_d13 147/148 = STORE-READY's (same single MN8 FAIL, D-13-R1 record 6.1); page exceptions 0 (ui_sr 12/12 (ui_d13 group sr)); D-12 ui_d12 48/48; D-10 ui_d10 103/103, r96_1 7/7, auth 6/6, budget 4/4, airplane 11/11, narrow_d8r3 10/10, narrow 8/8; behaviour 9/12 + 4/5 (fails B2 B8 B9 BR4 = STORE-READY / review 115 set); e2e 9/10 x2 (X7 = STORE-READY / review 115 set); fails-before 2/2 at 50de21ea (ui 2/13: commit 2 rows D14_1 1b 2 3 5 FAIL, commit 3 rows D14_6..9 FAIL, D14_10 12 FAIL; guards D14_4 D14_11 pass at base); suite worktree 1092/1092 (d14 15/15); clean archive HEAD 1080/1092 vs base 1065/1077 (the same 12 git-history calibration tests in both); ESLint errors 20 = base 20 (identical multiset); warnings 622 = 622 (added 0); locales 4/4 (LANG 23/23 + d14 parity tr/en/de/es); frozen yarn --frozen-lockfile exit 0, lock unchanged; expo export android + ios EXIT=0, clone clean; export native export 0 files differing; chip contrast min 5.58 (selected 5.58 light/dark; unselected 16.78 light, 14.20 dark; chips 44 px); device run 3 rows 82-89 added (8); 16 declared deviations, OQ-D14-1..7. New node D-14 +done, pointer REVIEW-119; STORE-READY / D-13 node pointers and track pointers unchanged; no G6, accepted-head or task-status change; PRODUCTION NOT_APPLIED for migrations 121-206."
     }
   ],
   "delegated_decision_policy": {
@@ -278300,6 +278388,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 120 of JF027-S-PW-R3-R1 at Web spw d1d42249: PASS; S-PW node pointer S-PW-R3-ACCEPT; execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review120-20261028/INDEPENDENT_REVIEW_120.md"
+    },
+    {
+      "at": "2026-10-28T13:44:12.000Z",
+      "previous": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "current": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-14 implemented (Mobile d12 b0ef6042, IMPLEMENTED · awaiting review 119; new node pointer REVIEW-119); execution checkpoint, track pointers and the STORE-READY / D-13 nodes unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-14-20261028/TASK_RECORD_JF027_D14.md"
     }
   ],
   "next_checkpoint": {
@@ -297424,5 +297520,6 @@
   "updated_at_before_20261028_review118": "2026-10-28T09:39:13.000Z",
   "updated_at_before_20261028_spwr3r1": "2026-10-28T11:22:42.000Z",
   "updated_at_before_20261028_review117": "2026-10-28T12:28:31.000Z",
-  "updated_at_before_20261028_review120": "2026-10-28T12:46:31.000Z"
+  "updated_at_before_20261028_review120": "2026-10-28T12:46:31.000Z",
+  "updated_at_before_20261028_d_14": "2026-10-28T13:26:13.000Z"
 }
