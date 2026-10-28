@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-28T12:46:31.000Z",
+  "updated_at": "2026-10-28T13:26:13.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34297,6 +34297,13 @@
           "status": "OPEN",
           "reason": "Independent review 117 of JF027-STORE-READY (Mobile 50de21ea): REPAIR_REQUIRED. STORE-READY delivers the legal links (4 pages x 4 languages, Settings Yasal + Destek, drafts removed), the 312g notice verbatim x4 on paid baskets, the iOS purpose strings 30/30 with no forbidden key, Android blocked 7/7 with the own aapt equal to the expected 11, tablet off, the google-services guard and the D-13 polish, on every counted battery at the expected figures; repair items are the seat-picker route that draws the paid checkout with paid ticketing off (R117-1, filed by the implementer as OQ-SR-3), the Android 12-and-older viewer save broken by the SRP-9 storage block (R117-2, Owner decision) and checklist G-04 restated READY before its build-35 aapt (R117-3); P3: the cover sub-line query names a missing column (R117-4), host ticket management shows paid prices with the switch off (R117-5). STORE-READY -> REPAIR_REQUIRED; STORE-READY node pointer -> STORE-READY-R1; track / global pointers and the execution checkpoint unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review117-20261028/INDEPENDENT_REVIEW_117.md"
+        },
+        {
+          "at": "2026-10-28T13:26:13.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 120 of JF027-S-PW-R3-R1 (Web spw d1d42249): PASS. P1 0, P2 0, P3 1 (R120-1: 4 of the 16 'launch-hidden' emoji values x4 render on the semi_pro venue Media / Services pages with the switch off), P4 4; R118-1..12 repaired or carried as declared S-PW -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; S-PW node pointer -> S-PW-R3-ACCEPT; track / global pointers and the execution checkpoint unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review120-20261028/INDEPENDENT_REVIEW_120.md"
         }
       ],
       "execution_subgates": [
@@ -54898,9 +54905,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1",
-        "status": "REPAIRED · awaiting review 120",
-        "pointer": "REVIEW-120",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120",
+        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer": "S-PW-R3-ACCEPT",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -55165,6 +55172,18 @@
           "record_sha256": "6979F6E114E6B0B7D3A685174DD148E4B019FCC1221DD14FB7B2E890B2A707BA",
           "next": "REVIEW-120",
           "see": "spw_r3_r1_20261028_spwr3r1"
+        },
+        "node_before_20261028_review120": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1",
+        "status_before_20261028_review120": "REPAIRED · awaiting review 120",
+        "pointer_before_20261028_review120": "REVIEW-120",
+        "reviewed_in_review120_20261028_review120": {
+          "at": "2026-10-28T13:26:13.000Z",
+          "verdict": "PASS",
+          "repair_items": [],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review120-20261028/INDEPENDENT_REVIEW_120.md",
+          "report_sha256": "6DFB7F91EEB8CBBA91B979D9A3F900FFF74D339A93280829A44B2361C271ECCE",
+          "next": "S-PW-R3-ACCEPT",
+          "see": "spw_independent_review120_20261028_review120"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -61468,6 +61487,93 @@
         "stacks": "r117-db / r117-auth / r117-storage / r117-rest (network r117-net 10.249.217.0/24), gateways 55341 / 55321, local functions 6547x; stopped, not removed; the implementer's d13-* stack not touched; r116-* left stopped",
         "item_states": {
           "STORE-READY": "REPAIR_REQUIRED"
+        },
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-206"
+      },
+      "spw_independent_review120_20261028_review120": {
+        "at": "2026-10-28T13:26:13.000Z",
+        "date": "2026-10-28",
+        "packet": "JF027-REVIEW-120 (S-PW track, Web; independent review of JF027-S-PW-R3-R1)",
+        "node": "+review-120",
+        "review": "independent review 120 of JF027-S-PW-R3-R1 at Web spw d1d42249 (91d34f3 + 8 commits) against the S-PW-R3-R1 Step 0 rulings (D-R118-RATINGS, D-OQ-R118-1..3, pending-record) and the Owner answers of the REVIEW-120 brief",
+        "brief": "C:/dev/jf-briefs/REVIEW-120.md (sha256 5ABA3CE40617FFC14CA5ABC26B7A72A0504A2BA398AB03D64F1D10C7F0BE7F0C)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r3-r1-20261028/TASK_RECORD_JF027_S_PW_R3_R1.md (sha256 6979F6E114E6B0B7D3A685174DD148E4B019FCC1221DD14FB7B2E890B2A707BA)",
+        "record_evidence_sha256": "F3AA97B91D548541BB1664A1FAB7EAF3EDBDA08220EF7F411F4A6933754C42D8 (s-pw-r3-r1-20261028/SHA256_EVIDENCE.txt)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review120-20261028/INDEPENDENT_REVIEW_120.md",
+        "report_sha256": "6DFB7F91EEB8CBBA91B979D9A3F900FFF74D339A93280829A44B2361C271ECCE",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review120-20261028/FINDINGS_120.md",
+        "findings_sha256": "BD172538A8AA85E459AA32B2734CFAB6AEDB852475C4F40E5FF2EA3EC0A399C3",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review120-20261028",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of S-PW-R3 / S-PW-R3-R1 or of review 118; 0 sub-agents (D-SUBAGENT-LIMIT); procedural AI-session independence, not an external professional audit",
+        "bound": "the brief REVIEW-120 + REVIEW-118 Step 0 + the S-PW-R3-R1 Step 0 pending-record rulings (D-R118-RATINGS, D-OQ-R118-1..3, var scan as a test; quoted in S-PW-R3-R1.md) + the Owner answers of the brief (OQ-SPW3R1-1 accepted, OQ-SPW3R1-2 carried with reachability check)",
+        "verdict": "PASS",
+        "repair_items": [],
+        "items": {
+          "inputs": "web d1d4224 = 91d34f3 + 8 (no merges) yes; record sha 6979f6e114e6b0b7d3a685174dd148e4b019fcc1221dd14fb7b2e890b2a707ba match yes; evidence sha f3aa97b9...42d8 match yes; stack r120-* on 0619e58a yes",
+          "scope": "8/8 mapped; Platform / Mobile untouched yes; no lockfile; sk_live_ 0; 13 test-edit rows in 9 files read, reasons hold",
+          "r118_1_7": "danger pixel min light 5.66 / dark 5.64 (4 buttons per mode); var scan test real (sources + built CSS, both apps), 3/3 plants caught; review 118 script 0 undefined",
+          "r118_2": "UTC+14 / UTC-12 rows 4/4 (+ the local-16/UTC-15 boundary refused); 0 requests under 16; server 500 AGE_BELOW_MINIMUM with a tampered client clock, no user row",
+          "r118_3": "no publish control, 0 publish requests on the wire, strict grep 0 (sources + builds), Event stayed draft, assignment reverted",
+          "r118_4": "computed Plus Jakarta Sans on / /support /login (built + dev 3/3); woff2 own origin; no font CDN",
+          "r118_5": "aria-current 5/5",
+          "r118_6": "locale emoji 0 on launch host namespaces (full class); 31 removed x4 (venues.categories 15); remaining 13 emoji + 3 check-mark values = 16 x4; 12 unreachable, 4 reachable (R120-1)",
+          "r118_8": "3 CRLF rows pass; dashboard node 698/698, vitest 1038 + 11 skipped, web node 154/155 + 1 skipped (Mobile sibling)",
+          "r118_9_12": "9 fixed (8/8), 10a fixed, 10b -> PC-WEB-1, 11 -> lawyer, 12 carried with reason, no named target (R120-4)",
+          "regression": "flag off 0 commerce (18 + 6); readiness / types 13/80 / profile 3/3; route families 16/16 + 404 noindex; lighthouse 100/100/96; third-party 0; lang 4/4; contrast 125 -> 115/10/0; hex 0; tsc clean; fails-before 6/6"
+        },
+        "findings": [
+          {
+            "id": "R120-1",
+            "proposed_rating": "P3",
+            "title": "OQ-SPW3R1-2: media.title / coverSection / gallerySection + offerings.title (x4) render emoji with the switch off on the semi_pro venue Media / Services pages (SemiProGuard only, sidebar-linked)"
+          },
+          {
+            "id": "R120-2",
+            "proposed_rating": "P4",
+            "title": "Sidebar language selector renders flag emoji (regional indicators) on every host page; the W-09 scans cannot see them (predates d32e64f7)"
+          },
+          {
+            "id": "R120-3",
+            "proposed_rating": "P4",
+            "title": "OQ-SPW3R1-1 confirmed: /login -> central login Lighthouse 96 (target-size)"
+          },
+          {
+            "id": "R120-4",
+            "proposed_rating": "P4",
+            "title": "Record accuracy / residue: 16 = 13 emoji + 3 check marks; Kurulumu duzelt 4 per mode (not 3); R118-12 carried without a named target; dead publish type / label scaffolding in EventCreatePage / EventDetailPage (no mutation)"
+          },
+          {
+            "id": "R120-5",
+            "proposed_rating": "P4",
+            "title": "DEV-SPW3R1-5 confirmed: spwr1-signup-age.test.mjs fails under TZ UTC+13 / UTC+14 (local-noon fixture); product correct"
+          }
+        ],
+        "open_questions": [
+          "OQ-R120-1: R120-1 - de-emoji the 4 media / offerings values x4 now (extend the W-09 locale row) or carry to PAYMENTS-ON with a ruling that the semi_pro venue Media / Services pages are out of the launch scope?",
+          "OQ-R120-2: R120-2 - are the sidebar language flags emoji under W-09 / the boards (replace with text codes) or allowed?"
+        ],
+        "answers_to_record_oqs": {
+          "OQ-SPW3R1-1": "confirmed 96 (target-size on the central login); accepted per the brief -> P4 R120-3",
+          "OQ-SPW3R1-2": "12 of the 16 are unreachable with the switch off (PaidTicketingRoute or orphan keys); 4 (media x3, offerings x1) are reachable -> P3 R120-1"
+        },
+        "oq_counts": {
+          "record_open": 2,
+          "review_open": 2
+        },
+        "deviations_of_this_review": [
+          "H-R120-1: review 118 scripts ported by renames (r118 -> r120, 655xx -> 654xx, 596x -> 598x, subnet 10.249.220.0/24); first stack-up attempt with invalid ports 656xx / an overlapping subnet corrected before any container started",
+          "volumes r120-db / r120-files = byte copies of the stopped r118-* volumes; spww re-cloned from r3s",
+          "out/browser/RESULTS_R120_head.json overwritten by an EMOJI-only rerun; full run in logs/flows_r120_head.log",
+          "first TZ probe under Git Bash did not pass TZ; replaced by the PowerShell run (stated in the file)",
+          "test-only SQL (manager assignment, tier + venue, switch, an unconfirmed user, age accounts) all reverted and checked"
+        ],
+        "stacks": "r120-* (db 65400, GoTrue 65401, Storage 65403, PostgREST 65405, proxy 65419, subnet 10.249.220.0/24; volumes r120-db / r120-files = byte copies of the stopped r118 volumes; world r3s = 202..206 of 0619e58a on r2wt0201 + the S-PW-R2 / S-PW-R3 test SQL) stopped, not removed",
+        "item_states": {
+          "S-PW": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE"
         },
         "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
         "g6": "unchanged",
@@ -145309,6 +145415,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 117 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-117 verdict REPAIR_REQUIRED on JF027-STORE-READY (Mobile 50de21ea); the STORE-READY node only (D-LEDGER-POINTERS-1), every pointer and the execution checkpoint kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-206."
+    },
+    {
+      "at": "2026-10-28T13:26:13.000Z",
+      "kind": "JF027_SPW_REVIEW120_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 120 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-120 verdict PASS on JF027-S-PW-R3-R1 (Web spw d1d42249); the S-PW node only (D-LEDGER-POINTERS-1), every pointer and the execution checkpoint kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-206."
     }
   ],
   "delegated_decision_policy": {
@@ -168202,6 +168318,41 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review117-20261028/INDEPENDENT_REVIEW_117.md"
+    },
+    {
+      "id": "D-027-SPW-REVIEW120",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "at": "2026-10-28T13:26:13.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "S-PW",
+      "findings": [
+        {
+          "id": "R120-1",
+          "proposed_rating": "P3",
+          "title": "OQ-SPW3R1-2: media.title / coverSection / gallerySection + offerings.title (x4) render emoji with the switch off on the semi_pro venue Media / Services pages (SemiProGuard only, sidebar-linked)"
+        },
+        {
+          "id": "R120-2",
+          "proposed_rating": "P4",
+          "title": "Sidebar language selector renders flag emoji (regional indicators) on every host page; the W-09 scans cannot see them (predates d32e64f7)"
+        },
+        {
+          "id": "R120-3",
+          "proposed_rating": "P4",
+          "title": "OQ-SPW3R1-1 confirmed: /login -> central login Lighthouse 96 (target-size)"
+        },
+        {
+          "id": "R120-4",
+          "proposed_rating": "P4",
+          "title": "Record accuracy / residue: 16 = 13 emoji + 3 check marks; Kurulumu duzelt 4 per mode (not 3); R118-12 carried without a named target; dead publish type / label scaffolding in EventCreatePage / EventDetailPage (no mutation)"
+        },
+        {
+          "id": "R120-5",
+          "proposed_rating": "P4",
+          "title": "DEV-SPW3R1-5 confirmed: spwr1-signup-age.test.mjs fails under TZ UTC+13 / UTC+14 (local-noon fixture); product correct"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review120-20261028/INDEPENDENT_REVIEW_120.md"
     }
   ],
   "scope_dispositions": [
@@ -278141,6 +278292,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 117 of JF027-STORE-READY at Mobile 50de21ea: REPAIR_REQUIRED; STORE-READY node pointer STORE-READY-R1; execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review117-20261028/INDEPENDENT_REVIEW_117.md"
+    },
+    {
+      "at": "2026-10-28T13:26:13.000Z",
+      "previous": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "current": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 120 of JF027-S-PW-R3-R1 at Web spw d1d42249: PASS; S-PW node pointer S-PW-R3-ACCEPT; execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review120-20261028/INDEPENDENT_REVIEW_120.md"
     }
   ],
   "next_checkpoint": {
@@ -297264,5 +297423,6 @@
   "updated_at_before_20261028_spwr3": "2026-10-28T07:23:29.000Z",
   "updated_at_before_20261028_review118": "2026-10-28T09:39:13.000Z",
   "updated_at_before_20261028_spwr3r1": "2026-10-28T11:22:42.000Z",
-  "updated_at_before_20261028_review117": "2026-10-28T12:28:31.000Z"
+  "updated_at_before_20261028_review117": "2026-10-28T12:28:31.000Z",
+  "updated_at_before_20261028_review120": "2026-10-28T12:46:31.000Z"
 }
