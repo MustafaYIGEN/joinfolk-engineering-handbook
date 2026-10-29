@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-29T11:05:58.000Z",
+  "updated_at": "2026-10-29T15:56:18.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34353,6 +34353,13 @@
           "status": "OPEN",
           "reason": "Independent review 122 of JF027-D-14-R1 (Mobile 2863d382): PASS. R119-1..8 repaired at 2863d382 on the Keşfet row (tap D -> only D, row reset, key untouched, Tümü clears, no-preference as D-13; fails-before on 4bb5d821), deletion clears both keys, toast, counts; batteries counted once as expected (PU2 pass); P3 x1 (rule 4a not applied to the filter sheet's type taps; P2 open to the Owner, OQ-R122-1), P4 x1 (row resets the whole filter) D-14 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; D-14 node pointer -> D-14-ACCEPT; track / global pointers and the execution checkpoint unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review122-20261029/INDEPENDENT_REVIEW_122.md"
+        },
+        {
+          "at": "2026-10-29T15:56:18.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-BUILD-35: Mobile prep commits + build 35 (D-OQ-R121-1, D-OQ-R122-1, D-OQ-D14R1-2, D-OQ-B35-1; pending-record) at d12 3f62d384 (D-14-R1 head 2863d382 + 4 commits, 0 sub-agents, not pushed): R121-2 SYSTEM_ALERT_WINDOW blocked (6); R122-1 rule 4a in the filter sheet (a type outside the preference replaces the selection); R122-2 the \"Ilgi alanlarim\" row resets the types only. Proof (counted once, machine idle): ui_d14 13/13; rows r119 + d14r1 + r122 + b35 35/35; SRR1 r117 + srr1 29/29; D-13 147/148 (MN8 carried); D-12 48/48; fails-before b35 rows 0/3 at 2863d382; units base 0/8, head 8/8; release aapt of 2863d382 lists SYSTEM_ALERT_WINDOW (blocked 5/6 absent, FAIL) = 3/3 commits; SAW release aapt of the head: blocked 6/6 absent, SYSTEM_ALERT_WINDOW absent, expected 11/11 + legacy pair maxSdk 32 (re-run after a JVM crash); EAS APK 35 the same (PASS); AAB manifest 0; emulator API 36 PASS (no prompt, MediaStore 0 -> 1), API 31 PASS (one prompt, MediaStore 1 -> 2) = 2/2; suite worktree 1118/1118; clean archive head 1106/1118 vs base 1098/1110 (the same 12 git-history calibration tests); ESLint 0/0 (errors 20 = 20 identical, warnings 622 = 622, added 0); locales 4/4 (no locale file changed); frozen yes (exit 0, lock unchanged, clean-clone export EXIT=0); export iOS + Android EXIT=0, 0 files differing. Builds: ios 178c515e buildNumber 35 (TestFlight submission ab08739f FINISHED); android apk d5b832a1 versionCode 35 sha256 82612835F0FC74D4153E7742F9DB0CFCC6068886FBC70CD23ADBE5982D1D6CD4; android aab e60b56b4 versionCode 35 sha256 49E583765D296248EABC7D666598B5855200A71D0DBD084DAF2E1A479B5D1236; commit 3f62d384 all three; profile staging / staging-aab, EAS env preview (staging) with EAS_SECRET_GOOGLE_SERVICES resolved. Device run 3 104 rows (99 consolidated + 5 BUILD-35). 20 declared deviations, OQ-B35-1..8. New node BUILD-35 +done, IMPLEMENTED · awaiting review 123, pointer REVIEW-123; the STORE-READY and D-14 nodes, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-35-20261029/TASK_RECORD_JF027_BUILD_35.md"
         }
       ],
       "execution_subgates": [
@@ -62331,6 +62338,82 @@
           "D-14": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE"
         },
         "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-206"
+      },
+      "build_35_20261029_build_35": {
+        "at": "2026-10-29T15:56:18.000Z",
+        "date": "2026-10-29",
+        "packet": "JF027-BUILD-35 (D track; Mobile prep commits R121-2 / R122-1 / R122-2 + build 35)",
+        "node": "BUILD-35 +done",
+        "status": "IMPLEMENTED · awaiting review 123",
+        "pointer": "REVIEW-123",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/BUILD-35.md (sha256 1819EBBFE5257488C826836EF2F2760DCE1ACF07A0AE8B2EFDD66C734CC157E3)",
+        "rulings": "D-OQ-R121-1, D-OQ-D14R1-2 (recorded); D-D14-OWNER-ACCEPTANCE, D-OQ-R122-1 pending-record (RECORDS-5), binding as the brief states; D-OQ-B35-1 (Owner, in session: builds use EAS profile staging / environment preview = staging; EAS_SECRET_GOOGLE_SERVICES uploaded to preview by path; the production environment not read or changed after the ruling) to be recorded",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d12",
+          "base": "2863d3820c1372a95568bb70ed7f96b729c5b7b3 (the D-14-R1 head, D-14-ACCEPT)",
+          "head": "3f62d38488658d1765ba1dbfd65203fe2f1535fe",
+          "commits": [
+            "B35-SAW-BLOCK dec36a639dc5145b3441f01005763901dcfe11c8",
+            "B35-SHEET-REPLACE 0112993bfcf9a023a0f5a0ca749b86980c33d4df",
+            "B35-RESET-TYPES-ONLY 2d16ced1a526c033d70d7298ce836adc1ec504ed",
+            "B35-DOC 3f62d38488658d1765ba1dbfd65203fe2f1535fe"
+          ],
+          "pushed": false,
+          "history_rewrite": "none",
+          "eas_upload": "the EAS builds uploaded the tree from the local checkout (clean at the head); the branch is not pushed"
+        },
+        "platform": "p9 0619e58a (206; read-only, git archive); the d13 harness stack (containers restarted after the reboot); test web servers on 59xxx (D-TEST-PORTS-1); no Platform / Web diff",
+        "builds": "ios 178c515e buildNumber 35 (TestFlight submission ab08739f FINISHED); android apk d5b832a1 versionCode 35 sha256 82612835F0FC74D4153E7742F9DB0CFCC6068886FBC70CD23ADBE5982D1D6CD4; android aab e60b56b4 versionCode 35 sha256 49E583765D296248EABC7D666598B5855200A71D0DBD084DAF2E1A479B5D1236; commit 3f62d384 all three; profile staging / staging-aab, EAS env preview (staging) with EAS_SECRET_GOOGLE_SERVICES resolved",
+        "proof": {
+          "ui_d14": "13/13",
+          "reviewer_rows": "r119 11/11 + r122 13/13",
+          "d14r1_rows": "8/8",
+          "b35_rows": "3/3 (sheet replace, reset types-only with and without a preference)",
+          "rows_group_total": "r119 + d14r1 + r122 + b35 35/35",
+          "ui_sr_srr1": "r117 + srr1 29/29",
+          "d13_battery": "147/148 (MN8 carried)",
+          "d12_rows": "48/48",
+          "matrix": "52/52 (all 103/103)",
+          "r1": "25/25",
+          "r2": "13/13",
+          "narrow": "24/24",
+          "fails_before": "b35 rows 0/3 at 2863d382; units base 0/8, head 8/8; release aapt of 2863d382 lists SYSTEM_ALERT_WINDOW (blocked 5/6 absent, FAIL) = 3/3 commits",
+          "saw": "release aapt of the head: blocked 6/6 absent, SYSTEM_ALERT_WINDOW absent, expected 11/11 + legacy pair maxSdk 32 (re-run after a JVM crash); EAS APK 35 the same (PASS); AAB manifest 0",
+          "emulator_save": "API 36 PASS (no prompt, MediaStore 0 -> 1), API 31 PASS (one prompt, MediaStore 1 -> 2) = 2/2",
+          "suite": "worktree 1118/1118; clean archive head 1106/1118 vs base 1098/1110 (the same 12 git-history calibration tests)",
+          "eslint": "0/0 (errors 20 = 20 identical, warnings 622 = 622, added 0)",
+          "locales": "4/4 (no locale file changed)",
+          "export": "iOS + Android EXIT=0, 0 files differing",
+          "frozen_install": "yes (exit 0, lock unchanged, clean-clone export EXIT=0)",
+          "firebase": "absent (tree 0, commits 0, history 0)",
+          "sk_live": "0",
+          "builds": "ios 178c515e buildNumber 35 (TestFlight submission ab08739f FINISHED); android apk d5b832a1 versionCode 35 sha256 82612835F0FC74D4153E7742F9DB0CFCC6068886FBC70CD23ADBE5982D1D6CD4; android aab e60b56b4 versionCode 35 sha256 49E583765D296248EABC7D666598B5855200A71D0DBD084DAF2E1A479B5D1236; commit 3f62d384 all three; profile staging / staging-aab, EAS env preview (staging) with EAS_SECRET_GOOGLE_SERVICES resolved",
+          "device_run_3": "104 rows (99 consolidated + 5 BUILD-35)"
+        },
+        "dependencies_added": "none (package.json / yarn.lock unchanged)",
+        "open_questions": [
+          "OQ-B35-1",
+          "OQ-B35-2",
+          "OQ-B35-3",
+          "OQ-B35-4",
+          "OQ-B35-5",
+          "OQ-B35-6",
+          "OQ-B35-7",
+          "OQ-B35-8"
+        ],
+        "declared_deviations": 20,
+        "track_pointers": "D and AE asserted, unchanged (D-LEDGER-POINTERS-1); the STORE-READY node as found (BUILD-35) and the D-14 node (D-14-ACCEPT) unchanged",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-35-20261029/TASK_RECORD_JF027_BUILD_35.md",
+        "record_sha256": "97DA88388495BB97E3D390D4C5E7523F96B22E75DFEDDA4A97E002BE70A4C0B7",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-35-20261029/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 123 (light) next (-> BUILD-35-ACCEPT); device run 3 in parallel on the build-35 artefacts",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -146252,6 +146335,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 122 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-122 verdict PASS on JF027-D-14-R1 (Mobile 2863d382); the D-14 node only (D-LEDGER-POINTERS-1), every pointer and the execution checkpoint kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-206."
+    },
+    {
+      "at": "2026-10-29T15:56:18.000Z",
+      "kind": "JF027_BUILD_35_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (BUILD-35 brief; D-OQ-B35-1 Owner in session; pending-record D-D14-OWNER-ACCEPTANCE / D-OQ-R122-1; 0 sub-agents)",
+      "reason": "JF027-BUILD-35: Mobile prep commits + build 35 (D-OQ-R121-1, D-OQ-R122-1, D-OQ-D14R1-2, D-OQ-B35-1; pending-record) at d12 3f62d384 (D-14-R1 head 2863d382 + 4 commits, 0 sub-agents, not pushed): R121-2 SYSTEM_ALERT_WINDOW blocked (6); R122-1 rule 4a in the filter sheet (a type outside the preference replaces the selection); R122-2 the \"Ilgi alanlarim\" row resets the types only. Proof (counted once, machine idle): ui_d14 13/13; rows r119 + d14r1 + r122 + b35 35/35; SRR1 r117 + srr1 29/29; D-13 147/148 (MN8 carried); D-12 48/48; fails-before b35 rows 0/3 at 2863d382; units base 0/8, head 8/8; release aapt of 2863d382 lists SYSTEM_ALERT_WINDOW (blocked 5/6 absent, FAIL) = 3/3 commits; SAW release aapt of the head: blocked 6/6 absent, SYSTEM_ALERT_WINDOW absent, expected 11/11 + legacy pair maxSdk 32 (re-run after a JVM crash); EAS APK 35 the same (PASS); AAB manifest 0; emulator API 36 PASS (no prompt, MediaStore 0 -> 1), API 31 PASS (one prompt, MediaStore 1 -> 2) = 2/2; suite worktree 1118/1118; clean archive head 1106/1118 vs base 1098/1110 (the same 12 git-history calibration tests); ESLint 0/0 (errors 20 = 20 identical, warnings 622 = 622, added 0); locales 4/4 (no locale file changed); frozen yes (exit 0, lock unchanged, clean-clone export EXIT=0); export iOS + Android EXIT=0, 0 files differing. Builds: ios 178c515e buildNumber 35 (TestFlight submission ab08739f FINISHED); android apk d5b832a1 versionCode 35 sha256 82612835F0FC74D4153E7742F9DB0CFCC6068886FBC70CD23ADBE5982D1D6CD4; android aab e60b56b4 versionCode 35 sha256 49E583765D296248EABC7D666598B5855200A71D0DBD084DAF2E1A479B5D1236; commit 3f62d384 all three; profile staging / staging-aab, EAS env preview (staging) with EAS_SECRET_GOOGLE_SERVICES resolved. Device run 3 104 rows (99 consolidated + 5 BUILD-35). 20 declared deviations, OQ-B35-1..8. New node BUILD-35 +done, IMPLEMENTED · awaiting review 123, pointer REVIEW-123; the STORE-READY and D-14 nodes, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-206."
     }
   ],
   "delegated_decision_policy": {
@@ -279941,6 +280034,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 122 of JF027-D-14-R1 at Mobile 2863d382: PASS; D-14 node pointer D-14-ACCEPT; execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review122-20261029/INDEPENDENT_REVIEW_122.md"
+    },
+    {
+      "at": "2026-10-29T15:56:18.000Z",
+      "previous": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "current": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "BUILD-35 implemented (Mobile d12 3f62d384, build 35 iOS / APK / AAB; IMPLEMENTED · awaiting review 123; node pointer REVIEW-123); execution checkpoint, track pointers, the STORE-READY and D-14 nodes unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-35-20261029/TASK_RECORD_JF027_BUILD_35.md"
     }
   ],
   "next_checkpoint": {
@@ -299072,5 +299173,6 @@
   "updated_at_before_20261028_d_14_r1": "2026-10-28T19:41:57.000Z",
   "updated_at_before_20261029_review121": "2026-10-28T23:06:29.000Z",
   "updated_at_before_20261029_records_4": "2026-10-29T07:50:55.000Z",
-  "updated_at_before_20261029_review122": "2026-10-29T09:35:25.000Z"
+  "updated_at_before_20261029_review122": "2026-10-29T09:35:25.000Z",
+  "updated_at_before_20261029_build_35": "2026-10-29T11:05:58.000Z"
 }
