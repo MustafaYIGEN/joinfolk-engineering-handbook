@@ -85154,6 +85154,26 @@
         "TRIAGE.md": "4AD792313310FFE3DA8E18A9C707EBF0AA52A6C5A2330DFA9735BCA7E43AD9DC"
       },
       "limitations": "implementer self-check; review 124 pending; launch on the phone = Owner confirmation; Android APK / AAB after it; PRODUCTION NOT_APPLIED for migrations 121-206"
+    },
+    {
+      "evidence_id": "EV-JF027-BUILD35-REVIEW124-20261029",
+      "class": "INDEPENDENT_REVIEW+OWN_STACK_ROWS+OWN_REVIEWER_ROWS+FAILS_BEFORE+EMULATOR_ROWS+BUILD36_ARTEFACTS+LEDGER_DRYRUN_CHECK",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review124-20261029/INDEPENDENT_REVIEW_124.md",
+      "sha256": "1CD65290B320A62FBD8CCB07276A068E5F5A0DCD7F0D0667CA6974698E26F076",
+      "observed_at": "2026-10-29T22:09:39.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review124-20261029/scripts (port_r124.py, db_chain_r124.sh, bringup_r124.sh, run_chain_r124.sh, ui_r124_rows.body.mjs, make_ui_r124.py, units_b35c_r124.sh, aab_manifest_r124.py, ipa_keys_r124.py, eas_submission_status_r124.py, device_run_3_check_r124.py, emulator_plant_r124.sh, adb_r124.sh, tally_r124.py, verdict_r124.py, ledger_review124.py) C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review124-20261029/logs and C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review124-20261029/h-out/logs",
+      "exit_code": 0,
+      "scope": "JF027-BUILD-35 + crash fix at Mobile 85bd1388 (2863d382 + 5 commits) in the reviewer clone C:/dev/jf-review-124; build 36 artefacts (EAS read only); own disposable stack r124-* on Platform 0619e58a (stopped, not removed); p9-platform and spw-web read only; other stacks not touched; emulators read-only",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_124.md": "1B63482238993DC0D39182FBAD86D5ED69C0DEB94FCF623955DC6DD86A78CACE",
+        "VERDICT_R124.json": "C294F38AA639041615439A6909EAC6B71BFDF2BF49BEE22F7977ED72682A5B91",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "web rows on the web export of the clone; emulator rows on an own release x86_64 build of 85bd138 (versionCode 1, local stack), not the EAS APK; AAB read with an own proto decoder (bundletool download refused); no physical device (device run 3 is the Owner's); no macOS; EAS read-only (build:view, submission status), no env values recorded"
     }
   ],
   "source_references": [
@@ -85646,7 +85666,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
-  "updated_at": "2026-10-29T17:02:08.000Z",
+  "updated_at": "2026-10-29T22:09:39.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -85974,5 +85994,6 @@
   "updated_at_before_20261029_records_4": "2026-10-29T07:50:55.000Z",
   "updated_at_before_20261029_review122": "2026-10-29T09:35:25.000Z",
   "updated_at_before_20261029_build_35": "2026-10-29T11:05:58.000Z",
-  "updated_at_before_20261029_b35c": "2026-10-29T15:56:18.000Z"
+  "updated_at_before_20261029_b35c": "2026-10-29T15:56:18.000Z",
+  "updated_at_before_20261029_review124": "2026-10-29T17:02:08.000Z"
 }

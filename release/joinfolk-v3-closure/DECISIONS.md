@@ -8270,3 +8270,16 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
 - Findings: R122-1 (proposed P3): rule 4a not applied in the filter sheet: a type tapped outside the preference from the default is added to the 20 preference types (A/B/C + D listed, not only D); R122-2 (proposed P4): the İlgi alanlarım row resets the whole filter (dates too; wipes a no-preference user's own chip + date), not the type dimension only
 - Open questions: OQ-R122-1 (Owner): keep R122-1 at P3 (fix-or-carry; the sheet shows the preference types ticked) or raise to P2 (the ruling names the filter sheet; D-14-R2 before acceptance)?
 - D-14 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE (node +review-122); D-14 node pointer -> D-14-ACCEPT. No Owner acceptance; task status, accepted heads, G6, the execution checkpoint and every track / global pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.
+
+## D-027-BUILD35-REVIEW124 (verdict note, not an Owner decision; D track, BUILD-35 node pointer; 2026-10-29T22:09:39.000Z)
+
+- Independent review 124 of JF027-BUILD-35 + crash fix (Mobile 85bd1388 = 2863d382 + 5 commits; build 36): **PASS**.
+- Report: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review124-20261029/INDEPENDENT_REVIEW_124.md
+- Report SHA-256:
+  1CD65290B320A62FBD8CCB07276A068E5F5A0DCD7F0D0667CA6974698E26F076
+- Findings: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review124-20261029/FINDINGS_124.md
+- Findings SHA-256:
+  1B63482238993DC0D39182FBAD86D5ED69C0DEB94FCF623955DC6DD86A78CACE
+- Findings: R124-1 (proposed P3): scripts/store/check_permissions.mjs main() builds the app.json base for 6 keys while PURPOSE_KEYS is 8: the committed release store proof reports IOS FAIL on 85bd138 for both NSReminders keys (the app and ipa are right); R124-2 (proposed P3): DEVICE_RUN_3.md: no per-row platform (file rule "iOS unless Android", 86 rows name none, none "both"), Steps "—" in 28 rows, still build 35 / JF-DR3; R124-3 (proposed P4): stale texts: packet line 15 "6 keys" (now 8); store-ready.test.mjs:9 "reminders off"
+- Open questions: OQ-R124-1 (Owner): R124-1 - fix before the store submission (P3, carried to the next Mobile pass) or before BUILD-35-ACCEPT (raise to P2 -> BUILD-35-R1)? | OQ-R124-2 (Owner): R124-2 - correct DEVICE_RUN_3.md (platform column, 28 steps, build 36 / JoinFolkTest1) before device run 3 starts?
+- BUILD-35 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE (node +review-124); BUILD-35 node pointer -> BUILD-35-ACCEPT. No Owner acceptance; task status, accepted heads, G6, the execution checkpoint and every track / global pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.

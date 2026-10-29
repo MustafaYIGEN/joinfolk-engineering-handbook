@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-29T17:02:08.000Z",
+  "updated_at": "2026-10-29T22:09:39.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34367,6 +34367,13 @@
           "status": "OPEN",
           "reason": "JF027-BUILD-35-CRASH: iOS build 35 aborted at launch; device log RCTFatalException ExpoCalendar.MissingCalendarPListValueException (expo-calendar OnCreate reads the reminders permission; remindersPermission false removed NSReminders*); expo-updates ErrorRecovery re-raised it. Fix d12 85bd1388 = 3f62d384 + 1 (B35C-FIX-REMINDERS-KEY; D-OQ-B35C-1 / D-OQ-B35C-2, pending-record): reminders purpose string restored x4, store proof 8 keys, tests +2. Builds: iOS 59badfc3 buildNumber 36 (staging / preview) FINISHED, TestFlight submission d5831097 FINISHED; Android APK / AAB versionCode 36 pending the Owner's launch confirmation. Node BUILD-35 +crash-fix, IMPLEMENTED · awaiting review 124, pointer REVIEW-124; other nodes, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-35-crash-20261029/TASK_RECORD_JF027_BUILD_35_CRASH.md"
+        },
+        {
+          "at": "2026-10-29T22:09:39.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 124 of JF027-BUILD-35 + crash fix (Mobile 85bd1388): PASS. P1 0 / P2 0 / P3 2 (R124-1 store proof main() base map 6 keys -> false IOS FAIL; R124-2 DEVICE_RUN_3 platform / steps / build refs) / P4 1 (R124-3 stale texts); batteries equal BUILD-35, emulator API 36 + API 31 save PASS, build 36 artefacts staging-only BUILD-35 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; BUILD-35 node pointer -> BUILD-35-ACCEPT; track / global pointers and the execution checkpoint unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review124-20261029/INDEPENDENT_REVIEW_124.md"
         }
       ],
       "execution_subgates": [
@@ -62354,9 +62361,9 @@
         "at": "2026-10-29T15:56:18.000Z",
         "date": "2026-10-29",
         "packet": "JF027-BUILD-35 (D track; Mobile prep commits R121-2 / R122-1 / R122-2 + build 35)",
-        "node": "BUILD-35 +done +crash-fix",
-        "status": "IMPLEMENTED · awaiting review 124",
-        "pointer": "REVIEW-124",
+        "node": "BUILD-35 +done +crash-fix +review-124",
+        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer": "BUILD-35-ACCEPT",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/BUILD-35.md (sha256 1819EBBFE5257488C826836EF2F2760DCE1ACF07A0AE8B2EFDD66C734CC157E3)",
         "rulings": "D-OQ-R121-1, D-OQ-D14R1-2 (recorded); D-D14-OWNER-ACCEPTANCE, D-OQ-R122-1 pending-record (RECORDS-5), binding as the brief states; D-OQ-B35-1 (Owner, in session: builds use EAS profile staging / environment preview = staging; EAS_SECRET_GOOGLE_SERVICES uploaded to preview by path; the production environment not read or changed after the ruling) to be recorded",
@@ -62455,7 +62462,74 @@
         },
         "status_before_20261029_b35c": "IMPLEMENTED · awaiting review 123",
         "pointer_before_20261029_b35c": "REVIEW-123",
-        "node_before_20261029_b35c": "BUILD-35 +done"
+        "node_before_20261029_b35c": "BUILD-35 +done",
+        "node_before_20261029_review124": "BUILD-35 +done +crash-fix",
+        "status_before_20261029_review124": "IMPLEMENTED · awaiting review 124",
+        "pointer_before_20261029_review124": "REVIEW-124",
+        "reviewed_in_review124_20261029_review124": {
+          "at": "2026-10-29T22:09:39.000Z",
+          "verdict": "PASS",
+          "repair_items": [],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review124-20261029/INDEPENDENT_REVIEW_124.md",
+          "report_sha256": "1CD65290B320A62FBD8CCB07276A068E5F5A0DCD7F0D0667CA6974698E26F076",
+          "next": "BUILD-35-ACCEPT",
+          "see": "build_35_independent_review124_20261029_review124"
+        }
+      },
+      "build_35_independent_review124_20261029_review124": {
+        "at": "2026-10-29T22:09:39.000Z",
+        "date": "2026-10-29",
+        "packet": "JF027-REVIEW-124 (D track, Mobile; independent light review of JF027-BUILD-35 + BUILD-35-CRASH, build 36)",
+        "node": "+review-124",
+        "review": "independent light review 124 of JF027-BUILD-35 + crash fix at Mobile 85bd1388 (2863d382 + 5 commits) on Platform 0619e58a (DB 206, own stack r124-*), build 36 EAS artefacts 59badfc3 / 05e45965 / f073babc read only; Step 0 rulings pending-record as the brief states (D-D14-OWNER-ACCEPTANCE, D-OQ-R122-1, D-OQ-B35-1, D-OQ-B35C-1/2, RECORDS-5); the Owner confirmed build 36 launches on the iPhone",
+        "brief": "C:/dev/jf-briefs/REVIEW-124.md (sha256 9AE449D51E289EB5DE1B5F3C5810A07451BE6AD8A35BB8E9E93E095DF5CE9080)",
+        "record_reviewed": [
+          "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-35-20261029/TASK_RECORD_JF027_BUILD_35.md (sha256 97DA88388495BB97E3D390D4C5E7523F96B22E75DFEDDA4A97E002BE70A4C0B7)",
+          "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-35-crash-20261029/TASK_RECORD_JF027_BUILD_35_CRASH.md (sha256 8CB257CD175E61BFFE4DDF541FB8E431CBA51BFC277E77A77ECE455084AA5EAA)"
+        ],
+        "record_evidence_sha256": [
+          "381600C8DC41895F0CFB947085DD1D082B438F9873CB9B97B8E141974DC1FFE6 (build-35-20261029/SHA256_EVIDENCE.txt)",
+          "9446A5AA38DE9463E30428EDC90FA1C0418D78A1189ADB8A0A89F4CC1383AA90 (build-35-crash-20261029/SHA256_EVIDENCE.txt)"
+        ],
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review124-20261029/INDEPENDENT_REVIEW_124.md",
+        "report_sha256": "1CD65290B320A62FBD8CCB07276A068E5F5A0DCD7F0D0667CA6974698E26F076",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review124-20261029/FINDINGS_124.md",
+        "findings_sha256": "1B63482238993DC0D39182FBAD86D5ED69C0DEB94FCF623955DC6DD86A78CACE",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review124-20261029",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of BUILD-35, BUILD-35-CRASH or reviews 121 / 122; 0 sub-agents; procedural AI-session independence, not an external professional audit",
+        "verdict": "PASS",
+        "repair_items": [],
+        "findings": [
+          {
+            "id": "R124-1",
+            "proposed_rating": "P3",
+            "title": "scripts/store/check_permissions.mjs main() builds the app.json base for 6 keys while PURPOSE_KEYS is 8: the committed release store proof reports IOS FAIL on 85bd138 for both NSReminders keys (the app and ipa are right)"
+          },
+          {
+            "id": "R124-2",
+            "proposed_rating": "P3",
+            "title": "DEVICE_RUN_3.md: no per-row platform (file rule \"iOS unless Android\", 86 rows name none, none \"both\"), Steps \"—\" in 28 rows, still build 35 / JF-DR3"
+          },
+          {
+            "id": "R124-3",
+            "proposed_rating": "P4",
+            "title": "stale texts: packet line 15 \"6 keys\" (now 8); store-ready.test.mjs:9 \"reminders off\""
+          }
+        ],
+        "open_questions": [
+          "OQ-R124-1 (Owner): R124-1 - fix before the store submission (P3, carried to the next Mobile pass) or before BUILD-35-ACCEPT (raise to P2 -> BUILD-35-R1)?",
+          "OQ-R124-2 (Owner): R124-2 - correct DEVICE_RUN_3.md (platform column, 28 steps, build 36 / JoinFolkTest1) before device run 3 starts?"
+        ],
+        "bridge": "BRIDGE in the session report (final message of the review session)",
+        "stacks": "r124-* stopped, not removed",
+        "item_states": {
+          "BUILD-35": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE"
+        },
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-206"
       }
     },
     {
@@ -146393,6 +146467,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (BUILD-35-CRASH brief; D-OQ-B35C-1 / -2 Owner in session; 0 sub-agents)",
       "reason": "JF027-BUILD-35-CRASH: iOS build 35 aborted at launch; device log RCTFatalException ExpoCalendar.MissingCalendarPListValueException (expo-calendar OnCreate reads the reminders permission; remindersPermission false removed NSReminders*); expo-updates ErrorRecovery re-raised it. Fix d12 85bd1388 = 3f62d384 + 1 (B35C-FIX-REMINDERS-KEY; D-OQ-B35C-1 / D-OQ-B35C-2, pending-record): reminders purpose string restored x4, store proof 8 keys, tests +2. Builds: iOS 59badfc3 buildNumber 36 (staging / preview) FINISHED, TestFlight submission d5831097 FINISHED; Android APK / AAB versionCode 36 pending the Owner's launch confirmation. Node BUILD-35 +crash-fix, IMPLEMENTED · awaiting review 124, pointer REVIEW-124; other nodes, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-206."
+    },
+    {
+      "at": "2026-10-29T22:09:39.000Z",
+      "kind": "JF027_BUILD35_REVIEW124_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 124 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-124 verdict PASS on JF027-BUILD-35 + crash fix (Mobile 85bd1388); the BUILD-35 node only (D-LEDGER-POINTERS-1), every pointer and the execution checkpoint kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-206."
     }
   ],
   "delegated_decision_policy": {
@@ -170087,6 +170171,31 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review122-20261029/INDEPENDENT_REVIEW_122.md"
+    },
+    {
+      "id": "D-027-BUILD35-REVIEW124",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "at": "2026-10-29T22:09:39.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "D",
+      "findings": [
+        {
+          "id": "R124-1",
+          "proposed_rating": "P3",
+          "title": "scripts/store/check_permissions.mjs main() builds the app.json base for 6 keys while PURPOSE_KEYS is 8: the committed release store proof reports IOS FAIL on 85bd138 for both NSReminders keys (the app and ipa are right)"
+        },
+        {
+          "id": "R124-2",
+          "proposed_rating": "P3",
+          "title": "DEVICE_RUN_3.md: no per-row platform (file rule \"iOS unless Android\", 86 rows name none, none \"both\"), Steps \"—\" in 28 rows, still build 35 / JF-DR3"
+        },
+        {
+          "id": "R124-3",
+          "proposed_rating": "P4",
+          "title": "stale texts: packet line 15 \"6 keys\" (now 8); store-ready.test.mjs:9 \"reminders off\""
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review124-20261029/INDEPENDENT_REVIEW_124.md"
     }
   ],
   "scope_dispositions": [
@@ -280098,6 +280207,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "BUILD-35 +crash-fix (Mobile d12 85bd1388; IMPLEMENTED · awaiting review 124; node pointer REVIEW-124); execution checkpoint and track pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-35-crash-20261029/TASK_RECORD_JF027_BUILD_35_CRASH.md"
+    },
+    {
+      "at": "2026-10-29T22:09:39.000Z",
+      "previous": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "current": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 124 of JF027-BUILD-35 + crash fix at Mobile 85bd1388: PASS; BUILD-35 node pointer BUILD-35-ACCEPT; execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review124-20261029/INDEPENDENT_REVIEW_124.md"
     }
   ],
   "next_checkpoint": {
@@ -299231,5 +299348,6 @@
   "updated_at_before_20261029_records_4": "2026-10-29T07:50:55.000Z",
   "updated_at_before_20261029_review122": "2026-10-29T09:35:25.000Z",
   "updated_at_before_20261029_build_35": "2026-10-29T11:05:58.000Z",
-  "updated_at_before_20261029_b35c": "2026-10-29T15:56:18.000Z"
+  "updated_at_before_20261029_b35c": "2026-10-29T15:56:18.000Z",
+  "updated_at_before_20261029_review124": "2026-10-29T17:02:08.000Z"
 }

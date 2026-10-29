@@ -5532,3 +5532,16 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Mobile d12 85bd1388 = 3f62d384 + 1 (B35C-FIX-REMINDERS-KEY; not pushed): reminders string restored x4 (D-OQ-B35C-2), store proof 8 keys, tests +2.
 - Builds: iOS 59badfc3 buildNumber 36 (staging / preview) FINISHED, TestFlight submission d5831097 FINISHED; Android APK / AAB versionCode 36 pending the Owner's launch confirmation.
 - Node BUILD-35 +crash-fix IMPLEMENTED · awaiting review 124, pointer REVIEW-124 (review 124 supersedes 123). Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-35-crash-20261029/TASK_RECORD_JF027_BUILD_35_CRASH.md (SHA-256 8CB257CD175E61BFFE4DDF541FB8E431CBA51BFC277E77A77ECE455084AA5EAA). PRODUCTION NOT_APPLIED for migrations 121-206.
+
+# HANDOFF - JF-CLOSE-027 independent review 124 of JF027-BUILD-35 + crash fix (D track, 2026-10-29)
+
+- Verdict: PASS. P1 0 / P2 0 / P3 2 (R124-1 store proof main() base map 6 keys -> false IOS FAIL; R124-2 DEVICE_RUN_3 platform / steps / build refs) / P4 1 (R124-3 stale texts); batteries equal BUILD-35, emulator API 36 + API 31 save PASS, build 36 artefacts staging-only BUILD-35 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE.
+- R124-1 (proposed P3): scripts/store/check_permissions.mjs main() builds the app.json base for 6 keys while PURPOSE_KEYS is 8: the committed release store proof reports IOS FAIL on 85bd138 for both NSReminders keys (the app and ipa are right)
+- R124-2 (proposed P3): DEVICE_RUN_3.md: no per-row platform (file rule "iOS unless Android", 86 rows name none, none "both"), Steps "—" in 28 rows, still build 35 / JF-DR3
+- R124-3 (proposed P4): stale texts: packet line 15 "6 keys" (now 8); store-ready.test.mjs:9 "reminders off"
+- Open questions: OQ-R124-1 (Owner): R124-1 - fix before the store submission (P3, carried to the next Mobile pass) or before BUILD-35-ACCEPT (raise to P2 -> BUILD-35-R1)? | OQ-R124-2 (Owner): R124-2 - correct DEVICE_RUN_3.md (platform column, 28 steps, build 36 / JoinFolkTest1) before device run 3 starts?
+- Next on the BUILD-35 node: BUILD-35-ACCEPT: Owner acceptance of JF027-BUILD-35 (+ crash fix) at Mobile 85bd1388 and device run 3 on build 36 (review 124 PASS: P1 0 / P2 0 / P3 2 (R124-1 store proof main() base map 6 keys -> false IOS FAIL; R124-2 DEVICE_RUN_3 platform / steps / build refs) / P4 1 (R124-3 stale texts); batteries equal BUILD-35, emulator API 36 + API 31 save PASS, build 36 artefacts staging-only). PRODUCTION NOT_APPLIED for migrations 121-206.
+- Report: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review124-20261029/INDEPENDENT_REVIEW_124.md
+- Report SHA-256:
+  1CD65290B320A62FBD8CCB07276A068E5F5A0DCD7F0D0667CA6974698E26F076
+- Evidence: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review124-20261029
