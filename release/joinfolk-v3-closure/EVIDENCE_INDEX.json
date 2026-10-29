@@ -85096,6 +85096,26 @@
         "SHA256_EVIDENCE.txt": "written after this record"
       },
       "limitations": "records session; file reads, quoting and hashing only; no database, no Docker, no proof chain; read-only on every code repository; PRODUCTION NOT_APPLIED for migrations 121–206"
+    },
+    {
+      "evidence_id": "EV-JF027-D14-REVIEW122-20261029",
+      "class": "INDEPENDENT_REVIEW+OWN_STACK_ROWS+OWN_REVIEWER_ROWS+FAILS_BEFORE+LEDGER_DRYRUN_CHECK",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review122-20261029/INDEPENDENT_REVIEW_122.md",
+      "sha256": "AC3FADF86F4E0D0AF45CC86678E541D3D57F35C0DC6F9648BF4DE57D12CFC687",
+      "observed_at": "2026-10-29T11:05:58.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review122-20261029/scripts (port_r122.py, db_chain_r122.sh, bringup_r122.sh, run_chain_r122.sh, ui_r122_rows.part.mjs, make_ui_r122.py, colour_delta_r122.py, tally_r122.py, ledger_review122.py) C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review122-20261029/logs and C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review122-20261029/h-out/logs",
+      "exit_code": 0,
+      "scope": "JF027-D-14-R1 at Mobile 2863d382 (4bb5d821 + 4 commits); own disposable stack r122-* on Platform 0619e58a (stopped, not removed); d12-mobile, p9-platform and spw-web read only; the d13-* and r121-* stacks not touched",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_122.md": "CB702A7BE75C0B0061E9DAE85662033EBB49C3A6E0B9D021DA33B32DBD77E3EF",
+        "VERDICT_R122.json": "1495D02110698F85DDA85F1180E2914C3BC114858154769E3335B2AF43337037",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "web rows on the web export of the clone; no device / emulator run (no native change); deletion server call intercepted (accepted); no macOS; attempt 1 refused at the reviewer's own fixture guard before any battery, attempt 2 counted"
     }
   ],
   "source_references": [
@@ -85588,7 +85608,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
-  "updated_at": "2026-10-29T09:35:25.000Z",
+  "updated_at": "2026-10-29T11:05:58.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -85913,5 +85933,6 @@
   "updated_at_before_20261028_store_ready_r1": "2026-10-28T17:25:49.000Z",
   "updated_at_before_20261028_d_14_r1": "2026-10-28T19:41:57.000Z",
   "updated_at_before_20261029_review121": "2026-10-28T23:06:29.000Z",
-  "updated_at_before_20261029_records_4": "2026-10-29T07:50:55.000Z"
+  "updated_at_before_20261029_records_4": "2026-10-29T07:50:55.000Z",
+  "updated_at_before_20261029_review122": "2026-10-29T09:35:25.000Z"
 }

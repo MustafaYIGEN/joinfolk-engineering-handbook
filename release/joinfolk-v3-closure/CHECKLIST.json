@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-29T09:35:25.000Z",
+  "updated_at": "2026-10-29T11:05:58.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34346,6 +34346,13 @@
           "status": "OPEN",
           "reason": "JF027-RECORDS-4 recorded (43 Owner decisions; D-OQ-R116-1..3 answered, -4 open): S-PW-R3 + S-PW-R3-R1 ACCEPTED (Owner) at Web spw d1d4224 (Packet C Web head, supersedes d32e64f7); STORE-READY + STORE-READY-R1 ACCEPTED (Owner) at Mobile d12 4bb5d821 (D-14 underneath not accepted); G6 -> D-G6-MINIMUMS-20 (Web d1d4224; Mobile d8e98ad6 until D-14-ACCEPT; NOT_DONE); ratings 117-121, OQ answers, D-INTERESTS-1, D-LEDGER-DRYRUN-1, D-TEST-PORTS-1, D-MACHINE-IDLE-1, harness edits; HEADS / LAWYER_QUESTIONS (1-7) / OWNER_ITEMS; node RECORDS-4; every track / global pointer unchanged; task status unchanged; PRODUCTION NOT_APPLIED for migrations 121–206.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-4-20261029/TASK_RECORD_JF027_RECORDS_4.md"
+        },
+        {
+          "at": "2026-10-29T11:05:58.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 122 of JF027-D-14-R1 (Mobile 2863d382): PASS. R119-1..8 repaired at 2863d382 on the Keşfet row (tap D -> only D, row reset, key untouched, Tümü clears, no-preference as D-13; fails-before on 4bb5d821), deletion clears both keys, toast, counts; batteries counted once as expected (PU2 pass); P3 x1 (rule 4a not applied to the filter sheet's type taps; P2 open to the Owner, OQ-R122-1), P4 x1 (row resets the whole filter) D-14 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; D-14 node pointer -> D-14-ACCEPT; track / global pointers and the execution checkpoint unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review122-20261029/INDEPENDENT_REVIEW_122.md"
         }
       ],
       "execution_subgates": [
@@ -61752,9 +61759,9 @@
         "at": "2026-10-28T13:44:12.000Z",
         "date": "2026-10-28",
         "packet": "JF027-D-14 (D track; Mobile first-run interest selection, D-INTERESTS-1)",
-        "node": "D-14 +done +review-119 +d-14-r1",
-        "status": "REPAIRED · awaiting review 122",
-        "pointer": "REVIEW-122",
+        "node": "D-14 +done +review-119 +d-14-r1 +review-122",
+        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer": "D-14-ACCEPT",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/D-14.md (sha256 FCAFB4326C6935CB390CAFA475331CE972FD803E5DD4346AE0EE7358DAC4FB23)",
         "ruling": "D-INTERESTS-1 pending-record (RECORDS-4): C:/dev/jf-briefs/D-INTERESTS-1.md (sha256 E88FCA3688F87BC49311C9B4C982AD62DA2C68193316211FE7648164FCA99157); rules 1-10 quoted in the record",
@@ -61847,6 +61854,18 @@
           "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-14-r1-20261028/TASK_RECORD_JF027_D14_R1.md",
           "record_sha256": "2B78C33260A53FF052846BC44386C39D6670D2D4EC9789EEEB93F5F247009178",
           "detail_node": "d_14_r1_20261028_d_14_r1"
+        },
+        "node_before_20261029_review122": "D-14 +done +review-119 +d-14-r1",
+        "status_before_20261029_review122": "REPAIRED · awaiting review 122",
+        "pointer_before_20261029_review122": "REVIEW-122",
+        "reviewed_in_review122_20261029_review122": {
+          "at": "2026-10-29T11:05:58.000Z",
+          "verdict": "PASS",
+          "repair_items": [],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review122-20261029/INDEPENDENT_REVIEW_122.md",
+          "report_sha256": "AC3FADF86F4E0D0AF45CC86678E541D3D57F35C0DC6F9648BF4DE57D12CFC687",
+          "next": "D-14-ACCEPT",
+          "see": "d_14_independent_review122_20261029_review122"
         }
       },
       "d_14_independent_review119_20261028_review119": {
@@ -62273,6 +62292,49 @@
         },
         "dry_run_rule": "D-LEDGER-DRYRUN-1: live write byte-equal to the dry run (record included)",
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-4-20261029"
+      },
+      "d_14_independent_review122_20261029_review122": {
+        "at": "2026-10-29T11:05:58.000Z",
+        "date": "2026-10-29",
+        "packet": "JF027-REVIEW-122 (D track, Mobile; independent review of JF027-D-14-R1)",
+        "node": "+review-122",
+        "review": "independent review 122 of JF027-D-14-R1 at Mobile 2863d382 (4bb5d821 + 4 commits) on Platform 0619e58a (DB 206, own stack r122-*) against the REVIEW-122 Step 0 rulings (D-R119-RATINGS, D-OQ-R119-1 rule 4a, D-OQ-R119-2, R119-3, R119-4; pending-record) and Owner answers (OQ-D14R1-1..3)",
+        "brief": "C:/dev/jf-briefs/REVIEW-122.md (sha256 74F266FE0A0E2BCDB9AA5B02B073D20F8D445FB1A2CE7CA296D9BA786F6BD5EF)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-14-r1-20261028/TASK_RECORD_JF027_D14_R1.md (sha256 2B78C33260A53FF052846BC44386C39D6670D2D4EC9789EEEB93F5F247009178)",
+        "record_evidence_sha256": "0B49242B27A4ABADC1B3745C379989849DDBFC9316040F0E1E9481E941B4B37A (d-14-r1-20261028/SHA256_EVIDENCE.txt)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review122-20261029/INDEPENDENT_REVIEW_122.md",
+        "report_sha256": "AC3FADF86F4E0D0AF45CC86678E541D3D57F35C0DC6F9648BF4DE57D12CFC687",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review122-20261029/FINDINGS_122.md",
+        "findings_sha256": "CB702A7BE75C0B0061E9DAE85662033EBB49C3A6E0B9D021DA33B32DBD77E3EF",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review122-20261029",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of D-14, D-14-R1, STORE-READY-R1 or reviews 119 / 121; 0 sub-agents; procedural AI-session independence, not an external professional audit",
+        "verdict": "PASS",
+        "repair_items": [],
+        "findings": [
+          {
+            "id": "R122-1",
+            "proposed_rating": "P3",
+            "title": "rule 4a not applied in the filter sheet: a type tapped outside the preference from the default is added to the 20 preference types (A/B/C + D listed, not only D)"
+          },
+          {
+            "id": "R122-2",
+            "proposed_rating": "P4",
+            "title": "the İlgi alanlarım row resets the whole filter (dates too; wipes a no-preference user's own chip + date), not the type dimension only"
+          }
+        ],
+        "open_questions": [
+          "OQ-R122-1 (Owner): keep R122-1 at P3 (fix-or-carry; the sheet shows the preference types ticked) or raise to P2 (the ruling names the filter sheet; D-14-R2 before acceptance)?"
+        ],
+        "bridge": "BRIDGE in the session report (final message of the review session)",
+        "stacks": "r122-* stopped, not removed",
+        "item_states": {
+          "D-14": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE"
+        },
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-206"
       }
     },
     {
@@ -146180,6 +146242,16 @@
       "change_request": "none",
       "authority": "OWNER_EXPLICIT_MESSAGE (RECORDS-4 brief, RECORDS SESSION): D-SPW-R3-OWNER-ACCEPTANCE, D-STORE-READY-OWNER-ACCEPTANCE, D-G6-MINIMUMS-20, D-R117-RATINGS, D-R118-RATINGS, D-R119-RATINGS, D-R120-RATINGS, D-R121-RATINGS, D-OQ-SPW3-1, D-OQ-SPW3-2b, D-OQ-SPW3-3, D-ORG-TERMS-HIDDEN-1, D-OQ-SPW3-6, D-OQ-SPW3-7, D-OQ-SPW3-8, D-OQ-SPW3-9, D-OQ-SPW3-10, D-OQ-SPW3-11, D-OQ-R118-1, D-OQ-R118-2, D-OQ-R118-3, D-OQ-R120-1, D-OQ-R120-2, D-OQ-R117-1, D-OQ-R117-2, D-OQ-R119-1, D-OQ-R119-2, D-OQ-R121-1, D-OQ-D14R1-1, D-OQ-D14R1-2, D-OQ-D14R1-3, D-OQ-SRR1-2, D-OQ-SRR1-7, D-INTERESTS-1, D-LEDGER-DRYRUN-1, D-TEST-PORTS-1, D-MACHINE-IDLE-1, H-R117-2, H-R117-5, H-R117-6, H-D14-2, H-R119-EDITS, H-R121-EDITS",
       "reason": "S-PW-R3 Owner acceptance (web_accepted_head on the S-PW node d32e64f7 -> d1d4224, before-copied) and STORE-READY Owner acceptance (new mobile_accepted_head leaf on the STORE-READY node); G6 proof leaf Web part per D-G6-MINIMUMS-20 (the only G6 proof change) + amendment leaf; D-OQ-R116-1..4 answered in place (before-copies); superseded / note leaves on D-G6-MINIMUMS-19, D-STORE-READY-2, D-SPW-OWNER-ACCEPTANCE, D-D13-OWNER-ACCEPTANCE; verified notes on 2 already-recorded ids; new node records_4_20261029_records_4; accepted_in notes; pointers and execution_checkpoint unchanged; no task status change; PRODUCTION NOT_APPLIED for migrations 121–206."
+    },
+    {
+      "at": "2026-10-29T11:05:58.000Z",
+      "kind": "JF027_D14_REVIEW122_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 122 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-122 verdict PASS on JF027-D-14-R1 (Mobile 2863d382); the D-14 node only (D-LEDGER-POINTERS-1), every pointer and the execution checkpoint kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-206."
     }
   ],
   "delegated_decision_policy": {
@@ -169854,6 +169926,26 @@
       "listed_in_brief": "extra (recorder id for an item the brief names without an id)",
       "accepted": "declared harness edits (review 121)",
       "ids": "H-R121-1..6"
+    },
+    {
+      "id": "D-027-D14-REVIEW122",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "at": "2026-10-29T11:05:58.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "D",
+      "findings": [
+        {
+          "id": "R122-1",
+          "proposed_rating": "P3",
+          "title": "rule 4a not applied in the filter sheet: a type tapped outside the preference from the default is added to the 20 preference types (A/B/C + D listed, not only D)"
+        },
+        {
+          "id": "R122-2",
+          "proposed_rating": "P4",
+          "title": "the İlgi alanlarım row resets the whole filter (dates too; wipes a no-preference user's own chip + date), not the type dimension only"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review122-20261029/INDEPENDENT_REVIEW_122.md"
     }
   ],
   "scope_dispositions": [
@@ -279841,6 +279933,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 121 of JF027-STORE-READY-R1 at Mobile 4bb5d821: PASS; STORE-READY node pointer STORE-READY-ACCEPT; execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review121-20261028/INDEPENDENT_REVIEW_121.md"
+    },
+    {
+      "at": "2026-10-29T11:05:58.000Z",
+      "previous": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "current": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 122 of JF027-D-14-R1 at Mobile 2863d382: PASS; D-14 node pointer D-14-ACCEPT; execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review122-20261029/INDEPENDENT_REVIEW_122.md"
     }
   ],
   "next_checkpoint": {
@@ -298971,5 +299071,6 @@
   "updated_at_before_20261028_store_ready_r1": "2026-10-28T17:25:49.000Z",
   "updated_at_before_20261028_d_14_r1": "2026-10-28T19:41:57.000Z",
   "updated_at_before_20261029_review121": "2026-10-28T23:06:29.000Z",
-  "updated_at_before_20261029_records_4": "2026-10-29T07:50:55.000Z"
+  "updated_at_before_20261029_records_4": "2026-10-29T07:50:55.000Z",
+  "updated_at_before_20261029_review122": "2026-10-29T09:35:25.000Z"
 }
