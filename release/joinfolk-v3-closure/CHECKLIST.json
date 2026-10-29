@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-28T23:06:29.000Z",
+  "updated_at": "2026-10-29T07:50:55.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34332,6 +34332,13 @@
           "status": "OPEN",
           "reason": "JF027-D-14-R1: Mobile repair after review 119 (D-R119-RATINGS, D-OQ-R119-1 / D-INTERESTS-1 rule 4a, D-OQ-R119-2; pending-record) at d12 2863d382 (STORE-READY-R1 head 4bb5d821 + 4 commits, 0 sub-agents, not pushed): R119-1 rule 4a (a row-1 chip over the preference default = that group alone; the \"Ilgi alanlarim\" row resets to the preference); R119-2 account deletion clears jf.interests.v1/.shown.<uid>, sign-out keeps them; R119-3 \"Kaydedilemedi\" toast on a storage error; R119-4 header 0/13 and the \"· Tumu\" row; R119-5..8 notes, 6th surface row. Stack: D-13 harness on Platform 0619e58a (206), read-only. Proof (counted once, alone): ui_d14 13/13 (D14_9 / D14_12 read 'İlgi alanlarım · Tümü' per R119-4, H-D14R1-2); reviewer rows 11/11 (review 119 rows ported, group r119; R119_9 header (0/13) per R119-4; R119_10 recorded the old OQ-D14-1 behaviour and now reads the rule-4a result); d14r1 rows 8/8 (group d14r1; with r119 19/19, page exceptions 0); ui_sr 12/12 (SR rows of the ui_d13 battery) unchanged; SRR1 rows r117 + srr1 29/29 unchanged, page exceptions 0; D-13 ui_d13 147/148 (MN8 only, carried; PU2 PASS); page exceptions 0; D-12 ui_d12 48/48, d12r1 25/25, d12r2 13/13, narrow_d12 24/24; fails-before commits 1-2 at 4bb5d821: d14r1 rows 2/8 at base (D14R1_1, 2, 3 (commit 1), 4 (commit 2), 6, 7 (commit 3) FAIL; guards D14R1_5, 8 pass; base page exceptions 2 = the planted storage errors uncaught); units base 1/9 (only the DELETE-2 guard), head 9/9; suite worktree 1110/1110; clean archive HEAD 1098/1110 vs base 1089/1101 (the same 12 git-history calibration tests, identical list); d14r1 9/9, D14 15/15, SRR1 9/9, SR 24/24, LANG 23/23; CJS and Deno identical to base; ESLint errors 20 = 20 (identical multiset); warnings 622 = 622 (added 0); locales 4/4 (keys used: discover:d14_interests.row / .all / .count, profile:account.save_failed_title; no locale file changed); frozen yarn --frozen-lockfile exit 0, lock unchanged; clean-clone export EXIT=0, clone clean; export native export iOS + Android EXIT=0, 0 files differing; 16 declared deviations, OQ-D14R1-1..6. D-14 node +d-14-r1, REPAIRED · awaiting review 122, pointer REVIEW-122; the STORE-READY node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-14-r1-20261028/TASK_RECORD_JF027_D14_R1.md"
+        },
+        {
+          "at": "2026-10-29T07:50:55.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 121 of JF027-STORE-READY-R1 (Mobile 4bb5d821): PASS. R117-1..8 repaired at 4bb5d821 (purchase routes gated, storage pair maxSdk 32 proven on API 31 + API 36, G-04 PLACEHOLDER, cover sub-line 200, host tickets gated); batteries counted once (attempt 3) as expected; P3 x2 (area-select mixed-basket dead end with the switch off; SYSTEM_ALERT_WINDOW in release), P4 x1 (ledger dry run) STORE-READY -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; STORE-READY node pointer -> STORE-READY-ACCEPT; track / global pointers and the execution checkpoint unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review121-20261028/INDEPENDENT_REVIEW_121.md"
         }
       ],
       "execution_subgates": [
@@ -60276,9 +60283,9 @@
         }
       },
       "store_ready_20261027_records_2b": {
-        "node": "STORE-READY +done +review-117 +store-ready-r1",
-        "status": "REPAIRED · awaiting review 121",
-        "pointer": "REVIEW-121",
+        "node": "STORE-READY +done +review-117 +store-ready-r1 +review-121",
+        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer": "STORE-READY-ACCEPT",
         "at": "2026-10-27T13:42:46.000Z",
         "date": "2026-10-27",
         "ruled_by": "JF027-RECORDS-2b (records / acceptance session, AE track)",
@@ -60343,6 +60350,18 @@
           "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/store-ready-r1-20261028/TASK_RECORD_JF027_STORE_READY_R1.md",
           "record_sha256": "510D8D8A7AB269C29D22CEC309B8DACE4807A988311E4FC913AE7F22F37062C6",
           "detail_node": "store_ready_r1_20261028_store_ready_r1"
+        },
+        "node_before_20261029_review121": "STORE-READY +done +review-117 +store-ready-r1",
+        "status_before_20261029_review121": "REPAIRED · awaiting review 121",
+        "pointer_before_20261029_review121": "REVIEW-121",
+        "reviewed_in_review121_20261029_review121": {
+          "at": "2026-10-29T07:50:55.000Z",
+          "verdict": "PASS",
+          "repair_items": [],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review121-20261028/INDEPENDENT_REVIEW_121.md",
+          "report_sha256": "7FD2D6A591C19ABA29074C483DE6B65B44071DA700671F64A54F312A73F2923F",
+          "next": "STORE-READY-ACCEPT",
+          "see": "store_ready_independent_review121_20261029_review121"
         }
       },
       "s_pw_r3_20261027_records_2b": {
@@ -61955,6 +61974,54 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-14-r1-20261028/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "review": "independent review 122 next (-> D-14-ACCEPT; then build 35)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-206"
+      },
+      "store_ready_independent_review121_20261029_review121": {
+        "at": "2026-10-29T07:50:55.000Z",
+        "date": "2026-10-29",
+        "packet": "JF027-REVIEW-121 (D track, Mobile; independent review of JF027-STORE-READY-R1)",
+        "node": "+review-121",
+        "review": "independent review 121 of JF027-STORE-READY-R1 at Mobile 4bb5d821 (b0ef6042 + 6 commits) on Platform 0619e58a (DB 206, own stack r121-*) against the REVIEW-121 Step 0 rulings and Owner answers",
+        "brief": "C:/dev/jf-briefs/REVIEW-121.md (sha256 B1035EDAA86924385A02A294F82AC9C0B38FCADD4CB9017583091F305C13D050)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/store-ready-r1-20261028/TASK_RECORD_JF027_STORE_READY_R1.md (sha256 510D8D8A7AB269C29D22CEC309B8DACE4807A988311E4FC913AE7F22F37062C6)",
+        "record_evidence_sha256": "5FB10D0D5BF6D7BBD6DC87A9319AC481269898F5AD99E61E8311BD09204AD924 (store-ready-r1-20261028/SHA256_EVIDENCE.txt)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review121-20261028/INDEPENDENT_REVIEW_121.md",
+        "report_sha256": "7FD2D6A591C19ABA29074C483DE6B65B44071DA700671F64A54F312A73F2923F",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review121-20261028/FINDINGS_121.md",
+        "findings_sha256": "8B8FAE3B1975336DE764352C62BB3000CE28BB641614C8041E779004DD79E804",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review121-20261028",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of STORE-READY, STORE-READY-R1, D-14 or reviews 117 / 119; 0 sub-agents; procedural AI-session independence, not an external professional audit",
+        "verdict": "PASS",
+        "repair_items": [],
+        "findings": [
+          {
+            "id": "R121-1",
+            "proposed_rating": "P3",
+            "title": "area-select with a free + paid basket and paid ticketing off ends on an empty seat picker with EVENT_LAYOUT_AREA_REQUIRED (no paid surface)"
+          },
+          {
+            "id": "R121-2",
+            "proposed_rating": "P3",
+            "title": "SYSTEM_ALERT_WINDOW in the release APK (Expo prebuild template) -> build 35 blocked list"
+          },
+          {
+            "id": "R121-3",
+            "proposed_rating": "P4",
+            "title": "implementer's live ledger write differs from its dry run beyond timestamps (dry run on an earlier record)"
+          }
+        ],
+        "open_questions": [
+          "OQ-R121-1 (Owner): fix R121-1 and R121-2 in a small packet before build 35, or carry R121-1 (stale deep link, switch off only)?"
+        ],
+        "bridge": "BRIDGE in the session report (INDEPENDENT_REVIEW_121.md section 2)",
+        "stacks": "r121-* stopped, not removed",
+        "item_states": {
+          "STORE-READY": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE"
+        },
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -145844,6 +145911,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-14-R1 brief; pending-record D-R119-RATINGS / D-OQ-R119-1 / -2; 0 sub-agents)",
       "reason": "JF027-D-14-R1: Mobile repair after review 119 (D-R119-RATINGS, D-OQ-R119-1 / D-INTERESTS-1 rule 4a, D-OQ-R119-2; pending-record) at d12 2863d382 (STORE-READY-R1 head 4bb5d821 + 4 commits, 0 sub-agents, not pushed): R119-1 rule 4a (a row-1 chip over the preference default = that group alone; the \"Ilgi alanlarim\" row resets to the preference); R119-2 account deletion clears jf.interests.v1/.shown.<uid>, sign-out keeps them; R119-3 \"Kaydedilemedi\" toast on a storage error; R119-4 header 0/13 and the \"· Tumu\" row; R119-5..8 notes, 6th surface row. Stack: D-13 harness on Platform 0619e58a (206), read-only. Proof (counted once, alone): ui_d14 13/13 (D14_9 / D14_12 read 'İlgi alanlarım · Tümü' per R119-4, H-D14R1-2); reviewer rows 11/11 (review 119 rows ported, group r119; R119_9 header (0/13) per R119-4; R119_10 recorded the old OQ-D14-1 behaviour and now reads the rule-4a result); d14r1 rows 8/8 (group d14r1; with r119 19/19, page exceptions 0); ui_sr 12/12 (SR rows of the ui_d13 battery) unchanged; SRR1 rows r117 + srr1 29/29 unchanged, page exceptions 0; D-13 ui_d13 147/148 (MN8 only, carried; PU2 PASS); page exceptions 0; D-12 ui_d12 48/48, d12r1 25/25, d12r2 13/13, narrow_d12 24/24; fails-before commits 1-2 at 4bb5d821: d14r1 rows 2/8 at base (D14R1_1, 2, 3 (commit 1), 4 (commit 2), 6, 7 (commit 3) FAIL; guards D14R1_5, 8 pass; base page exceptions 2 = the planted storage errors uncaught); units base 1/9 (only the DELETE-2 guard), head 9/9; suite worktree 1110/1110; clean archive HEAD 1098/1110 vs base 1089/1101 (the same 12 git-history calibration tests, identical list); d14r1 9/9, D14 15/15, SRR1 9/9, SR 24/24, LANG 23/23; CJS and Deno identical to base; ESLint errors 20 = 20 (identical multiset); warnings 622 = 622 (added 0); locales 4/4 (keys used: discover:d14_interests.row / .all / .count, profile:account.save_failed_title; no locale file changed); frozen yarn --frozen-lockfile exit 0, lock unchanged; clean-clone export EXIT=0, clone clean; export native export iOS + Android EXIT=0, 0 files differing; 16 declared deviations, OQ-D14R1-1..6. D-14 node +d-14-r1, REPAIRED · awaiting review 122, pointer REVIEW-122; the STORE-READY node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-206."
+    },
+    {
+      "at": "2026-10-29T07:50:55.000Z",
+      "kind": "JF027_STORE_READY_REVIEW121_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 121 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-121 verdict PASS on JF027-STORE-READY-R1 (Mobile 4bb5d821); the STORE-READY node only (D-LEDGER-POINTERS-1), every pointer and the execution checkpoint kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-206."
     }
   ],
   "delegated_decision_policy": {
@@ -168822,6 +168899,31 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review119-20261028/INDEPENDENT_REVIEW_119.md"
+    },
+    {
+      "id": "D-027-STORE-READY-REVIEW121",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "at": "2026-10-29T07:50:55.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "D",
+      "findings": [
+        {
+          "id": "R121-1",
+          "proposed_rating": "P3",
+          "title": "area-select with a free + paid basket and paid ticketing off ends on an empty seat picker with EVENT_LAYOUT_AREA_REQUIRED (no paid surface)"
+        },
+        {
+          "id": "R121-2",
+          "proposed_rating": "P3",
+          "title": "SYSTEM_ALERT_WINDOW in the release APK (Expo prebuild template) -> build 35 blocked list"
+        },
+        {
+          "id": "R121-3",
+          "proposed_rating": "P4",
+          "title": "implementer's live ledger write differs from its dry run beyond timestamps (dry run on an earlier record)"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review121-20261028/INDEPENDENT_REVIEW_121.md"
     }
   ],
   "scope_dispositions": [
@@ -278801,6 +278903,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "D-14-R1 repaired (Mobile d12 2863d382, REPAIRED · awaiting review 122; D-14 node pointer REVIEW-122); execution checkpoint, track pointers and the STORE-READY node unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-14-r1-20261028/TASK_RECORD_JF027_D14_R1.md"
+    },
+    {
+      "at": "2026-10-29T07:50:55.000Z",
+      "previous": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "current": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 121 of JF027-STORE-READY-R1 at Mobile 4bb5d821: PASS; STORE-READY node pointer STORE-READY-ACCEPT; execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review121-20261028/INDEPENDENT_REVIEW_121.md"
     }
   ],
   "next_checkpoint": {
@@ -297929,5 +298039,6 @@
   "updated_at_before_20261028_d_14": "2026-10-28T13:26:13.000Z",
   "updated_at_before_20261028_review119": "2026-10-28T13:44:12.000Z",
   "updated_at_before_20261028_store_ready_r1": "2026-10-28T17:25:49.000Z",
-  "updated_at_before_20261028_d_14_r1": "2026-10-28T19:41:57.000Z"
+  "updated_at_before_20261028_d_14_r1": "2026-10-28T19:41:57.000Z",
+  "updated_at_before_20261029_review121": "2026-10-28T23:06:29.000Z"
 }
