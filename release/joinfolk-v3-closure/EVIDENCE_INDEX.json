@@ -85071,6 +85071,31 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "no macOS (iOS = Expo resolved config); emulators not phones (row 74 stays the device proof); web rows on the web export; counted chain re-run twice for environment reasons (reboot, reserved ports), attempt 3 counted"
+    },
+    {
+      "evidence_id": "EV-JF027-RECORDS-4-20261029",
+      "class": "OWNER_DECISION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-4-20261029/TASK_RECORD_JF027_RECORDS_4.md",
+      "sha256": "27DF93C6A3E58C534747FFABA3C3D692C8CCBB88D1BA6B550511DF9F7D579675",
+      "observed_at": "2026-10-29T09:35:25.000Z",
+      "status": "OWNER_DECISIONS_RECORDED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "records-4-20261029/scripts/record_records_4.py (--dry-run first, then the live run refused unless byte-equal to the dry run); sha256 of every listed input file; read-only git on the handbook and the mobile / web / platform object stores; render-checklist, evaluate-gates, evaluate-gates.test",
+      "exit_code": 0,
+      "scope": "JF-CLOSE-027 RECORDS-4: S-PW-R3 ACCEPTED at spw d1d4224 (Packet C Web head); STORE-READY ACCEPTED at d12 4bb5d821; D-G6-MINIMUMS-20; 43 ids recorded; D-OQ-R116-1..4 answered in place; HEADS / LAWYER_QUESTIONS (1-7) / OWNER_ITEMS; docs/decisions/D-INTERESTS-1.md; node RECORDS-4; POST_LAUNCH +11",
+      "files": {
+        "TASK_RECORD_JF027_RECORDS_4.md": "27DF93C6A3E58C534747FFABA3C3D692C8CCBB88D1BA6B550511DF9F7D579675",
+        "brief RECORDS-4.md": "7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A",
+        "docs": {
+          "docs/reference/HEADS.md": "12C64D51C9842A460A977533A38FCB76A0B2C6940E77D69AAA29A2558ADB59E6",
+          "docs/reference/LAWYER_QUESTIONS.md": "BE6B23656138C7639A1710EB23C5A05B40B143CC254F8D334AAC08C0686F85B1",
+          "docs/reference/OWNER_ITEMS.md": "028014D202343EAC2749162FDB8192C8ED0A0DACDA5048755F9B79B7180B6094",
+          "docs/decisions/D-INTERESTS-1.md": "E88FCA3688F87BC49311C9B4C982AD62DA2C68193316211FE7648164FCA99157"
+        },
+        "SHA256_EVIDENCE.txt": "written after this record"
+      },
+      "limitations": "records session; file reads, quoting and hashing only; no database, no Docker, no proof chain; read-only on every code repository; PRODUCTION NOT_APPLIED for migrations 121–206"
     }
   ],
   "source_references": [
@@ -85563,7 +85588,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
-  "updated_at": "2026-10-29T07:50:55.000Z",
+  "updated_at": "2026-10-29T09:35:25.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -85887,5 +85912,6 @@
   "updated_at_before_20261028_review119": "2026-10-28T13:44:12.000Z",
   "updated_at_before_20261028_store_ready_r1": "2026-10-28T17:25:49.000Z",
   "updated_at_before_20261028_d_14_r1": "2026-10-28T19:41:57.000Z",
-  "updated_at_before_20261029_review121": "2026-10-28T23:06:29.000Z"
+  "updated_at_before_20261029_review121": "2026-10-28T23:06:29.000Z",
+  "updated_at_before_20261029_records_4": "2026-10-29T07:50:55.000Z"
 }

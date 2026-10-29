@@ -1,26 +1,25 @@
 # HEADS — accepted and under-review code heads (JF-CLOSE-027)
 
-Recorded by JF027-RECORDS-3 (2026-10-28); the ledger (CHECKLIST.json accepted-head leaves, G6 proof) is authoritative.
+Rewritten by JF027-RECORDS-4 (2026-10-29); the RECORDS-3 version is in the RECORDS-4 evidence (`before/docs/reference/HEADS.md`, SHA-256 005AC3813957E1DF521BCAB30585EA196B1FDFAA58D42F0AE19C8726E8D2BBA2). The ledger (CHECKLIST.json accepted-head leaves, G6 proof) is authoritative.
 
 ## Accepted
 
 | Repo | Branch | Head | Ruling |
 |---|---|---|---|
 | Platform | p9 | `0619e58a1105c99425778cb884a74408f5f4e42c` | D-P9-OWNER-ACCEPTANCE (Packet C Platform head, #45-#206) |
-| Web | spw | `d32e64f7f663f7dcfd898a8b8d1185580c9126a5` | D-SPW-OWNER-ACCEPTANCE |
-| Mobile | d12 | `d8e98ad68f7c3338b1933b3824d6ac48938c7e0f` | D-D13-OWNER-ACCEPTANCE (D-13-ACCEPT; review 116 PASS, snapshot c8854b3b; supersedes 5d781858) |
+| Web | spw | `d1d4224912cd9ce2e41764e37060c6f89a11d9e0` | D-SPW-R3-OWNER-ACCEPTANCE (S-PW-R3 + S-PW-R3-R1; review 120 PASS, snapshot 0f10c5a0; **Packet C Web head**; supersedes d32e64f7) |
+| Mobile | d12 | `4bb5d821df5aba208924844edb38e848fbedce9b` | D-STORE-READY-OWNER-ACCEPTANCE (STORE-READY + STORE-READY-R1; review 121 PASS, snapshot cdab230d; supersedes d8e98ad6; carries D-14 b0ef6042 underneath, not accepted) |
 
 ## Under review / in progress
 
-- Mobile `50de21ea5c54c4c0bf371998a14f72a01a7806fe` = d8e98ad6 + 10 (STORE-READY) -> review 117 -> STORE-READY-ACCEPT -> build 35.
-- Web S-PW-R3 in progress in spw-web from d32e64f7 (S-PW-R3 / S-PW-R3b; not accepted) -> review 118.
+- Mobile `2863d3820c1372a95568bb70ed7f96b729c5b7b3` = 4bb5d821 + 4 (D-14-R1 on D-14) -> review 122 -> D-14-ACCEPT -> build 35 (BUILD-35 also blocks SYSTEM_ALERT_WINDOW, D-OQ-R121-1).
 
-## G6 minimums (D-G6-MINIMUMS-19)
+## G6 minimums (D-G6-MINIMUMS-20)
 
-- Platform >= 0619e58a (unchanged), Web >= d32e64f7 (unchanged), Mobile >= d8e98ad6 (was 5d781858). G6 NOT_DONE.
+- Platform >= 0619e58a (unchanged), Web >= d1d4224 (was d32e64f7), Mobile >= d8e98ad6 (unchanged until D-14-ACCEPT). G6 NOT_DONE.
 
 ## Staging record
 
-- `otzfwilsiqrvbpcyahuv` at 206 (head 20270223120000), functions 13/13 from `0619e58a`, `paid_ticketing` off, push mode unset (closed; D-SDE-E-2); snapshot 66ba031 (S-DE-E). Verified against the S-DE-E ledger block at RECORDS-3 (no later node names the project); not re-queried.
+- `otzfwilsiqrvbpcyahuv` at 206 (head 20270223120000), functions 13/13 from `0619e58a`, `paid_ticketing` off, push mode unset (closed; D-SDE-E-2); snapshot 66ba031 (S-DE-E). Verified against the S-DE-E ledger block at RECORDS-4 (later nodes naming the project: none); not re-queried.
 
 PRODUCTION NOT_APPLIED for migrations 121–206.

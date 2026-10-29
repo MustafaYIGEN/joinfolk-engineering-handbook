@@ -7937,3 +7937,329 @@ Effects: D-13 node d_13_20261024_records_1 "ACCEPTED (Owner) · d8e98ad6", node 
 - Findings: R121-1 (proposed P3): area-select with a free + paid basket and paid ticketing off ends on an empty seat picker with EVENT_LAYOUT_AREA_REQUIRED (no paid surface); R121-2 (proposed P3): SYSTEM_ALERT_WINDOW in the release APK (Expo prebuild template) -> build 35 blocked list; R121-3 (proposed P4): implementer's live ledger write differs from its dry run beyond timestamps (dry run on an earlier record)
 - Open questions: OQ-R121-1 (Owner): fix R121-1 and R121-2 in a small packet before build 35, or carry R121-1 (stale deep link, switch off only)?
 - STORE-READY -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE (node +review-121); STORE-READY node pointer -> STORE-READY-ACCEPT. No Owner acceptance; task status, accepted heads, G6, the execution checkpoint and every track / global pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.
+
+## 2026-10-29 · RECORDS-4
+
+Records session - OWNER_DECISION_RECORDED (Owner, 2026-10-29; brief C:/dev/jf-briefs/RECORDS-4.md SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A; recorded 2026-10-29T09:35:25.000Z). 43 ids recorded, each with its text verbatim from the brief and the named source lines (file, line numbers and SHA-256 inside each entry); D-OQ-R116-1..4 (PENDING since RECORDS-3) answered in place: 1-3 = STORE-READY item 9, 4 = open (device run 3 row 31); extra (recorder ids for items the brief names without an id): H-R119-EDITS, H-R121-EDITS. Already recorded (verified, skipped): D-OQ-SR-1, H-SR-10. NOT_FOUND: none.
+
+### Acceptances
+
+- D-SPW-R3-OWNER-ACCEPTANCE:
+  > Named in the brief (RECORDS-4 line 8, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > `D-SPW-R3-OWNER-ACCEPTANCE` — Web Packet C head `d1d4224` (review 120 PASS, snapshot `0f10c5a0`)
+  > Named in the brief (RECORDS-4 line 15, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > Web accepted `d1d4224` (Packet C)
+  > From `review120-20261028/INDEPENDENT_REVIEW_120.md` line 7 (SHA-256 6DFB7F91EEB8CBBA91B979D9A3F900FFF74D339A93280829A44B2361C271ECCE), verbatim:
+  > **Verdict: PASS** — P1 0 · P2 0 · P3 1 · P4 4 (`FINDINGS_120.md`). Next on the S-PW node: **S-PW-R3-ACCEPT**. R120-1 (P3) is fix-or-carry
+  > From `review120-20261028/BRIDGE_R120.txt` lines 13-15 (SHA-256 9E9B6CA53B4508E5CADCD1953CCC3AFBD93D512C975FC0ED6FD4D7EA7B53F15C), verbatim:
+  > findings: P1 0 P2 0 P3 1 P4 4 | ids R120-1..5
+  > open_questions: OQ-R120-1..2
+  > verdict: PASS
+  > Recorder's note (not Owner text): S-PW-R3 (91d34f3 = d32e64f7 + 20, review 118 REPAIR_REQUIRED) + S-PW-R3-R1 (d1d4224 = 91d34f3 + 8, review 120 PASS: P1 0 / P2 0 / P3 1 / P4 4) accepted together at Web spw d1d4224 = the Packet C Web head. R120-1..5 dispositions: D-R120-RATINGS, D-OQ-R120-1..2 (S-PW-ASSETS). final-integrated-web-v1 is not touched (integration is a Packet C step).
+- D-STORE-READY-OWNER-ACCEPTANCE:
+  > Named in the brief (RECORDS-4 line 8, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > `D-STORE-READY-OWNER-ACCEPTANCE` — Mobile `4bb5d821` (review 121 PASS, snapshot `cdab230d`)
+  > Named in the brief (RECORDS-4 line 8, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-14 acceptance is **not** recorded here (review 122 pending).
+  > Named in the brief (RECORDS-4 line 15, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > Mobile accepted `4bb5d821`; under review `2863d382` (122); Platform `0619e58a`. G6 minimums: Web → `d1d4224` (`D-G6-MINIMUMS-20`); Mobile stays `d8e98ad6` until D-14-ACCEPT.
+  > From `review121-20261028/INDEPENDENT_REVIEW_121.md` line 6 (SHA-256 7FD2D6A591C19ABA29074C483DE6B65B44071DA700671F64A54F312A73F2923F), verbatim:
+  > **Verdict: PASS** - P1 0 · P2 0 · P3 2 (R121-1, R121-2) · P4 1 (R121-3). STORE-READY node pointer → STORE-READY-ACCEPT. Reviewer PASS ≠ closure.
+  > From `review121-20261028/VERDICT_R121.json` line 8 (SHA-256 1EB5C53BF354416F12F666F3414FA08EF9476CC33F6B5708EB97ED6D19E4B4AC), verbatim:
+  >   "verdict": "PASS",
+  > Recorder's note (not Owner text): STORE-READY (50de21ea = d8e98ad6 + 10, review 117 REPAIR_REQUIRED) + STORE-READY-R1 (4bb5d821 = b0ef6042 + 6, review 121 PASS: P1 0 / P2 0 / P3 2 / P4 1) accepted at Mobile d12 4bb5d821. 4bb5d821 carries D-14's five commits (b0ef6042 = 50de21ea + 5) underneath; D-14 is not accepted (review 122 pending on 2863d382), so G6 Mobile stays d8e98ad6 (D-G6-MINIMUMS-20). R121-1 -> POST_LAUNCH AREA-LINK-MIXED-1, R121-2 -> BUILD-35 (D-OQ-R121-1). final-integrated-mobile-v1 is not touched.
+- D-G6-MINIMUMS-20:
+  > Named in the brief (RECORDS-4 line 15, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > G6 minimums: Web → `d1d4224` (`D-G6-MINIMUMS-20`); Mobile stays `d8e98ad6` until D-14-ACCEPT.
+
+### Ratings (reviews 117-121)
+
+- D-R117-RATINGS:
+  > Named in the brief (RECORDS-4 line 9, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-R117-RATINGS
+  > From `STORE-READY-R1.md` line 8 (SHA-256 3ED85C39B2422CE0062A6ABF6B80276D71ABE70C382035490E3FA520D75B03E2), verbatim:
+  > - **D-R117-RATINGS**: R117-1..3 P2, R117-4..5 P3, R117-6..8 P4 — accepted; all fixed here (P4 fix-or-carry).
+- D-R118-RATINGS:
+  > Named in the brief (RECORDS-4 line 9, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-R118-RATINGS
+  > From `S-PW-R3-R1.md` line 8 (SHA-256 5330DF0F87FBB6450DBBEC11D86E7557C58D30A74C341B95B4BF96C99C60BC82), verbatim:
+  > - **D-R118-RATINGS**: R118-1..4 P2, R118-5..8 P3, R118-9..12 P4 — accepted; all fixed here (P4s fix-or-carry with reason).
+- D-R119-RATINGS:
+  > Named in the brief (RECORDS-4 line 9, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-R119-RATINGS
+  > From `D-14-R1.md` line 8 (SHA-256 10D820CF83DFFDE7ABF7677C8B637A977E1F7A314CACA65CBB0642D6D1DF6453), verbatim:
+  > - **D-R119-RATINGS**: R119-1 P2, R119-2 P3, R119-3..8 P4 — accepted.
+- D-R120-RATINGS:
+  > Named in the brief (RECORDS-4 line 9, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-R120-RATINGS (P3 1, P4 4 as the review)
+  > From `review120-20261028/FINDINGS_120.md` line 14 (SHA-256 BD172538A8AA85E459AA32B2734CFAB6AEDB852475C4F40E5FF2EA3EC0A399C3), verbatim:
+  > ## R120-1 (P3, brief: OQ-SPW3R1-2 "any reachable one → P3") — 4 of the 16 "launch-hidden" emoji values ×4 render with the switch off
+  > From `review120-20261028/FINDINGS_120.md` line 40 (SHA-256 BD172538A8AA85E459AA32B2734CFAB6AEDB852475C4F40E5FF2EA3EC0A399C3), verbatim:
+  > ## R120-2 (P4) — the sidebar language selector renders flag emoji on every host page; the W-09 scans cannot see them
+  > From `review120-20261028/FINDINGS_120.md` line 52 (SHA-256 BD172538A8AA85E459AA32B2734CFAB6AEDB852475C4F40E5FF2EA3EC0A399C3), verbatim:
+  > ## R120-3 (P4, brief: OQ-SPW3R1-1 accepted ≥ 95) — `/login` Lighthouse 96 (`target-size`) confirmed
+  > From `review120-20261028/FINDINGS_120.md` line 57 (SHA-256 BD172538A8AA85E459AA32B2734CFAB6AEDB852475C4F40E5FF2EA3EC0A399C3), verbatim:
+  > ## R120-4 (P4) — record accuracy and residue
+  > From `review120-20261028/FINDINGS_120.md` line 74 (SHA-256 BD172538A8AA85E459AA32B2734CFAB6AEDB852475C4F40E5FF2EA3EC0A399C3), verbatim:
+  > ## R120-5 (P4, declared DEV-SPW3R1-5 confirmed) — `spwr1-signup-age.test.mjs` fails east of UTC+12
+  > From `review120-20261028/BRIDGE_R120.txt` line 13 (SHA-256 9E9B6CA53B4508E5CADCD1953CCC3AFBD93D512C975FC0ED6FD4D7EA7B53F15C), verbatim:
+  > findings: P1 0 P2 0 P3 1 P4 4 | ids R120-1..5
+- D-R121-RATINGS:
+  > Named in the brief (RECORDS-4 line 9, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-R121-RATINGS (P3 2, P4 1)
+  > From `review121-20261028/FINDINGS_121.md` line 9 (SHA-256 8B8FAE3B1975336DE764352C62BB3000CE28BB641614C8041E779004DD79E804), verbatim:
+  > ## R121-1 (P3) - area-select with a free + paid basket and paid ticketing off ends on an empty seat picker with "EVENT_LAYOUT_AREA_REQUIRED"
+  > From `review121-20261028/FINDINGS_121.md` line 27 (SHA-256 8B8FAE3B1975336DE764352C62BB3000CE28BB641614C8041E779004DD79E804), verbatim:
+  > ## R121-2 (P3, build 35 blocked list) - SYSTEM_ALERT_WINDOW is in the release APK
+  > From `review121-20261028/FINDINGS_121.md` line 39 (SHA-256 8B8FAE3B1975336DE764352C62BB3000CE28BB641614C8041E779004DD79E804), verbatim:
+  > ## R121-3 (P4) - the implementer's live ledger write differs from its dry run beyond timestamps
+
+### OQ answers — Web (S-PW-R3 chain)
+
+- D-OQ-SPW3-1:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-SPW3-1
+  > From `S-PW-R3b.md` line 7 (SHA-256 6A4A794167B37B2A649A8221BD8B7EE840B6529C19A154CCE8AD40EBD5418318), verbatim:
+  > - **D-OQ-SPW3-1**: R109-2 = "a sold-out Event keeps the server's price" — accepted.
+- D-OQ-SPW3-2b:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-SPW3-2b (supersedes 2)
+  > From `S-PW-R3c.md` line 7 (SHA-256 1D4449C160F4B5891C6D0632241AA8790928FE4647646FA131FFDA668534D10F), verbatim:
+  > - **D-OQ-SPW3-2b** (replaces 2): read-and-resend accepted (form reads `hosts.cover_url/city`, blank resends the stored value, failed read blocks the save with an inline error). The web form cannot clear these two fields at launch — accepted; keep-the-value / explicit-clear semantics for `update_host_public_profile_v1` go to P10 `HOST-PROFILE-READ-1` together with the public read (OQ-SPW3-5 answered).
+  > From `S-PW-R3b.md` line 8 (SHA-256 6A4A794167B37B2A649A8221BD8B7EE840B6529C19A154CCE8AD40EBD5418318), verbatim:
+  > - **D-OQ-SPW3-2 (cover/city have no server read at 0619e58a)**: the Settings › Organizatör form **must not clear what it cannot read**: `cover_url` and `city` are sent only when the user entered a value (omit the keys otherwise; the RPC is partial-update per D-HOST-PROFILE-1). Remove the "a blank field clears the saved value" behaviour and copy. W1 cover/city rendering (W-16) is **carried** → P10 item `HOST-PROFILE-READ-1` (Platform read for `hosts.cover_url/city` on the public organizer view) — note it in the record's DEV list; no Platform change here.
+  > Recorder's note (not Owner text): D-OQ-SPW3-2 (S-PW-R3b line 8, quoted above) is superseded by D-OQ-SPW3-2b and is not recorded as a ruling of its own; its carry HOST-PROFILE-READ-1 stands.
+- D-OQ-SPW3-3:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-SPW3-3
+  > From `S-PW-R3b.md` line 9 (SHA-256 6A4A794167B37B2A649A8221BD8B7EE840B6529C19A154CCE8AD40EBD5418318), verbatim:
+  > - **D-OQ-SPW3-3**: the deleted/kept wording on the deletion page is accepted as yours; it becomes lawyer question 7 (privacy policy mirror) — note in the record; the handbook records it at RECORDS-4.
+- D-ORG-TERMS-HIDDEN-1:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-ORG-TERMS-HIDDEN-1
+  > From `S-PW-R3b.md` line 10 (SHA-256 6A4A794167B37B2A649A8221BD8B7EE840B6529C19A154CCE8AD40EBD5418318), verbatim:
+  > - **D-OQ-SPW3-4 / D-ORG-TERMS-HIDDEN-1**: organizer-terms removed from the footers at launch — accepted; declare the W4 board deviation once (footer has 3 legal links: Impressum · Datenschutz · Nutzungsbedingungen).
+  > Recorder's note (not Owner text): the Step 0 bullet carries two ids; the brief lists D-ORG-TERMS-HIDDEN-1, so it is recorded under that id with D-OQ-SPW3-4 as its alias (not a second entry).
+- D-OQ-SPW3-6:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-SPW3-6..9
+  > From `S-PW-R3c.md` line 8 (SHA-256 1D4449C160F4B5891C6D0632241AA8790928FE4647646FA131FFDA668534D10F), verbatim:
+  > - **D-OQ-SPW3-6**: the 8 badge files are the Owner's, delivered at PC-WEB-1 after store approval; "Yakında" until then (D-STORE-AFTER-WEB-1).
+- D-OQ-SPW3-7:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-SPW3-6..9
+  > From `S-PW-R3c.md` line 9 (SHA-256 1D4449C160F4B5891C6D0632241AA8790928FE4647646FA131FFDA668534D10F), verbatim:
+  > - **D-OQ-SPW3-7**: old `/{lang}/…` URLs **keep working**: the router table in `docs/PC_WEB_1.md` gets a 301 family `/{de|en|tr|es}/<path>` → `/<path>?lang=<lang>`, **and** spw-web gets a cheap in-app fallback route for the same pattern (commit 2) so the links work even before the router rule.
+- D-OQ-SPW3-8:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-SPW3-6..9
+  > From `S-PW-R3c.md` line 10 (SHA-256 1D4449C160F4B5891C6D0632241AA8790928FE4647646FA131FFDA668534D10F), verbatim:
+  > - **D-OQ-SPW3-8**: no separate mobile copy; W5 is the layout. If a capture shows overflow at 360 px, shorten that one string and declare it.
+- D-OQ-SPW3-9:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-SPW3-6..9
+  > From `S-PW-R3c.md` line 11 (SHA-256 1D4449C160F4B5891C6D0632241AA8790928FE4647646FA131FFDA668534D10F), verbatim:
+  > - **D-OQ-SPW3-9**: the sign-up link stays on invite links (funnel).
+- D-OQ-SPW3-10:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-SPW3-10 (icon fix, budget overrun)
+  > From `REVIEW-118.md` line 7 (SHA-256 4EDD7F5124008662F503FB9107AA6C87C19DE6744588CF1E109DA965098462BC), verbatim clause:
+  > D-OQ-SPW3-10 (icon fix, budget overrun)
+  > From `s-pw-r3-20261028/TASK_RECORD_JF027_S_PW_R3.md` line 54 (SHA-256 5E34D22BFA0023F3076D7D1D0D6B6A389A57047A034392A87DC30CA8735C0059), verbatim:
+  > Owner rulings during this session (chat, 2026-10-28):
+  > From `s-pw-r3-20261028/TASK_RECORD_JF027_S_PW_R3.md` lines 55-57 (SHA-256 5E34D22BFA0023F3076D7D1D0D6B6A389A57047A034392A87DC30CA8735C0059), verbatim:
+  > - **D-OQ-SPW3-10**: "commit SPW3-ICON-FIX approved as a declared budget overrun (budget 3 → 4). Requirements: real glyphs for "dots-three" and
+  >   the readiness item; PIcon renders nothing (and logs once in dev) for an unknown glyph name instead of throwing; a test that scans every PIcon
+  >   call site's glyph name against the vendored set (so the proof catches the next one). Then the counted proof on d32e64f7 + 19, record, ledger, bridge."
+- D-OQ-SPW3-11:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-SPW3-11 (redirects fix)
+  > From `REVIEW-118.md` line 7 (SHA-256 4EDD7F5124008662F503FB9107AA6C87C19DE6744588CF1E109DA965098462BC), verbatim clause:
+  > D-OQ-SPW3-11 (redirects fix, budget overrun)
+  > From `s-pw-r3-20261028/TASK_RECORD_JF027_S_PW_R3.md` line 54 (SHA-256 5E34D22BFA0023F3076D7D1D0D6B6A389A57047A034392A87DC30CA8735C0059), verbatim:
+  > Owner rulings during this session (chat, 2026-10-28):
+  > From `s-pw-r3-20261028/TASK_RECORD_JF027_S_PW_R3.md` lines 58-61 (SHA-256 5E34D22BFA0023F3076D7D1D0D6B6A389A57047A034392A87DC30CA8735C0059), verbatim:
+  > - **D-OQ-SPW3-11**: "SPW3-REDIRECTS-FIX approved (budget 4 → 5, declared). _redirects targets "/" as dashboard does; entry.test asserts under
+  >   wrangler pages dev that every public route family (/, /support, /privacy, /privacy/app, /terms, /imprint, /login, /download, /account/delete,
+  >   /e/:id, /:lang/*) returns 200 + app shell and an unknown path returns 404 with noindex. Re-run the counted proof once on d32e64f7 + 20; the
+  >   declared contrast row stays declared."
+  > Recorder's note (not Owner text): REVIEW-118 Step 0 renames the implementer's colliding OQ-SPW3-10/11 to OQ-SPW3-12/13; these two ids are the Owner's.
+- D-OQ-R118-1:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-R118-1..3
+  > From `S-PW-R3-R1.md` line 9 (SHA-256 5330DF0F87FBB6450DBBEC11D86E7557C58D30A74C341B95B4BF96C99C60BC82), verbatim:
+  > - **D-OQ-R118-1 (R109-1 age refusal)**: web-only fix: the sign-up form refuses **on the client** when the UTC birth date gives < 16 (same message as the server's `AGE_BELOW_MINIMUM`, ×4), before any request; **and** the GoTrue error path keeps the server as authority: when the response is a 500 whose body is unreadable, the client shows the generic error but **after** its own age check has passed, so an under-16 user never sees "Sunucu yanıt vermedi". The server returning 500 instead of 4xx is carried to P10 `AUTH-AGE-STATUS-1` (Platform hook status code). Test must drive a real browser at UTC+14 (as the reviewer did), not source text.
+- D-OQ-R118-2:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-R118-1..3
+  > From `S-PW-R3-R1.md` line 10 (SHA-256 5330DF0F87FBB6450DBBEC11D86E7557C58D30A74C341B95B4BF96C99C60BC82), verbatim:
+  > - **D-OQ-R118-2 (Event-manager publish)**: the "Yayınla" tab and its code path in `/staff/event/:id` are **deleted**, replaced by the same "Uygulamada yayınla" block as the host page; the server-side call site removed from Web entirely (grep: no `publish` mutation left in `web/src` or `dashboard/src`); OQ-SPW3-4 closed by this.
+- D-OQ-R118-3:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-R118-1..3
+  > From `S-PW-R3-R1.md` line 11 (SHA-256 5330DF0F87FBB6450DBBEC11D86E7557C58D30A74C341B95B4BF96C99C60BC82), verbatim:
+  > - **D-OQ-R118-3**: free-ticket wording ("Bilet Kodu", analytics) **stays** while paid ticketing is off — free tickets are entry codes, not commerce.
+- D-OQ-R120-1:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-R120-1..2 (→ S-PW-ASSETS)
+  > From `review120-20261028/INDEPENDENT_REVIEW_120.md` lines 213-214 (SHA-256 6DFB7F91EEB8CBBA91B979D9A3F900FFF74D339A93280829A44B2361C271ECCE), verbatim:
+  > - **OQ-R120-1:** R120-1 — de-emoji `media.title` / `media.coverSection` / `media.gallerySection` / `offerings.title` ×4 now (cheap, extends
+  >   the W-09 locale row), or carry to PAYMENTS-ON with a ruling that semi_pro venue Media / Services are out of the launch scope?
+  > Named in the brief (RECORDS-4 line 16, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > S-PW-ASSETS items (4 venue-page emoji + 3 "✓" values, language flags → codes, R120-4/5 leftovers, badge files, screenshots)
+  > Recorder's note (not Owner text): the answer is the brief's "-> S-PW-ASSETS": R120-1 is carried to the S-PW-ASSETS item list in POST_LAUNCH.md (4 venue-page emoji values x4 on the semi_pro Media / Services pages + the 3 "✓" values); no Web change at d1d4224.
+- D-OQ-R120-2:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-R120-1..2 (→ S-PW-ASSETS)
+  > From `review120-20261028/INDEPENDENT_REVIEW_120.md` lines 215-216 (SHA-256 6DFB7F91EEB8CBBA91B979D9A3F900FFF74D339A93280829A44B2361C271ECCE), verbatim:
+  > - **OQ-R120-2:** R120-2 — are the sidebar's language flags (🇹🇷 🇬🇧 🇩🇪 🇪🇸) emoji under W-09 / the boards (replace with text codes), or
+  >   allowed?
+  > Named in the brief (RECORDS-4 line 16, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > S-PW-ASSETS items (4 venue-page emoji + 3 "✓" values, language flags → codes, R120-4/5 leftovers, badge files, screenshots)
+  > Recorder's note (not Owner text): the answer is the brief's "-> S-PW-ASSETS": R120-2 is carried to the S-PW-ASSETS item list in POST_LAUNCH.md (language flags -> text codes); no Web change at d1d4224.
+
+### OQ answers — Mobile (STORE-READY / D-14 chains)
+
+- D-OQ-R116-1..4 (answers to the PENDING entries of RECORDS-3, written in place): 1-3 = STORE-READY item 9 (SR-D13-POLISH); 4 = device run 3 row 31:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-R116-1..4 (1–3 = STORE-READY item 9; 4 = open, device run 3 row 31)
+  > From `STORE-READY.md` line 18 (SHA-256 A5FD943EB565B81FA72D70CB4C2E52776A9DF771A587F416A55C546920CE3962), verbatim:
+  > 9. `SR-D13-POLISH` — review 116 P3s (D-R116-RATINGS, pending-record): R116-1 Keşfet header pills per frame 15 (D-LEGACY-KEEP-1 does not cover the Keşfet header); R116-2 module sub-lines on the management page from the existing reads (frames 24/25); R116-3 prove frames 17 (current city) and 24 ("QR Tara" first) at the board's state with rows; R116-4 frame 21 copy/layout per board, frame 24 "Kapak ve poster" row. Captures beside boards for 15, 17, 21, 24, 25 light+dark; no other UI change. R116-5 (git-dependent archive test → filesystem fallback; the 5 ESLint warnings) also here if ≤ 20 lines, else carried.
+  > Recorder's note (not Owner text): not a new id: the answers to the four PENDING entries D-OQ-R116-1..4 (RECORDS-3), written in place on those entries (answer_20261029_records_4; status of 1-3 OWNER_QUESTIONS_OPEN -> OWNER_DECISION_RECORDED with a before-copy; 4 stays OWNER_QUESTIONS_OPEN, open until device run 3 row 31).
+- D-OQ-R117-1:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-R117-1
+  > From `STORE-READY-R1.md` line 12 (SHA-256 3ED85C39B2422CE0062A6ABF6B80276D71ABE70C382035490E3FA520D75B03E2), verbatim:
+  > - **R117-5 / D-OQ-R117-1**: host ticket management with the flag off shows free products/entry codes only; paid rows hidden behind one line "Ücretli biletler kapalı" (×4). Same rule as the Web gate (DI-4).
+- D-OQ-R117-2:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-R117-2 (SRP-9 amendment: storage permissions with maxSdk 32; 5 blocked)
+  > From `STORE-READY-R1.md` line 9 (SHA-256 3ED85C39B2422CE0062A6ABF6B80276D71ABE70C382035490E3FA520D75B03E2), verbatim:
+  > - **D-OQ-R117-2 / SRP-9 amendment (Android ≤ 12 photo save)**: `READ_EXTERNAL_STORAGE` and `WRITE_EXTERNAL_STORAGE` are **removed from `android.blockedPermissions`** so that expo-media-library's own manifest entries (both with `maxSdkVersion="32"`) apply; the other 5 blocked permissions stay (`READ_MEDIA_IMAGES/VIDEO/AUDIO`, `RECORD_AUDIO`, `MODIFY_AUDIO_SETTINGS`). Proof: `aapt dump xmltree` shows both with `maxSdkVersion=32`; on API 33+ neither is requested. Device run 3 row 74 names an Android ≤ 12 phone (Owner) **and** an API 31 emulator row is added (install the image if absent; if the install is not possible, declare).
+- D-OQ-R119-1:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-R119-1 (rule 4a)
+  > From `D-14-R1.md` line 9 (SHA-256 10D820CF83DFFDE7ABF7677C8B637A977E1F7A314CACA65CBB0642D6D1DF6453), verbatim:
+  > - **D-OQ-R119-1 / D-INTERESTS-1 rule 4a**: the preference is the **initial** state of Keşfet's type filter only. Any manual chip tap on Keşfet or in the filter sheet replaces the filter state for that session (tapping "Gece hayatı" outside the preference lists Gece hayatı Events, nothing else); the preference itself is untouched by chip taps. The row "İlgi alanlarım (n/13)" resets the filter to the preference; "Tümü" clears both the filter and the preference as before. Rows: preference {A,B,C}, tap D → only D's Events; tap "İlgi alanlarım" → A,B,C again.
+- D-OQ-R119-2:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-R119-2
+  > From `D-14-R1.md` line 10 (SHA-256 10D820CF83DFFDE7ABF7677C8B637A977E1F7A314CACA65CBB0642D6D1DF6453), verbatim:
+  > - **D-OQ-R119-2**: account deletion's local reset removes `jf.interests.v1.<uid>` and `jf.interests.shown.<uid>`; sign-out keeps them (per-user keys, rule 6).
+- D-OQ-R121-1:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-R121-1 (R121-2 fixed in BUILD-35; R121-1 → POST_LAUNCH `AREA-LINK-MIXED-1`)
+  > From `review121-20261028/FINDINGS_121.md` lines 51-52 (SHA-256 8B8FAE3B1975336DE764352C62BB3000CE28BB641614C8041E779004DD79E804), verbatim:
+  > - OQ-R121-1 (Owner): R121-1 and R121-2 are P3. Fix both in a small packet before build 35 (SYSTEM_ALERT_WINDOW must be blocked before
+  >   build 35's aapt anyway), or carry R121-1 past acceptance (only reachable by a stale deep link while paid ticketing is off)?
+- D-OQ-D14R1-1:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-D14R1-1..3 (as REVIEW-122 §Step 0)
+  > From `REVIEW-122.md` line 8 (SHA-256 74F266FE0A0E2BCDB9AA5B02B073D20F8D445FB1A2CE7CA296D9BA786F6BD5EF), verbatim:
+  > - **OQ-D14R1-1** (Keşfet row-1 "Tümü" while the filter still equals the preference): either reading is acceptable — session-only (all types shown, preference kept) or clears both. The **implemented** reading stands if declared; state which it is and verify it is consistent across Keşfet, the filter sheet and Settings (inconsistency → P3).
+  > Recorder's note (not Owner text): given in REVIEW-122 Step 0 as "Owner answers"; the D- id is the brief's.
+- D-OQ-D14R1-2:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-D14R1-1..3 (as REVIEW-122 §Step 0)
+  > From `REVIEW-122.md` line 9 (SHA-256 74F266FE0A0E2BCDB9AA5B02B073D20F8D445FB1A2CE7CA296D9BA786F6BD5EF), verbatim:
+  > - **OQ-D14R1-2**: the "İlgi alanlarım" row resets the **type** dimension only; other filter dimensions are untouched. If the whole filter is reset → P4, not P2/P3.
+  > Recorder's note (not Owner text): given in REVIEW-122 Step 0 as "Owner answers"; the D- id is the brief's.
+- D-OQ-D14R1-3:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-D14R1-1..3 (as REVIEW-122 §Step 0)
+  > From `REVIEW-122.md` line 10 (SHA-256 74F266FE0A0E2BCDB9AA5B02B073D20F8D445FB1A2CE7CA296D9BA786F6BD5EF), verbatim:
+  > - **OQ-D14R1-3**: label "İlgi alanlarım · Tümü" accepted.
+  > Recorder's note (not Owner text): given in REVIEW-122 Step 0 as "Owner answers"; the D- id is the brief's.
+- D-OQ-SRR1-2:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-SRR1-2 (transfer Stripe sentences stay)
+  > From `REVIEW-121.md` line 9 (SHA-256 B1035EDAA86924385A02A294F82AC9C0B38FCADD4CB9017583091F305C13D050), verbatim:
+  > - **OQ-SRR1-2**: the host-transfer screen's Stripe sentences stay with the flag off (information, TRANSFER-STRIPE-1) — not a finding.
+- D-OQ-SRR1-7:
+  > Named in the brief (RECORDS-4 line 10, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > D-OQ-SRR1-7
+  > From `REVIEW-121.md` line 8 (SHA-256 B1035EDAA86924385A02A294F82AC9C0B38FCADD4CB9017583091F305C13D050), verbatim:
+  > - **OQ-SRR1-7**: review `4bb5d821` as is; D-14-R1 builds on it — no wait.
+
+### New rulings
+
+- D-INTERESTS-1: Owner ruling on first-run interest selection (Mobile, D-14): after the profile step a one-time screen offers the 13 groups of `event_types_v1`; "Devam" (>= 1) / "Atla" (= all); the stored groups are the default of Keşfet's type filter only (rule 4, amended by D-OQ-R119-1 rule 4a); no content-rating mode; device storage `jf.interests.v1` per user (cross-device sync = POST_LAUNCH INTERESTS-SYNC-1); copy x4, layout spec §7o, no analytics; the file and the implementer's captures are the review measure. Full text: [docs/decisions/D-INTERESTS-1.md](docs/decisions/D-INTERESTS-1.md) (SHA-256 E88FCA3688F87BC49311C9B4C982AD62DA2C68193316211FE7648164FCA99157).
+- D-LEDGER-DRYRUN-1:
+  > Named in the brief (RECORDS-4 line 11, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > `D-LEDGER-DRYRUN-1` ("the dry run is made against the final record text; a live write that differs from the dry run in content is a P4 against the implementer")
+- D-TEST-PORTS-1:
+  > Named in the brief (RECORDS-4 line 11, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > `D-TEST-PORTS-1` ("harness web/test servers use ports 59000–59999; 58109–58708 are reserved by Windows after reboots; wrangler ≥ 5980")
+  > From `review121-20261028/h-out/scripts/EDITS_R121.txt` line 146 (SHA-256 E30B440D2A9C3362E54DA0D077639C05C0F689AA852666E7119231328A32F5A9), verbatim clause:
+  > H-R121-6 (port_r121_h6.py): JF027-REVIEW-121 H-R121-6 (declared, after the reboot of 2026-10-29 01:32:48Z): Windows reserved the TCP ranges 58109-58
+- D-MACHINE-IDLE-1:
+  > Named in the brief (RECORDS-4 line 11, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > `D-MACHINE-IDLE-1` ("a counted Mobile chain starts only when no other emulator/stack session is running")
+
+### Harness edits accepted
+
+- H-R117-2:
+  > Named in the brief (RECORDS-4 line 12, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > H-R117-2/5/6
+  > From `review117-20261028/INDEPENDENT_REVIEW_117.md` lines 86-87 (SHA-256 9D4FA789C9A14BE89CE3666DE3BF0641558502A9504685895D6D76AB1D1E2E45), verbatim:
+  > Port of the STORE-READY harness (`scripts/port_r117.py`, `h-out/scripts/EDITS_R117.txt`): H-R117-1 own names / network / ports (review 116's
+  > numbers; r116-* stopped), Platform functions = this session's LF export of 0619e58a, worktree = the reviewer's clone; H-R117-2 media fixtures + cover.jpg copied from the SR h-out (hash-checked); H-R117-3 ui_r117.mjs
+  > From `STORE-READY-R1.md` line 15 (SHA-256 3ED85C39B2422CE0062A6ABF6B80276D71ABE70C382035490E3FA520D75B03E2), verbatim:
+  > - H-R117-2/5/6 (reviewer harness settings) are now part of the harness — port them into yours and declare.
+- H-R117-5:
+  > Named in the brief (RECORDS-4 line 12, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > H-R117-2/5/6
+  > From `review117-20261028/INDEPENDENT_REVIEW_117.md` lines 89-90 (SHA-256 9D4FA789C9A14BE89CE3666DE3BF0641558502A9504685895D6D76AB1D1E2E45), verbatim:
+  > passwords; **H-R117-5** vault `joinfolk_project_url` = 55321 on the world copy and **H-R117-6** ESLint archive split `suite-r117-` (both as
+  > review 116's H-R116-2 / -3; omitted from the first port). Chain attempts: 1 aborted before any row (cover.jpg not ported;
+  > From `STORE-READY-R1.md` line 15 (SHA-256 3ED85C39B2422CE0062A6ABF6B80276D71ABE70C382035490E3FA520D75B03E2), verbatim:
+  > - H-R117-2/5/6 (reviewer harness settings) are now part of the harness — port them into yours and declare.
+- H-R117-6:
+  > Named in the brief (RECORDS-4 line 12, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > H-R117-2/5/6
+  > From `review117-20261028/INDEPENDENT_REVIEW_117.md` lines 89-90 (SHA-256 9D4FA789C9A14BE89CE3666DE3BF0641558502A9504685895D6D76AB1D1E2E45), verbatim:
+  > passwords; **H-R117-5** vault `joinfolk_project_url` = 55321 on the world copy and **H-R117-6** ESLint archive split `suite-r117-` (both as
+  > review 116's H-R116-2 / -3; omitted from the first port). Chain attempts: 1 aborted before any row (cover.jpg not ported;
+  > From `STORE-READY-R1.md` line 15 (SHA-256 3ED85C39B2422CE0062A6ABF6B80276D71ABE70C382035490E3FA520D75B03E2), verbatim:
+  > - H-R117-2/5/6 (reviewer harness settings) are now part of the harness — port them into yours and declare.
+- H-D14-2:
+  > Named in the brief (RECORDS-4 line 12, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > H-D14-2
+  > From `d-14-20261028/scripts/bringup_d14.sh` lines 2-5 (SHA-256 EFDB5C2EDD3097868009F687414FB90503DFF8D8E54209A1D86D0A9511B55DB7), verbatim:
+  > # JF027-D-14 bring-up (port of bringup_sr.sh, H-D14-2): the STORE-READY listeners stopped (their gateways / functions logged into the
+  > # STORE-READY evidence), the two gateway listeners (54341, 54321) logging here, the local functions from the LF export of 0619e58a
+  > # (fn_up.sh, re-made in this session's scratchpad). The d13 stack (d13c, template d13tw) is reused as STORE-READY left it: the world is
+  > # not rebuilt (every battery run starts from reset_world.sh d13tw). Review 117's own stack (r117-*, ports 55xxx / 58xxx) is not touched.
+  > From `d-14-20261028/TASK_RECORD_JF027_D14.md` line 113 (SHA-256 06FDAC6A77FE1A739A03E5E49BBFF7E72AE533C35B59EFB5E9827150D1583F64), verbatim:
+  > 6. **Harness**: ported from STORE-READY with edits H-D14-1..6 (`h-out/scripts/EDITS_D14.txt`; `ui_d13.before_d14.mjs`, `run_suites_d13.before_d14.sh` before-copies): port, bring-up, the d14 rows (group d14, run only when named), admin-API accounts, plants, suite line.
+- H-R119-EDITS:
+  > Named in the brief (RECORDS-4 line 12, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > the review-119/121 edits as declared.
+  > From `review119-20261028/INDEPENDENT_REVIEW_119.md` line 165 (SHA-256 6DE884404D26567B0AA6B4589C6C437B3C74D42C19BEB834F11E751B033272AB), verbatim:
+  > - Harness: D-14's `h-out/scripts` copied (COPIED_FROM_D14_R119.sha256) and ported (H-R119-1..5, `h-out/scripts/EDITS_R119.txt`).
+  > From `review119-20261028/h-out/scripts/EDITS_R119.txt` line 134 (SHA-256 610F45629427ABBC661CDE1E6092AEE08A4482CDA7D7D04AA487DBC5F38640A8), verbatim:
+  > H-R119-2 world/build_world_d13.sh: vault joinfolk_project_url -> http://127.0.0.1:55321 on the world copy (= H-R117-5), applied by port_r119.py from the start
+  > From `review119-20261028/h-out/scripts/EDITS_R119.txt` line 135 (SHA-256 610F45629427ABBC661CDE1E6092AEE08A4482CDA7D7D04AA487DBC5F38640A8), verbatim:
+  > H-R119-3 eslint_delta_d13.py: archive split suite-r119- (= H-R117-6), applied by port_r119.py from the start
+  > From `review119-20261028/h-out/scripts/EDITS_R119.txt` line 136 (SHA-256 610F45629427ABBC661CDE1E6092AEE08A4482CDA7D7D04AA487DBC5F38640A8), verbatim:
+  > H-R119-3b e2e/ui_d13.mjs: + the reviewer rows (group r119, run only when named) from scripts/ui_r119_rows.part.mjs via scripts/make_ui_r119.py, after the D14 block
+  > From `review119-20261028/h-out/scripts/EDITS_R119.txt` line 137 (SHA-256 610F45629427ABBC661CDE1E6092AEE08A4482CDA7D7D04AA487DBC5F38640A8), verbatim:
+  > H-R119-4 plants of the r119 rows (world copy, reset per battery): event_type / event_group on the five 0d200000 Events (E1 live_music, E5 food_drink, E2 nightlife_party, E4 sports_fitness, E3 workshops_learning; first type of each group); one event_invite_personal notification to the holder for E2; one admin-created account backdated to 2026-03-01 (legacy row)
+  > From `review119-20261028/h-out/scripts/EDITS_R119.txt` line 138 (SHA-256 610F45629427ABBC661CDE1E6092AEE08A4482CDA7D7D04AA487DBC5F38640A8), verbatim:
+  > H-R119-5 bringup_r119.sh: login-role passwords on the new V4 cluster (= H-R117-4)
+  > Recorder's note (not Owner text): id chosen by the recorder for "the review-119 edits as declared": H-R119-1..5 (incl. 3b) in review119 h-out/scripts/EDITS_R119.txt (H-R119-1 = the port, line 1).
+- H-R121-EDITS:
+  > Named in the brief (RECORDS-4 line 12, SHA-256 7E9719BDDBAD85DE55B653FC6E747FDC10729267F6E98031BB346C784759BB9A), verbatim clause:
+  > the review-119/121 edits as declared.
+  > From `review121-20261028/INDEPENDENT_REVIEW_121.md` lines 79-84 (SHA-256 7FD2D6A591C19ABA29074C483DE6B65B44071DA700671F64A54F312A73F2923F), verbatim:
+  > Port of the STORE-READY-R1 h-out (`scripts/port_r121.py`, `h-out/scripts/EDITS_R121.txt`, COPIED_FROM_SRR1.sha256): H-R121-1 own names /
+  > ports (as reviews 117 / 119; r117-* / r119-* stopped), Platform functions = own LF export of 0619e58a, worktree = own clone; H-R121-2 vault
+  > joinfolk_project_url → 55321 on the world copy (= H-R117-5); H-R121-3 suite prefix suite-r121- (= H-R117-6); fixtures + cover.jpg copied
+  > and hash-checked before the first run (COPIED_FROM_SRR1_FIXTURES.sha256, refused otherwise); H-R121-4 own rows `scripts/ui_r121_rows.part.mjs`
+  > (group r121) via `make_ui_r121.py`; H-R121-5 login-role passwords; **H-R121-6** after the reboot Windows reserved TCP 58109-58708: every
+  > harness web / stub port 58xxx → 59xxx (`scripts/port_r121_h6.py`, bind check 56/56). Plants (declared): the paid-ticketing switch via
+  > Recorder's note (not Owner text): id chosen by the recorder for "the review-121 edits as declared": H-R121-1..6 (review 121 report section 3; EDITS_R121.txt). H-R121-6 is the case D-TEST-PORTS-1 rules on.
+
+Chains: D-SPW-R3-OWNER-ACCEPTANCE makes spw d1d4224 the accepted Web head and the Packet C Web head (supersedes d32e64f7); D-STORE-READY-OWNER-ACCEPTANCE makes d12 4bb5d821 the accepted Mobile head (supersedes d8e98ad6; D-14 underneath not accepted); D-G6-MINIMUMS-20 supersedes D-G6-MINIMUMS-19 (Web only); D-OQ-SPW3-2b supersedes D-OQ-SPW3-2; D-OQ-R117-2 amends D-STORE-READY-2 SRP-9; D-OQ-R119-1 amends D-INTERESTS-1 rule 4 (4a); D-OQ-SPW3-3 opens lawyer question 7 (docs/reference/LAWYER_QUESTIONS.md, now 1-7).
+
+Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C Web head", node pointer PC-WEB-1, web_accepted_head d32e64f7 -> d1d4224912cd9ce2e41764e37060c6f89a11d9e0 (before-copied); STORE-READY node store_ready_20261027_records_2b "ACCEPTED (Owner) · 4bb5d821", node pointer BUILD-35, mobile_accepted_head 4bb5d821df5aba208924844edb38e848fbedce9b (new leaf); accepted_in notes on the review / implementer entries; G6 proof Web part -> d1d4224 (NOT_DONE); node RECORDS-4; every track / global pointer unchanged (D-LEDGER-POINTERS-1); task statuses unchanged; D-14 node untouched (review 122 pending); docs/reference/ HEADS.md + LAWYER_QUESTIONS.md rewritten, +OWNER_ITEMS.md (names only), docs/decisions/D-INTERESTS-1.md; POST_LAUNCH.md +11; the Owner's uncommitted 10_Status files untouched. PRODUCTION NOT_APPLIED for migrations 121–206. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/records-4-20261029/TASK_RECORD_JF027_RECORDS_4.md (SHA-256 27DF93C6A3E58C534747FFABA3C3D692C8CCBB88D1BA6B550511DF9F7D579675)
