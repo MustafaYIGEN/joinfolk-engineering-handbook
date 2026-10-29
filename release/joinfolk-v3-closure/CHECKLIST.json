@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-29T15:56:18.000Z",
+  "updated_at": "2026-10-29T17:02:08.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34360,6 +34360,13 @@
           "status": "OPEN",
           "reason": "JF027-BUILD-35: Mobile prep commits + build 35 (D-OQ-R121-1, D-OQ-R122-1, D-OQ-D14R1-2, D-OQ-B35-1; pending-record) at d12 3f62d384 (D-14-R1 head 2863d382 + 4 commits, 0 sub-agents, not pushed): R121-2 SYSTEM_ALERT_WINDOW blocked (6); R122-1 rule 4a in the filter sheet (a type outside the preference replaces the selection); R122-2 the \"Ilgi alanlarim\" row resets the types only. Proof (counted once, machine idle): ui_d14 13/13; rows r119 + d14r1 + r122 + b35 35/35; SRR1 r117 + srr1 29/29; D-13 147/148 (MN8 carried); D-12 48/48; fails-before b35 rows 0/3 at 2863d382; units base 0/8, head 8/8; release aapt of 2863d382 lists SYSTEM_ALERT_WINDOW (blocked 5/6 absent, FAIL) = 3/3 commits; SAW release aapt of the head: blocked 6/6 absent, SYSTEM_ALERT_WINDOW absent, expected 11/11 + legacy pair maxSdk 32 (re-run after a JVM crash); EAS APK 35 the same (PASS); AAB manifest 0; emulator API 36 PASS (no prompt, MediaStore 0 -> 1), API 31 PASS (one prompt, MediaStore 1 -> 2) = 2/2; suite worktree 1118/1118; clean archive head 1106/1118 vs base 1098/1110 (the same 12 git-history calibration tests); ESLint 0/0 (errors 20 = 20 identical, warnings 622 = 622, added 0); locales 4/4 (no locale file changed); frozen yes (exit 0, lock unchanged, clean-clone export EXIT=0); export iOS + Android EXIT=0, 0 files differing. Builds: ios 178c515e buildNumber 35 (TestFlight submission ab08739f FINISHED); android apk d5b832a1 versionCode 35 sha256 82612835F0FC74D4153E7742F9DB0CFCC6068886FBC70CD23ADBE5982D1D6CD4; android aab e60b56b4 versionCode 35 sha256 49E583765D296248EABC7D666598B5855200A71D0DBD084DAF2E1A479B5D1236; commit 3f62d384 all three; profile staging / staging-aab, EAS env preview (staging) with EAS_SECRET_GOOGLE_SERVICES resolved. Device run 3 104 rows (99 consolidated + 5 BUILD-35). 20 declared deviations, OQ-B35-1..8. New node BUILD-35 +done, IMPLEMENTED · awaiting review 123, pointer REVIEW-123; the STORE-READY and D-14 nodes, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-35-20261029/TASK_RECORD_JF027_BUILD_35.md"
+        },
+        {
+          "at": "2026-10-29T17:02:08.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-BUILD-35-CRASH: iOS build 35 aborted at launch; device log RCTFatalException ExpoCalendar.MissingCalendarPListValueException (expo-calendar OnCreate reads the reminders permission; remindersPermission false removed NSReminders*); expo-updates ErrorRecovery re-raised it. Fix d12 85bd1388 = 3f62d384 + 1 (B35C-FIX-REMINDERS-KEY; D-OQ-B35C-1 / D-OQ-B35C-2, pending-record): reminders purpose string restored x4, store proof 8 keys, tests +2. Builds: iOS 59badfc3 buildNumber 36 (staging / preview) FINISHED, TestFlight submission d5831097 FINISHED; Android APK / AAB versionCode 36 pending the Owner's launch confirmation. Node BUILD-35 +crash-fix, IMPLEMENTED · awaiting review 124, pointer REVIEW-124; other nodes, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-206.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-35-crash-20261029/TASK_RECORD_JF027_BUILD_35_CRASH.md"
         }
       ],
       "execution_subgates": [
@@ -62347,9 +62354,9 @@
         "at": "2026-10-29T15:56:18.000Z",
         "date": "2026-10-29",
         "packet": "JF027-BUILD-35 (D track; Mobile prep commits R121-2 / R122-1 / R122-2 + build 35)",
-        "node": "BUILD-35 +done",
-        "status": "IMPLEMENTED · awaiting review 123",
-        "pointer": "REVIEW-123",
+        "node": "BUILD-35 +done +crash-fix",
+        "status": "IMPLEMENTED · awaiting review 124",
+        "pointer": "REVIEW-124",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/BUILD-35.md (sha256 1819EBBFE5257488C826836EF2F2760DCE1ACF07A0AE8B2EFDD66C734CC157E3)",
         "rulings": "D-OQ-R121-1, D-OQ-D14R1-2 (recorded); D-D14-OWNER-ACCEPTANCE, D-OQ-R122-1 pending-record (RECORDS-5), binding as the brief states; D-OQ-B35-1 (Owner, in session: builds use EAS profile staging / environment preview = staging; EAS_SECRET_GOOGLE_SERVICES uploaded to preview by path; the production environment not read or changed after the ruling) to be recorded",
@@ -62417,7 +62424,38 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121-206"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-206",
+        "crash_fix_20261029_b35c": {
+          "at": "2026-10-29T17:02:08.000Z",
+          "packet": "JF027-BUILD-35-CRASH (D track; triage + one-commit fix + build 36 iOS first)",
+          "node": "BUILD-35 +crash-fix",
+          "implementer": "one AI session, 0 sub-agents",
+          "brief": "C:/dev/jf-briefs/BUILD-35-CRASH.md (sha256 AA93E1FB040EA7109493BB68765415CC387DB4C54605B6B3DE64CE9C7848FC1E)",
+          "rulings": "D-OQ-B35C-1 (Owner: USB device-log capture; fallback diagnostic build closed), D-OQ-B35C-2 (Owner: restore the reminders string x4, unit test for no runtime reminders call, SRP-9 / A-12 amended; CFBundleIconName fix ordered, not needed: see record) - to be recorded",
+          "cause": "expo-calendar 15.0.8 iOS CalendarModule OnCreate -> initializePermittedEntities -> RemindersPermissionRequester.getPermissions -> EXFatal(MissingCalendarPListValueException) without NSRemindersFullAccessUsageDescription (removed by 3c2b003 remindersPermission false) -> RCTFatal -> expo-updates ErrorRecovery crash()",
+          "evidence_of_cause": "symbolicated frames (ipa Symbols/*.symbols), config diff, device log (2 lines kept); triage C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-35-crash-20261029/TRIAGE.md (sha256 4AD792313310FFE3DA8E18A9C707EBF0AA52A6C5A2330DFA9735BCA7E43AD9DC)",
+          "mobile": {
+            "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+            "branch": "d12",
+            "base": "3f62d384c (BUILD-35 head)",
+            "head": "85bd13880915c270ab0f1d96ddcf152445bce9c7",
+            "commits": [
+              "B35C-FIX-REMINDERS-KEY 85bd13880915c270ab0f1d96ddcf152445bce9c7"
+            ],
+            "pushed": false
+          },
+          "builds": "iOS 59badfc3 buildNumber 36 (staging / preview) FINISHED, TestFlight submission d5831097 FINISHED; Android APK / AAB versionCode 36 pending the Owner's launch confirmation",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-35-crash-20261029/TASK_RECORD_JF027_BUILD_35_CRASH.md",
+          "record_sha256": "8CB257CD175E61BFFE4DDF541FB8E431CBA51BFC277E77A77ECE455084AA5EAA",
+          "review": "review 124 supersedes review 123 (code changed)",
+          "g6": "unchanged",
+          "accepted_heads": "unchanged",
+          "owner_acceptance": "NOT_RECORDED",
+          "production": "PRODUCTION NOT_APPLIED for migrations 121-206"
+        },
+        "status_before_20261029_b35c": "IMPLEMENTED · awaiting review 123",
+        "pointer_before_20261029_b35c": "REVIEW-123",
+        "node_before_20261029_b35c": "BUILD-35 +done"
       }
     },
     {
@@ -146345,6 +146383,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (BUILD-35 brief; D-OQ-B35-1 Owner in session; pending-record D-D14-OWNER-ACCEPTANCE / D-OQ-R122-1; 0 sub-agents)",
       "reason": "JF027-BUILD-35: Mobile prep commits + build 35 (D-OQ-R121-1, D-OQ-R122-1, D-OQ-D14R1-2, D-OQ-B35-1; pending-record) at d12 3f62d384 (D-14-R1 head 2863d382 + 4 commits, 0 sub-agents, not pushed): R121-2 SYSTEM_ALERT_WINDOW blocked (6); R122-1 rule 4a in the filter sheet (a type outside the preference replaces the selection); R122-2 the \"Ilgi alanlarim\" row resets the types only. Proof (counted once, machine idle): ui_d14 13/13; rows r119 + d14r1 + r122 + b35 35/35; SRR1 r117 + srr1 29/29; D-13 147/148 (MN8 carried); D-12 48/48; fails-before b35 rows 0/3 at 2863d382; units base 0/8, head 8/8; release aapt of 2863d382 lists SYSTEM_ALERT_WINDOW (blocked 5/6 absent, FAIL) = 3/3 commits; SAW release aapt of the head: blocked 6/6 absent, SYSTEM_ALERT_WINDOW absent, expected 11/11 + legacy pair maxSdk 32 (re-run after a JVM crash); EAS APK 35 the same (PASS); AAB manifest 0; emulator API 36 PASS (no prompt, MediaStore 0 -> 1), API 31 PASS (one prompt, MediaStore 1 -> 2) = 2/2; suite worktree 1118/1118; clean archive head 1106/1118 vs base 1098/1110 (the same 12 git-history calibration tests); ESLint 0/0 (errors 20 = 20 identical, warnings 622 = 622, added 0); locales 4/4 (no locale file changed); frozen yes (exit 0, lock unchanged, clean-clone export EXIT=0); export iOS + Android EXIT=0, 0 files differing. Builds: ios 178c515e buildNumber 35 (TestFlight submission ab08739f FINISHED); android apk d5b832a1 versionCode 35 sha256 82612835F0FC74D4153E7742F9DB0CFCC6068886FBC70CD23ADBE5982D1D6CD4; android aab e60b56b4 versionCode 35 sha256 49E583765D296248EABC7D666598B5855200A71D0DBD084DAF2E1A479B5D1236; commit 3f62d384 all three; profile staging / staging-aab, EAS env preview (staging) with EAS_SECRET_GOOGLE_SERVICES resolved. Device run 3 104 rows (99 consolidated + 5 BUILD-35). 20 declared deviations, OQ-B35-1..8. New node BUILD-35 +done, IMPLEMENTED · awaiting review 123, pointer REVIEW-123; the STORE-READY and D-14 nodes, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-206."
+    },
+    {
+      "at": "2026-10-29T17:02:08.000Z",
+      "kind": "JF027_BUILD_35_CRASH_FIX",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (BUILD-35-CRASH brief; D-OQ-B35C-1 / -2 Owner in session; 0 sub-agents)",
+      "reason": "JF027-BUILD-35-CRASH: iOS build 35 aborted at launch; device log RCTFatalException ExpoCalendar.MissingCalendarPListValueException (expo-calendar OnCreate reads the reminders permission; remindersPermission false removed NSReminders*); expo-updates ErrorRecovery re-raised it. Fix d12 85bd1388 = 3f62d384 + 1 (B35C-FIX-REMINDERS-KEY; D-OQ-B35C-1 / D-OQ-B35C-2, pending-record): reminders purpose string restored x4, store proof 8 keys, tests +2. Builds: iOS 59badfc3 buildNumber 36 (staging / preview) FINISHED, TestFlight submission d5831097 FINISHED; Android APK / AAB versionCode 36 pending the Owner's launch confirmation. Node BUILD-35 +crash-fix, IMPLEMENTED · awaiting review 124, pointer REVIEW-124; other nodes, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-206."
     }
   ],
   "delegated_decision_policy": {
@@ -280042,6 +280090,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "BUILD-35 implemented (Mobile d12 3f62d384, build 35 iOS / APK / AAB; IMPLEMENTED · awaiting review 123; node pointer REVIEW-123); execution checkpoint, track pointers, the STORE-READY and D-14 nodes unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-35-20261029/TASK_RECORD_JF027_BUILD_35.md"
+    },
+    {
+      "at": "2026-10-29T17:02:08.000Z",
+      "previous": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "current": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "BUILD-35 +crash-fix (Mobile d12 85bd1388; IMPLEMENTED · awaiting review 124; node pointer REVIEW-124); execution checkpoint and track pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-35-crash-20261029/TASK_RECORD_JF027_BUILD_35_CRASH.md"
     }
   ],
   "next_checkpoint": {
@@ -299174,5 +299230,6 @@
   "updated_at_before_20261029_review121": "2026-10-28T23:06:29.000Z",
   "updated_at_before_20261029_records_4": "2026-10-29T07:50:55.000Z",
   "updated_at_before_20261029_review122": "2026-10-29T09:35:25.000Z",
-  "updated_at_before_20261029_build_35": "2026-10-29T11:05:58.000Z"
+  "updated_at_before_20261029_build_35": "2026-10-29T11:05:58.000Z",
+  "updated_at_before_20261029_b35c": "2026-10-29T15:56:18.000Z"
 }

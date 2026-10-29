@@ -5525,3 +5525,10 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Builds (D-OQ-B35-1: profile staging / environment preview = staging): ios 178c515e buildNumber 35 (TestFlight submission ab08739f FINISHED); android apk d5b832a1 versionCode 35 sha256 82612835F0FC74D4153E7742F9DB0CFCC6068886FBC70CD23ADBE5982D1D6CD4; android aab e60b56b4 versionCode 35 sha256 49E583765D296248EABC7D666598B5855200A71D0DBD084DAF2E1A479B5D1236; commit 3f62d384 all three; profile staging / staging-aab, EAS env preview (staging) with EAS_SECRET_GOOGLE_SERVICES resolved.
 - Device run 3: 104 rows (99 consolidated + 5 BUILD-35). 20 declared deviations; OQ-B35-1..8.
 - New node BUILD-35 +done IMPLEMENTED · awaiting review 123, pointer REVIEW-123; STORE-READY / D-14 nodes and track pointers unchanged. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-35-20261029/TASK_RECORD_JF027_BUILD_35.md (SHA-256 97DA88388495BB97E3D390D4C5E7523F96B22E75DFEDDA4A97E002BE70A4C0B7). PRODUCTION NOT_APPLIED for migrations 121-206.
+
+# HANDOFF - JF-CLOSE-027 BUILD-35-CRASH fixed (D track, Mobile, 2026-10-29)
+
+- Cause: expo-calendar iOS module EXFatal at creation without NSReminders(FullAccess)UsageDescription (remindersPermission false, 3c2b003); device log RCTFatalException ExpoCalendar.MissingCalendarPListValueException; expo-updates re-raised it.
+- Mobile d12 85bd1388 = 3f62d384 + 1 (B35C-FIX-REMINDERS-KEY; not pushed): reminders string restored x4 (D-OQ-B35C-2), store proof 8 keys, tests +2.
+- Builds: iOS 59badfc3 buildNumber 36 (staging / preview) FINISHED, TestFlight submission d5831097 FINISHED; Android APK / AAB versionCode 36 pending the Owner's launch confirmation.
+- Node BUILD-35 +crash-fix IMPLEMENTED · awaiting review 124, pointer REVIEW-124 (review 124 supersedes 123). Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-35-crash-20261029/TASK_RECORD_JF027_BUILD_35_CRASH.md (SHA-256 8CB257CD175E61BFFE4DDF541FB8E431CBA51BFC277E77A77ECE455084AA5EAA). PRODUCTION NOT_APPLIED for migrations 121-206.

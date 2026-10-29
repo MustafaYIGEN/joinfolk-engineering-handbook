@@ -85135,6 +85135,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; independent review 123 pending; web-export rows in headless Chrome; emulator save rows on API 36 / 31 images; the head release-permission step re-run after a JVM crash; the TestFlight group add is the Owner action; device run 3 pending; MN8 carried; PRODUCTION NOT_APPLIED for migrations 121-206"
+    },
+    {
+      "evidence_id": "EV-JF027-BUILD-35-CRASH-20261029",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-35-crash-20261029/TASK_RECORD_JF027_BUILD_35_CRASH.md",
+      "sha256": "8CB257CD175E61BFFE4DDF541FB8E431CBA51BFC277E77A77ECE455084AA5EAA",
+      "observed_at": "2026-10-29T17:02:08.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "build-35-crash-20261029: .symbols decode, ipa / Info.plist / manifest diffs, idevicesyslog capture (filtered), node --test (all tracked *.test.mjs), tsc x2, ESLint delta, expo config introspect, eas build (staging, environment preview, auto-submit), scripts/ledger_b35c.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-BUILD-35-CRASH (Mobile d12 85bd1388 = 3f62d384 + 1; build 36)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_BUILD_35_CRASH.md": "8CB257CD175E61BFFE4DDF541FB8E431CBA51BFC277E77A77ECE455084AA5EAA",
+        "TRIAGE.md": "4AD792313310FFE3DA8E18A9C707EBF0AA52A6C5A2330DFA9735BCA7E43AD9DC"
+      },
+      "limitations": "implementer self-check; review 124 pending; launch on the phone = Owner confirmation; Android APK / AAB after it; PRODUCTION NOT_APPLIED for migrations 121-206"
     }
   ],
   "source_references": [
@@ -85627,7 +85646,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
-  "updated_at": "2026-10-29T15:56:18.000Z",
+  "updated_at": "2026-10-29T17:02:08.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -85954,5 +85973,6 @@
   "updated_at_before_20261029_review121": "2026-10-28T23:06:29.000Z",
   "updated_at_before_20261029_records_4": "2026-10-29T07:50:55.000Z",
   "updated_at_before_20261029_review122": "2026-10-29T09:35:25.000Z",
-  "updated_at_before_20261029_build_35": "2026-10-29T11:05:58.000Z"
+  "updated_at_before_20261029_build_35": "2026-10-29T11:05:58.000Z",
+  "updated_at_before_20261029_b35c": "2026-10-29T15:56:18.000Z"
 }
