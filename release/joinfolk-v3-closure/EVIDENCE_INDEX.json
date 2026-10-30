@@ -85232,6 +85232,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "local disposable Postgres only; Mobile / Web read only (call sites grepped, not run); Edge deploy simulated (no Supabase CLI); procedural AI-session independence"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R5-R1-20261030",
+      "class": "REPAIR_RECORD+V4_CHAINS+SNAPSHOT_APPLY+028E+BEHAVIOUR+FUNCTION_TESTS+CONTRACTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r5-r1-20261030/TASK_RECORD_JF027_P9_R5_R1.md",
+      "sha256": "7E4589BB0AEF9AE1F210CE3148A17A20528007B33E74834A769B15C8A6FBA358",
+      "observed_at": "2026-10-30T20:43:11.000Z",
+      "status": "REPAIRED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "p9-r5-r1-20261030/scripts: restore206.sh, reset_gen_r1.sh, patch_r1_access.py, patch_r1_poll.py, patch_r1_leak.py, gen/ (mk_ddl207.py, gen_p9.py 207 with P9_CONFIG=p9r5_config), dev207.sh, doc207_r1.py, mk_suite_r1.py, ct207_r1.py, repin_207_r1.py, lockset.sh, proof_r1.sh (S, Q, F, B, R, E, G, C), ledger_p9r5r1.py (--dry-run first), manifest_r5r1.py",
+      "exit_code": 0,
+      "scope": "JF027-P9-R5-R1 (Platform p9 c4028a76 = eaf1d1f6 + 5 commits; migration 207 amended in place; its suite, contract test, runbook pins, docs/P9_SERVER_CONTRACTS.md)",
+      "verdict": "REPAIRED_AWAITING_REVIEW_127",
+      "files": {
+        "TASK_RECORD_JF027_P9_R5_R1.md (final, all sections)": "7E4589BB0AEF9AE1F210CE3148A17A20528007B33E74834A769B15C8A6FBA358",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_P9-R5-R1.txt": "the bridge, kept in the evidence folder (R126-6)"
+      },
+      "limitations": "implementer self-check; review 127 follows; local disposable database only (Baseline V4 and the P9-R4 206 snapshot, container p9r5r1-db); no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–207"
     }
   ],
   "source_references": [
@@ -85723,8 +85743,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R5_REVIEW126_REPAIR_REQUIRED_P_eaf1d1f6",
-  "updated_at": "2026-10-30T19:02:47.000Z",
+  "execution_checkpoint": "JF027_P9_R5_R1_REPAIRED_REVIEW_127_NEXT_P_c4028a76",
+  "updated_at": "2026-10-30T20:43:11.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -86059,5 +86079,7 @@
   "updated_at_before_20261030_p9r5b": "2026-10-30T17:06:32.000Z",
   "execution_checkpoint_before_20261030_p9r5b": "JF027_P9_R5_IMPLEMENTED_REVIEW_126_NEXT_P_cdd62165",
   "updated_at_before_20261030_review126": "2026-10-30T17:51:57.000Z",
-  "execution_checkpoint_before_20261030_review126": "JF027_P9_R5_AMENDED_OQ7_REVIEW_126_NEXT_P_eaf1d1f6"
+  "execution_checkpoint_before_20261030_review126": "JF027_P9_R5_AMENDED_OQ7_REVIEW_126_NEXT_P_eaf1d1f6",
+  "updated_at_before_20261030_p9r5r1": "2026-10-30T19:02:47.000Z",
+  "execution_checkpoint_before_20261030_p9r5r1": "JF027_P9_R5_REVIEW126_REPAIR_REQUIRED_P_eaf1d1f6"
 }

@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-30T19:02:47.000Z",
+  "updated_at": "2026-10-30T20:43:11.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34395,6 +34395,13 @@
           "status": "OPEN",
           "reason": "Independent review 126 of JF027-P9-R5 (Platform p9 eaf1d1f6, migration 207): REPAIR_REQUIRED. P1 0, P2 2 (R126-1 item 10 open on Mobile's gallery / checklist / upload paths for an accepted participant of a draft; R126-2 stale task rows admit a removed member to polls), P3 1, P4 3; every TRIAGE A2 contract works as the right actor, chain / snapshot / idempotency / drift / battery / 028E / functions / contracts as recorded P9 -> REPAIR_REQUIRED; P9 node pointer -> P9-R5-R1; track and global pointers unchanged; JF-CLOSE-015 unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-207.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review126-20261030/INDEPENDENT_REVIEW_126.md"
+        },
+        {
+          "at": "2026-10-30T20:43:11.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-P9-R5-R1 (P9 track, implementer: repair after review 126, 207 amended in place: one draft-aware access helper behind every shared predicate (R126-1, OQ-R126-1 / -2), poll authority = the current team (R126-2), no existence oracle in the two 207 reads (R126-3, OQ-R126-3); R126-4 listed for P10; the bridge kept in the evidence folder (R126-6)) at Platform p9 c4028a76 (eaf1d1f6 + 5 commits, 0 sub-agents, no live key used); migration 207 4107EEF4; 206 snapshot -> 207 rc 0 (backfill 4, ledger 163), re-run blocked, REAPPLY ok, drift refused; chain #45..#207 163/163 0 stops; battery 87 suites 0 regressions (207 suite 166/166, 205 suite 107/0, 193 45/45); negatives / RLS 93/93; review 126 own rows 58/58; fails-before 16/19 R1 rows on eaf1d1f6 207; 028E 134/0/2/1; deploy dry-run 13/13; contracts 3 pre-existing only; 12 declared deviations, OQ-P9R5R1-1, OQ-P9R5-2..6 (carried); P9 node +p9-r5-r1 REPAIRED · awaiting review 127, node pointer -> REVIEW-127; track, global, S and D pointers, G6, accepted heads and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–207.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r5-r1-20261030/TASK_RECORD_JF027_P9_R5_R1.md"
         }
       ],
       "execution_subgates": [
@@ -58559,9 +58566,9 @@
         "pointer_rule_20261028_records_3": "node pointer -> STORE-READY (the next packet on the D-13 head); track pointers unchanged (D-LEDGER-POINTERS-1: acceptances move the node pointer only)"
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126",
-        "status": "REPAIR_REQUIRED",
-        "pointer": "P9-R5-R1",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1",
+        "status": "REPAIRED · awaiting review 127",
+        "pointer": "REVIEW-127",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -58844,6 +58851,18 @@
           "report_sha256": "4E10E9891D45F323D13FFE99377738AD68A34F4D0AE13B5415E9875C382E3DD4",
           "next": "P9-R5-R1",
           "see": "p9_independent_review126_20261030_review126"
+        },
+        "node_before_20261030_p9r5r1": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126",
+        "status_before_20261030_p9r5r1": "REPAIR_REQUIRED",
+        "pointer_before_20261030_p9r5r1": "P9-R5-R1",
+        "repaired_in_p9r5r1_20261030_p9r5r1": {
+          "at": "2026-10-30T20:43:11.000Z",
+          "head": "c4028a765cf54a66de5bb905ce23476f917d2967",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r5-r1-20261030/TASK_RECORD_JF027_P9_R5_R1.md",
+          "record_sha256": "7E4589BB0AEF9AE1F210CE3148A17A20528007B33E74834A769B15C8A6FBA358",
+          "next": "REVIEW-127",
+          "see": "p9_r5_r1_repaired_20261030_p9r5r1",
+          "note": "review 126 REPAIR_REQUIRED at eaf1d1f6; P9-R5-R1 amends the unapplied 207 in place; platform_accepted_head stays 0619e58a until P9-R5-ACCEPT"
         }
       },
       "s_de_d_20261024_records_1": {
@@ -62843,6 +62862,70 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-207",
         "jf027_verified": false
+      },
+      "p9_r5_r1_repaired_20261030_p9r5r1": {
+        "at": "2026-10-30T20:43:11.000Z",
+        "date": "2026-10-30",
+        "packet": "JF027-P9-R5-R1 (P9 track; implementer; repair after review 126: migration 207 amended in place)",
+        "node": "+p9-r5-r1",
+        "status": "REPAIRED · awaiting review 127",
+        "pointer": "REVIEW-127",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/P9-R5-R1.md (sha256 E414EC0DB7DD58298A7EC9A465D7C301AA9338404F8C86D2FC9D67990F3F6ABE)",
+        "input": "review 126 (FINDINGS_126.md R126-1..6, REPAIR_REQUIRED); rulings as P9-R5 plus D-R126-RATINGS (R126-1/2 P2, R126-3 P3, R126-4..6 P4) and the Owner answers OQ-R126-1 (shared access checks draft-aware through one helper), OQ-R126-2 (keep accepted participant rows of drafts), OQ-R126-3 (fix now), OQ-R126-4 (P10); pending-record (RECORDS-5)",
+        "r126": {
+          "access helper": "yes (_event_access_v1)",
+          "draft participant denied": "10/10 (gallery, votes, checklist, upload, participants list x 2 draft kinds) + R1f",
+          "removed member denied": "yes (R4a draft polls, R4b Host staff)",
+          "exists-leak fixed": "yes (R5a, R5b)",
+          "reviewer rows": "40 K + 8 N ported, 58/58 own file",
+          "bridge in evidence": "yes"
+        },
+        "p10_list_r126_4": "check_one_photo_rule_v1, create_event_ticket_v3, get_event_layout_snapshot_v3, get_event_layout_source_revision_v2, get_event_product_section_usage_v1/v2, get_event_publish_readiness_v1, get_event_reservations_v1, get_event_ticket_products_v1, is_current_user_event_share_group_member_v1, is_event_participant, remove_event_member_share_v1, restore_draft_event, revert_live_to_published, snapshot_venue_layout_for_event_v2, start_event_v4, trash_draft_event_v2, upsert_event_ticket_product_v2/v3",
+        "bridge": "BRIDGE_P9-R5-R1.txt (this folder)",
+        "pins_chain_207": "AE9E8F85 -> 4A6285C5 -> 13578029 -> 4107EEF4",
+        "platform": {
+          "worktree": "C:/dev/joinfolk-worktrees/p9-platform",
+          "branch": "p9",
+          "base": "eaf1d1f683ce14dad9d01139d875bf5369e2fd1a",
+          "head": "c4028a765cf54a66de5bb905ce23476f917d2967",
+          "commits": [
+            "6aeb82f7 P9R5R1-ACCESS-HELPER:",
+            "fd5b988c P9R5R1-POLL-AUTHORITY:",
+            "d46692c0 P9R5R1-NO-EXISTS-LEAK:",
+            "747d37f3 P9R5R1-TESTS:",
+            "c4028a76 P9R5R1-DOC:"
+          ],
+          "pushed": false
+        },
+        "migration_207": {
+          "file": "20270224120000_p9_r5_d15_contracts.sql",
+          "sha256_lf": "4107EEF4BF9B578726116E99E28247EBA3253B9CF661D04053DC2F5C00A3B331",
+          "pins_chain": "AE9E8F85 -> 4A6285C5 -> 13578029 -> 4107EEF4",
+          "amended_in_place": true,
+          "applied_anywhere": false
+        },
+        "edge_functions": "unchanged (0 files since 0619e58a); deploy dry-run 13/13",
+        "no_live_key_used": true,
+        "proof": {
+          "summary": "206 snapshot -> 207 rc 0 (backfill 4, ledger 163), re-run blocked, REAPPLY ok, drift refused; chain #45..#207 163/163 0 stops; battery 87 suites 0 regressions (207 suite 166/166, 205 suite 107/0, 193 45/45); negatives / RLS 93/93; review 126 own rows 58/58; fails-before 16/19 R1 rows on eaf1d1f6 207; 028E 134/0/2/1; deploy dry-run 13/13; contracts 3 pre-existing only",
+          "all": "out/proof_c4028a76/ALL.txt"
+        },
+        "open_questions": [
+          "OQ-P9R5R1-1",
+          "OQ-P9R5-2..6 (carried)"
+        ],
+        "declared_deviations": 12,
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r5-r1-20261030/TASK_RECORD_JF027_P9_R5_R1.md",
+        "record_sha256": "7E4589BB0AEF9AE1F210CE3148A17A20528007B33E74834A769B15C8A6FBA358",
+        "record_note": "the SHA-256 of the complete record file, computed after its last section (9, Ledger); the record was frozen before the dry run and is not edited after this write (R113-3 method)",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r5-r1-20261030/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "next": "review 127 (independent); PASS is not closure; then P9-R5-ACCEPT; then the staging apply of 207 (OPS); D-15 binds to docs/P9_SERVER_CONTRACTS.md section 207",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged (platform_accepted_head 0619e58a stays until P9-R5-ACCEPT)",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–207"
       }
     },
     {
@@ -142333,7 +142416,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P9_R5_REVIEW126_REPAIR_REQUIRED_P_eaf1d1f6",
+  "execution_checkpoint": "JF027_P9_R5_R1_REPAIRED_REVIEW_127_NEXT_P_c4028a76",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -146820,6 +146903,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 126 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-126 verdict REPAIR_REQUIRED on JF027-P9-R5 (Platform p9 eaf1d1f6); the P9 node only (D-LEDGER-POINTERS-1), track / global pointers kept; JF-CLOSE-015 untouched; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-207."
+    },
+    {
+      "at": "2026-10-30T20:43:11.000Z",
+      "kind": "JF027_P9_R5_R1_REPAIRED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (P9-R5-R1 brief; review 126; 0 sub-agents)",
+      "reason": "JF027-P9-R5-R1 (P9 track, implementer: repair after review 126, 207 amended in place: one draft-aware access helper behind every shared predicate (R126-1, OQ-R126-1 / -2), poll authority = the current team (R126-2), no existence oracle in the two 207 reads (R126-3, OQ-R126-3); R126-4 listed for P10; the bridge kept in the evidence folder (R126-6)) at Platform p9 c4028a76 (eaf1d1f6 + 5 commits, 0 sub-agents, no live key used); migration 207 4107EEF4; 206 snapshot -> 207 rc 0 (backfill 4, ledger 163), re-run blocked, REAPPLY ok, drift refused; chain #45..#207 163/163 0 stops; battery 87 suites 0 regressions (207 suite 166/166, 205 suite 107/0, 193 45/45); negatives / RLS 93/93; review 126 own rows 58/58; fails-before 16/19 R1 rows on eaf1d1f6 207; 028E 134/0/2/1; deploy dry-run 13/13; contracts 3 pre-existing only; 12 declared deviations, OQ-P9R5R1-1, OQ-P9R5-2..6 (carried); P9 node +p9-r5-r1 REPAIRED · awaiting review 127, node pointer -> REVIEW-127; track, global, S and D pointers, G6, accepted heads and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–207."
     }
   ],
   "delegated_decision_policy": {
@@ -170674,7 +170767,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review126-20261030/INDEPENDENT_REVIEW_126.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r5-r1-20261030/TASK_RECORD_JF027_P9_R5_R1.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -280622,6 +280715,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 126 of JF027-P9-R5 at Platform p9 eaf1d1f6: REPAIR_REQUIRED; P9 node pointer P9-R5-R1; track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review126-20261030/INDEPENDENT_REVIEW_126.md"
+    },
+    {
+      "at": "2026-10-30T20:43:11.000Z",
+      "previous": "JF027_P9_R5_REVIEW126_REPAIR_REQUIRED_P_eaf1d1f6",
+      "current": "JF027_P9_R5_R1_REPAIRED_REVIEW_127_NEXT_P_c4028a76",
+      "kind": "REPAIR_RECORDED",
+      "detail": "P9-R5-R1 repaired migration 207 after review 126 at Platform p9 c4028a76 (REPAIRED · awaiting review 127); P9 node pointer REVIEW-127; track / global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r5-r1-20261030/TASK_RECORD_JF027_P9_R5_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -299764,5 +299865,8 @@
   "updated_at_before_20261030_p9r5b": "2026-10-30T17:06:32.000Z",
   "execution_checkpoint_before_20261030_review126": "JF027_P9_R5_AMENDED_OQ7_REVIEW_126_NEXT_P_eaf1d1f6",
   "checkpoint_evidence_before_20261030_review126": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r5-20261030/TASK_RECORD_JF027_P9_R5.md",
-  "updated_at_before_20261030_review126": "2026-10-30T17:51:57.000Z"
+  "updated_at_before_20261030_review126": "2026-10-30T17:51:57.000Z",
+  "execution_checkpoint_before_20261030_p9r5r1": "JF027_P9_R5_REVIEW126_REPAIR_REQUIRED_P_eaf1d1f6",
+  "checkpoint_evidence_before_20261030_p9r5r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review126-20261030/INDEPENDENT_REVIEW_126.md",
+  "updated_at_before_20261030_p9r5r1": "2026-10-30T19:02:47.000Z"
 }
