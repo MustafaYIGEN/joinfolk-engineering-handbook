@@ -85193,6 +85193,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; review 126 follows; local disposable database only (Baseline V4 and the P9-R4 206 snapshot, container p9r5-db); no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–207"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R5B-20261030",
+      "class": "IMPLEMENTATION_RECORD+V4_CHAINS+SNAPSHOT_APPLY+028E+BEHAVIOUR+FUNCTION_TESTS+CONTRACTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r5-20261030/TASK_RECORD_JF027_P9_R5.md",
+      "sha256": "41DB05DF125AF2EF02CB5ADA685E7817E46DD9996EE4C4C2D6C009FC69920855",
+      "observed_at": "2026-10-30T17:51:57.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "p9-r5-20261030/scripts: restore206.sh, gen/ (mk_ddl207.py, gen_p9.py 207 with P9_CONFIG=p9r5_config), dev207.sh, lockset.sh, edit_028e_r5.py, register_207.py, widen_r5.py, sync_lockpin.py, proof_r5.sh (S, F, B, E, G, C), ledger_p9r5.py (--dry-run first), manifest_r5.py",
+      "exit_code": 0,
+      "scope": "JF027-P9-R5 (Platform p9 eaf1d1f6 = 0619e58a + 7 commits; migration 207; the R114-1 test fix; 028E, runbook, contract tests, docs/P9_SERVER_CONTRACTS.md)",
+      "verdict": "IMPLEMENTED_AWAITING_REVIEW_126",
+      "files": {
+        "TASK_RECORD_JF027_P9_R5.md (final, all sections)": "41DB05DF125AF2EF02CB5ADA685E7817E46DD9996EE4C4C2D6C009FC69920855",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; review 126 follows; local disposable database only (Baseline V4 and the P9-R4 206 snapshot, container p9r5-db); no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–207"
     }
   ],
   "source_references": [
@@ -85684,8 +85703,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R5_IMPLEMENTED_REVIEW_126_NEXT_P_cdd62165",
-  "updated_at": "2026-10-30T17:06:32.000Z",
+  "execution_checkpoint": "JF027_P9_R5_AMENDED_OQ7_REVIEW_126_NEXT_P_eaf1d1f6",
+  "updated_at": "2026-10-30T17:51:57.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -86016,5 +86035,7 @@
   "updated_at_before_20261029_b35c": "2026-10-29T15:56:18.000Z",
   "updated_at_before_20261029_review124": "2026-10-29T17:02:08.000Z",
   "updated_at_before_20261030_p9r5": "2026-10-29T22:09:39.000Z",
-  "execution_checkpoint_before_20261030_p9r5": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a"
+  "execution_checkpoint_before_20261030_p9r5": "JF027_P9_REVIEW114_PASS_AWAITING_OWNER_ACCEPTANCE_P_0619e58a",
+  "updated_at_before_20261030_p9r5b": "2026-10-30T17:06:32.000Z",
+  "execution_checkpoint_before_20261030_p9r5b": "JF027_P9_R5_IMPLEMENTED_REVIEW_126_NEXT_P_cdd62165"
 }
