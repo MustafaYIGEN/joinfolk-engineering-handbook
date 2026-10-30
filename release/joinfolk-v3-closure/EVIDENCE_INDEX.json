@@ -85252,6 +85252,26 @@
         "BRIDGE_P9-R5-R1.txt": "the bridge, kept in the evidence folder (R126-6)"
       },
       "limitations": "implementer self-check; review 127 follows; local disposable database only (Baseline V4 and the P9-R4 206 snapshot, container p9r5r1-db); no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–207"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-REVIEW127-20261030",
+      "class": "INDEPENDENT_REVIEW+SNAPSHOT_206_TO_207_RUNBOOK+IDEMPOTENCY+DRIFT_PLANTS+FULL_V4_CHAIN+028E_BEFORE_AFTER_OPERATOR_STEPS+BEHAVIOUR_BATTERY+OWN_SQL_ROWS_FAILS_BEFORE+DRAFT_SWEEP+FUNCTION_TESTS+DEPLOY_DRY_RUN+CONTRACTS+RECORD_READ+LEDGER_DIFF",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review127-20261030/INDEPENDENT_REVIEW_127.md",
+      "sha256": "5929F8B9D688A187CD9DB974DA4B4ECED4D1833B53D569740DABB2D8ED672AEA",
+      "observed_at": "2026-10-30T21:42:52.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review127-20261030/scripts (h/lib.sh, restore206_r127.sh, proof_r127.sh, battery_behaviour_r127.sh, operator_steps_local_r127.sh, mk_own_r127.py -> r127_own.sql (+ r127_part_fixture_add.sql, r127_part_closure.sql), security_catalog_r127.sql, ledger_check_r127.py, mk_verdict_r127.py; the Platform tools chain.sh / load_baseline.sh / apply_022s_migration.sh / 028E from the c4028a76 LF export; ledger_review127.py --dry-run first); logs under C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review127-20261030/out",
+      "exit_code": 0,
+      "scope": "JF027-P9-R5-R1 at Platform p9 c4028a76; own disposable stack r127-db (stopped, not removed); p9-platform worktree read only (git archive / show of committed objects); Mobile d12-mobile read only; other sessions stacks not touched",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_127.md": "825523E58EB2B77970E2F1D62DE0DDFBEE55174413BE5C0744E67F93FB0CDF7C",
+        "VERDICT_R127.json": "36E1D29598D3E25164004978FAE1C7B2F0D6C44F044A862153F6CDD884A5B8B1",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "local disposable Postgres only; Mobile read only (call sites grepped, not run); Edge deploy simulated (no Supabase CLI); procedural AI-session independence"
     }
   ],
   "source_references": [
@@ -85743,8 +85763,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R5_R1_REPAIRED_REVIEW_127_NEXT_P_c4028a76",
-  "updated_at": "2026-10-30T20:43:11.000Z",
+  "execution_checkpoint": "JF027_P9_R5_R1_REVIEW127_REPAIR_REQUIRED_P_c4028a76",
+  "updated_at": "2026-10-30T21:42:52.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -86081,5 +86101,7 @@
   "updated_at_before_20261030_review126": "2026-10-30T17:51:57.000Z",
   "execution_checkpoint_before_20261030_review126": "JF027_P9_R5_AMENDED_OQ7_REVIEW_126_NEXT_P_eaf1d1f6",
   "updated_at_before_20261030_p9r5r1": "2026-10-30T19:02:47.000Z",
-  "execution_checkpoint_before_20261030_p9r5r1": "JF027_P9_R5_REVIEW126_REPAIR_REQUIRED_P_eaf1d1f6"
+  "execution_checkpoint_before_20261030_p9r5r1": "JF027_P9_R5_REVIEW126_REPAIR_REQUIRED_P_eaf1d1f6",
+  "updated_at_before_20261030_review127": "2026-10-30T20:43:11.000Z",
+  "execution_checkpoint_before_20261030_review127": "JF027_P9_R5_R1_REPAIRED_REVIEW_127_NEXT_P_c4028a76"
 }
