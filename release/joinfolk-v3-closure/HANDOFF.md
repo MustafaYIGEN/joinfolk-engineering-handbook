@@ -5545,3 +5545,12 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Report SHA-256:
   1CD65290B320A62FBD8CCB07276A068E5F5A0DCD7F0D0667CA6974698E26F076
 - Evidence: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review124-20261029
+
+# HANDOFF - JF-CLOSE-027 JF027-P9-R5 implemented (P9 track, 2026-10-30)
+
+- Platform p9 cdd62165 = 0619e58a + 5 commits (P9R5-207, P9R5-R114-1, P9R5-PINS-DOC, P9R5-DRAFT-READ, P9R5-DRAFT-READ-PINS; 0 sub-agents; no live key used; not pushed).
+- Migration 207 `20270224120000_p9_r5_d15_contracts.sql` LF SHA-256 4A6285C5E9ED9DC822B772D22E4D4DA015ABEAAE18CB487B96C52B3735AA3F06 (manifest, mode 207, PACKET_C_RUNBOOK 2.38c / 2.39 = 163, the 207 contract test). 206 unchanged 5366FFD862B69083889251FFA69DF117AA180CD0B7828A4F0C3FEA50498C6D6B.
+- Contracts: follows yes (backfill removed 4 on the 206 snapshot and on the V4 chain); task_packages yes (4 brief RPCs + get_task_lists_v1); member_perms yes; multi_poll yes; wall_comments yes; venue_public yes; memory_summary yes; memories_push yes; helper_notify yes (invitees 0); draft_read_restriction yes (Owner addendum item 10).
+- Proof: full chain #45..#207 163 / 163, 0 stops, 0 warnings, reapply 163 / 0 refused (23:05); 206 snapshot -> 207 by runbook mode 207 rc 0, re-run without REAPPLY blocked (already recorded, catalogue unchanged), REAPPLY=1 rc 0; planted drift refused JF027P9207_PREIMAGE_DRIFT, catalogue unchanged; battery 87 suites: only the 207 suite (97 / 97) and the 205 suite (105/2 -> 107/0, item 10) differ s206 -> c207; 193 suite 45 / 45; 206 suite 29 / 29; 207 negatives 55 / 55; 028E at 207 122/11/3/1 -> 134/0/2/1 after the local operator steps; contracts 1450 / 1442 / 3 pre-existing.
+- 17 declared deviations; OQ-P9R5-1, OQ-P9R5-2, OQ-P9R5-3, OQ-P9R5-4, OQ-P9R5-5, OQ-P9R5-6, OQ-P9R5-7. D-15 binds to docs/P9_SERVER_CONTRACTS.md section 207 (names: the triage names; the brief-to-207 map is in the doc).
+- P9 -> IMPLEMENTED · awaiting review 126; node pointer REVIEW-126; track / global / S / D pointers, G6, accepted heads unchanged. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r5-20261030/TASK_RECORD_JF027_P9_R5.md (SHA-256 2E5870EE99DCC217672576E0808AD0C6BD47CDF4007155B5A78AFBC935962629). PRODUCTION NOT_APPLIED for migrations 121–207.
