@@ -85371,6 +85371,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "product photos proven on a SIMULATED P9-R6 world only (207 has no photo contract); task list edit absent (207); attempt 2's server steps invalid and re-run; PRODUCTION NOT_APPLIED for migrations 121-207"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R6-20261031",
+      "class": "IMPLEMENTATION_RECORD+V4_CHAINS+SNAPSHOT_APPLY+028E+BEHAVIOUR+FUNCTION_TESTS+CONTRACTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r6-20261031/TASK_RECORD_JF027_P9_R6.md",
+      "sha256": "D367F075752E26056E5B0B26E265E26EA91979D40C423C96F650124296A0F639",
+      "observed_at": "2026-10-31T17:07:43.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "p9-r6-20261031/scripts: restore206.sh, gen/ (ddl208_src.sql, mk_ddl208.py, p9r6_config.py, header208.txt, gen_p9.py 208 with P9_CONFIG=p9r6_config), lockset.sh, register_208.py, widen_r6.py, edit_028e_r6.py, sync_lockpin.py, doc208_section.md, proof_r6.sh (S, Q, F, B, E, G, C), ledger_p9r6.py (--dry-run first), manifest_r6.py",
+      "exit_code": 0,
+      "scope": "JF027-P9-R6 (Platform p9 a5f966be = 9d9f4df6 + 3 commits; migration 208 with its suite, contract test, runbook mode, 028E row, docs/P9_SERVER_CONTRACTS.md section 208)",
+      "verdict": "IMPLEMENTED_AWAITING_REVIEW_131",
+      "files": {
+        "TASK_RECORD_JF027_P9_R6.md (final, all sections)": "D367F075752E26056E5B0B26E265E26EA91979D40C423C96F650124296A0F639",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_P9-R6.txt": "the bridge, kept in the evidence folder"
+      },
+      "limitations": "implementer self-check; review 131 follows; local disposable database only (Baseline V4, the P9-R4 206 snapshot and the 207 snapshot made from it as OPS-207 did, container p9r6-db); no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–208"
     }
   ],
   "source_references": [
@@ -85862,8 +85882,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R5_R2_REVIEW128_PASS_AWAITING_OWNER_ACCEPTANCE_P_9d9f4df6",
-  "updated_at": "2026-10-31T14:55:30.000Z",
+  "execution_checkpoint": "JF027_P9_R6_IMPLEMENTED_REVIEW_131_NEXT_P_a5f966be",
+  "updated_at": "2026-10-31T17:07:43.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -86209,5 +86229,7 @@
   "execution_checkpoint_before_20261031_review128": "JF027_P9_R5_R2_REPAIRED_REVIEW_128_NEXT_P_9d9f4df6",
   "updated_at_before_20261031_ops_207": "2026-10-31T02:13:55.000Z",
   "updated_at_before_20261031_d_15": "2026-10-31T02:37:07.000Z",
-  "updated_at_before_20261031_spwr4": "2026-10-31T12:23:54.000Z"
+  "updated_at_before_20261031_spwr4": "2026-10-31T12:23:54.000Z",
+  "updated_at_before_20261031_p9r6": "2026-10-31T14:55:30.000Z",
+  "execution_checkpoint_before_20261031_p9r6": "JF027_P9_R5_R2_REVIEW128_PASS_AWAITING_OWNER_ACCEPTANCE_P_9d9f4df6"
 }
