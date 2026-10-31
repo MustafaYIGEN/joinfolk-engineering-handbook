@@ -85411,6 +85411,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "counted chain once (DV-R125-1: spw-* allowed); the reviewer harness defects H-R125-11a-d cut ui_d13 / ui_d12r2 / r117 short in the count, those rows NOT_COUNTED (diag11); R125-10 / R125-11 rest on diag11 + captures; structural captures NOT_COUNTED; release-APK rows on emulator images against staging without publish; publish->feed, video cover, memory QR + relic, save rendition pixel check, M-21 10-minute row, M-10 >= 6 types, M-11 >= 8 forms not run by this review; iOS not measurable here"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-REVIEW131-20261031",
+      "class": "INDEPENDENT_REVIEW+SNAPSHOT_207_REBUILT_TO_208_RUNBOOK+IDEMPOTENCY+DRIFT_PLANTS+FULL_V4_CHAIN+028E_BEFORE_AFTER_OPERATOR_STEPS+017C+BEHAVIOUR_BATTERY+VERSION_AWARE_ROWS+OWN_SQL_ROWS_FAILS_BEFORE+SECURITY_CATALOGUE+ANON_SURFACE+FUNCTION_TESTS+DEPLOY_DRY_RUN+CONTRACTS+CONSUMER_BINDING_READ+RECORD_READ+LEDGER_DIFF",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review131-20261031/INDEPENDENT_REVIEW_131.md",
+      "sha256": "6910D20D079E3D80E0AAB059F38F835EDA987325813F326F4E5A96E2961DA2A3",
+      "observed_at": "2026-10-31T19:51:17.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review131-20261031/scripts (h/lib.sh, restore206_r131.sh, proof_r131.sh, battery_behaviour_r131.sh, operator_steps_local_r131.sh, r131_own.sql, security_catalog_r131.sql, anon_surface_r131.sql, ledger_check_r131.py, mk_verdict_r131.py; the Platform tools chain.sh / load_baseline.sh / apply_022s_migration.sh / 028E / 017C from the a5f966be LF export; port_ledger_r131.py -> ledger_review131.py --dry-run first); logs under C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review131-20261031/out",
+      "exit_code": 0,
+      "scope": "JF027-P9-R6 at Platform p9 a5f966be; own disposable stack r131-db (stopped, not removed); p9-platform worktree read only (git archive / show of committed objects); Mobile d12-mobile / sfeed-mobile and Web spw-web read only (binding checks); other sessions stacks not touched",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_131.md": "E03FDF0F055456F9296D6C4A7781A59AD812B93B58AB1757D41B29F14D463168",
+        "VERDICT_R131.json": "76438EAF2E60115CB17FC147B3495A2EDFDC092EBCAD6D669F0AE0DE1C842BBB",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "local disposable Postgres only; Mobile / Web read only; Edge deploy simulated; procedural AI-session independence"
     }
   ],
   "source_references": [
@@ -85902,8 +85922,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R6_IMPLEMENTED_REVIEW_131_NEXT_P_a5f966be",
-  "updated_at": "2026-10-31T19:00:09.000Z",
+  "execution_checkpoint": "JF027_P9_R6_REVIEW131_PASS_AWAITING_OWNER_ACCEPTANCE_P_a5f966be",
+  "updated_at": "2026-10-31T19:51:17.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -86252,5 +86272,7 @@
   "updated_at_before_20261031_spwr4": "2026-10-31T12:23:54.000Z",
   "updated_at_before_20261031_p9r6": "2026-10-31T14:55:30.000Z",
   "execution_checkpoint_before_20261031_p9r6": "JF027_P9_R5_R2_REVIEW128_PASS_AWAITING_OWNER_ACCEPTANCE_P_9d9f4df6",
-  "updated_at_before_20261031_review125": "2026-10-31T17:07:43.000Z"
+  "updated_at_before_20261031_review125": "2026-10-31T17:07:43.000Z",
+  "updated_at_before_20261031_review131": "2026-10-31T19:00:09.000Z",
+  "execution_checkpoint_before_20261031_review131": "JF027_P9_R6_IMPLEMENTED_REVIEW_131_NEXT_P_a5f966be"
 }
