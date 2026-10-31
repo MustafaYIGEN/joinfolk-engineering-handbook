@@ -85431,6 +85431,27 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "local disposable Postgres only; Mobile / Web read only; Edge deploy simulated; procedural AI-session independence"
+    },
+    {
+      "evidence_id": "EV-JF027-OPS-208-20261031",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-208-20261031/OPS_208_STAGING.md",
+      "sha256": "9E4854718ACCD6C99AB607B2DB4004F7E5CC384CA6F0C841D42DC99E4B1A34CA",
+      "observed_at": "2026-10-31T20:29:23.000Z",
+      "status": "DONE",
+      "track": "OPS",
+      "task": "JF-CLOSE-027",
+      "command": "ops-208-20261031/scripts: state0.sql, pre_image.sql, fingerprint.sql (the runbook FP_SQL), pg_dump -Fc / --schema-only, apply_208.sh (apply_022s_migration.sh 208; rehearsal then staging), diag_v5_ops.sql, backfill_check.sql, row_counts.sql, catalog_md5.sql, RELEASE_PREFLIGHT_028E.sql, RELEASE_PREFLIGHT_017C_ACL.sql, outcomes_ctx.sql, smoke_fixtures*.sql, smoke_208.py, remove_smoke_product.sql, ledger_ops208.py (--dry-run first); supabase CLI 2.116.0 (migration list, functions list); psql / pg_dump 17.6 (docker supabase/postgres 17.6.1.167)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-208 (staging 208, p9 a5f966be)",
+      "verdict": "DONE",
+      "files": {
+        "OPS_208_STAGING.md": "9E4854718ACCD6C99AB607B2DB4004F7E5CC384CA6F0C841D42DC99E4B1A34CA",
+        "pre.json": "0678ADA948F082455040CA9A2E4E667002B31F9E374ADE5601CCCBBB9B1B9532",
+        "post.json": "F3BD41354BFB9597F5809376935AE28D39E593F6A28B34637645079169F5506A",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "staging only; one write beyond 208 itself (the smoke product, created by the venue Host owner and removed; no active Host manager on staging); push closed and e-mail off on staging (one ruled 028E outcome row); implementer self-check; PRODUCTION NOT_APPLIED for migrations 121–208"
     }
   ],
   "source_references": [
@@ -85923,7 +85944,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R6_REVIEW131_PASS_AWAITING_OWNER_ACCEPTANCE_P_a5f966be",
-  "updated_at": "2026-10-31T19:51:17.000Z",
+  "updated_at": "2026-10-31T20:29:23.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -86274,5 +86295,6 @@
   "execution_checkpoint_before_20261031_p9r6": "JF027_P9_R5_R2_REVIEW128_PASS_AWAITING_OWNER_ACCEPTANCE_P_9d9f4df6",
   "updated_at_before_20261031_review125": "2026-10-31T17:07:43.000Z",
   "updated_at_before_20261031_review131": "2026-10-31T19:00:09.000Z",
-  "execution_checkpoint_before_20261031_review131": "JF027_P9_R6_IMPLEMENTED_REVIEW_131_NEXT_P_a5f966be"
+  "execution_checkpoint_before_20261031_review131": "JF027_P9_R6_IMPLEMENTED_REVIEW_131_NEXT_P_a5f966be",
+  "updated_at_before_20261031_ops_208": "2026-10-31T19:51:17.000Z"
 }

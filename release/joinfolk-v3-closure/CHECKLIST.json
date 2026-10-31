@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-31T19:51:17.000Z",
+  "updated_at": "2026-10-31T20:29:23.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34465,6 +34465,13 @@
           "status": "OPEN",
           "reason": "Independent review 131 of JF027-P9-R6 (Platform p9 a5f966be, migration 208): PASS. P1 0, P2 0, P3 1 (R131-1 overnight-window closure check uses the calendar date), P4 3; items 1-11 hold as the right actors (own rows 36 / 36 at 208, 35 / 36 fail on the 9d9f4df6 state); snapshot / chain / idempotency / drift / battery / 028E / functions / contracts reproduce the record P9 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; P9 node pointer -> P9-R6-ACCEPT; track and global pointers unchanged; JF-CLOSE-015 unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-208.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review131-20261031/INDEPENDENT_REVIEW_131.md"
+        },
+        {
+          "at": "2026-10-31T20:29:23.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-OPS-208 (0 sub-agents): migration 208 (P9-R6-ACCEPT, p9 a5f966be, pin AD5C0B22; 207 2D8D7021 unchanged) applied to staging otzfwilsiqrvbpcyahuv by the S-DE-E runbook mode used for 207. Staging read 207 before (244 rows, fingerprint f7cfae92 = OPS-207 post-image); pre-image pre.json (208 writes only the task-assignment title snapshot backfill: preview 0, no assignments on staging; no destructive backfill); dry run = local rehearsal on a fresh staging dump (authenticator pgrst.db_pre_request copied onto the copy only, DEV-OPS208-1; rc 0, 1,312 ms, re-run blocked); staging apply rc 0, committed attempt 1 in 7,186 ms, 0 warnings, PREIMAGE_OK post-207 / POSTIMAGE_OK; head 20270225120000, 245 rows; 0 rows changed by 208; re-run \"already recorded\"; migration list drift 0, catalogue = rehearsal (4,075 lines; ACL order only); 028E 134 PASS / 1 FAIL (push 503, ruled D-SDE-D-PUSH-1 / D-SDE-E-2; the password-notice row aged out, DEV-OPS208-3) / 2 MANUAL / 1 INFO, state:208 PASS, 0 new FAIL; 017C = review 131 s208 (section 3 lists the two p_photos overloads, R131-4); functions 13/13 unchanged (v7, 0619e58a), no deploy; smoke 19/19 (venue surface + photos, product create by the venue Host owner + removal, DEV-OPS208-2; feed v4 viewer_follows_host; search_city_page_v1; get_event_team_v1 owner). Node S-DE-E -> DONE (Owner) · staging 208 · a5f966be (functions 0619e58a); AE scope staging line -> #208; PRODUCTION NOT_APPLIED for migrations 121–208.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-208-20261031/OPS_208_STAGING.md"
         }
       ],
       "execution_subgates": [
@@ -60498,8 +60505,8 @@
         "accepted_in_20261027_records_2b": "ACCEPTED (Owner) with P9 + R1..R4 and addenda at Platform p9 0619e58a (D-P9-OWNER-ACCEPTANCE); see p9_platform_20261024_records_1/p9-accept; this entry's status leaf is history (left as written)"
       },
       "s_de_e_20261027_records_2b": {
-        "node": "S-DE-E +done +ops-207",
-        "status": "DONE (Owner) · staging 207 · 9d9f4df6 (functions 0619e58a)",
+        "node": "S-DE-E +done +ops-207 +ops-208",
+        "status": "DONE (Owner) · staging 208 · a5f966be (functions 0619e58a)",
         "pointer": "STORE-READY",
         "at": "2026-10-27T13:42:46.000Z",
         "date": "2026-10-27",
@@ -60639,6 +60646,50 @@
           "accepted_heads": "unchanged",
           "pointers": "unchanged",
           "production": "PRODUCTION NOT_APPLIED for migrations 121–207"
+        },
+        "node_before_20261031_ops_208": "S-DE-E +done +ops-207",
+        "status_before_20261031_ops_208": "DONE (Owner) · staging 207 · 9d9f4df6 (functions 0619e58a)",
+        "ops_208": {
+          "at": "2026-10-31T20:29:23.000Z",
+          "date": "2026-10-31",
+          "packet": "JF027-OPS-208 (OPS, staging only): apply migration 208 (P9-R6-ACCEPT) to staging and verify",
+          "brief": "C:/dev/jf-briefs/OPS-208.md (sha256 06A0EB6B9A84BE428097CBB43BA3B215C7D38B1F03B3049EF5018B36251FEB68)",
+          "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT); staging-only credentials by name",
+          "platform_source": "p9-platform a5f966be246c2bb8d07c0c1645379a77086e22da (LF archive; 208 LF sha256 AD5C0B226C2A95D61C09937E4FC4BDC224E3BAE2D8DF2E2ADD73A698477A860E = runbook pin; 207 LF sha256 2D8D7021E2EB32127EEEAA25ABE6F767F149340817BB3A96B98C7065DA722847 unchanged)",
+          "step0": "staging read 207 (head 20270224120000, 244 rows, 163 after #44; fingerprint f7cfae92 = OPS-207 post-image); D-SDE-E-1 / D-SDE-E-2 / D-ENTITY-1 in DECISIONS.md; D-P9R6-OWNER-ACCEPTANCE pending-record",
+          "pre_image": "pre.json: fingerprint f7cfae92085e7b0efda4009cc08a48a6; venue_service_offerings 1, task lists / items / assignments 0 / 0 / 0, venues 3, venue_reservations 21, events 642; dump C:/dev/staging-backups/staging-pre-208-20261031T201500Z.dump (d74c072d…); 208 writes only the task_assignments_v1 title snapshot backfill: preview 0; photos added with DEFAULT {}; nothing deleted",
+          "dry_run": "local rehearsal on the fresh dump (0 restore errors); the authenticator pgrst.db_pre_request (staging has it, 12/12 conditions) copied onto the copy only (DEV-OPS208-1); rc 0, 1,312 ms, PREIMAGE_OK / POSTIMAGE_OK, backfill 0, re-run blocked",
+          "apply": "apply_022s_migration.sh 208 (HOSTED=0, role postgres/false/false, session pooler): pin OK, rc 0, committed attempt 1 in 7,186 ms, 0 clean aborts, 0 warnings (+1 documented 25001), notices PREIMAGE_OK post-207 / POSTIMAGE_OK first apply; history RECORDED; head 20270225120000, 245 rows, 164 after #44",
+          "rows_changed": 0,
+          "post_image": "post.json: fingerprint 9e8c05822d28a89d2a50dde1fcbb5df6; no count change in existing tables (exact count of all public tables: only the two new empty tables and one cron push-dispatch row at 20:20:00Z); re-run \"already recorded\" rc 0; migration list 245 local+remote, 0 remote-only, 0 local-only after #44; catalogue = rehearsal post-208 (4,075 lines; ACL order of 3 venue functions only)",
+          "pin": "AD5C0B226C2A95D61C09937E4FC4BDC224E3BAE2D8DF2E2ADD73A698477A860E (runbook pin check \"pin OK\"); 207 2D8D7021 (LF pin, 208 guard PREIMAGE_OK post-207, 028E state:207 PASS); the migration ledger has no pin column (DEV-OPS208-4)",
+          "028e_208": "134 PASS / 1 FAIL (outcomes:last_24h push-dispatch 288 x HTTP_503, ruled D-SDE-D-PUSH-1 / D-SDE-E-2) / 2 MANUAL / 1 INFO (138 rows, 0 PRE); state:208 PASS; vs OPS-207: + state:208, password_notice_failures_7d FAIL -> PASS (aged out, DEV-OPS208-3); 0 new FAIL",
+          "017c_208": "225 MATCH / 104 DIFFERENT / 4 MISSING_OR_NOT_DEFINED; section 3: 5 unlisted overloads incl. create_venue_offering_v1 / update_venue_offering_v1 p_photos (R131-4, expected); = review 131 s208 output (2 rows reordered)",
+          "functions": "13/13 unchanged vs OPS-207 functions_now.json (v7, bundle sha, verify_jwt, updated_at); no source change 0619e58a..a5f966be; no deploy",
+          "smoke": "19/19: get_public_venue_surface_v3 anon + user 200, offerings with photos + cancellation_hours; list_venue_offerings_v1 photos; product create: user+1 non-manager VENUE_NOT_FOUND, user+2 (Host owner of venue 4ee85c6d) p_photos overload created d5e9c70e-3b1a-4c09-b944-6ca8ed26e513 with 1 photo, listed by list_venue_offerings_v2 and the surface, removed as postgres (DELETE 1; DEV-OPS208-2: no active Host manager of a venue-owning Host on staging); get_home_feed_events_v4 rows carry viewer_follows_host, anon 401; search_city_page_v1 Berlin q cian -> Cianralti, 1-char SEARCH_QUERY_INVALID, anon 401; get_event_team_v1 owner 200, stranger / missing P0002 EVENT_NOT_FOUND; public tables unchanged (auth sessions +4)",
+          "staging_end": "head 20270225120000 (#208); functions 13 x 0619e58a; cron 11 active; paid ticketing off; push mode unset; no smoke rows left",
+          "deviations": [
+            "DEV-OPS208-1",
+            "DEV-OPS208-2",
+            "DEV-OPS208-3",
+            "DEV-OPS208-4"
+          ],
+          "open_questions": [
+            "OQ-OPS208-1",
+            "OQ-OPS208-2"
+          ],
+          "pending_record": [
+            "D-P9R6-OWNER-ACCEPTANCE (a5f966be, review 131 PASS; pending-record per the brief)"
+          ],
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-208-20261031/OPS_208_STAGING.md",
+          "record_sha256": "9E4854718ACCD6C99AB607B2DB4004F7E5CC384CA6F0C841D42DC99E4B1A34CA",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-208-20261031/SHA256_EVIDENCE.txt",
+          "evidence_sha256": "written after this ledger write (hash in the bridge)",
+          "evidence_id": "EV-JF027-OPS-208-20261031",
+          "g6": "unchanged",
+          "accepted_heads": "unchanged",
+          "pointers": "unchanged",
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–208"
         }
       },
       "store_ready_20261027_records_2b": {
@@ -147924,6 +147975,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 131 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-131 verdict PASS on JF027-P9-R6 (Platform p9 a5f966be); the P9 node only (D-LEDGER-POINTERS-1), track / global pointers kept; JF-CLOSE-015 untouched; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-208."
+    },
+    {
+      "at": "2026-10-31T20:29:23.000Z",
+      "kind": "JF027_OPS_208_DONE",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (OPS-208 brief; 0 sub-agents)",
+      "reason": "JF027-OPS-208 (0 sub-agents): migration 208 (P9-R6-ACCEPT, p9 a5f966be, pin AD5C0B22; 207 2D8D7021 unchanged) applied to staging otzfwilsiqrvbpcyahuv by the S-DE-E runbook mode used for 207. Staging read 207 before (244 rows, fingerprint f7cfae92 = OPS-207 post-image); pre-image pre.json (208 writes only the task-assignment title snapshot backfill: preview 0, no assignments on staging; no destructive backfill); dry run = local rehearsal on a fresh staging dump (authenticator pgrst.db_pre_request copied onto the copy only, DEV-OPS208-1; rc 0, 1,312 ms, re-run blocked); staging apply rc 0, committed attempt 1 in 7,186 ms, 0 warnings, PREIMAGE_OK post-207 / POSTIMAGE_OK; head 20270225120000, 245 rows; 0 rows changed by 208; re-run \"already recorded\"; migration list drift 0, catalogue = rehearsal (4,075 lines; ACL order only); 028E 134 PASS / 1 FAIL (push 503, ruled D-SDE-D-PUSH-1 / D-SDE-E-2; the password-notice row aged out, DEV-OPS208-3) / 2 MANUAL / 1 INFO, state:208 PASS, 0 new FAIL; 017C = review 131 s208 (section 3 lists the two p_photos overloads, R131-4); functions 13/13 unchanged (v7, 0619e58a), no deploy; smoke 19/19 (venue surface + photos, product create by the venue Host owner + removal, DEV-OPS208-2; feed v4 viewer_follows_host; search_city_page_v1; get_event_team_v1 owner). Node S-DE-E -> DONE (Owner) · staging 208 · a5f966be (functions 0619e58a); AE scope staging line -> #208; PRODUCTION NOT_APPLIED for migrations 121–208."
     }
   ],
   "delegated_decision_policy": {
@@ -285209,7 +285270,7 @@
       "AE": {
         "task_id": "JF-CLOSE-027",
         "check_id": "STORE-READY",
-        "scope": "STORE-READY: Mobile store-readiness pass (D-STORE-READY-2 §B STORE-READY row; after D-13, before build 35; verified with paid_ticketing off, D-ENTITY-1 §3). Staging is at #207 (OPS-207: migration 207 of p9 9d9f4df6, 2026-10-31) with the 13 functions from p9 0619e58a (S-DE-E DONE): sweep + go-live jobs active, paid ticketing off, push delivery closed (mode unset, D-SDE-E-2). In parallel D-13 -> review 115 -> D-13-ACCEPT; then S-PW-R3 -> review; build 35 + device run 3 -> S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–207.",
+        "scope": "STORE-READY: Mobile store-readiness pass (D-STORE-READY-2 §B STORE-READY row; after D-13, before build 35; verified with paid_ticketing off, D-ENTITY-1 §3). Staging is at #208 (OPS-208: migration 208 of p9 a5f966be, 2026-10-31; 207 via OPS-207) with the 13 functions from p9 0619e58a (S-DE-E DONE): sweep + go-live jobs active, paid ticketing off, push delivery closed (mode unset, D-SDE-E-2). In parallel D-13 -> review 115 -> D-13-ACCEPT; then S-PW-R3 -> review; build 35 + device run 3 -> S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–208.",
         "decision_dependencies": [
           "D-027S-OQ-ALL",
           "D-027S-F031-FIRST",
@@ -287497,7 +287558,8 @@
         "scope_before_20261027_s_de_e": "S-DE-E: staging rehearsal of the accepted Packet C Platform head p9 0619e58a (205 + 206 on staging from 204, cron event_video_abandon_sweep_15m enabled, get_public_platform_flags_v1 checked, T185 measured); in parallel D-13 -> review 115 -> D-13-ACCEPT -> STORE-READY -> S-PW-R3 -> review; then build 35 + device run 3 -> S-OPS-2 -> Packet C (PC-WEB-1 first, then store submission, paid off). PRODUCTION NOT_APPLIED for migrations 121–206.",
         "rederived_at_before_20261027_s_de_e": "2026-10-27T13:42:46.000Z",
         "rederived_after_before_20261027_s_de_e": "JF027-RECORDS-2b (P9 ACCEPTED at p9 0619e58a = the Packet C Platform head; D-G6-MINIMUMS-18; nodes S-DE-E / STORE-READY / S-PW-R3 / PAYMENTS-ON / RECORDS-2b)",
-        "scope_before_20261031_ops_207": "STORE-READY: Mobile store-readiness pass (D-STORE-READY-2 §B STORE-READY row; after D-13, before build 35; verified with paid_ticketing off, D-ENTITY-1 §3). Staging is at #206 with the 13 functions from p9 0619e58a (S-DE-E DONE): sweep + go-live jobs active, paid ticketing off, push delivery closed (mode unset, D-SDE-E-2). In parallel D-13 -> review 115 -> D-13-ACCEPT; then S-PW-R3 -> review; build 35 + device run 3 -> S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–206."
+        "scope_before_20261031_ops_207": "STORE-READY: Mobile store-readiness pass (D-STORE-READY-2 §B STORE-READY row; after D-13, before build 35; verified with paid_ticketing off, D-ENTITY-1 §3). Staging is at #206 with the 13 functions from p9 0619e58a (S-DE-E DONE): sweep + go-live jobs active, paid ticketing off, push delivery closed (mode unset, D-SDE-E-2). In parallel D-13 -> review 115 -> D-13-ACCEPT; then S-PW-R3 -> review; build 35 + device run 3 -> S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–206.",
+        "scope_before_20261031_ops_208": "STORE-READY: Mobile store-readiness pass (D-STORE-READY-2 §B STORE-READY row; after D-13, before build 35; verified with paid_ticketing off, D-ENTITY-1 §3). Staging is at #207 (OPS-207: migration 207 of p9 9d9f4df6, 2026-10-31) with the 13 functions from p9 0619e58a (S-DE-E DONE): sweep + go-live jobs active, paid ticketing off, push delivery closed (mode unset, D-SDE-E-2). In parallel D-13 -> review 115 -> D-13-ACCEPT; then S-PW-R3 -> review; build 35 + device run 3 -> S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–207."
       },
       "S": {
         "task_id": "JF-CLOSE-027",
@@ -301118,5 +301180,6 @@
   "updated_at_before_20261031_review125": "2026-10-31T17:07:43.000Z",
   "execution_checkpoint_before_20261031_review131": "JF027_P9_R6_IMPLEMENTED_REVIEW_131_NEXT_P_a5f966be",
   "checkpoint_evidence_before_20261031_review131": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r6-20261031/TASK_RECORD_JF027_P9_R6.md",
-  "updated_at_before_20261031_review131": "2026-10-31T19:00:09.000Z"
+  "updated_at_before_20261031_review131": "2026-10-31T19:00:09.000Z",
+  "updated_at_before_20261031_ops_208": "2026-10-31T19:51:17.000Z"
 }
