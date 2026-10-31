@@ -5632,3 +5632,11 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Release APK: API 36 6/9 (video cover FAIL environment, memory QR + relic and rendition NOT RUN); API 31 4/8 (4 NOT RUN). M-21: seeded approval queue: panel 10 min alive, names, counts, approve / decline / refresh PASS; live arrival not delivered by staging realtime (OQ-D15-8); check-in CHECKIN_NOT_OPEN before start.
 - DEVICE_RUN_4: 151 rows (110 + 26 walk + 15 session-8; 9 pre-run on the release APK). Dispositions replaced 5. 35 declared deviations; OQ-D15-1..11.
 - New node D-15 +done IMPLEMENTED · awaiting review 125, pointer REVIEW-125; BUILD-35 / P9 nodes and track pointers unchanged. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d15-20261030/TASK_RECORD_JF027_D15.md (SHA-256 151725A0A3257A647A554682D046E9F941672308BF3678BCE52334BED9BA70ED). PRODUCTION NOT_APPLIED for migrations 121-207.
+
+# HANDOFF - JF-CLOSE-027 S-PW-R4 implemented (S-PW track, Web, 2026-10-31)
+
+- Web spw 3df25ee3 = d1d42249 + 8 commits (0 sub-agents; not pushed) on the spw-* stack at Platform p9 9d9f4df6 (207; worlds r4s / r4v / r4p SIMULATED).
+- Delivered: D-TASKS-1 task lists (global + Event) and packages with per-item status, member view + task_package_assigned notice row; D-VENUE-PRODUCT-1 photos <= 3 gated on the server shape (P9-R6 gap); /privacy/app v2; emoji + flags -> codes; R120-3/4/5 + R118-12 leftovers; 207 reads unchanged (declared).
+- Proof: counted on the autocrlf clone of 3df25ee3: gates green (dashboard node 697/0, vitest 1068, web 154/0), browser r4s 16/16 + AGE 4/4 + STAFF 5/5, VENUE 5/5 (207), PHOTOS_SIM 7/7 (SIMULATED), 16 route families + 404, Lighthouse / /support / central /login 100, third-party 0, fails-before 7/7 unit + 0/6 browser on d1d4224.
+- Open: OQ-SPW4-1..3; P9-R6: task list edit, product photos (write + public read), Event team read. Next for S-PW: REVIEW-130. Track / global pointers unchanged.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r4-20261031/TASK_RECORD_JF027_S_PW_R4.md (SHA-256 34AC23F375E5F1E11E3ECDFCB0FB48A086C324A370CF948A86B33DC7570B4697). PRODUCTION NOT_APPLIED for migrations 121-207.
