@@ -85292,6 +85292,26 @@
         "BRIDGE_P9-R5-R2.txt": "the bridge, kept in the evidence folder"
       },
       "limitations": "implementer self-check; review 127 follows; local disposable database only (Baseline V4 and the P9-R4 206 snapshot, container p9r5r2-db); no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–207"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-REVIEW128-20261031",
+      "class": "INDEPENDENT_REVIEW+SNAPSHOT_206_TO_207_RUNBOOK+IDEMPOTENCY+DRIFT_PLANTS+FULL_V4_CHAIN+028E_BEFORE_AFTER_OPERATOR_STEPS+BEHAVIOUR_BATTERY+OWN_SQL_ROWS_FAILS_BEFORE+CHECKLIST_RPC_SWEEP+SINGLE_HELPER_CATALOGUE+FUNCTION_TESTS+DEPLOY_DRY_RUN+CONTRACTS+RECORD_READ+LEDGER_DIFF",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review128-20261031/INDEPENDENT_REVIEW_128.md",
+      "sha256": "D21F8742FC489C1894B012B738DADCF927FB150F9694456EF46EBD3C6C260D70",
+      "observed_at": "2026-10-31T02:13:55.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review128-20261031/scripts (h/lib.sh, restore206_r128.sh, port_proof_r128.py -> proof_r128.sh, battery_behaviour_r128.sh, operator_steps_local_r128.sh, mk_own_r128.py -> r128_own.sql (+ r128_part_fixture_add.sql, r128_part_closure.sql), security_catalog_r128.sql, single_helper_r128.sql, ledger_check_r128.py, mk_verdict_r128.py; the Platform tools chain.sh / load_baseline.sh / apply_022s_migration.sh / 028E from the 9d9f4df6 LF export; port_ledger_r128.py -> ledger_review128.py --dry-run first); logs under C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review128-20261031/out",
+      "exit_code": 0,
+      "scope": "JF027-P9-R5-R2 at Platform p9 9d9f4df6; own disposable stack r128-db (stopped, not removed); p9-platform worktree read only (git archive / show of committed objects); Mobile d12-mobile and Web spw-web d1d4224 read only; other sessions stacks not touched",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_128.md": "C9106A34A2259A3567244F987FB598553179A4580089C830BD43B294548C0D5B",
+        "VERDICT_R128.json": "0FA6CBC8E3C199E41C9F0C4211FB2E57D879A51E0A16D88C9000937C7B4BA793",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "local disposable Postgres only; Mobile / Web read only (call sites grepped, not run); Edge deploy simulated (no Supabase CLI); procedural AI-session independence"
     }
   ],
   "source_references": [
@@ -85783,8 +85803,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R5_R2_REPAIRED_REVIEW_128_NEXT_P_9d9f4df6",
-  "updated_at": "2026-10-30T22:50:05.000Z",
+  "execution_checkpoint": "JF027_P9_R5_R2_REVIEW128_PASS_AWAITING_OWNER_ACCEPTANCE_P_9d9f4df6",
+  "updated_at": "2026-10-31T02:13:55.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -86125,5 +86145,7 @@
   "updated_at_before_20261030_review127": "2026-10-30T20:43:11.000Z",
   "execution_checkpoint_before_20261030_review127": "JF027_P9_R5_R1_REPAIRED_REVIEW_127_NEXT_P_c4028a76",
   "updated_at_before_20261030_p9r5r2": "2026-10-30T21:42:52.000Z",
-  "execution_checkpoint_before_20261030_p9r5r2": "JF027_P9_R5_R1_REVIEW127_REPAIR_REQUIRED_P_c4028a76"
+  "execution_checkpoint_before_20261030_p9r5r2": "JF027_P9_R5_R1_REVIEW127_REPAIR_REQUIRED_P_c4028a76",
+  "updated_at_before_20261031_review128": "2026-10-30T22:50:05.000Z",
+  "execution_checkpoint_before_20261031_review128": "JF027_P9_R5_R2_REPAIRED_REVIEW_128_NEXT_P_9d9f4df6"
 }
