@@ -5649,3 +5649,22 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Proof: 207 snapshot (staging shape) -> 208 rc 0 POSTIMAGE_OK, ledger 164; re-run blocked; REAPPLY ok, catalogue unchanged; drift refused (JF027P9208_PREIMAGE_DRIFT); full chain 0->208 164/164 0 stops; battery 88 suites 0 regressions (193 suite 45/45, 207 246/246, 208 63/63, rls 28/28); fails-before 208 suite 3/28 on 207; 028E 135 PASS / 0 FAIL / 2 MANUAL / 1 INFO after the local operator steps; deploy dry-run 13/13, functions unchanged; contracts 1461, 3 pre-existing fail.
 - 14 declared deviations; OQ-P9R6-1, OQ-P9R6-2, OQ-P9R6-3, OQ-P9R6-4, OQ-P9R6-5, OQ-P9R6-6. D-16 / S-PW bind to docs/P9_SERVER_CONTRACTS.md section 208.
 - P9 -> IMPLEMENTED · awaiting review 131; node pointer REVIEW-131; track / global / S / D pointers, G6, accepted heads unchanged. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r6-20261031/TASK_RECORD_JF027_P9_R6.md (SHA-256 D367F075752E26056E5B0B26E265E26EA91979D40C423C96F650124296A0F639). PRODUCTION NOT_APPLIED for migrations 121–208.
+
+# HANDOFF - JF-CLOSE-027 independent review 125 of JF027-D-15 (D track, 2026-10-31)
+
+- Verdict: REPAIR_REQUIRED. REPAIR_REQUIRED: 8 P2 (sales-closed shown nowhere; two server carries exist on 207; time-ended and cancelled Events mis-drawn; draft re-enters the wizard; DEVICE_RUN_4 stale A-K; hero text over nav; discarded cover leaks on API 31), 3 P3, 1 P4; no P1 D-15 -> REPAIR_REQUIRED.
+- R125-1 (proposed P2): M-02: the "sales closed" ticket state is shown nowhere (counted)
+- R125-2 (proposed P2): two of the five "not in 207" server carries exist on 207 (M-41 Event search, M-13 paging); the degradations are not honest
+- R125-3 (proposed P2): M-05+: an Event that ended by time never becomes the memory page (counted)
+- R125-4 (proposed P2): a cancelled Event is drawn as an empty memory page and nothing says it was cancelled (counted)
+- R125-5 (proposed P2): M-20: a draft re-enters the wizard from preparation mode (counted)
+- R125-6 (proposed P2): DEVICE_RUN_4.md keeps A–K rows whose Expected contradicts D-15 rules, and install rows for build 36
+- R125-7 (proposed P3): CHAIN_ATTRIBUTION is incomplete (attribution disputed in part)
+- R125-8 (proposed P3): D-15's gateways kept running after the packet and wrote into hashed evidence
+- R125-9 (proposed P4): commits carrying more than one M item
+- R125-10 (proposed P2): M-01: the hero / compact-header text is drawn over the nav buttons (NOT_COUNTED diag11 frame + reviewer capture)
+- R125-11 (proposed P3): a coverless draft's publish names an upload failure instead of COVER_REQUIRED (NOT_COUNTED diag11)
+- R125-12 (proposed P2): M-17 leak: a discarded Create's photo comes back in the next new Event (release APK, API 31)
+- Open questions: OQ-R125-1 ended-by-time owner (client lifecycle read vs Platform state move) | OQ-R125-2 what a cancelled Event shows a ticket holder | OQ-R125-3 bind M-41 text search and M-13 paging to search_discover_events_v1 in D-16 or keep carried | OQ-R125-4 who rewrites DEVICE_RUN_4 A-K before build 37 | OQ-R125-5 the rebuilt H-R125 harness as D-16 base
+- Next on the D-15 node: D-15-R1: repair of JF027-D-15 at Mobile 284fcba1 (review 125 REPAIR_REQUIRED; repair items R125-1, R125-2, R125-3, R125-4, R125-5, R125-6, R125-10, R125-12; the P3 items fix-or-carry as rated by the Owner). PRODUCTION NOT_APPLIED for migrations 121-207.
+- Report: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review125-20261031/INDEPENDENT_REVIEW_125.md (SHA-256 7347D8970E673E83E950CB0D3CEF89B100B9E36B19A2479F9EE9C49355EB5C62); evidence C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review125-20261031.

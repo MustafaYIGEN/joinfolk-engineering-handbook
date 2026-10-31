@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-31T17:07:43.000Z",
+  "updated_at": "2026-10-31T19:00:09.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34451,6 +34451,13 @@
           "status": "OPEN",
           "reason": "JF027-P9-R6 (P9 track, implementer: migration 208, the semi_pro / business gaps of D-15, D-16 and S-PW-R4: product photos (OQ-SPW4-1), the product writers on the Host membership (OQ-SPW4-3), product on / off, task list edit / delete with snapshots (OQ-SPW4-2), the venue cancellation rule and closures, the reservation product, the Event team read, the feed follow state, the city-page search, the Event manager module write, R128-1; 207 frozen) at Platform p9 a5f966be (9d9f4df6 + 3 commits, 0 sub-agents, no live key used); migration 208 AD5C0B22; 207 snapshot (staging shape) -> 208 rc 0 POSTIMAGE_OK, ledger 164; re-run blocked; REAPPLY ok, catalogue unchanged; drift refused (JF027P9208_PREIMAGE_DRIFT); full chain 0->208 164/164 0 stops; battery 88 suites 0 regressions (193 suite 45/45, 207 246/246, 208 63/63, rls 28/28); fails-before 208 suite 3/28 on 207; 028E 135 PASS / 0 FAIL / 2 MANUAL / 1 INFO after the local operator steps; deploy dry-run 13/13, functions unchanged; contracts 1461, 3 pre-existing fail; 14 declared deviations, OQ-P9R6-1, OQ-P9R6-2, OQ-P9R6-3, OQ-P9R6-4, OQ-P9R6-5, OQ-P9R6-6; P9 node +p9-r6 IMPLEMENTED · awaiting review 131, node pointer -> REVIEW-131; track, global, S and D pointers, G6, accepted heads and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–208.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r6-20261031/TASK_RECORD_JF027_P9_R6.md"
+        },
+        {
+          "at": "2026-10-31T19:00:09.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 125 of JF027-D-15 (Mobile 284fcba1): REPAIR_REQUIRED. REPAIR_REQUIRED: 8 P2 (sales-closed shown nowhere; two server carries exist on 207; time-ended and cancelled Events mis-drawn; draft re-enters the wizard; DEVICE_RUN_4 stale A-K; hero text over nav; discarded cover leaks on API 31), 3 P3, 1 P4; no P1 D-15 -> REPAIR_REQUIRED; D-15 node pointer -> D-15-R1; track / global pointers and the execution checkpoint unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-207.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review125-20261031/INDEPENDENT_REVIEW_125.md"
         }
       ],
       "execution_subgates": [
@@ -63349,9 +63356,9 @@
         "at": "2026-10-31T12:23:54.000Z",
         "date": "2026-10-31",
         "packet": "JF027-D-15 (D track; OWNER_WALK_MOBILE_1 M-01..M-41, DR3 engineering rows, R124-1; bound to migration 207)",
-        "node": "D-15 +done",
-        "status": "IMPLEMENTED · awaiting review 125",
-        "pointer": "REVIEW-125",
+        "node": "D-15 +done +review-125",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "D-15-R1",
         "implementer": "one AI implementer over 8 sessions, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/D-15.md (sha256 8282F6987AAF2128601429453230A486C7AA308B8865D32DE7D9A67D815C9D84)",
         "rulings": "D-OQ-D15-7 (commit budget 48) and the Owner rulings named in the record (OQ-D15-1..6, the addenda M-38..M-41)",
@@ -63457,7 +63464,28 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121-207"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-207",
+        "node_before_20261031_review125": "D-15 +done",
+        "status_before_20261031_review125": "IMPLEMENTED · awaiting review 125",
+        "pointer_before_20261031_review125": "REVIEW-125",
+        "reviewed_in_review125_20261031_review125": {
+          "at": "2026-10-31T19:00:09.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R125-1",
+            "R125-2",
+            "R125-3",
+            "R125-4",
+            "R125-5",
+            "R125-6",
+            "R125-10",
+            "R125-12"
+          ],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review125-20261031/INDEPENDENT_REVIEW_125.md",
+          "report_sha256": "7347D8970E673E83E950CB0D3CEF89B100B9E36B19A2479F9EE9C49355EB5C62",
+          "next": "D-15-R1",
+          "see": "d_15_independent_review125_20261031_review125"
+        }
       },
       "spw_r4_20261031_spwr4": {
         "at": "2026-10-31T14:55:30.000Z",
@@ -63603,6 +63631,112 @@
         "accepted_heads": "unchanged (platform_accepted_head 0619e58a in the ledger; D-P9R5-OWNER-ACCEPTANCE 9d9f4df6 is pending-record, not recorded here)",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–208"
+      },
+      "d_15_independent_review125_20261031_review125": {
+        "at": "2026-10-31T19:00:09.000Z",
+        "date": "2026-10-31",
+        "packet": "JF027-REVIEW-125 (D track, Mobile; independent review of JF027-D-15)",
+        "node": "+review-125",
+        "review": "independent review 125 of JF027-D-15 at Mobile 284fcba1 (85bd138 + 48 commits, reviewer clone C:/dev/jf-review-125) on Platform 9d9f4df6 (DB 207, own stack r125-*) against OWNER_WALK_MOBILE_1 M-01..M-41, the DR3 rows, the 207 bindings and the REVIEW-125 Owner answers",
+        "brief": "C:/dev/jf-briefs/REVIEW-125.md (sha256 16EABEC5D4AC9236211AFF01E4C197E18C54C29CD701270F5DE445919940ECF1)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d15-20261030/TASK_RECORD_JF027_D15.md (sha256 151725A0A3257A647A554682D046E9F941672308BF3678BCE52334BED9BA70ED)",
+        "record_evidence_sha256": "AF32A3391E21E2C62FFA4BDAAD5412F6304861DEAF40D30DA6B1C60FD3ABCF2A (d15-20261030/SHA256_EVIDENCE.txt)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review125-20261031/INDEPENDENT_REVIEW_125.md",
+        "report_sha256": "7347D8970E673E83E950CB0D3CEF89B100B9E36B19A2479F9EE9C49355EB5C62",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review125-20261031/FINDINGS_125.md",
+        "findings_sha256": "5F9E8667DEB88EBB9B62B6D6EA6E793C2B5FB20A3957BFF524EBE303935E50DE",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review125-20261031",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of D-15, P9-R5, DR3 or reviews 119-124; 0 sub-agents; procedural AI-session independence, not an external professional audit",
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R125-1",
+          "R125-2",
+          "R125-3",
+          "R125-4",
+          "R125-5",
+          "R125-6",
+          "R125-10",
+          "R125-12"
+        ],
+        "findings": [
+          {
+            "id": "R125-1",
+            "proposed_rating": "P2",
+            "title": "M-02: the \"sales closed\" ticket state is shown nowhere (counted)"
+          },
+          {
+            "id": "R125-2",
+            "proposed_rating": "P2",
+            "title": "two of the five \"not in 207\" server carries exist on 207 (M-41 Event search, M-13 paging); the degradations are not honest"
+          },
+          {
+            "id": "R125-3",
+            "proposed_rating": "P2",
+            "title": "M-05+: an Event that ended by time never becomes the memory page (counted)"
+          },
+          {
+            "id": "R125-4",
+            "proposed_rating": "P2",
+            "title": "a cancelled Event is drawn as an empty memory page and nothing says it was cancelled (counted)"
+          },
+          {
+            "id": "R125-5",
+            "proposed_rating": "P2",
+            "title": "M-20: a draft re-enters the wizard from preparation mode (counted)"
+          },
+          {
+            "id": "R125-6",
+            "proposed_rating": "P2",
+            "title": "DEVICE_RUN_4.md keeps A–K rows whose Expected contradicts D-15 rules, and install rows for build 36"
+          },
+          {
+            "id": "R125-7",
+            "proposed_rating": "P3",
+            "title": "CHAIN_ATTRIBUTION is incomplete (attribution disputed in part)"
+          },
+          {
+            "id": "R125-8",
+            "proposed_rating": "P3",
+            "title": "D-15's gateways kept running after the packet and wrote into hashed evidence"
+          },
+          {
+            "id": "R125-9",
+            "proposed_rating": "P4",
+            "title": "commits carrying more than one M item"
+          },
+          {
+            "id": "R125-10",
+            "proposed_rating": "P2",
+            "title": "M-01: the hero / compact-header text is drawn over the nav buttons (NOT_COUNTED diag11 frame + reviewer capture)"
+          },
+          {
+            "id": "R125-11",
+            "proposed_rating": "P3",
+            "title": "a coverless draft's publish names an upload failure instead of COVER_REQUIRED (NOT_COUNTED diag11)"
+          },
+          {
+            "id": "R125-12",
+            "proposed_rating": "P2",
+            "title": "M-17 leak: a discarded Create's photo comes back in the next new Event (release APK, API 31)"
+          }
+        ],
+        "open_questions": [
+          "OQ-R125-1 ended-by-time owner (client lifecycle read vs Platform state move)",
+          "OQ-R125-2 what a cancelled Event shows a ticket holder",
+          "OQ-R125-3 bind M-41 text search and M-13 paging to search_discover_events_v1 in D-16 or keep carried",
+          "OQ-R125-4 who rewrites DEVICE_RUN_4 A-K before build 37",
+          "OQ-R125-5 the rebuilt H-R125 harness as D-16 base"
+        ],
+        "bridge": "BRIDGE_R125.txt (written last, with the evidence hash)",
+        "stacks": "r125-* stopped, not removed; own gateways / functions stopped; emulators stopped",
+        "item_states": {
+          "D-15": "REPAIR_REQUIRED"
+        },
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-207"
       }
     },
     {
@@ -147660,6 +147794,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (P9-R6 brief; 0 sub-agents)",
       "reason": "JF027-P9-R6 (P9 track, implementer: migration 208, the semi_pro / business gaps of D-15, D-16 and S-PW-R4: product photos (OQ-SPW4-1), the product writers on the Host membership (OQ-SPW4-3), product on / off, task list edit / delete with snapshots (OQ-SPW4-2), the venue cancellation rule and closures, the reservation product, the Event team read, the feed follow state, the city-page search, the Event manager module write, R128-1; 207 frozen) at Platform p9 a5f966be (9d9f4df6 + 3 commits, 0 sub-agents, no live key used); migration 208 AD5C0B22; 207 snapshot (staging shape) -> 208 rc 0 POSTIMAGE_OK, ledger 164; re-run blocked; REAPPLY ok, catalogue unchanged; drift refused (JF027P9208_PREIMAGE_DRIFT); full chain 0->208 164/164 0 stops; battery 88 suites 0 regressions (193 suite 45/45, 207 246/246, 208 63/63, rls 28/28); fails-before 208 suite 3/28 on 207; 028E 135 PASS / 0 FAIL / 2 MANUAL / 1 INFO after the local operator steps; deploy dry-run 13/13, functions unchanged; contracts 1461, 3 pre-existing fail; 14 declared deviations, OQ-P9R6-1, OQ-P9R6-2, OQ-P9R6-3, OQ-P9R6-4, OQ-P9R6-5, OQ-P9R6-6; P9 node +p9-r6 IMPLEMENTED · awaiting review 131, node pointer -> REVIEW-131; track, global, S and D pointers, G6, accepted heads and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–208."
+    },
+    {
+      "at": "2026-10-31T19:00:09.000Z",
+      "kind": "JF027_D15_REVIEW125_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 125 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-125 verdict REPAIR_REQUIRED on JF027-D-15 (Mobile 284fcba1); the D-15 node only (D-LEDGER-POINTERS-1), every pointer and the execution checkpoint kept; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-207."
     }
   ],
   "delegated_decision_policy": {
@@ -171474,6 +171618,76 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review128-20261031/INDEPENDENT_REVIEW_128.md"
+    },
+    {
+      "id": "D-027-D15-REVIEW125",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-10-31T19:00:09.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "D",
+      "findings": [
+        {
+          "id": "R125-1",
+          "proposed_rating": "P2",
+          "title": "M-02: the \"sales closed\" ticket state is shown nowhere (counted)"
+        },
+        {
+          "id": "R125-2",
+          "proposed_rating": "P2",
+          "title": "two of the five \"not in 207\" server carries exist on 207 (M-41 Event search, M-13 paging); the degradations are not honest"
+        },
+        {
+          "id": "R125-3",
+          "proposed_rating": "P2",
+          "title": "M-05+: an Event that ended by time never becomes the memory page (counted)"
+        },
+        {
+          "id": "R125-4",
+          "proposed_rating": "P2",
+          "title": "a cancelled Event is drawn as an empty memory page and nothing says it was cancelled (counted)"
+        },
+        {
+          "id": "R125-5",
+          "proposed_rating": "P2",
+          "title": "M-20: a draft re-enters the wizard from preparation mode (counted)"
+        },
+        {
+          "id": "R125-6",
+          "proposed_rating": "P2",
+          "title": "DEVICE_RUN_4.md keeps A–K rows whose Expected contradicts D-15 rules, and install rows for build 36"
+        },
+        {
+          "id": "R125-7",
+          "proposed_rating": "P3",
+          "title": "CHAIN_ATTRIBUTION is incomplete (attribution disputed in part)"
+        },
+        {
+          "id": "R125-8",
+          "proposed_rating": "P3",
+          "title": "D-15's gateways kept running after the packet and wrote into hashed evidence"
+        },
+        {
+          "id": "R125-9",
+          "proposed_rating": "P4",
+          "title": "commits carrying more than one M item"
+        },
+        {
+          "id": "R125-10",
+          "proposed_rating": "P2",
+          "title": "M-01: the hero / compact-header text is drawn over the nav buttons (NOT_COUNTED diag11 frame + reviewer capture)"
+        },
+        {
+          "id": "R125-11",
+          "proposed_rating": "P3",
+          "title": "a coverless draft's publish names an upload failure instead of COVER_REQUIRED (NOT_COUNTED diag11)"
+        },
+        {
+          "id": "R125-12",
+          "proposed_rating": "P2",
+          "title": "M-17 leak: a discarded Create's photo comes back in the next new Event (release APK, API 31)"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review125-20261031/INDEPENDENT_REVIEW_125.md"
     }
   ],
   "scope_dispositions": [
@@ -281573,6 +281787,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "P9-R6 implemented migration 208 at Platform p9 a5f966be (IMPLEMENTED · awaiting review 131); P9 node pointer REVIEW-131; track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r6-20261031/TASK_RECORD_JF027_P9_R6.md"
+    },
+    {
+      "at": "2026-10-31T19:00:09.000Z",
+      "previous": "JF027_P9_R6_IMPLEMENTED_REVIEW_131_NEXT_P_a5f966be",
+      "current": "JF027_P9_R6_IMPLEMENTED_REVIEW_131_NEXT_P_a5f966be",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 125 of JF027-D-15 at Mobile 284fcba1: REPAIR_REQUIRED; D-15 node pointer D-15-R1; execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review125-20261031/INDEPENDENT_REVIEW_125.md"
     }
   ],
   "next_checkpoint": {
@@ -300734,5 +300956,6 @@
   "updated_at_before_20261031_spwr4": "2026-10-31T12:23:54.000Z",
   "execution_checkpoint_before_20261031_p9r6": "JF027_P9_R5_R2_REVIEW128_PASS_AWAITING_OWNER_ACCEPTANCE_P_9d9f4df6",
   "checkpoint_evidence_before_20261031_p9r6": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review128-20261031/INDEPENDENT_REVIEW_128.md",
-  "updated_at_before_20261031_p9r6": "2026-10-31T14:55:30.000Z"
+  "updated_at_before_20261031_p9r6": "2026-10-31T14:55:30.000Z",
+  "updated_at_before_20261031_review125": "2026-10-31T17:07:43.000Z"
 }
