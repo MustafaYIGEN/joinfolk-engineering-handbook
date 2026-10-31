@@ -85333,6 +85333,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "staging only; no writes beyond 207 itself (smoke reads only; polls read on Events without a published poll); push closed and e-mail off on staging (two ruled 028E outcome rows); implementer self-check; PRODUCTION NOT_APPLIED for migrations 121–207"
+    },
+    {
+      "evidence_id": "EV-JF027-D-15-20261031",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d15-20261030/TASK_RECORD_JF027_D15.md",
+      "sha256": "151725A0A3257A647A554682D046E9F941672308BF3678BCE52334BED9BA70ED",
+      "observed_at": "2026-10-31T12:23:54.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "d15-20261030/scripts: port_d15.py, bringup_d15.sh, device_run_4_d15.py, make_ledger_d15.py, ledger_d15.py (--dry-run first), sha256_evidence_d15.py; h-out/scripts: e2e/make_ui_d15.py + e2e/ui_d15_rows.body.mjs, e2e/run_ui_d15.sh, run_proof_chain_d15.sh (counted once), scope_checks_d15.sh, diag_base_on_207.sh (NOT_COUNTED); raw/session8: build/build_d15_apk.sh, m21/*.mjs, scripts/dev.py; render-checklist, evaluate-gates, evaluate-gates.test",
+      "exit_code": 0,
+      "scope": "JF027-D-15 (Mobile d12 284fcba1 = 85bd138 + 48 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_D15.md": "151725A0A3257A647A554682D046E9F941672308BF3678BCE52334BED9BA70ED",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; independent review 125 pending; web-export rows in headless Chrome; the build-35 batteries fail against 9 intended D-15 changes (attributed, not rebuilt: OQ-D15-11); release-APK rows on emulator images against staging (video cover FAIL environment; memory QR + relic and rendition NOT RUN); M-21 live arrival not delivered by staging (OQ-D15-8); DEVICE_RUN_4 pending on build 37; PRODUCTION NOT_APPLIED for migrations 121-207"
     }
   ],
   "source_references": [
@@ -85825,7 +85844,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R5_R2_REVIEW128_PASS_AWAITING_OWNER_ACCEPTANCE_P_9d9f4df6",
-  "updated_at": "2026-10-31T02:37:07.000Z",
+  "updated_at": "2026-10-31T12:23:54.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -86169,5 +86188,6 @@
   "execution_checkpoint_before_20261030_p9r5r2": "JF027_P9_R5_R1_REVIEW127_REPAIR_REQUIRED_P_c4028a76",
   "updated_at_before_20261031_review128": "2026-10-30T22:50:05.000Z",
   "execution_checkpoint_before_20261031_review128": "JF027_P9_R5_R2_REPAIRED_REVIEW_128_NEXT_P_9d9f4df6",
-  "updated_at_before_20261031_ops_207": "2026-10-31T02:13:55.000Z"
+  "updated_at_before_20261031_ops_207": "2026-10-31T02:13:55.000Z",
+  "updated_at_before_20261031_d_15": "2026-10-31T02:37:07.000Z"
 }

@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-31T02:37:07.000Z",
+  "updated_at": "2026-10-31T12:23:54.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34430,6 +34430,13 @@
           "status": "OPEN",
           "reason": "JF027-OPS-207 (0 sub-agents): migration 207 (P9-R5-ACCEPT, p9 9d9f4df6, pin 2D8D7021) applied to staging otzfwilsiqrvbpcyahuv by the S-DE-E runbook mode. Staging read 206 before (243 rows); pre-image pre.json (fingerprint 527df11b; backfill preview 4 = user_follows 3 + host_follows 1, all to the tier-user account 607acb9f); dry run = local rehearsal on a fresh staging dump (attempt 1 refused: the cluster-level authenticator pgrst.db_pre_request is not in a per-database dump, DEV-OPS207-1; attempt 2 rc 0, backfill 4); staging apply rc 0, committed attempt 1 in 7,446 ms, 0 warnings, JF027P9207_FOLLOWS_BACKFILL removed 4, PREIMAGE_OK / POSTIMAGE_OK; head 20270224120000, 244 rows; re-run \"already recorded\"; migration list drift 0, catalogue = rehearsal (4,029 lines; ACL order only); 028E 132 PASS / 2 FAIL ruled PASS-for-staging (push 503 D-SDE-D-PUSH-1 / D-SDE-E-2, password notice 7d D-SDE-E-1) / 2 MANUAL / 1 INFO, state:207 PASS; functions 13/13 unchanged (v7, 0619e58a), no deploy; smoke 17/17 (venue surface v3, permissions owner, draft invitee EVENT_NOT_FOUND = missing-Event body, polls v2), no public rows created. Node S-DE-E -> DONE (Owner) · staging 207 · 9d9f4df6 (functions 0619e58a); AE scope staging line -> #207; PRODUCTION NOT_APPLIED for migrations 121–207.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-207-20261031/OPS_207_STAGING.md"
+        },
+        {
+          "at": "2026-10-31T12:23:54.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-15: OWNER_WALK_MOBILE_1 M-01..M-41 + DR3 75 / 93 / 82-83 + R124-1 at d12 284fcba1 (BUILD-35 head 85bd138 + 48 commits, 8 sessions, 0 sub-agents, not pushed); the SERVER-PENDING rows bound to migration 207 (P9-R5-ACCEPT 9d9f4df6). Proof (counted once): d15 rows 8/8; chain unchanged no: the build-35 batteries fail against 9 intended D-15 changes (ui_d13 64 P / 13 F + crash, ui_d12 41/48, ui_d12r1 crash, ui_d12r2 3 P / 3 F + crash, matrix 42/52, d14 10/13, r117 + srr1 24/29, r119 group 20/35, e2e 8/10); the same batteries on the base export on the same 207 world pass every such row (NOT_COUNTED diagnostic; raw/session8/CHAIN_ATTRIBUTION.md); fails-before d15 rows 0/8 on 85bd138; units per commit 48/48; suite worktree 1204/1204; clean archive head 1192/1204 vs base 1108/1120 (the same 12 git-history calibration tests): archive +0; ESLint 0/0 (errors 20 = 20 identical, warnings 614 vs 622, added 0); locales 4/4; export clean clone 284fcba EXIT 0, status 0; frozen yes; hex 0 (net -105); release APK API 36 6/9 (video cover FAIL environment, memory QR + relic and rendition NOT RUN); API 31 4/8 (4 NOT RUN); M-21 seeded approval queue: panel 10 min alive, names, counts, approve / decline / refresh PASS; live arrival not delivered by staging realtime (OQ-D15-8); check-in CHECKIN_NOT_OPEN before start. Server binding: 13 contract names of migration 207 bound (tasks 6, helpers 2, polls 3, venue v3, memory summary); draft read rule, follow rule, city-wall media by the server; 5 rows carried. Dispositions replaced 5. DEVICE_RUN_4 151 rows (110 + 26 walk + 15 session-8; 9 pre-run on the release APK). 35 declared deviations, OQ-D15-1..11. New node D-15 +done, IMPLEMENTED · awaiting review 125, pointer REVIEW-125; the BUILD-35 and P9 nodes, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-207.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d15-20261030/TASK_RECORD_JF027_D15.md"
         }
       ],
       "execution_subgates": [
@@ -63300,6 +63307,120 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-207",
         "jf027_verified": false
+      },
+      "d_15_20261031_d_15": {
+        "at": "2026-10-31T12:23:54.000Z",
+        "date": "2026-10-31",
+        "packet": "JF027-D-15 (D track; OWNER_WALK_MOBILE_1 M-01..M-41, DR3 engineering rows, R124-1; bound to migration 207)",
+        "node": "D-15 +done",
+        "status": "IMPLEMENTED · awaiting review 125",
+        "pointer": "REVIEW-125",
+        "implementer": "one AI implementer over 8 sessions, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-15.md (sha256 8282F6987AAF2128601429453230A486C7AA308B8865D32DE7D9A67D815C9D84)",
+        "rulings": "D-OQ-D15-7 (commit budget 48) and the Owner rulings named in the record (OQ-D15-1..6, the addenda M-38..M-41)",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d12",
+          "base": "85bd13880915c270ab0f1d96ddcf152445bce9c7 (the BUILD-35 head, BUILD-35-ACCEPT)",
+          "head": "284fcba13971808cba03b616b2c908966a112f51",
+          "commits": [
+            "D15-COVER-COMMIT 03df1799b405f8082ea1212577dce2584e278052",
+            "D15-COVER-REQUIRED 9eafb89df91f4a432bfd21d408a0728507b21d24",
+            "D15-POSTER-SIZE-IOS 339de367835e73ae9726994ac1ec7964ec4cc3a2",
+            "D15-VIDEO-BG-UPLOAD 10ff438fd2f2410e708f3bdcea745c29482698f3",
+            "D15-PERSONA-SWITCH bad5546963903b4ac9d0906c99ae807b3d23c32b",
+            "D15-COVER-HYDRATE c7651fd9003ccecbd7e83a6728f7344c96bd0ed2",
+            "D15-EVENTS-TAB 3beb4ffda320effa92000ba8613624b2c0051490",
+            "D15-YONETIM 62fe116a6cf8404b8b8d05d47701dc3d62dd1a31",
+            "D15-EKIP 9d953bc0232b6eedc922ba49fe03996017c8f520",
+            "D15-PREP-MODE 5a0218f7dc14c7ab76c837a23338e64c2a7a49da",
+            "D15-PREP-MODULES 387a96d8dd702daa07f94e52235427b35f83fee1",
+            "D15-TASKS 898e937c0e709f1325b9797a7a9debb785c864bc",
+            "D15-INVITEE-UNION 454e6f578a0826bb9f0d63829e2241c285936dc6",
+            "D15-INVITEES-SCREEN 24cbc658838bc4250d75a817126fa59f6db3e759",
+            "D15-PERSONAL-LIFECYCLE d1ef688964d681727410b541af108f6c2e0fb8a3",
+            "D15-HERO 95b98f29f0237e399113e074137defc4dc98a8df",
+            "D15-TICKET-BAND 0d96065a76ba0ee8bbfcf15ac7a97df80a624694",
+            "D15-VENUE-PAGE 7378d37b2a263d504d7551584fbc80a99257457e",
+            "D15-FOLLOW 045b5a17aef7fd8423df5464226c8e15817de127",
+            "D15-SHARE-LINK-ONLY 30a539b4eb2ee5f0ee1e16e242966941a54b857a",
+            "D15-RATING-SHEET 1ac4ad3da6a86319dea5da298fcf1c7273cd2d26",
+            "D15-KESFET-SUB 44265e81ef4a330f1615e9dfd7904f9b053828d2",
+            "D15-REMINDER 5afe5d6ea6d1920190ab6050b5f68b702e52dc07",
+            "D15-PHOTO-SHARE 40ca372053255ee8dad884989a16ec98cc31ee03",
+            "D15-ENDED-PAGE e05677842baad6162480da5e8261228437a8746c",
+            "D15-SAVE-RENDITION f534c15897dd5346c507f6534fec98040e84b472",
+            "D15-HOST-PROFILE e9482ab416740e45022a546b8baf70f8ea7a258d",
+            "D15-NOTIF-TARGETS c158e62d55bab24298cb34e9d89b4b83654f8102",
+            "D15-KEYBOARD cdb0c6a704f4dff039e6e5ef7c6fb5785cd68e95",
+            "D15-KESFET 7b33f9e3e6b446795763b172cf75dcd71dcfa0a1",
+            "D15-VENUE-CARDS b994bf14e5e024b2b8c6cee8546fb2153f35e4a3",
+            "D15-USERNAME-LEGACY 23283493f78f12347a98a0131e827d42bd452bb5",
+            "D15-R124-1 206533976e7db85a144504331033ff741e107814",
+            "D15-WALL-COMMENTS-CLIENT 733075cb9230bd9b7feb2d1eb23485e7888047e7",
+            "D15-SETTINGS-LIST 9cfdcf364bc4b640a44aaf5c8f7fc995a1975e24",
+            "D15-FEED-CARD ebb610a58de6b375932e29846f9d47f2f61c716a",
+            "D15-ACCOUNT-INFO b8a46541b98e28a0d6dbc4df84fc6c04e526abd0",
+            "D15-PRO-APPLY efbe7ee546b8ce54c4337969db453b4a935905a9",
+            "D15-ADDRESS e25c01b1ce3c432c6073617227e7d20d597c72cf",
+            "D15-FEED-VIDEO 256ac2c64992d844f7cad6273f53795d8d9ad561",
+            "D15-ENTRIES-PANEL f8ef004303835292c3ede762d3e2a183763ef491",
+            "D15-ADDRESS-BIZ c82ddf2e72c1c15621f27830a3945a2853594c73",
+            "D15-ANDROID-LAYOUT 45644322fc6a874400cc23f7014ce336f8483652",
+            "D15-RAIL-SIZE e744d045cdf6ce1bbf74947176427f308118090b",
+            "D15-SEARCH-ENTRY 5a6db0d49791ff995f9037cfdba16ec426798960",
+            "D15-BIND-TASKS d5b1a093c936bdf80d2389528c695ce319082a8d",
+            "D15-BIND-DRAFT-TEAM 9238e8aa010a352a2372b5653c2029224e07538c",
+            "D15-BIND-READS 284fcba13971808cba03b616b2c908966a112f51"
+          ],
+          "pushed": false,
+          "history_rewrite": "none"
+        },
+        "platform": "p9 9d9f4df6 (P9-R5-ACCEPT, migration 207; read-only, git archive); staging at 207; the d13 harness stack ported to 207 (H-D15-1..6); test web servers on 59xxx (D-TEST-PORTS-1); no Platform / Web diff",
+        "proof": {
+          "chain_unchanged": "no: the build-35 batteries fail against 9 intended D-15 changes (ui_d13 64 P / 13 F + crash, ui_d12 41/48, ui_d12r1 crash, ui_d12r2 3 P / 3 F + crash, matrix 42/52, d14 10/13, r117 + srr1 24/29, r119 group 20/35, e2e 8/10); the same batteries on the base export on the same 207 world pass every such row (NOT_COUNTED diagnostic; raw/session8/CHAIN_ATTRIBUTION.md)",
+          "d15_rows": "8/8",
+          "release_apk_rows": "API 36 6/9 (video cover FAIL environment, memory QR + relic and rendition NOT RUN); API 31 4/8 (4 NOT RUN)",
+          "m21": "seeded approval queue: panel 10 min alive, names, counts, approve / decline / refresh PASS; live arrival not delivered by staging realtime (OQ-D15-8); check-in CHECKIN_NOT_OPEN before start",
+          "fails_before": "d15 rows 0/8 on 85bd138; units per commit 48/48",
+          "suite": "worktree 1204/1204; clean archive head 1192/1204 vs base 1108/1120 (the same 12 git-history calibration tests): archive +0",
+          "eslint": "0/0 (errors 20 = 20 identical, warnings 614 vs 622, added 0)",
+          "store_permissions": "Android 11/11, legacy 2/2 maxSdk 32, blocked 6/6 absent; iOS PASS",
+          "export": "clean clone 284fcba EXIT 0, status 0",
+          "frozen_install": "yes",
+          "locales": "4/4",
+          "hex_added": "0 (net -105)",
+          "firebase": "absent (tree 0, commits 0, history 0)",
+          "sk_live": "0",
+          "server_binding": "13 contract names of migration 207 bound (tasks 6, helpers 2, polls 3, venue v3, memory summary); draft read rule, follow rule, city-wall media by the server; 5 rows carried",
+          "dispositions_replaced": "5",
+          "device_run_4": "151 rows (110 + 26 walk + 15 session-8; 9 pre-run on the release APK)"
+        },
+        "dependencies_added": "none (package.json / yarn.lock unchanged)",
+        "open_questions": [
+          "OQ-D15-1",
+          "OQ-D15-2",
+          "OQ-D15-3",
+          "OQ-D15-4",
+          "OQ-D15-5",
+          "OQ-D15-6",
+          "OQ-D15-7",
+          "OQ-D15-8",
+          "OQ-D15-9",
+          "OQ-D15-10",
+          "OQ-D15-11"
+        ],
+        "declared_deviations": 35,
+        "track_pointers": "D and AE asserted, unchanged (D-LEDGER-POINTERS-1); the BUILD-35 node (BUILD-35-ACCEPT) and the P9 nodes unchanged",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d15-20261030/TASK_RECORD_JF027_D15.md",
+        "record_sha256": "151725A0A3257A647A554682D046E9F941672308BF3678BCE52334BED9BA70ED",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d15-20261030/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 125 next (-> D-15-ACCEPT -> build 37); DEVICE_RUN_4 on build 37",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-207"
       }
     },
     {
@@ -147327,6 +147448,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (OPS-207 brief; 0 sub-agents)",
       "reason": "JF027-OPS-207 (0 sub-agents): migration 207 (P9-R5-ACCEPT, p9 9d9f4df6, pin 2D8D7021) applied to staging otzfwilsiqrvbpcyahuv by the S-DE-E runbook mode. Staging read 206 before (243 rows); pre-image pre.json (fingerprint 527df11b; backfill preview 4 = user_follows 3 + host_follows 1, all to the tier-user account 607acb9f); dry run = local rehearsal on a fresh staging dump (attempt 1 refused: the cluster-level authenticator pgrst.db_pre_request is not in a per-database dump, DEV-OPS207-1; attempt 2 rc 0, backfill 4); staging apply rc 0, committed attempt 1 in 7,446 ms, 0 warnings, JF027P9207_FOLLOWS_BACKFILL removed 4, PREIMAGE_OK / POSTIMAGE_OK; head 20270224120000, 244 rows; re-run \"already recorded\"; migration list drift 0, catalogue = rehearsal (4,029 lines; ACL order only); 028E 132 PASS / 2 FAIL ruled PASS-for-staging (push 503 D-SDE-D-PUSH-1 / D-SDE-E-2, password notice 7d D-SDE-E-1) / 2 MANUAL / 1 INFO, state:207 PASS; functions 13/13 unchanged (v7, 0619e58a), no deploy; smoke 17/17 (venue surface v3, permissions owner, draft invitee EVENT_NOT_FOUND = missing-Event body, polls v2), no public rows created. Node S-DE-E -> DONE (Owner) · staging 207 · 9d9f4df6 (functions 0619e58a); AE scope staging line -> #207; PRODUCTION NOT_APPLIED for migrations 121–207."
+    },
+    {
+      "at": "2026-10-31T12:23:54.000Z",
+      "kind": "JF027_D15_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-15 brief; D-OQ-D15-7; 0 sub-agents)",
+      "reason": "JF027-D-15: OWNER_WALK_MOBILE_1 M-01..M-41 + DR3 75 / 93 / 82-83 + R124-1 at d12 284fcba1 (BUILD-35 head 85bd138 + 48 commits, 8 sessions, 0 sub-agents, not pushed); the SERVER-PENDING rows bound to migration 207 (P9-R5-ACCEPT 9d9f4df6). Proof (counted once): d15 rows 8/8; chain unchanged no: the build-35 batteries fail against 9 intended D-15 changes (ui_d13 64 P / 13 F + crash, ui_d12 41/48, ui_d12r1 crash, ui_d12r2 3 P / 3 F + crash, matrix 42/52, d14 10/13, r117 + srr1 24/29, r119 group 20/35, e2e 8/10); the same batteries on the base export on the same 207 world pass every such row (NOT_COUNTED diagnostic; raw/session8/CHAIN_ATTRIBUTION.md); fails-before d15 rows 0/8 on 85bd138; units per commit 48/48; suite worktree 1204/1204; clean archive head 1192/1204 vs base 1108/1120 (the same 12 git-history calibration tests): archive +0; ESLint 0/0 (errors 20 = 20 identical, warnings 614 vs 622, added 0); locales 4/4; export clean clone 284fcba EXIT 0, status 0; frozen yes; hex 0 (net -105); release APK API 36 6/9 (video cover FAIL environment, memory QR + relic and rendition NOT RUN); API 31 4/8 (4 NOT RUN); M-21 seeded approval queue: panel 10 min alive, names, counts, approve / decline / refresh PASS; live arrival not delivered by staging realtime (OQ-D15-8); check-in CHECKIN_NOT_OPEN before start. Server binding: 13 contract names of migration 207 bound (tasks 6, helpers 2, polls 3, venue v3, memory summary); draft read rule, follow rule, city-wall media by the server; 5 rows carried. Dispositions replaced 5. DEVICE_RUN_4 151 rows (110 + 26 walk + 15 session-8; 9 pre-run on the release APK). 35 declared deviations, OQ-D15-1..11. New node D-15 +done, IMPLEMENTED · awaiting review 125, pointer REVIEW-125; the BUILD-35 and P9 nodes, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-207."
     }
   ],
   "delegated_decision_policy": {
@@ -281216,6 +281347,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 128 of JF027-P9-R5-R2 at Platform p9 9d9f4df6: PASS; P9 node pointer P9-R5-ACCEPT; track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review128-20261031/INDEPENDENT_REVIEW_128.md"
+    },
+    {
+      "at": "2026-10-31T12:23:54.000Z",
+      "previous": "JF027_P9_R5_R2_REVIEW128_PASS_AWAITING_OWNER_ACCEPTANCE_P_9d9f4df6",
+      "current": "JF027_P9_R5_R2_REVIEW128_PASS_AWAITING_OWNER_ACCEPTANCE_P_9d9f4df6",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-15 implemented (Mobile d12 284fcba1; IMPLEMENTED · awaiting review 125; node pointer REVIEW-125); execution checkpoint, track pointers, the BUILD-35 and P9 nodes unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d15-20261030/TASK_RECORD_JF027_D15.md"
     }
   ],
   "next_checkpoint": {
@@ -300372,5 +300511,6 @@
   "execution_checkpoint_before_20261031_review128": "JF027_P9_R5_R2_REPAIRED_REVIEW_128_NEXT_P_9d9f4df6",
   "checkpoint_evidence_before_20261031_review128": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r5-r2-20261030/TASK_RECORD_JF027_P9_R5_R2.md",
   "updated_at_before_20261031_review128": "2026-10-30T22:50:05.000Z",
-  "updated_at_before_20261031_ops_207": "2026-10-31T02:13:55.000Z"
+  "updated_at_before_20261031_ops_207": "2026-10-31T02:13:55.000Z",
+  "updated_at_before_20261031_d_15": "2026-10-31T02:37:07.000Z"
 }
