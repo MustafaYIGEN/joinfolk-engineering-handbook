@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-01T18:12:45.000Z",
+  "updated_at": "2026-11-01T19:07:16.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34556,6 +34556,13 @@
           "status": "OPEN",
           "reason": "JF027-P9-R8 (P9 track, implementer: migration 210, the photo / feed / wall / comment gaps of INVENTORY-PHOTO-1 per D-GAPS-PH-RULINGS (gaps 2, 4, 5, 8, 10, 11, 12, 14, 21, 22)) at Platform p9 a6c67950 (730fda69 + 5 commits, 0 sub-agents, no live key used); migration 210 3B020908; 209 snapshot (8974cc09) -> 210 rc 0 POSTIMAGE_OK, ledger 166; re-run blocked, REAPPLY ok, catalogue unchanged; drift refused; 209 missing refused; chain 0->210 166/166, 0 stops, reapplied 166; 210 suite 74/74 (fails-before 12/38); battery 90 suites 0 regressions (193 45/45, 207 246/246, 208 63/63, 209 94/94); negatives 35/35; 028E 137 PASS / 0 FAIL / 2 MANUAL / 1 INFO (state:210 PASS; PRE_210 on 209); functions unchanged, dry-run 13/13; contracts 1480, 3 pre-existing fail; 14 declared deviations; P9 node +p9-r8 IMPLEMENTED · awaiting review 134, node pointer REVIEW-134 (binds a6c67950); track, global, S and D pointers, G6, accepted heads and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–210.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r8-20261101/TASK_RECORD_JF027_P9_R8.md"
+        },
+        {
+          "at": "2026-11-01T19:07:16.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-17a: review 129 repairs (photo upload, cover-only editor, city box), Görevler ve atamalar + Görevlerim, the content editor, Yardımcı ekle, Biletler (free ticket types), Ücretsiz bilet, the ticket document (get_my_ticket_v2), gifting (gift_ticket_v2), the Keşfet row (build 36 size), 4:5 venue cards + Özel alan, the city-wall start (start_city_wall_v1; GAP-PH-9/10), the keyboard rule, the 209 bindings, GAP-PH-13 / 16, and the D-17 merge (D-17b replayed) at d12-mobile d12 79dbb49a (0e670a9 + 31 commits, 0 sub-agents, not pushed). Proof (counted once): fails-before 18/18 code commits on their parents (units); suite base and every D-17a code commit green (1235 -> 1264); D-17 head 1293/1293; ESLint added 0 (errors 20 = 20, warnings 614 -> 565 at the D-17 head); locales 4/4; export yes (clean clone, Android + iOS bundled; d66cc92 and 79dbb49); frozen yes (yarn.lock / package.json 0); hex 0; device rows DEVICE_RUN_5 §A 1-40 + §B B1-B38 NOT RUN; release APK API 36 0/0, API 31 0/0 (declared, OQ-D17A-7); legacy unit legacy rows all run (declared test edits listed in the record §5); web / device batteries not run, every row touched (CHAIN_ATTRIBUTION_D17A.md). 10 declared deviations, OQ-D17A-1..10. New node D-17a +done, IMPLEMENTED · merged (D-17 head) · awaiting review 133, pointer REVIEW-133; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-209.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d17a-20261101/TASK_RECORD_JF027_D17A.md"
         }
       ],
       "execution_subgates": [
@@ -64966,6 +64973,101 @@
         "accepted_heads": "unchanged (platform_accepted_head 730fda69)",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–210"
+      },
+      "d_17a_20261101_d_17a": {
+        "at": "2026-11-01T19:07:16.000Z",
+        "date": "2026-11-01",
+        "packet": "JF027-D-17a (D track; build 38 part A: R129 repairs, tasks, content, free tickets, ticket surface, gifting, helpers, Keşfet row, venue cards, city-wall start, keyboard, 209 bindings; GAP-PH-9/10/13/16; the D-17 merge)",
+        "node": "D-17a +done (+ the D-17 merge)",
+        "status": "IMPLEMENTED · merged (D-17 head) · awaiting review 133",
+        "pointer": "REVIEW-133",
+        "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT); parallel D-17b in d10-mobile; D-17a merged as the second finisher (D-PROOF-TIER-1 §5)",
+        "brief": "C:/dev/jf-briefs/D-17a.md (sha256 217772FDA608FD1BDE3CFD340A63BFCD8EEB6CD9DF252653B4A0ACAFAAFD27E3)",
+        "rulings": "Owner addenda 2026-11-01: base 0e670a9 + R129-1..3 first (R129-4 P4); D-GAPS-PH-RULINGS 9/10/13/16 (budget +2); D-UNATTENDED-1; D-PROOF-TIER-1",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d12",
+          "d17a_head": "d66cc92dc2ecbf34fa32735dad376e6cdd04e6fd",
+          "d17b_head": "0b37c684d5939227362d63739e5e8c34063db4c6 (replayed with cherry-pick -x)",
+          "base": "0e670a9aae3ecf752e3aaa4ab85a168cf806842a (the D-16 head; review 129 REPAIR; Owner-named base)",
+          "head": "79dbb49a4a819831d2dcc88d6d9d28fa2b412277",
+          "commits": [
+            "D16R1-PHOTO-UPLOAD 155fc749d7d5c1e89c4aa2c1bb5e7388ed48653c",
+            "D16R1-COVER-ROW 20fa27048f51849291403f6bb2f8a71377600832",
+            "D16R1-CITY-BOX 0542281af9c04d3db1a4bba5d75d2bcca587aa5c",
+            "D17A-TASKS-1 33445298c731e348798d4d9346f774db031cd05c",
+            "D17A-TASKS-2 5ed1e031fe75330c3911863e3961cd79d131db15",
+            "D17A-CONTENT 63c2672ee2d9f4b52e19c0747faa585092146a48",
+            "D17A-HELPER ee5ff67bda1574a14355ee6a526c1fc3fd7fefd8",
+            "D17A-TICKETS-PAGE bd24a5e540e9f85f1d645a76fbf58d13ab025aad",
+            "D17A-TICKET-ACQUIRE e7858579eaa249c55983e05fc94ab16b990e23a1",
+            "D17A-TICKET-SURFACE 1aa16971c5e7958054dffc0b2f06201197d94eca",
+            "D17A-GIFT 707d28774064fa8d7f33bf34afa79472200c779e",
+            "D17A-KESFET-ROW 8a9abaf8a1d8aa7a036c99b09a05d5ac77c4b1cd",
+            "D17A-VENUE-CARD a9b77ffa3de5984e63b9f5b8a05670286d7d4e58",
+            "D17A-CITY-WALL f48867dfc4e395d9d494e13335fd679c2f4d790c",
+            "D17A-KEYBOARD 5085c336351f776349e473d0b931231d396fa828",
+            "D17A-BIND-209 0fbda8766a13e91abecbd5c7b8a0289a5b209674",
+            "D17A-COMMENTS 3406202ebada6a1d3533d93fd02cffdaf3cb100c",
+            "D17A-VENUE-RATE 9fb0cd0ba4bc01f69b557b7db53bee2f55115901",
+            "D17A-DOC d66cc92dc2ecbf34fa32735dad376e6cdd04e6fd",
+            "D17B-TABBAR 283d5ad31ee35fd8a143375bbd306d35098897a5",
+            "D17B-SENIN-ICIN 81e7271705e5666ae695f2ddc277406c9c1f0094",
+            "D17B-FEED-CARD caa0bdf63c7dedf7534d13c5c8ea29cef78ca6a4",
+            "D17B-MESAJLAR f77e50fdd280d59654dcee1cbf9e4f5027a3f5cc",
+            "D17B-PROFILE 03d6a15c016340c105c5e6f2971d8998cef0f6fa",
+            "D17B-PROFILE-PILLS 94fc2d28369462f4a5fe421d3f20d340b760a6ab",
+            "D17B-RATE-SHEET 08ec46168a73fb0100f49d2a31fcbb79e8ddf2cc",
+            "D17B-SWIPE 7c26d796b6dd5e425f698b05c91810dbbbd052bd",
+            "D17B-CAMERA d4975ab5eca9dd86037f38cecdf7c98ffbd7bf0b",
+            "D17B-SHARE-RENDITION eb03a07948b9b27e2b1c62aa204a637d0148f42e",
+            "D17B-DOC 0cd804aff064c10bee09bc2bc7c3912ee4fa5d15",
+            "D17-MERGE 79dbb49a4a819831d2dcc88d6d9d28fa2b412277"
+          ],
+          "pushed": false,
+          "history_rewrite": "none"
+        },
+        "platform": "p9 730fda69 (P9-R7-ACCEPT, migration 209 FE64931F; read-only); no Platform / Web diff",
+        "proof": {
+          "d17a_head": "d66cc92dc2ecbf34fa32735dad376e6cdd04e6fd",
+          "fails_before": "18/18 code commits on their parents (units)",
+          "suite": "base and every D-17a code commit green (1235 -> 1264); D-17 head 1293/1293",
+          "eslint": "added 0 (errors 20 = 20, warnings 614 -> 565 at the D-17 head)",
+          "locales": "4/4",
+          "export": "yes (clean clone, Android + iOS bundled; d66cc92 and 79dbb49)",
+          "frozen_install": "yes (yarn.lock / package.json 0)",
+          "hex_added": "0",
+          "device_rows": "DEVICE_RUN_5 §A 1-40 + §B B1-B38 NOT RUN; release APK API 36 0/0, API 31 0/0 (declared, OQ-D17A-7)",
+          "legacy_rows": "unit legacy rows all run (declared test edits listed in the record §5); web / device batteries not run, every row touched (CHAIN_ATTRIBUTION_D17A.md)",
+          "firebase_absent": "yes",
+          "sk_live": "0"
+        },
+        "dependencies_added": "none (package.json / yarn.lock unchanged)",
+        "open_questions": [
+          "OQ-D17A-1",
+          "OQ-D17A-2",
+          "OQ-D17A-3",
+          "OQ-D17A-4",
+          "OQ-D17A-5",
+          "OQ-D17A-6",
+          "OQ-D17A-7",
+          "OQ-D17A-8",
+          "OQ-D17A-9",
+          "OQ-D17A-10"
+        ],
+        "declared_deviations": 10,
+        "handoff": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d17a-20261101/HANDOFF_D17B.md (4 items) and d17b-20261101/HANDOFF_D17A.md (4 items): applied in D17-MERGE",
+        "merge": "done: D-17 head 79dbb49a4a819831d2dcc88d6d9d28fa2b412277 (C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d17a-20261101/MERGE_D17.md)",
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d17a-20261101/TASK_RECORD_JF027_D17A.md",
+        "record_sha256": "BD659C1475A363688AA0A0D4179B7F64F4D571FC8326CAC097259AE969CA864C",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d17a-20261101/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 133 -> D-17-ACCEPT -> build 38",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-209"
       }
     },
     {
@@ -149165,6 +149267,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (brief P9-R8; 0 sub-agents)",
       "reason": "JF027-P9-R8 (P9 track, implementer: migration 210, the photo / feed / wall / comment gaps of INVENTORY-PHOTO-1 per D-GAPS-PH-RULINGS (gaps 2, 4, 5, 8, 10, 11, 12, 14, 21, 22)) at Platform p9 a6c67950 (730fda69 + 5 commits, 0 sub-agents, no live key used); migration 210 3B020908; 209 snapshot (8974cc09) -> 210 rc 0 POSTIMAGE_OK, ledger 166; re-run blocked, REAPPLY ok, catalogue unchanged; drift refused; 209 missing refused; chain 0->210 166/166, 0 stops, reapplied 166; 210 suite 74/74 (fails-before 12/38); battery 90 suites 0 regressions (193 45/45, 207 246/246, 208 63/63, 209 94/94); negatives 35/35; 028E 137 PASS / 0 FAIL / 2 MANUAL / 1 INFO (state:210 PASS; PRE_210 on 209); functions unchanged, dry-run 13/13; contracts 1480, 3 pre-existing fail; 14 declared deviations; P9 node +p9-r8 IMPLEMENTED · awaiting review 134, node pointer REVIEW-134 (binds a6c67950); track, global, S and D pointers, G6, accepted heads and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–210."
+    },
+    {
+      "at": "2026-11-01T19:07:16.000Z",
+      "kind": "JF027_D17A_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-17a brief + Owner addenda 2026-11-01; 0 sub-agents)",
+      "reason": "JF027-D-17a: review 129 repairs (photo upload, cover-only editor, city box), Görevler ve atamalar + Görevlerim, the content editor, Yardımcı ekle, Biletler (free ticket types), Ücretsiz bilet, the ticket document (get_my_ticket_v2), gifting (gift_ticket_v2), the Keşfet row (build 36 size), 4:5 venue cards + Özel alan, the city-wall start (start_city_wall_v1; GAP-PH-9/10), the keyboard rule, the 209 bindings, GAP-PH-13 / 16, and the D-17 merge (D-17b replayed) at d12-mobile d12 79dbb49a (0e670a9 + 31 commits, 0 sub-agents, not pushed). Proof (counted once): fails-before 18/18 code commits on their parents (units); suite base and every D-17a code commit green (1235 -> 1264); D-17 head 1293/1293; ESLint added 0 (errors 20 = 20, warnings 614 -> 565 at the D-17 head); locales 4/4; export yes (clean clone, Android + iOS bundled; d66cc92 and 79dbb49); frozen yes (yarn.lock / package.json 0); hex 0; device rows DEVICE_RUN_5 §A 1-40 + §B B1-B38 NOT RUN; release APK API 36 0/0, API 31 0/0 (declared, OQ-D17A-7); legacy unit legacy rows all run (declared test edits listed in the record §5); web / device batteries not run, every row touched (CHAIN_ATTRIBUTION_D17A.md). 10 declared deviations, OQ-D17A-1..10. New node D-17a +done, IMPLEMENTED · merged (D-17 head) · awaiting review 133, pointer REVIEW-133; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-209."
     }
   ],
   "delegated_decision_policy": {
@@ -283315,6 +283427,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "P9-R8 implemented migration 210 at Platform p9 a6c67950 (IMPLEMENTED · awaiting review 134); P9 node pointer REVIEW-134 (binds a6c67950); track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r8-20261101/TASK_RECORD_JF027_P9_R8.md"
+    },
+    {
+      "at": "2026-11-01T19:07:16.000Z",
+      "previous": "JF027_P9_R8_IMPLEMENTED_REVIEW_134_NEXT_P_a6c67950",
+      "current": "JF027_P9_R8_IMPLEMENTED_REVIEW_134_NEXT_P_a6c67950",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-17a implemented and D-17 merged (Mobile d12-mobile d12 79dbb49a; IMPLEMENTED · merged (D-17 head) · awaiting review 133; node pointer REVIEW-133); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d17a-20261101/TASK_RECORD_JF027_D17A.md"
     }
   ],
   "next_checkpoint": {
@@ -302507,5 +302627,6 @@
   "updated_at_before_20261101_d_17b": "2026-11-01T15:12:00.000Z",
   "execution_checkpoint_before_20261101_p9r8": "JF027_P9_R7_REVIEW132R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_730fda69",
   "checkpoint_evidence_before_20261101_p9r8": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review132-20261101/INDEPENDENT_REVIEW_132_R1.md",
-  "updated_at_before_20261101_p9r8": "2026-11-01T18:02:08.000Z"
+  "updated_at_before_20261101_p9r8": "2026-11-01T18:02:08.000Z",
+  "updated_at_before_20261101_d_17a": "2026-11-01T18:12:45.000Z"
 }
