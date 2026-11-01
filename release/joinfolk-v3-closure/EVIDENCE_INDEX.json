@@ -85729,6 +85729,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "local disposable Postgres only; Web / Mobile read only (static grep); procedural AI-session independence, not an external professional audit"
+    },
+    {
+      "evidence_id": "EV-JF027-D-17-R0-20261101",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d17-r0-20261101/TASK_RECORD_JF027_D17R0.md",
+      "sha256": "21B62A05D1386D5A2DAA8B0AFF1057F6629715D03EAC88C45AC677E6A7880022",
+      "observed_at": "2026-11-01T22:54:24.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "d17-r0-20261101/scripts: fails_before_d17r0.sh, eslint_delta_d17r0.sh, scope_d17r0.py, build_d17r0_local_apk*.sh, dev_d17r0.py, signin / b17_* helpers, ledger_d17r0.py (--dry-run first), sha256_evidence_d17r0.py; render-checklist, evaluate-gates, evaluate-gates.test",
+      "exit_code": 0,
+      "scope": "JF027-D-17-R0 (Mobile d12-mobile d12 8bb10fe2 = 79dbb49 + 12 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_D17R0.md": "21B62A05D1386D5A2DAA8B0AFF1057F6629715D03EAC88C45AC677E6A7880022",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; the named device rows only (DEVICE_RUN_5 §C) on release APKs against a local 209 stack, API 36 + API 31; iOS not run; declared test edits listed in the record; PRODUCTION NOT_APPLIED for migrations 121-210"
     }
   ],
   "source_references": [
@@ -86221,7 +86240,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R8_REVIEW134_REPAIR_REQUIRED_P_a6c67950",
-  "updated_at": "2026-11-01T19:56:39.000Z",
+  "updated_at": "2026-11-01T22:54:24.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -86594,5 +86613,6 @@
   "execution_checkpoint_before_20261101_p9r8": "JF027_P9_R7_REVIEW132R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_730fda69",
   "updated_at_before_20261101_d_17a": "2026-11-01T18:12:45.000Z",
   "updated_at_before_20261101_review134": "2026-11-01T19:07:16.000Z",
-  "execution_checkpoint_before_20261101_review134": "JF027_P9_R8_IMPLEMENTED_REVIEW_134_NEXT_P_a6c67950"
+  "execution_checkpoint_before_20261101_review134": "JF027_P9_R8_IMPLEMENTED_REVIEW_134_NEXT_P_a6c67950",
+  "updated_at_before_20261101_d_17_r0": "2026-11-01T19:56:39.000Z"
 }

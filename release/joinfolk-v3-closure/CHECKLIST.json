@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-01T19:56:39.000Z",
+  "updated_at": "2026-11-01T22:54:24.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34570,6 +34570,13 @@
           "status": "OPEN",
           "reason": "Independent review 134 of JF027-P9-R8 (Platform p9 a6c67950, migration 210): REPAIR_REQUIRED. P1 0, P2 2 (R134-1 venue rating read keyed by the owner account; R134-2 a former owner of a legacy Host keeps the review-team view), P3 3, P4 4; items 1-8 reproduce the record (feed 15/15, upload rules, relics 45/45, counts, audience); chain 166/0, 209->210, idempotency, drift, prerequisite-missing on a fresh container, battery 90 suites 0 regressions, 210 74/74, 028E 137/0/2/1, contracts 3 pre-existing, dry-run 13/13 P9 -> REPAIR_REQUIRED; P9 node pointer -> P9-R8-R1; track and global pointers unchanged; JF-CLOSE-015 unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-210.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review134-20261101/INDEPENDENT_REVIEW_134.md"
+        },
+        {
+          "at": "2026-11-01T22:54:24.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-17-R0: the D-17 device-row repairs (OQ-D17B-8..13: tab swipe, Mesajlar dot, Host-persona profile, pro default pill, moment proof mark, soft hyphen) + OWNER_WALK_MOBILE_2 v10 M-60..M-62 / M-64 (own profile v3 + pills, feed media edge to edge, the Bildirimler back) + Owner addenda fix 10 (profile grid) and fix 11 (page gutter) at d12-mobile d12 8bb10fe2 (79dbb49 + 12 commits, 0 sub-agents, not pushed). Proof (counted once): unit d17r0 12/12; fails-before 11/11 code commits on their parents; 12/12 rows fail on 79dbb49; device rows named rows (DEVICE_RUN_5 §C) on release APKs, last = the code head b3291a8: API 36 12/13 PASS + 1 PARTIAL (B25), API 31 2/2 PASS (B28, B24); iOS not run; idle block declared (another session's p9r8r1-db running; own rebuilds paused the block); suite 1305/1305 (79dbb49 1293 + 12; archive +0); ESLint errors 20 = 20, warnings 565 = 565 (whole tree, base 79dbb49); locales 4/4 (no copy added); hex 0. 7 declared deviations, OQ-D17R0-1..10. New node D +d-17-r0, IMPLEMENTED · D-17 head (D-17-R0) · awaiting review 133, pointer REVIEW-133; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-210.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d17-r0-20261101/TASK_RECORD_JF027_D17R0.md"
         }
       ],
       "execution_subgates": [
@@ -65213,6 +65220,77 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-210",
         "jf027_verified": false
+      },
+      "d_17_r0_20261101_d_17_r0": {
+        "at": "2026-11-01T22:54:24.000Z",
+        "date": "2026-11-01",
+        "packet": "JF027-D-17-R0 (D track; D-17 device-row repairs B28 / B17 / B19 / B24 / B14 / B03 + M-60..M-62 / M-64 + Owner addenda fix 10 grid / fix 11 gutter)",
+        "node": "D +d-17-r0",
+        "status": "IMPLEMENTED · D-17 head (D-17-R0) · awaiting review 133",
+        "pointer": "REVIEW-133",
+        "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-17-R0.md (sha256 A0FC9C8E201C972A8EAC56B537C460698F550AD782BD1DECDF4D2D547FA0B457)",
+        "rulings": "D-UNATTENDED-1; Owner addenda 2026-11-01 (fix 10 profile grid, fix 11 page gutter; budget +1 each)",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d12",
+          "base": "79dbb49a4a819831d2dcc88d6d9d28fa2b412277 (the D-17 head: D-17a + D-17b merged)",
+          "head": "8bb10fe222b2b8ed434e30c5aa134f0150079287",
+          "commits": [
+            "D17R0-SWIPE cc6aec43e82286f409aa52b360ec3118c78cae3d",
+            "D17R0-TABBAR 9f5ab132557af27cb09ef16446d6d8eabf2f27e6",
+            "D17R0-PROFILE c24b3c3a268186b79315bbe5b06963ea6f8dfb21",
+            "D17R0-PROOF 3ae2cdae3f29f67435eeeeebdff85c0f5c34fb8f",
+            "D17R0-FEED dc8dabe033cca728e228ffdf8bb5f2bd6bf4c54e",
+            "D17R0-NOTIF-BACK 7abea2f30a12cc8ab339a521a020f4fc5933148e",
+            "D17R0-HOST-EVENTS 2088f2f0aa6a362d687dfc367bd244012ea9d2b8",
+            "D17R0-DOT c5ae6d07c1241a26354f5563e5154969ab87281c",
+            "D17R0-GRID 9f69df772dcb3412eced7bef589d957811310cd5",
+            "D17R0-GUTTER 7b261e9f285a2704b09a9428a1e0cfb6f8892a27",
+            "D17R0-GUTTER-2 b3291a849e28e60dae0119c975f8ff25db2ca58d",
+            "D17R0-DOC 8bb10fe222b2b8ed434e30c5aa134f0150079287"
+          ],
+          "pushed": false,
+          "history_rewrite": "none"
+        },
+        "platform": "none (local stack d17b-* at 209 used read / write for disposable device-row data; no Platform / Web diff)",
+        "proof": {
+          "unit": "d17r0 12/12",
+          "fails_before": "11/11 code commits on their parents; 12/12 rows fail on 79dbb49",
+          "device_rows": "named rows (DEVICE_RUN_5 §C) on release APKs, last = the code head b3291a8: API 36 12/13 PASS + 1 PARTIAL (B25), API 31 2/2 PASS (B28, B24); iOS not run; idle block declared (another session's p9r8r1-db running; own rebuilds paused the block)",
+          "suite": "1305/1305 (79dbb49 1293 + 12; archive +0)",
+          "eslint": "errors 20 = 20, warnings 565 = 565 (whole tree, base 79dbb49)",
+          "locales": "4/4 (no copy added)",
+          "hex_added": "0",
+          "emoji_added": "0",
+          "firebase_absent": "yes",
+          "sk_live": "0",
+          "packages_changed": "0"
+        },
+        "dependencies_added": "none (package.json / yarn.lock unchanged)",
+        "open_questions": [
+          "OQ-D17R0-1",
+          "OQ-D17R0-2",
+          "OQ-D17R0-3",
+          "OQ-D17R0-4",
+          "OQ-D17R0-5",
+          "OQ-D17R0-6",
+          "OQ-D17R0-7",
+          "OQ-D17R0-8",
+          "OQ-D17R0-9",
+          "OQ-D17R0-10"
+        ],
+        "declared_deviations": 7,
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d17-r0-20261101/TASK_RECORD_JF027_D17R0.md",
+        "record_sha256": "21B62A05D1386D5A2DAA8B0AFF1057F6629715D03EAC88C45AC677E6A7880022",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d17-r0-20261101/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 133 -> D-17-ACCEPT -> build 38",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-210"
       }
     },
     {
@@ -149432,6 +149510,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 134 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-134 verdict REPAIR_REQUIRED on JF027-P9-R8 (Platform p9 a6c67950); the P9 node only (D-LEDGER-POINTERS-1), track / global pointers kept; JF-CLOSE-015 untouched; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-210."
+    },
+    {
+      "at": "2026-11-01T22:54:24.000Z",
+      "kind": "JF027_D17R0_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-17-R0 brief + Owner addenda fix 10 / 11, 2026-11-01; 0 sub-agents)",
+      "reason": "JF027-D-17-R0: the D-17 device-row repairs (OQ-D17B-8..13: tab swipe, Mesajlar dot, Host-persona profile, pro default pill, moment proof mark, soft hyphen) + OWNER_WALK_MOBILE_2 v10 M-60..M-62 / M-64 (own profile v3 + pills, feed media edge to edge, the Bildirimler back) + Owner addenda fix 10 (profile grid) and fix 11 (page gutter) at d12-mobile d12 8bb10fe2 (79dbb49 + 12 commits, 0 sub-agents, not pushed). Proof (counted once): unit d17r0 12/12; fails-before 11/11 code commits on their parents; 12/12 rows fail on 79dbb49; device rows named rows (DEVICE_RUN_5 §C) on release APKs, last = the code head b3291a8: API 36 12/13 PASS + 1 PARTIAL (B25), API 31 2/2 PASS (B28, B24); iOS not run; idle block declared (another session's p9r8r1-db running; own rebuilds paused the block); suite 1305/1305 (79dbb49 1293 + 12; archive +0); ESLint errors 20 = 20, warnings 565 = 565 (whole tree, base 79dbb49); locales 4/4 (no copy added); hex 0. 7 declared deviations, OQ-D17R0-1..10. New node D +d-17-r0, IMPLEMENTED · D-17 head (D-17-R0) · awaiting review 133, pointer REVIEW-133; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-210."
     }
   ],
   "delegated_decision_policy": {
@@ -283653,6 +283741,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 134 of JF027-P9-R8 at Platform p9 a6c67950: REPAIR_REQUIRED; P9 node pointer P9-R8-R1; track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review134-20261101/INDEPENDENT_REVIEW_134.md"
+    },
+    {
+      "at": "2026-11-01T22:54:24.000Z",
+      "previous": "JF027_P9_R8_REVIEW134_REPAIR_REQUIRED_P_a6c67950",
+      "current": "JF027_P9_R8_REVIEW134_REPAIR_REQUIRED_P_a6c67950",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-17-R0 implemented (Mobile d12-mobile d12 8bb10fe2; IMPLEMENTED · D-17 head (D-17-R0) · awaiting review 133; node pointer REVIEW-133); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d17-r0-20261101/TASK_RECORD_JF027_D17R0.md"
     }
   ],
   "next_checkpoint": {
@@ -302849,5 +302945,6 @@
   "updated_at_before_20261101_d_17a": "2026-11-01T18:12:45.000Z",
   "execution_checkpoint_before_20261101_review134": "JF027_P9_R8_IMPLEMENTED_REVIEW_134_NEXT_P_a6c67950",
   "checkpoint_evidence_before_20261101_review134": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r8-20261101/TASK_RECORD_JF027_P9_R8.md",
-  "updated_at_before_20261101_review134": "2026-11-01T19:07:16.000Z"
+  "updated_at_before_20261101_review134": "2026-11-01T19:07:16.000Z",
+  "updated_at_before_20261101_d_17_r0": "2026-11-01T19:56:39.000Z"
 }
