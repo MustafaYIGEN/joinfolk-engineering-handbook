@@ -85471,6 +85471,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; independent review 129 pending; web-export rows in headless Chrome; legacy rows failing against intended D15R1 / 208 changes attributed, not rebuilt (CHAIN_ATTRIBUTION_D16.md, OQ-D16-2); release-APK rows on emulator images against staging: semi_pro walk, reservation approval and Host-manager product NOT RUN (no semi_pro Host on staging; Owner ruling; OQ-D16-1); PRODUCTION NOT_APPLIED for migrations 121-208"
+    },
+    {
+      "evidence_id": "EV-JF027-BUILD-37-20261101",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-37-20261101/TASK_RECORD_JF027_BUILD_37.md",
+      "sha256": "3F2ECAFC2EC936C88D672E2FCC99ACA46FF17898B78474BF41D6A2798A45F6BF",
+      "observed_at": "2026-11-01T08:52:57.000Z",
+      "status": "BUILT_PROVISIONAL_UNTIL_REVIEW_129_PASS",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "build-37-20261101: eas build:version:get (staging), eas build -p ios --profile staging --auto-submit, eas build -p android --profile staging / staging-aab (environment preview), eas build:view x3, scripts/store/ios_introspect.mjs + scripts/ios_verdict_b37.mjs, check_permissions.mjs on the EAS APK aapt output, aapt dump badging / permissions / xmltree, AAB proto-manifest strings, sha256, adb install + launch (smoke), scripts/ledger_b37.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-BUILD-37 (Mobile d12 0e670a9a, the D-16 head; build 37)",
+      "verdict": "BUILT_PROVISIONAL_UNTIL_REVIEW_129_PASS",
+      "files": {
+        "TASK_RECORD_JF027_BUILD_37.md": "3F2ECAFC2EC936C88D672E2FCC99ACA46FF17898B78474BF41D6A2798A45F6BF",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "release-engineer self-check; provisional until review 129 PASS; TestFlight group add is the Owner action; PRODUCTION NOT_APPLIED for migrations 121-208"
     }
   ],
   "source_references": [
@@ -85963,7 +85982,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R6_REVIEW131_PASS_AWAITING_OWNER_ACCEPTANCE_P_a5f966be",
-  "updated_at": "2026-11-01T08:15:36.000Z",
+  "updated_at": "2026-11-01T08:52:57.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -86316,5 +86335,6 @@
   "updated_at_before_20261031_review131": "2026-10-31T19:00:09.000Z",
   "execution_checkpoint_before_20261031_review131": "JF027_P9_R6_IMPLEMENTED_REVIEW_131_NEXT_P_a5f966be",
   "updated_at_before_20261031_ops_208": "2026-10-31T19:51:17.000Z",
-  "updated_at_before_20261101_d_16": "2026-10-31T20:29:23.000Z"
+  "updated_at_before_20261101_d_16": "2026-10-31T20:29:23.000Z",
+  "updated_at_before_20261101_build_37": "2026-11-01T08:15:36.000Z"
 }

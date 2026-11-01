@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-01T08:15:36.000Z",
+  "updated_at": "2026-11-01T08:52:57.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34479,6 +34479,13 @@
           "status": "OPEN",
           "reason": "JF027-D-16: semi_pro management (Yönetim Genel / Rezervasyonlar / İşletme / Etkinlikler / Ekip / Ayarlar), the venue page product rows, review 125 repairs (D15R1-*), bound to migration 208 (P9-R6-ACCEPT a5f966be), at d12 0e670a9a (284fcba + 25 commits, 0 sub-agents, not pushed). Proof (counted once): d16 rows 11/11 (W1..W10 fail on the base export 10/10; W11 = light / dark reference captures); chain counted once 2026-11-01T02:43:58Z..07:27:52Z, CHAIN_SCRIPT_EXIT 0; newly failing legacy rows attributed, none a D-16 product regression (CHAIN_ATTRIBUTION_D16.md: A 16 watcher rows on superseded RPCs, B 4 bar cells vs H-R125-2 module cells (matrix 46/52 -> 48/52), C FC1 = the Owner's Takipte chip, D SH4 / MG5 / MN6 / MN7 fail on the base too (intended D-15), E known); fails-before 25/25 per commit on its parent (units) + d16 rows 10/10 on 284fcba; suite 1235/1235; ESLint 0/0 (errors 20 = 20, warnings 614 = 614); locales 4/4; export yes (Android + iOS, archive files differing 0); frozen yes (yarn.lock / package.json 0); hex 0; release APK API 36: pro Yönetim PASS, venue product rows PASS, reserve with product PARTIAL (no reservation hours on staging), publish with cover via the sheet PASS (test Event unpublished + trashed through the app); API 31: discard-clear PASS, pro Yönetim PASS; semi_pro walk / reservation approval / Host-manager product NOT RUN (no semi_pro Host on staging; Owner 2026-11-01; OQ-D16-1). Server binding: 208: list_venue_products v2 + set active + p_photos overloads, reservation product chips, closures + cancellation rule, get_home_feed_events_v4 / get_discover_events_geo_v3 (follow state), set_event_modules_v1 roles (commerce owner / Host managers only), surface v3 offering photos; 207: search_discover_events_v1 cursor; gaps P9-R7: private-area flag, server refusal of commerce module writes by an Event-level manager, ended-by-time status, follow state in the search read, venue detail v2 photos. 17 declared deviations, OQ-D16-1..5. New node D-16 +done, IMPLEMENTED · awaiting review 129, pointer REVIEW-129; the D-15 node (REPAIR_REQUIRED, D-15-R1) and the P9 nodes, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-208.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d16-20261031/TASK_RECORD_JF027_D16.md"
+        },
+        {
+          "at": "2026-11-01T08:52:57.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-BUILD-37: store / test builds of the D-16 head d12 0e670a9a (no code commits; 0 sub-agents; not pushed), profile staging / EAS environment preview (D-OQ-B35-1), staging otzf (208). Checks: config diff vs 85bd138 1 change (cdb0c6a D15-KEYBOARD: app.json android.softwareKeyboardLayoutMode pan -> resize); eas.json unchanged; permissions app.json blockedPermissions 6 incl. SYSTEM_ALERT_WINDOW; check_permissions.mjs on the EAS APK: ANDROID PASS (expected 11/11, legacy pair maxSdk 32, blocked 6/6 absent, SAW absent; set identical to build 36), IOS PASS 8 keys x 4 languages (reminders x2 present); versions remote before iOS 36 / Android 36; after iOS 37 / Android 37. Builds: iOS e1cce5e3-2b2d-46e2-bf88-d68457c87839 buildNumber 37 FINISHED, TestFlight submission 9f0ffc85-8f3f-44e6-b9b7-df676912e923 FINISHED (error null); APK 48406570-3606-41e7-8816-089dc6720d18 versionCode 37 FINISHED; AAB 729093ab-56c0-41d5-95ad-ed3c9587ad6b versionCode 37 FINISHED; all three gitCommitHash 0e670a9a, profile staging / staging-aab, environment preview. Artefacts: C:/dev/joinfolk-build-copies/build-37/ joinfolk-37.apk sha256 6fd3a63f6ff70d6b9dd6a6a1dda35d6236672bb417f25478057c836c0e1fb3a7, joinfolk-37.aab sha256 35a2a969d1fec1335d067a33513dc99c1aadd6621a4d8e534a2db5f7c8ef65c7; aapt com.joinfolk.app versionCode 37 targetSdk 36; AAB manifest versionCode 37, SAW 0, blocked 0; bundles name only otzfwilsiqrvbpcyahuv.supabase.co. Smoke: skipped (review 129 running: dev passes in progress, its harness H-R129-4/-5 uses the r121_api36 AVD for its counted APK rows). 6 declared deviations. New node BUILD-37 +done, BUILT · PROVISIONAL until REVIEW-129 PASS, pointer REVIEW-129 (review 129 REPAIR -> build 38 from the fixed head); the D-16 and BUILD-35 nodes, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-208.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-37-20261101/TASK_RECORD_JF027_BUILD_37.md"
         }
       ],
       "execution_subgates": [
@@ -63994,6 +64001,50 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d16-20261031/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "review": "independent review 129 next (-> D-16-ACCEPT -> build 37)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-208"
+      },
+      "build_37_20261101_build_37": {
+        "at": "2026-11-01T08:52:57.000Z",
+        "date": "2026-11-01",
+        "packet": "JF027-BUILD-37 (D track; release engineer; iOS TestFlight + Android APK / AAB from the D-16 head, staging)",
+        "node": "BUILD-37 +done",
+        "status": "BUILT · PROVISIONAL until REVIEW-129 PASS",
+        "pointer": "REVIEW-129",
+        "provisional": "PROVISIONAL until REVIEW-129 PASS; if review 129 returns REPAIR the fixed head gets build 38",
+        "implementer": "one AI session, 0 sub-agents",
+        "brief": "C:/dev/jf-briefs/BUILD-37.md (sha256 CEB1CCCE8EB6BA8606EC4F825B4FACF0F9E44CCF5647975B9CD6750E8D8FA51D)",
+        "rulings": "D-OQ-B35-1 (profile staging / EAS environment preview; production environment not read)",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d12",
+          "head": "0e670a9aae3ecf752e3aaa4ab85a168cf806842a",
+          "bridge": "d16-20261031/BRIDGE_D16.txt mobile head (equal)",
+          "commits": [],
+          "pushed": false,
+          "worktree_clean": true,
+          "eas_upload": "the EAS builds uploaded the tree from the local checkout (clean at the head); the branch is not pushed"
+        },
+        "platform": "staging otzfwilsiqrvbpcyahuv at 208 (Platform a5f966be); no Platform / Web change",
+        "builds": "iOS e1cce5e3-2b2d-46e2-bf88-d68457c87839 buildNumber 37 FINISHED, TestFlight submission 9f0ffc85-8f3f-44e6-b9b7-df676912e923 FINISHED (error null); APK 48406570-3606-41e7-8816-089dc6720d18 versionCode 37 FINISHED; AAB 729093ab-56c0-41d5-95ad-ed3c9587ad6b versionCode 37 FINISHED; all three gitCommitHash 0e670a9a, profile staging / staging-aab, environment preview",
+        "artefacts": "C:/dev/joinfolk-build-copies/build-37/ joinfolk-37.apk sha256 6fd3a63f6ff70d6b9dd6a6a1dda35d6236672bb417f25478057c836c0e1fb3a7, joinfolk-37.aab sha256 35a2a969d1fec1335d067a33513dc99c1aadd6621a4d8e534a2db5f7c8ef65c7; aapt com.joinfolk.app versionCode 37 targetSdk 36; AAB manifest versionCode 37, SAW 0, blocked 0; bundles name only otzfwilsiqrvbpcyahuv.supabase.co",
+        "checks": {
+          "config_diff": "1 change (cdb0c6a D15-KEYBOARD: app.json android.softwareKeyboardLayoutMode pan -> resize); eas.json unchanged",
+          "permissions": "app.json blockedPermissions 6 incl. SYSTEM_ALERT_WINDOW; check_permissions.mjs on the EAS APK: ANDROID PASS (expected 11/11, legacy pair maxSdk 32, blocked 6/6 absent, SAW absent; set identical to build 36), IOS PASS 8 keys x 4 languages (reminders x2 present)",
+          "versions": "remote before iOS 36 / Android 36; after iOS 37 / Android 37",
+          "builds": "iOS e1cce5e3-2b2d-46e2-bf88-d68457c87839 buildNumber 37 FINISHED, TestFlight submission 9f0ffc85-8f3f-44e6-b9b7-df676912e923 FINISHED (error null); APK 48406570-3606-41e7-8816-089dc6720d18 versionCode 37 FINISHED; AAB 729093ab-56c0-41d5-95ad-ed3c9587ad6b versionCode 37 FINISHED; all three gitCommitHash 0e670a9a, profile staging / staging-aab, environment preview",
+          "artefacts": "C:/dev/joinfolk-build-copies/build-37/ joinfolk-37.apk sha256 6fd3a63f6ff70d6b9dd6a6a1dda35d6236672bb417f25478057c836c0e1fb3a7, joinfolk-37.aab sha256 35a2a969d1fec1335d067a33513dc99c1aadd6621a4d8e534a2db5f7c8ef65c7; aapt com.joinfolk.app versionCode 37 targetSdk 36; AAB manifest versionCode 37, SAW 0, blocked 0; bundles name only otzfwilsiqrvbpcyahuv.supabase.co",
+          "smoke": "skipped (review 129 running: dev passes in progress, its harness H-R129-4/-5 uses the r121_api36 AVD for its counted APK rows)"
+        },
+        "declared_deviations": 6,
+        "track_pointers": "D and AE asserted, unchanged (D-LEDGER-POINTERS-1); the D-16 node (REVIEW-129) and the BUILD-35 node (BUILD-35-ACCEPT) unchanged",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-37-20261101/TASK_RECORD_JF027_BUILD_37.md",
+        "record_sha256": "3F2ECAFC2EC936C88D672E2FCC99ACA46FF17898B78474BF41D6A2798A45F6BF",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-37-20261101/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "none of its own; the build is provisional on review 129 (D-16)",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -148095,6 +148146,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-16 brief; D-OQ-D16-1 / -1b + 2026-11-01; 0 sub-agents)",
       "reason": "JF027-D-16: semi_pro management (Yönetim Genel / Rezervasyonlar / İşletme / Etkinlikler / Ekip / Ayarlar), the venue page product rows, review 125 repairs (D15R1-*), bound to migration 208 (P9-R6-ACCEPT a5f966be), at d12 0e670a9a (284fcba + 25 commits, 0 sub-agents, not pushed). Proof (counted once): d16 rows 11/11 (W1..W10 fail on the base export 10/10; W11 = light / dark reference captures); chain counted once 2026-11-01T02:43:58Z..07:27:52Z, CHAIN_SCRIPT_EXIT 0; newly failing legacy rows attributed, none a D-16 product regression (CHAIN_ATTRIBUTION_D16.md: A 16 watcher rows on superseded RPCs, B 4 bar cells vs H-R125-2 module cells (matrix 46/52 -> 48/52), C FC1 = the Owner's Takipte chip, D SH4 / MG5 / MN6 / MN7 fail on the base too (intended D-15), E known); fails-before 25/25 per commit on its parent (units) + d16 rows 10/10 on 284fcba; suite 1235/1235; ESLint 0/0 (errors 20 = 20, warnings 614 = 614); locales 4/4; export yes (Android + iOS, archive files differing 0); frozen yes (yarn.lock / package.json 0); hex 0; release APK API 36: pro Yönetim PASS, venue product rows PASS, reserve with product PARTIAL (no reservation hours on staging), publish with cover via the sheet PASS (test Event unpublished + trashed through the app); API 31: discard-clear PASS, pro Yönetim PASS; semi_pro walk / reservation approval / Host-manager product NOT RUN (no semi_pro Host on staging; Owner 2026-11-01; OQ-D16-1). Server binding: 208: list_venue_products v2 + set active + p_photos overloads, reservation product chips, closures + cancellation rule, get_home_feed_events_v4 / get_discover_events_geo_v3 (follow state), set_event_modules_v1 roles (commerce owner / Host managers only), surface v3 offering photos; 207: search_discover_events_v1 cursor; gaps P9-R7: private-area flag, server refusal of commerce module writes by an Event-level manager, ended-by-time status, follow state in the search read, venue detail v2 photos. 17 declared deviations, OQ-D16-1..5. New node D-16 +done, IMPLEMENTED · awaiting review 129, pointer REVIEW-129; the D-15 node (REPAIR_REQUIRED, D-15-R1) and the P9 nodes, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-208."
+    },
+    {
+      "at": "2026-11-01T08:52:57.000Z",
+      "kind": "JF027_BUILD_37_BUILT",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "RELEASE ENGINEER (BUILD-37 brief; D-OQ-B35-1; 0 sub-agents)",
+      "reason": "JF027-BUILD-37: store / test builds of the D-16 head d12 0e670a9a (no code commits; 0 sub-agents; not pushed), profile staging / EAS environment preview (D-OQ-B35-1), staging otzf (208). Checks: config diff vs 85bd138 1 change (cdb0c6a D15-KEYBOARD: app.json android.softwareKeyboardLayoutMode pan -> resize); eas.json unchanged; permissions app.json blockedPermissions 6 incl. SYSTEM_ALERT_WINDOW; check_permissions.mjs on the EAS APK: ANDROID PASS (expected 11/11, legacy pair maxSdk 32, blocked 6/6 absent, SAW absent; set identical to build 36), IOS PASS 8 keys x 4 languages (reminders x2 present); versions remote before iOS 36 / Android 36; after iOS 37 / Android 37. Builds: iOS e1cce5e3-2b2d-46e2-bf88-d68457c87839 buildNumber 37 FINISHED, TestFlight submission 9f0ffc85-8f3f-44e6-b9b7-df676912e923 FINISHED (error null); APK 48406570-3606-41e7-8816-089dc6720d18 versionCode 37 FINISHED; AAB 729093ab-56c0-41d5-95ad-ed3c9587ad6b versionCode 37 FINISHED; all three gitCommitHash 0e670a9a, profile staging / staging-aab, environment preview. Artefacts: C:/dev/joinfolk-build-copies/build-37/ joinfolk-37.apk sha256 6fd3a63f6ff70d6b9dd6a6a1dda35d6236672bb417f25478057c836c0e1fb3a7, joinfolk-37.aab sha256 35a2a969d1fec1335d067a33513dc99c1aadd6621a4d8e534a2db5f7c8ef65c7; aapt com.joinfolk.app versionCode 37 targetSdk 36; AAB manifest versionCode 37, SAW 0, blocked 0; bundles name only otzfwilsiqrvbpcyahuv.supabase.co. Smoke: skipped (review 129 running: dev passes in progress, its harness H-R129-4/-5 uses the r121_api36 AVD for its counted APK rows). 6 declared deviations. New node BUILD-37 +done, BUILT · PROVISIONAL until REVIEW-129 PASS, pointer REVIEW-129 (review 129 REPAIR -> build 38 from the fixed head); the D-16 and BUILD-35 nodes, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-208."
     }
   ],
   "delegated_decision_policy": {
@@ -282132,6 +282193,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "D-16 implemented (Mobile d12 0e670a9a; IMPLEMENTED · awaiting review 129; node pointer REVIEW-129); execution checkpoint, track pointers, the D-15 and P9 nodes unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d16-20261031/TASK_RECORD_JF027_D16.md"
+    },
+    {
+      "at": "2026-11-01T08:52:57.000Z",
+      "previous": "JF027_P9_R6_REVIEW131_PASS_AWAITING_OWNER_ACCEPTANCE_P_a5f966be",
+      "current": "JF027_P9_R6_REVIEW131_PASS_AWAITING_OWNER_ACCEPTANCE_P_a5f966be",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "BUILD-37 built (Mobile d12 0e670a9a, build 37 iOS / APK / AAB; BUILT · PROVISIONAL until REVIEW-129 PASS; node pointer REVIEW-129); execution checkpoint, track pointers, the D-16 and BUILD-35 nodes unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-37-20261101/TASK_RECORD_JF027_BUILD_37.md"
     }
   ],
   "next_checkpoint": {
@@ -301300,5 +301369,6 @@
   "checkpoint_evidence_before_20261031_review131": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r6-20261031/TASK_RECORD_JF027_P9_R6.md",
   "updated_at_before_20261031_review131": "2026-10-31T19:00:09.000Z",
   "updated_at_before_20261031_ops_208": "2026-10-31T19:51:17.000Z",
-  "updated_at_before_20261101_d_16": "2026-10-31T20:29:23.000Z"
+  "updated_at_before_20261101_d_16": "2026-10-31T20:29:23.000Z",
+  "updated_at_before_20261101_build_37": "2026-11-01T08:15:36.000Z"
 }
