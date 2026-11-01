@@ -1,6 +1,6 @@
 # Generated checklist — JOINFOLK_V3_MASTER_CLOSURE_DISCOVERY_01 v0.4.0
 
-Generated from CHECKLIST.json; never edit statuses here. Review revision: UNIFIED-V1-01. Checkpoint: JF027_P9_R8_R1_REPAIRED_REVIEW_134_R1_NEXT_P_0fcbe4d6
+Generated from CHECKLIST.json; never edit statuses here. Review revision: UNIFIED-V1-01. Checkpoint: JF027_P9_R8_R1_REVIEW134R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_0fcbe4d6
 
 | Task | State | Title | Dependencies | Model / effort |
 |---|---|---|---|---|
