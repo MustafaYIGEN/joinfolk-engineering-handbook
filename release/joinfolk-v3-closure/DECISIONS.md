@@ -8332,3 +8332,11 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
 - Findings: none
 - Open questions: none
 - P9 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE (node +review-132-r1); P9 node pointer -> P9-R7-ACCEPT; track and global pointers unchanged; JF-CLOSE-015 unchanged. No Owner acceptance; task status, accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-209.
+
+## D-P9R7-OWNER-ACCEPTANCE (Owner decision; P9 track; 2026-11-01 15:11; recorded 2026-11-01T14:31:53.000Z by JF027-OPS-209 step 0)
+
+- Source: the OPS-209 brief (C:/dev/jf-briefs/OPS-209.md, SHA-256 117EE178FDD5A74EBC034ACE0771AF45FAE1B8FF13063FDBD114B884CBCA2D04), step 0: "Append P9 node `P9-R7-ACCEPT` (D-P9R7-OWNER-ACCEPTANCE, 2026-11-01 15:11): head `730fda69`, 209 sha `FE64931F9FAA8E823F14D23B52C72346EB3B7806AE3B50458091FB8E58F13192`, reviews 132 (REPAIR) + 132-R1 (PASS, snapshot 511032f), D-OQ-P9R7-1..6, D-R132-RATINGS (R132-1 P2; 2,3 P3; 4 P4→P3; 5,6 P4; all closed), pointer → OPS-209."
+- P9-R7 + R1 + R2 accepted at Platform p9 `730fda699c827d12cf8fd9946def15cc59607181` (= a5f966be + 7 commits; migration 209 `20270226120000_p9_r7_launch_gaps.sql` SHA-256 `FE64931F9FAA8E823F14D23B52C72346EB3B7806AE3B50458091FB8E58F13192`; 207 / 208 frozen) = the Packet C Platform head (supersedes 0619e58a). Binding rulings carried: D-OQ-P9R7-1..6, R132-1..6, the OQ-R132-2 answer.
+- D-R132-RATINGS: R132-1 P2; R132-2 P3; R132-3 P3; R132-4 P4 -> P3; R132-5 P4; R132-6 P4; all closed (review 132-R1 PASS, no findings).
+- D-G6-MINIMUMS-20 addendum (Platform line; with D-P9R7-OWNER-ACCEPTANCE): Platform G6 minimum = p9 `730fda69` (supersedes the Platform line of D-G6-MINIMUMS-20, 0619e58a); Web `d1d4224` and Mobile `d8e98ad6` unchanged; G6 stays NOT_DONE.
+- P9 node -> ACCEPTED (Owner) · 730fda69 · Packet C Platform head (node +p9-r7-accept), pointer -> OPS-209; staging 209 applied by OPS-209 (record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-209-20261101/OPS_209_STAGING.md, SHA-256 53E2ACBA4CFCB364EB4C94B60B422B7EEFEF434C37F5D5D5EAEB5FC263C8025E). D-P9R6-OWNER-ACCEPTANCE stays pending-record (not named by this brief). PRODUCTION NOT_APPLIED for migrations 121–209.
