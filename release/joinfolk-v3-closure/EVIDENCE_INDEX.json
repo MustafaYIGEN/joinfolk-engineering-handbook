@@ -85490,6 +85490,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "release-engineer self-check; provisional until review 129 PASS; TestFlight group add is the Owner action; PRODUCTION NOT_APPLIED for migrations 121-208"
+    },
+    {
+      "evidence_id": "EV-JF027-OPS-SEMIPRO-20261101",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-semipro-20261101/OPS_SEMIPRO_STAGING.md",
+      "sha256": "C1D96E45BBF4D92D91EB438C882CD9A0DD4E50671C6A88E5D30C475B83B0E4F1",
+      "observed_at": "2026-11-01T09:05:51.000Z",
+      "status": "DONE",
+      "track": "OPS",
+      "task": "JF-CLOSE-027",
+      "command": "ops-semipro-20261101/scripts: sigs.sql, bodies*.sql, ctx*.sql, image.sql (pre / post), post_extra.sql, psql_run.sh (throwaway psql 17.6 container), opssp_lib.py, ops_semipro.py phases apply / ops / venue / products / team / reserve / verify, ledger_ops_semipro.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-SEMIPRO (staging test data, #208)",
+      "verdict": "DONE",
+      "files": {
+        "OPS_SEMIPRO_STAGING.md": "C1D96E45BBF4D92D91EB438C882CD9A0DD4E50671C6A88E5D30C475B83B0E4F1",
+        "out/ids.json": "50D169E0E188125A7C527CE9900BDFCA0C70E357111F0023530843B718990301",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "staging only; test data (the bookings are dated 2026-11-02); the Ops identity was flagged temporarily and restored; one server finding (F-OPSSP-1) left for a repair packet; implementer self-check; PRODUCTION NOT_APPLIED for migrations 121–208"
     }
   ],
   "source_references": [
@@ -85982,7 +86002,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R6_REVIEW131_PASS_AWAITING_OWNER_ACCEPTANCE_P_a5f966be",
-  "updated_at": "2026-11-01T08:52:57.000Z",
+  "updated_at": "2026-11-01T09:05:51.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -86336,5 +86356,6 @@
   "execution_checkpoint_before_20261031_review131": "JF027_P9_R6_IMPLEMENTED_REVIEW_131_NEXT_P_a5f966be",
   "updated_at_before_20261031_ops_208": "2026-10-31T19:51:17.000Z",
   "updated_at_before_20261101_d_16": "2026-10-31T20:29:23.000Z",
-  "updated_at_before_20261101_build_37": "2026-11-01T08:15:36.000Z"
+  "updated_at_before_20261101_build_37": "2026-11-01T08:15:36.000Z",
+  "updated_at_before_20261101_ops_semipro": "2026-11-01T08:52:57.000Z"
 }

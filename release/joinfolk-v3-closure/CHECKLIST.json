@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-01T08:52:57.000Z",
+  "updated_at": "2026-11-01T09:05:51.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34486,6 +34486,13 @@
           "status": "OPEN",
           "reason": "JF027-BUILD-37: store / test builds of the D-16 head d12 0e670a9a (no code commits; 0 sub-agents; not pushed), profile staging / EAS environment preview (D-OQ-B35-1), staging otzf (208). Checks: config diff vs 85bd138 1 change (cdb0c6a D15-KEYBOARD: app.json android.softwareKeyboardLayoutMode pan -> resize); eas.json unchanged; permissions app.json blockedPermissions 6 incl. SYSTEM_ALERT_WINDOW; check_permissions.mjs on the EAS APK: ANDROID PASS (expected 11/11, legacy pair maxSdk 32, blocked 6/6 absent, SAW absent; set identical to build 36), IOS PASS 8 keys x 4 languages (reminders x2 present); versions remote before iOS 36 / Android 36; after iOS 37 / Android 37. Builds: iOS e1cce5e3-2b2d-46e2-bf88-d68457c87839 buildNumber 37 FINISHED, TestFlight submission 9f0ffc85-8f3f-44e6-b9b7-df676912e923 FINISHED (error null); APK 48406570-3606-41e7-8816-089dc6720d18 versionCode 37 FINISHED; AAB 729093ab-56c0-41d5-95ad-ed3c9587ad6b versionCode 37 FINISHED; all three gitCommitHash 0e670a9a, profile staging / staging-aab, environment preview. Artefacts: C:/dev/joinfolk-build-copies/build-37/ joinfolk-37.apk sha256 6fd3a63f6ff70d6b9dd6a6a1dda35d6236672bb417f25478057c836c0e1fb3a7, joinfolk-37.aab sha256 35a2a969d1fec1335d067a33513dc99c1aadd6621a4d8e534a2db5f7c8ef65c7; aapt com.joinfolk.app versionCode 37 targetSdk 36; AAB manifest versionCode 37, SAW 0, blocked 0; bundles name only otzfwilsiqrvbpcyahuv.supabase.co. Smoke: skipped (review 129 running: dev passes in progress, its harness H-R129-4/-5 uses the r121_api36 AVD for its counted APK rows). 6 declared deviations. New node BUILD-37 +done, BUILT · PROVISIONAL until REVIEW-129 PASS, pointer REVIEW-129 (review 129 REPAIR -> build 38 from the fixed head); the D-16 and BUILD-35 nodes, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-208.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-37-20261101/TASK_RECORD_JF027_BUILD_37.md"
+        },
+        {
+          "at": "2026-11-01T09:05:51.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-OPS-SEMIPRO (0 sub-agents): staging test data for device run 4 on staging otzfwilsiqrvbpcyahuv (#208, p9 a5f966be read-only), every write through the app RPCs / storage / GoTrue, no raw table write. user+3 applied semi_pro, approved through the Ops path (PACKET_C_RUNBOOK 0.3 (b)/(d) on the seeded Ops identity user+2: flag + temporary TOTP -> aal2, fully reverted) -> Host b3be145e semi_pro, no ticket entitlement; venue 2c09126b \"DR4 Semi Pro Café\" (cafe, Berlin, Europe/Berlin, 2 gallery photos), reservation module on (Mon-Sat 09-20), cancellation 2 h, closure 2026-11-08; products 18e91961 Masa · saatlik (instant, 8) and 47a33c41 Toplantı odası (request, 6), one photo each; user+4 Host manager (accepted); user+5 reservations 196dce1f pending + 948f614d approved on 2026-11-02; reads 17/17 (surface v3 with products + photos, manager Host-membership reads, host reservations with product id + title as owner and manager). Deviations DEV-OPSSP-1..5 (user+3 e-mail confirmed; user+3 already owned a pro Host; Ops identity temporarily flagged; venue-wide slot capacity 14; get_my_event_permissions_v1 is Event-scoped); finding F-OPSSP-1 (P2 proposed); node S-DE-E +ops-semipro; status and pointers unchanged; PRODUCTION NOT_APPLIED for migrations 121–208.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-semipro-20261101/OPS_SEMIPRO_STAGING.md"
         }
       ],
       "execution_subgates": [
@@ -60519,7 +60526,7 @@
         "accepted_in_20261027_records_2b": "ACCEPTED (Owner) with P9 + R1..R4 and addenda at Platform p9 0619e58a (D-P9-OWNER-ACCEPTANCE); see p9_platform_20261024_records_1/p9-accept; this entry's status leaf is history (left as written)"
       },
       "s_de_e_20261027_records_2b": {
-        "node": "S-DE-E +done +ops-207 +ops-208",
+        "node": "S-DE-E +done +ops-207 +ops-208 +ops-semipro",
         "status": "DONE (Owner) · staging 208 · a5f966be (functions 0619e58a)",
         "pointer": "STORE-READY",
         "at": "2026-10-27T13:42:46.000Z",
@@ -60700,6 +60707,48 @@
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-208-20261031/SHA256_EVIDENCE.txt",
           "evidence_sha256": "written after this ledger write (hash in the bridge)",
           "evidence_id": "EV-JF027-OPS-208-20261031",
+          "g6": "unchanged",
+          "accepted_heads": "unchanged",
+          "pointers": "unchanged",
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–208"
+        },
+        "node_before_20261101_ops_semipro": "S-DE-E +done +ops-207 +ops-208",
+        "ops_semipro": {
+          "at": "2026-11-01T09:05:51.000Z",
+          "date": "2026-11-01",
+          "packet": "JF027-OPS-SEMIPRO (OPS, staging test data): a semi_pro Host with a venue, reservation hours, products and a manager",
+          "brief": "C:/dev/jf-briefs/OPS-SEMIPRO.md (sha256 EE2B2F007E43AED5289C6A5999DB7C8A1442D9B082CA821C60599913A5B0B8F3)",
+          "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT); staging-only credentials by name",
+          "platform_source": "p9-platform a5f966be (read-only: RPC names / bodies); staging at #208 (head 20270225120000, 245 rows; unchanged by this packet)",
+          "accounts": "user+3 acecb756-85b4-4201-8bc3-4cd2d85ed996 (owner), user+4 2ab8e754-a0d1-49ef-a9dd-6560f6ec8717 (manager), user+5 1c03755b-3782-486e-848b-c447b2689352 (customer), user+2 b69dec43-130b-4ffe-beff-e4d6e2b020fa (seeded Ops identity, approver; restored)",
+          "host": "application 86769122-72f0-42f6-8458-201a5196045e APPROVED (Ops path: PACKET_C_RUNBOOK 0.3 (b)/(d) on user+2, aal2, ops_get_session_authority_v1 ok, under_review + approve); Host b3be145e-4c0c-49bb-ab26-92b6037d6eeb \"DR4 Semi Pro Host\" tier semi_pro, private; no ticket / payment / entitlement row (host_id scan)",
+          "venue": "2c09126b-323c-46c2-bf18-49b1eba6b17d \"DR4 Semi Pro Café\" cafe, Torstraße 140 Berlin 52.5291/13.4012, Europe/Berlin; gallery media 5f1d6fdd / 73760c9c (harness fixtures cover.jpg / photo2.jpg); reservation module on: 6 windows Mon-Sat 09:00-20:00, 60 min, 14 per slot; cancellation_hours 2; closure 39ce491f 2026-11-08",
+          "products": "18e91961-b6c3-4a8c-9617-03d4079c8e44 \"Masa · saatlik\" instant 1-8, 1 photo; 47a33c41-c1b2-4c9a-bd27-41ba216dda4c \"Toplantı odası\" request 1-6 (private area = approval), 1 photo (208 p_photos overload)",
+          "manager": "invite 6ef76822-b75e-441b-8272-feac78988d31 accepted by user+4; host_members 379e7b94-548c-4a4b-9c21-6601089050c7 manager active",
+          "reservations": "196dce1f-f3cd-40dd-9f96-e2f99c75573f Toplantı odası 2026-11-02 14:00-15:00 Berlin, 4 guests, pending; 948f614d-9a7e-496a-be27-28fadac5b0e7 Masa · saatlik 2026-11-02 18:00-19:00 Berlin, 2 guests, approved",
+          "reads": "17/17: get_public_venue_surface_v3 anon + user+5 (2 products with their photo, gallery 2, cancellation_hours 2); user+4 get_my_host_contexts_v2 manager active, list_host_venues_v1, list_venue_offerings_v2, get_venue_closures_v1, get_host_members_v2 42501 (owner-only by design); get_host_venue_reservations_v1 as owner and manager: both bookings with offering_id + offering_title; closure date no slots",
+          "auth_side_effects": "user+3 e-mail confirmed (admin API; was unconfirmed, never signed in); user+2 flag set + cleared, 2 temporary TOTP factors removed, Ops session signed out (app_metadata keys and 0 factors = pre-image); ops_identities_v1 unchanged",
+          "rows": "hosts +1, applications +1 (+3 events, +2 ops audit), venues +1, venue_media +2, service_windows +6, rules +1, closures +1, offerings +2, invites +1, host_members +1, venue_reservations +2, venue-media objects +4, notifications_v2 +6; migration ledger unchanged",
+          "deviations": [
+            "DEV-OPSSP-1",
+            "DEV-OPSSP-2",
+            "DEV-OPSSP-3",
+            "DEV-OPSSP-4",
+            "DEV-OPSSP-5"
+          ],
+          "open_questions": [
+            "OQ-OPSSP-1",
+            "OQ-OPSSP-2"
+          ],
+          "findings": [
+            "F-OPSSP-1 (proposed P2): ops_get_professional_application_v1 / ops_list_professional_applications_v1 are STABLE but INSERT into ops_action_audit_v1 (20260917120024 lines 397 / 437): every Ops session gets 400 0A000, the Ops console cannot list / open applications"
+          ],
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-semipro-20261101/OPS_SEMIPRO_STAGING.md",
+          "record_sha256": "C1D96E45BBF4D92D91EB438C882CD9A0DD4E50671C6A88E5D30C475B83B0E4F1",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-semipro-20261101/SHA256_EVIDENCE.txt",
+          "evidence_sha256": "written after this ledger write (hash in the bridge)",
+          "evidence_id": "EV-JF027-OPS-SEMIPRO-20261101",
+          "status": "unchanged (DONE (Owner) · staging 208 · a5f966be (functions 0619e58a))",
           "g6": "unchanged",
           "accepted_heads": "unchanged",
           "pointers": "unchanged",
@@ -148156,6 +148205,16 @@
       "change_request": "none",
       "authority": "RELEASE ENGINEER (BUILD-37 brief; D-OQ-B35-1; 0 sub-agents)",
       "reason": "JF027-BUILD-37: store / test builds of the D-16 head d12 0e670a9a (no code commits; 0 sub-agents; not pushed), profile staging / EAS environment preview (D-OQ-B35-1), staging otzf (208). Checks: config diff vs 85bd138 1 change (cdb0c6a D15-KEYBOARD: app.json android.softwareKeyboardLayoutMode pan -> resize); eas.json unchanged; permissions app.json blockedPermissions 6 incl. SYSTEM_ALERT_WINDOW; check_permissions.mjs on the EAS APK: ANDROID PASS (expected 11/11, legacy pair maxSdk 32, blocked 6/6 absent, SAW absent; set identical to build 36), IOS PASS 8 keys x 4 languages (reminders x2 present); versions remote before iOS 36 / Android 36; after iOS 37 / Android 37. Builds: iOS e1cce5e3-2b2d-46e2-bf88-d68457c87839 buildNumber 37 FINISHED, TestFlight submission 9f0ffc85-8f3f-44e6-b9b7-df676912e923 FINISHED (error null); APK 48406570-3606-41e7-8816-089dc6720d18 versionCode 37 FINISHED; AAB 729093ab-56c0-41d5-95ad-ed3c9587ad6b versionCode 37 FINISHED; all three gitCommitHash 0e670a9a, profile staging / staging-aab, environment preview. Artefacts: C:/dev/joinfolk-build-copies/build-37/ joinfolk-37.apk sha256 6fd3a63f6ff70d6b9dd6a6a1dda35d6236672bb417f25478057c836c0e1fb3a7, joinfolk-37.aab sha256 35a2a969d1fec1335d067a33513dc99c1aadd6621a4d8e534a2db5f7c8ef65c7; aapt com.joinfolk.app versionCode 37 targetSdk 36; AAB manifest versionCode 37, SAW 0, blocked 0; bundles name only otzfwilsiqrvbpcyahuv.supabase.co. Smoke: skipped (review 129 running: dev passes in progress, its harness H-R129-4/-5 uses the r121_api36 AVD for its counted APK rows). 6 declared deviations. New node BUILD-37 +done, BUILT · PROVISIONAL until REVIEW-129 PASS, pointer REVIEW-129 (review 129 REPAIR -> build 38 from the fixed head); the D-16 and BUILD-35 nodes, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-208."
+    },
+    {
+      "at": "2026-11-01T09:05:51.000Z",
+      "kind": "JF027_OPS_SEMIPRO_DONE",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (OPS-SEMIPRO brief; 0 sub-agents)",
+      "reason": "JF027-OPS-SEMIPRO (0 sub-agents): staging test data for device run 4 on staging otzfwilsiqrvbpcyahuv (#208, p9 a5f966be read-only), every write through the app RPCs / storage / GoTrue, no raw table write. user+3 applied semi_pro, approved through the Ops path (PACKET_C_RUNBOOK 0.3 (b)/(d) on the seeded Ops identity user+2: flag + temporary TOTP -> aal2, fully reverted) -> Host b3be145e semi_pro, no ticket entitlement; venue 2c09126b \"DR4 Semi Pro Café\" (cafe, Berlin, Europe/Berlin, 2 gallery photos), reservation module on (Mon-Sat 09-20), cancellation 2 h, closure 2026-11-08; products 18e91961 Masa · saatlik (instant, 8) and 47a33c41 Toplantı odası (request, 6), one photo each; user+4 Host manager (accepted); user+5 reservations 196dce1f pending + 948f614d approved on 2026-11-02; reads 17/17 (surface v3 with products + photos, manager Host-membership reads, host reservations with product id + title as owner and manager). Deviations DEV-OPSSP-1..5 (user+3 e-mail confirmed; user+3 already owned a pro Host; Ops identity temporarily flagged; venue-wide slot capacity 14; get_my_event_permissions_v1 is Event-scoped); finding F-OPSSP-1 (P2 proposed); node S-DE-E +ops-semipro; status and pointers unchanged; PRODUCTION NOT_APPLIED for migrations 121–208."
     }
   ],
   "delegated_decision_policy": {
@@ -301370,5 +301429,6 @@
   "updated_at_before_20261031_review131": "2026-10-31T19:00:09.000Z",
   "updated_at_before_20261031_ops_208": "2026-10-31T19:51:17.000Z",
   "updated_at_before_20261101_d_16": "2026-10-31T20:29:23.000Z",
-  "updated_at_before_20261101_build_37": "2026-11-01T08:15:36.000Z"
+  "updated_at_before_20261101_build_37": "2026-11-01T08:15:36.000Z",
+  "updated_at_before_20261101_ops_semipro": "2026-11-01T08:52:57.000Z"
 }
