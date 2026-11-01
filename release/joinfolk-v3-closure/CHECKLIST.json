@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-10-31T20:29:23.000Z",
+  "updated_at": "2026-11-01T08:15:36.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34472,6 +34472,13 @@
           "status": "OPEN",
           "reason": "JF027-OPS-208 (0 sub-agents): migration 208 (P9-R6-ACCEPT, p9 a5f966be, pin AD5C0B22; 207 2D8D7021 unchanged) applied to staging otzfwilsiqrvbpcyahuv by the S-DE-E runbook mode used for 207. Staging read 207 before (244 rows, fingerprint f7cfae92 = OPS-207 post-image); pre-image pre.json (208 writes only the task-assignment title snapshot backfill: preview 0, no assignments on staging; no destructive backfill); dry run = local rehearsal on a fresh staging dump (authenticator pgrst.db_pre_request copied onto the copy only, DEV-OPS208-1; rc 0, 1,312 ms, re-run blocked); staging apply rc 0, committed attempt 1 in 7,186 ms, 0 warnings, PREIMAGE_OK post-207 / POSTIMAGE_OK; head 20270225120000, 245 rows; 0 rows changed by 208; re-run \"already recorded\"; migration list drift 0, catalogue = rehearsal (4,075 lines; ACL order only); 028E 134 PASS / 1 FAIL (push 503, ruled D-SDE-D-PUSH-1 / D-SDE-E-2; the password-notice row aged out, DEV-OPS208-3) / 2 MANUAL / 1 INFO, state:208 PASS, 0 new FAIL; 017C = review 131 s208 (section 3 lists the two p_photos overloads, R131-4); functions 13/13 unchanged (v7, 0619e58a), no deploy; smoke 19/19 (venue surface + photos, product create by the venue Host owner + removal, DEV-OPS208-2; feed v4 viewer_follows_host; search_city_page_v1; get_event_team_v1 owner). Node S-DE-E -> DONE (Owner) · staging 208 · a5f966be (functions 0619e58a); AE scope staging line -> #208; PRODUCTION NOT_APPLIED for migrations 121–208.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-208-20261031/OPS_208_STAGING.md"
+        },
+        {
+          "at": "2026-11-01T08:15:36.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-16: semi_pro management (Yönetim Genel / Rezervasyonlar / İşletme / Etkinlikler / Ekip / Ayarlar), the venue page product rows, review 125 repairs (D15R1-*), bound to migration 208 (P9-R6-ACCEPT a5f966be), at d12 0e670a9a (284fcba + 25 commits, 0 sub-agents, not pushed). Proof (counted once): d16 rows 11/11 (W1..W10 fail on the base export 10/10; W11 = light / dark reference captures); chain counted once 2026-11-01T02:43:58Z..07:27:52Z, CHAIN_SCRIPT_EXIT 0; newly failing legacy rows attributed, none a D-16 product regression (CHAIN_ATTRIBUTION_D16.md: A 16 watcher rows on superseded RPCs, B 4 bar cells vs H-R125-2 module cells (matrix 46/52 -> 48/52), C FC1 = the Owner's Takipte chip, D SH4 / MG5 / MN6 / MN7 fail on the base too (intended D-15), E known); fails-before 25/25 per commit on its parent (units) + d16 rows 10/10 on 284fcba; suite 1235/1235; ESLint 0/0 (errors 20 = 20, warnings 614 = 614); locales 4/4; export yes (Android + iOS, archive files differing 0); frozen yes (yarn.lock / package.json 0); hex 0; release APK API 36: pro Yönetim PASS, venue product rows PASS, reserve with product PARTIAL (no reservation hours on staging), publish with cover via the sheet PASS (test Event unpublished + trashed through the app); API 31: discard-clear PASS, pro Yönetim PASS; semi_pro walk / reservation approval / Host-manager product NOT RUN (no semi_pro Host on staging; Owner 2026-11-01; OQ-D16-1). Server binding: 208: list_venue_products v2 + set active + p_photos overloads, reservation product chips, closures + cancellation rule, get_home_feed_events_v4 / get_discover_events_geo_v3 (follow state), set_event_modules_v1 roles (commerce owner / Host managers only), surface v3 offering photos; 207: search_discover_events_v1 cursor; gaps P9-R7: private-area flag, server refusal of commerce module writes by an Event-level manager, ended-by-time status, follow state in the search read, venue detail v2 photos. 17 declared deviations, OQ-D16-1..5. New node D-16 +done, IMPLEMENTED · awaiting review 129, pointer REVIEW-129; the D-15 node (REPAIR_REQUIRED, D-15-R1) and the P9 nodes, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-208.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d16-20261031/TASK_RECORD_JF027_D16.md"
         }
       ],
       "execution_subgates": [
@@ -63898,6 +63905,99 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-208",
         "jf027_verified": false
+      },
+      "d_16_20261101_d_16": {
+        "at": "2026-11-01T08:15:36.000Z",
+        "date": "2026-11-01",
+        "packet": "JF027-D-16 (D track; semi_pro management, venue product rows, review 125 repairs D15R1-*; bound to migration 208)",
+        "node": "D-16 +done",
+        "status": "IMPLEMENTED · awaiting review 129",
+        "pointer": "REVIEW-129",
+        "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-16.md (sha256 9CE1886FA4D105EA9C9AF05ABA2AFB6EFB638C3B041770AB4C2A590F9C8A1592)",
+        "rulings": "D-OQ-D16-1 / -1b + 2026-11-01 (commit budget 25), OQ-R125-5, OQ-P9R6-4, the 208 bind and the release-APK rulings named in the record",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d12",
+          "base": "284fcba13971808cba03b616b2c908966a112f51 (the D-15 head; review 125 REPAIR_REQUIRED)",
+          "head": "0e670a9aae3ecf752e3aaa4ab85a168cf806842a",
+          "commits": [
+            "D16-YONETIM-SEMIPRO 9e94e49334d5dfba6b675c6d2b9a3fc87608761d",
+            "D16-RESERVATIONS 5e949708118d5902736326feaa2ef4e0e43ce55d",
+            "D16-ISLETME-PROFILE 2b665d3abf7c34dae7eb9e9ef0de298e8c88a7be",
+            "D16-ISLETME-PRODUCTS 02d22cd8ca3af25595ed0c7eb24a88f18c871a83",
+            "D16-ISLETME-MODULES ba0acf2c48d51a8d396d2d100d3cd78f02041006",
+            "D16-VENUE-PRODUCT-ROWS d31b4b59d88374d96e8e1a299e63b0555e90e930",
+            "D16-VENUE-PRODUCT-ROWS-R1 6510fbc12890258ddb750b850a1728bd01504be7",
+            "D16-ETKINLIKLER-EKIP 712c95a2ea74dfa90a4f6e56c9cc40745f7f2fd6",
+            "D15R1-SALES-CLOSED aa1c2f66e7557366d414fa86b80e9420554270df",
+            "D15R1-ENDED-BY-TIME 9fd7d4668ff74ffbc2d04296fe48a64d9454c70c",
+            "D15R1-CANCELLED f8c68e09294407f908fd604d444a125cfa345bc0",
+            "D15R1-HEADER-OVERLAY 566e69cd10dca4753c53fdcb4989724ed8bbbf3e",
+            "D15R1-DISCARD-CLEAR 7bfc7c3af36ec7d9b2f2f5976f71cbef07dfdb0c",
+            "D15R1-PREP-ACTIONS ce13d77fd1e441ba4567c51fd74f183b9eb33334",
+            "D15R1-SEARCH-PAGING 403617fc20b7a437b8c03e6595f6bc05dd5020c2",
+            "D15R1-DR4-ROWS 30190857315ef968f1ef9f3180359a344202e240",
+            "D16-BIND-208-PRODUCTS c686cfafd43e3f11b9290b7832be46df1f0e77cd",
+            "D16-BIND-208-RES-CHIPS acdf630323aa4d86bdb8f041e210390e112af412",
+            "D16-BIND-208-CLOSURES 2c5384283f732350dcf4a5391a81b41cb8b7b0d7",
+            "D16-BIND-208-FEED-FOLLOW 64a06a5bb695f6a16fbba57d323002ccba1d7d7b",
+            "D16-BIND-208-MODULE-ROLES dd7d08aeecae7c239e3af6763ae034d3e5f1c4d1",
+            "D15R1-COVER-REQUIRED-MANAGER e1646f1df4b3f89f9986510932eef6706456754a",
+            "D16-BIND-208-VENUE-PHOTOS b0b52ab2ad4a8fd86e050d44071543dd3f3731f8",
+            "D16-ROWS-DOC 88dafd0448bc00d7fbb8594c84a8ea2f6c3786bc",
+            "D15R1-PREP-EDIT 0e670a9aae3ecf752e3aaa4ab85a168cf806842a"
+          ],
+          "pushed": false,
+          "history_rewrite": "none",
+          "d15r1_commits": [
+            "D15R1-SALES-CLOSED aa1c2f66e7557366d414fa86b80e9420554270df",
+            "D15R1-ENDED-BY-TIME 9fd7d4668ff74ffbc2d04296fe48a64d9454c70c",
+            "D15R1-CANCELLED f8c68e09294407f908fd604d444a125cfa345bc0",
+            "D15R1-HEADER-OVERLAY 566e69cd10dca4753c53fdcb4989724ed8bbbf3e",
+            "D15R1-DISCARD-CLEAR 7bfc7c3af36ec7d9b2f2f5976f71cbef07dfdb0c",
+            "D15R1-PREP-ACTIONS ce13d77fd1e441ba4567c51fd74f183b9eb33334",
+            "D15R1-SEARCH-PAGING 403617fc20b7a437b8c03e6595f6bc05dd5020c2",
+            "D15R1-DR4-ROWS 30190857315ef968f1ef9f3180359a344202e240",
+            "D15R1-COVER-REQUIRED-MANAGER e1646f1df4b3f89f9986510932eef6706456754a",
+            "D15R1-PREP-EDIT 0e670a9aae3ecf752e3aaa4ab85a168cf806842a"
+          ]
+        },
+        "platform": "p9 a5f966be (P9-R6-ACCEPT, migration 208; read-only, git archive); staging at 208 (OPS-208); review 125 harness ported to 208 (H-D16-0..4b); test servers on 59xxx (D-TEST-PORTS-1); no Platform / Web diff",
+        "proof": {
+          "d16_rows": "11/11 (W1..W10 fail on the base export 10/10; W11 = light / dark reference captures)",
+          "chain": "counted once 2026-11-01T02:43:58Z..07:27:52Z, CHAIN_SCRIPT_EXIT 0; newly failing legacy rows attributed, none a D-16 product regression (CHAIN_ATTRIBUTION_D16.md: A 16 watcher rows on superseded RPCs, B 4 bar cells vs H-R125-2 module cells (matrix 46/52 -> 48/52), C FC1 = the Owner's Takipte chip, D SH4 / MG5 / MN6 / MN7 fail on the base too (intended D-15), E known)",
+          "fails_before": "25/25 per commit on its parent (units) + d16 rows 10/10 on 284fcba",
+          "suite": "1235/1235",
+          "eslint": "0/0 (errors 20 = 20, warnings 614 = 614)",
+          "locales": "4/4",
+          "export": "yes (Android + iOS, archive files differing 0)",
+          "frozen_install": "yes (yarn.lock / package.json 0)",
+          "hex_added": "0",
+          "release_apk_rows": "API 36: pro Yönetim PASS, venue product rows PASS, reserve with product PARTIAL (no reservation hours on staging), publish with cover via the sheet PASS (test Event unpublished + trashed through the app); API 31: discard-clear PASS, pro Yönetim PASS; semi_pro walk / reservation approval / Host-manager product NOT RUN (no semi_pro Host on staging; Owner 2026-11-01; OQ-D16-1)",
+          "server_binding": "208: list_venue_products v2 + set active + p_photos overloads, reservation product chips, closures + cancellation rule, get_home_feed_events_v4 / get_discover_events_geo_v3 (follow state), set_event_modules_v1 roles (commerce owner / Host managers only), surface v3 offering photos; 207: search_discover_events_v1 cursor; gaps P9-R7: private-area flag, server refusal of commerce module writes by an Event-level manager, ended-by-time status, follow state in the search read, venue detail v2 photos",
+          "firebase_absent": "yes",
+          "sk_live": "0"
+        },
+        "dependencies_added": "none (package.json / yarn.lock unchanged)",
+        "open_questions": [
+          "OQ-D16-1",
+          "OQ-D16-2",
+          "OQ-D16-3",
+          "OQ-D16-4",
+          "OQ-D16-5"
+        ],
+        "declared_deviations": 17,
+        "track_pointers": "D and AE asserted, unchanged (D-LEDGER-POINTERS-1); the D-15 node (D-15-R1) and the P9 nodes unchanged",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d16-20261031/TASK_RECORD_JF027_D16.md",
+        "record_sha256": "510C429DB00811937E92886924DE5E3D835EF28AC43101CDF7C632368546AD7F",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d16-20261031/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 129 next (-> D-16-ACCEPT -> build 37)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-208"
       }
     },
     {
@@ -147985,6 +148085,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (OPS-208 brief; 0 sub-agents)",
       "reason": "JF027-OPS-208 (0 sub-agents): migration 208 (P9-R6-ACCEPT, p9 a5f966be, pin AD5C0B22; 207 2D8D7021 unchanged) applied to staging otzfwilsiqrvbpcyahuv by the S-DE-E runbook mode used for 207. Staging read 207 before (244 rows, fingerprint f7cfae92 = OPS-207 post-image); pre-image pre.json (208 writes only the task-assignment title snapshot backfill: preview 0, no assignments on staging; no destructive backfill); dry run = local rehearsal on a fresh staging dump (authenticator pgrst.db_pre_request copied onto the copy only, DEV-OPS208-1; rc 0, 1,312 ms, re-run blocked); staging apply rc 0, committed attempt 1 in 7,186 ms, 0 warnings, PREIMAGE_OK post-207 / POSTIMAGE_OK; head 20270225120000, 245 rows; 0 rows changed by 208; re-run \"already recorded\"; migration list drift 0, catalogue = rehearsal (4,075 lines; ACL order only); 028E 134 PASS / 1 FAIL (push 503, ruled D-SDE-D-PUSH-1 / D-SDE-E-2; the password-notice row aged out, DEV-OPS208-3) / 2 MANUAL / 1 INFO, state:208 PASS, 0 new FAIL; 017C = review 131 s208 (section 3 lists the two p_photos overloads, R131-4); functions 13/13 unchanged (v7, 0619e58a), no deploy; smoke 19/19 (venue surface + photos, product create by the venue Host owner + removal, DEV-OPS208-2; feed v4 viewer_follows_host; search_city_page_v1; get_event_team_v1 owner). Node S-DE-E -> DONE (Owner) · staging 208 · a5f966be (functions 0619e58a); AE scope staging line -> #208; PRODUCTION NOT_APPLIED for migrations 121–208."
+    },
+    {
+      "at": "2026-11-01T08:15:36.000Z",
+      "kind": "JF027_D16_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-16 brief; D-OQ-D16-1 / -1b + 2026-11-01; 0 sub-agents)",
+      "reason": "JF027-D-16: semi_pro management (Yönetim Genel / Rezervasyonlar / İşletme / Etkinlikler / Ekip / Ayarlar), the venue page product rows, review 125 repairs (D15R1-*), bound to migration 208 (P9-R6-ACCEPT a5f966be), at d12 0e670a9a (284fcba + 25 commits, 0 sub-agents, not pushed). Proof (counted once): d16 rows 11/11 (W1..W10 fail on the base export 10/10; W11 = light / dark reference captures); chain counted once 2026-11-01T02:43:58Z..07:27:52Z, CHAIN_SCRIPT_EXIT 0; newly failing legacy rows attributed, none a D-16 product regression (CHAIN_ATTRIBUTION_D16.md: A 16 watcher rows on superseded RPCs, B 4 bar cells vs H-R125-2 module cells (matrix 46/52 -> 48/52), C FC1 = the Owner's Takipte chip, D SH4 / MG5 / MN6 / MN7 fail on the base too (intended D-15), E known); fails-before 25/25 per commit on its parent (units) + d16 rows 10/10 on 284fcba; suite 1235/1235; ESLint 0/0 (errors 20 = 20, warnings 614 = 614); locales 4/4; export yes (Android + iOS, archive files differing 0); frozen yes (yarn.lock / package.json 0); hex 0; release APK API 36: pro Yönetim PASS, venue product rows PASS, reserve with product PARTIAL (no reservation hours on staging), publish with cover via the sheet PASS (test Event unpublished + trashed through the app); API 31: discard-clear PASS, pro Yönetim PASS; semi_pro walk / reservation approval / Host-manager product NOT RUN (no semi_pro Host on staging; Owner 2026-11-01; OQ-D16-1). Server binding: 208: list_venue_products v2 + set active + p_photos overloads, reservation product chips, closures + cancellation rule, get_home_feed_events_v4 / get_discover_events_geo_v3 (follow state), set_event_modules_v1 roles (commerce owner / Host managers only), surface v3 offering photos; 207: search_discover_events_v1 cursor; gaps P9-R7: private-area flag, server refusal of commerce module writes by an Event-level manager, ended-by-time status, follow state in the search read, venue detail v2 photos. 17 declared deviations, OQ-D16-1..5. New node D-16 +done, IMPLEMENTED · awaiting review 129, pointer REVIEW-129; the D-15 node (REPAIR_REQUIRED, D-15-R1) and the P9 nodes, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-208."
     }
   ],
   "delegated_decision_policy": {
@@ -282014,6 +282124,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 131 of JF027-P9-R6 at Platform p9 a5f966be: PASS; P9 node pointer P9-R6-ACCEPT; track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review131-20261031/INDEPENDENT_REVIEW_131.md"
+    },
+    {
+      "at": "2026-11-01T08:15:36.000Z",
+      "previous": "JF027_P9_R6_REVIEW131_PASS_AWAITING_OWNER_ACCEPTANCE_P_a5f966be",
+      "current": "JF027_P9_R6_REVIEW131_PASS_AWAITING_OWNER_ACCEPTANCE_P_a5f966be",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-16 implemented (Mobile d12 0e670a9a; IMPLEMENTED · awaiting review 129; node pointer REVIEW-129); execution checkpoint, track pointers, the D-15 and P9 nodes unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d16-20261031/TASK_RECORD_JF027_D16.md"
     }
   ],
   "next_checkpoint": {
@@ -301181,5 +301299,6 @@
   "execution_checkpoint_before_20261031_review131": "JF027_P9_R6_IMPLEMENTED_REVIEW_131_NEXT_P_a5f966be",
   "checkpoint_evidence_before_20261031_review131": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r6-20261031/TASK_RECORD_JF027_P9_R6.md",
   "updated_at_before_20261031_review131": "2026-10-31T19:00:09.000Z",
-  "updated_at_before_20261031_ops_208": "2026-10-31T19:51:17.000Z"
+  "updated_at_before_20261031_ops_208": "2026-10-31T19:51:17.000Z",
+  "updated_at_before_20261101_d_16": "2026-10-31T20:29:23.000Z"
 }
