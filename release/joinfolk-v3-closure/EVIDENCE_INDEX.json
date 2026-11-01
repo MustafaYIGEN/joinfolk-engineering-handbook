@@ -85570,6 +85570,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "local disposable Postgres only; Mobile / Web read only (static name sweep, not a runtime client run); Edge deploy dry-run not re-run (0 function files changed); procedural AI-session independence, not an external professional audit"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R7-R2-20261101",
+      "class": "IMPLEMENTATION_RECORD+V4_CHAINS+SNAPSHOT_APPLY+028E+BEHAVIOUR+FUNCTION_TESTS+CONTRACTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r7-20261101/TASK_RECORD_JF027_P9_R7_R2.md",
+      "sha256": "D7B73005C0C56408EB29CC6C6EA4EA96D9641D7785A0E1ED16083ECDE3CD6C3C",
+      "observed_at": "2026-11-01T13:47:55.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "p9-r7-20261101/scripts: r2_edit_src.py, regen209_r2.sh, r2_edit_suite.py, lockset.sh, r2_pins_docs.py, pin_test_209.py, edit_028e_r7.py, sync_lockpin.py, restore208.sh, proof_r7_r2.sh, ledger_p9r7r2.py (--dry-run first), manifest_r7.py",
+      "exit_code": 0,
+      "scope": "JF027-P9-R7-R2 (Platform p9 730fda69 = a5f966be + 7 commits; migration 209 amended in place with its suite, contract test, runbook pin and PC-DB, 028E, docs/P9_SERVER_CONTRACTS.md section 209)",
+      "verdict": "IMPLEMENTED_AWAITING_REVIEW_132_R1",
+      "files": {
+        "TASK_RECORD_JF027_P9_R7_R2.md (final, all sections)": "D7B73005C0C56408EB29CC6C6EA4EA96D9641D7785A0E1ED16083ECDE3CD6C3C",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_P9R7_R2.txt": "the bridge, kept in the evidence folder"
+      },
+      "limitations": "implementer self-check; review 132-R1 follows; scoped re-run per the Owner (209 suite, grants negatives, 208 -> 209, idempotency / drift, preflight, the fresh-container apply); local disposable containers only (p9r7-db 127.0.0.1:59590, p9r7r2-fresh 127.0.0.1:59591); no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–209"
     }
   ],
   "source_references": [
@@ -86061,8 +86081,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R7_REVIEW132_REPAIR_REQUIRED_P_4e5b3d18",
-  "updated_at": "2026-11-01T12:54:46.000Z",
+  "execution_checkpoint": "JF027_P9_R7_R2_IMPLEMENTED_REVIEW_132_R1_NEXT_P_730fda69",
+  "updated_at": "2026-11-01T13:47:55.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -86423,5 +86443,7 @@
   "updated_at_before_20261101_p9r7r1": "2026-11-01T11:46:29.000Z",
   "execution_checkpoint_before_20261101_p9r7r1": "JF027_P9_R7_IMPLEMENTED_REVIEW_132_NEXT_P_a8e64315",
   "updated_at_before_20261101_review132": "2026-11-01T12:27:44.000Z",
-  "execution_checkpoint_before_20261101_review132": "JF027_P9_R7_R1_IMPLEMENTED_REVIEW_132_NEXT_P_4e5b3d18"
+  "execution_checkpoint_before_20261101_review132": "JF027_P9_R7_R1_IMPLEMENTED_REVIEW_132_NEXT_P_4e5b3d18",
+  "updated_at_before_20261101_p9r7r2": "2026-11-01T12:54:46.000Z",
+  "execution_checkpoint_before_20261101_p9r7r2": "JF027_P9_R7_REVIEW132_REPAIR_REQUIRED_P_4e5b3d18"
 }

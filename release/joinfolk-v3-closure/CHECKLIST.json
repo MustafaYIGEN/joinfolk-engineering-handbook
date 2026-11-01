@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-01T12:54:46.000Z",
+  "updated_at": "2026-11-01T13:47:55.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34514,6 +34514,13 @@
           "status": "OPEN",
           "reason": "Independent review 132 of JF027-P9-R7 + R1 (Platform p9 4e5b3d18, migration 209): REPAIR_REQUIRED. P1 0, P2 1 (R132-1 the 24 h wall-start limit is bypassable by concurrent calls), P3 2, P4 3; grants: no client RPC lost its grant (Web 169 / Mobile 272); chain 165/0, 208->209, idempotency, drift, battery 89 suites 0 regressions, 209 88/88, 028E 136/0/2/1, contracts 3 pre-existing reproduce the record P9 -> REPAIR_REQUIRED; P9 node pointer -> P9-R7-R2; track and global pointers unchanged; JF-CLOSE-015 unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-209.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review132-20261101/INDEPENDENT_REVIEW_132.md"
+        },
+        {
+          "at": "2026-11-01T13:47:55.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-P9-R7-R2 (P9 track, implementer: the Owner's R132-1..6 applied (review 132), migration 209 amended in place before any apply: the per-user wall-start lock before the 24 h check, the old QR refused at check-in after a gift (test), R1 deviation 3 corrected, the cluster prerequisites asserted by name (ROLES_MISSING_FOR_209; Packet C PC-DB), anon off the three pre-209 WRITE functions, the short code from the renewable code) at Platform p9 730fda69 (a5f966be + 7 commits, 0 sub-agents, no live key used); migration 209 FE64931F; R2 scoped proof: 208 snapshot (ca57dc69, restore208.sh, errors 0) -> 209 rc 0 POSTIMAGE_OK, ledger 165; re-run blocked; REAPPLY ok, catalogue unchanged; drift refused; 209 suite 94/94 (fails-before 13/59 on 208; on R1 209 Y10 / G8 / Q / S fail), negatives 45/45; 028E 136 PASS / 0 FAIL / 2 MANUAL / 1 INFO; fresh container: ROLES_MISSING_FOR_209 without the prerequisites (all three, then the setting only; unchanged), applied with them (ledger 165, suite 94/94); contracts 1470, 3 pre-existing fail; functions unchanged; 31 declared deviations; P9 node +p9-r7-r2 IMPLEMENTED (R2) · awaiting review 132-R1, node pointer REVIEW-132-R1 (binds 730fda69); track, global, S and D pointers, G6, accepted heads and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–209.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r7-20261101/TASK_RECORD_JF027_P9_R7_R2.md"
         }
       ],
       "execution_subgates": [
@@ -58689,9 +58696,9 @@
         "pointer_rule_20261028_records_3": "node pointer -> STORE-READY (the next packet on the D-13 head); track pointers unchanged (D-LEDGER-POINTERS-1: acceptances move the node pointer only)"
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132",
-        "status": "REPAIR_REQUIRED",
-        "pointer": "P9-R7-R2",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2",
+        "status": "IMPLEMENTED (R2) · awaiting review 132-R1",
+        "pointer": "REVIEW-132-R1",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -59098,6 +59105,18 @@
           "report_sha256": "91FBEFEBE9A5C41E8CA92142A6F6D1B58EE1BE69A50164D3959316358CD453CC",
           "next": "P9-R7-R2",
           "see": "p9_independent_review132_20261101_review132"
+        },
+        "node_before_20261101_p9r7r2": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132",
+        "status_before_20261101_p9r7r2": "REPAIR_REQUIRED",
+        "pointer_before_20261101_p9r7r2": "P9-R7-R2",
+        "repaired_in_p9r7r2_20261101_p9r7r2": {
+          "at": "2026-11-01T13:47:55.000Z",
+          "head": "730fda699c827d12cf8fd9946def15cc59607181",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r7-20261101/TASK_RECORD_JF027_P9_R7_R2.md",
+          "record_sha256": "D7B73005C0C56408EB29CC6C6EA4EA96D9641D7785A0E1ED16083ECDE3CD6C3C",
+          "next": "REVIEW-132-R1",
+          "see": "p9_r7_r2_repaired_20261101_p9r7r2",
+          "note": "R132-1..6 applied; 209 amended in place (3F9CBC30 -> FE64931F, applied nowhere); review 132-R1 binds 730fda69; platform_accepted_head unchanged"
         }
       },
       "s_de_d_20261024_records_1": {
@@ -64406,6 +64425,82 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-209",
         "jf027_verified": false
+      },
+      "p9_r7_r2_repaired_20261101_p9r7r2": {
+        "at": "2026-11-01T13:47:55.000Z",
+        "date": "2026-11-01",
+        "packet": "JF027-P9-R7-R2 (P9 track; implementer; the Owner's R132-1..6 from review 132, migration 209 amended in place)",
+        "node": "+p9-r7-r2",
+        "status": "IMPLEMENTED (R2) · awaiting review 132-R1",
+        "pointer": "REVIEW-132-R1",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/P9-R7.md (sha256 5984597EA0279425BD6098F8A4CF28908646EF2154A2E4B9E2205479F05097A1)",
+        "input": "the Owner instruction P9-R7-R2 (binding; R132-1..6 from review 132 FINDINGS_132.md; OQ-R132-2 answered: staff check-in by ticket id is intended, a short-code requirement is P10)",
+        "rulings_applied": [
+          "R132-1",
+          "R132-2",
+          "R132-3",
+          "R132-4",
+          "R132-5",
+          "R132-6",
+          "OQ-R132-2"
+        ],
+        "binds": "730fda699c827d12cf8fd9946def15cc59607181",
+        "ops_209_preflight": "209 sha FE64931F = mode PIN = manifest; ledger 164 / max 20270225120000; PC-DB three rows t (else stop, never create roles on hosted); 028E state:208 PASS, state:209 PRE_209; apply mode 209 POSTIMAGE_OK, ledger 165; SCHEDULE_MARK_ENDED_EVENTS.sql; 028E state:209 PASS",
+        "items": {
+          "R132-1": "per-user advisory lock before the 24 h check; two-session row Y10 (second refused WALL_RATE_LIMIT; f on R1 209)",
+          "R132-2": "Q1-Q3: old code refused by checkin_ticket_v4 / checkin_ticket_by_id_v5, new code checks in",
+          "R132-3": "R1 deviation 3 corrected (Mobile 0e670a9 calls get_host_public_highlights_v1 from signed-in screens; revoke stands)",
+          "R132-4": "guard ROLES_MISSING_FOR_209 (two roles + authenticator pgrst.db_pre_request); Packet C PC-DB; OPS-209 preflight list; restore208.sh",
+          "R132-5": "anon off get_event_public_highlights_v2, unfollow_host, guard_ticket_section_marketability_v1; 4 invoker helpers stay (P10)",
+          "R132-6": "_ticket_short_code_v1(text) of the renewable code; display only; OQ-R132-2: staff check-in by ticket id intended, short-code requirement P10"
+        },
+        "p10_list": "R1 28 READ functions (anon), the 4 SECURITY INVOKER helpers, historical 017C / 028L4 anon rows, short-code check-in, R128-1 revoke, M-10, M-13, R131-2, R131-4",
+        "bridge": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r7-20261101/BRIDGE_P9R7_R2.txt",
+        "platform": {
+          "worktree": "C:/dev/joinfolk-worktrees/p9-platform",
+          "branch": "p9",
+          "base": "a5f966be246c2bb8d07c0c1645379a77086e22da",
+          "head": "730fda699c827d12cf8fd9946def15cc59607181",
+          "commits": [
+            "d9509013 P9R7-209: migration 209, the launch gaps",
+            "c7d2de11 P9R7-PINS-DOC: 209 registered, contract tests, 028E state:209, contracts doc section 209",
+            "a8e64315 P9R7-SUPERSEDED-ROWS: earlier behaviour rows edited version-aware",
+            "cb5e6861 P9R7-R1-209: Owner answers D-OQ-P9R7-1..6, 209 amended in place",
+            "4e5b3d18 P9R7-R1-PINS-DOC: 209 re-pinned 0FE068BF -> 3F9CBC30, contract test, 028E, contracts doc section 209",
+            "dc0e24eb P9R7-R2-209: Owner R132-1..6, 209 amended in place",
+            "730fda69 P9R7-R2-PINS-DOC: 209 re-pinned 3F9CBC30 -> FE64931F, PC-DB, contract test, 028E, contracts doc section 209"
+          ],
+          "pushed": false
+        },
+        "migration_209": {
+          "file": "20270226120000_p9_r7_launch_gaps.sql",
+          "sha256_lf": "FE64931F9FAA8E823F14D23B52C72346EB3B7806AE3B50458091FB8E58F13192",
+          "sha256_lf_before_r2": "3F9CBC30E7248CDB0CAC2FE910175E10ED9FEA721FDF83BCC3D9AC6065BD43A2",
+          "sha256_lf_before_r1": "0FE068BFF40D8A54D1DAF1B3862819EFD6E80F37D1591874427938180927A2DF",
+          "applied": "nowhere (local disposable only)"
+        },
+        "migration_208": "frozen, unchanged: AD5C0B226C2A95D61C09937E4FC4BDC224E3BAE2D8DF2E2ADD73A698477A860E (applied on staging, OPS-208)",
+        "migration_207": "frozen, unchanged: 2D8D7021E2EB32127EEEAA25ABE6F767F149340817BB3A96B98C7065DA722847 (applied on staging, OPS-207)",
+        "edge_functions": "unchanged since a5f966be (0 files); P9-R7's deploy dry-run 13/13 stands",
+        "no_live_key_used": true,
+        "proof": {
+          "head": "730fda69",
+          "folder": "out/proof_r2_730fda69",
+          "summary": "R2 scoped proof: 208 snapshot (ca57dc69, restore208.sh, errors 0) -> 209 rc 0 POSTIMAGE_OK, ledger 165; re-run blocked; REAPPLY ok, catalogue unchanged; drift refused; 209 suite 94/94 (fails-before 13/59 on 208; on R1 209 Y10 / G8 / Q / S fail), negatives 45/45; 028E 136 PASS / 0 FAIL / 2 MANUAL / 1 INFO; fresh container: ROLES_MISSING_FOR_209 without the prerequisites (all three, then the setting only; unchanged), applied with them (ledger 165, suite 94/94); contracts 1470, 3 pre-existing fail; functions unchanged"
+        },
+        "open_questions": [],
+        "declared_deviations": 31,
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r7-20261101/TASK_RECORD_JF027_P9_R7_R2.md",
+        "record_sha256": "D7B73005C0C56408EB29CC6C6EA4EA96D9641D7785A0E1ED16083ECDE3CD6C3C",
+        "record_note": "the SHA-256 of the complete record file, computed after its last section (9, Ledger); the record was frozen before the dry run and is not edited after this write (R113-3 method)",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r7-20261101/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "next": "review 132-R1 (independent) binds 730fda69; PASS is not closure; then P9-R7-ACCEPT; then OPS-209 (its preflight list in the R2 record; the staging apply of 209 at FE64931F and the mark_ended schedule); D-17 / S-PW-R5 bind to docs/P9_SERVER_CONTRACTS.md section 209",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged (platform_accepted_head 0619e58a in the ledger; D-P9R6-OWNER-ACCEPTANCE a5f966be is pending-record, not recorded here)",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–209"
       }
     },
     {
@@ -143896,7 +143991,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P9_R7_REVIEW132_REPAIR_REQUIRED_P_4e5b3d18",
+  "execution_checkpoint": "JF027_P9_R7_R2_IMPLEMENTED_REVIEW_132_R1_NEXT_P_730fda69",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -148553,6 +148648,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 132 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-132 verdict REPAIR_REQUIRED on JF027-P9-R7 + R1 (Platform p9 4e5b3d18); the P9 node only (D-LEDGER-POINTERS-1), track / global pointers kept; JF-CLOSE-015 untouched; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-209."
+    },
+    {
+      "at": "2026-11-01T13:47:55.000Z",
+      "kind": "JF027_P9_R7_R2_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (Owner instruction P9-R7-R2: R132-1..6; 0 sub-agents)",
+      "reason": "JF027-P9-R7-R2 (P9 track, implementer: the Owner's R132-1..6 applied (review 132), migration 209 amended in place before any apply: the per-user wall-start lock before the 24 h check, the old QR refused at check-in after a gift (test), R1 deviation 3 corrected, the cluster prerequisites asserted by name (ROLES_MISSING_FOR_209; Packet C PC-DB), anon off the three pre-209 WRITE functions, the short code from the renewable code) at Platform p9 730fda69 (a5f966be + 7 commits, 0 sub-agents, no live key used); migration 209 FE64931F; R2 scoped proof: 208 snapshot (ca57dc69, restore208.sh, errors 0) -> 209 rc 0 POSTIMAGE_OK, ledger 165; re-run blocked; REAPPLY ok, catalogue unchanged; drift refused; 209 suite 94/94 (fails-before 13/59 on 208; on R1 209 Y10 / G8 / Q / S fail), negatives 45/45; 028E 136 PASS / 0 FAIL / 2 MANUAL / 1 INFO; fresh container: ROLES_MISSING_FOR_209 without the prerequisites (all three, then the setting only; unchanged), applied with them (ledger 165, suite 94/94); contracts 1470, 3 pre-existing fail; functions unchanged; 31 declared deviations; P9 node +p9-r7-r2 IMPLEMENTED (R2) · awaiting review 132-R1, node pointer REVIEW-132-R1 (binds 730fda69); track, global, S and D pointers, G6, accepted heads and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–209."
     }
   ],
   "delegated_decision_policy": {
@@ -172602,7 +172707,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review132-20261101/INDEPENDENT_REVIEW_132.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r7-20261101/TASK_RECORD_JF027_P9_R7_R2.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -282662,6 +282767,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 132 of JF027-P9-R7 + R1 at Platform p9 4e5b3d18: REPAIR_REQUIRED; P9 node pointer P9-R7-R2; track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review132-20261101/INDEPENDENT_REVIEW_132.md"
+    },
+    {
+      "at": "2026-11-01T13:47:55.000Z",
+      "previous": "JF027_P9_R7_REVIEW132_REPAIR_REQUIRED_P_4e5b3d18",
+      "current": "JF027_P9_R7_R2_IMPLEMENTED_REVIEW_132_R1_NEXT_P_730fda69",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "P9-R7-R2 applied R132-1..6 (review 132) to migration 209 at Platform p9 730fda69 (IMPLEMENTED (R2) · awaiting review 132-R1); P9 node pointer REVIEW-132-R1 (binds 730fda69); track / global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r7-20261101/TASK_RECORD_JF027_P9_R7_R2.md"
     }
   ],
   "next_checkpoint": {
@@ -301841,5 +301954,8 @@
   "updated_at_before_20261101_p9r7r1": "2026-11-01T11:46:29.000Z",
   "execution_checkpoint_before_20261101_review132": "JF027_P9_R7_R1_IMPLEMENTED_REVIEW_132_NEXT_P_4e5b3d18",
   "checkpoint_evidence_before_20261101_review132": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r7-20261101/TASK_RECORD_JF027_P9_R7_R1.md",
-  "updated_at_before_20261101_review132": "2026-11-01T12:27:44.000Z"
+  "updated_at_before_20261101_review132": "2026-11-01T12:27:44.000Z",
+  "execution_checkpoint_before_20261101_p9r7r2": "JF027_P9_R7_REVIEW132_REPAIR_REQUIRED_P_4e5b3d18",
+  "checkpoint_evidence_before_20261101_p9r7r2": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review132-20261101/INDEPENDENT_REVIEW_132.md",
+  "updated_at_before_20261101_p9r7r2": "2026-11-01T12:54:46.000Z"
 }
