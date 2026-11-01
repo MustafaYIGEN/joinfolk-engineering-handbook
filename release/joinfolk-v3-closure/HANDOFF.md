@@ -5766,3 +5766,19 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Grants on staging: PUBLIC EXECUTE 0, anon 63 (= R2 post-image), venue reads anon, anon off get_event_public_highlights_v2 / unfollow_host / guard_ticket_section_marketability_v1.
 - Switches: free ticketing on, paid ticketing off; push mode unset; mark_ended_events_v1 exists, not scheduled (Packet C decides). 028E 135 PASS / 1 FAIL (push 503, ruled) / 2 MANUAL / 1 INFO; state:209 PASS.
 - Functions unchanged (13 x 0619e58a source, v7; no deploy). Smoke 12/12 read-only. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-209-20261101/OPS_209_STAGING.md (SHA-256 53E2ACBA4CFCB364EB4C94B60B422B7EEFEF434C37F5D5D5EAEB5FC263C8025E). PRODUCTION NOT_APPLIED for migrations 121–209.
+
+# HANDOFF - JF-CLOSE-027 independent review 129 of JF027-D-16 + D-15-R1 (D track, 2026-11-01)
+
+- Verdict: REPAIR_REQUIRED: 4 P2 (on the phone no photo uploads in the semi_pro panel: product photos and İşletme gallery send an empty body; R125-5 not closed: the cover / basics rows re-enter the four-step wizard and publish; the Şehir seç box finds no venues, search_city_page_v1 unbound; 25 commits vs budget 24 on an unrecorded +1), 2 P3, 2 P4; no P1. D-16 -> REPAIR_REQUIRED; D-15 R1 not closed (R125-5).
+- R129-1 (proposed P2): on the phone a semi_pro Host cannot add any photo: product photos and the İşletme gallery upload an empty body (400)
+- R129-2 (proposed P2): R125-5 not closed: the cover / basics rows re-enter the four-step wizard and publish from step 4 (D-16 deviation 10 misstates it)
+- R129-3 (proposed P2): R125-2 / M-41 venues: the Şehir seç box finds Events only; search_city_page_v1 (208) not bound
+- R129-4 (proposed P2): 25 commits against the binding budget of 24; the +1 ruling is not on any record
+- R129-5 (proposed P3): get_event_team_v1 (208 team read) not bound
+- R129-6 (proposed P3): a Host manager's Ekip draws a refused read as an empty team
+- R129-7 (proposed P4): DEVICE_RUN_4.md stale header line and two sections lettered L
+- R129-8 (proposed P4): notes (dead geo v2 read, ticket copy on semi_pro, empty chain provenance, semi_pro discoverability, one API 36 wizard close, owner offered Katıl, D-16 / D-15 function helpers left running)
+- Review 125 closure: R125-1, -3, -4, -6, -10, -12 closed; R125-2 (venues) and R125-5 (+11; wizard re-entry) not closed.
+- Open questions: OQ-R129-1 the 25th commit's +1 budget answer (2026-11-01): record it in DECISIONS.md, or D-16-R1 within 24? | OQ-R129-2 bind get_event_team_v1 in D-16-R1 or carry it (R129-5)? | OQ-R129-3 a semi_pro Host's Events without a linked public venue are never listed by Keşfet / search (208 server rule): intended for launch? | OQ-R129-4 should the D-16-R1 upload fix (R129-1) also cover the legacy app/venue/[id]/host-panel.tsx:606 Blob upload?
+- Next on the D-16 node: D-16-R1 (repair items R129-1, R129-2, R129-3, R129-4; P3 fix-or-carry as rated by the Owner). D-15 node unchanged (D-15-R1; closes with D-16-ACCEPT). BUILD-37 node unchanged (per that node, the repaired head gets build 38). PRODUCTION NOT_APPLIED for migrations 121-208.
+- Report: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review129-20261101/INDEPENDENT_REVIEW_129.md (SHA-256 25FE511299D485734A81FAC0FEFE75365E1CACCA1562E8F50C409DF18426F1D4); findings C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review129-20261101/FINDINGS_129.md (SHA-256 536C1D6B1EC5A80C53BEB51E9AF3952FE814D93C6ACBCC5FDE552A37D7B68069); evidence C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review129-20261101.

@@ -85631,6 +85631,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "staging only; read-only smoke (no wall start, no gift); push closed and e-mail off on staging (one ruled 028E outcome row); implementer self-check; PRODUCTION NOT_APPLIED for migrations 121–209"
+    },
+    {
+      "evidence_id": "EV-JF027-D16-REVIEW129-20261101",
+      "class": "INDEPENDENT_REVIEW+OWN_STACK_ROWS+OWN_REVIEWER_ROWS+RELEASE_APK_ROWS+CAPTURES+FAILS_BEFORE+LEDGER_DRYRUN_CHECK",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review129-20261101/INDEPENDENT_REVIEW_129.md",
+      "sha256": "25FE511299D485734A81FAC0FEFE75365E1CACCA1562E8F50C409DF18426F1D4",
+      "observed_at": "2026-11-01T15:12:00.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review129-20261101/scripts (port_r129.py, db_chain_r129.sh, bringup_r129.sh, run_chain_r129.sh (counted once), build_r129_local_apk.sh, dev_r129.py, ledger_r129.py, probes)",
+      "exit_code": 0,
+      "scope": "JF027-D-16 + D-15-R1 at Mobile 0e670a9a (284fcba + 25) in the reviewer clone C:/dev/jf-review-129; own disposable stack r129-* on Platform a5f966be (stopped, not removed); p9-platform and spw-web read only; the d12 worktree not used",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_129.md": "536C1D6B1EC5A80C53BEB51E9AF3952FE814D93C6ACBCC5FDE552A37D7B68069",
+        "VERDICT_R129.json": "FE91D8093819965D96109E63C20A8390BBB11619D881632C2C4A620D067057A4",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "counted chain once; the reviewer's fixture defect DEV-R129-3 left behaviour B1 / BN1 and e2e X3-X8 unmeasured in the count (NOT_COUNTED reruns identical to D-16); release-APK rows against the reviewer's local stack, not staging (H-R129-4)"
     }
   ],
   "source_references": [
@@ -86123,7 +86143,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R7_REVIEW132R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_730fda69",
-  "updated_at": "2026-11-01T14:31:53.000Z",
+  "updated_at": "2026-11-01T15:12:00.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -86489,5 +86509,6 @@
   "execution_checkpoint_before_20261101_p9r7r2": "JF027_P9_R7_REVIEW132_REPAIR_REQUIRED_P_4e5b3d18",
   "updated_at_before_20261101_review132r1": "2026-11-01T13:47:55.000Z",
   "execution_checkpoint_before_20261101_review132r1": "JF027_P9_R7_R2_IMPLEMENTED_REVIEW_132_R1_NEXT_P_730fda69",
-  "updated_at_before_20261101_ops_209": "2026-11-01T14:07:12.000Z"
+  "updated_at_before_20261101_ops_209": "2026-11-01T14:07:12.000Z",
+  "updated_at_before_20261101_review129": "2026-11-01T14:31:53.000Z"
 }

@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-01T14:31:53.000Z",
+  "updated_at": "2026-11-01T15:12:00.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34535,6 +34535,13 @@
           "status": "OPEN",
           "reason": "JF027-OPS-209 (0 sub-agents): step 0 D-P9R7-OWNER-ACCEPTANCE recorded (P9-R7-ACCEPT: p9 730fda69, 209 SHA-256 FE64931F, reviews 132 REPAIR + 132-R1 PASS at snapshot 511032f, D-OQ-P9R7-1..6, D-R132-RATINGS); Platform G6 minimum -> 730fda69 (D-G6-MINIMUMS-20 addendum (Platform line; with D-P9R7-OWNER-ACCEPTANCE)). Migration 209 applied to staging otzfwilsiqrvbpcyahuv by the S-DE-E runbook mode: pre-checks (ledger 208 / 164 after #44, PC-DB 3/3 t, paid_ticketing off, push unset, 028E state:208 PASS / state:209 PRE_209, known FAIL push 503 only); dump staging-pre-209-20261101T141959Z.dump (61e7037b…); dry run on a local rehearsal (rc 0, re-run blocked); staging apply rc 0, committed attempt 1 in 11,209 ms, 0 warnings, PREIMAGE_OK post-208 / POSTIMAGE_OK first apply; 246 rows, 165 after #44 (DEV-OPS209-1); re-run \"already recorded\"; catalogue = rehearsal (4,110 lines, 0 diff); 028E 135 PASS / 1 FAIL (push 503, ruled) / 2 MANUAL / 1 INFO, state:209 PASS; PUBLIC EXECUTE 0, anon 63 (= R2 r209), venue reads anon, R132-5 three revoked; free_ticketing on, paid_ticketing off; mark_ended_events_v1 unscheduled; functions 13/13 unchanged, no deploy; smoke 12/12 read-only (get_my_ticket_v2, get_host_team_v1 user+4 on the DR4 Host, search_discover_events_v2 anon refused / signed in rows, DEV-OPS209-2). Nodes P9 -> ACCEPTED (Owner) · 730fda69 · Packet C Platform head (pointer OPS-209), S-DE-E -> DONE (Owner) · staging 209 · 730fda69 (functions 0619e58a); AE scope staging line -> #209; PRODUCTION NOT_APPLIED for migrations 121–209.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-209-20261101/OPS_209_STAGING.md"
+        },
+        {
+          "at": "2026-11-01T15:12:00.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 129 of JF027-D-16 + D-15-R1 (Mobile 0e670a9a = 284fcba + 25, Platform a5f966be / 208): REPAIR_REQUIRED: 4 P2 (on the phone no photo uploads in the semi_pro panel: product photos and İşletme gallery send an empty body; R125-5 not closed: the cover / basics rows re-enter the four-step wizard and publish; the Şehir seç box finds no venues, search_city_page_v1 unbound; 25 commits vs budget 24 on an unrecorded +1), 2 P3, 2 P4; no P1. D-16 -> REPAIR_REQUIRED; D-15 R1 not closed (R125-5).",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review129-20261101/INDEPENDENT_REVIEW_129.md"
         }
       ],
       "execution_subgates": [
@@ -64155,9 +64162,9 @@
         "at": "2026-11-01T08:15:36.000Z",
         "date": "2026-11-01",
         "packet": "JF027-D-16 (D track; semi_pro management, venue product rows, review 125 repairs D15R1-*; bound to migration 208)",
-        "node": "D-16 +done",
-        "status": "IMPLEMENTED · awaiting review 129",
-        "pointer": "REVIEW-129",
+        "node": "D-16 +done +review-129",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "D-16-R1",
         "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/D-16.md (sha256 9CE1886FA4D105EA9C9AF05ABA2AFB6EFB638C3B041770AB4C2A590F9C8A1592)",
         "rulings": "D-OQ-D16-1 / -1b + 2026-11-01 (commit budget 25), OQ-R125-5, OQ-P9R6-4, the 208 bind and the release-APK rulings named in the record",
@@ -64242,7 +64249,25 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121-208"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-208",
+        "node_before_20261101_review129": "D-16 +done",
+        "status_before_20261101_review129": "IMPLEMENTED · awaiting review 129",
+        "pointer_before_20261101_review129": "REVIEW-129",
+        "reviewed_in_review129_20261101_review129": {
+          "at": "2026-11-01T15:12:00.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R129-1",
+            "R129-2",
+            "R129-3",
+            "R129-4"
+          ],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review129-20261101/INDEPENDENT_REVIEW_129.md",
+          "report_sha256": "25FE511299D485734A81FAC0FEFE75365E1CACCA1562E8F50C409DF18426F1D4",
+          "next": "D-16-R1",
+          "d15_node": "unchanged (pointer D-15-R1; R1 not closed: R125-5 open, R129-2)",
+          "see": "d_16_independent_review129_20261101_review129"
+        }
       },
       "build_37_20261101_build_37": {
         "at": "2026-11-01T08:52:57.000Z",
@@ -64665,6 +64690,102 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-209",
         "jf027_verified": false
+      },
+      "d_16_independent_review129_20261101_review129": {
+        "at": "2026-11-01T15:12:00.000Z",
+        "date": "2026-11-01",
+        "packet": "JF027-REVIEW-129 (D track, Mobile; independent review of JF027-D-16 + the D-15-R1 repairs)",
+        "node": "+review-129",
+        "review": "independent review 129 of JF027-D-16 + D-15-R1 at Mobile 0e670a9a (284fcba + 25 commits, reviewer clone C:/dev/jf-review-129) on Platform a5f966be (DB 208, own stack r129-*) against OWNER_WALK_MOBILE_1 M-01..M-42, FINDINGS_125 R125-1..12, the 208 bindings, review 125's rebuilt rows and the REVIEW-129 Owner rulings; release APK rows on API 36 + API 31 against the local stack",
+        "brief": "C:/dev/jf-briefs/REVIEW-129.md (sha256 435F7401BDBF325E387BB2D0DE408E8ED6C4EEBD2A5DDABD24002CBB21059664)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d16-20261031/TASK_RECORD_JF027_D16.md (sha256 510C429DB00811937E92886924DE5E3D835EF28AC43101CDF7C632368546AD7F)",
+        "record_evidence_sha256": "A98A351E3C7E5E72250927497AA05A22E5B9D09BD9C532E8CA14EAC2A26F9112 (d16-20261031/SHA256_EVIDENCE.txt; 2027 / 2027 lines verify)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review129-20261101/INDEPENDENT_REVIEW_129.md",
+        "report_sha256": "25FE511299D485734A81FAC0FEFE75365E1CACCA1562E8F50C409DF18426F1D4",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review129-20261101/FINDINGS_129.md",
+        "findings_sha256": "536C1D6B1EC5A80C53BEB51E9AF3952FE814D93C6ACBCC5FDE552A37D7B68069",
+        "verdict_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review129-20261101/VERDICT_R129.json",
+        "verdict_sha256": "FE91D8093819965D96109E63C20A8390BBB11619D881632C2C4A620D067057A4",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review129-20261101",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of D-15, D-16, P9-R6 or reviews 125-131; 0 sub-agents; procedural AI-session independence, not an external professional audit",
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R129-1",
+          "R129-2",
+          "R129-3",
+          "R129-4"
+        ],
+        "findings": [
+          {
+            "id": "R129-1",
+            "proposed_rating": "P2",
+            "title": "on the phone a semi_pro Host cannot add any photo: product photos and the İşletme gallery upload an empty body (400)"
+          },
+          {
+            "id": "R129-2",
+            "proposed_rating": "P2",
+            "title": "R125-5 not closed: the cover / basics rows re-enter the four-step wizard and publish from step 4 (D-16 deviation 10 misstates it)"
+          },
+          {
+            "id": "R129-3",
+            "proposed_rating": "P2",
+            "title": "R125-2 / M-41 venues: the Şehir seç box finds Events only; search_city_page_v1 (208) not bound"
+          },
+          {
+            "id": "R129-4",
+            "proposed_rating": "P2",
+            "title": "25 commits against the binding budget of 24; the +1 ruling is not on any record"
+          },
+          {
+            "id": "R129-5",
+            "proposed_rating": "P3",
+            "title": "get_event_team_v1 (208 team read) not bound"
+          },
+          {
+            "id": "R129-6",
+            "proposed_rating": "P3",
+            "title": "a Host manager's Ekip draws a refused read as an empty team"
+          },
+          {
+            "id": "R129-7",
+            "proposed_rating": "P4",
+            "title": "DEVICE_RUN_4.md stale header line and two sections lettered L"
+          },
+          {
+            "id": "R129-8",
+            "proposed_rating": "P4",
+            "title": "notes (dead geo v2 read, ticket copy on semi_pro, empty chain provenance, semi_pro discoverability, one API 36 wizard close, owner offered Katıl, D-16 / D-15 function helpers left running)"
+          }
+        ],
+        "r125_closure": {
+          "R125-1": true,
+          "R125-2": false,
+          "R125-3": true,
+          "R125-4": true,
+          "R125-5+11": false,
+          "R125-6": true,
+          "R125-10": true,
+          "R125-12": true
+        },
+        "open_questions": [
+          "OQ-R129-1 the 25th commit's +1 budget answer (2026-11-01): record it in DECISIONS.md, or D-16-R1 within 24?",
+          "OQ-R129-2 bind get_event_team_v1 in D-16-R1 or carry it (R129-5)?",
+          "OQ-R129-3 a semi_pro Host's Events without a linked public venue are never listed by Keşfet / search (208 server rule): intended for launch?",
+          "OQ-R129-4 should the D-16-R1 upload fix (R129-1) also cover the legacy app/venue/[id]/host-panel.tsx:606 Blob upload?"
+        ],
+        "bridge": "in the session's final message (BEGIN_JF_BRIDGE JF027-REVIEW-129), with the evidence hash",
+        "stacks": "r129-* stopped, not removed; own gateways (59541 / 59521) and local functions stopped; emulators stopped (read-only AVDs)",
+        "item_states": {
+          "D-16": "REPAIR_REQUIRED",
+          "D-15": "REPAIR_REQUIRED (R1 not closed)"
+        },
+        "build_37": "node unchanged (provisional until REVIEW-129 PASS; REPAIR -> the fixed head gets build 38, per that node)",
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "pushed": false,
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-208"
       }
     },
     {
@@ -302165,5 +302286,6 @@
   "execution_checkpoint_before_20261101_review132r1": "JF027_P9_R7_R2_IMPLEMENTED_REVIEW_132_R1_NEXT_P_730fda69",
   "checkpoint_evidence_before_20261101_review132r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r7-20261101/TASK_RECORD_JF027_P9_R7_R2.md",
   "updated_at_before_20261101_review132r1": "2026-11-01T13:47:55.000Z",
-  "updated_at_before_20261101_ops_209": "2026-11-01T14:07:12.000Z"
+  "updated_at_before_20261101_ops_209": "2026-11-01T14:07:12.000Z",
+  "updated_at_before_20261101_review129": "2026-11-01T14:31:53.000Z"
 }
