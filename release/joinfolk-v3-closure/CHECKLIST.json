@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-01T15:12:00.000Z",
+  "updated_at": "2026-11-01T18:02:08.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34542,6 +34542,13 @@
           "status": "OPEN",
           "reason": "Independent review 129 of JF027-D-16 + D-15-R1 (Mobile 0e670a9a = 284fcba + 25, Platform a5f966be / 208): REPAIR_REQUIRED: 4 P2 (on the phone no photo uploads in the semi_pro panel: product photos and İşletme gallery send an empty body; R125-5 not closed: the cover / basics rows re-enter the four-step wizard and publish; the Şehir seç box finds no venues, search_city_page_v1 unbound; 25 commits vs budget 24 on an unrecorded +1), 2 P3, 2 P4; no P1. D-16 -> REPAIR_REQUIRED; D-15 R1 not closed (R125-5).",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review129-20261101/INDEPENDENT_REVIEW_129.md"
+        },
+        {
+          "at": "2026-11-01T18:02:08.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-17b: tab bar v3 (5 tabs, no labels), Senin için (one social feed, merge rule stated), the one feed card + comments sheet (D-FEED-GRAMMAR-1), Mesajlar + bell, the profile grammar (D-PROFILE-1 v2) + pill sets (GAP-PH-18), the rate sheet (GAP-PH-16), tab swipe, the direct camera (GAP-PH-6, upright) and the share rendition (GAP-PH-7), at d10-mobile d17b 0b37c684 (0e670a9 + 11 commits, 0 sub-agents, not pushed). Proof (counted once): own rows 28/28 (d17b.test.mjs); fails-before 10/10 code commits on their parents; suite 1263/1263 (base 1235/1235); ESLint added 0 (errors 20 = 20, warnings 614 -> 575); locales 4/4; export yes (clean clone, Android + iOS bundled); frozen yes (yarn.lock / package.json 0); hex 0; device rows DEVICE_RUN_5 §B B1..B38 NOT RUN in this session (left to the merge step's one emulator block, brief §4; declared); legacy unit legacy rows all run (37 declared test edits in 14 files); web-export batteries not run, every row touched (CHAIN_ATTRIBUTION_D17B.md). 5 declared deviations, OQ-D17B-1..7. New node D-17b +done, IMPLEMENTED · merge pending (D-17a, second finisher) · then review 133, pointer MERGE-D17; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-209.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d17b-20261101/TASK_RECORD_JF027_D17B.md"
         }
       ],
       "execution_subgates": [
@@ -64786,6 +64793,76 @@
         "owner_acceptance": "NOT_RECORDED",
         "pushed": false,
         "production": "PRODUCTION NOT_APPLIED for migrations 121-208"
+      },
+      "d_17b_20261101_d_17b": {
+        "at": "2026-11-01T18:02:08.000Z",
+        "date": "2026-11-01",
+        "packet": "JF027-D-17b (D track; build 38 part B: tab bar v3, Senin için, feed card, Mesajlar, profiles, swipe, camera, share rendition; GAP-PH-1/3/6/7/16/18)",
+        "node": "D-17b +done",
+        "status": "IMPLEMENTED · merge pending (D-17a, second finisher) · then review 133",
+        "pointer": "MERGE-D17",
+        "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT); parallel D-17a in d12-mobile (D-PROOF-TIER-1 §5)",
+        "brief": "C:/dev/jf-briefs/D-17b.md (sha256 023DF647462C0503C0E8DE3C88542232A251D13AA88F2B5DD44522F2DA1C0B0C)",
+        "rulings": "Owner addenda 2026-11-01: base 0e670a9; D-GAPS-PH-RULINGS + OWNER_WALK_MOBILE_2 v8 D-FEED-GRAMMAR-1 (budget +4); D-UNATTENDED-1; D-PROOF-TIER-1",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d10-mobile",
+          "branch": "d17b",
+          "base": "0e670a9aae3ecf752e3aaa4ab85a168cf806842a (the D-16 head; review 129 REPAIR; Owner-named base)",
+          "head": "0b37c684d5939227362d63739e5e8c34063db4c6",
+          "commits": [
+            "D17B-TABBAR 54eb229ea56ee38fa1a448c65cd96b9eaf83ab38",
+            "D17B-SENIN-ICIN 393b5c172732f19389820e8894ec960378d984b3",
+            "D17B-FEED-CARD 5ba771b9e2fc46eb19e07a00a886ed7ccd7d7e4c",
+            "D17B-MESAJLAR f798c70eb52ec57c506b00d853d92459d019af61",
+            "D17B-PROFILE 27c061ed39279d698e4c829cbc1929abe3ba3c91",
+            "D17B-PROFILE-PILLS a0bb97784b9f236eb43cc1d1fdb8a0fc4c420c74",
+            "D17B-RATE-SHEET 4fa646c9eeaae91e8f52e9cd4d0468061f2a06f9",
+            "D17B-SWIPE 38c1904777f11143c7b1895e7934eadaead60ab9",
+            "D17B-CAMERA 39fea5282772528be8668a8e7c06cdf16389d1ef",
+            "D17B-SHARE-RENDITION 82ef0a7f8a9ec03a0060e45a7031402aac8a2f52",
+            "D17B-DOC 0b37c684d5939227362d63739e5e8c34063db4c6"
+          ],
+          "pushed": false,
+          "history_rewrite": "none"
+        },
+        "platform": "p9 730fda69 (P9-R7-ACCEPT, migration 209 FE64931F; read-only); no Platform / Web diff",
+        "proof": {
+          "own_rows": "28/28 (d17b.test.mjs)",
+          "fails_before": "10/10 code commits on their parents",
+          "suite": "1263/1263 (base 1235/1235)",
+          "eslint": "added 0 (errors 20 = 20, warnings 614 -> 575)",
+          "locales": "4/4",
+          "export": "yes (clean clone, Android + iOS bundled)",
+          "frozen_install": "yes (yarn.lock / package.json 0)",
+          "hex_added": "0",
+          "device_rows": "DEVICE_RUN_5 §B B1..B38 NOT RUN in this session (left to the merge step's one emulator block, brief §4; declared)",
+          "legacy_rows": "unit legacy rows all run (37 declared test edits in 14 files); web-export batteries not run, every row touched (CHAIN_ATTRIBUTION_D17B.md)",
+          "firebase_absent": "yes",
+          "sk_live": "0"
+        },
+        "dependencies_added": "none (package.json / yarn.lock unchanged)",
+        "open_questions": [
+          "OQ-D17B-1",
+          "OQ-D17B-2",
+          "OQ-D17B-3",
+          "OQ-D17B-4",
+          "OQ-D17B-5",
+          "OQ-D17B-6",
+          "OQ-D17B-7"
+        ],
+        "declared_deviations": 5,
+        "handoff": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d17b-20261101/HANDOFF_D17A.md (4 items); D-17a HANDOFF_D17B item 1 at the merge",
+        "merge": "pending (D-17a will merge; brief §4)",
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d17b-20261101/TASK_RECORD_JF027_D17B.md",
+        "record_sha256": "077C8B6ABAF20E3EDDE2FC2195502110FDB89C56790CA95CB30CFAD0E9267074",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d17b-20261101/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "merge (D-17a) -> independent review 133 -> D-17-ACCEPT -> build 38",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-209"
       }
     },
     {
@@ -148965,6 +149042,16 @@
       "change_request": "none",
       "authority": "OWNER (D-P9R7-OWNER-ACCEPTANCE, via the OPS-209 brief) + IMPLEMENTER (OPS-209; 0 sub-agents)",
       "reason": "JF027-OPS-209 (0 sub-agents): step 0 D-P9R7-OWNER-ACCEPTANCE recorded (P9-R7-ACCEPT: p9 730fda69, 209 SHA-256 FE64931F, reviews 132 REPAIR + 132-R1 PASS at snapshot 511032f, D-OQ-P9R7-1..6, D-R132-RATINGS); Platform G6 minimum -> 730fda69 (D-G6-MINIMUMS-20 addendum (Platform line; with D-P9R7-OWNER-ACCEPTANCE)). Migration 209 applied to staging otzfwilsiqrvbpcyahuv by the S-DE-E runbook mode: pre-checks (ledger 208 / 164 after #44, PC-DB 3/3 t, paid_ticketing off, push unset, 028E state:208 PASS / state:209 PRE_209, known FAIL push 503 only); dump staging-pre-209-20261101T141959Z.dump (61e7037b…); dry run on a local rehearsal (rc 0, re-run blocked); staging apply rc 0, committed attempt 1 in 11,209 ms, 0 warnings, PREIMAGE_OK post-208 / POSTIMAGE_OK first apply; 246 rows, 165 after #44 (DEV-OPS209-1); re-run \"already recorded\"; catalogue = rehearsal (4,110 lines, 0 diff); 028E 135 PASS / 1 FAIL (push 503, ruled) / 2 MANUAL / 1 INFO, state:209 PASS; PUBLIC EXECUTE 0, anon 63 (= R2 r209), venue reads anon, R132-5 three revoked; free_ticketing on, paid_ticketing off; mark_ended_events_v1 unscheduled; functions 13/13 unchanged, no deploy; smoke 12/12 read-only (get_my_ticket_v2, get_host_team_v1 user+4 on the DR4 Host, search_discover_events_v2 anon refused / signed in rows, DEV-OPS209-2). Nodes P9 -> ACCEPTED (Owner) · 730fda69 · Packet C Platform head (pointer OPS-209), S-DE-E -> DONE (Owner) · staging 209 · 730fda69 (functions 0619e58a); AE scope staging line -> #209; PRODUCTION NOT_APPLIED for migrations 121–209."
+    },
+    {
+      "at": "2026-11-01T18:02:08.000Z",
+      "kind": "JF027_D17B_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-17b brief + Owner addenda 2026-11-01; 0 sub-agents)",
+      "reason": "JF027-D-17b: tab bar v3 (5 tabs, no labels), Senin için (one social feed, merge rule stated), the one feed card + comments sheet (D-FEED-GRAMMAR-1), Mesajlar + bell, the profile grammar (D-PROFILE-1 v2) + pill sets (GAP-PH-18), the rate sheet (GAP-PH-16), tab swipe, the direct camera (GAP-PH-6, upright) and the share rendition (GAP-PH-7), at d10-mobile d17b 0b37c684 (0e670a9 + 11 commits, 0 sub-agents, not pushed). Proof (counted once): own rows 28/28 (d17b.test.mjs); fails-before 10/10 code commits on their parents; suite 1263/1263 (base 1235/1235); ESLint added 0 (errors 20 = 20, warnings 614 -> 575); locales 4/4; export yes (clean clone, Android + iOS bundled); frozen yes (yarn.lock / package.json 0); hex 0; device rows DEVICE_RUN_5 §B B1..B38 NOT RUN in this session (left to the merge step's one emulator block, brief §4; declared); legacy unit legacy rows all run (37 declared test edits in 14 files); web-export batteries not run, every row touched (CHAIN_ATTRIBUTION_D17B.md). 5 declared deviations, OQ-D17B-1..7. New node D-17b +done, IMPLEMENTED · merge pending (D-17a, second finisher) · then review 133, pointer MERGE-D17; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-209."
     }
   ],
   "delegated_decision_policy": {
@@ -283099,6 +283186,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 132-R1 of JF027-P9-R7-R2 at Platform p9 730fda69: PASS; P9 node pointer P9-R7-ACCEPT; track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review132-20261101/INDEPENDENT_REVIEW_132_R1.md"
+    },
+    {
+      "at": "2026-11-01T18:02:08.000Z",
+      "previous": "JF027_P9_R7_REVIEW132R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_730fda69",
+      "current": "JF027_P9_R7_REVIEW132R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_730fda69",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-17b implemented (Mobile d10-mobile d17b 0b37c684; IMPLEMENTED · merge pending (D-17a, second finisher) · then review 133; node pointer MERGE-D17); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d17b-20261101/TASK_RECORD_JF027_D17B.md"
     }
   ],
   "next_checkpoint": {
@@ -302287,5 +302382,6 @@
   "checkpoint_evidence_before_20261101_review132r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r7-20261101/TASK_RECORD_JF027_P9_R7_R2.md",
   "updated_at_before_20261101_review132r1": "2026-11-01T13:47:55.000Z",
   "updated_at_before_20261101_ops_209": "2026-11-01T14:07:12.000Z",
-  "updated_at_before_20261101_review129": "2026-11-01T14:31:53.000Z"
+  "updated_at_before_20261101_review129": "2026-11-01T14:31:53.000Z",
+  "updated_at_before_20261101_d_17b": "2026-11-01T15:12:00.000Z"
 }
