@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-02T16:07:33.000Z",
+  "updated_at": "2026-11-02T16:17:21.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34633,6 +34633,13 @@
           "status": "OPEN",
           "reason": "JF027-P9-R9-R1 (P9 track, implementer: review 136 repair, Owner binding: R136-1 a seat is required by the ticket type, not the Event's seat_selection_mode (SEAT_SELECTION_REQUIRED kept); R136-2 the geocode cache key the SHA-256 of the JSON array [address, city, country]; R136-3 the proof fingerprint ordered by name / definition) at Platform p9 eea436ed (913cd5f7 + 3 commits, 0 sub-agents, no live key used); migration 211 9D15A5FA -> BCF1057C (amended in place, applied nowhere); fresh container; 210 snapshot -> 211 rc 0 POSTIMAGE_OK, ledger 167; re-run blocked, REAPPLY ok, catalogue unchanged; drift refused; 210 missing refused; chain 0->211 167/167, 0 stops, reapplied 167, c211 functions = s211; 211 suite 85/85 (s210 23/37, 913cd5f7 211 78/5); review 136 rows 21/21 (RXS1/RXS2 fail on 913cd5f7); battery 91 suites (s210, s211o, c211): only the 211 suite differs, 0 regressions; negatives 51/51; 028E 138/0 (PRE_211 on 210; state:211 FAIL on 913cd5f7); lock set unchanged; fingerprint: s210 vs restored 210 snapshot EQUAL (old DIFFER); dry-run 14/14, geocode 8/8; contracts 1493, 3 pre-existing fail; 9 declared deviations; P9 node +p9-r9-r1 REPAIRED · awaiting review 136-R1, node pointer REVIEW-136-R1 (binds eea436ed); track, global, S and D pointers, G6, accepted heads and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–211.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-r1-20261102/TASK_RECORD_JF027_P9_R9_R1.md"
+        },
+        {
+          "at": "2026-11-02T16:17:21.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-P9-R9-R1 rebind (Owner, binding): the Owner's final wording of OQ-P9R9-9 (\"seat required <=> the ticket type references a seated area\"; a GA type has no area reference) recorded in docs/P9_SERVER_CONTRACTS.md section 211 by the doc-only commit df2cf906 (P9R9-R1-OQ9-DOC; migration 211 BCF1057C, tests, pins unchanged); OQ-P9R9R1-1 closed; REVIEW-136-R1 binds df2cf906 (was eea436ed); P9 node status / pointer, track, global, S and D pointers, G6, accepted heads and task statuses unchanged; the node label corrected to +p9-r9-r1 (the P9-R9-R1 write had appended +p9-r9); PRODUCTION NOT_APPLIED for migrations 121–211.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-r1-20261102/ADDENDUM_OQ_P9R9_9_FINAL.md"
         }
       ],
       "execution_subgates": [
@@ -58808,7 +58815,7 @@
         "pointer_rule_20261028_records_3": "node pointer -> STORE-READY (the next packet on the D-13 head); track pointers unchanged (D-LEDGER-POINTERS-1: acceptances move the node pointer only)"
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1",
         "status": "REPAIRED · awaiting review 136-R1",
         "pointer": "REVIEW-136-R1",
         "at": "2026-10-24T08:29:40.000Z",
@@ -59428,6 +59435,17 @@
           "next": "REVIEW-136-R1",
           "see": "p9_r9_r1_repaired_20261102_p9r9r1",
           "note": "migration 211 9D15A5FA -> BCF1057C (amended in place, applied nowhere; review 136 repair R136-1 / -2 / -3); the Edge Function geocode_address_v1 (deployed nowhere); review 136-R1 binds eea436ed; platform_accepted_head unchanged (0fcbe4d6)"
+        },
+        "node_before_20261102_p9r9r1oq9": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9",
+        "rebound_in_p9r9r1_oq9_20261102_p9r9r1oq9": {
+          "at": "2026-11-02T16:17:21.000Z",
+          "head": "df2cf906639a409578cbd17e6f42e8e6e7e07929",
+          "binds_before": "eea436ed87e827265b736711b1e692d120c54823",
+          "next": "REVIEW-136-R1",
+          "see": "p9_r9_r1_rebind_df2cf906_20261102_p9r9r1oq9",
+          "addendum": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-r1-20261102/ADDENDUM_OQ_P9R9_9_FINAL.md",
+          "addendum_sha256": "348363C225E7A828FCED8C5F744E0237EDC9D0DA3A57F0D637822E2A6A776728",
+          "note": "REVIEW-136-R1 binds df2cf906 (doc-only commit after eea436ed: the Owner's final wording of OQ-P9R9-9 in section 211); status / pointer unchanged"
         }
       },
       "s_de_d_20261024_records_1": {
@@ -66107,6 +66125,37 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-r1-20261102/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "next": "review 136-R1 (independent) binds eea436ed; PASS is not closure; then P9-R9-ACCEPT; then OPS-211 (the staging apply of 211 at BCF1057C; the Edge Function deploy is Packet C's decision); D-18 / S-PW-R5 bind to docs/P9_SERVER_CONTRACTS.md section 211",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged (platform_accepted_head 0fcbe4d6)",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–211"
+      },
+      "p9_r9_r1_rebind_df2cf906_20261102_p9r9r1oq9": {
+        "at": "2026-11-02T16:17:21.000Z",
+        "date": "2026-11-02",
+        "packet": "JF027-P9-R9-R1 rebind (Owner, binding: append a ledger entry binding df2cf906 for REVIEW-136-R1)",
+        "status": "REPAIRED · awaiting review 136-R1",
+        "pointer": "REVIEW-136-R1",
+        "binds": "df2cf906639a409578cbd17e6f42e8e6e7e07929",
+        "binds_before": "eea436ed87e827265b736711b1e692d120c54823",
+        "platform": {
+          "worktree": "C:/dev/joinfolk-worktrees/p9-platform",
+          "branch": "p9",
+          "head": "df2cf906639a409578cbd17e6f42e8e6e7e07929",
+          "commit": "df2cf906 P9R9-R1-OQ9-DOC (doc only: docs/P9_SERVER_CONTRACTS.md section 211, the final wording of OQ-P9R9-9)",
+          "pushed": false
+        },
+        "owner_ruling": "OQ-P9R9-9 final wording (binding, 2026-11-02): seat required <=> the ticket type references a seated area; a type that names an area is a seated type whatever it is labelled; a GA type is one with no area reference; \"GA in a seated area\" is not a separate case",
+        "open_questions_closed": [
+          "OQ-P9R9R1-1"
+        ],
+        "migration_211": "unchanged: BCF1057C773E91FE42AAEFB01D4A1826A241EF6706C9828CC83C662CBF05B2CF",
+        "proof": "the counted proof at eea436ed stands (df2cf906 changes no executable file; the 211 contract test 12 / 12 at df2cf906)",
+        "addendum": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-r1-20261102/ADDENDUM_OQ_P9R9_9_FINAL.md",
+        "addendum_sha256": "348363C225E7A828FCED8C5F744E0237EDC9D0DA3A57F0D637822E2A6A776728",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-r1-20261102/TASK_RECORD_JF027_P9_R9_R1.md",
+        "record_sha256": "9D2138F6452EBABB24FFF380D8F3B90019732989F63F02FCB2A8293314FD18D2",
+        "node_label_correction": "the P9 node label read \"... +review-136 +p9-r9\" after the P9-R9-R1 write (port defect); corrected to \"... +review-136 +p9-r9-r1\" (prior value kept as node_before_20261102_p9r9r1oq9)",
         "g6": "unchanged",
         "accepted_heads": "unchanged (platform_accepted_head 0fcbe4d6)",
         "owner_acceptance": "NOT_RECORDED",
@@ -145605,7 +145654,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P9_R9_R1_REPAIRED_REVIEW_136_R1_NEXT_P_eea436ed",
+  "execution_checkpoint": "JF027_P9_R9_R1_REPAIRED_REVIEW_136_R1_NEXT_P_df2cf906",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -150412,6 +150461,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (Owner instruction P9-R9-R1; 0 sub-agents)",
       "reason": "JF027-P9-R9-R1 (P9 track, implementer: review 136 repair, Owner binding: R136-1 a seat is required by the ticket type, not the Event's seat_selection_mode (SEAT_SELECTION_REQUIRED kept); R136-2 the geocode cache key the SHA-256 of the JSON array [address, city, country]; R136-3 the proof fingerprint ordered by name / definition) at Platform p9 eea436ed (913cd5f7 + 3 commits, 0 sub-agents, no live key used); migration 211 9D15A5FA -> BCF1057C (amended in place, applied nowhere); fresh container; 210 snapshot -> 211 rc 0 POSTIMAGE_OK, ledger 167; re-run blocked, REAPPLY ok, catalogue unchanged; drift refused; 210 missing refused; chain 0->211 167/167, 0 stops, reapplied 167, c211 functions = s211; 211 suite 85/85 (s210 23/37, 913cd5f7 211 78/5); review 136 rows 21/21 (RXS1/RXS2 fail on 913cd5f7); battery 91 suites (s210, s211o, c211): only the 211 suite differs, 0 regressions; negatives 51/51; 028E 138/0 (PRE_211 on 210; state:211 FAIL on 913cd5f7); lock set unchanged; fingerprint: s210 vs restored 210 snapshot EQUAL (old DIFFER); dry-run 14/14, geocode 8/8; contracts 1493, 3 pre-existing fail; 9 declared deviations; P9 node +p9-r9-r1 REPAIRED · awaiting review 136-R1, node pointer REVIEW-136-R1 (binds eea436ed); track, global, S and D pointers, G6, accepted heads and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–211."
+    },
+    {
+      "at": "2026-11-02T16:17:21.000Z",
+      "kind": "JF027_P9_R9_R1_REBOUND",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER (binding instruction) via IMPLEMENTER; 0 sub-agents",
+      "reason": "JF027-P9-R9-R1 rebind (Owner, binding): the Owner's final wording of OQ-P9R9-9 (\"seat required <=> the ticket type references a seated area\"; a GA type has no area reference) recorded in docs/P9_SERVER_CONTRACTS.md section 211 by the doc-only commit df2cf906 (P9R9-R1-OQ9-DOC; migration 211 BCF1057C, tests, pins unchanged); OQ-P9R9R1-1 closed; REVIEW-136-R1 binds df2cf906 (was eea436ed); P9 node status / pointer, track, global, S and D pointers, G6, accepted heads and task statuses unchanged; the node label corrected to +p9-r9-r1 (the P9-R9-R1 write had appended +p9-r9); PRODUCTION NOT_APPLIED for migrations 121–211."
     }
   ],
   "delegated_decision_policy": {
@@ -174570,7 +174629,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-r1-20261102/TASK_RECORD_JF027_P9_R9_R1.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-r1-20261102/ADDENDUM_OQ_P9R9_9_FINAL.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -284734,6 +284793,14 @@
       "kind": "REPAIR_RECORDED",
       "detail": "P9-R9-R1 repaired review 136 (R136-1 / -2 / -3; 211 amended in place 9D15A5FA -> BCF1057C) at Platform p9 eea436ed (REPAIRED · awaiting review 136-R1); P9 node pointer REVIEW-136-R1 (binds eea436ed); track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-r1-20261102/TASK_RECORD_JF027_P9_R9_R1.md"
+    },
+    {
+      "at": "2026-11-02T16:17:21.000Z",
+      "previous": "JF027_P9_R9_R1_REPAIRED_REVIEW_136_R1_NEXT_P_eea436ed",
+      "current": "JF027_P9_R9_R1_REPAIRED_REVIEW_136_R1_NEXT_P_df2cf906",
+      "kind": "REBIND_RECORDED",
+      "detail": "P9-R9-R1: REVIEW-136-R1 binds df2cf906 (doc-only, the Owner's final OQ-P9R9-9 wording; was eea436ed); P9 node status / pointer unchanged; track / global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-r1-20261102/ADDENDUM_OQ_P9R9_9_FINAL.md"
     }
   ],
   "next_checkpoint": {
@@ -303950,5 +304017,8 @@
   "updated_at_before_20261102_d_17_r1": "2026-11-02T13:51:42.000Z",
   "execution_checkpoint_before_20261102_p9r9r1": "JF027_P9_R9_REVIEW136_REPAIR_REQUIRED_P_913cd5f7",
   "checkpoint_evidence_before_20261102_p9r9r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review136-20261102/INDEPENDENT_REVIEW_136.md",
-  "updated_at_before_20261102_p9r9r1": "2026-11-02T14:36:56.000Z"
+  "updated_at_before_20261102_p9r9r1": "2026-11-02T14:36:56.000Z",
+  "execution_checkpoint_before_20261102_p9r9r1oq9": "JF027_P9_R9_R1_REPAIRED_REVIEW_136_R1_NEXT_P_eea436ed",
+  "checkpoint_evidence_before_20261102_p9r9r1oq9": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-r1-20261102/TASK_RECORD_JF027_P9_R9_R1.md",
+  "updated_at_before_20261102_p9r9r1oq9": "2026-11-02T16:07:33.000Z"
 }
