@@ -85967,6 +85967,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "local disposable Postgres only; Edge function not served; procedural AI-session independence"
+    },
+    {
+      "evidence_id": "EV-JF027-BUILD-38-20261102",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-38-20261102/TASK_RECORD_JF027_BUILD_38.md",
+      "sha256": "EE18A3C886CD7147A4806067F09DA1AC83F78D7F46E4410CCF6DAFFB792EBA77",
+      "observed_at": "2026-11-02T17:30:27.000Z",
+      "status": "BUILT",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "build-38-20261102: eas build:version:get (staging), eas env:list preview (names), eas build -p ios --profile staging --auto-submit, eas build -p android --profile staging / staging-aab (environment preview), eas build:view x3, scripts/store/ios_introspect.mjs + scripts/ios_verdict_b38.mjs, check_permissions.mjs on the EAS APK aapt output, aapt dump badging / permissions / xmltree, AAB proto-manifest strings, sha256, adb install + launch on API 36 (smoke), scripts/ledger_b38.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-BUILD-38 (Mobile d12 b30a2dd4, the D-17-ACCEPT head; build 38)",
+      "verdict": "BUILT",
+      "files": {
+        "TASK_RECORD_JF027_BUILD_38.md": "EE18A3C886CD7147A4806067F09DA1AC83F78D7F46E4410CCF6DAFFB792EBA77",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "release-engineer self-check; TestFlight group add is the Owner action; smoke = launch to the login screen only; PRODUCTION NOT_APPLIED for migrations 121–211"
     }
   ],
   "source_references": [
@@ -86459,7 +86478,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R9_REVIEW136_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_df2cf906",
-  "updated_at": "2026-11-02T16:51:43.000Z",
+  "updated_at": "2026-11-02T17:30:27.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -86851,5 +86870,6 @@
   "execution_checkpoint_before_20261102_p9r9r1oq9": "JF027_P9_R9_R1_REPAIRED_REVIEW_136_R1_NEXT_P_eea436ed",
   "updated_at_before_20261102_review133r1": "2026-11-02T16:17:21.000Z",
   "updated_at_before_20261102_review136r1": "2026-11-02T16:50:00Z",
-  "execution_checkpoint_before_20261102_review136r1": "JF027_P9_R9_R1_REPAIRED_REVIEW_136_R1_NEXT_P_df2cf906"
+  "execution_checkpoint_before_20261102_review136r1": "JF027_P9_R9_R1_REPAIRED_REVIEW_136_R1_NEXT_P_df2cf906",
+  "updated_at_before_20261102_build_38": "2026-11-02T16:51:43.000Z"
 }
