@@ -85888,6 +85888,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; the finding rows (DEVICE_RUN_5 §D) on release APKs against a local 209 + 210-R1 stack, API 36 + API 31; iOS not run; R133-12 not fixed (OQ with its rate); declared test edits in CHAIN_ATTRIBUTION_D17R1.md; PRODUCTION NOT_APPLIED for migrations 121-210"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R9-R1-20261102",
+      "class": "REPAIR_RECORD+V4_CHAINS+SNAPSHOT_APPLY+028E+BEHAVIOUR+FUNCTION_TESTS+CONTRACTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-r1-20261102/TASK_RECORD_JF027_P9_R9_R1.md",
+      "sha256": "9D2138F6452EBABB24FFF380D8F3B90019732989F63F02FCB2A8293314FD18D2",
+      "observed_at": "2026-11-02T16:07:33.000Z",
+      "status": "REPAIRED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "p9-r9-r1-20261102/scripts: gen/patch_r1_211.py, patch_r1_211b.py, patch_r1_211c.py, patch_r1_header.py + gen/mk_ddl211.py + gen/gen_p9.py (P9_CONFIG=p9r9_config), regen211.sh, mk_suite_r1.py, edit_superseded_r1.py, register_211_r1.py, register_211.py --repin, edit_contract_r1.py, pin_test_211.py, mk_edit_028e_r9r1.py -> edit_028e_r9r1.py, sync_lockpin.py, lockset.sh, battery_behaviour_p9.sh, mk_proof_r9r1.py -> proof_r9r1.sh, ledger_p9r9r1.py (--dry-run first), manifest_r9r1.py",
+      "exit_code": 0,
+      "scope": "JF027-P9-R9-R1 (Platform p9 eea436ed = 913cd5f7 + 3 commits; migration 211 amended in place with its suite (section R1, G7), one earlier row version-aware, the geocode core and its test, the 211 contract test, runbook mode 211 re-pinned, 028E, docs/P9_SERVER_CONTRACTS.md section 211)",
+      "verdict": "REPAIRED_AWAITING_REVIEW_136_R1",
+      "files": {
+        "TASK_RECORD_JF027_P9_R9_R1.md (final, all sections)": "9D2138F6452EBABB24FFF380D8F3B90019732989F63F02FCB2A8293314FD18D2",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_P9R9_R1.txt": "the bridge, kept in the evidence folder"
+      },
+      "limitations": "implementer self-check; review 136-R1 follows; local disposable container only (p9r9r1-db 127.0.0.1:59601, re-created fresh for the proof); the Edge Function deployed nowhere (dry-run); no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–211"
     }
   ],
   "source_references": [
@@ -86379,8 +86399,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R9_REVIEW136_REPAIR_REQUIRED_P_913cd5f7",
-  "updated_at": "2026-11-02T14:36:56.000Z",
+  "execution_checkpoint": "JF027_P9_R9_R1_REPAIRED_REVIEW_136_R1_NEXT_P_eea436ed",
+  "updated_at": "2026-11-02T16:07:33.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -86765,5 +86785,7 @@
   "execution_checkpoint_before_20261102_p9r9": "JF027_P9_R8_R1_REVIEW134R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_0fcbe4d6",
   "updated_at_before_20261102_review136": "2026-11-02T12:36:34.000Z",
   "execution_checkpoint_before_20261102_review136": "JF027_P9_R9_IMPLEMENTED_REVIEW_136_NEXT_P_913cd5f7",
-  "updated_at_before_20261102_d_17_r1": "2026-11-02T13:51:42.000Z"
+  "updated_at_before_20261102_d_17_r1": "2026-11-02T13:51:42.000Z",
+  "updated_at_before_20261102_p9r9r1": "2026-11-02T14:36:56.000Z",
+  "execution_checkpoint_before_20261102_p9r9r1": "JF027_P9_R9_REVIEW136_REPAIR_REQUIRED_P_913cd5f7"
 }
