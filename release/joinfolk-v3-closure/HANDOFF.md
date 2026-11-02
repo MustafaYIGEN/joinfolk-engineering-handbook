@@ -5849,3 +5849,12 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Open questions: none
 - Next on the P9 node: P9-R8-ACCEPT: Owner acceptance of JF027-P9-R8 + R1 at Platform p9 0fcbe4d6 (review 134-R1 PASS: R134-1..9 closed 9/9 (own rows RX 12/12, RY 13/13; planted data; grep 0 unguarded owner-id equality); P1 0 P2 0 P3 0 P4 2 (R134-R1-1 process, R134-R1-2 ledger node token); 209->210 rc 0 keys validated, idempotency, drift, prerequisite (fresh container), 210 suite 99/99, battery 90 suites 0 regressions, grants PUBLIC 0 / anon 63, 028E 137/0/2/1, contracts 3 pre-existing, dry-run 13/13); the Owner rates R134-R1-1..2. OPS-210 (the staging apply of 210) only after P9-R8-ACCEPT; 210 is unapplied and may be amended in place before it. PRODUCTION NOT_APPLIED for migrations 121-210.
 - Report: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review134-20261101/INDEPENDENT_REVIEW_134_R1.md (SHA-256 FFF48844FDEFCCF4F9CC8C136D2B68F6B4CB5CACB508DEF014ABB686615273FB); evidence C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review134-20261101.
+
+# HANDOFF - JF-CLOSE-027 OPS-210: P9-R8-ACCEPT recorded; migration 210 on staging (OPS track, 2026-11-02)
+
+- D-P9R8-OWNER-ACCEPTANCE recorded: Platform p9 0fcbe4d6 (210 00A3C1E7; reviews 134 / 134-R1 PASS) is the Packet C Platform head; Platform G6 minimum -> 0fcbe4d6 (D-G6-MINIMUMS-20 addendum 2 (Platform line; with D-P9R8-OWNER-ACCEPTANCE)). R134-R1-2 node-token correction row appended.
+- Staging is at #210 (head 20270227120000, 247 rows, 166 after #44): applied by the runbook mode, rc 0, locks held 6.6 s, 0 warnings, POSTIMAGE_OK first apply; PC-DB 3/3, rows naming no Host 0 beforehand.
+- Grants on staging: PUBLIC EXECUTE 0, anon 63 (= R1); open_city_wall_v1 / activate_city_wall_v1 service_role only (build-37 phones get 42501 until build 38).
+- Host reviews / ratings / followers keyed by hosts.id (both keys validated); relics on for the 45 system walls, off for the 1 user-opened wall (OQ-OPS210-1).
+- Switches: free ticketing on, paid ticketing off; push mode unset. 028E 136 PASS / 1 FAIL (push 503, ruled) / 2 MANUAL / 1 INFO; state:210 PASS.
+- Functions unchanged (13 x 0619e58a source, v7; no deploy). Smoke 7/7 read-only. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-210-20261102/OPS_210_STAGING.md (SHA-256 5E0C7235A79653E72C9CB8203068F49664BF02AAE2B34B4AA2B1DC0848BD51D0). PRODUCTION NOT_APPLIED for migrations 121–210.

@@ -85788,6 +85788,27 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "local disposable Postgres only; Web / Mobile not re-swept; procedural AI-session independence"
+    },
+    {
+      "evidence_id": "EV-JF027-OPS-210-20261102",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-210-20261102/OPS_210_STAGING.md",
+      "sha256": "5E0C7235A79653E72C9CB8203068F49664BF02AAE2B34B4AA2B1DC0848BD51D0",
+      "observed_at": "2026-11-02T01:34:56.000Z",
+      "status": "DONE",
+      "track": "OPS",
+      "task": "JF-CLOSE-027",
+      "command": "ops-210-20261102/scripts: state0.sql, pcdb.sql (PACKET_C_RUNBOOK PC-DB verbatim), pre210.sql (209 prerequisites; rows naming no Host; walls opened / started; activity), ctx_pre.sql, grants_switches.sql, diag_v5_ops.sql, pre_image.sql, fingerprint.sql, row_counts.sql, dump_pre.sh (pg_dump -Fc / --schema-only), rehearsal_restore.sh, apply_210.sh (apply_022s_migration.sh 210; rehearsal then staging), RELEASE_PREFLIGHT_028E.sql (pre and post), post210.sql, catalog_md5.sql, outcomes_ctx.sql, mgmt_read.py (Management API secret names / functions list), functions_compare.py, smoke_210.py, ctx_venue_host.sql, ledger_ops210.py (--dry-run on a copy first); psql / pg_dump 17.6 (docker supabase/postgres 17.6.1.167)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-210 (staging 210, p9 0fcbe4d6; step 0 D-P9R8-OWNER-ACCEPTANCE)",
+      "verdict": "DONE",
+      "files": {
+        "OPS_210_STAGING.md": "5E0C7235A79653E72C9CB8203068F49664BF02AAE2B34B4AA2B1DC0848BD51D0",
+        "pre.json": "27E4F9E011380702E4F3CB22F990FF4607F2D241715F155AAF16FA33FC28B7FF",
+        "post.json": "A9449F4EFA2697521937F67C94CF5211A76637AAB3E40D0A0BC1498E26738264",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "staging only; read-only smoke (no gift, no wall start / open, no transfer, no Ops reassign); push closed and e-mail off on staging (one ruled 028E outcome row); \"no device run in progress\" read from auth activity, not Owner-confirmed; implementer self-check; PRODUCTION NOT_APPLIED for migrations 121–210"
     }
   ],
   "source_references": [
@@ -86280,7 +86301,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R8_R1_REVIEW134R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_0fcbe4d6",
-  "updated_at": "2026-11-01T23:56:02.000Z",
+  "updated_at": "2026-11-02T01:34:56.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -86658,5 +86679,6 @@
   "updated_at_before_20261101_p9r8r1": "2026-11-01T22:54:24.000Z",
   "execution_checkpoint_before_20261101_p9r8r1": "JF027_P9_R8_REVIEW134_REPAIR_REQUIRED_P_a6c67950",
   "updated_at_before_20261102_review134r1": "2026-11-01T23:02:30.000Z",
-  "execution_checkpoint_before_20261102_review134r1": "JF027_P9_R8_R1_REPAIRED_REVIEW_134_R1_NEXT_P_0fcbe4d6"
+  "execution_checkpoint_before_20261102_review134r1": "JF027_P9_R8_R1_REPAIRED_REVIEW_134_R1_NEXT_P_0fcbe4d6",
+  "updated_at_before_20261102_ops_210": "2026-11-01T23:56:02.000Z"
 }
