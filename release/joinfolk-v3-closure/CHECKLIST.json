@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-02T12:36:34.000Z",
+  "updated_at": "2026-11-02T13:51:42.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34612,6 +34612,13 @@
           "status": "OPEN",
           "reason": "JF027-P9-R9 (P9 track, implementer: migration 211 and the Edge Function geocode_address_v1, the small server items of the Web redesign and D-18: D-WEB-1 GAP-W-2 / 6 / 14 / 15 / 19 / 23, D-SEATMAP-LAUNCH-1 a', D-17a) at Platform p9 913cd5f7 (0fcbe4d6 + 6 commits, 0 sub-agents, no live key used); migration 211 9D15A5FA; fresh container; 210 snapshot -> 211 rc 0 POSTIMAGE_OK, ledger 167; re-run blocked, REAPPLY ok, catalogue unchanged; drift refused; 210 missing refused; planted info_blocks backfilled, names untouched; chain 0->211 167/167, 0 stops, reapplied 167; 211 suite 72/72 (18/50 on 210); battery 91 suites, only the 211 suite differs, 0 regressions; negatives 41/41; PUBLIC 0, anon 63 = 210; 028E 138/0 (PRE_211 on 210); lock set as measured; deploy dry-run 14/14, geocode tests 7/7; contracts 1492, 3 pre-existing fail; 11 declared deviations; P9 node +p9-r9 IMPLEMENTED · awaiting review 136, node pointer REVIEW-136 (binds 913cd5f7); track, global, S and D pointers, G6, accepted heads and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–211.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-20261102/TASK_RECORD_JF027_P9_R9.md"
+        },
+        {
+          "at": "2026-11-02T13:51:42.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 136 of JF027-P9-R9 (Platform p9 913cd5f7, migration 211): REPAIR_REQUIRED. P1 0 P2 1 P3 0 P4 2: R136-1 the binding Owner answer to OQ-P9R9-9 (a seat by ticket type; GA never) not enforced (own rows RXS1 / RXS2 fail on s211 and c211); otherwise 210 -> 211 rc 0, idempotency, drift, prerequisite (fresh container), chain 0 -> 211 167/0 (c211 = s211), 211 suite 72/72, own rows RX 19/21 (the 2 = R136-1) and RR 4/4, battery 91 suites 0 regressions, 028E 138/0/2/1 state:211 PASS, grants PUBLIC 0 / anon 63, dry-run 14/14, contracts 3 pre-existing, pinned readers byte-identical P9 -> REPAIR_REQUIRED; P9 node pointer -> P9-R9-R1; track and global pointers unchanged; JF-CLOSE-015 unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-211.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review136-20261102/INDEPENDENT_REVIEW_136.md"
         }
       ],
       "execution_subgates": [
@@ -58787,9 +58794,9 @@
         "pointer_rule_20261028_records_3": "node pointer -> STORE-READY (the next packet on the D-13 head); track pointers unchanged (D-LEDGER-POINTERS-1: acceptances move the node pointer only)"
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9",
-        "status": "IMPLEMENTED · awaiting review 136",
-        "pointer": "REVIEW-136",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "P9-R9-R1",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -59380,6 +59387,21 @@
           "next": "REVIEW-136",
           "see": "p9_r9_implemented_20261102_p9r9",
           "note": "migration 211 9D15A5FA (applied nowhere) + the Edge Function geocode_address_v1 (deployed nowhere); review 136 binds 913cd5f7; platform_accepted_head unchanged (0fcbe4d6)"
+        },
+        "node_before_20261102_review136": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9",
+        "status_before_20261102_review136": "IMPLEMENTED · awaiting review 136",
+        "pointer_before_20261102_review136": "REVIEW-136",
+        "reviewed_in_review136_20261102_review136": {
+          "at": "2026-11-02T13:51:42.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R136-1"
+          ],
+          "p3": [],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review136-20261102/INDEPENDENT_REVIEW_136.md",
+          "report_sha256": "68655C8CB2E584AC5D8155F4520463374F7DC0D3A2E5B6D6B653F25433660296",
+          "next": "P9-R9-R1",
+          "see": "p9_independent_review136_20261102_review136"
         }
       },
       "s_de_d_20261024_records_1": {
@@ -65744,8 +65766,8 @@
         "date": "2026-11-02",
         "packet": "JF027-P9-R9 (P9 track; implementer; migration 211 + the Edge Function geocode_address_v1)",
         "node": "+p9-r9",
-        "status": "IMPLEMENTED · awaiting review 136",
-        "pointer": "REVIEW-136",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "P9-R9-R1",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-20261102/logs/BRIEF_P9-R9.md (sha256 F58765C1AEA885ED0722FE5662F1BFE023A0B9F53CF00608BF19AD1D22AB2B70; C:/dev/jf-briefs/P9-R9.md, copied)",
         "input": "D-WEB-1.md (df112117); D-GAPS-PH-RULINGS.md (9e5b7744: D-SEATMAP-LAUNCH-1 a', D-HOST-OWNERSHIP-1); inventory-web-20261101/GAPS.md (f6e8e1fd); the D-17a record (bd659c14: OQ-D17A-2 / -5); FINDINGS_133.md (fb669ff6: the Owner addendum item 10); P9_SERVER_CONTRACTS.md sections 207 - 210",
@@ -65827,7 +65849,92 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged (platform_accepted_head 0fcbe4d6)",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121–211"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–211",
+        "status_before_20261102_review136": "IMPLEMENTED · awaiting review 136",
+        "pointer_before_20261102_review136": "REVIEW-136"
+      },
+      "p9_independent_review136_20261102_review136": {
+        "at": "2026-11-02T13:51:42.000Z",
+        "date": "2026-11-02",
+        "packet": "JF027-REVIEW-136 (P9 track; independent review of JF027-P9-R9: migration 211, the Web redesign / D-18 server items + the Edge function geocode_address_v1 + Owner addendum item 10; 207 - 210 frozen)",
+        "node": "+review-136",
+        "review": "independent review 136 of JF027-P9-R9 at Platform p9 913cd5f7 (0fcbe4d6 + 6 commits): own stacks r136-db / r136-chain, checkout C:/dev/jf-review-136; P9-R8-R1 209 snapshot dump 1ee467f4 -> own s210 by runbook mode 210 (catalogue identical to the implementer 210 snapshot 3c769076, object by object) -> 211 by runbook mode 211 (first apply, re-run blocked, REAPPLY, drift plant, prerequisite-missing on the 209 snapshot in a fresh container, planted backfill), the full chain 0 -> 211 with --reapply in a fresh container, the 211 suite on s210 / s211, the behaviour battery (91 suites) on s210 / s211, 028E before / after the local operator steps, lock set, Edge function code review + deno tests + deploy dry-run, contracts, security catalogue (24 functions), pinned reader bodies, client grant sweep (Web 3df25ee / Mobile 0e670a9, read only), reviewer rows RX (21) and RR (4, two dblink sessions), record / deviation / OQ / ruling / doc / ledger read",
+        "brief": "C:/dev/jf-briefs/REVIEW-136.md (sha256 1320F5D1319E0DAE37EAC74B1AB4A942648A73F585896EC6C02CEB84092EF146)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-20261102/TASK_RECORD_JF027_P9_R9.md (sha256 86BDF70D2AE6E47B10D13DE339B2105977EFE0D4AD6CD0538F1740E671E8FCEE)",
+        "record_evidence_sha256": "A7322B5A6FE605C0AEE0B62575F1A60D212261E0712E1B22C20F2855A8CA5849 (p9-r9-20261102/SHA256_EVIDENCE.txt)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review136-20261102/INDEPENDENT_REVIEW_136.md",
+        "report_sha256": "68655C8CB2E584AC5D8155F4520463374F7DC0D3A2E5B6D6B653F25433660296",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review136-20261102/FINDINGS_136.md",
+        "findings_sha256": "548B48E7F3A32E924DDD57EC1ECB33969DAAE1371D719CA5ABE6B17BBEAE6991",
+        "verdict_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review136-20261102/VERDICT_R136.json",
+        "verdict_sha256": "E897EAEED682D7B11BD185F06D735BB302CA2B89358E05A5E3FFB519799E447B",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review136-20261102",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of P9-R5 / R6 / R7 / R8 / R9 or reviews 126-134; 0 sub-agents (D-SUBAGENT-LIMIT); procedural AI-session independence, not an external professional audit",
+        "bound": "Platform p9 913cd5f78f2ddb1dad76ab4c0d8060221f5bfb22 (0fcbe4d6 + 6, no merges); migration 211 9D15A5FA9BA79B316831DAA6419F626F562C57A93C7778643EE77F9E96A5A7DA; 207 / 208 / 209 / 210 unchanged; record 86BDF70D2AE6E47B10D13DE339B2105977EFE0D4AD6CD0538F1740E671E8FCEE, evidence A7322B5A6FE605C0AEE0B62575F1A60D212261E0712E1B22C20F2855A8CA5849",
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R136-1"
+        ],
+        "items": {
+          "host_media": "yes (policies; foreign folder / traversal / sub-folder / URL / other bucket refused; no client UPDATE / DELETE)",
+          "content": "yes (side table, writer sync, signed-in read, no exists-leak, backfill 1/1, readers byte-identical)",
+          "venues_flag": "yes",
+          "queue_v4_gift": "yes (v3 unchanged)",
+          "members_guard": "yes (no e-mail; 23514; sign-up NULL)",
+          "seated_free_orders": "yes (RR1-RR4 own two-session; matrix 5/5; seat_label fixed)",
+          "oq_p9r9_9": "NO (R136-1)",
+          "wall_started_by": "yes",
+          "ops_free_switch": "yes (audit)",
+          "addendum_10": "a/b/c/d yes",
+          "edge": "jwt+getUser yes, limiter+cache yes, no secrets yes, attribution yes",
+          "security": "definer 23/24 (audit helper INVOKER as on 210, no API role), search_path 24/24, RLS on 3 new tables, PUBLIC 0 / anon 63"
+        },
+        "findings": [
+          {
+            "id": "R136-1",
+            "proposed_rating": "P2",
+            "title": "OQ-P9R9-9 not enforced: create_commerce_order_v2 still requires seats by the Event's seat_selection_mode; a type bound to a seated area is sold without a seat on a non-reserved Event (RXS1: ticket issued, no seat) and a GA type is refused SEAT_SELECTION_REQUIRED on a reserved Event (RXS2); record OQ-P9R9-9 proceeded 'unchanged' and §211 binds the old rule -> P9-R9-R1"
+          },
+          {
+            "id": "R136-2",
+            "proposed_rating": "P4",
+            "title": "geocode-core queryKey joins address|city|country with '|' and parseInput admits '|' in both fields: two different queries share one cache row (90 d / 7 d)"
+          },
+          {
+            "id": "R136-3",
+            "proposed_rating": "P4",
+            "title": "proof_r9.sh catfp still aggregates triggers and policies with string_agg ORDER BY 1 (a constant): cross-database digests differ for identical catalogues (own s210 vs implementer 210 snapshot: digests differ, object listing identical)"
+          }
+        ],
+        "totals": {
+          "P1": 0,
+          "P2": 1,
+          "P3": 0,
+          "P4": 2
+        },
+        "open_questions": [
+          "OQ-R136-1 the refusal code of the type-keyed seat rule: the Owner's SEAT_REQUIRED or the existing SEAT_SELECTION_REQUIRED used by both clients"
+        ],
+        "answers_to_record_oqs": {
+          "OQ-P9R9-9": "contradicts the Owner answer (binding) -> R136-1",
+          "OQ-P9R9-1..8, -10, -11": "consistent with the rulings"
+        },
+        "deviations_of_this_review": [
+          "R136-D1 the battery ran on own s210 / s211 (the full-chain c211 equals s211 by function bodies + ACLs; the 211 suite and own rows also ran on c211)",
+          "R136-D2 the first restore of the implementer's 210 dump into a non-cron database had 19 pg_cron errors; re-restored into the cron database (0 errors) for the comparison",
+          "R136-D3 own rows: two assertions corrected during the dev run (Storage DELETE is refused by Storage's own 42501 guard; the stored idempotency key is not the client key) before the counted runs"
+        ],
+        "stacks": "r136-db (127.0.0.1:59660), r136-chain (127.0.0.1:59661), local disposable Postgres, stopped, not removed; no hosted project touched (production and staging never targets); p9r9-db and the parallel d17r1-* Mobile stack not touched",
+        "item_states": {
+          "P9": "REPAIR_REQUIRED"
+        },
+        "track_pointers": "unchanged (AE, S, D, global)",
+        "jf_close_015": "unchanged",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-211",
+        "jf027_verified": false
       }
     },
     {
@@ -145322,7 +145429,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P9_R9_IMPLEMENTED_REVIEW_136_NEXT_P_913cd5f7",
+  "execution_checkpoint": "JF027_P9_R9_REVIEW136_REPAIR_REQUIRED_P_913cd5f7",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -150099,6 +150206,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (brief P9-R9; 0 sub-agents)",
       "reason": "JF027-P9-R9 (P9 track, implementer: migration 211 and the Edge Function geocode_address_v1, the small server items of the Web redesign and D-18: D-WEB-1 GAP-W-2 / 6 / 14 / 15 / 19 / 23, D-SEATMAP-LAUNCH-1 a', D-17a) at Platform p9 913cd5f7 (0fcbe4d6 + 6 commits, 0 sub-agents, no live key used); migration 211 9D15A5FA; fresh container; 210 snapshot -> 211 rc 0 POSTIMAGE_OK, ledger 167; re-run blocked, REAPPLY ok, catalogue unchanged; drift refused; 210 missing refused; planted info_blocks backfilled, names untouched; chain 0->211 167/167, 0 stops, reapplied 167; 211 suite 72/72 (18/50 on 210); battery 91 suites, only the 211 suite differs, 0 regressions; negatives 41/41; PUBLIC 0, anon 63 = 210; 028E 138/0 (PRE_211 on 210); lock set as measured; deploy dry-run 14/14, geocode tests 7/7; contracts 1492, 3 pre-existing fail; 11 declared deviations; P9 node +p9-r9 IMPLEMENTED · awaiting review 136, node pointer REVIEW-136 (binds 913cd5f7); track, global, S and D pointers, G6, accepted heads and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–211."
+    },
+    {
+      "at": "2026-11-02T13:51:42.000Z",
+      "kind": "JF027_P9_REVIEW136_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 136 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-136 verdict REPAIR_REQUIRED on JF027-P9-R9 (Platform p9 913cd5f7); the P9 node only (D-LEDGER-POINTERS-1), track / global pointers kept; JF-CLOSE-015 untouched; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-211."
     }
   ],
   "delegated_decision_policy": {
@@ -174137,6 +174254,31 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review134-20261101/INDEPENDENT_REVIEW_134_R1.md"
+    },
+    {
+      "id": "D-027-P9-REVIEW136",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-11-02T13:51:42.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "P9",
+      "findings": [
+        {
+          "id": "R136-1",
+          "proposed_rating": "P2",
+          "title": "OQ-P9R9-9 not enforced: create_commerce_order_v2 still requires seats by the Event's seat_selection_mode; a type bound to a seated area is sold without a seat on a non-reserved Event (RXS1: ticket issued, no seat) and a GA type is refused SEAT_SELECTION_REQUIRED on a reserved Event (RXS2); record OQ-P9R9-9 proceeded 'unchanged' and §211 binds the old rule -> P9-R9-R1"
+        },
+        {
+          "id": "R136-2",
+          "proposed_rating": "P4",
+          "title": "geocode-core queryKey joins address|city|country with '|' and parseInput admits '|' in both fields: two different queries share one cache row (90 d / 7 d)"
+        },
+        {
+          "id": "R136-3",
+          "proposed_rating": "P4",
+          "title": "proof_r9.sh catfp still aggregates triggers and policies with string_agg ORDER BY 1 (a constant): cross-database digests differ for identical catalogues (own s210 vs implementer 210 snapshot: digests differ, object listing identical)"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review136-20261102/INDEPENDENT_REVIEW_136.md"
     }
   ],
   "scope_dispositions": [
@@ -174232,7 +174374,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-20261102/TASK_RECORD_JF027_P9_R9.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review136-20261102/INDEPENDENT_REVIEW_136.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -284372,6 +284514,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "P9-R9 implemented migration 211 + the Edge Function geocode_address_v1 at Platform p9 913cd5f7 (IMPLEMENTED · awaiting review 136); P9 node pointer REVIEW-136 (binds 913cd5f7); track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-20261102/TASK_RECORD_JF027_P9_R9.md"
+    },
+    {
+      "at": "2026-11-02T13:51:42.000Z",
+      "previous": "JF027_P9_R9_IMPLEMENTED_REVIEW_136_NEXT_P_913cd5f7",
+      "current": "JF027_P9_R9_REVIEW136_REPAIR_REQUIRED_P_913cd5f7",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 136 of JF027-P9-R9 at Platform p9 913cd5f7: REPAIR_REQUIRED; P9 node pointer P9-R9-R1; track / global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review136-20261102/INDEPENDENT_REVIEW_136.md"
     }
   ],
   "next_checkpoint": {
@@ -303581,5 +303731,8 @@
   "updated_at_before_20261102_review133": "2026-11-02T01:34:56.000Z",
   "execution_checkpoint_before_20261102_p9r9": "JF027_P9_R8_R1_REVIEW134R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_0fcbe4d6",
   "checkpoint_evidence_before_20261102_p9r9": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review134-20261101/INDEPENDENT_REVIEW_134_R1.md",
-  "updated_at_before_20261102_p9r9": "2026-11-02T10:48:20.000Z"
+  "updated_at_before_20261102_p9r9": "2026-11-02T10:48:20.000Z",
+  "execution_checkpoint_before_20261102_review136": "JF027_P9_R9_IMPLEMENTED_REVIEW_136_NEXT_P_913cd5f7",
+  "checkpoint_evidence_before_20261102_review136": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-20261102/TASK_RECORD_JF027_P9_R9.md",
+  "updated_at_before_20261102_review136": "2026-11-02T12:36:34.000Z"
 }
