@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-02T16:17:21.000Z",
+  "updated_at": "2026-11-02T16:50:00Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34640,6 +34640,13 @@
           "status": "OPEN",
           "reason": "JF027-P9-R9-R1 rebind (Owner, binding): the Owner's final wording of OQ-P9R9-9 (\"seat required <=> the ticket type references a seated area\"; a GA type has no area reference) recorded in docs/P9_SERVER_CONTRACTS.md section 211 by the doc-only commit df2cf906 (P9R9-R1-OQ9-DOC; migration 211 BCF1057C, tests, pins unchanged); OQ-P9R9R1-1 closed; REVIEW-136-R1 binds df2cf906 (was eea436ed); P9 node status / pointer, track, global, S and D pointers, G6, accepted heads and task statuses unchanged; the node label corrected to +p9-r9-r1 (the P9-R9-R1 write had appended +p9-r9); PRODUCTION NOT_APPLIED for migrations 121–211.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-r1-20261102/ADDENDUM_OQ_P9R9_9_FINAL.md"
+        },
+        {
+          "at": "2026-11-02T16:50:00Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 133-R1 of the D-17-R1 head (Mobile b30a2dd = 8bb10fe + 15 D17R1; stack 210-R1 0fcbe4d6): PASS: all claimed closures verified on the reviewer's own release APK of b30a2dd (API 36 + API 31) against an own stack (r133r1-*, 210-R1 0fcbe4d6): P2 R133-1..4 closed; P3 R133-5..11, R133-15 item 10, R133-17 closed; P4 R133-13, 14, 16, R133-15 items 1/2/3/7/11 closed (item 7 code only). New: R133-R1-1 P3 (no-place city box pinned to an inferred rail city, returns nothing; Event-only fallback lost), R133-R1-2 P4 (OQ-D17R1-4 reproduced: blank landing on the old ticket address until a cold relaunch). P1 0, P2 0. D-17 -> D-17-ACCEPT; D-16 closed by D-17 (R129 repairs); D-15 R1 closed.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review133-r1-20261102/INDEPENDENT_REVIEW_133_R1.md"
         }
       ],
       "execution_subgates": [
@@ -63982,8 +63989,8 @@
         "date": "2026-10-31",
         "packet": "JF027-D-15 (D track; OWNER_WALK_MOBILE_1 M-01..M-41, DR3 engineering rows, R124-1; bound to migration 207)",
         "node": "D-15 +done +review-125",
-        "status": "REPAIR_REQUIRED",
-        "pointer": "D-15-R1",
+        "status": "CLOSED · R1 closed (by the D-16 / D-17 repairs)",
+        "pointer": "D-17-ACCEPT",
         "implementer": "one AI implementer over 8 sessions, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/D-15.md (sha256 8282F6987AAF2128601429453230A486C7AA308B8865D32DE7D9A67D815C9D84)",
         "rulings": "D-OQ-D15-7 (commit budget 48) and the Owner rulings named in the record (OQ-D15-1..6, the addenda M-38..M-41)",
@@ -64110,6 +64117,14 @@
           "report_sha256": "7347D8970E673E83E950CB0D3CEF89B100B9E36B19A2479F9EE9C49355EB5C62",
           "next": "D-15-R1",
           "see": "d_15_independent_review125_20261031_review125"
+        },
+        "status_before_20261102_review133r1": "REPAIR_REQUIRED",
+        "pointer_before_20261102_review133r1": "D-15-R1",
+        "closed_in_review133r1_20261102_review133r1": {
+          "at": "2026-11-02T16:50:00Z",
+          "by": "review 133-R1 PASS of the D-17 head (Owner rule: on PASS mark D-16 closed by D-17 and D-15 R1 closed)",
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review133-r1-20261102/INDEPENDENT_REVIEW_133_R1.md",
+          "report_sha256": "98C43FD04E6E84F582153FF601E38C6EA0F0CBFD53B00BD7239EA5ABABB79DD0"
         }
       },
       "spw_r4_20261031_spwr4": {
@@ -64456,8 +64471,8 @@
         "date": "2026-11-01",
         "packet": "JF027-D-16 (D track; semi_pro management, venue product rows, review 125 repairs D15R1-*; bound to migration 208)",
         "node": "D-16 +done +review-129",
-        "status": "REPAIR_REQUIRED",
-        "pointer": "D-16-R1",
+        "status": "CLOSED · closed by D-17 (R129 repairs)",
+        "pointer": "D-17-ACCEPT",
         "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/D-16.md (sha256 9CE1886FA4D105EA9C9AF05ABA2AFB6EFB638C3B041770AB4C2A590F9C8A1592)",
         "rulings": "D-OQ-D16-1 / -1b + 2026-11-01 (commit budget 25), OQ-R125-5, OQ-P9R6-4, the 208 bind and the release-APK rulings named in the record",
@@ -64560,6 +64575,14 @@
           "next": "D-16-R1",
           "d15_node": "unchanged (pointer D-15-R1; R1 not closed: R125-5 open, R129-2)",
           "see": "d_16_independent_review129_20261101_review129"
+        },
+        "status_before_20261102_review133r1": "REPAIR_REQUIRED",
+        "pointer_before_20261102_review133r1": "D-16-R1",
+        "closed_in_review133r1_20261102_review133r1": {
+          "at": "2026-11-02T16:50:00Z",
+          "by": "review 133-R1 PASS of the D-17 head (Owner rule: on PASS mark D-16 closed by D-17 and D-15 R1 closed)",
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review133-r1-20261102/INDEPENDENT_REVIEW_133_R1.md",
+          "report_sha256": "98C43FD04E6E84F582153FF601E38C6EA0F0CBFD53B00BD7239EA5ABABB79DD0"
         }
       },
       "build_37_20261101_build_37": {
@@ -65084,9 +65107,9 @@
         "at": "2026-11-01T18:02:08.000Z",
         "date": "2026-11-01",
         "packet": "JF027-D-17b (D track; build 38 part B: tab bar v3, Senin için, feed card, Mesajlar, profiles, swipe, camera, share rendition; GAP-PH-1/3/6/7/16/18)",
-        "node": "D-17b +done +review-133",
-        "status": "REPAIR_REQUIRED",
-        "pointer": "D-17-R1",
+        "node": "D-17b +done +review-133 +review-133-r1",
+        "status": "REVIEWED · PASS (review 133-R1) · awaiting D-17-ACCEPT",
+        "pointer": "D-17-ACCEPT",
         "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT); parallel D-17a in d12-mobile (D-PROOF-TIER-1 §5)",
         "brief": "C:/dev/jf-briefs/D-17b.md (sha256 023DF647462C0503C0E8DE3C88542232A251D13AA88F2B5DD44522F2DA1C0B0C)",
         "rulings": "Owner addenda 2026-11-01: base 0e670a9; D-GAPS-PH-RULINGS + OWNER_WALK_MOBILE_2 v8 D-FEED-GRAMMAR-1 (budget +4); D-UNATTENDED-1; D-PROOF-TIER-1",
@@ -65165,6 +65188,17 @@
           "report_sha256": "0666DAB54A29B17992543AE1797167FE4830358E6D0A8F8181F0B76986EFF28E",
           "next": "D-17-R1",
           "see": "d_17_independent_review133_20261102_review133"
+        },
+        "node_before_20261102_review133r1": "D-17b +done +review-133",
+        "status_before_20261102_review133r1": "REPAIR_REQUIRED",
+        "pointer_before_20261102_review133r1": "D-17-R1",
+        "reviewed_in_review133r1_20261102_review133r1": {
+          "at": "2026-11-02T16:50:00Z",
+          "verdict": "PASS",
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review133-r1-20261102/INDEPENDENT_REVIEW_133_R1.md",
+          "report_sha256": "98C43FD04E6E84F582153FF601E38C6EA0F0CBFD53B00BD7239EA5ABABB79DD0",
+          "next": "D-17-ACCEPT",
+          "see": "d_17_independent_review133r1_20261102_review133r1"
         }
       },
       "p9_r8_implemented_20261101_p9r8": {
@@ -65257,9 +65291,9 @@
         "at": "2026-11-01T19:07:16.000Z",
         "date": "2026-11-01",
         "packet": "JF027-D-17a (D track; build 38 part A: R129 repairs, tasks, content, free tickets, ticket surface, gifting, helpers, Keşfet row, venue cards, city-wall start, keyboard, 209 bindings; GAP-PH-9/10/13/16; the D-17 merge)",
-        "node": "D-17a +done (+ the D-17 merge) +review-133",
-        "status": "REPAIR_REQUIRED",
-        "pointer": "D-17-R1",
+        "node": "D-17a +done (+ the D-17 merge) +review-133 +review-133-r1",
+        "status": "REVIEWED · PASS (review 133-R1) · awaiting D-17-ACCEPT",
+        "pointer": "D-17-ACCEPT",
         "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT); parallel D-17b in d10-mobile; D-17a merged as the second finisher (D-PROOF-TIER-1 §5)",
         "brief": "C:/dev/jf-briefs/D-17a.md (sha256 217772FDA608FD1BDE3CFD340A63BFCD8EEB6CD9DF252653B4A0ACAFAAFD27E3)",
         "rulings": "Owner addenda 2026-11-01: base 0e670a9 + R129-1..3 first (R129-4 P4); D-GAPS-PH-RULINGS 9/10/13/16 (budget +2); D-UNATTENDED-1; D-PROOF-TIER-1",
@@ -65363,6 +65397,17 @@
           "report_sha256": "0666DAB54A29B17992543AE1797167FE4830358E6D0A8F8181F0B76986EFF28E",
           "next": "D-17-R1",
           "see": "d_17_independent_review133_20261102_review133"
+        },
+        "node_before_20261102_review133r1": "D-17a +done (+ the D-17 merge) +review-133",
+        "status_before_20261102_review133r1": "REPAIR_REQUIRED",
+        "pointer_before_20261102_review133r1": "D-17-R1",
+        "reviewed_in_review133r1_20261102_review133r1": {
+          "at": "2026-11-02T16:50:00Z",
+          "verdict": "PASS",
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review133-r1-20261102/INDEPENDENT_REVIEW_133_R1.md",
+          "report_sha256": "98C43FD04E6E84F582153FF601E38C6EA0F0CBFD53B00BD7239EA5ABABB79DD0",
+          "next": "D-17-ACCEPT",
+          "see": "d_17_independent_review133r1_20261102_review133r1"
         }
       },
       "p9_independent_review134_20261101_review134": {
@@ -65485,9 +65530,9 @@
         "at": "2026-11-01T22:54:24.000Z",
         "date": "2026-11-01",
         "packet": "JF027-D-17-R0 (D track; D-17 device-row repairs B28 / B17 / B19 / B24 / B14 / B03 + M-60..M-62 / M-64 + Owner addenda fix 10 grid / fix 11 gutter)",
-        "node": "D +d-17-r0 +review-133",
-        "status": "REPAIR_REQUIRED",
-        "pointer": "D-17-R1",
+        "node": "D +d-17-r0 +review-133 +review-133-r1",
+        "status": "REVIEWED · PASS (review 133-R1) · awaiting D-17-ACCEPT",
+        "pointer": "D-17-ACCEPT",
         "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/D-17-R0.md (sha256 A0FC9C8E201C972A8EAC56B537C460698F550AD782BD1DECDF4D2D547FA0B457)",
         "rulings": "D-UNATTENDED-1; Owner addenda 2026-11-01 (fix 10 profile grid, fix 11 page gutter; budget +1 each)",
@@ -65567,6 +65612,17 @@
           "report_sha256": "0666DAB54A29B17992543AE1797167FE4830358E6D0A8F8181F0B76986EFF28E",
           "next": "D-17-R1",
           "see": "d_17_independent_review133_20261102_review133"
+        },
+        "node_before_20261102_review133r1": "D +d-17-r0 +review-133",
+        "status_before_20261102_review133r1": "REPAIR_REQUIRED",
+        "pointer_before_20261102_review133r1": "D-17-R1",
+        "reviewed_in_review133r1_20261102_review133r1": {
+          "at": "2026-11-02T16:50:00Z",
+          "verdict": "PASS",
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review133-r1-20261102/INDEPENDENT_REVIEW_133_R1.md",
+          "report_sha256": "98C43FD04E6E84F582153FF601E38C6EA0F0CBFD53B00BD7239EA5ABABB79DD0",
+          "next": "D-17-ACCEPT",
+          "see": "d_17_independent_review133r1_20261102_review133r1"
         }
       },
       "p9_r8_r1_repaired_20261101_p9r8r1": {
@@ -65984,9 +66040,9 @@
         "at": "2026-11-02T14:36:56.000Z",
         "date": "2026-11-02",
         "packet": "JF027-D-17-R1 (D track; review 133 findings R133-1 .. R133-17 + the Owner addendum)",
-        "node": "D +d-17-r1",
-        "status": "IMPLEMENTED · D-17 head (D-17-R1) · awaiting review 133-R1",
-        "pointer": "REVIEW-133-R1",
+        "node": "D +d-17-r1 +review-133-r1",
+        "status": "REVIEWED · PASS (review 133-R1) · awaiting D-17-ACCEPT",
+        "pointer": "D-17-ACCEPT",
         "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/D-17-R1.md (sha256 BE654CA76365D17E18DD3F256EDA13DB9163311A08EDA1F1D9E9D569650A7315)",
         "rulings": "D-UNATTENDED-1; Owner addendum 2026-11-02 (R133-15 item 10 P3, items 2 / 3 / 11, R133-17 P3 with a device row; budget +2)",
@@ -66050,7 +66106,18 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121-210"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-210",
+        "node_before_20261102_review133r1": "D +d-17-r1",
+        "status_before_20261102_review133r1": "IMPLEMENTED · D-17 head (D-17-R1) · awaiting review 133-R1",
+        "pointer_before_20261102_review133r1": "REVIEW-133-R1",
+        "reviewed_in_review133r1_20261102_review133r1": {
+          "at": "2026-11-02T16:50:00Z",
+          "verdict": "PASS",
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review133-r1-20261102/INDEPENDENT_REVIEW_133_R1.md",
+          "report_sha256": "98C43FD04E6E84F582153FF601E38C6EA0F0CBFD53B00BD7239EA5ABABB79DD0",
+          "next": "D-17-ACCEPT",
+          "see": "d_17_independent_review133r1_20261102_review133r1"
+        }
       },
       "p9_r9_r1_repaired_20261102_p9r9r1": {
         "at": "2026-11-02T16:07:33.000Z",
@@ -66160,6 +66227,103 @@
         "accepted_heads": "unchanged (platform_accepted_head 0fcbe4d6)",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–211"
+      },
+      "d_17_independent_review133r1_20261102_review133r1": {
+        "at": "2026-11-02T16:50:00Z",
+        "date": "2026-11-02",
+        "packet": "JF027-REVIEW-133-R1 (D track, Mobile; independent verification of the closures the D-17-R1 record claims)",
+        "node": "+review-133-r1",
+        "review": "independent review 133-R1 of Mobile b30a2dd (reviewer clone C:/dev/jf-review-133) on an own stack r133r1-* (fresh byte copies of the d17b volumes, migration 210-R1 0fcbe4d6 / file 00A3C1E7); own device rows on a release x86_64 APK of b30a2dd (sha256 4DC44927543BF446C44ED5297AC26BFCF11DFAAFAD385103BD8407E25D5C12D6), API 36 + API 31, counted once, machine idle (foreign p9r9r1-db declared)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d17-r1-20261102/TASK_RECORD_JF027_D17R1.md (sha256 3374E38C41B15CCDD8DA3EC7B15B322F896D58E5F2C5521999F6DDFAD56B463E; evidence FE314F49... MATCH)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review133-r1-20261102/INDEPENDENT_REVIEW_133_R1.md",
+        "report_sha256": "98C43FD04E6E84F582153FF601E38C6EA0F0CBFD53B00BD7239EA5ABABB79DD0",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review133-r1-20261102/FINDINGS_133_R1.md",
+        "findings_sha256": "97F7DD07E6814DC3C798F05DBCE01B939AA1BFC37A4B2F3C8D1C73A45567E481",
+        "verdict_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review133-r1-20261102/VERDICT_R133R1.json",
+        "verdict_sha256": "CFFF76DC372D1D584F71B13BA78A8ADADAF40EADE3D867C6B1C9E229F4EEC88F",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review133-r1-20261102",
+        "reviewer": "AI session, not the author of D-17a/D-17b/D-17-R0/D-17-R1; 0 sub-agents; procedural AI-session independence, not an external professional audit",
+        "verdict": "PASS",
+        "findings": {
+          "P1": 0,
+          "P2": 0,
+          "P3": 1,
+          "P4": 1,
+          "ids": "R133-R1-1..R133-R1-2"
+        },
+        "new_findings": [
+          "R133-R1-1 P3 no-place city box pinned to an inferred rail city (50 km), returns nothing; Event-only fallback lost",
+          "R133-R1-2 P4 OQ-D17R1-4 reproduced: 3/10 deep-link landings on old ticket addresses blank until cold relaunch"
+        ],
+        "claimed_closures": {
+          "P2": {
+            "R133-1": true,
+            "R133-2": "true (chosen-city path); no-place -> R133-R1-1; device-location path not drivable (OQ-R133R1-1)",
+            "R133-3": true,
+            "R133-4": true
+          },
+          "P3": {
+            "R133-5": true,
+            "R133-6": true,
+            "R133-7": true,
+            "R133-8": true,
+            "R133-9": true,
+            "R133-10": true,
+            "R133-11": true,
+            "R133-15.10": true,
+            "R133-17": "true (not reproduced; OQ-D17R1-1 confirmed)"
+          },
+          "P4": {
+            "R133-13": true,
+            "R133-14": true,
+            "R133-16": true,
+            "R133-15.1": true,
+            "R133-15.2": true,
+            "R133-15.3": true,
+            "R133-15.7": "true (code only, declared)",
+            "R133-15.11": true
+          }
+        },
+        "batteries": {
+          "suite": "1318/1318",
+          "eslint": "errors 20 = 20, warnings 565 = 565",
+          "locales": "4/4 (5364)",
+          "export_clean_clone": true,
+          "frozen": true,
+          "scope": "57 files; hex 0 emoji 0 sk_live_ 0 firebase 0 platform 0",
+          "apk": "release x86_64 of b30a2dd sha256 4dc44927543bf446c44ed5297ac26bfcf11dfaafad385103bd8407e25d5c12d6, API 36 + API 31"
+        },
+        "open_questions": [
+          "OQ-R133R1-1 the city box's device-location path (R133-2's second path) could not be driven on these offline emulators (no location fix reached the app); re-check on a device with a real fix in D-18?"
+        ],
+        "d18_carry": [
+          "R133-15 item 4 revoked ticket in Gecmis",
+          "R133-15 item 5 bare tasks deep link persona",
+          "R133-15 item 6 can_review_host_v2 vs submit (server, P10)",
+          "R133-15 item 8 personal cover editor loads saved cover",
+          "R133-15 item 9 helper add atomic write (server)",
+          "OQ-D17R1-3 first swipe after cold start",
+          "OQ-D17R1-8 global persona fix",
+          "OQ-D17R1-2 wall read relics_enabled (P10)",
+          "R133-9 completed notification has no Event (server payload, P10)",
+          "per-type max_per_buyer not enforced by create_commerce_order_v2 (P10)",
+          "R133-R1-1",
+          "R133-R1-2",
+          "OQ-R133R1-1 device-location city box path"
+        ],
+        "bridge": "in the session's final message (BEGIN_JF_BRIDGE JF027-REVIEW-133-R1), with the evidence hash",
+        "stacks": "r133r1-* stopped, not removed; r133-* stopped, not removed; own gateway stopped; emulators stopped",
+        "item_states": {
+          "D-17": "REVIEWED PASS -> D-17-ACCEPT",
+          "D-16": "CLOSED (closed by D-17, R129 repairs)",
+          "D-15": "CLOSED (R1 closed)"
+        },
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "pushed": false,
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-210"
       }
     },
     {
@@ -304020,5 +304184,6 @@
   "updated_at_before_20261102_p9r9r1": "2026-11-02T14:36:56.000Z",
   "execution_checkpoint_before_20261102_p9r9r1oq9": "JF027_P9_R9_R1_REPAIRED_REVIEW_136_R1_NEXT_P_eea436ed",
   "checkpoint_evidence_before_20261102_p9r9r1oq9": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-r1-20261102/TASK_RECORD_JF027_P9_R9_R1.md",
-  "updated_at_before_20261102_p9r9r1oq9": "2026-11-02T16:07:33.000Z"
+  "updated_at_before_20261102_p9r9r1oq9": "2026-11-02T16:07:33.000Z",
+  "updated_at_before_20261102_review133r1": "2026-11-02T16:17:21.000Z"
 }

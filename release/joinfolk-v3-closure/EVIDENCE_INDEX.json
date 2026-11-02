@@ -85927,6 +85927,26 @@
         "TASK_RECORD_JF027_P9_R9_R1.md (unchanged)": "9D2138F6452EBABB24FFF380D8F3B90019732989F63F02FCB2A8293314FD18D2"
       },
       "limitations": "doc-only change; the counted proof at eea436ed stands; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–211"
+    },
+    {
+      "evidence_id": "EV-JF027-D17-REVIEW133R1-20261102",
+      "class": "INDEPENDENT_REVIEW+OWN_STACK+RELEASE_APK_ROWS_API36_API31+BATTERIES+CAPTURES+REQUEST_RESPONSE_CAPTURE+LEDGER_DRYRUN_CHECK",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review133-r1-20261102/INDEPENDENT_REVIEW_133_R1.md",
+      "sha256": "98C43FD04E6E84F582153FF601E38C6EA0F0CBFD53B00BD7239EA5ABABB79DD0",
+      "observed_at": "2026-11-02T16:50:00Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review133-r1-20261102/scripts (stack/lib_r133r1.sh, stack_up_r133r1.sh, gateway_r133r1.mjs, gateway_cap_r133r1.mjs, apply_210r1.sh, build_r133r1_apk.sh, emu_r133r1.sh, dev_r133r1.py, signin_r133r1.sh, q133r1.sh, rlog_r1.sh, kbform_r133r1.py, jwt133r1.sh, pill_px_r133r1.py, scope_r133r1.py, ledger_r133r1.py)",
+      "exit_code": 0,
+      "scope": "the D-17-R1 head Mobile b30a2dd in the reviewer clone C:/dev/jf-review-133; own disposable stack r133r1-* (stopped, not removed); p9 and Web read only",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_133_R1.md": "97F7DD07E6814DC3C798F05DBCE01B939AA1BFC37A4B2F3C8D1C73A45567E481",
+        "VERDICT_R133R1.json": "CFFF76DC372D1D584F71B13BA78A8ADADAF40EADE3D867C6B1C9E229F4EEC88F",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "release-APK rows against the reviewer's local stack (local-test env); the city box's device-location path not drivable (no location fix on the offline emulators, OQ-R133R1-1); R133-15 item 7 verified by code only; iOS not run; PRODUCTION NOT_APPLIED for migrations 121-210"
     }
   ],
   "source_references": [
@@ -86419,7 +86439,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R9_R1_REPAIRED_REVIEW_136_R1_NEXT_P_df2cf906",
-  "updated_at": "2026-11-02T16:17:21.000Z",
+  "updated_at": "2026-11-02T16:50:00Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -86808,5 +86828,6 @@
   "updated_at_before_20261102_p9r9r1": "2026-11-02T14:36:56.000Z",
   "execution_checkpoint_before_20261102_p9r9r1": "JF027_P9_R9_REVIEW136_REPAIR_REQUIRED_P_913cd5f7",
   "updated_at_before_20261102_p9r9r1oq9": "2026-11-02T16:07:33.000Z",
-  "execution_checkpoint_before_20261102_p9r9r1oq9": "JF027_P9_R9_R1_REPAIRED_REVIEW_136_R1_NEXT_P_eea436ed"
+  "execution_checkpoint_before_20261102_p9r9r1oq9": "JF027_P9_R9_R1_REPAIRED_REVIEW_136_R1_NEXT_P_eea436ed",
+  "updated_at_before_20261102_review133r1": "2026-11-02T16:17:21.000Z"
 }
