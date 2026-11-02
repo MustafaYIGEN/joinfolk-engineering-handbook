@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-02T17:30:27.000Z",
+  "updated_at": "2026-11-02T22:21:59.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34661,6 +34661,13 @@
           "status": "OPEN",
           "reason": "JF027-BUILD-38: builds of the D-17-ACCEPT head d12 b30a2dd4 (no code commits; 0 sub-agents; not pushed), profile staging / EAS environment preview (D-OQ-B35-1), staging otzf (210; 211 pending OPS-211). D-D17-OWNER-ACCEPTANCE recorded from the brief (D-17 nodes +d-17-accept, ACCEPTED (Owner) · b30a2dd · accepted Mobile head); D-G6-MINIMUMS-21 (Mobile line; with D-D17-OWNER-ACCEPTANCE): Mobile d8e98ad6 -> b30a2dd. Checks: config diff vs 85bd138 1 change (cdb0c6a D15-KEYBOARD: app.json android.softwareKeyboardLayoutMode pan -> resize); eas.json unchanged; permissions app.json blockedPermissions 6 incl. SYSTEM_ALERT_WINDOW; check_permissions.mjs on the EAS APK: ANDROID PASS (expected 11/11, legacy pair maxSdk 32/32, blocked 6/6 absent, SAW absent; set identical to build 37), IOS PASS 8 keys x 4 languages = 32 (reminders x2 present); versions remote before iOS 37 / Android 37; after iOS 38 / Android 38. Builds: iOS eb594c67-18d7-4625-ab9e-b3f5f57fa27e buildNumber 38 FINISHED, TestFlight submission dcea3528-9e9b-446a-98b6-fb459eef225b FINISHED (error null); APK b60bca6c-36a4-4109-ae0c-ce487ee47458 versionCode 38 FINISHED; AAB 6861a2a9-2f7d-42e7-9235-e9de2bbbc698 versionCode 38 FINISHED; all three gitCommitHash b30a2dd4, profile staging / staging-aab, environment preview. Artefacts: C:/dev/joinfolk-build-copies/build-38/ joinfolk-38.apk sha256 89050fecb3c2f74dc83799dda0f7fab042669b2bfd61ef5d575cf21955ef5d42, joinfolk-38.aab sha256 8589208db785fb55820d076ca310f86adefc30a5fee22fc8e5f7245407699cbd; aapt com.joinfolk.app versionCode 38 targetSdk 36; AAB manifest versionCode 38, SAW 0, blocked 0; bundles (identical) name only otzfwilsiqrvbpcyahuv.supabase.co. Smoke: yes: APK installed on r121_api36 (read-only AVD; a prior locally signed versionCode 1 build uninstalled first), cold start 1406 ms to the sign-in screen, crash buffer empty. 6 declared deviations. New node BUILD-38 +done, BUILT · accepted head b30a2dd (D-17-ACCEPT) · store candidate build 39 after D-18, pointer D-18; track pointers unchanged; PRODUCTION NOT_APPLIED for migrations 121–211.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-38-20261102/TASK_RECORD_JF027_BUILD_38.md"
+        },
+        {
+          "at": "2026-11-02T22:21:59.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-OPS-211 (0 sub-agents): step 0 D-P9R9-OWNER-ACCEPTANCE recorded (P9-R9-ACCEPT: p9 df2cf906, 211 SHA-256 BCF1057C, reviews 136 REPAIR_REQUIRED + 136-R1 PASS bound df2cf906 per the Owner rebind, D-R136-RATINGS). Migration 211 NOT applied to staging otzfwilsiqrvbpcyahuv: BLOCKED. Pre-checks done (ledger 210 / 166 after #44, catalogue = OPS-210 post-210, PC-DB 3/3, 211 prerequisites + absent 12/12, info_blocks 0, e-mail-shaped names 2, free seated types 18 (0 orderable; DEV-OPS211-3), free on / paid off, push unset, 028E 136 PASS / 1 FAIL push 503 / state:210 PASS / state:211 PRE_211, functions dry-run new 1 geocode_address_v1 / changed 0 / deployed 13/13 unchanged, health ACTIVE_HEALTHY, no device run (RUN-2300)); dump staging-pre-211-20261102T221024Z.dump (450575dc…); step 3: JF027P9211_PREIMAGE_DRIFT (1122 of 1123 items match the pre-image; the item: storage.buckets) on the dry run (local rehearsal of the fresh pre-211 dump) and, read-only, on staging itself: Supabase Storage migration 74 unlock-object-versioning ran on staging 2026-11-02 10:49:21Z and changed the storage.buckets shape (buckets_versioning_dark_check -> buckets_versioning_standard_only_check, + trigger enforce_versioning_status_transition; md5 c90b6bcb vs the 211 pin 1bdd10a1); 211 not run on staging (STOP, no repair); staging unchanged at 210. Platform G6 minimum NOT raised (held at 0fcbe4d6; DEV-OPS211-7, OQ-OPS211-2). Nodes P9 -> ACCEPTED (Owner) · df2cf906 · Packet C Platform head (pointer OPS-211), S-DE-E +ops-211 (BLOCKED; status unchanged: DONE (Owner) · staging 210 · 0fcbe4d6 (functions 0619e58a)); PRODUCTION NOT_APPLIED for migrations 121–211.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-211-20261102/OPS_211_STAGING.md"
         }
       ],
       "execution_subgates": [
@@ -58836,9 +58843,9 @@
         "pointer_rule_20261028_records_3": "node pointer -> STORE-READY (the next packet on the D-13 head); track pointers unchanged (D-LEDGER-POINTERS-1: acceptances move the node pointer only)"
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1",
-        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
-        "pointer": "P9-R9-ACCEPT",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept",
+        "status": "ACCEPTED (Owner) · df2cf906 · Packet C Platform head",
+        "pointer": "OPS-211",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -59022,9 +59029,9 @@
         "node_before_20261027_records_2b": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114",
         "status_before_20261027_records_2b": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
         "pointer_before_20261027_records_2b": "P9-ACCEPT",
-        "owner_acceptance": "ACCEPTED_BY_OWNER (D-P9R8-OWNER-ACCEPTANCE, 2026-11-02 02:10)",
+        "owner_acceptance": "ACCEPTED_BY_OWNER (D-P9R9-OWNER-ACCEPTANCE, 2026-11-02 14:05)",
         "accepted_date": "2026-11-02",
-        "platform_accepted_head": "0fcbe4d6c269c2122b71163bf90f2fbe788c5c22",
+        "platform_accepted_head": "df2cf906639a409578cbd17e6f42e8e6e7e07929",
         "platform_accepted_head_scope": "the Packet C Platform head: #45-#206 (#45-#204 of the accepted P8 head c14254f6 + migration 205 SHA-256 306756696D510E38C34A341EDA2EDB712B98B4D2E34B6F3CA8BB88879C1836AA + migration 206 SHA-256 5366FFD862B69083889251FFA69DF117AA180CD0B7828A4F0C3FEA50498C6D6B, both never applied anywhere) and PACKET_C_RUNBOOK.md (3.5 jobs created disabled incl. event_video_abandon_sweep_15m; 028E state:206 133 / 0 / 2 / 1)",
         "platform_accepted_head_before_note_20261027_records_2b": "no platform_accepted_head leaf existed on the P9 node; the P8-LIVE node keeps c14254f6 as written (superseded as Packet C head by this one)",
         "p9-accept": {
@@ -59480,6 +59487,39 @@
           "report_sha256": "724EED8FD632747E57ED57E32EC729A5DCF7B92CED2ED9102CECC4BC7EEAB906",
           "next": "P9-R9-ACCEPT",
           "see": "p9_independent_review136_r1_20261102_review136r1"
+        },
+        "node_before_20261102_ops_211": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1",
+        "status_before_20261102_ops_211": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer_before_20261102_ops_211": "P9-R9-ACCEPT",
+        "owner_acceptance_before_20261102_ops_211": "ACCEPTED_BY_OWNER (D-P9R8-OWNER-ACCEPTANCE, 2026-11-02 02:10)",
+        "platform_accepted_head_before_20261102_ops_211": "0fcbe4d6c269c2122b71163bf90f2fbe788c5c22",
+        "p9-r9-accept": {
+          "at": "2026-11-02T22:21:59.000Z",
+          "date": "2026-11-02",
+          "owner_time": "2026-11-02 14:05 (as the OPS-211 brief states)",
+          "packet": "JF027-OPS-211 step 0 (Owner acceptance to the ledger; OPS track session)",
+          "status": "ACCEPTED (Owner) · df2cf906 · Packet C Platform head",
+          "decision": "D-P9R9-OWNER-ACCEPTANCE",
+          "brief": "C:/dev/jf-briefs/OPS-211.md",
+          "brief_sha256": "F91FB2D470FF8B1654FE4031A83E2A71E8DE648FDB552DF44156FD0816E60259",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-211-20261102/OPS_211_STAGING.md",
+          "record_sha256": "36CA2E0BBC393D14E0566C773CA8E477B90195A43A12CC1F7D8172EBDAE84EC2",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-211-20261102",
+          "evidence_id": "EV-JF027-OPS-211-20261102",
+          "platform_head": "df2cf906639a409578cbd17e6f42e8e6e7e07929",
+          "migration_211": "20270228120000_p9_r9_web_gaps.sql SHA-256 BCF1057C773E91FE42AAEFB01D4A1826A241EF6706C9828CC83C662CBF05B2CF (LF; = runbook mode 211 PIN = manifest)",
+          "frozen": "207 2D8D7021 / 208 AD5C0B22 / 209 FE64931F / 210 00A3C1E7C9A56E03EB0EACBBFB2874F438413113324C6B52849793A59CEE858C unchanged",
+          "chain": "0fcbe4d6 + P9-R9 (913cd5f7) + P9-R9-R1 (2ce86df5 P9R9-R1-211, 58d74a06 P9R9-R1-EDGE, eea436ed P9R9-R1-PINS-DOC) + df2cf906 P9R9-R1-OQ9-DOC (doc only, the Owner rebind)",
+          "reviews": [
+            "136 REPAIR_REQUIRED (R136-1 P2, R136-2 P4, R136-3 P4)",
+            "136-R1 PASS (bound df2cf906 per the Owner rebind; R136-1..3 closed 3/3; R136-R1-1 / R136-R1-2 P4)"
+          ],
+          "ratings": "D-R136-RATINGS (as recorded in the REVIEW-136-R1 record): review 136 R136-1 P2, R136-2 P4, R136-3 P4 — all closed (review 136-R1 PASS, 3/3); review 136-R1 R136-R1-1 P4 (area-mapping-only mixed basket fails closed SEAT_AREA_MISMATCH; P10 note), R136-R1-2 P4 (P9-R9-R1 node label slip, corrected by the rebind write) recorded",
+          "g6": "the brief's Platform G6 minimum raise to df2cf906 is HELD by OPS-211 (DEV-OPS211-7 / OQ-OPS211-2): 211 at df2cf906 is refused by hosted Supabase after its Storage migration 74; G6 Platform stays 0fcbe4d6; G6 stays NOT_DONE",
+          "pass_is_not_closure": "implementer and reviewer PASS were not closure; D-P9R9-OWNER-ACCEPTANCE is",
+          "pointer": "OPS-211 (staging 211: BLOCKED in this packet, OQ-OPS211-1)",
+          "pushed": false,
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–211"
         }
       },
       "s_de_d_20261024_records_1": {
@@ -60970,7 +61010,7 @@
         "accepted_in_20261027_records_2b": "ACCEPTED (Owner) with P9 + R1..R4 and addenda at Platform p9 0619e58a (D-P9-OWNER-ACCEPTANCE); see p9_platform_20261024_records_1/p9-accept; this entry's status leaf is history (left as written)"
       },
       "s_de_e_20261027_records_2b": {
-        "node": "S-DE-E +done +ops-207 +ops-208 +ops-semipro +ops-209 +ops-210",
+        "node": "S-DE-E +done +ops-207 +ops-208 +ops-semipro +ops-209 +ops-210 +ops-211",
         "status": "DONE (Owner) · staging 210 · 0fcbe4d6 (functions 0619e58a)",
         "pointer": "STORE-READY",
         "at": "2026-10-27T13:42:46.000Z",
@@ -61276,6 +61316,49 @@
           "accepted_heads": "Platform 0fcbe4d6 (D-P9R8-OWNER-ACCEPTANCE, step 0); others unchanged",
           "pointers": "P9 node -> OPS-210; others unchanged",
           "production": "PRODUCTION NOT_APPLIED for migrations 121–210"
+        },
+        "node_before_20261102_ops_211": "S-DE-E +done +ops-207 +ops-208 +ops-semipro +ops-209 +ops-210",
+        "ops_211": {
+          "at": "2026-11-02T22:21:59.000Z",
+          "date": "2026-11-02",
+          "outcome": "BLOCKED (211 not applied; staging unchanged at 210)",
+          "packet": "JF027-OPS-211 (OPS, staging only): apply migration 211 (P9-R9-ACCEPT) to staging and verify",
+          "brief": "C:/dev/jf-briefs/OPS-211.md (sha256 F91FB2D470FF8B1654FE4031A83E2A71E8DE648FDB552DF44156FD0816E60259)",
+          "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT); staging-only credentials by name",
+          "platform_source": "p9-platform df2cf906639a409578cbd17e6f42e8e6e7e07929 (LF archive; 211 LF sha256 BCF1057C773E91FE42AAEFB01D4A1826A241EF6706C9828CC83C662CBF05B2CF = runbook mode 211 PIN; 210 00A3C1E7 / 209 FE64931F / 208 AD5C0B22 / 207 2D8D7021 unchanged)",
+          "pre": "ledger head 20270227120000, 247 rows, 166 after #44; catalogue = OPS-210 post-210 (0 diff); PC-DB 3/3 t; 211 prerequisites + 211 absent 12/12; info_blocks 0; e-mail-shaped display names 2; ticket types 87, seated 37, free seated 18 (15 active) — all on archived / ended / draft Events, 0 orderable (DEV-OPS211-3); area-mapping-only types 0; free_ticketing on, paid_ticketing off; NOTIFICATION_DELIVERY_MODE absent; 028E 136 PASS / 1 FAIL (push 503) / 2 MANUAL / 1 INFO / 1 PRE, state:210 PASS, state:211 PRE_211; PUBLIC 0 / anon 63 / authenticated 526; functions dry-run new 1 (geocode_address_v1) / changed existing 0, deployed 13/13 = OPS-210, not deployed; health ACTIVE_HEALTHY, services healthy, compute tier / API log not readable (403; DEV-OPS211-5); no device run in progress (RUN-2300; user+1 iOS build 38 app foreground 22:11Z, no apply ran)",
+          "backup": "C:/dev/staging-backups/staging-pre-211-20261102T221024Z.dump (pg_dump -Fc 17.6, 40,055,290 bytes, 5,277 TOC entries) sha256 450575dc1f51161edff02c7c089a4c10867187dae22031c122dbf3a3e265297d; local only; the rollback image (forward-only)",
+          "dry_run": "local rehearsal ops211-rehearsal-db on the fresh dump (0 restore errors; 247 / 166): apply_022s_migration.sh 211 pin OK, REFUSED after 297 ms, rc 2, database unchanged",
+          "blocked_by": "JF027P9211_PREIMAGE_DRIFT (1122 of 1123 items match the pre-image; the item: storage.buckets) on the dry run (local rehearsal of the fresh pre-211 dump) and, read-only, on staging itself: Supabase Storage migration 74 unlock-object-versioning ran on staging 2026-11-02 10:49:21Z and changed the storage.buckets shape (buckets_versioning_dark_check -> buckets_versioning_standard_only_check, + trigger enforce_versioning_status_transition; md5 c90b6bcb vs the 211 pin 1bdd10a1); 211 not run on staging (STOP, no repair); staging unchanged at 210",
+          "apply": "not run on staging (a refused guard is a STOP; repairing 211 is not the operator's role); no ledger row, no lock window",
+          "post": "not reached; staging end: head 20270227120000, 247 / 166, catalogue unchanged (0 diff), 211 objects absent",
+          "next": "OQ-OPS211-1: amend 211 in place (applied nowhere) to the post-Storage-74 storage.buckets shape (P9-R9-R2 + review), then OPS-211 again; production gets the same Storage upgrade",
+          "deviations": [
+            "DEV-OPS211-1",
+            "DEV-OPS211-2",
+            "DEV-OPS211-3",
+            "DEV-OPS211-4",
+            "DEV-OPS211-5",
+            "DEV-OPS211-6",
+            "DEV-OPS211-7",
+            "DEV-OPS211-8",
+            "DEV-OPS211-9"
+          ],
+          "open_questions": [
+            "OQ-OPS211-1",
+            "OQ-OPS211-2",
+            "OQ-OPS211-3",
+            "OQ-OPS211-4"
+          ],
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-211-20261102/OPS_211_STAGING.md",
+          "record_sha256": "36CA2E0BBC393D14E0566C773CA8E477B90195A43A12CC1F7D8172EBDAE84EC2",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-211-20261102/SHA256_EVIDENCE.txt",
+          "evidence_sha256": "written after this ledger write (hash in the bridge)",
+          "evidence_id": "EV-JF027-OPS-211-20261102",
+          "g6": "unchanged (Platform 0fcbe4d6; the brief's raise to df2cf906 held, DEV-OPS211-7)",
+          "accepted_heads": "Platform df2cf906 (D-P9R9-OWNER-ACCEPTANCE, step 0); others unchanged",
+          "pointers": "P9 node -> OPS-211; others unchanged",
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–211"
         }
       },
       "store_ready_20261027_records_2b": {
@@ -150867,6 +150950,16 @@
       "change_request": "none",
       "authority": "OWNER (BUILD-38 brief: D-17-ACCEPT, D-G6-MINIMUMS Mobile) + RELEASE ENGINEER (D-OQ-B35-1; 0 sub-agents)",
       "reason": "JF027-BUILD-38: builds of the D-17-ACCEPT head d12 b30a2dd4 (no code commits; 0 sub-agents; not pushed), profile staging / EAS environment preview (D-OQ-B35-1), staging otzf (210; 211 pending OPS-211). D-D17-OWNER-ACCEPTANCE recorded from the brief (D-17 nodes +d-17-accept, ACCEPTED (Owner) · b30a2dd · accepted Mobile head); D-G6-MINIMUMS-21 (Mobile line; with D-D17-OWNER-ACCEPTANCE): Mobile d8e98ad6 -> b30a2dd. Checks: config diff vs 85bd138 1 change (cdb0c6a D15-KEYBOARD: app.json android.softwareKeyboardLayoutMode pan -> resize); eas.json unchanged; permissions app.json blockedPermissions 6 incl. SYSTEM_ALERT_WINDOW; check_permissions.mjs on the EAS APK: ANDROID PASS (expected 11/11, legacy pair maxSdk 32/32, blocked 6/6 absent, SAW absent; set identical to build 37), IOS PASS 8 keys x 4 languages = 32 (reminders x2 present); versions remote before iOS 37 / Android 37; after iOS 38 / Android 38. Builds: iOS eb594c67-18d7-4625-ab9e-b3f5f57fa27e buildNumber 38 FINISHED, TestFlight submission dcea3528-9e9b-446a-98b6-fb459eef225b FINISHED (error null); APK b60bca6c-36a4-4109-ae0c-ce487ee47458 versionCode 38 FINISHED; AAB 6861a2a9-2f7d-42e7-9235-e9de2bbbc698 versionCode 38 FINISHED; all three gitCommitHash b30a2dd4, profile staging / staging-aab, environment preview. Artefacts: C:/dev/joinfolk-build-copies/build-38/ joinfolk-38.apk sha256 89050fecb3c2f74dc83799dda0f7fab042669b2bfd61ef5d575cf21955ef5d42, joinfolk-38.aab sha256 8589208db785fb55820d076ca310f86adefc30a5fee22fc8e5f7245407699cbd; aapt com.joinfolk.app versionCode 38 targetSdk 36; AAB manifest versionCode 38, SAW 0, blocked 0; bundles (identical) name only otzfwilsiqrvbpcyahuv.supabase.co. Smoke: yes: APK installed on r121_api36 (read-only AVD; a prior locally signed versionCode 1 build uninstalled first), cold start 1406 ms to the sign-in screen, crash buffer empty. 6 declared deviations. New node BUILD-38 +done, BUILT · accepted head b30a2dd (D-17-ACCEPT) · store candidate build 39 after D-18, pointer D-18; track pointers unchanged; PRODUCTION NOT_APPLIED for migrations 121–211."
+    },
+    {
+      "at": "2026-11-02T22:21:59.000Z",
+      "kind": "JF027_OPS_211_BLOCKED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER (D-P9R9-OWNER-ACCEPTANCE, via the OPS-211 brief) + IMPLEMENTER (OPS-211; 0 sub-agents)",
+      "reason": "JF027-OPS-211 (0 sub-agents): step 0 D-P9R9-OWNER-ACCEPTANCE recorded (P9-R9-ACCEPT: p9 df2cf906, 211 SHA-256 BCF1057C, reviews 136 REPAIR_REQUIRED + 136-R1 PASS bound df2cf906 per the Owner rebind, D-R136-RATINGS). Migration 211 NOT applied to staging otzfwilsiqrvbpcyahuv: BLOCKED. Pre-checks done (ledger 210 / 166 after #44, catalogue = OPS-210 post-210, PC-DB 3/3, 211 prerequisites + absent 12/12, info_blocks 0, e-mail-shaped names 2, free seated types 18 (0 orderable; DEV-OPS211-3), free on / paid off, push unset, 028E 136 PASS / 1 FAIL push 503 / state:210 PASS / state:211 PRE_211, functions dry-run new 1 geocode_address_v1 / changed 0 / deployed 13/13 unchanged, health ACTIVE_HEALTHY, no device run (RUN-2300)); dump staging-pre-211-20261102T221024Z.dump (450575dc…); step 3: JF027P9211_PREIMAGE_DRIFT (1122 of 1123 items match the pre-image; the item: storage.buckets) on the dry run (local rehearsal of the fresh pre-211 dump) and, read-only, on staging itself: Supabase Storage migration 74 unlock-object-versioning ran on staging 2026-11-02 10:49:21Z and changed the storage.buckets shape (buckets_versioning_dark_check -> buckets_versioning_standard_only_check, + trigger enforce_versioning_status_transition; md5 c90b6bcb vs the 211 pin 1bdd10a1); 211 not run on staging (STOP, no repair); staging unchanged at 210. Platform G6 minimum NOT raised (held at 0fcbe4d6; DEV-OPS211-7, OQ-OPS211-2). Nodes P9 -> ACCEPTED (Owner) · df2cf906 · Packet C Platform head (pointer OPS-211), S-DE-E +ops-211 (BLOCKED; status unchanged: DONE (Owner) · staging 210 · 0fcbe4d6 (functions 0619e58a)); PRODUCTION NOT_APPLIED for migrations 121–211."
     }
   ],
   "delegated_decision_policy": {
@@ -304457,5 +304550,6 @@
   "execution_checkpoint_before_20261102_review136r1": "JF027_P9_R9_R1_REPAIRED_REVIEW_136_R1_NEXT_P_df2cf906",
   "checkpoint_evidence_before_20261102_review136r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-r1-20261102/ADDENDUM_OQ_P9R9_9_FINAL.md",
   "updated_at_before_20261102_review136r1": "2026-11-02T16:50:00Z",
-  "updated_at_before_20261102_build_38": "2026-11-02T16:51:43.000Z"
+  "updated_at_before_20261102_build_38": "2026-11-02T16:51:43.000Z",
+  "updated_at_before_20261102_ops_211": "2026-11-02T17:30:27.000Z"
 }

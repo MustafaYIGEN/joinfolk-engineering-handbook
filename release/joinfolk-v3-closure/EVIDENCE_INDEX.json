@@ -85986,6 +85986,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "release-engineer self-check; TestFlight group add is the Owner action; smoke = launch to the login screen only; PRODUCTION NOT_APPLIED for migrations 121–211"
+    },
+    {
+      "evidence_id": "EV-JF027-OPS-211-20261102",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-211-20261102/OPS_211_STAGING.md",
+      "sha256": "36CA2E0BBC393D14E0566C773CA8E477B90195A43A12CC1F7D8172EBDAE84EC2",
+      "observed_at": "2026-11-02T22:21:59.000Z",
+      "status": "BLOCKED",
+      "track": "OPS",
+      "task": "JF-CLOSE-027",
+      "command": "ops-211-20261102/scripts: state0.sql, pcdb.sql (PACKET_C_RUNBOOK PC-DB verbatim), pre211.sql (211 prerequisites / absent; the preflight list; activity), seat_rule_ctx.sql, cols.sql, ctx_pre.sql, grants_switches.sql, diag_v5_ops.sql, pre_image.sql, fingerprint.sql, catalog_md5.sql, row_counts.sql, health_read.py + health_db.sql (M-75 health row), mgmt_read.py (secret names / functions list), functions_compare.py, RELEASE_PREFLIGHT_028E.sql (pre), dump_pre.sh (pg_dump -Fc / --schema-only), rehearsal_restore.sh, apply_211.sh (rehearsal only: refused), guard211_diag.sql (211 guard, NOTICE per item, ROLLBACK; rehearsal and staging), buckets_shape.sql, ledger_ops211.py (--dry-run on a copy first); psql / pg_dump 17.6 (docker supabase/postgres 17.6.1.167)",
+      "exit_code": 2,
+      "scope": "JF027-OPS-211 (staging 211 BLOCKED, p9 df2cf906; step 0 D-P9R9-OWNER-ACCEPTANCE)",
+      "verdict": "BLOCKED",
+      "files": {
+        "OPS_211_STAGING.md": "36CA2E0BBC393D14E0566C773CA8E477B90195A43A12CC1F7D8172EBDAE84EC2",
+        "pre.json": "42E81A91FC4BEC3F26C91A094C09CDE8FCD3E1B96A43DD35A31998F95C26E04A",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "staging only; 211 refused at the dry run (storage.buckets drift from Supabase Storage migration 74), not run on staging; post-checks and smoke not reached; compute tier / API log not readable by the token; implementer self-check; PRODUCTION NOT_APPLIED for migrations 121–211"
     }
   ],
   "source_references": [
@@ -86478,7 +86498,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R9_REVIEW136_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_df2cf906",
-  "updated_at": "2026-11-02T17:30:27.000Z",
+  "updated_at": "2026-11-02T22:21:59.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -86871,5 +86891,6 @@
   "updated_at_before_20261102_review133r1": "2026-11-02T16:17:21.000Z",
   "updated_at_before_20261102_review136r1": "2026-11-02T16:50:00Z",
   "execution_checkpoint_before_20261102_review136r1": "JF027_P9_R9_R1_REPAIRED_REVIEW_136_R1_NEXT_P_df2cf906",
-  "updated_at_before_20261102_build_38": "2026-11-02T16:51:43.000Z"
+  "updated_at_before_20261102_build_38": "2026-11-02T16:51:43.000Z",
+  "updated_at_before_20261102_ops_211": "2026-11-02T17:30:27.000Z"
 }
