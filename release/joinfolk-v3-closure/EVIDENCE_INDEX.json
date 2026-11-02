@@ -85809,6 +85809,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "staging only; read-only smoke (no gift, no wall start / open, no transfer, no Ops reassign); push closed and e-mail off on staging (one ruled 028E outcome row); \"no device run in progress\" read from auth activity, not Owner-confirmed; implementer self-check; PRODUCTION NOT_APPLIED for migrations 121–210"
+    },
+    {
+      "evidence_id": "EV-JF027-D17-REVIEW133-20261102",
+      "class": "INDEPENDENT_REVIEW+OWN_STACK+RELEASE_APK_ROWS_API36_API31+LEGACY_CHAIN+BASE_COMPARE+FAILS_BEFORE_SAMPLE+CAPTURES+LEDGER_DRYRUN_CHECK",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review133-20261101/INDEPENDENT_REVIEW_133.md",
+      "sha256": "0666DAB54A29B17992543AE1797167FE4830358E6D0A8F8181F0B76986EFF28E",
+      "observed_at": "2026-11-02T10:48:20.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review133-20261101/scripts (stack/*_r133, apply_210_r133.sh, build_r133_local_apk.sh, emu_r133.sh, dev_r133.py, kb_r133.py, kbform_r133.py, swipe_r133.sh, b17_toggle_r133.sh, q133.sh, rlog.sh, scope_r133.py, eslint_r133.sh, fails_before_r133.sh, port_r133.py, bringup_r133.sh, run_chain_r133.sh, rerun_r133.sh, base_compare_r133.sh, ledger_r133.py)",
+      "exit_code": 0,
+      "scope": "the D-17 head Mobile 8bb10fe in the reviewer clone C:/dev/jf-review-133; own disposable stack r133-* on Platform a6c67950 (stopped, not removed); p9 and Web read only",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_133.md": "FB669FF600CF0E32D64489AC9F8A2D1704DFE74C04B170374AC9337BC6CBEB90",
+        "VERDICT_R133.json": "4B7496F6BBA35CA04EC2831DF867B2DF8F48DF77B2433595E1D4223A95316CEF",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "release-APK rows against the reviewer's local stack (local-test env; bundle URL from the shared Metro cache, declared); harness fixture defect H-R133-FIX1 (crashed batteries re-run once; behaviour / e2e not re-run: machine no longer idle); push / session-expiry / network-dependent rows blocked; 210 ran as a6c67950's (superseded by 00A3C1E7); PRODUCTION NOT_APPLIED for migrations 121-210"
     }
   ],
   "source_references": [
@@ -86301,7 +86321,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R8_R1_REVIEW134R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_0fcbe4d6",
-  "updated_at": "2026-11-02T01:34:56.000Z",
+  "updated_at": "2026-11-02T10:48:20.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -86680,5 +86700,6 @@
   "execution_checkpoint_before_20261101_p9r8r1": "JF027_P9_R8_REVIEW134_REPAIR_REQUIRED_P_a6c67950",
   "updated_at_before_20261102_review134r1": "2026-11-01T23:02:30.000Z",
   "execution_checkpoint_before_20261102_review134r1": "JF027_P9_R8_R1_REPAIRED_REVIEW_134_R1_NEXT_P_0fcbe4d6",
-  "updated_at_before_20261102_ops_210": "2026-11-01T23:56:02.000Z"
+  "updated_at_before_20261102_ops_210": "2026-11-01T23:56:02.000Z",
+  "updated_at_before_20261102_review133": "2026-11-02T01:34:56.000Z"
 }
