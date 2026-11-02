@@ -85869,6 +85869,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "local disposable Postgres only; the Edge function not served (deno tests with injected deps + code reading; Nominatim not called); Web / Mobile only read for the RPC-name grant sweep; procedural AI-session independence"
+    },
+    {
+      "evidence_id": "EV-JF027-D-17-R1-20261102",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d17-r1-20261102/TASK_RECORD_JF027_D17R1.md",
+      "sha256": "3374E38C41B15CCDD8DA3EC7B15B322F896D58E5F2C5521999F6DDFAD56B463E",
+      "observed_at": "2026-11-02T14:36:56.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "d17-r1-20261102/scripts: fails_before_d17r1.sh, eslint_delta_d17r1.sh, scope_d17r1.py, build_d17r1_apk.sh, dev_d17r1.py, kbform_d17r1.py, readback_d17r1.py, swipe_cold_d17r1.sh, pill_edge_d17r1.py, stack/*, ledger_d17r1.py (--dry-run first), sha256_evidence_d17r1.py; render-checklist, evaluate-gates, evaluate-gates.test",
+      "exit_code": 0,
+      "scope": "JF027-D-17-R1 (Mobile d12-mobile d12 b30a2dd4 = 8bb10fe + 15 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_D17R1.md": "3374E38C41B15CCDD8DA3EC7B15B322F896D58E5F2C5521999F6DDFAD56B463E",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; the finding rows (DEVICE_RUN_5 §D) on release APKs against a local 209 + 210-R1 stack, API 36 + API 31; iOS not run; R133-12 not fixed (OQ with its rate); declared test edits in CHAIN_ATTRIBUTION_D17R1.md; PRODUCTION NOT_APPLIED for migrations 121-210"
     }
   ],
   "source_references": [
@@ -86361,7 +86380,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R9_REVIEW136_REPAIR_REQUIRED_P_913cd5f7",
-  "updated_at": "2026-11-02T13:51:42.000Z",
+  "updated_at": "2026-11-02T14:36:56.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -86745,5 +86764,6 @@
   "updated_at_before_20261102_p9r9": "2026-11-02T10:48:20.000Z",
   "execution_checkpoint_before_20261102_p9r9": "JF027_P9_R8_R1_REVIEW134R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_0fcbe4d6",
   "updated_at_before_20261102_review136": "2026-11-02T12:36:34.000Z",
-  "execution_checkpoint_before_20261102_review136": "JF027_P9_R9_IMPLEMENTED_REVIEW_136_NEXT_P_913cd5f7"
+  "execution_checkpoint_before_20261102_review136": "JF027_P9_R9_IMPLEMENTED_REVIEW_136_NEXT_P_913cd5f7",
+  "updated_at_before_20261102_d_17_r1": "2026-11-02T13:51:42.000Z"
 }

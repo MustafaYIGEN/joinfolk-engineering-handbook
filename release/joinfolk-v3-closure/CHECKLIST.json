@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-02T13:51:42.000Z",
+  "updated_at": "2026-11-02T14:36:56.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34619,6 +34619,13 @@
           "status": "OPEN",
           "reason": "Independent review 136 of JF027-P9-R9 (Platform p9 913cd5f7, migration 211): REPAIR_REQUIRED. P1 0 P2 1 P3 0 P4 2: R136-1 the binding Owner answer to OQ-P9R9-9 (a seat by ticket type; GA never) not enforced (own rows RXS1 / RXS2 fail on s211 and c211); otherwise 210 -> 211 rc 0, idempotency, drift, prerequisite (fresh container), chain 0 -> 211 167/0 (c211 = s211), 211 suite 72/72, own rows RX 19/21 (the 2 = R136-1) and RR 4/4, battery 91 suites 0 regressions, 028E 138/0/2/1 state:211 PASS, grants PUBLIC 0 / anon 63, dry-run 14/14, contracts 3 pre-existing, pinned readers byte-identical P9 -> REPAIR_REQUIRED; P9 node pointer -> P9-R9-R1; track and global pointers unchanged; JF-CLOSE-015 unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-211.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review136-20261102/INDEPENDENT_REVIEW_136.md"
+        },
+        {
+          "at": "2026-11-02T14:36:56.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-17-R1: review 133 findings R133-1 .. R133-17 (P2 R133-1 photos, R133-2 city box, R133-3 Biletler route, R133-4 comments layer; P3 R133-5 .. R133-11, R133-17; P4 R133-13 .. R133-16; the Owner addendum: R133-15 items 2 / 3 / 10 / 11, R133-17) at d12-mobile d12 b30a2dd4 (8bb10fe + 15 commits, 0 sub-agents, not pushed; stack bound to 210-R1 0fcbe4d6). Proof (counted once): unit d17r1 13/13; fails-before 12/12 commits with rows on their parents; 13/13 rows fail on 8bb10fe; device rows DEVICE_RUN_5 §D on release APKs (12c337d, 2bad535, the code head 3dd3b5d dbeaac6c…) against a local 209 + 210-R1 stack: API 36 24/24 closing rows PASS (+ 2 superseded R133-5 FAIL lines on earlier APKs, 1 PARTIAL deep-link landing = OQ-D17R1-4), API 31 10/10 PASS; R133-1 read-back (get_public_venue_detail_v2) owner + Host manager API 36 + 31 yes; R133-2 search_city_page_v1 capture yes; R133-12 OQ (3/6 missed at +1 s on each API, 0/4 at +3 s); iOS not run; idle block declared (another session's p9r9-db; own rebuilds inside the block); suite 1318/1318 (8bb10fe 1305 + 13; archive +0); ESLint errors 20 = 20, warnings 565 = 565 (whole tree, base 8bb10fe); locales 4/4 (8 files: modules refused lines x2, tickets limit copy x1); hex 0. 12 declared deviations, OQ-D17R1-1..8. New node D +d-17-r1, IMPLEMENTED · D-17 head (D-17-R1) · awaiting review 133-R1, pointer REVIEW-133-R1; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-210.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d17-r1-20261102/TASK_RECORD_JF027_D17R1.md"
         }
       ],
       "execution_subgates": [
@@ -65935,6 +65942,78 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-211",
         "jf027_verified": false
+      },
+      "d_17_r1_20261102_d_17_r1": {
+        "at": "2026-11-02T14:36:56.000Z",
+        "date": "2026-11-02",
+        "packet": "JF027-D-17-R1 (D track; review 133 findings R133-1 .. R133-17 + the Owner addendum)",
+        "node": "D +d-17-r1",
+        "status": "IMPLEMENTED · D-17 head (D-17-R1) · awaiting review 133-R1",
+        "pointer": "REVIEW-133-R1",
+        "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-17-R1.md (sha256 BE654CA76365D17E18DD3F256EDA13DB9163311A08EDA1F1D9E9D569650A7315)",
+        "rulings": "D-UNATTENDED-1; Owner addendum 2026-11-02 (R133-15 item 10 P3, items 2 / 3 / 11, R133-17 P3 with a device row; budget +2)",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d12",
+          "base": "8bb10fe222b2b8ed434e30c5aa134f0150079287 (the D-17 head of review 133: D-17-R0)",
+          "head": "b30a2dd49d29b9b4775f40586d26b30d7c97dbf7",
+          "commits": [
+            "D17R1-TICKETS-ROUTE 73fd4ecc82c27f482c6ef45ba581ec9b933a6f43",
+            "D17R1-COMMENTS 3036ffee9876494c15a261b70df503a4eb5a91d2",
+            "D17R1-VENUES-RELIC 6436dc1f6f8df3f6e8bf49802244899951469d24",
+            "D17R1-NOTIF-ACTOR c437f49bf88dba30fafa0c471f8a12f0bb6fc469",
+            "D17R1-CITY-BOX 03e00bb5461c8a2b36492aa24fc2652f4236a337",
+            "D17R1-PHOTOS 430562e941c40f3b460919ae01d88e3982e8cae1",
+            "D17R1-TICKET 59082350d2fc20700bd16574775a0223bee296d9",
+            "D17R1-KEYBOARD 1e743b23f518acdb0f458e4f7e30ff3f3ed1d80a",
+            "D17R1-HELPERS 68f6b1087e4c75feb1dd69abebb64cf37da7480e",
+            "D17R1-P4 8286f65198de4a91bb6f1162a4911a393300d785",
+            "D17R1-P4-2 35ea160065b618459382b6ebd33ab2dd61dee001",
+            "D17R1-LINT 12c337d46a63186f18c8365ab958944beb3ede36",
+            "D17R1-KEYBOARD-2 2bad535285a0ae300405ee4762be5aa17c8d058e",
+            "D17R1-KEYBOARD-3 3dd3b5d008abab885e055667782aeab064de05e5",
+            "D17R1-DOC b30a2dd49d29b9b4775f40586d26b30d7c97dbf7"
+          ],
+          "pushed": false,
+          "history_rewrite": "none"
+        },
+        "platform": "none (local stack d17r1-* = the d17b world at 209 + 210 from Platform 0fcbe4d6 (210-R1), disposable device-row data; no Platform / Web diff)",
+        "proof": {
+          "unit": "d17r1 13/13",
+          "fails_before": "12/12 commits with rows on their parents; 13/13 rows fail on 8bb10fe",
+          "device_rows": "DEVICE_RUN_5 §D on release APKs (12c337d, 2bad535, the code head 3dd3b5d dbeaac6c…) against a local 209 + 210-R1 stack: API 36 24/24 closing rows PASS (+ 2 superseded R133-5 FAIL lines on earlier APKs, 1 PARTIAL deep-link landing = OQ-D17R1-4), API 31 10/10 PASS; R133-1 read-back (get_public_venue_detail_v2) owner + Host manager API 36 + 31 yes; R133-2 search_city_page_v1 capture yes; R133-12 OQ (3/6 missed at +1 s on each API, 0/4 at +3 s); iOS not run; idle block declared (another session's p9r9-db; own rebuilds inside the block)",
+          "suite": "1318/1318 (8bb10fe 1305 + 13; archive +0)",
+          "eslint": "errors 20 = 20, warnings 565 = 565 (whole tree, base 8bb10fe)",
+          "locales": "4/4 (8 files: modules refused lines x2, tickets limit copy x1)",
+          "hex_added": "0",
+          "emoji_added": "0",
+          "firebase_absent": "yes",
+          "sk_live": "0",
+          "packages_changed": "0"
+        },
+        "dependencies_added": "none (package.json / yarn.lock unchanged)",
+        "open_questions": [
+          "OQ-D17R1-1",
+          "OQ-D17R1-2",
+          "OQ-D17R1-3",
+          "OQ-D17R1-4",
+          "OQ-D17R1-5",
+          "OQ-D17R1-6",
+          "OQ-D17R1-7",
+          "OQ-D17R1-8"
+        ],
+        "declared_deviations": 12,
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d17-r1-20261102/TASK_RECORD_JF027_D17R1.md",
+        "record_sha256": "3374E38C41B15CCDD8DA3EC7B15B322F896D58E5F2C5521999F6DDFAD56B463E",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d17-r1-20261102/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 133-R1 -> D-17-ACCEPT -> build 38",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-210"
       }
     },
     {
@@ -150216,6 +150295,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 136 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-136 verdict REPAIR_REQUIRED on JF027-P9-R9 (Platform p9 913cd5f7); the P9 node only (D-LEDGER-POINTERS-1), track / global pointers kept; JF-CLOSE-015 untouched; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-211."
+    },
+    {
+      "at": "2026-11-02T14:36:56.000Z",
+      "kind": "JF027_D17R1_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-17-R1 brief + the Owner addendum, 2026-11-02; 0 sub-agents)",
+      "reason": "JF027-D-17-R1: review 133 findings R133-1 .. R133-17 (P2 R133-1 photos, R133-2 city box, R133-3 Biletler route, R133-4 comments layer; P3 R133-5 .. R133-11, R133-17; P4 R133-13 .. R133-16; the Owner addendum: R133-15 items 2 / 3 / 10 / 11, R133-17) at d12-mobile d12 b30a2dd4 (8bb10fe + 15 commits, 0 sub-agents, not pushed; stack bound to 210-R1 0fcbe4d6). Proof (counted once): unit d17r1 13/13; fails-before 12/12 commits with rows on their parents; 13/13 rows fail on 8bb10fe; device rows DEVICE_RUN_5 §D on release APKs (12c337d, 2bad535, the code head 3dd3b5d dbeaac6c…) against a local 209 + 210-R1 stack: API 36 24/24 closing rows PASS (+ 2 superseded R133-5 FAIL lines on earlier APKs, 1 PARTIAL deep-link landing = OQ-D17R1-4), API 31 10/10 PASS; R133-1 read-back (get_public_venue_detail_v2) owner + Host manager API 36 + 31 yes; R133-2 search_city_page_v1 capture yes; R133-12 OQ (3/6 missed at +1 s on each API, 0/4 at +3 s); iOS not run; idle block declared (another session's p9r9-db; own rebuilds inside the block); suite 1318/1318 (8bb10fe 1305 + 13; archive +0); ESLint errors 20 = 20, warnings 565 = 565 (whole tree, base 8bb10fe); locales 4/4 (8 files: modules refused lines x2, tickets limit copy x1); hex 0. 12 declared deviations, OQ-D17R1-1..8. New node D +d-17-r1, IMPLEMENTED · D-17 head (D-17-R1) · awaiting review 133-R1, pointer REVIEW-133-R1; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-210."
     }
   ],
   "delegated_decision_policy": {
@@ -284522,6 +284611,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 136 of JF027-P9-R9 at Platform p9 913cd5f7: REPAIR_REQUIRED; P9 node pointer P9-R9-R1; track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review136-20261102/INDEPENDENT_REVIEW_136.md"
+    },
+    {
+      "at": "2026-11-02T14:36:56.000Z",
+      "previous": "JF027_P9_R9_REVIEW136_REPAIR_REQUIRED_P_913cd5f7",
+      "current": "JF027_P9_R9_REVIEW136_REPAIR_REQUIRED_P_913cd5f7",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-17-R1 implemented (Mobile d12-mobile d12 b30a2dd4; IMPLEMENTED · D-17 head (D-17-R1) · awaiting review 133-R1; node pointer REVIEW-133-R1); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d17-r1-20261102/TASK_RECORD_JF027_D17R1.md"
     }
   ],
   "next_checkpoint": {
@@ -303734,5 +303831,6 @@
   "updated_at_before_20261102_p9r9": "2026-11-02T10:48:20.000Z",
   "execution_checkpoint_before_20261102_review136": "JF027_P9_R9_IMPLEMENTED_REVIEW_136_NEXT_P_913cd5f7",
   "checkpoint_evidence_before_20261102_review136": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-20261102/TASK_RECORD_JF027_P9_R9.md",
-  "updated_at_before_20261102_review136": "2026-11-02T12:36:34.000Z"
+  "updated_at_before_20261102_review136": "2026-11-02T12:36:34.000Z",
+  "updated_at_before_20261102_d_17_r1": "2026-11-02T13:51:42.000Z"
 }
