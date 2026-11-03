@@ -8490,3 +8490,17 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
 - pg_cron enabled on staging (OQ-OPS212-1 not triggered); the video re-check job not registered (PC-VIDEO-RECHECK after OPS-FUNCTIONS-1). Functions none deployed; dry-run list: geocode_address_v1 new, event-video-stream-webhook and transactional-email changed (DEV-OPS2112-1).
 - Open: OQ-OPS2112-1 OPS-FUNCTIONS-1 list incl. transactional-email | OQ-OPS2112-2 who adds the D-PREIMAGE-1 §c interim Packet C row.
 - S-DE-E node +ops-211-212 (DONE; staging 212); AE scope staging line -> #212; Platform G6 minimum -> cc41c43a. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-211-212-20261103/OPS_211_212_STAGING.md (SHA-256 E84BE3DC17380A7BB2351B508520B5C6689AAF69A500D9954DA768DD7F1AE753). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–212.
+
+## OQ-OPS2112-1 / D-GEOCODE-1 / OQ-OPS2112-2 (Owner decisions; OPS-FUNCTIONS-1 brief, 2026-11-03; recorded 2026-11-03T09:44:47.000Z by JF027-OPS-FUNCTIONS-1 step 6)
+
+- Source: the OPS-FUNCTIONS-1 brief (C:/dev/jf-briefs/OPS-FUNCTIONS-1.md, SHA-256 BBA29CC5B50ACA28A7B2083D2B5859AD528882F7BDAAC490C130F9168C2912E1), verbatim:
+- "**OQ-OPS2112-1 → yes, deploy `transactional-email`**"
+- "**D-GEOCODE-1**: `geocode_address_v1` (Nominatim) is deployed to staging now; production use is decided at Packet C (usage policy: ≤ 1 req/s, identifying User-Agent, 90 d cache — all in the function; if Packet C finds the volume too high, a paid geocoder replaces the provider behind the same contract)."
+- "**OQ-OPS2112-2 → yes**, the Packet C runbook row is a Platform doc change → P9-R11, not here."
+
+## D-027-OPS-FUNCTIONS-1 (verdict note, not an Owner decision; OPS track; 2026-11-03T09:44:47.000Z)
+
+- JF027-OPS-FUNCTIONS-1: geocode_address_v1 (new), event-video-stream-webhook and transactional-email (changed) of p9 cc41c43a **deployed to staging** otzfwilsiqrvbpcyahuv (verify_jwt as config.toml); the video re-check sweep `jf-event-video-recheck` (* * * * *, PC-VIDEO-RECHECK verbatim) registered and running (4/4 runs, webhook 200 ok:true). Post: 14/14 deployed, dry-run 0 changes, 028E state:212 PASS; transactional-email not called (no dry-run flag).
+- First run stopped at step 1 (EVENT_VIDEO_RECHECK_SECRET absent); the Owner set it (Edge + vault) and ordered the resume.
+- **One post-check FAILED**: geocode_address_v1 answered 502 PROVIDER_UNAVAILABLE on its one allowed call (0 cache rows); the cause is not logged. Open: OQ-OPSF-2 (diagnostic call / log, or the D-GEOCODE-1 paid-geocoder fallback).
+- S-DE-E node +ops-functions-1; AE scope staging line updated. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-functions-1-20261103/OPS_FUNCTIONS_1_STAGING.md (SHA-256 3815FCCDF497D132BA3EFEFF513CAC51E92130988FEEF216276F8F4A09A37A12). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–212.

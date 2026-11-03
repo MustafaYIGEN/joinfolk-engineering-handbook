@@ -86164,6 +86164,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "staging only; functions not deployed (OPS-FUNCTIONS-1; the dry-run list includes transactional-email, DEV-OPS2112-1); the video re-check job not scheduled (PC-VIDEO-RECHECK after the deploy); compute tier / API log not readable by the token (ACTIVE_HEALTHY suffices, OQ-OPS211-4); implementer self-check; PRODUCTION NOT_APPLIED for migrations 121–212"
+    },
+    {
+      "evidence_id": "EV-JF027-OPS-FUNCTIONS-1-20261103",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-functions-1-20261103/OPS_FUNCTIONS_1_STAGING.md",
+      "sha256": "3815FCCDF497D132BA3EFEFF513CAC51E92130988FEEF216276F8F4A09A37A12",
+      "observed_at": "2026-11-03T09:44:47.000Z",
+      "status": "DONE",
+      "track": "OPS",
+      "task": "JF-CLOSE-027",
+      "command": "ops-functions-1-20261103/scripts: mgmt_read.py (secret names / functions list), functions_compare.py, fn_changed.py, state_pre.sql, state_resume.sql, npx supabase 3.0.0 functions download / deploy (--remote=<staging ref> --use-api), sweep_register.sql (PC-VIDEO-RECHECK verbatim), sweep_check.sql, post_calls.py, post_db.sql, post_db2.sql, RELEASE_PREFLIGHT_028E.sql (cc41c43a), sum028e.py, health_read.py, state_end.sql, grants_switches.sql, ledger_opsf1.py (--dry-run on a copy first); psql 17.6 (docker supabase/postgres 17.6.1.167, --rm)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-FUNCTIONS-1 (staging functions deploy + video re-check sweep, p9 cc41c43a)",
+      "verdict": "DONE (1 post-check FAILED: geocode provider, OQ-OPSF-2)",
+      "files": {
+        "OPS_FUNCTIONS_1_STAGING.md": "3815FCCDF497D132BA3EFEFF513CAC51E92130988FEEF216276F8F4A09A37A12",
+        "STOP_OPS_FUNCTIONS_1.md": "1AE8285A428376F164B783F09EA732F671B261911ADFE160C4CE7CEBEB6EA6C0",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "staging only; geocode_address_v1 provider call failed (502) and the cause is not logged (OQ-OPSF-2); transactional-email application_decided not exercised (no dry-run flag); implementer self-check; PRODUCTION NOT_APPLIED for migrations 121–212"
     }
   ],
   "source_references": [
@@ -86656,7 +86676,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R10_R1_REVIEW138_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_cc41c43a",
-  "updated_at": "2026-11-03T08:18:52.000Z",
+  "updated_at": "2026-11-03T09:44:47.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -87062,5 +87082,6 @@
   "updated_at_before_20261103_d_18a": "2026-11-03T05:52:37.000Z",
   "updated_at_before_20261103_review138r1": "2026-11-03T06:27:57.000Z",
   "execution_checkpoint_before_20261103_review138r1": "JF027_P9_R10_R1_IMPLEMENTED_REVIEW_138_R1_NEXT_P_cc41c43a",
-  "updated_at_before_20261103_ops_211_212": "2026-11-03T07:39:29.000Z"
+  "updated_at_before_20261103_ops_211_212": "2026-11-03T07:39:29.000Z",
+  "updated_at_before_20261103_ops_functions_1": "2026-11-03T08:18:52.000Z"
 }

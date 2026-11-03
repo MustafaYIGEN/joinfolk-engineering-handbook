@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-03T08:18:52.000Z",
+  "updated_at": "2026-11-03T09:44:47.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34731,6 +34731,13 @@
           "status": "OPEN",
           "reason": "JF027-OPS-211+212 (0 sub-agents; step 0 D-P9R10-OWNER-ACCEPTANCE written before, snapshot ead244d): migrations 211-R2' (F7463165) and 212-R1 (6EB5DA61) of p9 cc41c43a applied to staging otzfwilsiqrvbpcyahuv in order, each with its own backup / rehearsal / apply / post-check: 211 POSTIMAGE_OK first apply, ledger 167, lock window 5,472 ms, post-checks 15/15 (028E state:211 PASS, host-media public-read 0 objects, PUBLIC 0 / anon 63, VENDOR_INFO 14); 212 POSTIMAGE_OK first apply, ledger 168, lock window 7,975 ms, post-checks 16/16 (028E state:212 PASS, effective_status 6/6, new RPCs 8/8 authenticated-only, notification types 4 (33 rows), pg_cron video sweep not registered (PC-VIDEO-RECHECK after the deploy), functions none deployed, smoke 10/10 + 2). Pre-checks: pg_cron enabled, Storage migration level 74, free on / paid off, push unset, ACTIVE_HEALTHY, no device run. Backups A 76fddcbc… / B a664feeb…. S-DE-E -> DONE (Owner) · staging 212 · cc41c43a (functions 0619e58a); AE scope staging line -> #212; Platform G6 minimum -> cc41c43a (D-G6-MINIMUMS-21 addendum (Platform line; with D-P9R10-OWNER-ACCEPTANCE)); PRODUCTION NOT_APPLIED for migrations 121–212.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-211-212-20261103/OPS_211_212_STAGING.md"
+        },
+        {
+          "at": "2026-11-03T09:44:47.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-OPS-FUNCTIONS-1 (0 sub-agents; first run stopped at step 1: EVENT_VIDEO_RECHECK_SECRET absent; the Owner set the Edge + vault secrets; resumed): geocode_address_v1 (new, v1, verify_jwt true), event-video-stream-webhook (v9, false) and transactional-email (v9, false) of p9 cc41c43a deployed to staging otzfwilsiqrvbpcyahuv (npx supabase 3.0.0 --remote=<staging ref>); backup of the two changed functions = v7 source (local); pg_cron job jf-event-video-recheck (* * * * *, invoke_event_video_recheck_v1, PC-VIDEO-RECHECK verbatim) registered, 4/4 runs 200 ok:true; post: deployed 14/14 (13 + 1 new), dry-run 0 changes, 028E state:212 PASS, webhook liveness 405, transactional-email not called (no dry-run flag); geocode 1 call FAILED (502 PROVIDER_UNAVAILABLE, 0 cache rows; OQ-OPSF-2). S-DE-E -> DONE (Owner) · staging 212 · cc41c43a (functions cc41c43a; geocode provider check FAILED, OQ-OPSF-2); AE scope staging line updated; PRODUCTION NOT_APPLIED for migrations 121–212.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-functions-1-20261103/OPS_FUNCTIONS_1_STAGING.md"
         }
       ],
       "execution_subgates": [
@@ -61184,8 +61191,8 @@
         "accepted_in_20261027_records_2b": "ACCEPTED (Owner) with P9 + R1..R4 and addenda at Platform p9 0619e58a (D-P9-OWNER-ACCEPTANCE); see p9_platform_20261024_records_1/p9-accept; this entry's status leaf is history (left as written)"
       },
       "s_de_e_20261027_records_2b": {
-        "node": "S-DE-E +done +ops-207 +ops-208 +ops-semipro +ops-209 +ops-210 +ops-211 +ops-211-212",
-        "status": "DONE (Owner) · staging 212 · cc41c43a (functions 0619e58a)",
+        "node": "S-DE-E +done +ops-207 +ops-208 +ops-semipro +ops-209 +ops-210 +ops-211 +ops-211-212 +ops-functions-1",
+        "status": "DONE (Owner) · staging 212 · cc41c43a (functions cc41c43a; geocode provider check FAILED, OQ-OPSF-2)",
         "pointer": "STORE-READY",
         "at": "2026-10-27T13:42:46.000Z",
         "date": "2026-10-27",
@@ -61576,6 +61583,48 @@
           "g6": "D-G6-MINIMUMS-21 addendum (Platform line; with D-P9R10-OWNER-ACCEPTANCE): Platform -> cc41c43a",
           "accepted_heads": "Platform cc41c43a (D-P9R10-OWNER-ACCEPTANCE, step 0); others unchanged",
           "pointers": "P9 node OPS-211+212 (step 0; unchanged here); others unchanged",
+          "production_touched": "NO",
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–212"
+        },
+        "node_before_20261103_ops_functions_1": "S-DE-E +done +ops-207 +ops-208 +ops-semipro +ops-209 +ops-210 +ops-211 +ops-211-212",
+        "status_before_20261103_ops_functions_1": "DONE (Owner) · staging 212 · cc41c43a (functions 0619e58a)",
+        "ops_functions_1": {
+          "at": "2026-11-03T09:44:47.000Z",
+          "date": "2026-11-03",
+          "outcome": "DONE with one FAILED post-check (three functions deployed to staging and verified, sweep registered and running; geocode_address_v1 provider 502, OQ-OPSF-2)",
+          "packet": "JF027-OPS-FUNCTIONS-1 (OPS, staging only): deploy the three Edge function changes of 211/212 to staging and register the video re-check sweep",
+          "brief": "C:/dev/jf-briefs/OPS-FUNCTIONS-1.md (sha256 BBA29CC5B50ACA28A7B2083D2B5859AD528882F7BDAAC490C130F9168C2912E1)",
+          "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT); staging-only credentials by name",
+          "first_run": "stopped at step 1 (EVENT_VIDEO_RECHECK_SECRET not set; C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-functions-1-20261103/STOP_OPS_FUNCTIONS_1.md sha256 1AE8285A428376F164B783F09EA732F671B261911ADFE160C4CE7CEBEB6EA6C0); the Owner set the Edge secret and vault joinfolk_event_video_recheck_secret (09:25:56Z) and ordered the resume from step 1 with npx supabase",
+          "platform_source": "p9-platform cc41c43a2f76bd641ffc9b704aa1f7cddc30e410 (repo worktree, clean apart from supabase/.temp)",
+          "pre": "staging 212 (249 rows, head 20270301120000); deployed 13/13 = OPS-210; dry-run exactly 3 (geocode_address_v1 new, event-video-stream-webhook and transactional-email changed); required env names 8/8 distinct present (EVENT_VIDEO_RECHECK_SECRET after the Owner set it); NOTIFICATION_DELIVERY_MODE unset (D-SDE-E-2) and RESEND_API_KEY absent (live mode only); pg_cron 1.6.4, 11 jobs",
+          "backup": "npx supabase functions download (separate workdir, local only): event-video-stream-webhook and transactional-email v7 = 0619e58a source, 10/10 files",
+          "deploy": "npx supabase 3.0.0 functions deploy --remote=otzfwilsiqrvbpcyahuv --use-api (--import-map supabase/functions/deno.json for geocode / email after a bundler refusal, DEV-OPSF1-3): geocode_address_v1 v1 verify_jwt true; event-video-stream-webhook v9 false; transactional-email v9 false (as config.toml)",
+          "sweep": "cron.schedule('jf-event-video-recheck', '* * * * *', $$SELECT public.invoke_event_video_recheck_v1()$$) (PACKET_C_RUNBOOK PC-VIDEO-RECHECK verbatim), jobid 17; 4/4 runs succeeded 09:38-09:41Z, webhook 200 ok:true each; cron 11 -> 12 active",
+          "post": "geocode_address_v1 1 call user+1 -> 502 PROVIDER_UNAVAILABLE, 0 cache rows (FAILED; not retried; OQ-OPSF-2); webhook liveness GET 405 + sweep 200; transactional-email not called (no dry-run flag); deployed 14/14 (13 + 1 new; DEV-OPSF1-4); dry-run 0 changes (39 deployed source files = cc41c43a); 028E 137 PASS / 1 FAIL (push 503, ruled) / 2 MANUAL / 2 INFO, state:212 PASS; ACTIVE_HEALTHY; PUBLIC 0 / anon 63; free on / paid off; push unset",
+          "staging_end": "head 20270301120000 (#212), 249 rows; functions 14 (3 cc41c43a + 11 unchanged bundles); cron 12 active incl. jf-event-video-recheck; free ticketing on; paid ticketing off; push mode unset; ACTIVE_HEALTHY",
+          "deviations": [
+            "DEV-OPSF1-1",
+            "DEV-OPSF1-2",
+            "DEV-OPSF1-3",
+            "DEV-OPSF1-4",
+            "DEV-OPSF1-5",
+            "DEV-OPSF1-6",
+            "DEV-OPSF1-7",
+            "DEV-OPSF1-8"
+          ],
+          "open_questions": [
+            "OQ-OPSF-2"
+          ],
+          "observations": [
+            "OBS-OPSF-1 (asset c0d8592b fails its Stream re-query each sweep; OPS-STAGING-CLEAN-1)"
+          ],
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-functions-1-20261103/OPS_FUNCTIONS_1_STAGING.md",
+          "record_sha256": "3815FCCDF497D132BA3EFEFF513CAC51E92130988FEEF216276F8F4A09A37A12",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-functions-1-20261103/SHA256_EVIDENCE.txt",
+          "evidence_sha256": "written after this ledger write (hash in the bridge)",
+          "evidence_id": "EV-JF027-OPS-FUNCTIONS-1-20261103",
+          "pointers": "unchanged (P9 node, track / global pointers)",
           "production_touched": "NO",
           "production": "PRODUCTION NOT_APPLIED for migrations 121–212"
         }
@@ -151956,6 +152005,16 @@
       "change_request": "none",
       "authority": "OWNER (D-P9R10-OWNER-ACCEPTANCE, via the OPS-211+212 brief) + IMPLEMENTER (OPS-211+212; 0 sub-agents)",
       "reason": "JF027-OPS-211+212 (0 sub-agents; step 0 D-P9R10-OWNER-ACCEPTANCE written before, snapshot ead244d): migrations 211-R2' (F7463165) and 212-R1 (6EB5DA61) of p9 cc41c43a applied to staging otzfwilsiqrvbpcyahuv in order, each with its own backup / rehearsal / apply / post-check: 211 POSTIMAGE_OK first apply, ledger 167, lock window 5,472 ms, post-checks 15/15 (028E state:211 PASS, host-media public-read 0 objects, PUBLIC 0 / anon 63, VENDOR_INFO 14); 212 POSTIMAGE_OK first apply, ledger 168, lock window 7,975 ms, post-checks 16/16 (028E state:212 PASS, effective_status 6/6, new RPCs 8/8 authenticated-only, notification types 4 (33 rows), pg_cron video sweep not registered (PC-VIDEO-RECHECK after the deploy), functions none deployed, smoke 10/10 + 2). Pre-checks: pg_cron enabled, Storage migration level 74, free on / paid off, push unset, ACTIVE_HEALTHY, no device run. Backups A 76fddcbc… / B a664feeb…. S-DE-E -> DONE (Owner) · staging 212 · cc41c43a (functions 0619e58a); AE scope staging line -> #212; Platform G6 minimum -> cc41c43a (D-G6-MINIMUMS-21 addendum (Platform line; with D-P9R10-OWNER-ACCEPTANCE)); PRODUCTION NOT_APPLIED for migrations 121–212."
+    },
+    {
+      "at": "2026-11-03T09:44:47.000Z",
+      "kind": "JF027_OPS_FUNCTIONS_1_DONE",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER (OPS-FUNCTIONS-1 brief + resume instruction) + IMPLEMENTER (0 sub-agents)",
+      "reason": "JF027-OPS-FUNCTIONS-1 (0 sub-agents; first run stopped at step 1: EVENT_VIDEO_RECHECK_SECRET absent; the Owner set the Edge + vault secrets; resumed): geocode_address_v1 (new, v1, verify_jwt true), event-video-stream-webhook (v9, false) and transactional-email (v9, false) of p9 cc41c43a deployed to staging otzfwilsiqrvbpcyahuv (npx supabase 3.0.0 --remote=<staging ref>); backup of the two changed functions = v7 source (local); pg_cron job jf-event-video-recheck (* * * * *, invoke_event_video_recheck_v1, PC-VIDEO-RECHECK verbatim) registered, 4/4 runs 200 ok:true; post: deployed 14/14 (13 + 1 new), dry-run 0 changes, 028E state:212 PASS, webhook liveness 405, transactional-email not called (no dry-run flag); geocode 1 call FAILED (502 PROVIDER_UNAVAILABLE, 0 cache rows; OQ-OPSF-2). S-DE-E -> DONE (Owner) · staging 212 · cc41c43a (functions cc41c43a; geocode provider check FAILED, OQ-OPSF-2); AE scope staging line updated; PRODUCTION NOT_APPLIED for migrations 121–212."
     }
   ],
   "delegated_decision_policy": {
@@ -289699,7 +289758,7 @@
       "AE": {
         "task_id": "JF-CLOSE-027",
         "check_id": "STORE-READY",
-        "scope": "STORE-READY: Mobile store-readiness pass (D-STORE-READY-2 §B STORE-READY row; after D-13, before build 35; verified with paid_ticketing off, D-ENTITY-1 §3). Staging is at #212 (OPS-211+212: migrations 211-R2' and 212-R1 of p9 cc41c43a, 2026-11-03; 210 via OPS-210) with the 13 functions from p9 0619e58a (S-DE-E DONE; geocode_address_v1 new and event-video-stream-webhook / transactional-email changed, not deployed: OPS-FUNCTIONS-1): sweep + go-live jobs active, mark_ended_events_v1 unscheduled (Packet C decides), the video re-check sweep not scheduled (PC-VIDEO-RECHECK after the deploy), Host reviews / ratings / followers keyed by hosts.id, wall relics on for the 45 system walls, host-media bucket public-read, effective_status in the six reads, build-37 phones lose open_city_wall_v1 / activate_city_wall_v1 until build 38, free ticketing on, paid ticketing off, push delivery closed (mode unset, D-SDE-E-2). In parallel D-13 -> review 115 -> D-13-ACCEPT; then S-PW-R3 -> review; build 35 + device run 3 -> S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–212.",
+        "scope": "STORE-READY: Mobile store-readiness pass (D-STORE-READY-2 §B STORE-READY row; after D-13, before build 35; verified with paid_ticketing off, D-ENTITY-1 §3). Staging is at #212 (OPS-211+212: migrations 211-R2' and 212-R1 of p9 cc41c43a, 2026-11-03; 210 via OPS-210) with 14 functions (S-DE-E DONE; OPS-FUNCTIONS-1, 2026-11-03: geocode_address_v1 new, event-video-stream-webhook and transactional-email from p9 cc41c43a, the other 11 from p9 0619e58a; geocode_address_v1 answered 502 PROVIDER_UNAVAILABLE on its one post-check call, OQ-OPSF-2): sweep + go-live jobs active, mark_ended_events_v1 unscheduled (Packet C decides), the video re-check sweep jf-event-video-recheck every minute (PC-VIDEO-RECHECK done), Host reviews / ratings / followers keyed by hosts.id, wall relics on for the 45 system walls, host-media bucket public-read, effective_status in the six reads, build-37 phones lose open_city_wall_v1 / activate_city_wall_v1 until build 38, free ticketing on, paid ticketing off, push delivery closed (mode unset, D-SDE-E-2). In parallel D-13 -> review 115 -> D-13-ACCEPT; then S-PW-R3 -> review; build 35 + device run 3 -> S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–212.",
         "decision_dependencies": [
           "D-027S-OQ-ALL",
           "D-027S-F031-FIRST",
@@ -291991,7 +292050,8 @@
         "scope_before_20261031_ops_208": "STORE-READY: Mobile store-readiness pass (D-STORE-READY-2 §B STORE-READY row; after D-13, before build 35; verified with paid_ticketing off, D-ENTITY-1 §3). Staging is at #207 (OPS-207: migration 207 of p9 9d9f4df6, 2026-10-31) with the 13 functions from p9 0619e58a (S-DE-E DONE): sweep + go-live jobs active, paid ticketing off, push delivery closed (mode unset, D-SDE-E-2). In parallel D-13 -> review 115 -> D-13-ACCEPT; then S-PW-R3 -> review; build 35 + device run 3 -> S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–207.",
         "scope_before_20261101_ops_209": "STORE-READY: Mobile store-readiness pass (D-STORE-READY-2 §B STORE-READY row; after D-13, before build 35; verified with paid_ticketing off, D-ENTITY-1 §3). Staging is at #208 (OPS-208: migration 208 of p9 a5f966be, 2026-10-31; 207 via OPS-207) with the 13 functions from p9 0619e58a (S-DE-E DONE): sweep + go-live jobs active, paid ticketing off, push delivery closed (mode unset, D-SDE-E-2). In parallel D-13 -> review 115 -> D-13-ACCEPT; then S-PW-R3 -> review; build 35 + device run 3 -> S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–208.",
         "scope_before_20261102_ops_210": "STORE-READY: Mobile store-readiness pass (D-STORE-READY-2 §B STORE-READY row; after D-13, before build 35; verified with paid_ticketing off, D-ENTITY-1 §3). Staging is at #209 (OPS-209: migration 209 of p9 730fda69, 2026-11-01; 208 via OPS-208) with the 13 functions from p9 0619e58a (S-DE-E DONE): sweep + go-live jobs active, mark_ended_events_v1 unscheduled (Packet C decides), free ticketing on, paid ticketing off, push delivery closed (mode unset, D-SDE-E-2). In parallel D-13 -> review 115 -> D-13-ACCEPT; then S-PW-R3 -> review; build 35 + device run 3 -> S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–209.",
-        "scope_before_20261103_ops_211_212": "STORE-READY: Mobile store-readiness pass (D-STORE-READY-2 §B STORE-READY row; after D-13, before build 35; verified with paid_ticketing off, D-ENTITY-1 §3). Staging is at #210 (OPS-210: migration 210 of p9 0fcbe4d6, 2026-11-02; 209 via OPS-209) with the 13 functions from p9 0619e58a (S-DE-E DONE): sweep + go-live jobs active, mark_ended_events_v1 unscheduled (Packet C decides), Host reviews / ratings / followers keyed by hosts.id, wall relics on for the 45 system walls, build-37 phones lose open_city_wall_v1 / activate_city_wall_v1 until build 38, free ticketing on, paid ticketing off, push delivery closed (mode unset, D-SDE-E-2). In parallel D-13 -> review 115 -> D-13-ACCEPT; then S-PW-R3 -> review; build 35 + device run 3 -> S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–210."
+        "scope_before_20261103_ops_211_212": "STORE-READY: Mobile store-readiness pass (D-STORE-READY-2 §B STORE-READY row; after D-13, before build 35; verified with paid_ticketing off, D-ENTITY-1 §3). Staging is at #210 (OPS-210: migration 210 of p9 0fcbe4d6, 2026-11-02; 209 via OPS-209) with the 13 functions from p9 0619e58a (S-DE-E DONE): sweep + go-live jobs active, mark_ended_events_v1 unscheduled (Packet C decides), Host reviews / ratings / followers keyed by hosts.id, wall relics on for the 45 system walls, build-37 phones lose open_city_wall_v1 / activate_city_wall_v1 until build 38, free ticketing on, paid ticketing off, push delivery closed (mode unset, D-SDE-E-2). In parallel D-13 -> review 115 -> D-13-ACCEPT; then S-PW-R3 -> review; build 35 + device run 3 -> S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–210.",
+        "scope_before_20261103_ops_functions_1": "STORE-READY: Mobile store-readiness pass (D-STORE-READY-2 §B STORE-READY row; after D-13, before build 35; verified with paid_ticketing off, D-ENTITY-1 §3). Staging is at #212 (OPS-211+212: migrations 211-R2' and 212-R1 of p9 cc41c43a, 2026-11-03; 210 via OPS-210) with the 13 functions from p9 0619e58a (S-DE-E DONE; geocode_address_v1 new and event-video-stream-webhook / transactional-email changed, not deployed: OPS-FUNCTIONS-1): sweep + go-live jobs active, mark_ended_events_v1 unscheduled (Packet C decides), the video re-check sweep not scheduled (PC-VIDEO-RECHECK after the deploy), Host reviews / ratings / followers keyed by hosts.id, wall relics on for the 45 system walls, host-media bucket public-read, effective_status in the six reads, build-37 phones lose open_city_wall_v1 / activate_city_wall_v1 until build 38, free ticketing on, paid ticketing off, push delivery closed (mode unset, D-SDE-E-2). In parallel D-13 -> review 115 -> D-13-ACCEPT; then S-PW-R3 -> review; build 35 + device run 3 -> S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–212."
       },
       "S": {
         "task_id": "JF-CLOSE-027",
@@ -305686,5 +305746,6 @@
   "checkpoint_evidence_before_20261103_review138r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r10-r1-20261103/TASK_RECORD_JF027_P9_R10_R1.md",
   "updated_at_before_20261103_review138r1": "2026-11-03T06:27:57.000Z",
   "updated_at_before_20261103_ops_211_212_step0": "2026-11-03T07:39:29.000Z",
-  "updated_at_before_20261103_ops_211_212": "2026-11-03T08:00:09.000Z"
+  "updated_at_before_20261103_ops_211_212": "2026-11-03T08:00:09.000Z",
+  "updated_at_before_20261103_ops_functions_1": "2026-11-03T08:18:52.000Z"
 }

@@ -6020,3 +6020,10 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Platform G6 minimum -> cc41c43a (D-G6-MINIMUMS-21 addendum (Platform line; with D-P9R10-OWNER-ACCEPTANCE)). Backups A 76fddcbc / B a664feeb kept in C:/dev/staging-backups (local).
 - Next: OPS-FUNCTIONS-1 (deploy geocode_address_v1, event-video-stream-webhook, transactional-email; OQ-OPS2112-1), then PC-VIDEO-RECHECK (secret + vault + cron.schedule; pg_cron present). P9-R11 implements D-PREIMAGE-1 §c.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-211-212-20261103/OPS_211_212_STAGING.md (SHA-256 E84BE3DC17380A7BB2351B508520B5C6689AAF69A500D9954DA768DD7F1AE753). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–212.
+
+# HANDOFF - JF-CLOSE-027 OPS-FUNCTIONS-1: staging functions at cc41c43a, video re-check sweep running (OPS track, 2026-11-03)
+
+- geocode_address_v1 v1, event-video-stream-webhook v9, transactional-email v9 (p9 cc41c43a) on staging; jf-event-video-recheck every minute (200 ok:true); 028E state:212 PASS.
+- FAILED: geocode_address_v1 -> 502 PROVIDER_UNAVAILABLE (Nominatim path; OQ-OPSF-2). Web forms on staging cannot geocode a new address until resolved.
+- Next: Owner ruling on OQ-OPSF-2; P9-R11 (D-PREIMAGE-1 §c + the Packet C runbook row, OQ-OPS2112-2).
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-functions-1-20261103/OPS_FUNCTIONS_1_STAGING.md (SHA-256 3815FCCDF497D132BA3EFEFF513CAC51E92130988FEEF216276F8F4A09A37A12). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–212.
