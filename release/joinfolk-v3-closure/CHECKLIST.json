@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-03T00:29:00.000Z",
+  "updated_at": "2026-11-03T03:47:10.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34682,6 +34682,13 @@
           "status": "OPEN",
           "reason": "JF027-P9-R10 (P9 track, implementer: migration 212, the closed-loop gaps (D-GAPS-CL-RULINGS 6 / 8 / 21 / 28 / 36 / 37 / 39 + hygiene) and the Owner addenda 1 (the D-18 server items 9 - 15) and 2 (item 0: 211 amended per D-PREIMAGE-1, P9-R9-R2 folded in)) at Platform p9-r10 3c66c03d (df2cf906 + 6 commits, 0 sub-agents, no live key used); migration 212 12F1D875; 211 BCF1057C -> ED5C4735 (R2, applied nowhere); fresh container; 210 snapshot -> 211-R2 POSTIMAGE_OK -> 212 POSTIMAGE_OK, ledger 168; re-run blocked, REAPPLY ok, catalogue unchanged; drift refused; 211 missing refused; Storage-74 dump: BCF1057C PREIMAGE_DRIFT 1122/1123, 211-R2 POSTIMAGE_OK, 212 POSTIMAGE_OK; chain 0->212 168/168, 0 stops, reapplied 168, c212 = s212 EQUAL; 212 suite 93/93 (4/46 on 211); 211 suite 85/85 on both; battery 92 suites, only the 212 suite differs, 0 regressions; negatives 47/47; PUBLIC 0, anon 63 = 211; 028E 139/0 (PRE_212 on 211 138/0); lock set 27 as measured; deploy dry-run 14/14, changed function tests 24/24, frozen 84/84; contracts 1501, 3 pre-existing fail; 12 declared deviations; P9 node +p9-r10 IMPLEMENTED · awaiting review 138, node pointer REVIEW-138 (binds 3c66c03d); track, global, S and D pointers, G6, accepted heads and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–212.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r10-20261102/TASK_RECORD_JF027_P9_R10.md"
+        },
+        {
+          "at": "2026-11-03T03:47:10.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-18b v2: D-18 build families 1-15 (shared PhotoViewer / useCalmQuery / normalizePickedImage, shell v4, calm, feed v4/v5 + proof pill + own-Event grammar (ADDENDUM-1 v4), video, camera composer, Kesfet venue rows, profiles, Listeler, Mesajlar / notifications, scanner entry, auth links, legal, theme) + 3 device-finding fixes at d10-mobile d10 6ae1cd89 (b30a2dd + 18 commits, 0 sub-agents, not pushed; stack bound to 211 BCF1057C, TODO(212) switches). Proof (counted once): unit d18b 29/29; fails-before 17/17 code commits (rows pass at C, fail at C's parent); 29/29 rows fail on b30a2dd; device rows DEVICE_RUN_6 B on release APKs (2a29ac1, 782af00, the code head 6b14146 b3acb415...) against a local 211 stack: API 36 25 PASS / 4 PARTIAL / 3 NOT RUN (B7, B11, B13: declared) of 32 rows; API 31 9 PASS / 1 PARTIAL / 1 INHERITED of 11; device findings B4 / B18 / B25 fixed and re-run PASS; outage row run; destinations warm 6/8 (2 PARTIAL), cold not run (no push locally); 45 screenshots; iOS not run; idle block declared (D-18a's emulator + stack, review 138's database); suite 1347/1347 (b30a2dd 1317 + 30; archive +0); ESLint errors 20 = 20, warnings 565 -> 563 (whole tree, base b30a2dd); locales 4/4 (C1..C6); hex 0. 9 declared deviations, OQ-D18B-1..14. New node D +d-18b, IMPLEMENTED · first finisher · awaiting the merge (MERGE_D18, D-18a) then review 137, pointer MERGE-D18; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-212.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18b-20261102/TASK_RECORD_JF027_D18B.md"
         }
       ],
       "execution_subgates": [
@@ -66842,6 +66849,92 @@
         "accepted_heads": "unchanged (platform_accepted_head df2cf906)",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–212"
+      },
+      "d_18b_20261103_d_18b": {
+        "at": "2026-11-03T03:47:10.000Z",
+        "date": "2026-11-03",
+        "packet": "JF027-D-18b v2 (D track; D-18 build, families 1-15, + D-18-ADDENDUM-1 D-FEED-GRAMMAR-1 v4)",
+        "node": "D +d-18b",
+        "status": "IMPLEMENTED · first finisher · awaiting the merge (MERGE_D18, D-18a) then review 137",
+        "pointer": "MERGE-D18",
+        "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-18b.md (sha256 E27A2B3541E7A1301E49C6F3D9B24C8F58D9021E4C1BB509C6D06D532EE08837)",
+        "rulings": "D-UNATTENDED-1; D-18-ADDENDUM-1 (D-FEED-GRAMMAR-1 v4)",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d10-mobile",
+          "branch": "d10",
+          "base": "b30a2dd49d29b9b4775f40586d26b30d7c97dbf7 (the accepted D-17 head)",
+          "head": "6ae1cd89c1498ed2bd81233fc593ffea990b6ebb",
+          "commits": [
+            "D18B-SHARED 0f4c1d6931ddaa000cafeafc4d16f486c279cebd",
+            "D18B-SHELL 672a3006934c92ef53d21e6bad5f11a6bffb252a",
+            "D18B-CALM fd88ed84511f9c034f4b522a7ea9687caeea1d34",
+            "D18B-FEED aca1bdbf51da756ce9662bb45f8b93a4943c31b0",
+            "D18B-VIDEO 4e65ce83cabdcecfd096a53b384a6ae610baebe5",
+            "D18B-CAMERA bab6b98adb7b3ab8426f877c9c900c08d0160cd4",
+            "D18B-KESFET 48b9c85d25dcadeef1968939a162435b34ad5e01",
+            "D18B-PROFILES 97fc93712e29dfd810ae67776d831834b0e6a525",
+            "D18B-LISTS c23886d13da01ebdf4a2d22e4febba5affffee92",
+            "D18B-MESSAGES-NOTIFICATIONS 333ce1db3ee32ba15c261b4cad13c43ae7f12479",
+            "D18B-SCANNER-ENTRY 1a29d1bcc4cbb8890aad3af291e5115776b5872b",
+            "D18B-AUTH-LINKS ccebd2036507c502f02ebfb091b215ff17af339e",
+            "D18B-LEGAL d22aab4c71c33a25a70d71c471186c7c60b8d74e",
+            "D18B-THEME 2a29ac17c760d4e611331a558a022005b468b9ab",
+            "D18B-SWIPE-RESET 782af0059c2bd833877dba6a9f821ed38505fe52",
+            "D18B-HOSTMENU f079f65553ab3e35d00c433a78961801c35d6bf3",
+            "D18B-LINKS-FIX 6b14146606dc7b9db53bd34edb6a98ceec9fc6f2",
+            "D18B-DOC 6ae1cd89c1498ed2bd81233fc593ffea990b6ebb"
+          ],
+          "pushed": false,
+          "history_rewrite": "none"
+        },
+        "platform": "none (local stack d18b-* = the d8w world at 211 BCF1057C, disposable device-row data, plants in logs/PLANTS.txt; no Platform / Web diff); 212 (P9-R10 3c66c03d) unaccepted: TODO(212) switches",
+        "parallel": "D-18a (d12-mobile d12) not finished at this write: it merges (MERGE_D18.md); HANDOFF_D18A.md",
+        "proof": {
+          "unit": "d18b 29/29",
+          "fails_before": "17/17 code commits (rows pass at C, fail at C's parent); 29/29 rows fail on b30a2dd",
+          "device_rows": "DEVICE_RUN_6 B on release APKs (2a29ac1, 782af00, the code head 6b14146 b3acb415...) against a local 211 stack: API 36 25 PASS / 4 PARTIAL / 3 NOT RUN (B7, B11, B13: declared) of 32 rows; API 31 9 PASS / 1 PARTIAL / 1 INHERITED of 11; device findings B4 / B18 / B25 fixed and re-run PASS; outage row run; destinations warm 6/8 (2 PARTIAL), cold not run (no push locally); 45 screenshots; iOS not run; idle block declared (D-18a's emulator + stack, review 138's database)",
+          "suite": "1347/1347 (b30a2dd 1317 + 30; archive +0)",
+          "attributed_legacy": "59 attributed (declared test edits), 0 deleted, 1258 inherited",
+          "eslint": "errors 20 = 20, warnings 565 -> 563 (whole tree, base b30a2dd)",
+          "locales": "4/4 (C1..C6)",
+          "hex_added": "0",
+          "emoji_added": "0",
+          "theme": "emoji 48 files/182 lines -> 24/124; dark literals 76/174 -> 61/145",
+          "export": "yes (clean clone 6b14146, iOS + Android)",
+          "frozen": "yes (frozen install exit 0, lockfile unchanged)",
+          "firebase_absent": "yes",
+          "sk_live": "0",
+          "packages_changed": "0"
+        },
+        "dependencies_added": "none (package.json / yarn.lock unchanged)",
+        "open_questions": [
+          "OQ-D18B-1",
+          "OQ-D18B-2",
+          "OQ-D18B-3",
+          "OQ-D18B-4",
+          "OQ-D18B-5",
+          "OQ-D18B-6",
+          "OQ-D18B-7",
+          "OQ-D18B-8",
+          "OQ-D18B-9",
+          "OQ-D18B-10",
+          "OQ-D18B-11",
+          "OQ-D18B-12",
+          "OQ-D18B-13",
+          "OQ-D18B-14"
+        ],
+        "declared_deviations": 9,
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18b-20261102/TASK_RECORD_JF027_D18B.md",
+        "record_sha256": "70F671546EF213F7F36BEB1208ED62E4850FE69C62B8944832EE3F41449AE01E",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18b-20261102/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "MERGE_D18 (D-18a) -> independent review 137",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-212"
       }
     },
     {
@@ -151205,6 +151298,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (P9-R10 brief + ADDENDUM-1 + ADDENDUM-2; 0 sub-agents)",
       "reason": "JF027-P9-R10 (P9 track, implementer: migration 212, the closed-loop gaps (D-GAPS-CL-RULINGS 6 / 8 / 21 / 28 / 36 / 37 / 39 + hygiene) and the Owner addenda 1 (the D-18 server items 9 - 15) and 2 (item 0: 211 amended per D-PREIMAGE-1, P9-R9-R2 folded in)) at Platform p9-r10 3c66c03d (df2cf906 + 6 commits, 0 sub-agents, no live key used); migration 212 12F1D875; 211 BCF1057C -> ED5C4735 (R2, applied nowhere); fresh container; 210 snapshot -> 211-R2 POSTIMAGE_OK -> 212 POSTIMAGE_OK, ledger 168; re-run blocked, REAPPLY ok, catalogue unchanged; drift refused; 211 missing refused; Storage-74 dump: BCF1057C PREIMAGE_DRIFT 1122/1123, 211-R2 POSTIMAGE_OK, 212 POSTIMAGE_OK; chain 0->212 168/168, 0 stops, reapplied 168, c212 = s212 EQUAL; 212 suite 93/93 (4/46 on 211); 211 suite 85/85 on both; battery 92 suites, only the 212 suite differs, 0 regressions; negatives 47/47; PUBLIC 0, anon 63 = 211; 028E 139/0 (PRE_212 on 211 138/0); lock set 27 as measured; deploy dry-run 14/14, changed function tests 24/24, frozen 84/84; contracts 1501, 3 pre-existing fail; 12 declared deviations; P9 node +p9-r10 IMPLEMENTED · awaiting review 138, node pointer REVIEW-138 (binds 3c66c03d); track, global, S and D pointers, G6, accepted heads and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–212."
+    },
+    {
+      "at": "2026-11-03T03:47:10.000Z",
+      "kind": "JF027_D18B_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-18b v2 brief + D-18-ADDENDUM-1; 0 sub-agents)",
+      "reason": "JF027-D-18b v2: D-18 build families 1-15 (shared PhotoViewer / useCalmQuery / normalizePickedImage, shell v4, calm, feed v4/v5 + proof pill + own-Event grammar (ADDENDUM-1 v4), video, camera composer, Kesfet venue rows, profiles, Listeler, Mesajlar / notifications, scanner entry, auth links, legal, theme) + 3 device-finding fixes at d10-mobile d10 6ae1cd89 (b30a2dd + 18 commits, 0 sub-agents, not pushed; stack bound to 211 BCF1057C, TODO(212) switches). Proof (counted once): unit d18b 29/29; fails-before 17/17 code commits (rows pass at C, fail at C's parent); 29/29 rows fail on b30a2dd; device rows DEVICE_RUN_6 B on release APKs (2a29ac1, 782af00, the code head 6b14146 b3acb415...) against a local 211 stack: API 36 25 PASS / 4 PARTIAL / 3 NOT RUN (B7, B11, B13: declared) of 32 rows; API 31 9 PASS / 1 PARTIAL / 1 INHERITED of 11; device findings B4 / B18 / B25 fixed and re-run PASS; outage row run; destinations warm 6/8 (2 PARTIAL), cold not run (no push locally); 45 screenshots; iOS not run; idle block declared (D-18a's emulator + stack, review 138's database); suite 1347/1347 (b30a2dd 1317 + 30; archive +0); ESLint errors 20 = 20, warnings 565 -> 563 (whole tree, base b30a2dd); locales 4/4 (C1..C6); hex 0. 9 declared deviations, OQ-D18B-1..14. New node D +d-18b, IMPLEMENTED · first finisher · awaiting the merge (MERGE_D18, D-18a) then review 137, pointer MERGE-D18; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-212."
     }
   ],
   "delegated_decision_policy": {
@@ -285587,6 +285690,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "P9-R10 implemented migration 212 (12F1D875) and 211-R2 (ED5C4735) at Platform p9-r10 3c66c03d (IMPLEMENTED · awaiting review 138); P9 node pointer REVIEW-138 (binds 3c66c03d); track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r10-20261102/TASK_RECORD_JF027_P9_R10.md"
+    },
+    {
+      "at": "2026-11-03T03:47:10.000Z",
+      "previous": "JF027_P9_R10_IMPLEMENTED_REVIEW_138_NEXT_P_3c66c03d",
+      "current": "JF027_P9_R10_IMPLEMENTED_REVIEW_138_NEXT_P_3c66c03d",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-18b implemented (Mobile d10-mobile d10 6ae1cd89; IMPLEMENTED · first finisher · awaiting the merge (MERGE_D18, D-18a) then review 137; node pointer MERGE-D18); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18b-20261102/TASK_RECORD_JF027_D18B.md"
     }
   ],
   "next_checkpoint": {
@@ -304816,5 +304927,6 @@
   "updated_at_before_20261102_spwr5a": "2026-11-02T22:21:59.000Z",
   "execution_checkpoint_before_20261103_p9r10": "JF027_P9_R9_REVIEW136_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_df2cf906",
   "checkpoint_evidence_before_20261103_p9r10": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review136-20261102/INDEPENDENT_REVIEW_136_R1.md",
-  "updated_at_before_20261103_p9r10": "2026-11-03T00:00:31.000Z"
+  "updated_at_before_20261103_p9r10": "2026-11-03T00:00:31.000Z",
+  "updated_at_before_20261103_d_18b": "2026-11-03T00:29:00.000Z"
 }
