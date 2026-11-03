@@ -8478,3 +8478,15 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
 - **§c** (2026-11-03 08:55; with D-P9R10-OWNER-ACCEPTANCE; the OPS-211+212 brief step 0, verbatim):
   > **OQ-R138R1-1 ruling: D-PREIMAGE-1 §c** — the audit's stop-scope becomes an explicit JoinFolk-owned schema list (`public` + our named schemas) and every other schema is vendor INFO; implemented in **P9-R11**, not an amendment of 211/212; until then the Packet C runbook carries a row "unknown vendor schema → pause, Owner rules"
 - §c is implemented in **P9-R11** (not an amendment of 211 / 212, which carry §a / §b). Until then the Packet C runbook carries a row "unknown vendor schema → pause, Owner rules". PRODUCTION NOT_APPLIED for migrations 121–212.
+
+## D-G6-MINIMUMS-21 addendum (Platform line; with D-P9R10-OWNER-ACCEPTANCE) (Owner decision; G6 Platform line; 2026-11-03; recorded 2026-11-03T08:18:52.000Z by JF027-OPS-211+212 step 5)
+
+- Source: the OPS-211+212 brief (C:/dev/jf-briefs/OPS-211-212.md, SHA-256 5F92559A4B476987C525A30F1453EA33DC9E91E90627E115447B4338EA0DEE22), step 5: "Platform G6 minimum → `cc41c43a` (D-G6-MINIMUMS addendum)". Recorder's note (not Owner text): the id D-G6-MINIMUMS-21 addendum is assigned by the recorder (the last Platform line was the D-G6-MINIMUMS-20 addendum 2; D-G6-MINIMUMS-21 is the Mobile line).
+- Platform G6 minimum = p9 `cc41c43a` (supersedes the Platform line of the D-G6-MINIMUMS-20 addendum 2, 0fcbe4d6); the Web (spw d1d4224) and Mobile (d12 b30a2dd) lines unchanged; G6 stays NOT_DONE.
+
+## D-027-OPS-211-212 (verdict note, not an Owner decision; OPS track; 2026-11-03T08:18:52.000Z)
+
+- JF027-OPS-211+212: migrations 211-R2' (F7463165) and 212-R1 (6EB5DA61) of p9 cc41c43a **applied to staging** otzfwilsiqrvbpcyahuv, in order, each with its own backup / rehearsal / apply / post-check. 211: POSTIMAGE_OK first apply, ledger 167, lock window 5,472 ms, post-checks 15/15. 212: POSTIMAGE_OK first apply, ledger 168, lock window 7,975 ms, post-checks 16/16, 028E state:212 PASS, smoke 10/10 + 2. Backups A 76fddcbc2651c4cd5cda8bbb3c4d40b7e560d9791c204450cbe15761eb49d7f5 / B a664feeb3e10bb47a3446ad6510040f184fd42d634cb2b3b8b055325d3065e3e (local only).
+- pg_cron enabled on staging (OQ-OPS212-1 not triggered); the video re-check job not registered (PC-VIDEO-RECHECK after OPS-FUNCTIONS-1). Functions none deployed; dry-run list: geocode_address_v1 new, event-video-stream-webhook and transactional-email changed (DEV-OPS2112-1).
+- Open: OQ-OPS2112-1 OPS-FUNCTIONS-1 list incl. transactional-email | OQ-OPS2112-2 who adds the D-PREIMAGE-1 §c interim Packet C row.
+- S-DE-E node +ops-211-212 (DONE; staging 212); AE scope staging line -> #212; Platform G6 minimum -> cc41c43a. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-211-212-20261103/OPS_211_212_STAGING.md (SHA-256 E84BE3DC17380A7BB2351B508520B5C6689AAF69A500D9954DA768DD7F1AE753). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–212.

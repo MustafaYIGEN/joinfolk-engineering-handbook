@@ -6013,3 +6013,10 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - D-P9R10-OWNER-ACCEPTANCE (2026-11-03 08:55): Platform p9 cc41c43a (211 R2' F7463165, 212 R1 6EB5DA61; reviews 138 / 138-R1 PASS) is the accepted Platform head (supersedes df2cf906). P9 node pointer -> OPS-211+212.
 - Recorded in DECISIONS.md: D-R138-RATINGS; D-PREIMAGE-1 §a / §b / §c (OQ-R138R1-1: explicit JoinFolk-owned schema list as the audit stop-scope; P9-R11). 211 acceptance pin corrected BCF1057C -> F7463165 (append-only row).
 - Next: OPS-211+212 steps 1-5 (staging 211 then 212); G6 Platform raise at step 5. PRODUCTION NOT_APPLIED for migrations 121–212.
+
+# HANDOFF - JF-CLOSE-027 OPS-211+212: staging at #212 (OPS track, 2026-11-03)
+
+- Migrations 211-R2' and 212-R1 (p9 cc41c43a, D-P9R10-OWNER-ACCEPTANCE) applied to staging and verified: ledger 249 / 168 after #44; 028E state:211 / state:212 PASS (known push 503 FAIL only); PUBLIC 0 / anon 63; host-media public-read; effective_status in the 6 reads.
+- Platform G6 minimum -> cc41c43a (D-G6-MINIMUMS-21 addendum (Platform line; with D-P9R10-OWNER-ACCEPTANCE)). Backups A 76fddcbc / B a664feeb kept in C:/dev/staging-backups (local).
+- Next: OPS-FUNCTIONS-1 (deploy geocode_address_v1, event-video-stream-webhook, transactional-email; OQ-OPS2112-1), then PC-VIDEO-RECHECK (secret + vault + cron.schedule; pg_cron present). P9-R11 implements D-PREIMAGE-1 §c.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-211-212-20261103/OPS_211_212_STAGING.md (SHA-256 E84BE3DC17380A7BB2351B508520B5C6689AAF69A500D9954DA768DD7F1AE753). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–212.
