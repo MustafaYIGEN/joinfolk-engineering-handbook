@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-03T10:06:17.000Z",
+  "updated_at": "2026-11-03T10:22:09.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34745,6 +34745,13 @@
           "status": "OPEN",
           "reason": "JF027-D-18-R0: pre-review repair on the D-18 head 9a685fb (families BIND-212 / MAP / ROWS / THEME / DOC + 3 device-finding commits) at d12-mobile d12 10816011 (9a685fb + 8 commits, 0 sub-agents, not pushed; local stack Platform cc41c43a = 211-R2prime + 212-R1). Proof (counted once): unit d18r0 21/21 (components/d0/d18r0.test.mjs); fails-before 20/21 d18r0 rows fail on 9a685fb (proofs/FAILS_BEFORE_D18R0.txt); D18R0-ROWS-1 (B13 EXIF fixture) passes on both by design (characterizes the unchanged normaliser); device rows DEVICE_RUN_7 on release APKs 0d6ef5f / 5492401 / final 67a786f (9bdffac2..., no Maps key) against a local 212-R1 stack (Platform cc41c43a): API 36 23 rows (18 PASS, 3 FAIL -> fixed -> PASS on the final APK, 2 PARTIAL), API 31 4/4 PASS; brief family-3 re-runs 6/10 run (5 PASS, 1 PARTIAL), NOT RUN B11 / cold-start push / draggable pin / B13 camera (OWNER_WALK_ROWS_39, 18 rows); screenshots read before every PASS; iOS not run; idle block declared NOT idle; suite 1403/1403 at 67a786f (1382 + 21; archive +0); ESLint errors 20 = 20, warnings 551 -> 550, per-file growth 0 (whole tree, base 9a685fb code); locales 4/4; hex 0. 6 declared deviations, OQ-D18R0-1..6. New node D +d-18-r0, IMPLEMENTED · D-18 head (D-18-R0 on 9a685fb) · awaiting review 137, pointer REVIEW-137; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-212.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r0-20261103/TASK_RECORD_JF027_D18_R0.md"
+        },
+        {
+          "at": "2026-11-03T10:22:09.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "S-PW-R5b implemented and merged (Web spw-b 369a4b02 = S-PW-R5a 13ec5eb + 10 commits; Platform df2cf906 / 211 local export): D-WEB-1 v2 §4-§7 + D-TIER-CAPABILITIES-1 (the free ∨ paid ticket gate, price locked while paid is off; Biletler with one gift flag, Satışta / Kapalı, queue v4 gift rows, the seat rule by type; the layout editor under the gate; the semi_pro Rezervasyonlar inbox with closures + rule; İşletme with the 211 module chip (W-07), products with photos / on-off / Özel alan, guided create; uploads + Host media 211 + the server geocoder (stub here); Ekip names, Organizatör profili + contact e-mail, Sahiplik on transfer v3 + the accept page; Ops free switch / wall relics / owner reassignment); counted proof on the autocrlf clone of the merged head incl. S-PW-R5a's rows re-run once (D-PROOF-TIER-1 §5); S-PW node -> IMPLEMENTED · awaiting review 135 (R5a + R5b merged), pointer REVIEW-135; the accepted Web head, track / global pointers and the execution checkpoint unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-212.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r5b-20261102/TASK_RECORD_JF027_S_PW_R5B.md"
         }
       ],
       "execution_subgates": [
@@ -55346,8 +55353,8 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a",
-        "status": "IMPLEMENTED · awaiting review 135 (R5a; merge with R5b pending)",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b",
+        "status": "IMPLEMENTED · awaiting review 135 (R5a + R5b merged)",
         "pointer": "REVIEW-135",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
@@ -55691,6 +55698,16 @@
           "record_sha256": "E70B5A0B8229D66FF6C24BD04C8384F6F4CD6F2FAFC67BF066A4B188C0A83400",
           "next": "REVIEW-135",
           "see": "spw_r5a_20261102_spwr5a"
+        },
+        "node_before_20261103_spwr5b": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a",
+        "status_before_20261103_spwr5b": "IMPLEMENTED · awaiting review 135 (R5a; merge with R5b pending)",
+        "implemented_in_spwr5b_20261103_spwr5b": {
+          "at": "2026-11-03T10:22:09.000Z",
+          "web_head": "369a4b02a289295ae2b12bc1cd8ab67e07e40d54",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r5b-20261102/TASK_RECORD_JF027_S_PW_R5B.md",
+          "record_sha256": "FC64475E3558B63D4DD16F180D39C82B465024A33AA513ED12FF612DAF7B6276",
+          "next": "REVIEW-135",
+          "see": "spw_r5b_20261103_spwr5b"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -67640,6 +67657,89 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r0-20261103/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "review": "independent review 137 (full chain) -> D-18-ACCEPT -> build 39",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-212"
+      },
+      "spw_r5b_20261103_spwr5b": {
+        "at": "2026-11-03T10:22:09.000Z",
+        "date": "2026-11-03",
+        "packet": "JF027-S-PW-R5b (S-PW track, Web part B; flags, Biletler + layout editor, Rezervasyonlar, İşletme, forms / uploads / geocode, Ekip + ownership, Ops; the R5a + R5b merge)",
+        "node": "+s-pw-r5b",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/S-PW-R5b.md (sha256 4EC96FF374354F983FABF3E2D4F84904CD5CEF5170B62326C409B1213781FF6C)",
+        "step0": "pending-record (quoted by reference in the record): D-WEB-1 v2 §4-§8 incl. D-TIER-CAPABILITIES-1, D-GAPS-CL-RULINGS 13/18/19/25/27/28, D-GAPS-PH-RULINGS (D-SEATMAP-LAUNCH-1 a', D-HOST-OWNERSHIP-1, D-GIFT-1 v2 §7), D-FREE-TICKETS-1, D-SWITCH-READ-1 amended, D-PROOF-TIER-1, D-UNATTENDED-1; in DECISIONS.md: D-TEST-PORTS-1",
+        "rulings_applied": [
+          "D-WEB-1 v2 §4-§8",
+          "D-TIER-CAPABILITIES-1",
+          "D-FREE-TICKETS-1",
+          "D-SWITCH-READ-1 (amended)",
+          "D-SEATMAP-LAUNCH-1 a'",
+          "D-GIFT-1 v2",
+          "D-HOST-OWNERSHIP-1",
+          "D-GAPS-CL-RULINGS 13/18/19/25/27/28",
+          "D-PROOF-TIER-1",
+          "D-TEST-PORTS-1",
+          "D-UNATTENDED-1"
+        ],
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/spw-web-b",
+          "branch": "spw-b",
+          "base": "13ec5eb02af164d1397ab58d5e6a1895c2decbeb",
+          "head": "369a4b02a289295ae2b12bc1cd8ab67e07e40d54",
+          "commits": [
+            "1f34880 SPW5B-FLAGS",
+            "4c55124 SPW5B-TICKETS",
+            "d703013 SPW5B-LAYOUT",
+            "405a2c9 SPW5B-RESERVATIONS",
+            "030a7f9 SPW5B-ISLETME",
+            "a022be6 SPW5B-FORMS",
+            "2e92e4b SPW5B-TEAM",
+            "6e56bc8 SPW5B-OPS",
+            "b1672b4 SPW5B-REHEARSAL-FIX",
+            "369a4b0 SPW5B-DOC"
+          ],
+          "pushed": false,
+          "merge": "R5b rebased onto S-PW-R5a's shell point 8b31c88, then onto R5a's final head 13ec5eb (linear, no merge commit); merged S-PW-R5 head 369a4b02 (docs/MERGE_SPW5.md)"
+        },
+        "platform": "p9-platform df2cf906 (211, local export: 208..211 blobs applied on the spwb-* harness, PRE/POSTIMAGE_OK x4; 208 AD5C0B22, 209 FE64931F, 210 00A3C1E7, 211 BCF1057C); read-only. Mobile b30a2dd read-only.",
+        "delivered": {
+          "flags": "free ∨ paid gate yes (TicketingRoute on the Event ticket routes, R5a's BiletlerGate on /host/tickets) | paid-off 0 surfaces yes (price locked to 0, PaidTicketingRoute kept on payments / checkout return)",
+          "tickets": "Biletler (pro) yes | giftable-only yes (is_transferable UI gone) | Satışta / Kapalı switch (209) yes | queue v4 gift rows yes | seated rule by type (legacy sections + plan snapshot) yes",
+          "layout": "editor under the gate yes; buyer picks on Mobile only (handoff note + /e link)",
+          "reservations": "semi_pro inbox yes (day groups, product chips, approve, check-in) | closures + rule (208) yes",
+          "isletme": "module chip on 211 reservation_module_on yes (W-07) | products v2 with photos / on-off / Özel alan | guided create (?setup=1)",
+          "forms": "uploads 4 (venue cover, venue gallery, product photos, Host avatar / cover) | Host media on 211 yes | address stub (geocode_address_v1 not deployed on the harness: 404 -> lat / lng under Gelişmiş)",
+          "team": "display names only yes | Organizatör profili + contact e-mail yes | Sahiplik on transfer v3 yes | /transfer/:id accept page yes",
+          "ops": "free switch yes | wall relics yes | owner reassignment with audit yes | venue reports TODO(212) (hidden and counted)"
+        },
+        "proof": {
+          "clone": "clean core.autocrlf=true clone of 369a4b02",
+          "gates": "dashboard tsc 0, build 0, node 701/0 (+1 skipped), vitest 1202 + 11 skipped; web tsc 0, node 168/0 (+3 skipped), build 0; wrangler routes 1/1; legal gate PASSED 17 / draft fixture FAILS; locale parity 4056 x4 (spw5b 245); locale emoji 0 x4; publish grep 0; sk_live_ 0 (tracked + builds); hex delta vs 3df25ee -78, vs 13ec5eb 0",
+          "fails_before": "8/8 code families fail on 3df25ee (+ DOC absent; R5b routes absent from the 3df25ee router)",
+          "r5b_rows": "11/11 rows, 56/56 checks (GATE TICKETS LAYOUT RESERV ISLETME FORMS TEAM OPS TRANSFER NET EMOJI)",
+          "r5a_rows": "attempt 3 (r5a_rows_3): dashboard 6/7 flows, 50/51 checks (SIDEBAR's tickets-hub test id SUPERSEDED by the agreed merge; route + gate hold), public browser 7/7 + status / headers / OG; attempt 4 (r5a_rows_4): lighthouse: 18 of 18 runs; a11y below 100: 0 | legacy (TASKS PROFILE TYPES CONTRAST EMOJI PREVIEW): RESULT 5/6 TYPES:PASS PROFILE:FAIL CONTRAST:PASS EMOJI:PASS TASKS:PASS PREVIEW:PASS (PROFILE at the old /host/settings location SUPERSEDED by SPW5B-TEAM) | PROFILE ported to /host/settings/profile (r5a_rows_4/profile_port): RESULT 1/1 PROFILE:PASS (5/5 checks)",
+          "attempts": "r5a_rows stopped by the memory-pressure reap (DEV-SPW5B-PROOF-1); r5a_rows_2 stalled (orphans, DEV-SPW5B-PROOF-2); R5a's Nov 2 orphan public_r5a.sh tree stopped (DEV-SPW5B-PROOF-3); partial folders kept"
+        },
+        "open_questions": [
+          "OQ-SPW5B-1 the legacy ProductsPage layout-authority guard blocks type saves on reserved Events with an Event-owned plan only (server accepts); retire the guard",
+          "OQ-SPW5B-2 geocoder: deployed to staging by OPS-FUNCTIONS-1 (handbook 5beca64; its one call answered 502 PROVIDER_UNAVAILABLE, OQ-OPSF-2); the Web found answer not yet shown against a live function (harness = stub)",
+          "OQ-SPW5B-3 TODO(212): venue reports, user-id transfer recipient",
+          "OQ-SPW5B-4 delete the unrouted SemiProReservationsPage / TicketsHubPage with their contract rows"
+        ],
+        "pending_owner": [
+          "geocoder attribution in the legal pages (PC_WEB_1); the provider answer on staging (OQ-OPSF-2)",
+          "the Owner walk WEB_RUN_1 §B (B-01..B-16)"
+        ],
+        "declared_deviations": "test edits DEV-SPW5B-T1/T2/T3/T5/T7/T8 (19 files, each commented in place); DEV-SPW5B-4/6/7; DEV-SPW5B-PROOF-1/2/3; record §6",
+        "pointer_note": "track and global pointers unchanged (D-LEDGER-POINTERS-1); the S-PW node carries its own pointer",
+        "stack": "spwb-* (DB 59500, auth 59501, storage 59503, rest 59505), proxy 59509, dashboard 59520, web 59530, wrangler 59961 / 59962; R5a rows on R5a's spw-* harness (59909 / 59920 / 59930)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r5b-20261102/TASK_RECORD_JF027_S_PW_R5B.md",
+        "record_sha256": "FC64475E3558B63D4DD16F180D39C82B465024A33AA513ED12FF612DAF7B6276",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r5b-20261102/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 135 of the merged S-PW-R5 head 369a4b02 (R5a + R5b; docs/MERGE_SPW5.md) next",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -152099,6 +152199,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-18-R0 brief; 0 sub-agents)",
       "reason": "JF027-D-18-R0: pre-review repair on the D-18 head 9a685fb (families BIND-212 / MAP / ROWS / THEME / DOC + 3 device-finding commits) at d12-mobile d12 10816011 (9a685fb + 8 commits, 0 sub-agents, not pushed; local stack Platform cc41c43a = 211-R2prime + 212-R1). Proof (counted once): unit d18r0 21/21 (components/d0/d18r0.test.mjs); fails-before 20/21 d18r0 rows fail on 9a685fb (proofs/FAILS_BEFORE_D18R0.txt); D18R0-ROWS-1 (B13 EXIF fixture) passes on both by design (characterizes the unchanged normaliser); device rows DEVICE_RUN_7 on release APKs 0d6ef5f / 5492401 / final 67a786f (9bdffac2..., no Maps key) against a local 212-R1 stack (Platform cc41c43a): API 36 23 rows (18 PASS, 3 FAIL -> fixed -> PASS on the final APK, 2 PARTIAL), API 31 4/4 PASS; brief family-3 re-runs 6/10 run (5 PASS, 1 PARTIAL), NOT RUN B11 / cold-start push / draggable pin / B13 camera (OWNER_WALK_ROWS_39, 18 rows); screenshots read before every PASS; iOS not run; idle block declared NOT idle; suite 1403/1403 at 67a786f (1382 + 21; archive +0); ESLint errors 20 = 20, warnings 551 -> 550, per-file growth 0 (whole tree, base 9a685fb code); locales 4/4; hex 0. 6 declared deviations, OQ-D18R0-1..6. New node D +d-18-r0, IMPLEMENTED · D-18 head (D-18-R0 on 9a685fb) · awaiting review 137, pointer REVIEW-137; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-212."
+    },
+    {
+      "at": "2026-11-03T10:22:09.000Z",
+      "kind": "JF027_SPW_R5B_IMPLEMENTED_MERGED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-PW-R5b brief; Owner rulings D-WEB-1 v2 / D-TIER-CAPABILITIES-1, D-GAPS-CL-RULINGS, D-GAPS-PH-RULINGS (D-SEATMAP-LAUNCH-1 a', D-HOST-OWNERSHIP-1), D-FREE-TICKETS-1, D-GIFT-1 v2, D-PROOF-TIER-1, D-UNATTENDED-1 pending-record; 0 sub-agents)",
+      "reason": "S-PW-R5b implemented and merged (Web spw-b 369a4b02 = S-PW-R5a 13ec5eb + 10 commits; Platform df2cf906 / 211 local export): D-WEB-1 v2 §4-§7 + D-TIER-CAPABILITIES-1 (the free ∨ paid ticket gate, price locked while paid is off; Biletler with one gift flag, Satışta / Kapalı, queue v4 gift rows, the seat rule by type; the layout editor under the gate; the semi_pro Rezervasyonlar inbox with closures + rule; İşletme with the 211 module chip (W-07), products with photos / on-off / Özel alan, guided create; uploads + Host media 211 + the server geocoder (stub here); Ekip names, Organizatör profili + contact e-mail, Sahiplik on transfer v3 + the accept page; Ops free switch / wall relics / owner reassignment); counted proof on the autocrlf clone of the merged head incl. S-PW-R5a's rows re-run once (D-PROOF-TIER-1 §5); S-PW node -> IMPLEMENTED · awaiting review 135 (R5a + R5b merged), pointer REVIEW-135; the accepted Web head, track / global pointers and the execution checkpoint unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-212."
     }
   ],
   "delegated_decision_policy": {
@@ -286594,6 +286704,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "D-18-R0 implemented (Mobile d12-mobile d12 10816011; IMPLEMENTED · D-18 head (D-18-R0 on 9a685fb) · awaiting review 137; node pointer REVIEW-137); execution checkpoint, track pointers and every other node unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r0-20261103/TASK_RECORD_JF027_D18_R0.md"
+    },
+    {
+      "at": "2026-11-03T10:22:09.000Z",
+      "previous": "JF027_P9_R10_R1_REVIEW138_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_cc41c43a",
+      "current": "JF027_P9_R10_R1_REVIEW138_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_cc41c43a",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "S-PW-R5b + merge (Web spw-b 369a4b02, IMPLEMENTED · awaiting review 135 (R5a + R5b merged); S-PW node pointer REVIEW-135); the accepted Web head, execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r5b-20261102/TASK_RECORD_JF027_S_PW_R5B.md"
     }
   ],
   "next_checkpoint": {
@@ -305840,5 +305958,6 @@
   "updated_at_before_20261103_ops_211_212_step0": "2026-11-03T07:39:29.000Z",
   "updated_at_before_20261103_ops_211_212": "2026-11-03T08:00:09.000Z",
   "updated_at_before_20261103_ops_functions_1": "2026-11-03T08:18:52.000Z",
-  "updated_at_before_20261103_d_18_r0": "2026-11-03T09:44:47.000Z"
+  "updated_at_before_20261103_d_18_r0": "2026-11-03T09:44:47.000Z",
+  "updated_at_before_20261103_spwr5b": "2026-11-03T10:06:17.000Z"
 }
