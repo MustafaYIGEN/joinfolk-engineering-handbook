@@ -86025,6 +86025,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer proof per D-PROOF-TIER-1 (no full legacy chain); public previews absent; merge with S-PW-R5b pending (second finisher); PRODUCTION NOT_APPLIED for migrations 121-212"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R10-20261103",
+      "class": "TASK_RECORD+V4_CHAINS+SNAPSHOT_APPLY+STAGING_DUMP_REHEARSAL+028E+BEHAVIOUR+FUNCTION_TESTS+CONTRACTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r10-20261102/TASK_RECORD_JF027_P9_R10.md",
+      "sha256": "47945F653411B1F4F36E887ABAE2F2CA0694F1072BF3053A6399058D5D9630E5",
+      "observed_at": "2026-11-03T00:29:00.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "p9-r10-20261102/scripts: gen/mk_ddl212.py + gen/gen_p9.py (P9_CONFIG=p9r10_config; 211-R2: P9_CONFIG=p9r9_config), regen212.sh, runsuite212.sh, register_211.py --repin, pin_test_211.py, register_212.py, widen_r10.py, widen_r10_extra.py, pin_test_212.py, edit_028e_r10.py, sync_lockpin.py, lockset.sh, battery_behaviour_p9.sh, proof_r10.sh, ledger_p9r10.py (--dry-run first), manifest_r10.py",
+      "exit_code": 0,
+      "scope": "JF027-P9-R10 (Platform p9-r10 3c66c03d = df2cf906 + 6 commits; 211-R2 (D-PREIMAGE-1) re-pinned; migration 212 with its suite; one earlier row declared; transactional-email / event-video-stream-webhook; registration, 77 widened tests, the 212 contract test, 028E, docs/P9_SERVER_CONTRACTS.md sections 211 R2 / 212)",
+      "verdict": "IMPLEMENTED_AWAITING_REVIEW_138",
+      "files": {
+        "TASK_RECORD_JF027_P9_R10.md (final, all sections)": "47945F653411B1F4F36E887ABAE2F2CA0694F1072BF3053A6399058D5D9630E5",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_P9_R10.txt": "the bridge, kept in the evidence folder"
+      },
+      "limitations": "implementer self-check; review 138 follows; local disposable container only (p9r10-db 127.0.0.1:59603, re-created fresh for the proof; the OPS-211 staging dump restored there, never printed); the Edge Functions deployed nowhere (dry-run); no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–212"
     }
   ],
   "source_references": [
@@ -86516,8 +86536,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R9_REVIEW136_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_df2cf906",
-  "updated_at": "2026-11-03T00:00:31.000Z",
+  "execution_checkpoint": "JF027_P9_R10_IMPLEMENTED_REVIEW_138_NEXT_P_3c66c03d",
+  "updated_at": "2026-11-03T00:29:00.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -86912,5 +86932,7 @@
   "execution_checkpoint_before_20261102_review136r1": "JF027_P9_R9_R1_REPAIRED_REVIEW_136_R1_NEXT_P_df2cf906",
   "updated_at_before_20261102_build_38": "2026-11-02T16:51:43.000Z",
   "updated_at_before_20261102_ops_211": "2026-11-02T17:30:27.000Z",
-  "updated_at_before_20261102_spwr5a": "2026-11-02T22:21:59.000Z"
+  "updated_at_before_20261102_spwr5a": "2026-11-02T22:21:59.000Z",
+  "updated_at_before_20261103_p9r10": "2026-11-03T00:00:31.000Z",
+  "execution_checkpoint_before_20261103_p9r10": "JF027_P9_R9_REVIEW136_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_df2cf906"
 }
