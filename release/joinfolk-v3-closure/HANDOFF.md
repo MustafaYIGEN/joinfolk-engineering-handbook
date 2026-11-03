@@ -6007,3 +6007,9 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Open questions: OQ-R138R1-1 is the audit's vendor scope the ten enumerated schemas (as implemented) or everything not JoinFolk-owned (refuse only on public and JoinFolk's own schemas such as jf_rls)?
 - Next on the P9 node: P9-R10-ACCEPT: Owner acceptance of JF027-P9-R10 (+R1) at Platform p9-r10 cc41c43a (review 138-R1 PASS: P1 0 P2 0 P3 0 P4 1 (R138-R1-1: the audit's vendor scope is the ruling's ten-schema deny-list; a Supabase-managed schema outside it, e.g. pgmq_public, still refuses; OQ-R138R1-1); R138-1..8 repaired as rated; vendor plants A/B/C applied, controls refused; JoinFolk audit rows 202 = 202; effective_status 6/6; parent rule; chain 168/0; battery 0 regressions; 028E state:212 PASS); the Owner rates R138-R1-1..1 and answers OQ-R138R1-1. OPS-211+212 (211 R2-prime F7463165 then 212 R1 6EB5DA61 on staging) only after P9-R10-ACCEPT. PRODUCTION NOT_APPLIED for migrations 121-212.
 - Report: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review138-r1-20261103/INDEPENDENT_REVIEW_138_R1.md (SHA-256 CD386B16AEA1037596550FC41904E0A89B541F1B4C6D80E782A2D5110782F232); evidence C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review138-r1-20261103.
+
+# HANDOFF - JF-CLOSE-027 OPS-211+212 step 0: P9-R10-ACCEPT recorded (OPS track, 2026-11-03)
+
+- D-P9R10-OWNER-ACCEPTANCE (2026-11-03 08:55): Platform p9 cc41c43a (211 R2' F7463165, 212 R1 6EB5DA61; reviews 138 / 138-R1 PASS) is the accepted Platform head (supersedes df2cf906). P9 node pointer -> OPS-211+212.
+- Recorded in DECISIONS.md: D-R138-RATINGS; D-PREIMAGE-1 §a / §b / §c (OQ-R138R1-1: explicit JoinFolk-owned schema list as the audit stop-scope; P9-R11). 211 acceptance pin corrected BCF1057C -> F7463165 (append-only row).
+- Next: OPS-211+212 steps 1-5 (staging 211 then 212); G6 Platform raise at step 5. PRODUCTION NOT_APPLIED for migrations 121–212.
