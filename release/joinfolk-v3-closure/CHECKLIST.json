@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-03T15:09:16.000Z",
+  "updated_at": "2026-11-03T16:07:52.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34780,6 +34780,13 @@
           "status": "OPEN",
           "reason": "JF027-D-18-R1: repair of review 137 (R137-1..9; families LINKS / CALM / DEST / COPY / EMOJI / THEME / TESTENV / DOC + 2 device-finding commits) at d12-mobile d12 6ff43a6f (1081601 + 10 commits, 0 sub-agents, not pushed; local stack Platform cc41c43a = 211-R2prime + 212-R1). Proof (counted once): unit d18r1 23/23 (components/d0/d18r1.test.mjs); fails-before 23/23 d18r1 rows fail on 1081601 (proofs/FAILS_BEFORE_D18R1.txt); 23/23 pass at the head; device rows DEVICE_RUN_8 on release APKs e95fe28 (6c8b71ec...) / final 16272dd (a79fbdf6..., no Maps key) against the local d18r0 stack at Platform cc41c43a (212-R1), API 36 + API 31: 25 rows (API 36: 14 PASS + 1 FAIL -> fixed + 1 PARTIAL -> fixed; API 31: 7 PASS + 1 PARTIAL -> fixed; 1 row on both) - R137-1 PASS 36+31 (outsider, final APK), R137-2 strip on both lists PASS (final APK), R137-3 PASS 36+31, R137-4 Work page light 36+31 + 3 other surfaces PASS, R137-5 gift-claim PASS, R137-6..8 PASS; 4 device findings (FAIL/PARTIAL -> fixed -> PASS on the final APK); review 137's 5 FAIL -> 5 PASS, 2 PARTIAL -> 2 PASS; screenshots / recording frames read before every PASS; iOS not run; idle block declared NOT idle; suite 1426/1426 at 16272dd (113 files; 1403 + 23; archive +0); ESLint errors 20 = 20, warnings 550 = 550, per-file growth 0 (whole tree, base 1081601 code 67a786f); locales 4/4 (5583 keys each, 0 missing); emoji 0 locale values / 0 source lines (review 137's rule; was 12 / 164); theme files triaged 59/59 (19 converted to 0 lines, 40 hold listed lines only); dark literals 154 -> 97 lines (67 -> 47 files); user-visible leftovers 0; exception list 97 rows, a reason each (media 74, unmounted 13, token definition 4, content colour 4, false positive 2); list test covers the whole tree. 9 declared deviations, OQ-D18R1-1..7. New node D +d-18-r1, IMPLEMENTED · D-18 head (D-18-R1 on 1081601) · awaiting review 137-R1, pointer REVIEW-137-R1; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-212.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r1-20261103/TASK_RECORD_JF027_D18_R1.md"
+        },
+        {
+          "at": "2026-11-03T16:07:52.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 135-R1 of S-PW-R5-R1 on the Web head 6ea8ac03: PASS. R135-1..9 and the deferred Web rulings reproduce on the reviewer's own fresh 0->212 stack (guard matrix 21/21, Web publish through v4 with the server blockers, effective_status + the 211 fallback, /venue chrome 5/5 states, counts 1267/210, gates 702/1230/171, locales 4129 x 4); P1 0 P2 0 P3 2 P4 4 S-PW -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; S-PW node pointer -> S-PW-R5-ACCEPT; track and global pointers unchanged; JF-CLOSE-015 unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-212.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-r1-20261103/INDEPENDENT_REVIEW_135_R1.md"
         }
       ],
       "execution_subgates": [
@@ -55381,9 +55388,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1",
-        "status": "IMPLEMENTED · awaiting review 135-R1",
-        "pointer": "REVIEW-135-R1",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1",
+        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer": "S-PW-R5-ACCEPT",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -55769,6 +55776,22 @@
           "record_sha256": "205DF539B293BDD6AFDE67B26D924511CA3BE4BE4BA1A682334ED1355130E709",
           "next": "REVIEW-135-R1",
           "see": "spw_r5_r1_20261103_spwr5r1"
+        },
+        "node_before_20261103_review135r1": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1",
+        "status_before_20261103_review135r1": "IMPLEMENTED · awaiting review 135-R1",
+        "pointer_before_20261103_review135r1": "REVIEW-135-R1",
+        "reviewed_in_review135r1_20261103_review135r1": {
+          "at": "2026-11-03T16:07:52.000Z",
+          "verdict": "PASS",
+          "repair_items": [],
+          "p3": [
+            "R135-R1-1",
+            "R135-R1-2"
+          ],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-r1-20261103/INDEPENDENT_REVIEW_135_R1.md",
+          "report_sha256": "B6F29021EB7BA389BE751B144BF3550190E05A95415C062C5D072272D2BDA527",
+          "next": "S-PW-R5-ACCEPT",
+          "see": "spw_independent_review135r1_20261103_review135r1"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -68327,6 +68350,168 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-212"
+      },
+      "spw_independent_review135r1_20261103_review135r1": {
+        "at": "2026-11-03T16:07:52.000Z",
+        "date": "2026-11-03",
+        "packet": "JF027-REVIEW-135-R1 (S-PW track, Web; independent re-review of S-PW-R5-R1: repairs R135-1..9 + the deferred Web rulings)",
+        "node": "+review-135-r1",
+        "review": "independent re-review 135-R1 of the Web head 6ea8ac03 (spw-b; 369a4b0 + 13, linear; code head 75da792) on a core.autocrlf=true clone C:/dev/jf-review-135r1: own FRESH stacks (Baseline V4 + #45..#212 and #45..#211 of the own cc41c43a export via tools/jf027-train-chain/chain.sh; no other session database copied); own world; own browser rows GUARD / STATE / STATE211 / EVENTLIST / PUBLISH (the seating plan end to end on the Web through v4) / GAPROBE / TASKS / PICKER / LEGACY / NET, public rows VENUE_CHROME / OTHERS / VERIFY_V / NET, Lighthouse /venue + /e, a 6-row sample of R5a / R5b rows; gates on the own roots (Platform cc41c43a / Mobile 1081601); static greps, counts, lint, ref-shape plant; record / deviation / OQ / ledger read",
+        "brief": "C:/dev/jf-briefs/REVIEW-135-R1.md (sha256 2967809FB6AF1B46AB68CAA215F204BD62EE760445723ACF8C46F53BB7C9105B)",
+        "records_reviewed": [
+          "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r5-r1-20261103/TASK_RECORD_JF027_S_PW_R5_R1.md (sha256 205DF539B293BDD6AFDE67B26D924511CA3BE4BE4BA1A682334ED1355130E709)"
+        ],
+        "record_evidence_sha256": {
+          "s-pw-r5-r1": "443F7E8420BA67722F271D4D7C3CB1C437788B5F92C0579E7153FB5AD88D452E"
+        },
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-r1-20261103/INDEPENDENT_REVIEW_135_R1.md",
+        "report_sha256": "B6F29021EB7BA389BE751B144BF3550190E05A95415C062C5D072272D2BDA527",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-r1-20261103/FINDINGS_135_R1.md",
+        "findings_sha256": "549F1B618DE86264987BFE80F9AAD7013975FE84BFC91F3E58E329A4286CA901",
+        "verdict_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-r1-20261103/VERDICT_R135_R1.json",
+        "verdict_sha256": "45B1C65706AA04690AEDD5FA20953DD8C7FE5224399D6034798EEB2C96CDCEDD",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-r1-20261103",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of S-PW-R5a / R5b / R5-R1 and not the reviewer of review 135; 0 sub-agents; ran in parallel with REVIEW-137-R1 (declared); procedural AI-session independence, not an external professional audit",
+        "bound": "the Web head 6ea8ac0 on the reviewer's clone C:/dev/jf-review-135r1; own stacks r135r1-db (Baseline V4 + #45..#212 of cc41c43a) and r135r1-db211 (#45..#211); Mobile 1081601 read only; not a production or staging statement",
+        "verdict": "PASS",
+        "repair_items": [],
+        "items": {
+          "inputs": {
+            "ancestry": "369a4b0 + 13 linear",
+            "records_sha": "205DF539 / 443F7E84 = bridge",
+            "r5a_manifest": "321/321",
+            "r5b_manifest": "530/530",
+            "r1_manifest": "391/391",
+            "tests_deleted": "3, each pinning a deleted module (DEV-SPW5R1-T8); no other test file removed"
+          },
+          "r135_1": {
+            "matrix": "21/21",
+            "notice_text": "yes",
+            "one_source": "yes for the sidebar / SemiProGuard / Biletler gate; partial (R135-R1-4)"
+          },
+          "r135_2": {
+            "seating_plan_e2e_web": "yes (24 seats, HD whole)",
+            "v4_called_v3_never": "yes (v4 200 x1)",
+            "blockers_sheet": "yes (EXACT_SEAT_ROWS_REQUIRED, SEATED_SECTION_HAS_NO_USABLE_SEATS)",
+            "personal_app_only": "yes"
+          },
+          "r135_3": {
+            "effective_status": "yes",
+            "fallback_211": "yes (400 with, 200 without)",
+            "new_surface_gap": "R135-R1-1"
+          },
+          "r135_4": {
+            "venue_chrome_states": "5/5"
+          },
+          "r135_5_6_9": {
+            "real_assertions": "yes",
+            "always_true_lint": 0,
+            "ref_shape_plant_caught": "2/2"
+          },
+          "r135_7_8": {
+            "counts": "1267/210 (two methods)",
+            "dead_modules_gone": "20/20",
+            "emoji_dashboard_web_src": "(c) + 2 comment glyphs",
+            "emoji_repo_root": "R135-R1-6",
+            "verify_page": "emoji-free"
+          },
+          "deferred": {
+            "one_list_words": "yes (= Mobile 1081601 d18a_list)",
+            "archived_word": "OQ-5 finding (R135-R1-3)",
+            "tasks_v2": "yes (staff gap R135-R1-5)",
+            "picker_email_note": "yes",
+            "todo_213": "4 markers / 3 gaps"
+          },
+          "sample": {
+            "rows": 6,
+            "pass": 5,
+            "fail": 1
+          },
+          "lighthouse": {
+            "/venue": "a11y 100 perf 98 seo 100 bp 100",
+            "/e": "a11y 100 perf 99 seo 100 bp 100"
+          },
+          "third_party": 0,
+          "gates": "tsc 0/0, builds 0/0, node 702/0, vitest 1230/0, web 171/0, legal 17, wrangler 1/1, locales 4129 x 4, sk_live_ 0, shapes off-list 0",
+          "records": {
+            "unreproducible_pass": 0,
+            "hiding": "none"
+          }
+        },
+        "findings": [
+          {
+            "id": "R135-R1-1",
+            "proposed_rating": "P3",
+            "title": "The semi_pro venue page lists a long-ended published Event as Canli: fetchLinkedEvents selects no ends_at / effective_status and R1's start-time fallback makes every past published linked Event live (the list says Bitti)",
+            "route": "S-PW-R5-ACCEPT decides (R6 or a one-line fix before WEB-WALK-2)"
+          },
+          {
+            "id": "R135-R1-2",
+            "proposed_rating": "P3",
+            "title": "Every free ticketed (GA) Event's header says 'Ucretli biletler' / 'Paid tickets' / 'Bezahlte Tickets' / 'Entradas de pago' while paid ticketing is off (header.commerceGA; sample, R5b area, since cfdbada)",
+            "route": "S-PW-R6"
+          },
+          {
+            "id": "R135-R1-3",
+            "proposed_rating": "P4",
+            "title": "D-EVENT-LIST-1 one word: the Event page / sidebar say Arsivlendi and Iptal edildi where the list says Bitti / Iptal (OQ-5 present); Biletler keeps the groups and 'Taslak'; 'Canli etkinligi goruntule' on cancelled / archived Events",
+            "route": "S-PW-R6"
+          },
+          {
+            "id": "R135-R1-4",
+            "proposed_rating": "P4",
+            "title": "One source is partial: the Event ticket / layout gate (RouteContext TicketingRoute) keeps its own host_tier !== 'pro'; /host/payments has no tier rule (semi_pro opens Odemeler when paid is on)",
+            "route": "S-PW-R6 / the paid launch"
+          },
+          {
+            "id": "R135-R1-5",
+            "proposed_rating": "P4",
+            "title": "D-TASKS-3 on the Web: a staff assignee has no surface (the v2 panel is only in the Host Event Ekip tab, which refuses staff); the panel's member branch is unreachable",
+            "route": "S-PW-R6 / Owner"
+          },
+          {
+            "id": "R135-R1-6",
+            "proposed_rating": "P4",
+            "title": "Emoji / dead code outside R1's scan: the undeployed root functions/e/[id].js|ts render pictographs and a debug block; fetchLinkedEventsCount has no non-test caller; comments name deleted modules",
+            "route": "S-PW-R6"
+          }
+        ],
+        "totals": {
+          "P1": 0,
+          "P2": 0,
+          "P3": 2,
+          "P4": 4
+        },
+        "open_questions": [
+          "OQ-R135R1-1 a private Host's venue is served public by get_public_venue_surface_v3 with host null: intended (P9 design)?",
+          "OQ-R135R1-2 a GA draft can carry a seated plan drawn through /venue directly; editor, server readiness and sheet agree 'no blocker' and v4 publishes it as GA: require Biletler > 'Oturma plani kullan' first?"
+        ],
+        "answers_to_record_oqs": {
+          "OQ-SPW5R1-1": "Owner ruling: S-PW-R6 (not a finding)",
+          "OQ-SPW5R1-3": "Owner ruling: P9-R11 (not a finding)",
+          "OQ-SPW5R1-4": "Owner ruling: S-PW-R6 (not a finding)",
+          "OQ-SPW5R1-5": "finding present: R135-R1-3 (P4, R6)"
+        },
+        "deviations_of_this_review": [
+          "DEV-R135R1-1 service-role passwords set to the local value after the Baseline V4 restore (both own containers)",
+          "DEV-R135R1-2 world plants as supabase_admin (Hosts; Events and the staff member under session_replication_role replica); covers uploaded as the owners",
+          "DEV-R135R1-3 a free ticket type and a task list created through app RPCs as the owner",
+          "DEV-R135R1-4 rehearsal runs kept and named; counted = counted_1, state211_4, public run_1, sample_1 + sample_3",
+          "DEV-R135R1-5 first chain attempt stopped at network create (subnet overlap); own empty container / volumes removed, re-run",
+          "DEV-R135R1-6 R5a / R5b harness rows not re-run (their worlds are other sessions' databases); sample = own reconstructions"
+        ],
+        "stacks": "r135r1-db (127.0.0.1:59900, chain 212) + r135r1-auth / storage / rest (59901 / 59903 / 59905); r135r1-db211 (59920, chain 211) + r135r1-211-* (59921 / 59923 / 59925); local disposable, stopped, not removed; dev servers 59909 / 59910 / 59916 / 59929 / 59930 and wrangler 59990 / 59991 stopped by command line (0 left); other sessions stacks not touched; no hosted project touched",
+        "item_states": {
+          "S-PW": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE"
+        },
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "jf_close_015": "unchanged",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "10_status": "untouched",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-212",
+        "jf027_verified": false
       }
     },
     {
@@ -147825,7 +148010,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_SPW_R5_REVIEW135_REPAIR_REQUIRED_W_369a4b02",
+  "execution_checkpoint": "JF027_SPW_R5R1_REVIEW135R1_PASS_AWAITING_OWNER_ACCEPTANCE_W_6ea8ac03",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -152822,6 +153007,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-18-R1 brief; 0 sub-agents)",
       "reason": "JF027-D-18-R1: repair of review 137 (R137-1..9; families LINKS / CALM / DEST / COPY / EMOJI / THEME / TESTENV / DOC + 2 device-finding commits) at d12-mobile d12 6ff43a6f (1081601 + 10 commits, 0 sub-agents, not pushed; local stack Platform cc41c43a = 211-R2prime + 212-R1). Proof (counted once): unit d18r1 23/23 (components/d0/d18r1.test.mjs); fails-before 23/23 d18r1 rows fail on 1081601 (proofs/FAILS_BEFORE_D18R1.txt); 23/23 pass at the head; device rows DEVICE_RUN_8 on release APKs e95fe28 (6c8b71ec...) / final 16272dd (a79fbdf6..., no Maps key) against the local d18r0 stack at Platform cc41c43a (212-R1), API 36 + API 31: 25 rows (API 36: 14 PASS + 1 FAIL -> fixed + 1 PARTIAL -> fixed; API 31: 7 PASS + 1 PARTIAL -> fixed; 1 row on both) - R137-1 PASS 36+31 (outsider, final APK), R137-2 strip on both lists PASS (final APK), R137-3 PASS 36+31, R137-4 Work page light 36+31 + 3 other surfaces PASS, R137-5 gift-claim PASS, R137-6..8 PASS; 4 device findings (FAIL/PARTIAL -> fixed -> PASS on the final APK); review 137's 5 FAIL -> 5 PASS, 2 PARTIAL -> 2 PASS; screenshots / recording frames read before every PASS; iOS not run; idle block declared NOT idle; suite 1426/1426 at 16272dd (113 files; 1403 + 23; archive +0); ESLint errors 20 = 20, warnings 550 = 550, per-file growth 0 (whole tree, base 1081601 code 67a786f); locales 4/4 (5583 keys each, 0 missing); emoji 0 locale values / 0 source lines (review 137's rule; was 12 / 164); theme files triaged 59/59 (19 converted to 0 lines, 40 hold listed lines only); dark literals 154 -> 97 lines (67 -> 47 files); user-visible leftovers 0; exception list 97 rows, a reason each (media 74, unmounted 13, token definition 4, content colour 4, false positive 2); list test covers the whole tree. 9 declared deviations, OQ-D18R1-1..7. New node D +d-18-r1, IMPLEMENTED · D-18 head (D-18-R1 on 1081601) · awaiting review 137-R1, pointer REVIEW-137-R1; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-212."
+    },
+    {
+      "at": "2026-11-03T16:07:52.000Z",
+      "kind": "JF027_SPW_REVIEW135R1_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 135-R1 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-135-R1 verdict PASS on the S-PW-R5-R1 Web head 6ea8ac03; the S-PW node only (D-LEDGER-POINTERS-1), track / global pointers kept; JF-CLOSE-015 untouched; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-212."
     }
   ],
   "delegated_decision_policy": {
@@ -177025,6 +177220,46 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-20261103/INDEPENDENT_REVIEW_135.md"
+    },
+    {
+      "id": "D-027-SPW-REVIEW135-R1",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "at": "2026-11-03T16:07:52.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "S-PW",
+      "findings": [
+        {
+          "id": "R135-R1-1",
+          "proposed_rating": "P3",
+          "title": "The semi_pro venue page lists a long-ended published Event as Canli: fetchLinkedEvents selects no ends_at / effective_status and R1's start-time fallback makes every past published linked Event live (the list says Bitti)"
+        },
+        {
+          "id": "R135-R1-2",
+          "proposed_rating": "P3",
+          "title": "Every free ticketed (GA) Event's header says 'Ucretli biletler' / 'Paid tickets' / 'Bezahlte Tickets' / 'Entradas de pago' while paid ticketing is off (header.commerceGA; sample, R5b area, since cfdbada)"
+        },
+        {
+          "id": "R135-R1-3",
+          "proposed_rating": "P4",
+          "title": "D-EVENT-LIST-1 one word: the Event page / sidebar say Arsivlendi and Iptal edildi where the list says Bitti / Iptal (OQ-5 present); Biletler keeps the groups and 'Taslak'; 'Canli etkinligi goruntule' on cancelled / archived Events"
+        },
+        {
+          "id": "R135-R1-4",
+          "proposed_rating": "P4",
+          "title": "One source is partial: the Event ticket / layout gate (RouteContext TicketingRoute) keeps its own host_tier !== 'pro'; /host/payments has no tier rule (semi_pro opens Odemeler when paid is on)"
+        },
+        {
+          "id": "R135-R1-5",
+          "proposed_rating": "P4",
+          "title": "D-TASKS-3 on the Web: a staff assignee has no surface (the v2 panel is only in the Host Event Ekip tab, which refuses staff); the panel's member branch is unreachable"
+        },
+        {
+          "id": "R135-R1-6",
+          "proposed_rating": "P4",
+          "title": "Emoji / dead code outside R1's scan: the undeployed root functions/e/[id].js|ts render pictographs and a debug block; fetchLinkedEventsCount has no non-test caller; comments name deleted modules"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-r1-20261103/INDEPENDENT_REVIEW_135_R1.md"
     }
   ],
   "scope_dispositions": [
@@ -177120,7 +177355,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-20261103/INDEPENDENT_REVIEW_135.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-r1-20261103/INDEPENDENT_REVIEW_135_R1.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -287404,6 +287639,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "D-18-R1 implemented (Mobile d12-mobile d12 6ff43a6f; IMPLEMENTED · D-18 head (D-18-R1 on 1081601) · awaiting review 137-R1; node pointer REVIEW-137-R1); execution checkpoint, track pointers and every other node unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r1-20261103/TASK_RECORD_JF027_D18_R1.md"
+    },
+    {
+      "at": "2026-11-03T16:07:52.000Z",
+      "previous": "JF027_SPW_R5_REVIEW135_REPAIR_REQUIRED_W_369a4b02",
+      "current": "JF027_SPW_R5R1_REVIEW135R1_PASS_AWAITING_OWNER_ACCEPTANCE_W_6ea8ac03",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 135-R1 of S-PW-R5-R1 (Web head 6ea8ac03): PASS; S-PW node pointer S-PW-R5-ACCEPT; track / global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-r1-20261103/INDEPENDENT_REVIEW_135_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -306657,5 +306900,8 @@
   "updated_at_before_20261103_review135": "2026-11-03T10:22:09.000Z",
   "updated_at_before_20261103_review137": "2026-11-03T11:40:20.000Z",
   "updated_at_before_20261103_spwr5r1": "2026-11-03T11:48:09.000Z",
-  "updated_at_before_20261103_d_18_r1": "2026-11-03T14:28:00.000Z"
+  "updated_at_before_20261103_d_18_r1": "2026-11-03T14:28:00.000Z",
+  "execution_checkpoint_before_20261103_review135r1": "JF027_SPW_R5_REVIEW135_REPAIR_REQUIRED_W_369a4b02",
+  "checkpoint_evidence_before_20261103_review135r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-20261103/INDEPENDENT_REVIEW_135.md",
+  "updated_at_before_20261103_review135r1": "2026-11-03T15:09:16.000Z"
 }
