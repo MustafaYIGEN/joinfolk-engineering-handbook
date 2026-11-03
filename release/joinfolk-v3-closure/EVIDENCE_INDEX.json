@@ -86243,6 +86243,27 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "local disposable stack only (staging / production never targets); no device or Mobile UI run; geocoder found-path and paid-on flows not exercised; Lighthouse on local wrangler pages dev; one reviewer session"
+    },
+    {
+      "evidence_id": "EV-JF027-D18-REVIEW137-20261103",
+      "class": "INDEPENDENT_REVIEW+OWN_STACK+RELEASE_APK_ROWS_API36_API31+PCAP+REQUEST_RESPONSE_CAPTURE+STATIC+LEDGER_DRYRUN_CHECK",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-20261103/INDEPENDENT_REVIEW_137.md",
+      "sha256": "BF9E141A98E89759C51E4F41FAB03BD8F7FD9C03FDC79D8C5DE0EC6D721767AF",
+      "observed_at": "2026-11-03T11:48:09.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-20261103/scripts (stack/lib_r137.sh, copy_volumes_r137.sh, stack_up_r137.sh, apply_212_r137.sh, gateway_r137.mjs, build_r137_apk.sh, emu_r137.sh, dev_r137.py, signin_r137.sh, row.sh, plant_notifs_r137.sql, hex_emoji_diff_r137.py, titles_r137.py, dark_literals_r137.mjs, emoji_ui_r137.py, locales_r137.py, pcap_hosts_r137.py, chain_table_r137.py, ledger_r137.py dryrun then live)",
+      "exit_code": 0,
+      "scope": "the D-18 head Mobile d12 1081601 in the reviewer clone C:/dev/jf-review-137; own disposable stack r137-* (stopped, not removed); p9-platform read only",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_137.md": "1FFA22DB353B65C08F4E5619CE92C714D8CA28E1C6A8C5F6AA4F64D7C5419509",
+        "VERDICT_R137.json": "FAB8924C63AC9201D1461CFFE6DAAE65C87B9E8BCBB7F51E31D2EA757AD508D4",
+        "DEVICE_RUN_R137.md": "1DE7AA31E419688C3486D2A224F794F6BF001026E0B55DCE3C8D5D0E7A0731E6",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "release-APK rows against the reviewer's local stack (local-test env, no Maps key); full legacy chain incomplete (457 of 518 NOT RUN, OQ-R137-1); create v2 step-1 save / step-4 buttons, attendee Anı ekle, mixed basket paid line, cold push, pinch, iOS not run; OW-01..18 acknowledged NOT RUN; PRODUCTION NOT_APPLIED for migrations 121-212"
     }
   ],
   "source_references": [
@@ -86735,7 +86756,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_SPW_R5_REVIEW135_REPAIR_REQUIRED_W_369a4b02",
-  "updated_at": "2026-11-03T11:40:20.000Z",
+  "updated_at": "2026-11-03T11:48:09.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -87146,5 +87167,6 @@
   "updated_at_before_20261103_d_18_r0": "2026-11-03T09:44:47.000Z",
   "updated_at_before_20261103_spwr5b": "2026-11-03T10:06:17.000Z",
   "updated_at_before_20261103_review135": "2026-11-03T10:22:09.000Z",
-  "execution_checkpoint_before_20261103_review135": "JF027_P9_R10_R1_REVIEW138_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_cc41c43a"
+  "execution_checkpoint_before_20261103_review135": "JF027_P9_R10_R1_REVIEW138_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_cc41c43a",
+  "updated_at_before_20261103_review137": "2026-11-03T11:40:20.000Z"
 }

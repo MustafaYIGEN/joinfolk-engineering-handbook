@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-03T11:40:20.000Z",
+  "updated_at": "2026-11-03T11:48:09.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34759,6 +34759,13 @@
           "status": "OPEN",
           "reason": "Independent review 135 of the merged S-PW-R5 Web head 369a4b02 (S-PW-R4 + S-PW-R5a + S-PW-R5b): REPAIR_REQUIRED. P1 0, P2 2 (R135-1 pro Host opens İşletme / Rezervasyonlar / venues by URL; R135-2 the layout-editor row cannot publish a Web-authored reserved plan through the app's publish v3), P3 5, P4 2; gates, locales, secrets, the records' rows (R5b 11/11, R5a 6/7 + public 7/7, Lighthouse a11y 100 x18, R4 sample 6/6, PROFILE port 5/5) reproduced on 212 R1 S-PW -> REPAIR_REQUIRED; S-PW node pointer -> S-PW-R5-R1; track and global pointers unchanged; JF-CLOSE-015 unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-212.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-20261103/INDEPENDENT_REVIEW_135.md"
+        },
+        {
+          "at": "2026-11-03T11:48:09.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 137 of the D-18 head (Mobile d12 1081601 = 9a685fb + 8 D-18-R0; own stack Platform cc41c43a 211-R2prime + 212-R1): REPAIR_REQUIRED: P1 0 P2 1 P3 4 P4 4 (R137-1 P2 the /organizers link never opens the organizer page for a visitor - client reads hosts.owner_user_id under RLS, and D-18b's B25 PASS is contradicted; R137-2 P3 no calm strip on Yonetim under an outage (OQ-D18R0-4 judged); R137-3 P3 content_moderated (venue) has no destination; R137-4 P3 the D-THEME-1 exception list is incomplete as the launch set (136 unlisted dark-literal lines in 59 files, rendered dark pages); R137-5 P3 emoji in UI strings != 0; R137-6..9 P4 copy / hygiene). Static green (suite 1403/1403, frozen, export, ESLint 20/550, locales 4/4, secrets none); contracts 10/10 observed 212 RPCs match, effective_status 6/6, video re-check never with an Event id; device 61 reviewer rows (API 36 + 31), 0 tile requests; full legacy chain NOT complete (re-run 51 / SUPERSEDED 10 / NOT RUN 457 of 518). Pointer D-18-R1.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-20261103/INDEPENDENT_REVIEW_137.md"
         }
       ],
       "execution_subgates": [
@@ -67133,9 +67140,9 @@
         "at": "2026-11-03T03:47:10.000Z",
         "date": "2026-11-03",
         "packet": "JF027-D-18b v2 (D track; D-18 build, families 1-15, + D-18-ADDENDUM-1 D-FEED-GRAMMAR-1 v4)",
-        "node": "D +d-18b",
-        "status": "IMPLEMENTED · first finisher · awaiting the merge (MERGE_D18, D-18a) then review 137",
-        "pointer": "MERGE-D18",
+        "node": "D +d-18b +review-137",
+        "status": "REVIEWED · REPAIR_REQUIRED (review 137) · awaiting D-18-R1",
+        "pointer": "D-18-R1",
         "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/D-18b.md (sha256 E27A2B3541E7A1301E49C6F3D9B24C8F58D9021E4C1BB509C6D06D532EE08837)",
         "rulings": "D-UNATTENDED-1; D-18-ADDENDUM-1 (D-FEED-GRAMMAR-1 v4)",
@@ -67213,7 +67220,18 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121-212"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-212",
+        "node_before_20261103_review137": "D +d-18b",
+        "status_before_20261103_review137": "IMPLEMENTED · first finisher · awaiting the merge (MERGE_D18, D-18a) then review 137",
+        "pointer_before_20261103_review137": "MERGE-D18",
+        "reviewed_in_review137_20261103_review137": {
+          "at": "2026-11-03T11:48:09.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-20261103/INDEPENDENT_REVIEW_137.md",
+          "report_sha256": "BF9E141A98E89759C51E4F41FAB03BD8F7FD9C03FDC79D8C5DE0EC6D721767AF",
+          "next": "D-18-R1",
+          "see": "d_18_independent_review137_20261103_review137"
+        }
       },
       "p9_independent_review138_20261103_review138": {
         "at": "2026-11-03T03:47:50.000Z",
@@ -67418,9 +67436,9 @@
         "at": "2026-11-03T06:27:57.000Z",
         "date": "2026-11-03",
         "packet": "JF027-D-18a v2 (D track; D-18 build families 1-13 + D-18-ADDENDUM-1 D-COST-1 / D-MAP-1 / D-MODULE-HEADERS-1 / D-TASKS-3; the D-18 merge, D-17a §4)",
-        "node": "D +d-18a",
-        "status": "IMPLEMENTED · D-18 head (D-18a + D-18b merged, MERGE_D18) · awaiting review 137",
-        "pointer": "REVIEW-137",
+        "node": "D +d-18a +review-137",
+        "status": "REVIEWED · REPAIR_REQUIRED (review 137) · awaiting D-18-R1",
+        "pointer": "D-18-R1",
         "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/D-18a.md (sha256 FE58A7FEEE5ADAA7BA9EC7361F6D3537758C2A8C3FC86A43DC478A5DEF8BEE34)",
         "rulings": "D-UNATTENDED-1; D-18-ADDENDUM-1 (D-TASKS-3 at 211 TODO(212), D-MODULE-HEADERS-1, D-MAP-1, D-COST-1); D-17a §4 merge (second finisher)",
@@ -67536,7 +67554,18 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121-212"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-212",
+        "node_before_20261103_review137": "D +d-18a",
+        "status_before_20261103_review137": "IMPLEMENTED · D-18 head (D-18a + D-18b merged, MERGE_D18) · awaiting review 137",
+        "pointer_before_20261103_review137": "REVIEW-137",
+        "reviewed_in_review137_20261103_review137": {
+          "at": "2026-11-03T11:48:09.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-20261103/INDEPENDENT_REVIEW_137.md",
+          "report_sha256": "BF9E141A98E89759C51E4F41FAB03BD8F7FD9C03FDC79D8C5DE0EC6D721767AF",
+          "next": "D-18-R1",
+          "see": "d_18_independent_review137_20261103_review137"
+        }
       },
       "p9_independent_review138r1_20261103_review138r1": {
         "at": "2026-11-03T07:39:29.000Z",
@@ -67628,9 +67657,9 @@
         "at": "2026-11-03T10:06:17.000Z",
         "date": "2026-11-03",
         "packet": "JF027-D-18-R0 (D track; pre-review repair on the D-18 head: bind 212, D-MAP-1 v2, partial / unrun rows, theme leftovers, OQ rulings)",
-        "node": "D +d-18-r0",
-        "status": "IMPLEMENTED · D-18 head (D-18-R0 on 9a685fb) · awaiting review 137",
-        "pointer": "REVIEW-137",
+        "node": "D +d-18-r0 +review-137",
+        "status": "REVIEWED · REPAIR_REQUIRED (review 137) · awaiting D-18-R1",
+        "pointer": "D-18-R1",
         "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/D-18-R0.md (sha256 B3CED7CC634424F3AA447CBA7DCA591F33CAE86DA32EA88831838496C9CACEB1)",
         "rulings": "D-UNATTENDED-1; the brief section 2 Owner rulings (OQ-D18A-16 D-MAP-1 v2, OQ-D18A-12, OQ-D18A-13, OQ-D18B-3, OQ-D18B-11, OQ-D18A-10)",
@@ -67689,7 +67718,18 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121-212"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-212",
+        "node_before_20261103_review137": "D +d-18-r0",
+        "status_before_20261103_review137": "IMPLEMENTED · D-18 head (D-18-R0 on 9a685fb) · awaiting review 137",
+        "pointer_before_20261103_review137": "REVIEW-137",
+        "reviewed_in_review137_20261103_review137": {
+          "at": "2026-11-03T11:48:09.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-20261103/INDEPENDENT_REVIEW_137.md",
+          "report_sha256": "BF9E141A98E89759C51E4F41FAB03BD8F7FD9C03FDC79D8C5DE0EC6D721767AF",
+          "next": "D-18-R1",
+          "see": "d_18_independent_review137_20261103_review137"
+        }
       },
       "spw_r5b_20261103_spwr5b": {
         "at": "2026-11-03T10:22:09.000Z",
@@ -67976,6 +68016,123 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-212",
         "jf027_verified": false
+      },
+      "d_18_independent_review137_20261103_review137": {
+        "at": "2026-11-03T11:48:09.000Z",
+        "date": "2026-11-03",
+        "packet": "JF027-REVIEW-137 (D track, store candidate for build 39; independent review of the D-18 head incl. the full legacy chain clause)",
+        "node": "D +review-137",
+        "review": "independent review 137 of Mobile d12 10816011 (reviewer clone C:/dev/jf-review-137) on an own stack r137-* (byte copies of the stopped d18a volumes, brought to Platform cc41c43a with the reviewer's own export: 211 R2prime audit body + 212 R1 6EB5DA61, PREIMAGE_OK post-211 / POSTIMAGE_OK); own release x86_64 APK of 1081601 without a Maps key (sha256 C0779436499989F484A140A5C95976B5601A925BC9381993674546BF0D96223C), API 36 + API 31, -tcpdump; machine NOT idle (declared)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r0-20261103/TASK_RECORD_JF027_D18_R0.md (sha256 8BD4ADE7F1FC972D0FE45981145C61BA52B85E67BFB230B71CE2880C430EFC7B); records d18a / d18b / d18-r0 evidence 223 / 313 / 179 files MATCH",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-20261103/INDEPENDENT_REVIEW_137.md",
+        "report_sha256": "BF9E141A98E89759C51E4F41FAB03BD8F7FD9C03FDC79D8C5DE0EC6D721767AF",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-20261103/FINDINGS_137.md",
+        "findings_sha256": "1FFA22DB353B65C08F4E5619CE92C714D8CA28E1C6A8C5F6AA4F64D7C5419509",
+        "verdict_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-20261103/VERDICT_R137.json",
+        "verdict_sha256": "FAB8924C63AC9201D1461CFFE6DAAE65C87B9E8BCBB7F51E31D2EA757AD508D4",
+        "device_run": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-20261103/DEVICE_RUN_R137.md",
+        "device_run_sha256": "1DE7AA31E419688C3486D2A224F794F6BF001026E0B55DCE3C8D5D0E7A0731E6",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-20261103",
+        "reviewer": "AI session, not the author of D-17 / D-18 / D-18-R0 or reviews 129-136; 0 sub-agents; procedural AI-session independence, not an external professional audit",
+        "verdict": "REPAIR_REQUIRED",
+        "findings": {
+          "P1": 0,
+          "P2": 1,
+          "P3": 4,
+          "P4": 4,
+          "ids": [
+            "R137-1",
+            "R137-2",
+            "R137-3",
+            "R137-4",
+            "R137-5",
+            "R137-6",
+            "R137-7",
+            "R137-8",
+            "R137-9"
+          ]
+        },
+        "legacy_chain": {
+          "rows": 518,
+          "rerun": 51,
+          "PASS": 44,
+          "PARTIAL": 2,
+          "FAIL": 5,
+          "SUPERSEDED": 10,
+          "superseded_by": [
+            "D-TABBAR-1 v4",
+            "D-PHOTO-VIEWER-1",
+            "D-FEED-GRAMMAR-1 v4",
+            "212-R1 gap 28"
+          ],
+          "NOT_RUN": 457,
+          "INHERITED": 0,
+          "store_candidate_clause_met": false
+        },
+        "static": {
+          "suite": "1403/1403",
+          "frozen": true,
+          "export": true,
+          "tsc": 0,
+          "eslint": {
+            "errors": 20,
+            "warnings": 550
+          },
+          "locales": "4/4",
+          "hex_added": 0,
+          "emoji_added_lines": 1,
+          "todo212_app_source": 0,
+          "todo212_test_labels": 10,
+          "react_native_maps": "1.20.1 exact",
+          "key_from_env_only": true,
+          "secrets_tree_history": "none"
+        },
+        "contracts": {
+          "rpc212_observed_match": "10/10",
+          "effective_status_reads": "6/6",
+          "video_recheck_with_event_id": "never (0 calls)"
+        },
+        "device": {
+          "apk_sha256": "c0779436499989f484a140a5c95976b5601a925bc9381993674546bf0d96223c",
+          "maps_key": "absent (no-key build)",
+          "rows": 61,
+          "api36": {
+            "PASS": 44,
+            "PARTIAL": 5,
+            "FAIL": 6,
+            "NOT_RUN": 1
+          },
+          "api31": {
+            "PASS": 5
+          },
+          "tile_requests": 0,
+          "outage_strip_yonetim": "absent",
+          "notification_destinations": "9/10",
+          "auth_links": "5/6 + link expired yes"
+        },
+        "records_check": {
+          "pass_contradicted_by_screenshot": 1,
+          "idle_declaration_present": "3/3",
+          "plants_reversed": "yes, declared residue"
+        },
+        "owner_walk_rows_acknowledged_not_run": 18,
+        "open_questions": [
+          "OQ-R137-1 the store-candidate full legacy chain was not completed (518 rows: re-run 51, SUPERSEDED 10, NOT RUN 457); complete it in the D-18-R1 review or rule which rows a local emulator review carries",
+          "OQ-R137-2 the archive base count 1317 at b30a2dd was not reproduced (1219 here, environment failures); the title diff shows no test removed",
+          "OQ-R137-3 professional_application_decided (approved) lands in the Host persona Yonetim, section 212 names /host?hostId= (OQ-D18B-7 closure) - Owner to confirm",
+          "OQ-R137-4 airplane mode is not an outage on a local adb-reverse rig; the reviewer stopped the gateway instead"
+        ],
+        "bridge": "in the session's final message (BEGIN_JF_BRIDGE JF027-REVIEW-137), with the evidence hash",
+        "stacks": "r137-* stopped, not removed; own gateway stopped; emulators stopped; d18a / d18b / d18r0 stacks never touched",
+        "item_states": {
+          "D-18": "REVIEWED REPAIR_REQUIRED -> D-18-R1"
+        },
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "pushed": false,
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-212"
       }
     },
     {
@@ -306267,5 +306424,6 @@
   "updated_at_before_20261103_spwr5b": "2026-11-03T10:06:17.000Z",
   "execution_checkpoint_before_20261103_review135": "JF027_P9_R10_R1_REVIEW138_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_cc41c43a",
   "checkpoint_evidence_before_20261103_review135": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review138-r1-20261103/INDEPENDENT_REVIEW_138_R1.md",
-  "updated_at_before_20261103_review135": "2026-11-03T10:22:09.000Z"
+  "updated_at_before_20261103_review135": "2026-11-03T10:22:09.000Z",
+  "updated_at_before_20261103_review137": "2026-11-03T11:40:20.000Z"
 }
