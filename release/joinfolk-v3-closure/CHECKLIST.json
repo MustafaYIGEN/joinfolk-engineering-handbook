@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-03T16:07:52.000Z",
+  "updated_at": "2026-11-03T16:28:50.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34787,6 +34787,13 @@
           "status": "OPEN",
           "reason": "Independent review 135-R1 of S-PW-R5-R1 on the Web head 6ea8ac03: PASS. R135-1..9 and the deferred Web rulings reproduce on the reviewer's own fresh 0->212 stack (guard matrix 21/21, Web publish through v4 with the server blockers, effective_status + the 211 fallback, /venue chrome 5/5 states, counts 1267/210, gates 702/1230/171, locales 4129 x 4); P1 0 P2 0 P3 2 P4 4 S-PW -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; S-PW node pointer -> S-PW-R5-ACCEPT; track and global pointers unchanged; JF-CLOSE-015 unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-212.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-r1-20261103/INDEPENDENT_REVIEW_135_R1.md"
+        },
+        {
+          "at": "2026-11-03T16:28:50.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-18-R1b (ADDENDUM-1, R137-10 P2): Mobile publishes through the plan-aware publish_event_with_groups_and_snapshot_v4 (v3 dropped); a Web-authored seated + GA plan published from Mobile and a free seated ticket issued (API 36, final APK fcb63c9); 1 device finding fixed (cover-scoped save). Head d12-mobile d12 996846cd (1081601 + 13 commits). Proof: unit 26/26, fails-before 26/26, suite 1429/1429, ESLint 20/550, frozen / export yes. Node D +d-18-r1 updated append-only (key r1b); status and pointer REVIEW-137-R1 unchanged; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-212.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r1-20261103/TASK_RECORD_JF027_D18_R1.md"
         }
       ],
       "execution_subgates": [
@@ -68349,7 +68356,47 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121-212"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-212",
+        "r1b": {
+          "at": "2026-11-03T16:28:50.000Z",
+          "packet": "JF027-D-18-R1b (ADDENDUM-1, Owner 2026-11-03 13:55: R137-10 P2, budget 20 -> 22)",
+          "addendum": "C:/dev/jf-briefs/D-18-R1-ADDENDUM-1.md (sha256 BF9384666B43FDB32DBD0D3550124262ABB815B263F55693F41373C08E46F8E6)",
+          "head": "996846cd5465e2f173b4c9e1efd15fbd760665b4 (code head fcb63c9; the REVIEW-137-R1 object)",
+          "commits": [
+            "D18R1-LINKS 1a6b2e58a6b78ee437a8001c44ef38ff7891f7a5",
+            "D18R1-CALM 98c9cfa7fcdea340cb6883472cdebdb97710f260",
+            "D18R1-DEST 180369f30055b901fa492d688e531e3d16e30f2e",
+            "D18R1-COPY a7fe679962ce1614dbee00069a06e1998aeda3a2",
+            "D18R1-EMOJI fee36a1f759fb67e52ea6eeac5f7526b4d31dd3d",
+            "D18R1-THEME e95fe289ae780d8356a22fb6b11037997421a3ba",
+            "D18R1-TESTENV a54732f732a07581e83fdff073beb5693d87044d",
+            "D18R1-DEVICE d59a302a2960918f22ce92c8cbe234957e9cc1b6",
+            "D18R1-DEVICE-4 16272dd844a07685b2e3cd8835cf07d4bb33e6bf",
+            "D18R1-DOC 6ff43a6ff352a17dd2da87f7e97a6d8b9a976e4b",
+            "D18R1B-PUBLISH-V4 d6f220f42be8dff6240b31450d2be2462ca924aa",
+            "D18R1B-DEVICE fcb63c9877b6722375985ed202d915f4f4dd80c6",
+            "D18R1B-DOC 996846cd5465e2f173b4c9e1efd15fbd760665b4"
+          ],
+          "pushed": false,
+          "r137_10": "publish via v4 yes (publish_event_with_groups_and_snapshot_v4; v3 dropped from the client: v4 covers Events without a plan) | seated plan published + picked yes",
+          "proof": {
+            "unit": "d18r1 26/26",
+            "fails_before": "26/26 on 1081601",
+            "suite": "1429/1429 at fcb63c9 (113 files; archive +0)",
+            "eslint": "20/550 = base, per-file growth 0",
+            "locales": "4/4",
+            "export": "yes (fresh clone fcb63c9, 44 MB)",
+            "frozen": "yes (lockfile unchanged, tsc 0)",
+            "device": "DEVICE_RUN_8 §R1b API 36: R8-R1B-PUBLISH-V4 PASS (APK d6f220f, v4 200), R8-R1B-SEATED FAIL -> fixed (cover-scoped save switched a Web-set ticket sale off), R8-R1B-SEATED-2 PASS on the final APK fcb63c9 (areas -> Parter seat picker -> B4 -> free seated ticket valid); a Web-authored seated + GA plan planted through create_event_area_plan_v1 + save_event_area_plan_v2; v3 guard on it EXACT_SEAT_LAYOUT_REQUIRED"
+          },
+          "open_questions_added": [
+            "OQ-D18R1-8"
+          ],
+          "declared_deviations_added": 4,
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r1-20261103/TASK_RECORD_JF027_D18_R1.md",
+          "record_sha256": "9A6A8C23A5EC7BA354AA77E33DA022331DE7F542649242718058F59715890551",
+          "production": "PRODUCTION NOT_APPLIED for migrations 121-212"
+        }
       },
       "spw_independent_review135r1_20261103_review135r1": {
         "at": "2026-11-03T16:07:52.000Z",
@@ -153017,6 +153064,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 135-R1 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-135-R1 verdict PASS on the S-PW-R5-R1 Web head 6ea8ac03; the S-PW node only (D-LEDGER-POINTERS-1), track / global pointers kept; JF-CLOSE-015 untouched; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-212."
+    },
+    {
+      "at": "2026-11-03T16:28:50.000Z",
+      "kind": "JF027_D18_R1B_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-18-R1 ADDENDUM-1; 0 sub-agents)",
+      "reason": "JF027-D-18-R1b (ADDENDUM-1, R137-10 P2): Mobile publishes through the plan-aware publish_event_with_groups_and_snapshot_v4 (v3 dropped); a Web-authored seated + GA plan published from Mobile and a free seated ticket issued (API 36, final APK fcb63c9); 1 device finding fixed (cover-scoped save). Head d12-mobile d12 996846cd (1081601 + 13 commits). Proof: unit 26/26, fails-before 26/26, suite 1429/1429, ESLint 20/550, frozen / export yes. Node D +d-18-r1 updated append-only (key r1b); status and pointer REVIEW-137-R1 unchanged; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-212."
     }
   ],
   "delegated_decision_policy": {
@@ -287647,6 +287704,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 135-R1 of S-PW-R5-R1 (Web head 6ea8ac03): PASS; S-PW node pointer S-PW-R5-ACCEPT; track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-r1-20261103/INDEPENDENT_REVIEW_135_R1.md"
+    },
+    {
+      "at": "2026-11-03T16:28:50.000Z",
+      "previous": "JF027_SPW_R5R1_REVIEW135R1_PASS_AWAITING_OWNER_ACCEPTANCE_W_6ea8ac03",
+      "current": "JF027_SPW_R5R1_REVIEW135R1_PASS_AWAITING_OWNER_ACCEPTANCE_W_6ea8ac03",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-18-R1b (ADDENDUM-1) implemented on the D-18-R1 node (Mobile d12-mobile d12 996846cd; node pointer REVIEW-137-R1 unchanged); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r1-20261103/TASK_RECORD_JF027_D18_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -306903,5 +306968,6 @@
   "updated_at_before_20261103_d_18_r1": "2026-11-03T14:28:00.000Z",
   "execution_checkpoint_before_20261103_review135r1": "JF027_SPW_R5_REVIEW135_REPAIR_REQUIRED_W_369a4b02",
   "checkpoint_evidence_before_20261103_review135r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-20261103/INDEPENDENT_REVIEW_135.md",
-  "updated_at_before_20261103_review135r1": "2026-11-03T15:09:16.000Z"
+  "updated_at_before_20261103_review135r1": "2026-11-03T15:09:16.000Z",
+  "updated_at_before_20261103_d_18_r1b": "2026-11-03T16:07:52.000Z"
 }
