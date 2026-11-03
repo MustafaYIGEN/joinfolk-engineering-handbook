@@ -86341,6 +86341,28 @@
         "TASK_RECORD_JF027_D18_R1.md": "9A6A8C23A5EC7BA354AA77E33DA022331DE7F542649242718058F59715890551"
       },
       "limitations": "implementer self-check; R1b device rows on API 36 only (the addendum names API 36); local 212-R1 stack; the cover-scope fix not re-run on a device draft; PRODUCTION NOT_APPLIED for migrations 121-212"
+    },
+    {
+      "evidence_id": "EV-JF027-D18-REVIEW137R1-20261103",
+      "class": "INDEPENDENT_REVIEW+OWN_FRESH_STACK+RELEASE_APK_ROWS_API36_API31+PCAP+REQUEST_RESPONSE_CAPTURE+STATIC+LEDGER_DRYRUN_CHECK",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-r1-20261103/INDEPENDENT_REVIEW_137_R1.md",
+      "sha256": "F72B00C3B607162D3A3A4941D4EA8A386507228F23CD2BE6073FA8D14FEE4F00",
+      "observed_at": "2026-11-03T20:20:00.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-r1-20261103/scripts (stack/lib.sh, stack/chain_r137r1.sh, stack/world_r137r1.sh, stack/stack_up.sh, stack/gateway_r137r1.mjs, stack/gateway_inject_r137r1.mjs, build_apk_r137r1.sh, emu.sh, dev.py, signin.sh, row.sh, pair.sh, dest.sh, home.sh, gw.sh, gw_stop.ps1, plant_notifs_r137r1.sql, plant_plan_r137r1.sql, snap_event.sh, static_r137r1.py, eslint_delta_r137r1.js, device_run_r137r1.py, ledger_r137r1.py dryrun then live)",
+      "exit_code": 0,
+      "scope": "the D-18 head Mobile d12 996846c in the reviewer clone C:/dev/jf-review-137r1; own disposable stack r137r1-* (stopped, not removed); p9-platform read only",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_137_R1.md": "08F381A4109BAC9458DA8F28E1109A42C9A156E187964DBCA4DB38D2EEFE3E34",
+        "VERDICT_R137_R1.json": "876A5924EBB058184F6E25A0F56F08A13AE03FC036572BF0ED1E22DD84E9395B",
+        "DEVICE_RUN_R137_R1.md": "A7EF8701B677BE159D678A8A173F5A4788E0985D3BD0FC9FD192A0400AE71FEF",
+        "LEGACY_PROGRESS.md": "F2A98187B2F9E5A532A0A3854B83499C17C448D6653875006218F0DCCD3B14C4",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "release-APK rows against the reviewer's local stack (local-test env, no Maps key, no Realtime, no payment provider, no Stream); full legacy chain incomplete (326 of 508 NOT RUN, OQ-R137R1-2); semi_pro owner rows as a planted manager (OQ-R137R1-4); iOS not run; OW-01..18 acknowledged NOT RUN; PRODUCTION NOT_APPLIED for migrations 121-212"
     }
   ],
   "source_references": [
@@ -86833,7 +86855,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_SPW_R5R1_REVIEW135R1_PASS_AWAITING_OWNER_ACCEPTANCE_W_6ea8ac03",
-  "updated_at": "2026-11-03T16:28:50.000Z",
+  "updated_at": "2026-11-03T20:20:00.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -87250,5 +87272,6 @@
   "updated_at_before_20261103_d_18_r1": "2026-11-03T14:28:00.000Z",
   "updated_at_before_20261103_review135r1": "2026-11-03T15:09:16.000Z",
   "execution_checkpoint_before_20261103_review135r1": "JF027_SPW_R5_REVIEW135_REPAIR_REQUIRED_W_369a4b02",
-  "updated_at_before_20261103_d_18_r1b": "2026-11-03T16:07:52.000Z"
+  "updated_at_before_20261103_d_18_r1b": "2026-11-03T16:07:52.000Z",
+  "updated_at_before_20261103_review137r1": "2026-11-03T16:28:50.000Z"
 }
