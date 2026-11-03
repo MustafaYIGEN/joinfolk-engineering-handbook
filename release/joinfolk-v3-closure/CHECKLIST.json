@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-03T06:27:57.000Z",
+  "updated_at": "2026-11-03T07:39:29.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34710,6 +34710,13 @@
           "status": "OPEN",
           "reason": "JF027-D-18a v2: D-18 build families 1-13 (create v2 + drafts v2, place / time, basics editor, Event page, modules inline D-MODULES-1, attendance + live-start, Yonetim / Etkinliklerim content, ticket list v4 + free seats, wallet, ownership content, calm screens, theme, doc) + D-COST-1 + 11 device-finding fixes, and the D-18 merge (D-17a §4: D-18b 6ae1cd8 cherry-picked; shims replaced; HANDOFF_D18A items) at d12-mobile d12 9a685fb0 (b30a2dd + 49 commits = D-18a 31 + D-18b 18, 0 sub-agents, not pushed; stack bound to 211 BCF1057C, TODO(212) switches). Proof (counted once): unit d18a 35/35 (+ d18b 29/29 on the merged head); fails-before 35/35 d18a rows fail on b30a2dd (proofs/FAILS_BEFORE_FINAL_D18A.txt); the 13 families' 25 rows per commit (proofs/FAILS_BEFORE_UNITS_D18A.txt); device rows DEVICE_RUN_6 §A/§M on release APKs (41dfd77, 487b8db, af17616, merged 6bfcca8, final code head 0c83589 ee3c86ec...) against a local 211 stack: API 36 items A1-A13 11 PASS / 2 PARTIAL (A7 revoked rows TODO(212); A13 create-flow pin NOT RUN); API 31 free seated purchase PASS (A10, F10) + shell F01; 11 device findings fixed and re-run (D18A-DEVICE-1..10, D18-MERGE-ROWS), DEVICE-8 reverted (OQ-D18A-12); merged-head rows of both areas 14 (2 FAIL -> PASS on the final APK); 62 screenshots; iOS not run; idle block declared; suite 1382/1382 at 0c83589 (b30a2dd 1317 + D-18b 30 + D-18a 35; archive +0); ESLint errors 20 = 20, warnings 565 -> 551 (whole tree, base b30a2dd, merged head); locales 4/4; hex 0. 9 declared deviations, OQ-D18A-1..20. New node D +d-18a, IMPLEMENTED · D-18 head (D-18a + D-18b merged, MERGE_D18) · awaiting review 137, pointer REVIEW-137; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-212.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18a-20261102/TASK_RECORD_JF027_D18A.md"
+        },
+        {
+          "at": "2026-11-03T07:39:29.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent re-review 138-R1 of JF027-P9-R10-R1 (Platform p9-r10 cc41c43a, 211 R2-prime + 212 R1): PASS. P1 0 P2 0 P3 0 P4 1 (R138-R1-1: the audit's vendor scope is the ruling's ten-schema deny-list; a Supabase-managed schema outside it, e.g. pgmq_public, still refuses; OQ-R138R1-1); R138-1..8 repaired as rated; vendor plants A/B/C applied, controls refused; JoinFolk audit rows 202 = 202; effective_status 6/6; parent rule; chain 168/0; battery 0 regressions; 028E state:212 PASS P9 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; P9 node pointer -> P9-R10-ACCEPT; track and global pointers unchanged; JF-CLOSE-015 unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-212.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review138-r1-20261103/INDEPENDENT_REVIEW_138_R1.md"
         }
       ],
       "execution_subgates": [
@@ -58896,9 +58903,9 @@
         "pointer_rule_20261028_records_3": "node pointer -> STORE-READY (the next packet on the D-13 head); track pointers unchanged (D-LEDGER-POINTERS-1: acceptances move the node pointer only)"
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1",
-        "status": "IMPLEMENTED · awaiting review 138-R1",
-        "pointer": "REVIEW-138-R1",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1",
+        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer": "P9-R10-ACCEPT",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -59616,6 +59623,19 @@
           "next": "REVIEW-138-R1",
           "see": "p9_r10_r1_implemented_20261103_p9r10r1",
           "note": "review 138 repaired: 211 R2' ED5C4735 -> F7463165 and 212 R1 12F1D875 -> 6EB5DA61 (both applied nowhere, amended in place); review 138-R1 binds cc41c43a; platform_accepted_head unchanged (df2cf906)"
+        },
+        "node_before_20261103_review138r1": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1",
+        "status_before_20261103_review138r1": "IMPLEMENTED · awaiting review 138-R1",
+        "pointer_before_20261103_review138r1": "REVIEW-138-R1",
+        "reviewed_in_review138r1_20261103_review138r1": {
+          "at": "2026-11-03T07:39:29.000Z",
+          "verdict": "PASS",
+          "repair_items": [],
+          "p3": [],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review138-r1-20261103/INDEPENDENT_REVIEW_138_R1.md",
+          "report_sha256": "CD386B16AEA1037596550FC41904E0A89B541F1B4C6D80E782A2D5110782F232",
+          "next": "P9-R10-ACCEPT",
+          "see": "p9_independent_review138r1_20261103_review138r1"
         }
       },
       "s_de_d_20261024_records_1": {
@@ -67110,8 +67130,8 @@
         "date": "2026-11-03",
         "packet": "JF027-P9-R10-R1 (P9 track; implementer; repair of review 138 R138-1 .. -8; 211 R2' + 212 R1)",
         "node": "+p9-r10-r1",
-        "status": "IMPLEMENTED · awaiting review 138-R1",
-        "pointer": "REVIEW-138-R1",
+        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer": "P9-R10-ACCEPT",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r10-r1-20261103/logs/P9-R10-R1.md (sha256 4B711F2D49BC238E83E01E3392F4E45226BB75AF1918DDD974762CA3D043BF91)",
         "input": "P9-R10-R1.md (4b711f2d); review138-20261103/FINDINGS_138.md (9720E1F7); INDEPENDENT_REVIEW_138.md (F99D4095); P9-R10.md + ADDENDUM-1 / -2; D-18-ADDENDUM-1.md (fb39d87c: D-TASKS-3); docs/P9_SERVER_CONTRACTS.md sections 211 - 212 at 3c66c03d",
@@ -67185,7 +67205,9 @@
         "g6": "unchanged (Platform 0fcbe4d6, OQ-OPS211-2)",
         "accepted_heads": "unchanged (platform_accepted_head df2cf906)",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121–212"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–212",
+        "status_before_20261103_review138r1": "IMPLEMENTED · awaiting review 138-R1",
+        "pointer_before_20261103_review138r1": "REVIEW-138-R1"
       },
       "d_18a_20261103_d_18a": {
         "at": "2026-11-03T06:27:57.000Z",
@@ -67310,6 +67332,92 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-212"
+      },
+      "p9_independent_review138r1_20261103_review138r1": {
+        "at": "2026-11-03T07:39:29.000Z",
+        "date": "2026-11-03",
+        "packet": "JF027-REVIEW-138-R1 (P9 track; independent re-review of JF027-P9-R10-R1: the repairs R138-1..8 on 211 R2-prime and 212 R1 under D-R138-RATINGS / D-PREIMAGE-1 section b; 207 - 210 frozen)",
+        "node": "+review-138-r1",
+        "review": "independent re-review 138-R1 of JF027-P9-R10-R1 at Platform p9-r10 cc41c43a (3c66c03d + 4 commits, no merges): own stacks r138r1-db / r138r1-chain (+ r138r1-dev, uncounted), checkout C:/dev/jf-review-138r1; P9-R9-R1 counted 210 snapshot 179e74a8 -> s211 (runbook 211 R2-prime) -> s212 (runbook 212 R1: first apply, re-run blocked, REAPPLY, own drift plant, 212 on 210 refused, the earlier 211 files BCF1057C / ED5C4735 applied directly: 212 R1 refused PREIMAGE_DRIFT 1203/1204, the old 212 12F1D875 state for fails-before); JoinFolk audit rows R2 vs R2-prime identical (202 = 202); the OPS-211 Storage-74 dump 450575dc (never printed): BCF1057C refused 1122/1123, 211 R2-prime and 212 R1 POSTIMAGE_OK, 212 suite 99/99 there, own vendor plants A / B / C / X(auth) applied, controls D (public) and E (jf_rls) refused, out-of-list schema pgmq_public refused (R138-R1-1); full chain 0 -> 212 --reapply in a fresh container; suites 211 / 212 on s211 / s212 / old 212; own rows M / P / N / V (25); behaviour battery s211 vs s212; 028E before / after the local operator steps (+ vendor plants); security catalogue; Edge dry-run + deno tests; contracts; record / deviation / OQ / doc / ledger read",
+        "brief": "C:/dev/jf-briefs/REVIEW-138-R1.md (sha256 543C50D2E30024108A5DAB49980B56A654A8634E9CF9D1312855154F70FC950B)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r10-r1-20261103/TASK_RECORD_JF027_P9_R10_R1.md (sha256 0FC517EB321DF8F2FC34959F2C95EC2BB88A30D1F89D3C8D7628A445B431FAB1)",
+        "record_evidence_sha256": "2AC49D06E359DADF00A6DAB74FC2FD129298E0D858A63A8941F8289D351EE6A2 (p9-r10-r1-20261103/SHA256_EVIDENCE.txt)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review138-r1-20261103/INDEPENDENT_REVIEW_138_R1.md",
+        "report_sha256": "CD386B16AEA1037596550FC41904E0A89B541F1B4C6D80E782A2D5110782F232",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review138-r1-20261103/FINDINGS_138_R1.md",
+        "findings_sha256": "B0A43358D539D65FEF51B370011E590434C84E974E2BA259C51E14B11E171696",
+        "verdict_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review138-r1-20261103/VERDICT_R138_R1.json",
+        "verdict_sha256": "6B3F2AA69F0C56FAF2658E7ADF128AAF86A24CF0D298F3DA2E2129C3875AF0EC",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review138-r1-20261103",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of P9-R10 / P9-R10-R1 and not the reviewer of review 138; 0 sub-agents (D-SUBAGENT-LIMIT); procedural AI-session independence, not an external professional audit",
+        "bound": {
+          "platform_head": "cc41c43a2f76bd641ffc9b704aa1f7cddc30e410",
+          "base": "3c66c03d1800c87b3329f5e4ce062530ab150d02",
+          "commits": [
+            "270f94a4",
+            "970fe64e",
+            "605bb5cc",
+            "cc41c43a"
+          ],
+          "merges": 0,
+          "migration_211_sha256": "F7463165844BB3DFC4E436DBFE1F68A2D31497914916CDEED77FA3C78BAB2DBF",
+          "migration_212_sha256": "6EB5DA61170841B74DF73B7D67648B21DA9F712C5A505266227A1EFF6D019DB9",
+          "frozen_207_210": "2D8D7021 / AD5C0B22 / FE64931F / 00A3C1E7 unchanged",
+          "record_sha256": "0FC517EB321DF8F2FC34959F2C95EC2BB88A30D1F89D3C8D7628A445B431FAB1",
+          "evidence_sha256": "2AC49D06E359DADF00A6DAB74FC2FD129298E0D858A63A8941F8289D351EE6A2",
+          "storage74_dump_sha256": "450575dc1f51161edff02c7c089a4c10867187dae22031c122dbf3a3e265297d",
+          "snapshot_210_sha256": "179e74a8e94df7fd1f2dd8d939f087faf29bd760cafd4871849a322ad1483ab9"
+        },
+        "verdict": "PASS",
+        "repair_items": [],
+        "items": {
+          "inputs": "head = 3c66c03d + 4, no merges; record / evidence sha match (1964/1964 entries OK); 207-210 unchanged; diff 13 files: 211, 212, 2 contract tests, 2 behaviour suites, docs, 3 runbook files, manifest, 028E, lock pins",
+          "r138_1": "vendor allowlist rows / md5s in 211, 212, 028E: 0 / 0; JoinFolk audit rows 202 = 202 (identical); Storage-74: 211 R2' and 212 R1 POSTIMAGE_OK; plants A/B/C (+ auth X) applied before and after 211; control D (public) refused by 211 and 212, E (jf_rls) refused; VENDOR_INFO rows 14 (+ one per plant)",
+          "r138_3": "effective_status on 6/6 reads (matrix before / in window / live by time / ended / cancelled / stored live / end passed); grants unchanged",
+          "r138_4": "assignee refused PARENT_HAS_OPEN_SUBTASKS; owner, Host manager, Event manager may; auto-complete on the last sub-task",
+          "r138_2_5_6_7_8": "present and truthful: 212 refuses BCF1057C / ED5C4735 states (1203/1204), file pin rc 5; invoker functions documented; host_reassigned failure recorded (failed_terminal HOST_REASSIGNED_NOTICE_<sqlstate>); sweep reads the mark; 212 suite 99/99 on the Storage-74 212 state",
+          "security": "definer 46/48 (44/46 on review 138's set + the 2 re-created reads; documented invoker 2); search_path 48/48; PUBLIC 0 / anon 63; RLS / policies unchanged",
+          "tests": "chain 0->212 168/0, reapplied 168, c212 = s212; 211->212; re-run / REAPPLY / drift / prerequisite; 212 99/99, 211 85/85, 212 4/47 on s211, 85/4 on the old 212; own rows 25/25 (3/11 on s211, 19/6 on old 212); battery 92 suites, 0 regressions (only the 212 suite differs, 4/47 -> 99/0); 028E 138/0/2/2 state:212 PASS; dry-run 14/14 none deployed; contracts 1502/1494 (3 pre-existing)",
+          "deviations": "10 reviewed, hiding none",
+          "oqs": "2 reviewed (OQ-R138-1 answered, OQ-R138-2 proceeded with), contradicting none"
+        },
+        "findings": [
+          {
+            "id": "R138-R1-1",
+            "proposed_rating": "P4",
+            "title": "The reader audit's vendor scope is a deny-list of the ten named schemas, not 'JoinFolk-owned schemas only': a Supabase-managed schema outside the list (own plant pgmq_public) with a client-executable dynamic-SQL function still refuses 212"
+          }
+        ],
+        "totals": {
+          "P1": 0,
+          "P2": 0,
+          "P3": 0,
+          "P4": 1
+        },
+        "open_questions": [
+          "OQ-R138R1-1 is the audit's vendor scope the ten enumerated schemas (as implemented) or everything not JoinFolk-owned (refuse only on public and JoinFolk's own schemas such as jf_rls)?"
+        ],
+        "answers_to_record_oqs": {
+          "OQ-R138-1": "answered by the Owner (D-PREIMAGE-1 section b); implemented and proved (plants A/B/C applied, control refused)",
+          "OQ-R138-2": "proceeded with under D-UNATTENDED-1 (keep published past ends_at without ended_at); consistent with OQ-P9R10-6 and D-LIVE-START-1; own row b7"
+        },
+        "deviations_of_this_review": [
+          "R138R1-D1 security catalogue re-run after two script errors (first kept uncounted)",
+          "R138R1-D2 028E counted as postgres; the supabase_admin run kept uncounted",
+          "R138R1-D3 own rows developed on r138r1-dev (uncounted) before the counted runs",
+          "R138R1-D4 battery s211 vs s212 (own runbook states); c212 compared to s212 by function bodies + ACLs"
+        ],
+        "stacks": "r138r1-db (127.0.0.1:59690), r138r1-chain (127.0.0.1:59691), r138r1-dev (127.0.0.1:59692, uncounted dev), local disposable Postgres, stopped, not removed; no hosted project touched (production and staging never targets); p9r10r1-db, r138-* and the parallel spwb-* / d18a-* / d18b-* stacks not touched",
+        "item_states": {
+          "P9": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE"
+        },
+        "track_pointers": "unchanged (AE, S, D, global)",
+        "jf_close_015": "unchanged",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-212",
+        "jf027_verified": false
       }
     },
     {
@@ -146806,7 +146914,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P9_R10_R1_IMPLEMENTED_REVIEW_138_R1_NEXT_P_cc41c43a",
+  "execution_checkpoint": "JF027_P9_R10_R1_REVIEW138_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_cc41c43a",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -151713,6 +151821,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-18a v2 brief + D-18-ADDENDUM-1; 0 sub-agents)",
       "reason": "JF027-D-18a v2: D-18 build families 1-13 (create v2 + drafts v2, place / time, basics editor, Event page, modules inline D-MODULES-1, attendance + live-start, Yonetim / Etkinliklerim content, ticket list v4 + free seats, wallet, ownership content, calm screens, theme, doc) + D-COST-1 + 11 device-finding fixes, and the D-18 merge (D-17a §4: D-18b 6ae1cd8 cherry-picked; shims replaced; HANDOFF_D18A items) at d12-mobile d12 9a685fb0 (b30a2dd + 49 commits = D-18a 31 + D-18b 18, 0 sub-agents, not pushed; stack bound to 211 BCF1057C, TODO(212) switches). Proof (counted once): unit d18a 35/35 (+ d18b 29/29 on the merged head); fails-before 35/35 d18a rows fail on b30a2dd (proofs/FAILS_BEFORE_FINAL_D18A.txt); the 13 families' 25 rows per commit (proofs/FAILS_BEFORE_UNITS_D18A.txt); device rows DEVICE_RUN_6 §A/§M on release APKs (41dfd77, 487b8db, af17616, merged 6bfcca8, final code head 0c83589 ee3c86ec...) against a local 211 stack: API 36 items A1-A13 11 PASS / 2 PARTIAL (A7 revoked rows TODO(212); A13 create-flow pin NOT RUN); API 31 free seated purchase PASS (A10, F10) + shell F01; 11 device findings fixed and re-run (D18A-DEVICE-1..10, D18-MERGE-ROWS), DEVICE-8 reverted (OQ-D18A-12); merged-head rows of both areas 14 (2 FAIL -> PASS on the final APK); 62 screenshots; iOS not run; idle block declared; suite 1382/1382 at 0c83589 (b30a2dd 1317 + D-18b 30 + D-18a 35; archive +0); ESLint errors 20 = 20, warnings 565 -> 551 (whole tree, base b30a2dd, merged head); locales 4/4; hex 0. 9 declared deviations, OQ-D18A-1..20. New node D +d-18a, IMPLEMENTED · D-18 head (D-18a + D-18b merged, MERGE_D18) · awaiting review 137, pointer REVIEW-137; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-212."
+    },
+    {
+      "at": "2026-11-03T07:39:29.000Z",
+      "kind": "JF027_P9_REVIEW138_R1_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 138-R1 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-138-R1 verdict PASS on JF027-P9-R10-R1 (Platform p9-r10 cc41c43a); the P9 node only (D-LEDGER-POINTERS-1), track / global pointers kept; JF-CLOSE-015 untouched; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-212."
     }
   ],
   "delegated_decision_policy": {
@@ -175846,6 +175964,21 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review138-20261103/INDEPENDENT_REVIEW_138.md"
+    },
+    {
+      "id": "D-027-P9-REVIEW138-R1",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "at": "2026-11-03T07:39:29.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "P9",
+      "findings": [
+        {
+          "id": "R138-R1-1",
+          "proposed_rating": "P4",
+          "title": "The reader audit's vendor scope is a deny-list of the ten named schemas, not 'JoinFolk-owned schemas only': a Supabase-managed schema outside the list (own plant pgmq_public) with a client-executable dynamic-SQL function still refuses 212"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review138-r1-20261103/INDEPENDENT_REVIEW_138_R1.md"
     }
   ],
   "scope_dispositions": [
@@ -175941,7 +176074,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r10-r1-20261103/TASK_RECORD_JF027_P9_R10_R1.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review138-r1-20261103/INDEPENDENT_REVIEW_138_R1.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -286177,6 +286310,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "D-18a implemented + the D-18 merge (Mobile d12-mobile d12 9a685fb0; IMPLEMENTED · D-18 head (D-18a + D-18b merged, MERGE_D18) · awaiting review 137; node pointer REVIEW-137); execution checkpoint, track pointers and every other node unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18a-20261102/TASK_RECORD_JF027_D18A.md"
+    },
+    {
+      "at": "2026-11-03T07:39:29.000Z",
+      "previous": "JF027_P9_R10_R1_IMPLEMENTED_REVIEW_138_R1_NEXT_P_cc41c43a",
+      "current": "JF027_P9_R10_R1_REVIEW138_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_cc41c43a",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 138-R1 of JF027-P9-R10-R1 at Platform p9-r10 cc41c43a: PASS; P9 node pointer P9-R10-ACCEPT; track / global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review138-r1-20261103/INDEPENDENT_REVIEW_138_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -305414,5 +305555,8 @@
   "execution_checkpoint_before_20261103_p9r10r1": "JF027_P9_R10_REVIEW138_REPAIR_REQUIRED_P_3c66c03d",
   "checkpoint_evidence_before_20261103_p9r10r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review138-20261103/INDEPENDENT_REVIEW_138.md",
   "updated_at_before_20261103_p9r10r1": "2026-11-03T03:47:50.000Z",
-  "updated_at_before_20261103_d_18a": "2026-11-03T05:52:37.000Z"
+  "updated_at_before_20261103_d_18a": "2026-11-03T05:52:37.000Z",
+  "execution_checkpoint_before_20261103_review138r1": "JF027_P9_R10_R1_IMPLEMENTED_REVIEW_138_R1_NEXT_P_cc41c43a",
+  "checkpoint_evidence_before_20261103_review138r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r10-r1-20261103/TASK_RECORD_JF027_P9_R10_R1.md",
+  "updated_at_before_20261103_review138r1": "2026-11-03T06:27:57.000Z"
 }
