@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-02T22:21:59.000Z",
+  "updated_at": "2026-11-03T00:00:31.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34668,6 +34668,13 @@
           "status": "OPEN",
           "reason": "JF027-OPS-211 (0 sub-agents): step 0 D-P9R9-OWNER-ACCEPTANCE recorded (P9-R9-ACCEPT: p9 df2cf906, 211 SHA-256 BCF1057C, reviews 136 REPAIR_REQUIRED + 136-R1 PASS bound df2cf906 per the Owner rebind, D-R136-RATINGS). Migration 211 NOT applied to staging otzfwilsiqrvbpcyahuv: BLOCKED. Pre-checks done (ledger 210 / 166 after #44, catalogue = OPS-210 post-210, PC-DB 3/3, 211 prerequisites + absent 12/12, info_blocks 0, e-mail-shaped names 2, free seated types 18 (0 orderable; DEV-OPS211-3), free on / paid off, push unset, 028E 136 PASS / 1 FAIL push 503 / state:210 PASS / state:211 PRE_211, functions dry-run new 1 geocode_address_v1 / changed 0 / deployed 13/13 unchanged, health ACTIVE_HEALTHY, no device run (RUN-2300)); dump staging-pre-211-20261102T221024Z.dump (450575dc…); step 3: JF027P9211_PREIMAGE_DRIFT (1122 of 1123 items match the pre-image; the item: storage.buckets) on the dry run (local rehearsal of the fresh pre-211 dump) and, read-only, on staging itself: Supabase Storage migration 74 unlock-object-versioning ran on staging 2026-11-02 10:49:21Z and changed the storage.buckets shape (buckets_versioning_dark_check -> buckets_versioning_standard_only_check, + trigger enforce_versioning_status_transition; md5 c90b6bcb vs the 211 pin 1bdd10a1); 211 not run on staging (STOP, no repair); staging unchanged at 210. Platform G6 minimum NOT raised (held at 0fcbe4d6; DEV-OPS211-7, OQ-OPS211-2). Nodes P9 -> ACCEPTED (Owner) · df2cf906 · Packet C Platform head (pointer OPS-211), S-DE-E +ops-211 (BLOCKED; status unchanged: DONE (Owner) · staging 210 · 0fcbe4d6 (functions 0619e58a)); PRODUCTION NOT_APPLIED for migrations 121–211.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-211-20261102/OPS_211_STAGING.md"
+        },
+        {
+          "at": "2026-11-03T00:00:31.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "S-PW-R5a implemented (Web spw 13ec5eb0 = 3df25ee3 + 12 commits; Platform df2cf906 / 211 local export): D-WEB-1 v2 §1-§3 / §8 / §9 (one tier-gated shell + Genel, state dictionary, Events grouped + seven tabs, İçerik on 211 + multi-poll, one tasks surface, --jf-* components), public /e /venue /organizers /u with OG + handoff (GAP-CL-20 / -31, W-34), auth bridge /auth/verified + /auth/reset-password (GAP-CL-35 P1, PC-AUTH-1 row), app links (GAP-CL-33, <RELEASE_SHA256>); counted proof on the autocrlf clone; S-PW node -> IMPLEMENTED · awaiting review 135 (R5a; merge with R5b pending), pointer REVIEW-135; S-PW-R5b merges as second finisher; the accepted Web head, track / global pointers and the execution checkpoint unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-212.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r5a-20261102/TASK_RECORD_JF027_S_PW_R5A.md"
         }
       ],
       "execution_subgates": [
@@ -55269,9 +55276,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4",
-        "status": "IMPLEMENTED · awaiting review 130",
-        "pointer": "REVIEW-130",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a",
+        "status": "IMPLEMENTED · awaiting review 135 (R5a; merge with R5b pending)",
+        "pointer": "REVIEW-135",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -55603,6 +55610,17 @@
           "record_sha256": "34AC23F375E5F1E11E3ECDFCB0FB48A086C324A370CF948A86B33DC7570B4697",
           "next": "REVIEW-130",
           "see": "spw_r4_20261031_spwr4"
+        },
+        "node_before_20261102_spwr5a": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4",
+        "status_before_20261102_spwr5a": "IMPLEMENTED · awaiting review 130",
+        "pointer_before_20261102_spwr5a": "REVIEW-130",
+        "implemented_in_spwr5a_20261102_spwr5a": {
+          "at": "2026-11-03T00:00:31.000Z",
+          "web_head": "13ec5eb02af164d1397ab58d5e6a1895c2decbeb",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r5a-20261102/TASK_RECORD_JF027_S_PW_R5A.md",
+          "record_sha256": "E70B5A0B8229D66FF6C24BD04C8384F6F4CD6F2FAFC67BF066A4B188C0A83400",
+          "next": "REVIEW-135",
+          "see": "spw_r5a_20261102_spwr5a"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -66617,6 +66635,91 @@
         "accepted_heads": "Mobile b30a2dd (D-D17-OWNER-ACCEPTANCE, from the brief); others unchanged",
         "owner_acceptance": "D-D17-OWNER-ACCEPTANCE (D-17) recorded from the brief; BUILD-38 itself needs none",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–211"
+      },
+      "spw_r5a_20261102_spwr5a": {
+        "at": "2026-11-03T00:00:31.000Z",
+        "date": "2026-11-03",
+        "packet": "JF027-S-PW-R5a (S-PW track, Web part A; shell, state, Genel, Events, content, tasks, public pages, auth bridge, app links)",
+        "node": "+s-pw-r5a",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/S-PW-R5a.md (sha256 952BF6A19021B6A9E4D116F3D2C5320F15452DCBC0D5AEE783077A719F58844F)",
+        "step0": "in DECISIONS.md: D-TASKS family, D-OQ-R118-2, D-TEST-PORTS-1; pending-record (quoted by reference in the record): D-WEB-1 v2 incl. D-TIER-CAPABILITIES-1 (df112117), D-GAPS-CL-RULINGS (6d9b429a), D-CONTENT-1, D-SEATMAP-LAUNCH-1 a', D-FREE-TICKETS-1, D-PROOF-TIER-1, D-UNATTENDED-1, OQ-R125-1/2",
+        "rulings_applied": [
+          "D-WEB-1 v2",
+          "D-TIER-CAPABILITIES-1",
+          "D-STATE",
+          "D-CONTENT-1",
+          "D-TASKS-2",
+          "D-SEATMAP-LAUNCH-1 a'",
+          "D-GAPS-CL-RULINGS 3/10/15/20/31/33/35",
+          "D-OQ-R118-2",
+          "D-PROOF-TIER-1",
+          "D-TEST-PORTS-1",
+          "D-UNATTENDED-1"
+        ],
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/spw-web",
+          "branch": "spw",
+          "base": "3df25ee3a917f2317f62ba54aaa0399ef6ef5b5c",
+          "head": "13ec5eb02af164d1397ab58d5e6a1895c2decbeb",
+          "commits": [
+            "3c9c16e SPW5A-TOKENS",
+            "b28b549 SPW5A-STATE",
+            "8b31c88 SPW5A-SHELL",
+            "dc5fb12 SPW5A-GENEL",
+            "b8315c0 SPW5A-EVENTS",
+            "03fa1e4 SPW5A-CONTENT",
+            "a17aa4c SPW5A-TASKS",
+            "0b3d8c1 SPW5A-PUBLIC",
+            "c8f058c SPW5A-AUTH-BRIDGE",
+            "e5419e6 SPW5A-APP-LINKS",
+            "03ac74a SPW5A-DOC",
+            "13ec5eb SPW5A-PROOF-FIX"
+          ],
+          "pushed": false
+        },
+        "platform": "p9-platform df2cf906 (211, local export: 208..211 blobs applied on the harness world r5v = r4v + 208..211, rc 0 x4; 210 00A3C1E7, 211 BCF1057C); read-only",
+        "delivered": {
+          "shell": "tier sidebars 3/3 yes (personal -> /workspace; semi_pro Genel/Etkinlikler/Rezervasyonlar/İşletme/Ekip/Mesajlar/Ayarlar; pro Genel/Etkinlikler/Biletler(free or paid)/Ekip/Mesajlar/Ayarlar) | language switch yes (/workspace + Host shell; auth pages)",
+          "state": "dictionary yes (contradictions 0): Taslak/Yayında/Canlı/Bitti/İptal edildi/Arşivlendi, ended = status or end_at",
+          "genel_events": "one Genel (tiles incl. rating 210, next action, empty states); list grouped; 7 tabs; no second row; Ekip semi_pro; Event reservations in Katılımcılar",
+          "content_tasks": "İçerik on get/set_event_content_v1 (211) + legacy read-only fallback; polls v2; one tasks surface",
+          "public": "pages 4/4 (/e /venue /organizers /u) | og yes | cta yes (universal link + web fallback, stores hidden)",
+          "auth": "verified yes | reset yes | PC-AUTH-1 row yes",
+          "applinks": "aasa yes (five families + /claim) | assetlinks placeholder",
+          "tokens": "dashboard/src legacy var 1544 -> 1420, hex 310 -> 218; rebuilt files 0/0"
+        },
+        "proof": {
+          "clone": "clean autocrlf clone of 13ec5eb0",
+          "gates": "dashboard tsc 0, build 0, node 701/0 (+1 skipped), vitest 1135 + 11 skipped; web tsc 0, node 168/0 (+3 skipped), build 0; legal gate PASSED 17 / draft fixture FAILS; wrangler routes 1/1; app-links check 0; locale parity 3813 x4; locale emoji 0; publish grep 0; third-party 0; emoji 0 in 55 changed files; sk_live_ 0",
+          "fails_before": "10/10 families fail on 3df25ee",
+          "dashboard_rows": "SIDEBAR WORKSPACE STATE GENEL EVENTS CONTENT TASKS 7/7 (51/51 checks; WORKSPACE attempt 3 harness fix)",
+          "public_rows": "status / headers / well-known / OG rows; browser 7/7 (attempt 2 harness fixes); Lighthouse a11y 100 on 9 pages x2",
+          "legacy_rows": "17 S-PW-R4 rows: PASS 12, SUPERSEDED 5 (FLAG READY DANGER TABS VENUE: rulings / world 208), regression 0; rest INHERITED 3df25ee"
+        },
+        "open_questions": [
+          "OQ-SPW5A-1 Web publish vs D-OQ-R118-2 (kept in-app)",
+          "OQ-SPW5A-2 delete unrouted Overview / SemiProOverview / PollPage with their rows",
+          "OQ-SPW5A-3 TODO(212) x4",
+          "OQ-SPW5A-4 personal tier = /workspace on the Web"
+        ],
+        "pending_owner": [
+          "assetlinks release fingerprint (eas credentials)",
+          "PC-AUTH-1 redirect allow-list rows (production + staging)",
+          "public_*_preview.png not on disk (built from the brief's text)"
+        ],
+        "declared_deviations": "test edits listed in the record §6; unrouted legacy pages kept; stack container ports 6520x kept (dev servers / wrangler on 59xxx / 599x)",
+        "pointer_note": "track and global pointers unchanged (D-LEDGER-POINTERS-1); the S-PW node carries its own pointer",
+        "stack": "spw-* (S-PW-R2 containers), worlds r5v / r5x, dev 59920 / 59930, proxy 59909, wrangler 5990-5994",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r5a-20261102/TASK_RECORD_JF027_S_PW_R5A.md",
+        "record_sha256": "E70B5A0B8229D66FF6C24BD04C8384F6F4CD6F2FAFC67BF066A4B188C0A83400",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r5a-20261102/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 135 of the merged S-PW-R5 head (R5a + R5b; MERGE_SPW5.md by the second finisher) next",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-212"
       }
     },
     {
@@ -150960,6 +151063,16 @@
       "change_request": "none",
       "authority": "OWNER (D-P9R9-OWNER-ACCEPTANCE, via the OPS-211 brief) + IMPLEMENTER (OPS-211; 0 sub-agents)",
       "reason": "JF027-OPS-211 (0 sub-agents): step 0 D-P9R9-OWNER-ACCEPTANCE recorded (P9-R9-ACCEPT: p9 df2cf906, 211 SHA-256 BCF1057C, reviews 136 REPAIR_REQUIRED + 136-R1 PASS bound df2cf906 per the Owner rebind, D-R136-RATINGS). Migration 211 NOT applied to staging otzfwilsiqrvbpcyahuv: BLOCKED. Pre-checks done (ledger 210 / 166 after #44, catalogue = OPS-210 post-210, PC-DB 3/3, 211 prerequisites + absent 12/12, info_blocks 0, e-mail-shaped names 2, free seated types 18 (0 orderable; DEV-OPS211-3), free on / paid off, push unset, 028E 136 PASS / 1 FAIL push 503 / state:210 PASS / state:211 PRE_211, functions dry-run new 1 geocode_address_v1 / changed 0 / deployed 13/13 unchanged, health ACTIVE_HEALTHY, no device run (RUN-2300)); dump staging-pre-211-20261102T221024Z.dump (450575dc…); step 3: JF027P9211_PREIMAGE_DRIFT (1122 of 1123 items match the pre-image; the item: storage.buckets) on the dry run (local rehearsal of the fresh pre-211 dump) and, read-only, on staging itself: Supabase Storage migration 74 unlock-object-versioning ran on staging 2026-11-02 10:49:21Z and changed the storage.buckets shape (buckets_versioning_dark_check -> buckets_versioning_standard_only_check, + trigger enforce_versioning_status_transition; md5 c90b6bcb vs the 211 pin 1bdd10a1); 211 not run on staging (STOP, no repair); staging unchanged at 210. Platform G6 minimum NOT raised (held at 0fcbe4d6; DEV-OPS211-7, OQ-OPS211-2). Nodes P9 -> ACCEPTED (Owner) · df2cf906 · Packet C Platform head (pointer OPS-211), S-DE-E +ops-211 (BLOCKED; status unchanged: DONE (Owner) · staging 210 · 0fcbe4d6 (functions 0619e58a)); PRODUCTION NOT_APPLIED for migrations 121–211."
+    },
+    {
+      "at": "2026-11-03T00:00:31.000Z",
+      "kind": "JF027_SPW_R5A_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-PW-R5a brief; Owner rulings D-WEB-1 v2 / D-TIER-CAPABILITIES-1, D-GAPS-CL-RULINGS, D-CONTENT-1, D-SEATMAP-LAUNCH-1, D-PROOF-TIER-1, D-UNATTENDED-1 pending-record; 0 sub-agents)",
+      "reason": "S-PW-R5a implemented (Web spw 13ec5eb0 = 3df25ee3 + 12 commits; Platform df2cf906 / 211 local export): D-WEB-1 v2 §1-§3 / §8 / §9 (one tier-gated shell + Genel, state dictionary, Events grouped + seven tabs, İçerik on 211 + multi-poll, one tasks surface, --jf-* components), public /e /venue /organizers /u with OG + handoff (GAP-CL-20 / -31, W-34), auth bridge /auth/verified + /auth/reset-password (GAP-CL-35 P1, PC-AUTH-1 row), app links (GAP-CL-33, <RELEASE_SHA256>); counted proof on the autocrlf clone; S-PW node -> IMPLEMENTED · awaiting review 135 (R5a; merge with R5b pending), pointer REVIEW-135; S-PW-R5b merges as second finisher; the accepted Web head, track / global pointers and the execution checkpoint unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-212."
     }
   ],
   "delegated_decision_policy": {
@@ -285326,6 +285439,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "BUILD-38 built (Mobile d12 b30a2dd4, build 38 iOS / APK / AAB; BUILT · accepted head b30a2dd (D-17-ACCEPT) · store candidate build 39 after D-18; node pointer D-18); D-D17-OWNER-ACCEPTANCE recorded (D-17 nodes -> ACCEPTED (Owner) · b30a2dd · accepted Mobile head); D-G6-MINIMUMS-21 (Mobile line; with D-D17-OWNER-ACCEPTANCE); execution checkpoint and track pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-38-20261102/TASK_RECORD_JF027_BUILD_38.md"
+    },
+    {
+      "at": "2026-11-03T00:00:31.000Z",
+      "previous": "JF027_P9_R9_REVIEW136_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_df2cf906",
+      "current": "JF027_P9_R9_REVIEW136_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_df2cf906",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "S-PW-R5a (Web spw 13ec5eb0, IMPLEMENTED · awaiting review 135 (R5a; merge with R5b pending); S-PW node pointer REVIEW-135); the accepted Web head, execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r5a-20261102/TASK_RECORD_JF027_S_PW_R5A.md"
     }
   ],
   "next_checkpoint": {
@@ -304551,5 +304672,6 @@
   "checkpoint_evidence_before_20261102_review136r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r9-r1-20261102/ADDENDUM_OQ_P9R9_9_FINAL.md",
   "updated_at_before_20261102_review136r1": "2026-11-02T16:50:00Z",
   "updated_at_before_20261102_build_38": "2026-11-02T16:51:43.000Z",
-  "updated_at_before_20261102_ops_211": "2026-11-02T17:30:27.000Z"
+  "updated_at_before_20261102_ops_211": "2026-11-02T17:30:27.000Z",
+  "updated_at_before_20261102_spwr5a": "2026-11-02T22:21:59.000Z"
 }

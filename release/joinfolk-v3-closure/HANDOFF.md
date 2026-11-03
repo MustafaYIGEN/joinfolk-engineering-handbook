@@ -5942,3 +5942,11 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Next: OQ-OPS211-1 (re-pin 211's storage.buckets item, amend in place; review; OPS-211 again). Backup C:/dev/staging-backups/staging-pre-211-20261102T221024Z.dump (450575dc) kept.
 - Pre-checks all green otherwise: PC-DB 3/3; 028E state:210 PASS / state:211 PRE_211 (known FAIL push 503); free on / paid off; push unset; functions dry-run new 1 geocode_address_v1, changed 0, not deployed.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-211-20261102/OPS_211_STAGING.md (SHA-256 36CA2E0BBC393D14E0566C773CA8E477B90195A43A12CC1F7D8172EBDAE84EC2). PRODUCTION NOT_APPLIED for migrations 121–211.
+
+# HANDOFF - JF-CLOSE-027 S-PW-R5a implemented (S-PW track, Web part A, 2026-11-03)
+
+- Web spw 13ec5eb0 = 3df25ee3 + 12 commits (0 sub-agents; not pushed) on the spw-* stack at Platform df2cf906 (211; worlds r5v / r5x). S-PW-R5b (spw-b) merges as second finisher (MERGE_SPW5.md).
+- Delivered: tier shell + Genel + state dictionary + Events (groups, 7 tabs) + İçerik on 211 + polls v2 + one tasks surface + public /e /venue /organizers /u (OG, handoff) + /auth/verified + /auth/reset-password + app links; --jf-* components
+- Proof: gates green on the autocrlf clone; fails-before 10/10; dashboard rows 7/7; public rows 7/7; Lighthouse a11y 100; legacy 12 PASS / 5 SUPERSEDED / 0 regression
+- Open: OQ-SPW5A-1..4; TODO(212) x4; merge with S-PW-R5b pending. Next for S-PW: REVIEW-135. Track / global pointers unchanged.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r5a-20261102/TASK_RECORD_JF027_S_PW_R5A.md (SHA-256 E70B5A0B8229D66FF6C24BD04C8384F6F4CD6F2FAFC67BF066A4B188C0A83400). PRODUCTION NOT_APPLIED for migrations 121-212.

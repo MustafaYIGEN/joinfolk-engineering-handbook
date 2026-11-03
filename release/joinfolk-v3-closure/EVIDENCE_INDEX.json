@@ -86006,6 +86006,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "staging only; 211 refused at the dry run (storage.buckets drift from Supabase Storage migration 74), not run on staging; post-checks and smoke not reached; compute tier / API log not readable by the token; implementer self-check; PRODUCTION NOT_APPLIED for migrations 121–211"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R5A-20261102",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r5a-20261102/TASK_RECORD_JF027_S_PW_R5A.md",
+      "sha256": "E70B5A0B8229D66FF6C24BD04C8384F6F4CD6F2FAFC67BF066A4B188C0A83400",
+      "observed_at": "2026-11-03T00:00:31.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/proof/{proof_gates_r5a.sh,fails_before_r5a.sh,servers_r5a.sh,flows-spwr5a.mjs,public_r5a.sh,public_rows_r5a.mjs,legacy_flows_r4_on_r5a.mjs} 13ec5eb",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R5a (Web spw 13ec5eb0 = 3df25ee3 + 12 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R5A.md": "E70B5A0B8229D66FF6C24BD04C8384F6F4CD6F2FAFC67BF066A4B188C0A83400",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer proof per D-PROOF-TIER-1 (no full legacy chain); public previews absent; merge with S-PW-R5b pending (second finisher); PRODUCTION NOT_APPLIED for migrations 121-212"
     }
   ],
   "source_references": [
@@ -86498,7 +86517,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R9_REVIEW136_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_df2cf906",
-  "updated_at": "2026-11-02T22:21:59.000Z",
+  "updated_at": "2026-11-03T00:00:31.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -86892,5 +86911,6 @@
   "updated_at_before_20261102_review136r1": "2026-11-02T16:50:00Z",
   "execution_checkpoint_before_20261102_review136r1": "JF027_P9_R9_R1_REPAIRED_REVIEW_136_R1_NEXT_P_df2cf906",
   "updated_at_before_20261102_build_38": "2026-11-02T16:51:43.000Z",
-  "updated_at_before_20261102_ops_211": "2026-11-02T17:30:27.000Z"
+  "updated_at_before_20261102_ops_211": "2026-11-02T17:30:27.000Z",
+  "updated_at_before_20261102_spwr5a": "2026-11-02T22:21:59.000Z"
 }
