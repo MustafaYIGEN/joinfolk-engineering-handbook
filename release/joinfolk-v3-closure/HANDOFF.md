@@ -6027,3 +6027,11 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - FAILED: geocode_address_v1 -> 502 PROVIDER_UNAVAILABLE (Nominatim path; OQ-OPSF-2). Web forms on staging cannot geocode a new address until resolved.
 - Next: Owner ruling on OQ-OPSF-2; P9-R11 (D-PREIMAGE-1 §c + the Packet C runbook row, OQ-OPS2112-2).
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-functions-1-20261103/OPS_FUNCTIONS_1_STAGING.md (SHA-256 3815FCCDF497D132BA3EFEFF513CAC51E92130988FEEF216276F8F4A09A37A12). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–212.
+
+# HANDOFF - JF-CLOSE-027 D-18-R0 implemented (D track, Mobile, 2026-11-03)
+
+- Mobile d12-mobile d12 10816011 = 9a685fb + 8 commits (0 sub-agents; not pushed): the D-18 head for review 137 (the REVIEW-137 object).
+- Proof (counted once): unit d18r0 21/21 (components/d0/d18r0.test.mjs); fails-before 20/21 d18r0 rows fail on 9a685fb (proofs/FAILS_BEFORE_D18R0.txt); D18R0-ROWS-1 (B13 EXIF fixture) passes on both by design (characterizes the unchanged normaliser); suite 1403/1403 at 67a786f (1382 + 21; archive +0); ESLint errors 20 = 20, warnings 551 -> 550, per-file growth 0 (whole tree, base 9a685fb code); locales 4/4.
+- Device rows: DEVICE_RUN_7 on release APKs 0d6ef5f / 5492401 / final 67a786f (9bdffac2..., no Maps key) against a local 212-R1 stack (Platform cc41c43a): API 36 23 rows (18 PASS, 3 FAIL -> fixed -> PASS on the final APK, 2 PARTIAL), API 31 4/4 PASS; brief family-3 re-runs 6/10 run (5 PASS, 1 PARTIAL), NOT RUN B11 / cold-start push / draggable pin / B13 camera (OWNER_WALK_ROWS_39, 18 rows); screenshots read before every PASS; iOS not run; idle block declared NOT idle.
+- 6 declared deviations; OQ-D18R0-1..6. Bound to 212-R1 (Platform cc41c43a, local).
+- New node D +d-18-r0 IMPLEMENTED · D-18 head (D-18-R0 on 9a685fb) · awaiting review 137, pointer REVIEW-137; every other node and the track pointers unchanged. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r0-20261103/TASK_RECORD_JF027_D18_R0.md (SHA-256 8BD4ADE7F1FC972D0FE45981145C61BA52B85E67BFB230B71CE2880C430EFC7B). PRODUCTION NOT_APPLIED for migrations 121-212.

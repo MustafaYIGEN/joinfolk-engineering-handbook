@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-03T09:44:47.000Z",
+  "updated_at": "2026-11-03T10:06:17.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34738,6 +34738,13 @@
           "status": "OPEN",
           "reason": "JF027-OPS-FUNCTIONS-1 (0 sub-agents; first run stopped at step 1: EVENT_VIDEO_RECHECK_SECRET absent; the Owner set the Edge + vault secrets; resumed): geocode_address_v1 (new, v1, verify_jwt true), event-video-stream-webhook (v9, false) and transactional-email (v9, false) of p9 cc41c43a deployed to staging otzfwilsiqrvbpcyahuv (npx supabase 3.0.0 --remote=<staging ref>); backup of the two changed functions = v7 source (local); pg_cron job jf-event-video-recheck (* * * * *, invoke_event_video_recheck_v1, PC-VIDEO-RECHECK verbatim) registered, 4/4 runs 200 ok:true; post: deployed 14/14 (13 + 1 new), dry-run 0 changes, 028E state:212 PASS, webhook liveness 405, transactional-email not called (no dry-run flag); geocode 1 call FAILED (502 PROVIDER_UNAVAILABLE, 0 cache rows; OQ-OPSF-2). S-DE-E -> DONE (Owner) · staging 212 · cc41c43a (functions cc41c43a; geocode provider check FAILED, OQ-OPSF-2); AE scope staging line updated; PRODUCTION NOT_APPLIED for migrations 121–212.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-functions-1-20261103/OPS_FUNCTIONS_1_STAGING.md"
+        },
+        {
+          "at": "2026-11-03T10:06:17.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-18-R0: pre-review repair on the D-18 head 9a685fb (families BIND-212 / MAP / ROWS / THEME / DOC + 3 device-finding commits) at d12-mobile d12 10816011 (9a685fb + 8 commits, 0 sub-agents, not pushed; local stack Platform cc41c43a = 211-R2prime + 212-R1). Proof (counted once): unit d18r0 21/21 (components/d0/d18r0.test.mjs); fails-before 20/21 d18r0 rows fail on 9a685fb (proofs/FAILS_BEFORE_D18R0.txt); D18R0-ROWS-1 (B13 EXIF fixture) passes on both by design (characterizes the unchanged normaliser); device rows DEVICE_RUN_7 on release APKs 0d6ef5f / 5492401 / final 67a786f (9bdffac2..., no Maps key) against a local 212-R1 stack (Platform cc41c43a): API 36 23 rows (18 PASS, 3 FAIL -> fixed -> PASS on the final APK, 2 PARTIAL), API 31 4/4 PASS; brief family-3 re-runs 6/10 run (5 PASS, 1 PARTIAL), NOT RUN B11 / cold-start push / draggable pin / B13 camera (OWNER_WALK_ROWS_39, 18 rows); screenshots read before every PASS; iOS not run; idle block declared NOT idle; suite 1403/1403 at 67a786f (1382 + 21; archive +0); ESLint errors 20 = 20, warnings 551 -> 550, per-file growth 0 (whole tree, base 9a685fb code); locales 4/4; hex 0. 6 declared deviations, OQ-D18R0-1..6. New node D +d-18-r0, IMPLEMENTED · D-18 head (D-18-R0 on 9a685fb) · awaiting review 137, pointer REVIEW-137; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-212.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r0-20261103/TASK_RECORD_JF027_D18_R0.md"
         }
       ],
       "execution_subgates": [
@@ -67570,6 +67577,73 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-212",
         "jf027_verified": false
+      },
+      "d_18_r0_20261103_d_18_r0": {
+        "at": "2026-11-03T10:06:17.000Z",
+        "date": "2026-11-03",
+        "packet": "JF027-D-18-R0 (D track; pre-review repair on the D-18 head: bind 212, D-MAP-1 v2, partial / unrun rows, theme leftovers, OQ rulings)",
+        "node": "D +d-18-r0",
+        "status": "IMPLEMENTED · D-18 head (D-18-R0 on 9a685fb) · awaiting review 137",
+        "pointer": "REVIEW-137",
+        "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-18-R0.md (sha256 B3CED7CC634424F3AA447CBA7DCA591F33CAE86DA32EA88831838496C9CACEB1)",
+        "rulings": "D-UNATTENDED-1; the brief section 2 Owner rulings (OQ-D18A-16 D-MAP-1 v2, OQ-D18A-12, OQ-D18A-13, OQ-D18B-3, OQ-D18B-11, OQ-D18A-10)",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d12",
+          "base": "9a685fb01fce7b1e62dbcaaea62421fe3bc8307c (the D-18 head, D-18a + D-18b merged)",
+          "head": "10816011e7fe650bf88f50f64770c914527fcdfc",
+          "commits": [
+            "D18R0-BIND-212 11e2df5984a11d075a0867fdc4c88374a78ed93b",
+            "D18R0-MAP 0d6ef5fbf94ecb4235e20c3f4982c2fd0f94c0ee",
+            "D18R0-ROWS 4ba2eb20293b92ff6ab0063d9a87de0d34ec5af3",
+            "D18R0-THEME 5492401adb7e8755ed3d7676490e84f78627e1aa",
+            "D18R0-DEVICE a4415346f486ccef0de82c7d8a39e44be4e7c414",
+            "D18R0-DEVICE-2 354fa0cfcb59f756c1c06de8805b58bd8c61b853",
+            "D18R0-DEVICE-3 67a786fe38725be342656d337a91455b55ea5062",
+            "D18R0-DOC 10816011e7fe650bf88f50f64770c914527fcdfc"
+          ],
+          "pushed": false,
+          "history_rewrite": "none"
+        },
+        "platform": "none changed (local stack d18r0-* = byte copies of the d18a volumes; 211 audit body aligned to R2prime, 212-R1 6EB5DA61 applied, Platform cc41c43a; plants in logs/PLANTS_D18R0.txt; staging never targeted)",
+        "proof": {
+          "unit": "d18r0 21/21 (components/d0/d18r0.test.mjs)",
+          "fails_before": "20/21 d18r0 rows fail on 9a685fb (proofs/FAILS_BEFORE_D18R0.txt); D18R0-ROWS-1 (B13 EXIF fixture) passes on both by design (characterizes the unchanged normaliser)",
+          "device_rows": "DEVICE_RUN_7 on release APKs 0d6ef5f / 5492401 / final 67a786f (9bdffac2..., no Maps key) against a local 212-R1 stack (Platform cc41c43a): API 36 23 rows (18 PASS, 3 FAIL -> fixed -> PASS on the final APK, 2 PARTIAL), API 31 4/4 PASS; brief family-3 re-runs 6/10 run (5 PASS, 1 PARTIAL), NOT RUN B11 / cold-start push / draggable pin / B13 camera (OWNER_WALK_ROWS_39, 18 rows); screenshots read before every PASS; iOS not run; idle block declared NOT idle",
+          "suite": "1403/1403 at 67a786f (1382 + 21; archive +0)",
+          "attributed_legacy": "19 declared edits in 8 test files (CHAIN_ATTRIBUTION_D18R0.md)",
+          "eslint": "errors 20 = 20, warnings 551 -> 550, per-file growth 0 (whole tree, base 9a685fb code)",
+          "locales": "4/4",
+          "hex_added": "0",
+          "emoji_added": "0",
+          "bind212": "switches flipped 13/15 (video asset id, revoked tickets: no 212 contract, OQ-D18R0-1/-2) | dead switches removed yes",
+          "map": "provider native yes | key via env name yes | no-key fallback tested yes (unit + device API 36 / 31)",
+          "theme": "dark literals 28 -> 18 (exception list 18 rows: docs/theme/D_THEME_1_EXCEPTIONS.md); emoji 0",
+          "export": "yes (fresh clone 67a786f, expo export --platform android exit 0, 44 MB)",
+          "frozen": "yes (yarn --frozen-lockfile exit 0, lockfile unchanged, tsc 0)",
+          "packages_changed": "react-native-maps 1.20.1 (+ @types/geojson in yarn.lock)"
+        },
+        "dependencies_added": "react-native-maps 1.20.1 (exact; Expo SDK 54 pin; D-MAP-1 v2 Owner ruling)",
+        "open_questions": [
+          "OQ-D18R0-1",
+          "OQ-D18R0-2",
+          "OQ-D18R0-3",
+          "OQ-D18R0-4",
+          "OQ-D18R0-5",
+          "OQ-D18R0-6"
+        ],
+        "declared_deviations": 6,
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r0-20261103/TASK_RECORD_JF027_D18_R0.md",
+        "record_sha256": "8BD4ADE7F1FC972D0FE45981145C61BA52B85E67BFB230B71CE2880C430EFC7B",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r0-20261103/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 137 (full chain) -> D-18-ACCEPT -> build 39",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-212"
       }
     },
     {
@@ -152015,6 +152089,16 @@
       "change_request": "none",
       "authority": "OWNER (OPS-FUNCTIONS-1 brief + resume instruction) + IMPLEMENTER (0 sub-agents)",
       "reason": "JF027-OPS-FUNCTIONS-1 (0 sub-agents; first run stopped at step 1: EVENT_VIDEO_RECHECK_SECRET absent; the Owner set the Edge + vault secrets; resumed): geocode_address_v1 (new, v1, verify_jwt true), event-video-stream-webhook (v9, false) and transactional-email (v9, false) of p9 cc41c43a deployed to staging otzfwilsiqrvbpcyahuv (npx supabase 3.0.0 --remote=<staging ref>); backup of the two changed functions = v7 source (local); pg_cron job jf-event-video-recheck (* * * * *, invoke_event_video_recheck_v1, PC-VIDEO-RECHECK verbatim) registered, 4/4 runs 200 ok:true; post: deployed 14/14 (13 + 1 new), dry-run 0 changes, 028E state:212 PASS, webhook liveness 405, transactional-email not called (no dry-run flag); geocode 1 call FAILED (502 PROVIDER_UNAVAILABLE, 0 cache rows; OQ-OPSF-2). S-DE-E -> DONE (Owner) · staging 212 · cc41c43a (functions cc41c43a; geocode provider check FAILED, OQ-OPSF-2); AE scope staging line updated; PRODUCTION NOT_APPLIED for migrations 121–212."
+    },
+    {
+      "at": "2026-11-03T10:06:17.000Z",
+      "kind": "JF027_D18_R0_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-18-R0 brief; 0 sub-agents)",
+      "reason": "JF027-D-18-R0: pre-review repair on the D-18 head 9a685fb (families BIND-212 / MAP / ROWS / THEME / DOC + 3 device-finding commits) at d12-mobile d12 10816011 (9a685fb + 8 commits, 0 sub-agents, not pushed; local stack Platform cc41c43a = 211-R2prime + 212-R1). Proof (counted once): unit d18r0 21/21 (components/d0/d18r0.test.mjs); fails-before 20/21 d18r0 rows fail on 9a685fb (proofs/FAILS_BEFORE_D18R0.txt); D18R0-ROWS-1 (B13 EXIF fixture) passes on both by design (characterizes the unchanged normaliser); device rows DEVICE_RUN_7 on release APKs 0d6ef5f / 5492401 / final 67a786f (9bdffac2..., no Maps key) against a local 212-R1 stack (Platform cc41c43a): API 36 23 rows (18 PASS, 3 FAIL -> fixed -> PASS on the final APK, 2 PARTIAL), API 31 4/4 PASS; brief family-3 re-runs 6/10 run (5 PASS, 1 PARTIAL), NOT RUN B11 / cold-start push / draggable pin / B13 camera (OWNER_WALK_ROWS_39, 18 rows); screenshots read before every PASS; iOS not run; idle block declared NOT idle; suite 1403/1403 at 67a786f (1382 + 21; archive +0); ESLint errors 20 = 20, warnings 551 -> 550, per-file growth 0 (whole tree, base 9a685fb code); locales 4/4; hex 0. 6 declared deviations, OQ-D18R0-1..6. New node D +d-18-r0, IMPLEMENTED · D-18 head (D-18-R0 on 9a685fb) · awaiting review 137, pointer REVIEW-137; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-212."
     }
   ],
   "delegated_decision_policy": {
@@ -286502,6 +286586,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 138-R1 of JF027-P9-R10-R1 at Platform p9-r10 cc41c43a: PASS; P9 node pointer P9-R10-ACCEPT; track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review138-r1-20261103/INDEPENDENT_REVIEW_138_R1.md"
+    },
+    {
+      "at": "2026-11-03T10:06:17.000Z",
+      "previous": "JF027_P9_R10_R1_REVIEW138_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_cc41c43a",
+      "current": "JF027_P9_R10_R1_REVIEW138_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_cc41c43a",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-18-R0 implemented (Mobile d12-mobile d12 10816011; IMPLEMENTED · D-18 head (D-18-R0 on 9a685fb) · awaiting review 137; node pointer REVIEW-137); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r0-20261103/TASK_RECORD_JF027_D18_R0.md"
     }
   ],
   "next_checkpoint": {
@@ -305747,5 +305839,6 @@
   "updated_at_before_20261103_review138r1": "2026-11-03T06:27:57.000Z",
   "updated_at_before_20261103_ops_211_212_step0": "2026-11-03T07:39:29.000Z",
   "updated_at_before_20261103_ops_211_212": "2026-11-03T08:00:09.000Z",
-  "updated_at_before_20261103_ops_functions_1": "2026-11-03T08:18:52.000Z"
+  "updated_at_before_20261103_ops_functions_1": "2026-11-03T08:18:52.000Z",
+  "updated_at_before_20261103_d_18_r0": "2026-11-03T09:44:47.000Z"
 }
