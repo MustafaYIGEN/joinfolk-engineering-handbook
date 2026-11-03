@@ -86222,6 +86222,27 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer proof per D-PROOF-TIER-1 (no full legacy chain); geocoder answered as the stub (not deployed on the harness); P2 area-plan row HD not re-run (P2 harness absent; attributed); PHOTOS_SIM SUPERSEDED by the real 208 photo contract (ISLETME row); PRODUCTION NOT_APPLIED for migrations 121-212"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW135-20261103",
+      "class": "INDEPENDENT_REVIEW+GATES_TWO_ROOTS+STACK_212R1+RECORD_ROWS_REPRODUCED+REVIEWER_ROWS+PUBLIC_EDGE_ROWS+LIGHTHOUSE_13_5_0+R4_SAMPLE+STATIC_GREPS+RECORD_READ+LEDGER_DIFF",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-20261103/INDEPENDENT_REVIEW_135.md",
+      "sha256": "56104D17C2A87E86C3B4CF47D074148DE8DA78C61BB72D7782F63CA48970144D",
+      "observed_at": "2026-11-03T11:40:20.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "S-PW",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-20261103/scripts (stack/lib.sh, stack/stack_up.sh, world_r135.sh, port_harness.sh + ported/, servers_r135.sh, gates_r135.sh, run_repro_r5b.sh, run_r4sample.sh, run_profile.sh, run_own.sh + flows-r135.mjs, public_r135.sh + public-r135.mjs, lh_r135.sh, locales_r135.mjs; ledger_review135.py --dry-run first); runs under C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-20261103/{static,browser,public,out}",
+      "exit_code": 0,
+      "scope": "the merged S-PW-R5 Web head 369a4b02; own disposable stack r135-* (stopped, not removed); clone C:/dev/jf-review-135 (the spw-web / spw-web-b worktrees not used as evidence); other sessions stacks not touched",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_135.md": "C143CEA15BE681EBAC8AAFFF41ED365FD348BD90CA55D6D3CB3FBBB3BFAFEB2A",
+        "VERDICT_R135.json": "A02C8B3F9439B6D5592FD480F6B8DD38B50DAA0D7B4B51C816EC7B009E3474BE",
+        "WEB_RUN_R135.md": "DDB3AECE289FFB4CD1B5121669A2B39B01ADC85CD0C52C806268AF32CBCA20BB",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "local disposable stack only (staging / production never targets); no device or Mobile UI run; geocoder found-path and paid-on flows not exercised; Lighthouse on local wrangler pages dev; one reviewer session"
     }
   ],
   "source_references": [
@@ -86713,8 +86734,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R10_R1_REVIEW138_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_cc41c43a",
-  "updated_at": "2026-11-03T10:22:09.000Z",
+  "execution_checkpoint": "JF027_SPW_R5_REVIEW135_REPAIR_REQUIRED_W_369a4b02",
+  "updated_at": "2026-11-03T11:40:20.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -87123,5 +87144,7 @@
   "updated_at_before_20261103_ops_211_212": "2026-11-03T07:39:29.000Z",
   "updated_at_before_20261103_ops_functions_1": "2026-11-03T08:18:52.000Z",
   "updated_at_before_20261103_d_18_r0": "2026-11-03T09:44:47.000Z",
-  "updated_at_before_20261103_spwr5b": "2026-11-03T10:06:17.000Z"
+  "updated_at_before_20261103_spwr5b": "2026-11-03T10:06:17.000Z",
+  "updated_at_before_20261103_review135": "2026-11-03T10:22:09.000Z",
+  "execution_checkpoint_before_20261103_review135": "JF027_P9_R10_R1_REVIEW138_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_cc41c43a"
 }

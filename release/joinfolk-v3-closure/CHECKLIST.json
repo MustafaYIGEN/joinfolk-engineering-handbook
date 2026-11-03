@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-03T10:22:09.000Z",
+  "updated_at": "2026-11-03T11:40:20.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34752,6 +34752,13 @@
           "status": "OPEN",
           "reason": "S-PW-R5b implemented and merged (Web spw-b 369a4b02 = S-PW-R5a 13ec5eb + 10 commits; Platform df2cf906 / 211 local export): D-WEB-1 v2 §4-§7 + D-TIER-CAPABILITIES-1 (the free ∨ paid ticket gate, price locked while paid is off; Biletler with one gift flag, Satışta / Kapalı, queue v4 gift rows, the seat rule by type; the layout editor under the gate; the semi_pro Rezervasyonlar inbox with closures + rule; İşletme with the 211 module chip (W-07), products with photos / on-off / Özel alan, guided create; uploads + Host media 211 + the server geocoder (stub here); Ekip names, Organizatör profili + contact e-mail, Sahiplik on transfer v3 + the accept page; Ops free switch / wall relics / owner reassignment); counted proof on the autocrlf clone of the merged head incl. S-PW-R5a's rows re-run once (D-PROOF-TIER-1 §5); S-PW node -> IMPLEMENTED · awaiting review 135 (R5a + R5b merged), pointer REVIEW-135; the accepted Web head, track / global pointers and the execution checkpoint unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-212.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r5b-20261102/TASK_RECORD_JF027_S_PW_R5B.md"
+        },
+        {
+          "at": "2026-11-03T11:40:20.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 135 of the merged S-PW-R5 Web head 369a4b02 (S-PW-R4 + S-PW-R5a + S-PW-R5b): REPAIR_REQUIRED. P1 0, P2 2 (R135-1 pro Host opens İşletme / Rezervasyonlar / venues by URL; R135-2 the layout-editor row cannot publish a Web-authored reserved plan through the app's publish v3), P3 5, P4 2; gates, locales, secrets, the records' rows (R5b 11/11, R5a 6/7 + public 7/7, Lighthouse a11y 100 x18, R4 sample 6/6, PROFILE port 5/5) reproduced on 212 R1 S-PW -> REPAIR_REQUIRED; S-PW node pointer -> S-PW-R5-R1; track and global pointers unchanged; JF-CLOSE-015 unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-212.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-20261103/INDEPENDENT_REVIEW_135.md"
         }
       ],
       "execution_subgates": [
@@ -55353,9 +55360,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b",
-        "status": "IMPLEMENTED · awaiting review 135 (R5a + R5b merged)",
-        "pointer": "REVIEW-135",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "S-PW-R5-R1",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -55708,6 +55715,28 @@
           "record_sha256": "FC64475E3558B63D4DD16F180D39C82B465024A33AA513ED12FF612DAF7B6276",
           "next": "REVIEW-135",
           "see": "spw_r5b_20261103_spwr5b"
+        },
+        "node_before_20261103_review135": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b",
+        "status_before_20261103_review135": "IMPLEMENTED · awaiting review 135 (R5a + R5b merged)",
+        "pointer_before_20261103_review135": "REVIEW-135",
+        "reviewed_in_review135_20261103_review135": {
+          "at": "2026-11-03T11:40:20.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R135-1",
+            "R135-2"
+          ],
+          "p3": [
+            "R135-3",
+            "R135-4",
+            "R135-5",
+            "R135-6",
+            "R135-7"
+          ],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-20261103/INDEPENDENT_REVIEW_135.md",
+          "report_sha256": "56104D17C2A87E86C3B4CF47D074148DE8DA78C61BB72D7782F63CA48970144D",
+          "next": "S-PW-R5-R1",
+          "see": "spw_independent_review135_20261103_review135"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -67744,6 +67773,209 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-212"
+      },
+      "spw_independent_review135_20261103_review135": {
+        "at": "2026-11-03T11:40:20.000Z",
+        "date": "2026-11-03",
+        "packet": "JF027-REVIEW-135 (S-PW track, Web; independent review of the merged S-PW-R5 head: S-PW-R4 3df25ee never reviewed + S-PW-R5a + S-PW-R5b)",
+        "node": "+review-135",
+        "review": "independent review 135 of the Web head 369a4b02 (spw-b; 3df25ee + 12 + 10, linear) on a core.autocrlf=true clone C:/dev/jf-review-135: gates on the records roots (Platform df2cf906 / Mobile b30a2dd) and on the brief pins (Platform cc41c43a / Mobile 1081601); own stack r135-* at Platform cc41c43a (208..210, 211 R2-prime, 212 R1; worlds rebuilt from the S-PW-R4 worlds); the records rows reproduced (R5b 11/11, R5a dashboard 6/7 + public 7/7, Lighthouse 18 runs, R4 sample 6/6, PROFILE port 5/5); the reviewer rows TIER / STATE / PAIDOFF / EDITOR (the area-plan row of OQ-SPW5B-5) / CONTENT / LANG / W07 / OPSREP / NET and the public rows PAGES / PRIVATE / AUTH / NET; static greps; record / deviation / OQ / ledger read",
+        "brief": "C:/dev/jf-briefs/REVIEW-135.md (sha256 2FABF8E32BDB0433A30F69D64497AFD32FA16D69416B44BEBA5C11A9214A0AA0)",
+        "records_reviewed": [
+          "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r5a-20261102/TASK_RECORD_JF027_S_PW_R5A.md (sha256 E70B5A0B8229D66FF6C24BD04C8384F6F4CD6F2FAFC67BF066A4B188C0A83400)",
+          "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r5b-20261102/TASK_RECORD_JF027_S_PW_R5B.md (sha256 FC64475E3558B63D4DD16F180D39C82B465024A33AA513ED12FF612DAF7B6276)"
+        ],
+        "record_evidence_sha256": {
+          "s-pw-r5a": "9ECD59DB0DFAD83A122EF0DB0B0A8D6B9E44D81335310C84B6542BA821B4C990",
+          "s-pw-r5b": "B9E3D0D6D8987257915B579700926CE0F12DB8B25D0C1DBEC002E5E25FFD4AAF"
+        },
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-20261103/INDEPENDENT_REVIEW_135.md",
+        "report_sha256": "56104D17C2A87E86C3B4CF47D074148DE8DA78C61BB72D7782F63CA48970144D",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-20261103/FINDINGS_135.md",
+        "findings_sha256": "C143CEA15BE681EBAC8AAFFF41ED365FD348BD90CA55D6D3CB3FBBB3BFAFEB2A",
+        "verdict_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-20261103/VERDICT_R135.json",
+        "verdict_sha256": "A02C8B3F9439B6D5592FD480F6B8DD38B50DAA0D7B4B51C816EC7B009E3474BE",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-20261103",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of S-PW-R3 / R4 / R5a / R5b and not the reviewer of reviews 125-134; 0 sub-agents; procedural AI-session independence, not an external professional audit",
+        "bound": {
+          "web_head": "369a4b02a289295ae2b12bc1cd8ab67e07e40d54",
+          "web_branch": "spw-b",
+          "base": "3df25ee (S-PW-R4)",
+          "r5a_head": "13ec5eb",
+          "commits": "3df25ee + 12 + 10, linear, 0 merge commits",
+          "clone": "C:/dev/jf-review-135 (core.autocrlf=true)",
+          "platform_stack": "p9 cc41c43a (208 AD5C0B22, 209 FE64931F, 210 00A3C1E7, 211 R2' F7463165, 212 R1 6EB5DA61), own stack r135-*",
+          "mobile_read_only": "1081601 (state words, publish path); b30a2dd (the records' gate root)",
+          "records": {
+            "s-pw-r5a": "E70B5A0B8229D66FF6C24BD04C8384F6F4CD6F2FAFC67BF066A4B188C0A83400",
+            "s-pw-r5b": "FC64475E3558B63D4DD16F180D39C82B465024A33AA513ED12FF612DAF7B6276"
+          }
+        },
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R135-1",
+          "R135-2"
+        ],
+        "items": {
+          "inputs": {
+            "ancestry": "yes",
+            "records_sha": "2/2",
+            "evidence": "R5b 530/530; R5a 317/321 (R135-6)",
+            "attribution_justified": "12/12",
+            "counted_attempt_unambiguous": "yes (in the record; no on-disk marker)",
+            "tests_deleted": 0
+          },
+          "shells": {
+            "tier_matrix_3x2": "yes",
+            "cold_routes_refused": "no (R135-1)",
+            "language_switch": "yes"
+          },
+          "state": {
+            "contradictions_0": "Web-internal yes; vs Mobile / 212 no (R135-3)"
+          },
+          "dash": {
+            "genel": "yes",
+            "events_tabs_ekip_reservations": "yes",
+            "content_211_fallback": "yes",
+            "multi_poll": "yes",
+            "tasks_one_surface": "yes"
+          },
+          "public": {
+            "pages": "4/4",
+            "og": "yes",
+            "cta_badges_hidden": "yes",
+            "noindex": "yes (5 plants)",
+            "third_party_0": "yes",
+            "lighthouse_a11y_100": "9/9 (18/18 runs)",
+            "perf_ge_90_desktop": "9/9 (/login on its static redirect target 97; dev-server 56 = harness)",
+            "venue_chrome": "no (R135-4)"
+          },
+          "auth": {
+            "verified": "yes",
+            "reset_e2e": "yes",
+            "expired_path": "yes",
+            "pc_auth_1_no_ids": "yes",
+            "aasa_assetlinks_placeholder": "yes (<RELEASE_SHA256>)"
+          },
+          "r5b": {
+            "flag_matrix": "yes",
+            "paid_off_0_surfaces": "yes",
+            "tickets": "yes",
+            "layout_editor_hd_row": "no (R135-2: publish refused; create / validate / HD yes)",
+            "reservations_inbox": "yes",
+            "isletme_w07": "yes",
+            "forms": "yes (uploads, host media 211, address stub, third-party 0)",
+            "team_profile_sahiplik": "yes (people picker absent: OQ-R135-4)",
+            "ops": "yes (venue reports hidden + counted on 212)"
+          },
+          "r4_sample": {
+            "rows": 6,
+            "of": 18,
+            "pass": 6,
+            "fail": 0
+          },
+          "static": {
+            "tsc_builds": "yes",
+            "tests_701_1202_168": "yes",
+            "locales_4056x4": "yes",
+            "emoji_0": "yes (locales / rendered; code R135-8)",
+            "sk_live_0": "yes",
+            "ids_keys_none": "yes",
+            "hex_legacy_reproduced": "yes"
+          },
+          "records": {
+            "unreproducible_pass": 2,
+            "hiding": [
+              "R135-6",
+              "R135-7"
+            ],
+            "profile_port": "superseded"
+          }
+        },
+        "findings": [
+          {
+            "id": "R135-1",
+            "proposed_rating": "P2",
+            "title": "A pro Host opens İşletme / Rezervasyonlar / the venue list by URL: /host/business, /host/reservations, /host/venues behind SemiProGuard (can_manage_venues = semi_pro or pro), not the tier rule (D-TIER-CAPABILITIES-1; cold routes must refuse)"
+          },
+          {
+            "id": "R135-2",
+            "proposed_rating": "P2",
+            "title": "The layout-editor row cannot complete: a Web-authored reserved plan is refused by the app's publish (Mobile 1081601 -> publish_event_with_groups_and_snapshot_v3 -> legacy guard EXACT_SEAT_LAYOUT_REQUIRED) while _event_publish_readiness_v2 is ok; no client calls the plan-aware v4 (D-SEATMAP-LAUNCH-1 a' launch path)"
+          },
+          {
+            "id": "R135-3",
+            "proposed_rating": "P3",
+            "title": "State dictionary ignores 212 effective_status: a published Event whose start has passed is Yayında on the Web and Canlı on Mobile (D-LIVE-START-1); Web-internal contradictions 0"
+          },
+          {
+            "id": "R135-4",
+            "proposed_rating": "P3",
+            "title": "/venue/:id is the one public page without SiteChrome: no Impressum / Datenschutz / Nutzungsbedingungen links, no language switch"
+          },
+          {
+            "id": "R135-5",
+            "proposed_rating": "P3",
+            "title": "Records: two counted browser checks are vacuous (R5b GATE '|| true'; R5a SIDEBAR pro /host/business asserts the absence of a non-existent test id, which hid R135-1)"
+          },
+          {
+            "id": "R135-6",
+            "proposed_rating": "P3",
+            "title": "Records: S-PW-R5b's re-runs rewrote 4 files in S-PW-R5a's sealed evidence folder (317/321 hashes OK), undeclared"
+          },
+          {
+            "id": "R135-7",
+            "proposed_rating": "P3",
+            "title": "D-WEB-1 v2 §8 '≤ 10 % of the old count overall' not met (legacy 1418/1544 = 92 %, hex 218/310 = 70 %) and not declared"
+          },
+          {
+            "id": "R135-8",
+            "proposed_rating": "P4",
+            "title": "Dead code in dashboard/src carries pictographs (venue-layout legacy types, personalHub icons; unrendered) — D-WEB-1 §8 dead code removed"
+          },
+          {
+            "id": "R135-9",
+            "proposed_rating": "P4",
+            "title": "The records' production-reference gate greps one literal value (split across printf in an evidence script), not the ref shapes; the tree's one shape hit is a fictitious fixture (cleared)"
+          }
+        ],
+        "totals": {
+          "P1": 0,
+          "P2": 2,
+          "P3": 5,
+          "P4": 2
+        },
+        "open_questions": [
+          "OQ-R135-1 (R135-3) the Web adopts 212 effective_status in S-PW-R5-R1 or with D-EVENT-LIST-1 in R1?",
+          "OQ-R135-2 (R135-2) which client publishes a Web-authored reserved plan: Mobile binding publish v4 with the plan revision (D-18), the Web's D-WEB-PUBLISH-1 (R1) on v4, or both; does v3 stay on the legacy guard?",
+          "OQ-R135-3 (R135-7) the ≤ 10 % overall debt target: R1 scope or deferred with a date?",
+          "OQ-R135-4 D-WEB-1 §7 people picker for Sahiplik has no server read at 212 (DEV-SPW5B-7 / OQ-SPW5B-3): route to P9-R11?"
+        ],
+        "answers_to_record_oqs": {
+          "OQ-SPW5B-1": "same legacy-vs-Event-owned split as R135-2; retire with the publish binding",
+          "OQ-SPW5B-2": "stub path verified, no browser third party; found path unit-only",
+          "OQ-SPW5B-3": "venue reports on 212 hidden + counted without breaking (OPSREP); transfer by user id still without a server read (OQ-R135-4)",
+          "OQ-SPW5B-4": "with OQ-SPW5A-2 in R1",
+          "OQ-SPW5B-5": "answered by R135-2 (the HD part passes on the '!' prefix)"
+        },
+        "deviations_of_this_review": [
+          "database = physical copy of R5b's running spwb-db (pg_backup_start / stop), worlds rebuilt on the S-PW-R4 worlds with 208..212 of cc41c43a; a first trial (212 on b5r with only the 211 R2' audit body) dropped",
+          "the records' scripts ported (ports / container / world / paths only)",
+          "own scripts corrected between runs a1..a6, every run kept",
+          "/login Lighthouse performance taken on its static redirect target",
+          "test-only plants in disposable world clones (one with the Event-ownership trigger bypassed)"
+        ],
+        "stacks": "r135-db (127.0.0.1:59800) + r135-auth / storage / rest (59801 / 59803 / 59805), local disposable, stopped, not removed; dev servers 59809 / 59820 / 59830, wrangler 59980 and vite preview 59821 stopped by command line (0 left); spw-* / spwb-* / r137-* not touched (spwb-db read through the non-exclusive backup API only); no hosted project touched",
+        "item_states": {
+          "S-PW": "REPAIR_REQUIRED"
+        },
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "jf_close_015": "unchanged",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-212",
+        "jf027_verified": false
       }
     },
     {
@@ -147242,7 +147474,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P9_R10_R1_REVIEW138_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_cc41c43a",
+  "execution_checkpoint": "JF027_SPW_R5_REVIEW135_REPAIR_REQUIRED_W_369a4b02",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -152209,6 +152441,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-PW-R5b brief; Owner rulings D-WEB-1 v2 / D-TIER-CAPABILITIES-1, D-GAPS-CL-RULINGS, D-GAPS-PH-RULINGS (D-SEATMAP-LAUNCH-1 a', D-HOST-OWNERSHIP-1), D-FREE-TICKETS-1, D-GIFT-1 v2, D-PROOF-TIER-1, D-UNATTENDED-1 pending-record; 0 sub-agents)",
       "reason": "S-PW-R5b implemented and merged (Web spw-b 369a4b02 = S-PW-R5a 13ec5eb + 10 commits; Platform df2cf906 / 211 local export): D-WEB-1 v2 §4-§7 + D-TIER-CAPABILITIES-1 (the free ∨ paid ticket gate, price locked while paid is off; Biletler with one gift flag, Satışta / Kapalı, queue v4 gift rows, the seat rule by type; the layout editor under the gate; the semi_pro Rezervasyonlar inbox with closures + rule; İşletme with the 211 module chip (W-07), products with photos / on-off / Özel alan, guided create; uploads + Host media 211 + the server geocoder (stub here); Ekip names, Organizatör profili + contact e-mail, Sahiplik on transfer v3 + the accept page; Ops free switch / wall relics / owner reassignment); counted proof on the autocrlf clone of the merged head incl. S-PW-R5a's rows re-run once (D-PROOF-TIER-1 §5); S-PW node -> IMPLEMENTED · awaiting review 135 (R5a + R5b merged), pointer REVIEW-135; the accepted Web head, track / global pointers and the execution checkpoint unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-212."
+    },
+    {
+      "at": "2026-11-03T11:40:20.000Z",
+      "kind": "JF027_SPW_REVIEW135_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 135 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-135 verdict REPAIR_REQUIRED on the merged S-PW-R5 Web head 369a4b02; the S-PW node only (D-LEDGER-POINTERS-1), track / global pointers kept; JF-CLOSE-015 untouched; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-212."
     }
   ],
   "delegated_decision_policy": {
@@ -176357,6 +176599,61 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review138-r1-20261103/INDEPENDENT_REVIEW_138_R1.md"
+    },
+    {
+      "id": "D-027-SPW-REVIEW135",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-11-03T11:40:20.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "S-PW",
+      "findings": [
+        {
+          "id": "R135-1",
+          "proposed_rating": "P2",
+          "title": "A pro Host opens İşletme / Rezervasyonlar / the venue list by URL: /host/business, /host/reservations, /host/venues behind SemiProGuard (can_manage_venues = semi_pro or pro), not the tier rule (D-TIER-CAPABILITIES-1; cold routes must refuse)"
+        },
+        {
+          "id": "R135-2",
+          "proposed_rating": "P2",
+          "title": "The layout-editor row cannot complete: a Web-authored reserved plan is refused by the app's publish (Mobile 1081601 -> publish_event_with_groups_and_snapshot_v3 -> legacy guard EXACT_SEAT_LAYOUT_REQUIRED) while _event_publish_readiness_v2 is ok; no client calls the plan-aware v4 (D-SEATMAP-LAUNCH-1 a' launch path)"
+        },
+        {
+          "id": "R135-3",
+          "proposed_rating": "P3",
+          "title": "State dictionary ignores 212 effective_status: a published Event whose start has passed is Yayında on the Web and Canlı on Mobile (D-LIVE-START-1); Web-internal contradictions 0"
+        },
+        {
+          "id": "R135-4",
+          "proposed_rating": "P3",
+          "title": "/venue/:id is the one public page without SiteChrome: no Impressum / Datenschutz / Nutzungsbedingungen links, no language switch"
+        },
+        {
+          "id": "R135-5",
+          "proposed_rating": "P3",
+          "title": "Records: two counted browser checks are vacuous (R5b GATE '|| true'; R5a SIDEBAR pro /host/business asserts the absence of a non-existent test id, which hid R135-1)"
+        },
+        {
+          "id": "R135-6",
+          "proposed_rating": "P3",
+          "title": "Records: S-PW-R5b's re-runs rewrote 4 files in S-PW-R5a's sealed evidence folder (317/321 hashes OK), undeclared"
+        },
+        {
+          "id": "R135-7",
+          "proposed_rating": "P3",
+          "title": "D-WEB-1 v2 §8 '≤ 10 % of the old count overall' not met (legacy 1418/1544 = 92 %, hex 218/310 = 70 %) and not declared"
+        },
+        {
+          "id": "R135-8",
+          "proposed_rating": "P4",
+          "title": "Dead code in dashboard/src carries pictographs (venue-layout legacy types, personalHub icons; unrendered) — D-WEB-1 §8 dead code removed"
+        },
+        {
+          "id": "R135-9",
+          "proposed_rating": "P4",
+          "title": "The records' production-reference gate greps one literal value (split across printf in an evidence script), not the ref shapes; the tree's one shape hit is a fictitious fixture (cleared)"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-20261103/INDEPENDENT_REVIEW_135.md"
     }
   ],
   "scope_dispositions": [
@@ -176452,7 +176749,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review138-r1-20261103/INDEPENDENT_REVIEW_138_R1.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-20261103/INDEPENDENT_REVIEW_135.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -286712,6 +287009,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "S-PW-R5b + merge (Web spw-b 369a4b02, IMPLEMENTED · awaiting review 135 (R5a + R5b merged); S-PW node pointer REVIEW-135); the accepted Web head, execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r5b-20261102/TASK_RECORD_JF027_S_PW_R5B.md"
+    },
+    {
+      "at": "2026-11-03T11:40:20.000Z",
+      "previous": "JF027_P9_R10_R1_REVIEW138_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_cc41c43a",
+      "current": "JF027_SPW_R5_REVIEW135_REPAIR_REQUIRED_W_369a4b02",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 135 of the merged S-PW-R5 Web head 369a4b02: REPAIR_REQUIRED; S-PW node pointer S-PW-R5-R1; track / global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review135-20261103/INDEPENDENT_REVIEW_135.md"
     }
   ],
   "next_checkpoint": {
@@ -305959,5 +306264,8 @@
   "updated_at_before_20261103_ops_211_212": "2026-11-03T08:00:09.000Z",
   "updated_at_before_20261103_ops_functions_1": "2026-11-03T08:18:52.000Z",
   "updated_at_before_20261103_d_18_r0": "2026-11-03T09:44:47.000Z",
-  "updated_at_before_20261103_spwr5b": "2026-11-03T10:06:17.000Z"
+  "updated_at_before_20261103_spwr5b": "2026-11-03T10:06:17.000Z",
+  "execution_checkpoint_before_20261103_review135": "JF027_P9_R10_R1_REVIEW138_R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_cc41c43a",
+  "checkpoint_evidence_before_20261103_review135": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review138-r1-20261103/INDEPENDENT_REVIEW_138_R1.md",
+  "updated_at_before_20261103_review135": "2026-11-03T10:22:09.000Z"
 }
