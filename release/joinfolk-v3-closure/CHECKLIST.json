@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-04T14:11:13.000Z",
+  "updated_at": "2026-11-04T14:19:57.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34850,6 +34850,13 @@
           "status": "OPEN",
           "reason": "JF027-OPS-WEB-PUBLIC-1 (0 sub-agents; stops: production Cloudflare env file missing, then the account id short, then the R6a intake RPC absent on production -> Owner ADDENDUM-1 mailto fallback, then the W entity page functions need migrations 144 / 207 -> Owner \"legal-only split\"): Web spw-b 3e6e15b2cb549a62bdf37cf9ac402880a42f3396 built with the production public env (tsc 0, web 183/0 +2 skipped, LEGAL GATE PASSED 17 files, emoji 0 in app code, third-party 0; assetlinks placeholder not published) and uploaded to Pages joinfolk-web (preview deployment 67a3f938); router joinfolk-public-router-v1 version 1dd237bb (V2-R5A: MARKETING_404 + /.well-known -> W, /assets W then RC-B, /{lang}/legal 301, entity pages RC-B, / Vercel) deployed 100% at 2026-11-04T14:05:16Z; live smoke 33/33, /account/delete shows the e-mail fallback, Lighthouse live /privacy/app 97/100/100/100. Rollback: router joinfolk-public-router-v1 version 1ff4d1c7-47c1-440d-8121-ff7ed11d07f4 (deployment 4230a18a-eb03-494c-8324-57ad5fa492bc, 2026-09-16; MARKETING_ORIGIN https://joinfolk-platform-web.vercel.app, PUBLIC_WEB_ORIGIN https://daa738ca.joinfolk-web.pages.dev, ROUTER_RELEASE_ID PUBLIC-CUTOVER-V1-RC-D-FINAL; script sha256 2939be1b0c6c7187c9a3545f061f5bda5aec48a7978037494bcf1aacefa546de): wrangler versions deploy <that id>@100%. S-DE-E node +ops-web-public-1; PRODUCTION NOT_APPLIED for migrations 121–212.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-public-1-20261104/OPS_WEB_PUBLIC_1.md"
+        },
+        {
+          "at": "2026-11-04T14:19:57.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-18-R4: repair of review 137-R3 (R137-R3-1..16; families COPY / CRASH / EVMGR / STATES / VIEWER / KEYBOARD / POLL / P4 / TESTS / LINT / DEVICE / DEVICE-2 / DOC) at d12-mobile d12 0b0e90c3 (e8eb3a2 + 13 commits, 0 sub-agents, not pushed; local stack Platform cc41c43a = 211-R2prime + 212-R1). Proof (counted once): unit d18r4 14/14 (components/d0/d18r4.test.mjs); fails-before 14/14 d18r4 rows fail on e8eb3a2 (proofs/FAILS_BEFORE_D18R4.txt); 14/14 pass at the head; device rows DEVICE_RUN_11 on release APKs 7ea8ecd (2e586ef2...) / final 6464e24 (8ebdd4b0..., no Maps key) against the local d18r0 stack at Platform cc41c43a (212-R1), API 36 + API 31: R137-R3-1 warm links 36 3/3 and 31 3/3 (+ cold, + final smoke) with 0 Fabric host exceptions; -2 Event-level manager Host card + read-only Biletler (server half BLOCKED-BY-213); -3 Declined; -5 31 3/3 + raw 3/3, 36 2/2; -6 FAIL 3 dp -> D18R4-DEVICE -> 56 dp; polling fallback with 0 Realtime tables PASS; NOT RUN 9 -> run 8 (DR4-115 / -143 / -146 after D18R4-DEVICE-2), OW-RIG 1 (DR5-B37); every PASS decided on its screenshot; iOS not run; idle block declared NOT idle; suite 1477/1477 at 6464e24 (116 files; 1463 + 14; archive +0; 0 legacy assertion edits) on a fresh clone per docs/TEST_ENV.md; ESLint errors 20 = 20, warnings 550 = 550, per-file growth 0 (whole tree, base e8eb3a2); locales 4/4 (5574 plural-folded keys each, 0 missing); emoji 0 locale values / 0 of 693 added lines; theme guard unchanged: 104 lines / 51 files (suite D18R1-THEME-1), 0 new hex / rgba literals in the added lines. r137r3: 1 crash fixed (36 3/3, 31 3/3) yes | 2 client role yes + server half blocked | 3 states mapped yes | 5 comments sheet yes | 6 yes | polling fallback yes | P4 10 fixed / 1 documented | not-run rows: run 8/9, OW-RIG 1, remaining none. Server halves (can_manage_event_row_v1 for the Event-level manager; the Realtime publication) = Platform P9-R11. D-LOCAL-HYGIENE-1: /c/jfb r4_7ea8ecd, r4_6464e24, r4_df8993d, d18r4-testenv-fe10f6a / -6464e24 and the intermediate APK deleted; the final APK kept (logs/JFB_DELETED.txt). 8 declared deviations, OQ-D18R4-1..7. New node D +d-18-r4, IMPLEMENTED · D-18 head (D-18-R4 on e8eb3a2) · awaiting review 137-R4, pointer REVIEW-137-R4; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-212.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r4-20261104/TASK_RECORD_JF027_D18_R4.md"
         }
       ],
       "execution_subgates": [
@@ -69312,6 +69319,78 @@
         "bridge": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6a-20261104/BRIDGE_SPW_R6A.txt",
         "bridge_sha256": "BDC17472D1722E08B41D267D8A4CEA616D55DE775B43A75C01E0ABE328C38419",
         "review": "REVIEW-141 (review of the S-PW-R6a head 3e6e15b2) next",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-212"
+      },
+      "d_18_r4_20261104_d_18_r4": {
+        "at": "2026-11-04T14:19:57.000Z",
+        "date": "2026-11-04",
+        "packet": "JF027-D-18-R4 (D track; repair of review 137-R3 R137-R3-1..16 on the D-18-R3 head: warm tickets-link crash, Event-level manager, ticket states, viewer comments, comments keyboard, entries polling fallback; P4s; the plantable NOT RUN rows run; last repair round before BUILD-39)",
+        "node": "D +d-18-r4",
+        "status": "IMPLEMENTED · D-18 head (D-18-R4 on e8eb3a2) · awaiting review 137-R4",
+        "pointer": "REVIEW-137-R4",
+        "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-18-R4.md (sha256 F10EEB61B0A22017D52C447091C78C217166E8359666EA75486A821C913D8EDD)",
+        "rulings": "D-UNATTENDED-1; D-R137R3-RATINGS 2026-11-04 13:30 (R137-R3-1 P2; -2 / -3 / -5 / -6 P3; P4 fix if <= 30 min; OQ-R137R3-1 both: P9-R11 publication + client 30 s poll; OQ-R137R3-2 plant and run, camera / QR scanner rows -> OW-RIG, D-RC-1 section 2; OQ-R137R3-3 DR6-B13 -> OW-RIG)",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d12",
+          "base": "e8eb3a2b53b35df631976f1e20dd9ffb36abcfdb (the D-18-R3 head = the REVIEW-137-R3 object)",
+          "head": "0b0e90c333893fccdb02d62df261ef6a8d41ffde",
+          "commits": [
+            "D18R4-COPY 6bbd8cae4f3ff004a215b24781865d1df7330598",
+            "D18R4-CRASH 9d35216ae8a86fdca870e5b366d345c4463cd25c",
+            "D18R4-EVMGR 6c210d95230bd6875c40085ef90edc2021058ddf",
+            "D18R4-STATES 43bfa32bf02931778588db9b8daa9f0b1f77c4ee",
+            "D18R4-VIEWER 004d3da9a2a125ee1e596790fce782ad37d458a4",
+            "D18R4-KEYBOARD 82efb212af5dd1910128853ce12a135d93355e4e",
+            "D18R4-POLL 4343e02b9aad20a55d6278f6f09cdc42bec0110d",
+            "D18R4-P4 ecb2e18bbb5e411f50b95c47886e602ef2c3afc0",
+            "D18R4-TESTS 7ea8ecdeb95f2969673c8ef3148b6e86b2449a8c",
+            "D18R4-LINT fe10f6a8655e04101a21e7406828ac5da3801fd8",
+            "D18R4-DEVICE df8993dcb823e19bf518593f7547173f639b7a91",
+            "D18R4-DEVICE-2 6464e24a0a4a13f0dc0d41aa9cb8e829e8fc914d",
+            "D18R4-DOC 0b0e90c333893fccdb02d62df261ef6a8d41ffde"
+          ],
+          "pushed": false,
+          "history_rewrite": "none"
+        },
+        "platform": "none changed (local stack d18r0-* of D-18-R0 started on its volumes, world d8w at Platform cc41c43a = 212-R1; plants in logs/PLANTS_D18R4.txt kept for 137-R4, P-R4-6 / -11 reversed; staging never targeted)",
+        "proof": {
+          "unit": "d18r4 14/14 (components/d0/d18r4.test.mjs)",
+          "fails_before": "14/14 d18r4 rows fail on e8eb3a2 (proofs/FAILS_BEFORE_D18R4.txt); 14/14 pass at the head",
+          "device_rows": "DEVICE_RUN_11 on release APKs 7ea8ecd (2e586ef2...) / final 6464e24 (8ebdd4b0..., no Maps key) against the local d18r0 stack at Platform cc41c43a (212-R1), API 36 + API 31: R137-R3-1 warm links 36 3/3 and 31 3/3 (+ cold, + final smoke) with 0 Fabric host exceptions; -2 Event-level manager Host card + read-only Biletler (server half BLOCKED-BY-213); -3 Declined; -5 31 3/3 + raw 3/3, 36 2/2; -6 FAIL 3 dp -> D18R4-DEVICE -> 56 dp; polling fallback with 0 Realtime tables PASS; NOT RUN 9 -> run 8 (DR4-115 / -143 / -146 after D18R4-DEVICE-2), OW-RIG 1 (DR5-B37); every PASS decided on its screenshot; iOS not run; idle block declared NOT idle",
+          "suite": "1477/1477 at 6464e24 (116 files; 1463 + 14; archive +0; 0 legacy assertion edits) on a fresh clone per docs/TEST_ENV.md",
+          "attributed_legacy": "0 assertion edits (every asserted legacy line kept)",
+          "eslint": "errors 20 = 20, warnings 550 = 550, per-file growth 0 (whole tree, base e8eb3a2)",
+          "locales": "4/4 (5574 plural-folded keys each, 0 missing)",
+          "emoji_grep": "0 locale values / 0 of 693 added lines",
+          "theme": "guard unchanged: 104 lines / 51 files (suite D18R1-THEME-1), 0 new hex / rgba literals in the added lines",
+          "export": "yes (fresh clone 6464e24, expo export --platform android exit 0, 44 MB, publish v4 only, +native-intent bundled)",
+          "frozen": "yes (yarn --frozen-lockfile exit 0, lockfile unchanged, tsc 0 + 0)",
+          "r137r3": "1 crash fixed (36 3/3, 31 3/3) yes | 2 client role yes + server half blocked | 3 states mapped yes | 5 comments sheet yes | 6 yes | polling fallback yes | P4 10 fixed / 1 documented | not-run rows: run 8/9, OW-RIG 1, remaining none",
+          "cleanup": "D-LOCAL-HYGIENE-1: /c/jfb r4_7ea8ecd, r4_6464e24, r4_df8993d, d18r4-testenv-fe10f6a / -6464e24 and the intermediate APK deleted; the final APK kept (logs/JFB_DELETED.txt)",
+          "packages_changed": "none"
+        },
+        "dependencies_added": "none",
+        "open_questions": [
+          "OQ-D18R4-1",
+          "OQ-D18R4-2",
+          "OQ-D18R4-3",
+          "OQ-D18R4-4",
+          "OQ-D18R4-5",
+          "OQ-D18R4-6",
+          "OQ-D18R4-7"
+        ],
+        "declared_deviations": 8,
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r4-20261104/TASK_RECORD_JF027_D18_R4.md",
+        "record_sha256": "8314043F2530DC65C4A6D36E4241489869EE8062A20AC20E4912752FA6CF4B8C",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r4-20261104/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 137-R4 (tiered: the repairs + the 9 rows) -> D-18-ACCEPT -> build 39",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -153881,6 +153960,16 @@
       "change_request": "none",
       "authority": "OWNER (OPS-WEB-PUBLIC-1 brief + chat resume instructions + \"legal-only split\") + IMPLEMENTER (0 sub-agents)",
       "reason": "JF027-OPS-WEB-PUBLIC-1 (0 sub-agents; stops: production Cloudflare env file missing, then the account id short, then the R6a intake RPC absent on production -> Owner ADDENDUM-1 mailto fallback, then the W entity page functions need migrations 144 / 207 -> Owner \"legal-only split\"): Web spw-b 3e6e15b2cb549a62bdf37cf9ac402880a42f3396 built with the production public env (tsc 0, web 183/0 +2 skipped, LEGAL GATE PASSED 17 files, emoji 0 in app code, third-party 0; assetlinks placeholder not published) and uploaded to Pages joinfolk-web (preview deployment 67a3f938); router joinfolk-public-router-v1 version 1dd237bb (V2-R5A: MARKETING_404 + /.well-known -> W, /assets W then RC-B, /{lang}/legal 301, entity pages RC-B, / Vercel) deployed 100% at 2026-11-04T14:05:16Z; live smoke 33/33, /account/delete shows the e-mail fallback, Lighthouse live /privacy/app 97/100/100/100. Rollback: router joinfolk-public-router-v1 version 1ff4d1c7-47c1-440d-8121-ff7ed11d07f4 (deployment 4230a18a-eb03-494c-8324-57ad5fa492bc, 2026-09-16; MARKETING_ORIGIN https://joinfolk-platform-web.vercel.app, PUBLIC_WEB_ORIGIN https://daa738ca.joinfolk-web.pages.dev, ROUTER_RELEASE_ID PUBLIC-CUTOVER-V1-RC-D-FINAL; script sha256 2939be1b0c6c7187c9a3545f061f5bda5aec48a7978037494bcf1aacefa546de): wrangler versions deploy <that id>@100%. S-DE-E node +ops-web-public-1; PRODUCTION NOT_APPLIED for migrations 121–212."
+    },
+    {
+      "at": "2026-11-04T14:19:57.000Z",
+      "kind": "JF027_D18_R4_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-18-R4 brief; 0 sub-agents)",
+      "reason": "JF027-D-18-R4: repair of review 137-R3 (R137-R3-1..16; families COPY / CRASH / EVMGR / STATES / VIEWER / KEYBOARD / POLL / P4 / TESTS / LINT / DEVICE / DEVICE-2 / DOC) at d12-mobile d12 0b0e90c3 (e8eb3a2 + 13 commits, 0 sub-agents, not pushed; local stack Platform cc41c43a = 211-R2prime + 212-R1). Proof (counted once): unit d18r4 14/14 (components/d0/d18r4.test.mjs); fails-before 14/14 d18r4 rows fail on e8eb3a2 (proofs/FAILS_BEFORE_D18R4.txt); 14/14 pass at the head; device rows DEVICE_RUN_11 on release APKs 7ea8ecd (2e586ef2...) / final 6464e24 (8ebdd4b0..., no Maps key) against the local d18r0 stack at Platform cc41c43a (212-R1), API 36 + API 31: R137-R3-1 warm links 36 3/3 and 31 3/3 (+ cold, + final smoke) with 0 Fabric host exceptions; -2 Event-level manager Host card + read-only Biletler (server half BLOCKED-BY-213); -3 Declined; -5 31 3/3 + raw 3/3, 36 2/2; -6 FAIL 3 dp -> D18R4-DEVICE -> 56 dp; polling fallback with 0 Realtime tables PASS; NOT RUN 9 -> run 8 (DR4-115 / -143 / -146 after D18R4-DEVICE-2), OW-RIG 1 (DR5-B37); every PASS decided on its screenshot; iOS not run; idle block declared NOT idle; suite 1477/1477 at 6464e24 (116 files; 1463 + 14; archive +0; 0 legacy assertion edits) on a fresh clone per docs/TEST_ENV.md; ESLint errors 20 = 20, warnings 550 = 550, per-file growth 0 (whole tree, base e8eb3a2); locales 4/4 (5574 plural-folded keys each, 0 missing); emoji 0 locale values / 0 of 693 added lines; theme guard unchanged: 104 lines / 51 files (suite D18R1-THEME-1), 0 new hex / rgba literals in the added lines. r137r3: 1 crash fixed (36 3/3, 31 3/3) yes | 2 client role yes + server half blocked | 3 states mapped yes | 5 comments sheet yes | 6 yes | polling fallback yes | P4 10 fixed / 1 documented | not-run rows: run 8/9, OW-RIG 1, remaining none. Server halves (can_manage_event_row_v1 for the Event-level manager; the Realtime publication) = Platform P9-R11. D-LOCAL-HYGIENE-1: /c/jfb r4_7ea8ecd, r4_6464e24, r4_df8993d, d18r4-testenv-fe10f6a / -6464e24 and the intermediate APK deleted; the final APK kept (logs/JFB_DELETED.txt). 8 declared deviations, OQ-D18R4-1..7. New node D +d-18-r4, IMPLEMENTED · D-18 head (D-18-R4 on e8eb3a2) · awaiting review 137-R4, pointer REVIEW-137-R4; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-212."
     }
   ],
   "delegated_decision_policy": {
@@ -288551,6 +288640,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "S-PW-R6a ADDENDUM-1 (Web spw-b 3e6e15b2 = f21b7371 + 1, IMPLEMENTED · awaiting review 141; S-PW node pointer REVIEW-141 unchanged); the accepted Web head, execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6a-20261104/TASK_RECORD_JF027_S_PW_R6A.md"
+    },
+    {
+      "at": "2026-11-04T14:19:57.000Z",
+      "previous": "JF027_SPW_R5R1_REVIEW135R1_PASS_AWAITING_OWNER_ACCEPTANCE_W_6ea8ac03",
+      "current": "JF027_SPW_R5R1_REVIEW135R1_PASS_AWAITING_OWNER_ACCEPTANCE_W_6ea8ac03",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-18-R4 implemented (Mobile d12-mobile d12 0b0e90c3; IMPLEMENTED · D-18 head (D-18-R4 on e8eb3a2) · awaiting review 137-R4; node pointer REVIEW-137-R4); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r4-20261104/TASK_RECORD_JF027_D18_R4.md"
     }
   ],
   "next_checkpoint": {
@@ -307816,5 +307913,6 @@
   "updated_at_before_20261104_review137r3": "2026-11-04T07:51:18.000Z",
   "updated_at_before_20261104_spwr6a": "2026-11-04T12:08:47.000Z",
   "updated_at_before_20261104_spwr6a_add1": "2026-11-04T13:20:07.000Z",
-  "updated_at_before_20261104_ops_web_public_1": "2026-11-04T13:42:50.000Z"
+  "updated_at_before_20261104_ops_web_public_1": "2026-11-04T13:42:50.000Z",
+  "updated_at_before_20261104_d_18_r4": "2026-11-04T14:11:13.000Z"
 }
