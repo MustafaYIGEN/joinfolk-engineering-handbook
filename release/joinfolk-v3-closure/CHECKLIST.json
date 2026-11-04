@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-04T21:55:39.000Z",
+  "updated_at": "2026-11-04T22:35:21.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34885,6 +34885,13 @@
           "status": "OPEN",
           "reason": "JF027-P9-R11-R1 (P9 track, implementer, repair: review 139 R139-1 .. -4 and the Owner additions D-REVIEW-PROMPT-1 / D-COMMENTS-1 / D-FEED-GRAMMAR-1 v5, folded into 213 amended in place) at Platform p9-r10 8ba23413 (e0ceef8b + 4 commits, 0 sub-agents, no live key used); 213 EDE82C34 (applied nowhere); 207 - 212 frozen; fresh container; the 212 snapshot -> 213 R1 POSTIMAGE_OK, ledger 169, anon 52 / PUBLIC 0 / authenticated 559; the Storage-74 path 211 -> 212 -> 213 POSTIMAGE_OK; re-run blocked, REAPPLY ok, drift refused, 212 missing refused, catalogue unchanged each; section c plants storage / realtime / vendor_x / pgmq_public VENDOR_INFO, public / jf_rls refused; chain 0->213 169/0, c213 = s213; 213 suite 177/177 (31/80 on 212, 177/177 on Storage-74); battery 93 suites 0 regressions, 213 negatives 94/94; 028E 139/0 state:213 PASS; lock set 41 = measured; dry-run 14/14 none deployed; contracts 3 pre-existing only; 9 declared deviations; P9 node +p9-r11-r1 IMPLEMENTED · awaiting review 139-R1, node pointer REVIEW-139-R1 (binds 8ba23413); track, global, S and D pointers, G6, accepted heads and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–213.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r11-r1-20261104/TASK_RECORD_JF027_P9_R11_R1.md"
+        },
+        {
+          "at": "2026-11-04T22:35:21.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-18-R5: repair of review 137-R4 (R137-R4-1..7; families COPY / FOLLOW / RETURN / P4 / TESTS / DEVICE / DEVICE-2 / DOC) at d12-mobile d12 67829c8b (0b0e90c + 8 commits, 0 sub-agents, not pushed; local stack Platform cc41c43a = 211-R2prime + 212-R1). Proof (counted once): unit d18r5 10/10 (components/d0/d18r5.test.mjs); fails-before 10/10 d18r5 rows fail on 0b0e90c (proofs/FAILS_BEFORE_D18R5.txt); 10/10 pass at the head; device rows DEVICE_RUN_12 on release APKs 653fb4d (a6d0fdcb...) / fee24c2 (8540115e...) / final 4df4e42 (b1084e2b..., no Maps key) against the local d18r0 stack at Platform cc41c43a (212-R1), API 36 + API 31: R137-R4-4 follow from the Event page -> Takip Ettiklerim row + Organizer badge + count 1 (36; DR4-150 PASS); R137-R4-2 the object reproduced (plain sign-in), fix 2/2 lands on Mesajlar (31; DR5-B8 PASS); R137-R4-1 FAIL on 653fb4d (cached failure) -> D18R5-DEVICE, FAIL on fee24c2 (decoder exhausted) -> D18R5-DEVICE-2, PASS on 4df4e42 both APIs; -3 / -5 / -6 / -7 PASS; OQ-R137R4-3 seat taps not reproduced 5/5 (36); every PASS decided on its screenshot; iOS not run; idle block declared NOT idle; suite 1487/1487 at 4df4e42 (117 files; 1477 + 10; archive +0; 1 declared legacy assertion edit D8-4b with before-copy) on a fresh clone per docs/TEST_ENV.md; ESLint errors 20 = 20, warnings 550 = 550, per-file growth 0 (whole tree, base 6464e24 = 0b0e90c code); locales 4/4 (5579 plural-folded keys each, 0 missing); emoji 0 locale values / 0 of the added lines; theme guard unchanged (suite D18R1-THEME-1), 0 new hex / rgba literals in the added lines. r137r4: 4 follow list+count yes (36) | 2 landing 2/2 yes | P4 5/5 fixed | server-read OQs named 2 (OQ-R137R4-1 / -2 -> P9-R11-R1 addendum A-1 / A-2; + OQ-D18R5-1 -> A-3) | seat taps not reproduced (36, 5/5). D-LOCAL-HYGIENE-1: /c/jfb r5_653fb4d, r5_fee24c2, r5_4df4e42, d18r5-testenv-4df4e42, two fails-before trees and the intermediate APKs deleted; the final APK kept (logs/JFB_DELETED.txt). 9 declared deviations, OQ-D18R5-1..5. New node D +d-18-r5, IMPLEMENTED · D-18 head (D-18-R5 on 0b0e90c) · awaiting review 137-R5, pointer REVIEW-137-R5; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-213.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r5-20261104/TASK_RECORD_JF027_D18_R5.md"
         }
       ],
       "execution_subgates": [
@@ -69882,6 +69889,71 @@
         "accepted_heads": "unchanged (platform_accepted_head cc41c43a)",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–213"
+      },
+      "d_18_r5_20261104_d_18_r5": {
+        "at": "2026-11-04T22:35:21.000Z",
+        "date": "2026-11-04",
+        "packet": "JF027-D-18-R5 (D track; repair of review 137-R4 R137-R4-1..7 on the D-18-R4 head: followed Hosts in Takip Ettiklerim + the count (P3), the closed-session landing, wall tile retry, settled team invite, wallet venue type, day separators, photo gate; final pre-build round)",
+        "node": "D +d-18-r5",
+        "status": "IMPLEMENTED · D-18 head (D-18-R5 on 0b0e90c) · awaiting review 137-R5",
+        "pointer": "REVIEW-137-R5",
+        "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-18-R5.md (sha256 DED96C2C44FBB9B301B0EF21311C13D1EBCF564A1FCD40185DDC091DF81E50C7)",
+        "rulings": "D-UNATTENDED-1; D-R137R4-RATINGS 2026-11-04 21:25 (R137-R4-4 P3: list + count users + Hosts; R137-R4-2 P4 -> fix, ruled destination = the tab where the session closed; -1 / -3 / -5 / -6 / -7 P4 fix; OQ-R137R4-1 / -2 -> P9-R11-R1 addendum list; OQ-R137R4-3 re-test on API 36; OQ-R137R4-4 the two FAIL rows PASS, REVIEW-137-R5 reseals)",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d12",
+          "base": "0b0e90c333893fccdb02d62df261ef6a8d41ffde (the D-18-R4 head = the REVIEW-137-R4 object)",
+          "head": "67829c8bfe4890542393f044a812702a52f76b7f",
+          "commits": [
+            "D18R5-COPY b4f41ffca8e6c5abccc3b4ba0442288d49804368",
+            "D18R5-FOLLOW b5ac07c47a596431582770821171e92b3403fc65",
+            "D18R5-RETURN eab04abc5e4f11ae57f3df4f2e7802fa09db687d",
+            "D18R5-P4 c38e7c2758dbd02a0296d87241920b20a5a9256a",
+            "D18R5-TESTS 653fb4deed709f7d3a5ec6db06d1ff1f4c8a9c3e",
+            "D18R5-DEVICE fee24c2d1b97d78c8f23a717126284ac04c9d292",
+            "D18R5-DEVICE-2 4df4e4226a1616b8e8293325cfc89f775f38b516",
+            "D18R5-DOC 67829c8bfe4890542393f044a812702a52f76b7f"
+          ],
+          "pushed": false,
+          "history_rewrite": "none"
+        },
+        "platform": "none changed (local stack d18r0-* of D-18-R0 started on its volumes, world d8w at Platform cc41c43a = 212-R1; plants in logs/PLANTS_D18R5.txt, environment plants reversed; staging never targeted); P9-R11-R1 addendum items named: A-1 OQ-R137R4-1, A-2 OQ-R137R4-2, A-3 OQ-D18R5-1",
+        "proof": {
+          "unit": "d18r5 10/10 (components/d0/d18r5.test.mjs)",
+          "fails_before": "10/10 d18r5 rows fail on 0b0e90c (proofs/FAILS_BEFORE_D18R5.txt); 10/10 pass at the head",
+          "device_rows": "DEVICE_RUN_12 on release APKs 653fb4d (a6d0fdcb...) / fee24c2 (8540115e...) / final 4df4e42 (b1084e2b..., no Maps key) against the local d18r0 stack at Platform cc41c43a (212-R1), API 36 + API 31: R137-R4-4 follow from the Event page -> Takip Ettiklerim row + Organizer badge + count 1 (36; DR4-150 PASS); R137-R4-2 the object reproduced (plain sign-in), fix 2/2 lands on Mesajlar (31; DR5-B8 PASS); R137-R4-1 FAIL on 653fb4d (cached failure) -> D18R5-DEVICE, FAIL on fee24c2 (decoder exhausted) -> D18R5-DEVICE-2, PASS on 4df4e42 both APIs; -3 / -5 / -6 / -7 PASS; OQ-R137R4-3 seat taps not reproduced 5/5 (36); every PASS decided on its screenshot; iOS not run; idle block declared NOT idle",
+          "suite": "1487/1487 at 4df4e42 (117 files; 1477 + 10; archive +0; 1 declared legacy assertion edit D8-4b with before-copy) on a fresh clone per docs/TEST_ENV.md",
+          "attributed_legacy": "1 declared assertion edit (D8-4b data={shown} -> data={threadRows} built from shown; before/d8.test.before_d18r5.mjs)",
+          "eslint": "errors 20 = 20, warnings 550 = 550, per-file growth 0 (whole tree, base 6464e24 = 0b0e90c code)",
+          "locales": "4/4 (5579 plural-folded keys each, 0 missing)",
+          "emoji_grep": "0 locale values / 0 of the added lines",
+          "theme": "guard unchanged (suite D18R1-THEME-1), 0 new hex / rgba literals in the added lines",
+          "export": "yes (fresh clone 4df4e42, expo export --platform android exit 0, 44 MB, publish v4 only)",
+          "frozen": "yes (yarn --frozen-lockfile exit 0, lockfile unchanged, tsc 0 + 0)",
+          "r137r4": "4 follow list+count yes (36) | 2 landing 2/2 yes | P4 5/5 fixed | server-read OQs named 2 (OQ-R137R4-1 / -2 -> P9-R11-R1 addendum A-1 / A-2; + OQ-D18R5-1 -> A-3) | seat taps not reproduced (36, 5/5)",
+          "cleanup": "D-LOCAL-HYGIENE-1: /c/jfb r5_653fb4d, r5_fee24c2, r5_4df4e42, d18r5-testenv-4df4e42, two fails-before trees and the intermediate APKs deleted; the final APK kept (logs/JFB_DELETED.txt)",
+          "packages_changed": "none"
+        },
+        "dependencies_added": "none",
+        "open_questions": [
+          "OQ-D18R5-1",
+          "OQ-D18R5-2",
+          "OQ-D18R5-3",
+          "OQ-D18R5-4",
+          "OQ-D18R5-5"
+        ],
+        "declared_deviations": 9,
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r5-20261104/TASK_RECORD_JF027_D18_R5.md",
+        "record_sha256": "6E6F18C348F4667CFA920CB5FC55FCC134BE7242CAAABA45601DA0C7CA338526",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r5-20261104/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "independent review 137-R5 (tiered: the repairs; reseal LEGACY_CHAIN_FINAL with FAIL 0) -> D-18-ACCEPT -> build 39",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-213"
       }
     },
     {
@@ -154487,6 +154559,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (P9-R11-R1 brief; D-R139-RATINGS; D-UNATTENDED-1; 0 sub-agents)",
       "reason": "JF027-P9-R11-R1 (P9 track, implementer, repair: review 139 R139-1 .. -4 and the Owner additions D-REVIEW-PROMPT-1 / D-COMMENTS-1 / D-FEED-GRAMMAR-1 v5, folded into 213 amended in place) at Platform p9-r10 8ba23413 (e0ceef8b + 4 commits, 0 sub-agents, no live key used); 213 EDE82C34 (applied nowhere); 207 - 212 frozen; fresh container; the 212 snapshot -> 213 R1 POSTIMAGE_OK, ledger 169, anon 52 / PUBLIC 0 / authenticated 559; the Storage-74 path 211 -> 212 -> 213 POSTIMAGE_OK; re-run blocked, REAPPLY ok, drift refused, 212 missing refused, catalogue unchanged each; section c plants storage / realtime / vendor_x / pgmq_public VENDOR_INFO, public / jf_rls refused; chain 0->213 169/0, c213 = s213; 213 suite 177/177 (31/80 on 212, 177/177 on Storage-74); battery 93 suites 0 regressions, 213 negatives 94/94; 028E 139/0 state:213 PASS; lock set 41 = measured; dry-run 14/14 none deployed; contracts 3 pre-existing only; 9 declared deviations; P9 node +p9-r11-r1 IMPLEMENTED · awaiting review 139-R1, node pointer REVIEW-139-R1 (binds 8ba23413); track, global, S and D pointers, G6, accepted heads and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–213."
+    },
+    {
+      "at": "2026-11-04T22:35:21.000Z",
+      "kind": "JF027_D18_R5_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-18-R5 brief; 0 sub-agents)",
+      "reason": "JF027-D-18-R5: repair of review 137-R4 (R137-R4-1..7; families COPY / FOLLOW / RETURN / P4 / TESTS / DEVICE / DEVICE-2 / DOC) at d12-mobile d12 67829c8b (0b0e90c + 8 commits, 0 sub-agents, not pushed; local stack Platform cc41c43a = 211-R2prime + 212-R1). Proof (counted once): unit d18r5 10/10 (components/d0/d18r5.test.mjs); fails-before 10/10 d18r5 rows fail on 0b0e90c (proofs/FAILS_BEFORE_D18R5.txt); 10/10 pass at the head; device rows DEVICE_RUN_12 on release APKs 653fb4d (a6d0fdcb...) / fee24c2 (8540115e...) / final 4df4e42 (b1084e2b..., no Maps key) against the local d18r0 stack at Platform cc41c43a (212-R1), API 36 + API 31: R137-R4-4 follow from the Event page -> Takip Ettiklerim row + Organizer badge + count 1 (36; DR4-150 PASS); R137-R4-2 the object reproduced (plain sign-in), fix 2/2 lands on Mesajlar (31; DR5-B8 PASS); R137-R4-1 FAIL on 653fb4d (cached failure) -> D18R5-DEVICE, FAIL on fee24c2 (decoder exhausted) -> D18R5-DEVICE-2, PASS on 4df4e42 both APIs; -3 / -5 / -6 / -7 PASS; OQ-R137R4-3 seat taps not reproduced 5/5 (36); every PASS decided on its screenshot; iOS not run; idle block declared NOT idle; suite 1487/1487 at 4df4e42 (117 files; 1477 + 10; archive +0; 1 declared legacy assertion edit D8-4b with before-copy) on a fresh clone per docs/TEST_ENV.md; ESLint errors 20 = 20, warnings 550 = 550, per-file growth 0 (whole tree, base 6464e24 = 0b0e90c code); locales 4/4 (5579 plural-folded keys each, 0 missing); emoji 0 locale values / 0 of the added lines; theme guard unchanged (suite D18R1-THEME-1), 0 new hex / rgba literals in the added lines. r137r4: 4 follow list+count yes (36) | 2 landing 2/2 yes | P4 5/5 fixed | server-read OQs named 2 (OQ-R137R4-1 / -2 -> P9-R11-R1 addendum A-1 / A-2; + OQ-D18R5-1 -> A-3) | seat taps not reproduced (36, 5/5). D-LOCAL-HYGIENE-1: /c/jfb r5_653fb4d, r5_fee24c2, r5_4df4e42, d18r5-testenv-4df4e42, two fails-before trees and the intermediate APKs deleted; the final APK kept (logs/JFB_DELETED.txt). 9 declared deviations, OQ-D18R5-1..5. New node D +d-18-r5, IMPLEMENTED · D-18 head (D-18-R5 on 0b0e90c) · awaiting review 137-R5, pointer REVIEW-137-R5; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-213."
     }
   ],
   "delegated_decision_policy": {
@@ -289219,6 +289301,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "P9-R11-R1 amended migration 213 in place (EDE82C34) at Platform p9-r10 8ba23413 (IMPLEMENTED · awaiting review 139-R1); P9 node pointer REVIEW-139-R1 (binds 8ba23413); track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r11-r1-20261104/TASK_RECORD_JF027_P9_R11_R1.md"
+    },
+    {
+      "at": "2026-11-04T22:35:21.000Z",
+      "previous": "JF027_P9_R11_R1_IMPLEMENTED_REVIEW_139_R1_NEXT_P_8ba23413",
+      "current": "JF027_P9_R11_R1_IMPLEMENTED_REVIEW_139_R1_NEXT_P_8ba23413",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-18-R5 implemented (Mobile d12-mobile d12 67829c8b; IMPLEMENTED · D-18 head (D-18-R5 on 0b0e90c) · awaiting review 137-R5; node pointer REVIEW-137-R5); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r5-20261104/TASK_RECORD_JF027_D18_R5.md"
     }
   ],
   "next_checkpoint": {
@@ -308495,5 +308585,6 @@
   "updated_at_before_20261104_review137r4": "2026-11-04T19:36:13.000Z",
   "execution_checkpoint_before_20261104_p9r11r1": "JF027_P9_R11_REVIEW139_REPAIR_REQUIRED_P_e0ceef8b",
   "checkpoint_evidence_before_20261104_p9r11r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review139-20261104/INDEPENDENT_REVIEW_139.md",
-  "updated_at_before_20261104_p9r11r1": "2026-11-04T20:17:43.000Z"
+  "updated_at_before_20261104_p9r11r1": "2026-11-04T20:17:43.000Z",
+  "updated_at_before_20261104_d_18_r5": "2026-11-04T21:55:39.000Z"
 }
