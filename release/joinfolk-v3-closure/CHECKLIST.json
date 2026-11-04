@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-04T13:20:07.000Z",
+  "updated_at": "2026-11-04T13:42:50.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34836,6 +34836,13 @@
           "status": "OPEN",
           "reason": "S-PW-R6a implemented (hotfix-class; Owner 2026-11-04 14:05; Web spw-b f21b7371 = 6ea8ac03 + 2 commits, not pushed): join-folk.com/account/delete is a signed-out request form on the public site (the account e-mail + a confirm box -> submit_account_deletion_request_v1 as anon, p_note null; received / already received / rate-limited / invalid e-mail / unavailable copy; tr / en / de / es; in SiteChrome with the legal footer; no third party); the app.join-folk.com signed-in flow only as a secondary link (no forward); tests: form submit mocked, locale keys 4/4, emoji 0, rendered x4 + the link (8/8; fails on 6ea8ac03); web 181/0 +1 skipped; S-PW node -> IMPLEMENTED · awaiting review 141, pointer REVIEW-141; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-212.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6a-20261104/TASK_RECORD_JF027_S_PW_R6A.md"
+        },
+        {
+          "at": "2026-11-04T13:42:50.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "S-PW-R6a ADDENDUM-1 implemented (Owner 2026-11-04 14:35; Web spw-b 3e6e15b2 = f21b7371 + 1 = 6ea8ac03 + 3 commits, not pushed): on any intake error but the rate limit (function not found, network, other) /account/delete shows the e-mail fallback: \"E-posta ile talep gönder\" = mailto support@ with the subject \"Hesap silme talebi\" and a body of the entered e-mail and the 30-day note, the address as selectable text with a copy button, the handled-by-e-mail line; 9 keys x tr/en/de/es; no third party; spwr6a 11/11 (fallback path mocked, mailto x4, fallback rendered x4; the new rows fail on f21b7371); web 184/0 +1 skipped; plus the re-encode of the cp1252 em dash f21b737 wrote in the client contract (DEV-SPWR6A-3); same node +s-pw-r6a, status IMPLEMENTED · awaiting review 141, pointer REVIEW-141 unchanged; the R6a row web head and record hash updated append-only; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-212.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6a-20261104/TASK_RECORD_JF027_S_PW_R6A.md"
         }
       ],
       "execution_subgates": [
@@ -55847,11 +55854,17 @@
         "pointer_before_20261104_spwr6a": "S-PW-R5-ACCEPT",
         "implemented_in_spwr6a_20261104_spwr6a": {
           "at": "2026-11-04T13:20:07.000Z",
-          "web_head": "f21b7371d3356dd63195bb5cd36d5bfe895cbd12",
+          "web_head": "3e6e15b2cb549a62bdf37cf9ac402880a42f3396",
           "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6a-20261104/TASK_RECORD_JF027_S_PW_R6A.md",
-          "record_sha256": "26AF70BF79047CFFD37E23C642E789F437CA00299234F3A46150341E07ECA2D3",
+          "record_sha256": "81B58797AE5C0C9576F6E2A54F71535D496B302FD10CAEB320F2C94ECAE9436E",
           "next": "REVIEW-141",
-          "see": "spw_r6a_20261104_spwr6a"
+          "see": "spw_r6a_20261104_spwr6a",
+          "web_head_before_20261104_spwr6a_add1": "f21b7371d3356dd63195bb5cd36d5bfe895cbd12",
+          "record_sha256_before_20261104_spwr6a_add1": "26AF70BF79047CFFD37E23C642E789F437CA00299234F3A46150341E07ECA2D3",
+          "addendum_1_20261104_spwr6a_add1": {
+            "at": "2026-11-04T13:42:50.000Z",
+            "see": "spw_r6a_add1_20261104_spwr6a_add1"
+          }
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -69158,12 +69171,18 @@
           "worktree": "C:/dev/joinfolk-worktrees/spw-web-b",
           "branch": "spw-b",
           "base": "6ea8ac031228a4ea9862024b453ed44062fc800a",
-          "head": "f21b7371d3356dd63195bb5cd36d5bfe895cbd12",
+          "head": "3e6e15b2cb549a62bdf37cf9ac402880a42f3396",
           "commits": [
             "6bfdfc197c42151dd9a647d7e2941f222b5849e8 SPWR6A-FORM",
-            "f21b7371d3356dd63195bb5cd36d5bfe895cbd12 SPWR6A-DOC"
+            "f21b7371d3356dd63195bb5cd36d5bfe895cbd12 SPWR6A-DOC",
+            "3e6e15b2cb549a62bdf37cf9ac402880a42f3396 SPWR6A-ADD1"
           ],
-          "pushed": false
+          "pushed": false,
+          "head_before_20261104_spwr6a_add1": "f21b7371d3356dd63195bb5cd36d5bfe895cbd12",
+          "commits_before_20261104_spwr6a_add1": [
+            "6bfdfc197c42151dd9a647d7e2941f222b5849e8 SPWR6A-FORM",
+            "f21b7371d3356dd63195bb5cd36d5bfe895cbd12 SPWR6A-DOC"
+          ]
         },
         "platform": "unchanged (consumes submit_account_deletion_request_v1, migration 205)",
         "mobile": "unchanged",
@@ -69196,10 +69215,63 @@
         ],
         "pointer_note": "track and global pointers unchanged (D-LEDGER-POINTERS-1); the S-PW node carries its own pointer",
         "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6a-20261104/TASK_RECORD_JF027_S_PW_R6A.md",
-        "record_sha256": "26AF70BF79047CFFD37E23C642E789F437CA00299234F3A46150341E07ECA2D3",
+        "record_sha256": "81B58797AE5C0C9576F6E2A54F71535D496B302FD10CAEB320F2C94ECAE9436E",
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6a-20261104/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
-        "review": "REVIEW-141 (review of the S-PW-R6a head f21b7371) next",
+        "review": "REVIEW-141 (review of the S-PW-R6a head 3e6e15b2) next",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-212",
+        "record_sha256_before_20261104_spwr6a_add1": "26AF70BF79047CFFD37E23C642E789F437CA00299234F3A46150341E07ECA2D3",
+        "review_before_20261104_spwr6a_add1": "REVIEW-141 (review of the S-PW-R6a head f21b7371) next",
+        "addendum_1_20261104_spwr6a_add1": {
+          "at": "2026-11-04T13:42:50.000Z",
+          "see": "spw_r6a_add1_20261104_spwr6a_add1"
+        }
+      },
+      "spw_r6a_add1_20261104_spwr6a_add1": {
+        "at": "2026-11-04T13:42:50.000Z",
+        "date": "2026-11-04",
+        "packet": "JF027-S-PW-R6a ADDENDUM-1 (S-PW track, Web; the e-mail fallback of /account/delete)",
+        "node": "+s-pw-r6a (same node; no new node segment)",
+        "implementer": "one AI session, 0 sub-agents",
+        "brief": "the Owner message 2026-11-04 14:35 (no brief file; quoted verbatim in the record section 7)",
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/spw-web-b",
+          "branch": "spw-b",
+          "base": "6ea8ac031228a4ea9862024b453ed44062fc800a",
+          "previous_head": "f21b7371d3356dd63195bb5cd36d5bfe895cbd12",
+          "head": "3e6e15b2cb549a62bdf37cf9ac402880a42f3396",
+          "commits": [
+            "6bfdfc197c42151dd9a647d7e2941f222b5849e8 SPWR6A-FORM",
+            "f21b7371d3356dd63195bb5cd36d5bfe895cbd12 SPWR6A-DOC",
+            "3e6e15b2cb549a62bdf37cf9ac402880a42f3396 SPWR6A-ADD1"
+          ],
+          "pushed": false
+        },
+        "platform": "unchanged",
+        "mobile": "unchanged",
+        "proof": {
+          "spwr6a_test": "11/11",
+          "fails_before_f21b737": "fails (export buildDeletionMailto missing)",
+          "web_suite": "185 / 184 pass / 0 fail / 1 skipped",
+          "web_typecheck": "rc 0",
+          "web_build": "rc 0",
+          "guards_emoji_refshape_prodref": "7/7",
+          "not_run": "live stack / browser walk, dashboard vitest, Lighthouse (declared)"
+        },
+        "declared_deviations": [
+          "DEV-SPWR6A-T2 own test key count 17 -> 26",
+          "DEV-SPWR6A-3 f21b737 client-contract em dash re-encoded (cp1252 0x97 -> UTF-8)"
+        ],
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6a-20261104/TASK_RECORD_JF027_S_PW_R6A.md",
+        "record_sha256": "81B58797AE5C0C9576F6E2A54F71535D496B302FD10CAEB320F2C94ECAE9436E",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6a-20261104/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "0D9FA72DD3D1F723C7D3056C6C52423BBAD57FD2771B80969B67D91002381602 (the bridge re-issue; the ledger_add1/ copies of this write are outside it)",
+        "bridge": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6a-20261104/BRIDGE_SPW_R6A.txt",
+        "bridge_sha256": "BDC17472D1722E08B41D267D8A4CEA616D55DE775B43A75C01E0ABE328C38419",
+        "review": "REVIEW-141 (review of the S-PW-R6a head 3e6e15b2) next",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -153749,6 +153821,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (Owner message 2026-11-04 14:05, S-PW-R6a hotfix-class; 0 sub-agents)",
       "reason": "S-PW-R6a implemented (hotfix-class; Owner 2026-11-04 14:05; Web spw-b f21b7371 = 6ea8ac03 + 2 commits, not pushed): join-folk.com/account/delete is a signed-out request form on the public site (the account e-mail + a confirm box -> submit_account_deletion_request_v1 as anon, p_note null; received / already received / rate-limited / invalid e-mail / unavailable copy; tr / en / de / es; in SiteChrome with the legal footer; no third party); the app.join-folk.com signed-in flow only as a secondary link (no forward); tests: form submit mocked, locale keys 4/4, emoji 0, rendered x4 + the link (8/8; fails on 6ea8ac03); web 181/0 +1 skipped; S-PW node -> IMPLEMENTED · awaiting review 141, pointer REVIEW-141; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-212."
+    },
+    {
+      "at": "2026-11-04T13:42:50.000Z",
+      "kind": "JF027_SPW_R6A_ADD1_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (Owner messages 2026-11-04 14:35 ADDENDUM-1 and the ledger-row instruction; 0 sub-agents)",
+      "reason": "S-PW-R6a ADDENDUM-1 implemented (Owner 2026-11-04 14:35; Web spw-b 3e6e15b2 = f21b7371 + 1 = 6ea8ac03 + 3 commits, not pushed): on any intake error but the rate limit (function not found, network, other) /account/delete shows the e-mail fallback: \"E-posta ile talep gönder\" = mailto support@ with the subject \"Hesap silme talebi\" and a body of the entered e-mail and the 30-day note, the address as selectable text with a copy button, the handled-by-e-mail line; 9 keys x tr/en/de/es; no third party; spwr6a 11/11 (fallback path mocked, mailto x4, fallback rendered x4; the new rows fail on f21b7371); web 184/0 +1 skipped; plus the re-encode of the cp1252 em dash f21b737 wrote in the client contract (DEV-SPWR6A-3); same node +s-pw-r6a, status IMPLEMENTED · awaiting review 141, pointer REVIEW-141 unchanged; the R6a row web head and record hash updated append-only; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-212."
     }
   ],
   "delegated_decision_policy": {
@@ -288411,6 +288493,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "S-PW-R6a (Web spw-b f21b7371, IMPLEMENTED · awaiting review 141; S-PW node pointer REVIEW-141); the accepted Web head, execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6a-20261104/TASK_RECORD_JF027_S_PW_R6A.md"
+    },
+    {
+      "at": "2026-11-04T13:42:50.000Z",
+      "previous": "JF027_SPW_R5R1_REVIEW135R1_PASS_AWAITING_OWNER_ACCEPTANCE_W_6ea8ac03",
+      "current": "JF027_SPW_R5R1_REVIEW135R1_PASS_AWAITING_OWNER_ACCEPTANCE_W_6ea8ac03",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "S-PW-R6a ADDENDUM-1 (Web spw-b 3e6e15b2 = f21b7371 + 1, IMPLEMENTED · awaiting review 141; S-PW node pointer REVIEW-141 unchanged); the accepted Web head, execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6a-20261104/TASK_RECORD_JF027_S_PW_R6A.md"
     }
   ],
   "next_checkpoint": {
@@ -307674,5 +307764,6 @@
   "updated_at_before_20261104_review137r2": "2026-11-03T23:05:43.000Z",
   "updated_at_before_20261104_d_18_r3": "2026-11-04T04:00:00.000Z",
   "updated_at_before_20261104_review137r3": "2026-11-04T07:51:18.000Z",
-  "updated_at_before_20261104_spwr6a": "2026-11-04T12:08:47.000Z"
+  "updated_at_before_20261104_spwr6a": "2026-11-04T12:08:47.000Z",
+  "updated_at_before_20261104_spwr6a_add1": "2026-11-04T13:20:07.000Z"
 }

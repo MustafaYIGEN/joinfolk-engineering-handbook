@@ -6151,3 +6151,10 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Proof: spwr6a 8/8 (form submit mocked, locale keys 4/4, emoji 0, rendered x4 + the link; fails on 6ea8ac03); web 181/0 +1 skipped; typecheck / build rc 0; guards 7/7; dashboard node 691/692 (the known RELEASE_ROOT row).
 - Open: OQ-SPWR6A-1 (205 not in production: failure copy + support@ until Packet C), OQ-SPWR6A-2 (dashboard signed-out mailto unchanged). Next for S-PW: REVIEW-141. Track / global pointers unchanged.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6a-20261104/TASK_RECORD_JF027_S_PW_R6A.md (SHA-256 26AF70BF79047CFFD37E23C642E789F437CA00299234F3A46150341E07ECA2D3). PRODUCTION NOT_APPLIED for migrations 121-212.
+
+# HANDOFF - JF-CLOSE-027 S-PW-R6a ADDENDUM-1 implemented (S-PW track, Web; the /account/delete e-mail fallback, 2026-11-04)
+
+- Web spw-b 3e6e15b2 = f21b7371 + 1 (SPWR6A-ADD1) = 6ea8ac03 + 3 commits (0 sub-agents; not pushed). Same node +s-pw-r6a; status and pointer REVIEW-141 unchanged.
+- Delivered: on any intake error but the rate limit, the e-mail fallback (mailto support@, subject "Hesap silme talebi", body with the entered e-mail and the 30-day note; selectable address + copy button; tr/en/de/es); the f21b737 client-contract em dash re-encoded to UTF-8.
+- Proof: spwr6a 11/11 (the new rows fail on f21b7371); web 184/0 +1 skipped; typecheck / build rc 0; guards 7/7.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6a-20261104/TASK_RECORD_JF027_S_PW_R6A.md (SHA-256 81B58797AE5C0C9576F6E2A54F71535D496B302FD10CAEB320F2C94ECAE9436E; section 7). PRODUCTION NOT_APPLIED for migrations 121-212.
