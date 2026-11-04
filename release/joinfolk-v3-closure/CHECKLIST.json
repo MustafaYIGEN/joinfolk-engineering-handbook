@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-04T13:42:50.000Z",
+  "updated_at": "2026-11-04T14:11:13.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34843,6 +34843,13 @@
           "status": "OPEN",
           "reason": "S-PW-R6a ADDENDUM-1 implemented (Owner 2026-11-04 14:35; Web spw-b 3e6e15b2 = f21b7371 + 1 = 6ea8ac03 + 3 commits, not pushed): on any intake error but the rate limit (function not found, network, other) /account/delete shows the e-mail fallback: \"E-posta ile talep gönder\" = mailto support@ with the subject \"Hesap silme talebi\" and a body of the entered e-mail and the 30-day note, the address as selectable text with a copy button, the handled-by-e-mail line; 9 keys x tr/en/de/es; no third party; spwr6a 11/11 (fallback path mocked, mailto x4, fallback rendered x4; the new rows fail on f21b7371); web 184/0 +1 skipped; plus the re-encode of the cp1252 em dash f21b737 wrote in the client contract (DEV-SPWR6A-3); same node +s-pw-r6a, status IMPLEMENTED · awaiting review 141, pointer REVIEW-141 unchanged; the R6a row web head and record hash updated append-only; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-212.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6a-20261104/TASK_RECORD_JF027_S_PW_R6A.md"
+        },
+        {
+          "at": "2026-11-04T14:11:13.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-OPS-WEB-PUBLIC-1 (0 sub-agents; stops: production Cloudflare env file missing, then the account id short, then the R6a intake RPC absent on production -> Owner ADDENDUM-1 mailto fallback, then the W entity page functions need migrations 144 / 207 -> Owner \"legal-only split\"): Web spw-b 3e6e15b2cb549a62bdf37cf9ac402880a42f3396 built with the production public env (tsc 0, web 183/0 +2 skipped, LEGAL GATE PASSED 17 files, emoji 0 in app code, third-party 0; assetlinks placeholder not published) and uploaded to Pages joinfolk-web (preview deployment 67a3f938); router joinfolk-public-router-v1 version 1dd237bb (V2-R5A: MARKETING_404 + /.well-known -> W, /assets W then RC-B, /{lang}/legal 301, entity pages RC-B, / Vercel) deployed 100% at 2026-11-04T14:05:16Z; live smoke 33/33, /account/delete shows the e-mail fallback, Lighthouse live /privacy/app 97/100/100/100. Rollback: router joinfolk-public-router-v1 version 1ff4d1c7-47c1-440d-8121-ff7ed11d07f4 (deployment 4230a18a-eb03-494c-8324-57ad5fa492bc, 2026-09-16; MARKETING_ORIGIN https://joinfolk-platform-web.vercel.app, PUBLIC_WEB_ORIGIN https://daa738ca.joinfolk-web.pages.dev, ROUTER_RELEASE_ID PUBLIC-CUTOVER-V1-RC-D-FINAL; script sha256 2939be1b0c6c7187c9a3545f061f5bda5aec48a7978037494bcf1aacefa546de): wrangler versions deploy <that id>@100%. S-DE-E node +ops-web-public-1; PRODUCTION NOT_APPLIED for migrations 121–212.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-public-1-20261104/OPS_WEB_PUBLIC_1.md"
         }
       ],
       "execution_subgates": [
@@ -61372,7 +61379,7 @@
         "accepted_in_20261027_records_2b": "ACCEPTED (Owner) with P9 + R1..R4 and addenda at Platform p9 0619e58a (D-P9-OWNER-ACCEPTANCE); see p9_platform_20261024_records_1/p9-accept; this entry's status leaf is history (left as written)"
       },
       "s_de_e_20261027_records_2b": {
-        "node": "S-DE-E +done +ops-207 +ops-208 +ops-semipro +ops-209 +ops-210 +ops-211 +ops-211-212 +ops-functions-1",
+        "node": "S-DE-E +done +ops-207 +ops-208 +ops-semipro +ops-209 +ops-210 +ops-211 +ops-211-212 +ops-functions-1 +ops-web-public-1",
         "status": "DONE (Owner) · staging 212 · cc41c43a (functions cc41c43a; geocode provider check FAILED, OQ-OPSF-2)",
         "pointer": "STORE-READY",
         "at": "2026-10-27T13:42:46.000Z",
@@ -61807,6 +61814,39 @@
           "evidence_id": "EV-JF027-OPS-FUNCTIONS-1-20261103",
           "pointers": "unchanged (P9 node, track / global pointers)",
           "production_touched": "NO",
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–212"
+        },
+        "node_before_20261104_ops_web_public_1": "S-DE-E +done +ops-207 +ops-208 +ops-semipro +ops-209 +ops-210 +ops-211 +ops-211-212 +ops-functions-1",
+        "ops_web_public_1": {
+          "at": "2026-11-04T14:11:13.000Z",
+          "date": "2026-11-04",
+          "outcome": "DONE as the legal-only split (Owner choice after STOP 3): join-folk.com legal pages, /support, /account/delete (e-mail fallback) and /.well-known served by the S-PW-R6a build; entity pages, / and /auth/* on their previous upstreams",
+          "packet": "JF027-OPS-WEB-PUBLIC-1 (OPS, Web production, public site only; D-WEB-PUBLIC-EARLY-1)",
+          "brief": "C:/dev/jf-briefs/OPS-WEB-PUBLIC-1.md (sha256 B71E28C15DDC02057A5F1B1095CF35EADCF1F448950F2D4016EB22473D3FC66B)",
+          "owner_instructions": "chat 2026-11-04: object S-PW-R6a 3e6e15b; ADDENDUM-1 mailto fallback resolves the intake STOP (205 absent on production); router V2 / ROUTER_RELEASE_ID PUBLIC-CUTOVER-V2-R5A; marketing / stays on Vercel; then \"legal-only split\" (STOP 3)",
+          "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT); production Cloudflare credentials by name (CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID)",
+          "stops": [
+            "web.env.production missing (first run)",
+            "CLOUDFLARE_ACCOUNT_ID 31 characters (fixed by the Owner)",
+            "R6a intake RPC submit_account_deletion_request_v1 = migration 205, absent on production (Owner: ADDENDUM-1, 3e6e15b)",
+            "STOP 3: W page functions get_public_identity_surface_v2 (migration 144) / get_public_venue_surface_v3 (207) -> 502 on production (Owner: legal-only split)"
+          ],
+          "web_source": "spw-b 3e6e15b2cb549a62bdf37cf9ac402880a42f3396 = 6ea8ac0 + 6bfdfc1 + f21b737 + 3e6e15b (clean clone, deleted)",
+          "gates": "tsc 0; web 185 = 183 pass / 0 fail / 2 skipped; build:publish LEGAL GATE PASSED 17 files; legal v2 tr/de/en/es real text; emoji 0 in app code; external src/href 0; dist list sha256 a0a307789999e175dfb9e70702cd8b850147ace2a8509d31fae3729982070499; assetlinks placeholder removed (not published), AASA kept",
+          "deploy": "Pages joinfolk-web branch ops-web-public-1 -> deployment 67a3f938 (https://67a3f938.joinfolk-web.pages.dev); router joinfolk-public-router-v1 version 1dd237bb-21d0-4d75-a798-2f32c3b3df2f (W_ORIGIN = that deployment; MARKETING_ORIGIN, PUBLIC_WEB_ORIGIN unchanged) deployed 100% at 2026-11-04T14:05:16Z",
+          "rollback": "router joinfolk-public-router-v1 version 1ff4d1c7-47c1-440d-8121-ff7ed11d07f4 (deployment 4230a18a-eb03-494c-8324-57ad5fa492bc, 2026-09-16; MARKETING_ORIGIN https://joinfolk-platform-web.vercel.app, PUBLIC_WEB_ORIGIN https://daa738ca.joinfolk-web.pages.dev, ROUTER_RELEASE_ID PUBLIC-CUTOVER-V1-RC-D-FINAL; script sha256 2939be1b0c6c7187c9a3545f061f5bda5aec48a7978037494bcf1aacefa546de): wrangler versions deploy <that id>@100%",
+          "smoke": "live 33/33: privacy/app 4/4, privacy, terms, imprint, organizer-terms (coming-soon page), support, account/delete 200 from W (browser submit -> e-mail fallback, mailto support@join-folk.com); AASA 200 application/json; assetlinks 404; /tr/{privacy,terms,support,account-deletion} 301 -> W ?lang=tr (privacy -> /privacy/app); /organizers /venue /u unknown -> 404 (RC-B, no 5xx); /e RC-B; /assets W then RC-B both 200; /, /login, /auth/* Vercel 200; www 308; app.join-folk.com/login 200; no third-party origin",
+          "lighthouse": "live /privacy/app?lang=en perf 97 / a11y 100 / best 100 / SEO 100; router preview /privacy/app 97/100, /account/delete 92/100, /terms 99/100",
+          "not_done": "entity pages /e /u /organizers /venue, / and the auth bridge stay on RC-B / Vercel until production has 144 / 207 and Packet C; assetlinks waits for the release fingerprint (MI-14); PC-AUTH-1 not done",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-public-1-20261104/OPS_WEB_PUBLIC_1.md",
+          "record_sha256": "5AD3223A033DACA5326991CBFC04F294F2FFF2793DB579C6329D62A009BAA106",
+          "hosting_state": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-public-1-20261104/WEB_HOSTING_STATE.md",
+          "hosting_state_sha256": "6D13BA6BA6217A63AC76D053F8947B2DEC4B00E048D3C3BC243BB43AC29CCCA5",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-public-1-20261104/SHA256_EVIDENCE.txt",
+          "evidence_sha256": "written after this ledger write (hash in the bridge)",
+          "evidence_id": "EV-JF027-OPS-WEB-PUBLIC-1-20261104",
+          "pointers": "unchanged (S-DE-E status, AE scope, track / global pointers)",
+          "production_touched": "Web: yes (Cloudflare Pages joinfolk-web preview deployment + router version); Supabase: NO (anon reads only)",
           "production": "PRODUCTION NOT_APPLIED for migrations 121–212"
         }
       },
@@ -153831,6 +153871,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (Owner messages 2026-11-04 14:35 ADDENDUM-1 and the ledger-row instruction; 0 sub-agents)",
       "reason": "S-PW-R6a ADDENDUM-1 implemented (Owner 2026-11-04 14:35; Web spw-b 3e6e15b2 = f21b7371 + 1 = 6ea8ac03 + 3 commits, not pushed): on any intake error but the rate limit (function not found, network, other) /account/delete shows the e-mail fallback: \"E-posta ile talep gönder\" = mailto support@ with the subject \"Hesap silme talebi\" and a body of the entered e-mail and the 30-day note, the address as selectable text with a copy button, the handled-by-e-mail line; 9 keys x tr/en/de/es; no third party; spwr6a 11/11 (fallback path mocked, mailto x4, fallback rendered x4; the new rows fail on f21b7371); web 184/0 +1 skipped; plus the re-encode of the cp1252 em dash f21b737 wrote in the client contract (DEV-SPWR6A-3); same node +s-pw-r6a, status IMPLEMENTED · awaiting review 141, pointer REVIEW-141 unchanged; the R6a row web head and record hash updated append-only; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121-212."
+    },
+    {
+      "at": "2026-11-04T14:11:13.000Z",
+      "kind": "JF027_OPS_WEB_PUBLIC_1_DONE",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER (OPS-WEB-PUBLIC-1 brief + chat resume instructions + \"legal-only split\") + IMPLEMENTER (0 sub-agents)",
+      "reason": "JF027-OPS-WEB-PUBLIC-1 (0 sub-agents; stops: production Cloudflare env file missing, then the account id short, then the R6a intake RPC absent on production -> Owner ADDENDUM-1 mailto fallback, then the W entity page functions need migrations 144 / 207 -> Owner \"legal-only split\"): Web spw-b 3e6e15b2cb549a62bdf37cf9ac402880a42f3396 built with the production public env (tsc 0, web 183/0 +2 skipped, LEGAL GATE PASSED 17 files, emoji 0 in app code, third-party 0; assetlinks placeholder not published) and uploaded to Pages joinfolk-web (preview deployment 67a3f938); router joinfolk-public-router-v1 version 1dd237bb (V2-R5A: MARKETING_404 + /.well-known -> W, /assets W then RC-B, /{lang}/legal 301, entity pages RC-B, / Vercel) deployed 100% at 2026-11-04T14:05:16Z; live smoke 33/33, /account/delete shows the e-mail fallback, Lighthouse live /privacy/app 97/100/100/100. Rollback: router joinfolk-public-router-v1 version 1ff4d1c7-47c1-440d-8121-ff7ed11d07f4 (deployment 4230a18a-eb03-494c-8324-57ad5fa492bc, 2026-09-16; MARKETING_ORIGIN https://joinfolk-platform-web.vercel.app, PUBLIC_WEB_ORIGIN https://daa738ca.joinfolk-web.pages.dev, ROUTER_RELEASE_ID PUBLIC-CUTOVER-V1-RC-D-FINAL; script sha256 2939be1b0c6c7187c9a3545f061f5bda5aec48a7978037494bcf1aacefa546de): wrangler versions deploy <that id>@100%. S-DE-E node +ops-web-public-1; PRODUCTION NOT_APPLIED for migrations 121–212."
     }
   ],
   "delegated_decision_policy": {
@@ -307765,5 +307815,6 @@
   "updated_at_before_20261104_d_18_r3": "2026-11-04T04:00:00.000Z",
   "updated_at_before_20261104_review137r3": "2026-11-04T07:51:18.000Z",
   "updated_at_before_20261104_spwr6a": "2026-11-04T12:08:47.000Z",
-  "updated_at_before_20261104_spwr6a_add1": "2026-11-04T13:20:07.000Z"
+  "updated_at_before_20261104_spwr6a_add1": "2026-11-04T13:20:07.000Z",
+  "updated_at_before_20261104_ops_web_public_1": "2026-11-04T13:42:50.000Z"
 }

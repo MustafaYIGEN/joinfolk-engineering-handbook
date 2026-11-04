@@ -6158,3 +6158,11 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Delivered: on any intake error but the rate limit, the e-mail fallback (mailto support@, subject "Hesap silme talebi", body with the entered e-mail and the 30-day note; selectable address + copy button; tr/en/de/es); the f21b737 client-contract em dash re-encoded to UTF-8.
 - Proof: spwr6a 11/11 (the new rows fail on f21b7371); web 184/0 +1 skipped; typecheck / build rc 0; guards 7/7.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6a-20261104/TASK_RECORD_JF027_S_PW_R6A.md (SHA-256 81B58797AE5C0C9576F6E2A54F71535D496B302FD10CAEB320F2C94ECAE9436E; section 7). PRODUCTION NOT_APPLIED for migrations 121-212.
+
+# HANDOFF - JF-CLOSE-027 OPS-WEB-PUBLIC-1: join-folk.com legal pages live from S-PW-R6a 3e6e15b (OPS track, 2026-11-04)
+
+- Live (router PUBLIC-CUTOVER-V2-R5A): /privacy/app (tr/de/en/es v2), /privacy, /terms, /imprint, /organizer-terms, /support, /account/delete (e-mail fallback on production), /.well-known (AASA as JSON; assetlinks not published).
+- Not moved: /e /u /organizers /venue (RC-B; W needs migrations 144 / 207 on production), / and /auth/* (Vercel). The store forms can name join-folk.com/privacy/app, /terms, /support and /account/delete.
+- Rollback: router version 1ff4d1c7-47c1-440d-8121-ff7ed11d07f4 at 100% (see the record).
+- Next: Owner — PC-AUTH-1 allow-list, release fingerprint for assetlinks (MI-14); the entity pages move with Packet C (144 / 207 on production).
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-public-1-20261104/OPS_WEB_PUBLIC_1.md (SHA-256 5AD3223A033DACA5326991CBFC04F294F2FFF2793DB579C6329D62A009BAA106). Production Supabase touched: NO. PRODUCTION NOT_APPLIED for migrations 121–212.
