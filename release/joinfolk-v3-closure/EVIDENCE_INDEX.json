@@ -86424,6 +86424,29 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; DEVICE_RUN_10 rows on release APKs e5afbe0 / final 240c552 (no Google Maps key) against a local 212-R1 stack, API 36 + API 31; server halves of R137-R2-5 / -6 = Platform P9-R11; DR2-28 ACCEPTED-FAIL; Owner-walk rows and iOS not run; declared test edits in CHAIN_ATTRIBUTION_D18R3.md; PRODUCTION NOT_APPLIED for migrations 121-212"
+    },
+    {
+      "evidence_id": "EV-JF027-D18-REVIEW137R3-20261104",
+      "class": "INDEPENDENT_REVIEW+OWN_FRESH_STACK+RELEASE_APK_ROWS_API36_API31+PCAP+REQUEST_RESPONSE_CAPTURE+STATIC+LEDGER_DRYRUN_CHECK+LEGACY_CHAIN_FINAL",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-r3-20261104/INDEPENDENT_REVIEW_137_R3.md",
+      "sha256": "8CFC162B1813C68251B1092811B9A5C547D0D930E308A3BE54E3C1095CC83402",
+      "observed_at": "2026-11-04T12:08:47.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-r3-20261104/scripts (stack/lib.sh, stack/chain_r137r3.sh, stack/copy_src.sh, stack/world_r137r3.sh, stack/stack_up.sh, stack/gateway_r137r3.mjs, static_suite_r137r3.sh, build_apk_r137r3.sh, emu.sh, gw.sh, gw_stop.ps1, dev.py, d.sh, signin.sh, as.sh, loc.sh, row.sh, home.sh, sheet.py, scrollread.sh, kb.sh, kblow.sh, railmeasure.sh, rpc_as.sh, plant_arrival_r137r3.sh, dark_scan_r137r3.mjs, static_r137r3.py, eslint_delta_r137r3.js, contracts_r137r3.py, device_run_r137r3.py, ledger_r137r3.py dryrun then live)",
+      "exit_code": 0,
+      "scope": "the D-18 head Mobile d12 e8eb3a2 in the reviewer clone C:/dev/jf-review-137r3 (emptied at the end); own disposable stack r137r3-* (stopped, not removed); Platform read only (git archive cc41c43a)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_137_R3.md": "8009E4E6673FCA83B18F97B7042218182C78D7B1EC07EBEA6D4AC4A3C924323D",
+        "VERDICT_R137_R3.json": "4A442B75B693FBB950FDDC6D95847623494F0D43493ACB24C940D2C03756C5E1",
+        "DEVICE_RUN_R137_R3.md": "F64D9CB56C359C46C9C216CFE0A5DE30ECA74935520A247392B7E32FC02DFD92",
+        "LEGACY_PROGRESS.md": "C5A95839AE7FA1A3429E0C90D8580B4A10245153FCA56735B21B9A5D8DE47F1D",
+        "LEGACY_CHAIN_FINAL.md": "89EE4B6EA824327E9718AD087CFC199C9149E0ADE7F91B8A4FFFDB1520E07C20",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "release-APK rows against the reviewer's local stack (local-test env, no Maps key, no Realtime, no payment provider, no Stream, no Edge Functions); legacy chain NOT RUN 9 (OQ-R137R3-2); 39 rows OW-RIG (Owner walk); no tickets in supabase_realtime; no Web auth callback"
     }
   ],
   "source_references": [
@@ -86916,7 +86939,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_SPW_R5R1_REVIEW135R1_PASS_AWAITING_OWNER_ACCEPTANCE_W_6ea8ac03",
-  "updated_at": "2026-11-04T07:51:18.000Z",
+  "updated_at": "2026-11-04T12:08:47.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -87337,5 +87360,6 @@
   "updated_at_before_20261103_review137r1": "2026-11-03T16:28:50.000Z",
   "updated_at_before_20261103_d_18_r2": "2026-11-03T20:20:00.000Z",
   "updated_at_before_20261104_review137r2": "2026-11-03T23:05:43.000Z",
-  "updated_at_before_20261104_d_18_r3": "2026-11-04T04:00:00.000Z"
+  "updated_at_before_20261104_d_18_r3": "2026-11-04T04:00:00.000Z",
+  "updated_at_before_20261104_review137r3": "2026-11-04T07:51:18.000Z"
 }
