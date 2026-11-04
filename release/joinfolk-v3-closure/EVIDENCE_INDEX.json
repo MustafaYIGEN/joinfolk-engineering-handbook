@@ -86447,6 +86447,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "release-APK rows against the reviewer's local stack (local-test env, no Maps key, no Realtime, no payment provider, no Stream, no Edge Functions); legacy chain NOT RUN 9 (OQ-R137R3-2); 39 rows OW-RIG (Owner walk); no tickets in supabase_realtime; no Web auth callback"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R6A-20261104",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6a-20261104/TASK_RECORD_JF027_S_PW_R6A.md",
+      "sha256": "26AF70BF79047CFFD37E23C642E789F437CA00299234F3A46150341E07ECA2D3",
+      "observed_at": "2026-11-04T13:20:07.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "web: node --test src/lib/spwr6a-account-delete.test.mjs; npm test; npm run typecheck; dashboard: npm run test:node; node --test spwr5r1-emoji-code / spwr5r1-ref-shape / prod-ref-guard",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R6a (Web spw-b f21b7371 = 6ea8ac03 + 2 commits; /account/delete signed-out request form)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R6A.md": "26AF70BF79047CFFD37E23C642E789F437CA00299234F3A46150341E07ECA2D3",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "RPC mocked and the page rendered server-side; no live stack / browser walk; dashboard node row analytics-r4-cross-surface-contract needs JOINFOLK_PLATFORM_RELEASE_ROOT; PRODUCTION NOT_APPLIED for migrations 121-212"
     }
   ],
   "source_references": [
@@ -86939,7 +86958,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_SPW_R5R1_REVIEW135R1_PASS_AWAITING_OWNER_ACCEPTANCE_W_6ea8ac03",
-  "updated_at": "2026-11-04T12:08:47.000Z",
+  "updated_at": "2026-11-04T13:20:07.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -87361,5 +87380,6 @@
   "updated_at_before_20261103_d_18_r2": "2026-11-03T20:20:00.000Z",
   "updated_at_before_20261104_review137r2": "2026-11-03T23:05:43.000Z",
   "updated_at_before_20261104_d_18_r3": "2026-11-04T04:00:00.000Z",
-  "updated_at_before_20261104_review137r3": "2026-11-04T07:51:18.000Z"
+  "updated_at_before_20261104_review137r3": "2026-11-04T07:51:18.000Z",
+  "updated_at_before_20261104_spwr6a": "2026-11-04T12:08:47.000Z"
 }
