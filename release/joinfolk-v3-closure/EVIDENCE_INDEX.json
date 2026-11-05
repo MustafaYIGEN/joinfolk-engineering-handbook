@@ -86729,6 +86729,25 @@
         "BRIDGE_P9_R11_R2.txt": "the bridge, kept in the evidence folder"
       },
       "limitations": "implementer self-check; review 139-R2 (tiered) follows; local disposable container only (p9r11r2-db 127.0.0.1:59615, re-created fresh for the proof); no Edge Function changed or deployed (dry-run only); no live Stripe key; no Google key value; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–213"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R6A-CS-20261105",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/spw-r6a-20261105/TASK_RECORD_JF027_SPW_R6A.md",
+      "sha256": "67561DFFC6A71E90B4468308ED0AAC17FDA43FFFECED86FDDF6D2B46FDD38BF1",
+      "observed_at": "2026-11-05T12:07:37.000Z",
+      "status": "DEPLOYED",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "web: npm test / typecheck; clean clone: npm ci / typecheck / test / build:publish (production public env); wrangler@4.157.0 pages dev (local) + pages deploy (joinfolk-web, branch spw-r6a-child-safety); versions upload + versions deploy (joinfolk-public-router-v1, router/); curl smoke; Chrome browser check; lighthouse@13.5.0; ledger_spwr6a_cs.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R6a (2026-11-05): /safety/child-safety live from Web spw-b c416bb8b (deployed 808b6ecf)",
+      "verdict": "DEPLOYED (public legal page)",
+      "files": {
+        "TASK_RECORD_JF027_SPW_R6A.md": "67561DFFC6A71E90B4468308ED0AAC17FDA43FFFECED86FDDF6D2B46FDD38BF1",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check, no independent review; the Play Console entry is the Owner's; PRODUCTION NOT_APPLIED for migrations 121–213"
     }
   ],
   "source_references": [
@@ -87221,7 +87240,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R11_R2_IMPLEMENTED_REVIEW_139_R2_NEXT_P_db3ebef5",
-  "updated_at": "2026-11-05T04:28:02.000Z",
+  "updated_at": "2026-11-05T12:07:37.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -87662,5 +87681,6 @@
   "updated_at_before_20261105_d18_accept": "2026-11-05T01:57:10.000Z",
   "updated_at_before_20261105_build_39": "2026-11-05T03:13:49.000Z",
   "updated_at_before_20261105_p9r11r2": "2026-11-05T03:52:44.000Z",
-  "execution_checkpoint_before_20261105_p9r11r2": "JF027_P9_R11_R1_REVIEW139_R1_REPAIR_REQUIRED_P_8ba23413"
+  "execution_checkpoint_before_20261105_p9r11r2": "JF027_P9_R11_R1_REVIEW139_R1_REPAIR_REQUIRED_P_8ba23413",
+  "updated_at_before_20261105_spwr6a_cs": "2026-11-05T04:28:02.000Z"
 }

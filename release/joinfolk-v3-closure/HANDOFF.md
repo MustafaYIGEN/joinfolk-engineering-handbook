@@ -6266,3 +6266,10 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Proof: fresh container; the 212 snapshot -> 213 R2 POSTIMAGE_OK, ledger 169, anon 52 / PUBLIC 0 / authenticated 561; the Storage-74 path 211 -> 212 -> 213 POSTIMAGE_OK; re-run blocked, REAPPLY ok, drift refused, 212 missing refused, catalogue unchanged each; section c plants storage / realtime / vendor_x / pgmq_public VENDOR_INFO, public / jf_rls refused; chain 0->213 169/0, c213 = s213; 213 suite 244/244 (51/175 on 212, 244/244 on Storage-74); battery 93 suites 0 regressions, 213 negatives 121/121; 028E 139/0 state:213 PASS; lock set 41 = R1; dry-run 14/14 none deployed; contracts 3 pre-existing only.
 - 9 declared deviations (see the record). Review 139-R2 (tiered) binds db3ebef5; then P9-R11-ACCEPT; then OPS-213.
 - P9 -> IMPLEMENTED · awaiting review 139-R2; node pointer REVIEW-139-R2; track / global / S / D pointers, G6, accepted heads unchanged. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r11-r2-20261105/TASK_RECORD_JF027_P9_R11_R2.md (SHA-256 A2E904425DB964E51147B8ED11F2CF9CF6EDE60CC6E4DCA886FF811F2012B483). PRODUCTION NOT_APPLIED for migrations 121–213.
+
+# HANDOFF - JF-CLOSE-027 S-PW-R6a: Child Safety Standards page live (S track, 2026-11-05)
+
+- Live: https://join-folk.com/safety/child-safety (?lang=tr|en|de|es; version 05.11.2026); footer link "Çocuk güvenliği" on every public-site page; /sitemap.xml.
+- Web spw-b c416bb8b = 3e6e15b2 + 2 (deployed 808b6ecf; not pushed). Pages joinfolk-web 0eeb3390; router version 34571ecf-d8e1-48a4-923b-b2ebbcd5665c (D-ROUTER-PIN-1; rollback to 1dd237bb-21d0-4d75-a798-2f32c3b3df2f).
+- Owner: enter the URL in the Play Console Child Safety Standards declaration. S-PW node pointer REVIEW-141 unchanged; S-PW-R6 remains next.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/spw-r6a-20261105/TASK_RECORD_JF027_SPW_R6A.md (SHA-256 67561DFFC6A71E90B4468308ED0AAC17FDA43FFFECED86FDDF6D2B46FDD38BF1). Production Supabase touched: NO. PRODUCTION NOT_APPLIED for migrations 121–213.

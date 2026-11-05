@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-05T04:28:02.000Z",
+  "updated_at": "2026-11-05T12:07:37.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34927,6 +34927,13 @@
           "status": "OPEN",
           "reason": "JF027-P9-R11-R2 (P9 track, implementer, repair: review 139-R1 R139-R1-1 .. -3 and the D-18 server reads A-1 .. A-3, folded into 213 amended in place again) at Platform p9-r10 db3ebef5 (8ba23413 + 3 commits, 0 sub-agents, no live key used); 213 ACA3FEC3 (applied nowhere); 207 - 212 frozen; fresh container; the 212 snapshot -> 213 R2 POSTIMAGE_OK, ledger 169, anon 52 / PUBLIC 0 / authenticated 561; the Storage-74 path 211 -> 212 -> 213 POSTIMAGE_OK; re-run blocked, REAPPLY ok, drift refused, 212 missing refused, catalogue unchanged each; section c plants storage / realtime / vendor_x / pgmq_public VENDOR_INFO, public / jf_rls refused; chain 0->213 169/0, c213 = s213; 213 suite 244/244 (51/175 on 212, 244/244 on Storage-74); battery 93 suites 0 regressions, 213 negatives 121/121; 028E 139/0 state:213 PASS; lock set 41 = R1; dry-run 14/14 none deployed; contracts 3 pre-existing only; 9 declared deviations; P9 node +p9-r11-r2 IMPLEMENTED · awaiting review 139-R2, node pointer REVIEW-139-R2 (binds db3ebef5); track, global, S and D pointers, G6, accepted heads and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–213.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r11-r2-20261105/TASK_RECORD_JF027_P9_R11_R2.md"
+        },
+        {
+          "at": "2026-11-05T12:07:37.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-S-PW-R6a (2026-11-05, Play Console Child Safety Standards; 0 sub-agents): /safety/child-safety (tr/en/de/es from the Owner's English master, version 05.11.2026, 8 numbered sections; footer link next to the support link on every SiteChrome page; new /sitemap.xml) in Web spw-b c416bb8b = 3e6e15b2 + 2 (deployed code 808b6ecf; not pushed); web 187/0 +1 skipped (clean clone 185/0 +3), LEGAL GATE PASSED 21 files; Pages joinfolk-web deployment 0eeb3390; router joinfolk-public-router-v1 version 34571ecf-d8e1-48a4-923b-b2ebbcd5665c (worker source byte-identical, sha256 2eac9a075a1d1672995ef2d0041ea21430a2fdbdcdebbab65867f37ee199b51c; only W_ORIGIN -> 0eeb3390 and ROUTER_RELEASE_ID PUBLIC-CUTOVER-V2-R6A-CS, under the Owner ruling D-ROUTER-PIN-1) deployed 100% at 2026-11-05T12:02:22Z; live child-safety 200 x4 (www 308 -> 200), /privacy/app /terms /account/delete still 200, Lighthouse 13.5.0 live 97/100/100/100. Rollback: npx wrangler@4.157.0 versions deploy 1dd237bb-21d0-4d75-a798-2f32c3b3df2f@100% --config wrangler.jsonc --yes (from the router/ folder of this evidence). Row DEPLOYED on +s-pw-r6a; node status and pointer REVIEW-141 unchanged (S-PW-R6 remains next); PRODUCTION NOT_APPLIED for migrations 121–213.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/spw-r6a-20261105/TASK_RECORD_JF027_SPW_R6A.md"
         }
       ],
       "execution_subgates": [
@@ -70400,6 +70407,69 @@
         "next": "review 139-R2 (independent, tiered) binds db3ebef5 (213 R2); PASS is not closure; then P9-R11-ACCEPT; then OPS-213; the Edge Function deploy (geocode_address_v1, unchanged since R1) is Packet C's decision; D-19 / S-PW-R6 bind to docs/P9_SERVER_CONTRACTS.md section 213 (R2: the follow reads)",
         "g6": "unchanged",
         "accepted_heads": "unchanged (platform_accepted_head cc41c43a)",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–213"
+      },
+      "spw_r6a_cs_20261105_spwr6a_cs": {
+        "at": "2026-11-05T12:07:37.000Z",
+        "date": "2026-11-05",
+        "status": "DEPLOYED (public legal page)",
+        "packet": "JF027-S-PW-R6a (S track, Web implementer + OPS deploy; Child Safety Standards page)",
+        "node": "+s-pw-r6a (same node; no new node segment)",
+        "brief": "C:/dev/jf-briefs/S-PW-R6a.md (sha256 EA0D9733BE4E66D5D2C19281DEDE7231674E02EDC6B06318D5F36A0AC97E663D)",
+        "implementer": "one AI session, 0 sub-agents",
+        "url": "https://join-folk.com/safety/child-safety (?lang=tr|en|de|es)",
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/spw-web-b",
+          "branch": "spw-b",
+          "base": "3e6e15b2cb549a62bdf37cf9ac402880a42f3396",
+          "head": "c416bb8b872a3eb94fd2905089b932c56c2021b2",
+          "deployed_commit": "808b6ecf7ddaacf422d974d8834bdf7921c3ead4",
+          "commits": [
+            "808b6ecf7ddaacf422d974d8834bdf7921c3ead4 SPWR6A-CS",
+            "c416bb8b872a3eb94fd2905089b932c56c2021b2 SPWR6A-CS-DOC"
+          ],
+          "pushed": false
+        },
+        "platform": "unchanged",
+        "mobile": "unchanged",
+        "page": {
+          "locales": "4/4",
+          "footer_link": "4/4",
+          "sitemap": "yes (new file; join-folk.com had none, DEV-SPWR6A-CS-1)",
+          "lighthouse_13_5_0_live": "97/100/100/100"
+        },
+        "proof": {
+          "web_suite_worktree": "188 / 187 pass / 0 fail / 1 skipped",
+          "web_suite_clean_clone": "188 / 185 / 0 / 3 skipped",
+          "own_test": "spwr6a-child-safety 3/3, fails on 3e6e15b",
+          "legal_gate": "PASSED 21 files",
+          "typecheck": "rc 0",
+          "emoji_guard": "pass"
+        },
+        "deploy": {
+          "pages": "joinfolk-web deployment 0eeb3390 (https://0eeb3390.joinfolk-web.pages.dev, branch spw-r6a-child-safety)",
+          "router_version": "34571ecf-d8e1-48a4-923b-b2ebbcd5665c",
+          "router_previous_version": "1dd237bb-21d0-4d75-a798-2f32c3b3df2f",
+          "worker_source_sha256_both": "2eac9a075a1d1672995ef2d0041ea21430a2fdbdcdebbab65867f37ee199b51c",
+          "vars_changed": "W_ORIGIN 67a3f938 -> 0eeb3390; ROUTER_RELEASE_ID PUBLIC-CUTOVER-V2-R5A -> PUBLIC-CUTOVER-V2-R6A-CS",
+          "go_live": "2026-11-05T12:02:22Z",
+          "authority": "D-ROUTER-PIN-1 (Owner, chat 2026-11-05; not a deviation)",
+          "rollback": "npx wrangler@4.157.0 versions deploy 1dd237bb-21d0-4d75-a798-2f32c3b3df2f@100% --config wrangler.jsonc --yes (from the router/ folder of this evidence)"
+        },
+        "smoke": "router version preview: child-safety 4/4, /privacy/app /terms /account/delete / /login as before; live: child-safety 200 x4, www 308 -> 200 x4, /privacy/app /terms /account/delete 200, / /login Vercel 200, /sitemap.xml 200, /tr/privacy 301, /e RC-B, unknown 404; router unchanged in routing",
+        "declared_deviations": [
+          "DEV-SPWR6A-CS-1 sitemap created (none existed)",
+          "DEV-SPWR6A-CS-2 LEGAL_PAGES_OWN (no German-binding note)",
+          "DEV-SPWR6A-CS-3 footer link via CHILD_SAFETY_PATH"
+        ],
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/spw-r6a-20261105/TASK_RECORD_JF027_SPW_R6A.md",
+        "record_sha256": "67561DFFC6A71E90B4468308ED0AAC17FDA43FFFECED86FDDF6D2B46FDD38BF1",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/spw-r6a-20261105/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "evidence_id": "EV-JF027-SPW-R6A-CS-20261105",
+        "pointers": "unchanged (node status IMPLEMENTED · awaiting review 141, node pointer REVIEW-141; track / global pointers; S-PW-R6 remains next)",
+        "production_touched": "Web: yes (Cloudflare Pages joinfolk-web deployment + router version); Supabase: NO",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–213"
       }
@@ -155060,6 +155130,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (P9-R11-R2 brief; D-R139R1-RATINGS; D-OQ-D18-SERVER; D-UNATTENDED-1; 0 sub-agents)",
       "reason": "JF027-P9-R11-R2 (P9 track, implementer, repair: review 139-R1 R139-R1-1 .. -3 and the D-18 server reads A-1 .. A-3, folded into 213 amended in place again) at Platform p9-r10 db3ebef5 (8ba23413 + 3 commits, 0 sub-agents, no live key used); 213 ACA3FEC3 (applied nowhere); 207 - 212 frozen; fresh container; the 212 snapshot -> 213 R2 POSTIMAGE_OK, ledger 169, anon 52 / PUBLIC 0 / authenticated 561; the Storage-74 path 211 -> 212 -> 213 POSTIMAGE_OK; re-run blocked, REAPPLY ok, drift refused, 212 missing refused, catalogue unchanged each; section c plants storage / realtime / vendor_x / pgmq_public VENDOR_INFO, public / jf_rls refused; chain 0->213 169/0, c213 = s213; 213 suite 244/244 (51/175 on 212, 244/244 on Storage-74); battery 93 suites 0 regressions, 213 negatives 121/121; 028E 139/0 state:213 PASS; lock set 41 = R1; dry-run 14/14 none deployed; contracts 3 pre-existing only; 9 declared deviations; P9 node +p9-r11-r2 IMPLEMENTED · awaiting review 139-R2, node pointer REVIEW-139-R2 (binds db3ebef5); track, global, S and D pointers, G6, accepted heads and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–213."
+    },
+    {
+      "at": "2026-11-05T12:07:37.000Z",
+      "kind": "JF027_SPW_R6A_CS_DEPLOYED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER (S-PW-R6a brief 2026-11-05 + chat ruling D-ROUTER-PIN-1) + IMPLEMENTER (0 sub-agents)",
+      "reason": "JF027-S-PW-R6a (2026-11-05, Play Console Child Safety Standards; 0 sub-agents): /safety/child-safety (tr/en/de/es from the Owner's English master, version 05.11.2026, 8 numbered sections; footer link next to the support link on every SiteChrome page; new /sitemap.xml) in Web spw-b c416bb8b = 3e6e15b2 + 2 (deployed code 808b6ecf; not pushed); web 187/0 +1 skipped (clean clone 185/0 +3), LEGAL GATE PASSED 21 files; Pages joinfolk-web deployment 0eeb3390; router joinfolk-public-router-v1 version 34571ecf-d8e1-48a4-923b-b2ebbcd5665c (worker source byte-identical, sha256 2eac9a075a1d1672995ef2d0041ea21430a2fdbdcdebbab65867f37ee199b51c; only W_ORIGIN -> 0eeb3390 and ROUTER_RELEASE_ID PUBLIC-CUTOVER-V2-R6A-CS, under the Owner ruling D-ROUTER-PIN-1) deployed 100% at 2026-11-05T12:02:22Z; live child-safety 200 x4 (www 308 -> 200), /privacy/app /terms /account/delete still 200, Lighthouse 13.5.0 live 97/100/100/100. Rollback: npx wrangler@4.157.0 versions deploy 1dd237bb-21d0-4d75-a798-2f32c3b3df2f@100% --config wrangler.jsonc --yes (from the router/ folder of this evidence). Row DEPLOYED on +s-pw-r6a; node status and pointer REVIEW-141 unchanged (S-PW-R6 remains next); PRODUCTION NOT_APPLIED for migrations 121–213."
     }
   ],
   "delegated_decision_policy": {
@@ -309146,5 +309226,6 @@
   "updated_at_before_20261105_build_39": "2026-11-05T03:13:49.000Z",
   "execution_checkpoint_before_20261105_p9r11r2": "JF027_P9_R11_R1_REVIEW139_R1_REPAIR_REQUIRED_P_8ba23413",
   "checkpoint_evidence_before_20261105_p9r11r2": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review139-r1-20261104/INDEPENDENT_REVIEW_139_R1.md",
-  "updated_at_before_20261105_p9r11r2": "2026-11-05T03:52:44.000Z"
+  "updated_at_before_20261105_p9r11r2": "2026-11-05T03:52:44.000Z",
+  "updated_at_before_20261105_spwr6a_cs": "2026-11-05T04:28:02.000Z"
 }
