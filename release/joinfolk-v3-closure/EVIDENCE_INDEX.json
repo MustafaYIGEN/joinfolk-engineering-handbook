@@ -86787,6 +86787,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; DEVICE_RUN_7 section A on release APKs a890e1c / 310db49 / final 947e2d3 (no Google Maps key) against a local 213 R2 stack, API 36 only; API 31, Öne çıkanlar, key-present map, vote-in-place, DR4-151 and the M-114 consent card (BLOCKED-SERVER) not run; BLOCKED-LIST-D-EVENT-TYPES-1; shims of the D-19b components until the merge; PRODUCTION NOT_APPLIED for migrations 121-213"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R11-R3-20261105",
+      "class": "TASK_RECORD+V4_CHAINS+SNAPSHOT_APPLY+STAGING_DUMP_REHEARSAL+028E+BEHAVIOUR+FUNCTION_TESTS+CONTRACTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r11-r3-20261105/TASK_RECORD_JF027_P9_R11_R3.md",
+      "sha256": "50B5AAAAEA00341F6E6185C3B7E180A860A5F9A17916A2E134B0C9FC9E098364",
+      "observed_at": "2026-11-05T16:48:07.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "p9-r11-r3-20261105/scripts: gen/edit_r3_213.py (mk_ddl213.py / ddl213_src.sql / header213.txt / p9r11_config.py from P9-R11-R2), regen213_r3.sh, runsection_r3dev.sh, suite213_r3_section.sql + edit_suite213_r3.py, mk_md5_r3.py + edit_028e_r3.py, edit_superseded_r3.py, edit_pins_doc_r3.py (doc213_r3_section.md), register_213.py --repin, pin_test_213.py, sync_lockpin.py, port_proof_r3.py -> proof_r11r3.sh, port_ledger_r3.py -> ledger_p9r11r3.py (--dry-run first), mk_ledger_inputs_r11r3.py, manifest_r11r3.py; ported unchanged from p9-r11-r2-20261105/scripts: gen/gen_p9.py, regen213.sh, runsuite213.sh, run028e.sh, operator_steps_local.sh, lockset.sh, fn_changed.py, battery_behaviour_p9.sh, restore208.sh",
+      "exit_code": 0,
+      "scope": "JF027-P9-R11-R3 (Platform p9-r10 8d8ab185 = db3ebef5 + 3 commits; migration 213 amended in place a third time and its suite (+R3 rows, R8_03 re-done); 213 re-pinned; the 213 contract test; 028E; docs/P9_SERVER_CONTRACTS.md section 213 R3)",
+      "verdict": "IMPLEMENTED_AWAITING_REVIEW_139_R3",
+      "files": {
+        "TASK_RECORD_JF027_P9_R11_R3.md (final, all sections)": "50B5AAAAEA00341F6E6185C3B7E180A860A5F9A17916A2E134B0C9FC9E098364",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_P9_R11_R3.txt": "the bridge, kept in the evidence folder"
+      },
+      "limitations": "implementer self-check; review 139-R3 (tiered) follows; local disposable container only (p9r11r3-db 127.0.0.1:59617, re-created fresh for the proof); no Edge Function changed or deployed (dry-run only); no live Stripe key; no Google key value; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–213"
     }
   ],
   "source_references": [
@@ -87278,8 +87298,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R11_R2_REVIEW139_R2_PASS_PENDING_OWNER_P3_P_db3ebef5",
-  "updated_at": "2026-11-05T15:46:22.000Z",
+  "execution_checkpoint": "JF027_P9_R11_R3_IMPLEMENTED_REVIEW_139_R3_NEXT_P_8d8ab185",
+  "updated_at": "2026-11-05T16:48:07.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -87724,5 +87744,7 @@
   "updated_at_before_20261105_spwr6a_cs": "2026-11-05T04:28:02.000Z",
   "updated_at_before_20261105_review139r2": "2026-11-05T12:07:37.000Z",
   "execution_checkpoint_before_20261105_review139r2": "JF027_P9_R11_R2_IMPLEMENTED_REVIEW_139_R2_NEXT_P_db3ebef5",
-  "updated_at_before_20261105_d_19a": "2026-11-05T13:57:34.000Z"
+  "updated_at_before_20261105_d_19a": "2026-11-05T13:57:34.000Z",
+  "updated_at_before_20261105_p9r11r3": "2026-11-05T15:46:22.000Z",
+  "execution_checkpoint_before_20261105_p9r11r3": "JF027_P9_R11_R2_REVIEW139_R2_PASS_PENDING_OWNER_P3_P_db3ebef5"
 }
