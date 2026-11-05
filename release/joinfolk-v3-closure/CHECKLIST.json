@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-04T23:06:31.000Z",
+  "updated_at": "2026-11-05T01:57:10.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34899,6 +34899,13 @@
           "status": "OPEN",
           "reason": "Independent re-review 139-R1 of JF027-P9-R11-R1 (Platform p9-r10 8ba23413, migration 213 prime): REPAIR_REQUIRED. P1 0 P2 0 P3 1 P4 2: R139-R1-1 (P3) the Event-level manager is refused media moderation (host_moderate_media_v1 NOT_HOST), presentation mode, venue linking (set_event_linked_venue_v1 LINKED_VENUE_NOT_FOUND) and layout linking although the ruling and section 213 allow them; R139-R1-2 unlike_comment_v1 answers ok + like_count for unreadable comments (exists / counter oracle); R139-R1-3 review_prompt of a personal Event deep-links to /organizers/<user id>, which the organizer read refuses (IDENTITY_UNAVAILABLE); everything else reproduced (geocode TTL by provider + own attribution, deep link both forms, cancel / archive owner-scope, poster withheld on 18 surfaces, review prompt matrix + identity-switch safe, likes / featured, 13 source fields + privacy, chain 169/0, suites 177/177 with 31/80 before, battery 0 regressions, 028E state:213 PASS, grants 0 / 52 / 559) P9 -> REPAIR_REQUIRED; P9 node pointer -> P9-R11-R2; track and global pointers unchanged; JF-CLOSE-015 unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-213.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review139-r1-20261104/INDEPENDENT_REVIEW_139_R1.md"
+        },
+        {
+          "at": "2026-11-05T01:57:10.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent tiered review 137-R5 of the D-18 head (Mobile d12 67829c8 (code 4df4e42) = 0b0e90c + 8 D-18-R5; own fresh stack Platform cc41c43a 0->212): PASS (tiered, D-RC-1 §2): P1 0 P2 0 P3 0 P4 1 (R137-R5-1 proposed P4: the free-entry band shown to a ticket holder when the Event has no public commerce; lib/event-detail-d2.ts resolveBottomBar; found next to the sampled rows DR2-31 / DR4-7, which PASS). D-18-R5 repairs hold on the reviewer's own APK: -4 follow a Host -> Takip Ettiklerim + Organizer badge + 'Following 1' (36, DR4-150 PASS); -2 closed session -> Mesajlar 2/2, own sign-out -> Senin için (31, DR5-B8 PASS); -1 wall retry every planted tile past #27 on 36 + 31 (8 old rows bounded 3 tries); -3 / -5 / -6 / -7 yes; seat-plan taps 5/5 (36). Sample 42 rows PASS 42 FAIL 0. Static green (suite 1487/1487 per TEST_ENV, 1 declared test edit D8-4b justified, frozen, export v4 only, ESLint 20/550 growth 0, locales 4/4, emoji 0, theme unchanged, secrets 0, TODO(212) 0); contracts 8/8, effective_status 6/6. LEGACY_CHAIN_FINAL resealed: 508 = PASS 416 / SUPERSEDED 39 / ACCEPTED-FAIL 6 / BLOCKED-BY-213 4 / OW-RIG 41 / STAGING-ROW 2 / FAIL 0 / NOT RUN 0 (clean). Pointer D-18-ACCEPT.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-r5-20261104/INDEPENDENT_REVIEW_137_R5.md"
         }
       ],
       "execution_subgates": [
@@ -69920,9 +69927,9 @@
         "at": "2026-11-04T22:35:21.000Z",
         "date": "2026-11-04",
         "packet": "JF027-D-18-R5 (D track; repair of review 137-R4 R137-R4-1..7 on the D-18-R4 head: followed Hosts in Takip Ettiklerim + the count (P3), the closed-session landing, wall tile retry, settled team invite, wallet venue type, day separators, photo gate; final pre-build round)",
-        "node": "D +d-18-r5",
-        "status": "IMPLEMENTED · D-18 head (D-18-R5 on 0b0e90c) · awaiting review 137-R5",
-        "pointer": "REVIEW-137-R5",
+        "node": "D +d-18-r5 +review-137-r5",
+        "status": "REVIEWED · PASS (review 137-R5) · awaiting D-18-ACCEPT",
+        "pointer": "D-18-ACCEPT",
         "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/D-18-R5.md (sha256 DED96C2C44FBB9B301B0EF21311C13D1EBCF564A1FCD40185DDC091DF81E50C7)",
         "rulings": "D-UNATTENDED-1; D-R137R4-RATINGS 2026-11-04 21:25 (R137-R4-4 P3: list + count users + Hosts; R137-R4-2 P4 -> fix, ruled destination = the tab where the session closed; -1 / -3 / -5 / -6 / -7 P4 fix; OQ-R137R4-1 / -2 -> P9-R11-R1 addendum list; OQ-R137R4-3 re-test on API 36; OQ-R137R4-4 the two FAIL rows PASS, REVIEW-137-R5 reseals)",
@@ -69979,7 +69986,18 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121-213"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-213",
+        "node_before_20261105_review137r5": "D +d-18-r5",
+        "status_before_20261105_review137r5": "IMPLEMENTED · D-18 head (D-18-R5 on 0b0e90c) · awaiting review 137-R5",
+        "pointer_before_20261105_review137r5": "REVIEW-137-R5",
+        "reviewed_in_20261105_review137r5": {
+          "at": "2026-11-05T01:57:10.000Z",
+          "verdict": "PASS",
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-r5-20261104/INDEPENDENT_REVIEW_137_R5.md",
+          "report_sha256": "C53AC65C2086F9FBE96BC1FD3C070D8AB55BF90C4A93B10A4FEDEA9FC60B4F0B",
+          "next": "D-18-ACCEPT",
+          "see": "d_18_independent_review137r5_20261105_review137r5"
+        }
       },
       "p9_independent_review139r1_20261104_review139r1": {
         "at": "2026-11-04T23:06:31.000Z",
@@ -70080,6 +70098,121 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-213",
         "jf027_verified": false
+      },
+      "d_18_independent_review137r5_20261105_review137r5": {
+        "at": "2026-11-05T01:57:10.000Z",
+        "date": "2026-11-05",
+        "packet": "JF027-REVIEW-137-R5 (D track, store gate for build 39; tiered re-review of the D-18 head after D-18-R5 + the reseal of LEGACY_CHAIN_FINAL)",
+        "node": "D +review-137-r5",
+        "review": "independent tiered review 137-R5 of Mobile d12 67829c8 (code 4df4e42) = 0b0e90c + 8 D-18-R5 (reviewer clone C:/dev/jf-review-137r5, emptied at the end) on an own FRESH stack r137r5-* (Baseline V4 + #45..#212 of the reviewer's git archive cc41c43a: 168 applied, 0 stops, 0 warnings; 211 / 212 PREIMAGE/POSTIMAGE OK; world data = D-18-R5's d8w data-only from a byte copy of the stopped d18r0-v4db, D-18-R5's two kept plants deleted from the copy and re-created); own release x86_64 APK of 67829c8 without a Maps key (sha256 0DAF6A68BA018D26EC9C673351A51CEAB99DE5760B5EF6E96DAE6A581910E556), API 36 + API 31, -tcpdump",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d18-r5-20261104/TASK_RECORD_JF027_D18_R5.md (sha256 6E6F18C348F4667CFA920CB5FC55FCC134BE7242CAAABA45601DA0C7CA338526); D-18-R5 evidence 366 / 366 files MATCH",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-r5-20261104/INDEPENDENT_REVIEW_137_R5.md",
+        "report_sha256": "C53AC65C2086F9FBE96BC1FD3C070D8AB55BF90C4A93B10A4FEDEA9FC60B4F0B",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-r5-20261104/FINDINGS_137_R5.md",
+        "findings_sha256": "1965330F1D03F761EBC9D5A9C8A5ECE69D79BA6DB038CDAEC5A9EBED839CB644",
+        "verdict_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-r5-20261104/VERDICT_R137_R5.json",
+        "verdict_sha256": "12FA51D19E7168607215230A96EDDE607A3DF173B1B22AFA5CB19C5C658AB53B",
+        "device_run": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-r5-20261104/DEVICE_RUN_R137_R5.md",
+        "device_run_sha256": "BAA3DED3DDFAA7BB4D6799513199CE96A212EADBE7BD16253B22E8ABC4DEC8C5",
+        "sample_rows": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-r5-20261104/out/SAMPLE_ROWS.tsv",
+        "legacy_chain_final": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-r5-20261104/LEGACY_CHAIN_FINAL.md",
+        "legacy_chain_final_sha256": "6C09ACC703B4C4A2C080396B037958820D18A178239412B8B0E934DA2A424B25",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-r5-20261104",
+        "reviewer": "AI session, not the author of D-18* / D-18-R1..R5 or reviews 137 / 137-R1..R4; 0 sub-agents; only emulator user; procedural AI-session independence, not an external professional audit",
+        "verdict": "PASS",
+        "verdict_condition": "R137-R5-1 is proposed P4; if the Owner rates it P3 the verdict becomes PASS-PENDING-OWNER (brief)",
+        "findings": {
+          "P1": 0,
+          "P2": 0,
+          "P3": 0,
+          "P4": 1,
+          "ids": "R137-R5-1 (P4 proposed): a ticket holder sees the free-entry band when the Event has no public commerce (resolveBottomBar cta none before hasTicket)"
+        },
+        "legacy_chain": {
+          "total": 508,
+          "PASS": 416,
+          "SUPERSEDED": 39,
+          "ACCEPTED_FAIL": 6,
+          "BLOCKED_BY_213": 4,
+          "OW_RIG": 41,
+          "STAGING_ROW": 2,
+          "FAIL": 0,
+          "NOT_RUN": 0,
+          "clean_for_store_gate": true
+        },
+        "inputs": {
+          "ancestry_0b0e90c_plus_8": true,
+          "records_sha": "D-18-R5 record 6E6F18C3 + SHA256_EVIDENCE 985899EE = bridge; 366/366 files OK",
+          "test_edit_declared_D8_4b_justified": true,
+          "tests_removed": 0,
+          "suite_per_test_env": "1487/1487 (117 files)",
+          "frozen": true,
+          "export": "exit 0, 44 MB; v4 1 / v3 0",
+          "tsc": "0/0",
+          "eslint": "20/550, per-file growth 0 vs 0b0e90c",
+          "locales": "4/4 (5579 each)",
+          "emoji": 0,
+          "theme": "0 hex/rgba in added lines; dark scan = base",
+          "secrets": 0,
+          "todo_212": 0
+        },
+        "r137r4": {
+          "4_follow_list_count_36": true,
+          "2_landing_2of2_31": true,
+          "1_wall_retry_both_apis": true,
+          "3_5_6_7": true,
+          "seat_taps_5of5_36": true
+        },
+        "sample": {
+          "rows": 42,
+          "PASS": 42,
+          "FAIL": 0,
+          "replaced": 0,
+          "rule": "per file DR2..DR6 137-R4 PASS rows by sha256('JF027-REVIEW-137-R5:'+key), first ceil(0.105 n)",
+          "aliased_dr4_rows_also_run": [
+            "DR4-23",
+            "DR4-32",
+            "DR4-58",
+            "DR4-62",
+            "DR4-68",
+            "DR4-89"
+          ],
+          "reduced_scope": [
+            "DR4-112",
+            "DR4-123",
+            "DR5-B35 (portrait)",
+            "DR4-85 (dark half)",
+            "DR5-B27 (non-attendee half)"
+          ]
+        },
+        "contracts": {
+          "212_calls": "8/8 observed match (of 18)",
+          "effective_status": "6/6",
+          "publish_v4_only": true
+        },
+        "records_check": {
+          "pass_contradicted": 0,
+          "hiding": "none",
+          "plants_documented": true,
+          "jfb_clean": true,
+          "not_idle_declared": true
+        },
+        "ledger_check": "D +d-18-r5 pointer REVIEW-137-R5 yes; live (d872741) = dry-run except the 7 write timestamps; 10_Status untouched",
+        "open_questions": [
+          "OQ-R137R5-1 rating of R137-R5-1 (proposed P4: a ticket holder sees the free-entry band when the Event has no public commerce left; P3 would turn the verdict into PASS-PENDING-OWNER)",
+          "OQ-R137R5-2 (observation) a personal Event's organizer sees 'Free entry · no ticket needed · Join' on their own published Event - intended? (D-19 band review)"
+        ],
+        "bridge": "in the session's final message (BEGIN_JF_BRIDGE JF027-REVIEW-137-R5), with the evidence hash",
+        "stacks": "r137r5-* stopped, not removed; own gateway stopped; emulators stopped; the d18r0 volumes only read through a byte copy",
+        "item_states": {
+          "D-18": "REVIEWED PASS -> D-18-ACCEPT"
+        },
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "pushed": false,
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-213"
       }
     },
     {
@@ -308758,5 +308891,6 @@
   "updated_at_before_20261104_d_18_r5": "2026-11-04T21:55:39.000Z",
   "execution_checkpoint_before_20261104_review139r1": "JF027_P9_R11_R1_IMPLEMENTED_REVIEW_139_R1_NEXT_P_8ba23413",
   "checkpoint_evidence_before_20261104_review139r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r11-r1-20261104/TASK_RECORD_JF027_P9_R11_R1.md",
-  "updated_at_before_20261104_review139r1": "2026-11-04T22:35:21.000Z"
+  "updated_at_before_20261104_review139r1": "2026-11-04T22:35:21.000Z",
+  "updated_at_before_20261105_review137r5": "2026-11-04T23:06:31.000Z"
 }

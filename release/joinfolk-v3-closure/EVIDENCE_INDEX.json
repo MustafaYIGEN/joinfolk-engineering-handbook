@@ -86647,6 +86647,29 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "local disposable Postgres 17.6.1.167 only; Edge Functions not served (no live Google call; attribution tested with the module and the DB's real lookup JSON); push delivery not exercised; procedural AI-session independence, not an external professional audit"
+    },
+    {
+      "evidence_id": "EV-JF027-D18-REVIEW137R5-20261105",
+      "class": "INDEPENDENT_REVIEW+OWN_FRESH_STACK+RELEASE_APK_ROWS_API36_API31+PCAP+REQUEST_RESPONSE_CAPTURE+STATIC+LEDGER_DRYRUN_CHECK+LEGACY_CHAIN_FINAL_RESEAL",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-r5-20261104/INDEPENDENT_REVIEW_137_R5.md",
+      "sha256": "C53AC65C2086F9FBE96BC1FD3C070D8AB55BF90C4A93B10A4FEDEA9FC60B4F0B",
+      "observed_at": "2026-11-05T01:57:10.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-r5-20261104/scripts (stack/*, static_suite_r137r5.sh, static_r137r5.py, eslint_delta_r137r5.js, build_apk_r137r5.sh, emu.sh, gw.sh, dev.py, d.sh, as.sh, signin.sh, signout31.sh, row.sh, rpc_as.sh, b8_r137r5.sh, wall_r137r5.sh, sheet.py, sample_r137r5.py, contracts_r137r5.py, device_run_r137r5.py, ledger_r137r5.py dryrun then live)",
+      "exit_code": 0,
+      "scope": "the D-18 head Mobile d12 67829c8 in the reviewer clone C:/dev/jf-review-137r5 (emptied at the end); own disposable stack r137r5-* (stopped, not removed); Platform read only (git archive cc41c43a)",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_137_R5.md": "1965330F1D03F761EBC9D5A9C8A5ECE69D79BA6DB038CDAEC5A9EBED839CB644",
+        "VERDICT_R137_R5.json": "12FA51D19E7168607215230A96EDDE607A3DF173B1B22AFA5CB19C5C658AB53B",
+        "DEVICE_RUN_R137_R5.md": "BAA3DED3DDFAA7BB4D6799513199CE96A212EADBE7BD16253B22E8ABC4DEC8C5",
+        "out/SAMPLE_ROWS.tsv": "84F1FA94ED30FC2D0200A84C28F9E16E8AAC89DB00393F187B0BCE2A7C64F469",
+        "LEGACY_CHAIN_FINAL.md": "6C09ACC703B4C4A2C080396B037958820D18A178239412B8B0E934DA2A424B25",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "tiered (D-RC-1 §2): repairs + 137-R4's 2 FAIL rows + a 10 % sample (42) re-run, the rest kept from earlier reviews; release-APK rows against the reviewer's local stack (local-test env, no Maps key, no Realtime, no payment provider, no Edge Functions); 41 rows OW-RIG; reduced scope on DR4-112 / DR4-123"
     }
   ],
   "source_references": [
@@ -87139,7 +87162,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R11_R1_REVIEW139_R1_REPAIR_REQUIRED_P_8ba23413",
-  "updated_at": "2026-11-04T23:06:31.000Z",
+  "updated_at": "2026-11-05T01:57:10.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -87575,5 +87598,6 @@
   "execution_checkpoint_before_20261104_p9r11r1": "JF027_P9_R11_REVIEW139_REPAIR_REQUIRED_P_e0ceef8b",
   "updated_at_before_20261104_d_18_r5": "2026-11-04T21:55:39.000Z",
   "updated_at_before_20261104_review139r1": "2026-11-04T22:35:21.000Z",
-  "execution_checkpoint_before_20261104_review139r1": "JF027_P9_R11_R1_IMPLEMENTED_REVIEW_139_R1_NEXT_P_8ba23413"
+  "execution_checkpoint_before_20261104_review139r1": "JF027_P9_R11_R1_IMPLEMENTED_REVIEW_139_R1_NEXT_P_8ba23413",
+  "updated_at_before_20261105_review137r5": "2026-11-04T23:06:31.000Z"
 }
