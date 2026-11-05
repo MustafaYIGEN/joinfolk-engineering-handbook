@@ -86690,6 +86690,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "records session; acceptance checks read, not rebuilt; PRODUCTION NOT_APPLIED for migrations 121–213"
+    },
+    {
+      "evidence_id": "EV-JF027-BUILD-39-20261105",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-39-20261105/TASK_RECORD_JF027_BUILD_39.md",
+      "sha256": "09B00C553FA705B8C3FDB2785533289B66F7F631DB21A0A0D02342FDBE6C0AFF",
+      "observed_at": "2026-11-05T03:52:44.000Z",
+      "status": "BUILT",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "build-39-20261105: eas build:version:get (staging), eas env:list preview (names), eas build -p ios --profile staging --auto-submit, eas build -p android --profile staging / staging-aab (environment preview), eas build:view x3, scripts/store/ios_introspect.mjs + scripts/ios_verdict_b39.mjs, check_permissions.mjs on the EAS APK aapt output, aapt dump badging / permissions / xmltree, AAB proto-manifest strings, sha256, apksigner / keytool certificate fingerprints, curl HEAD/GET of the legal routes, adb install + sign-in smoke on API 36, scripts/ledger_b39.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-BUILD-39 (Mobile d12 67829c8b, the D-18-ACCEPT head = RC1; build 39)",
+      "verdict": "BUILT",
+      "files": {
+        "TASK_RECORD_JF027_BUILD_39.md": "09B00C553FA705B8C3FDB2785533289B66F7F631DB21A0A0D02342FDBE6C0AFF",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "release-engineer self-check; TestFlight group add and the Play closed-test upload are Owner actions; PRODUCTION NOT_APPLIED for migrations 121–213"
     }
   ],
   "source_references": [
@@ -87182,7 +87201,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R11_R1_REVIEW139_R1_REPAIR_REQUIRED_P_8ba23413",
-  "updated_at": "2026-11-05T03:13:49.000Z",
+  "updated_at": "2026-11-05T03:52:44.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -87620,5 +87639,6 @@
   "updated_at_before_20261104_review139r1": "2026-11-04T22:35:21.000Z",
   "execution_checkpoint_before_20261104_review139r1": "JF027_P9_R11_R1_IMPLEMENTED_REVIEW_139_R1_NEXT_P_8ba23413",
   "updated_at_before_20261105_review137r5": "2026-11-04T23:06:31.000Z",
-  "updated_at_before_20261105_d18_accept": "2026-11-05T01:57:10.000Z"
+  "updated_at_before_20261105_d18_accept": "2026-11-05T01:57:10.000Z",
+  "updated_at_before_20261105_build_39": "2026-11-05T03:13:49.000Z"
 }
