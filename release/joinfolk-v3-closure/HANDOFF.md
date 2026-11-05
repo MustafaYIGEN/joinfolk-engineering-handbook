@@ -6327,3 +6327,10 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - D-P9R11-OWNER-ACCEPTANCE (2026-11-05 19:50): Platform p9-r10 8d8ab185 (213''' 95F39458; reviews 139 / 139-R1 / 139-R2 / 139-R3 PASS 0/0/0/0) is the accepted Platform head (supersedes cc41c43a). P9 node pointer -> OPS-213.
 - Recorded in DECISIONS.md: D-R139-RATINGS, D-R139R1-RATINGS, D-R139R2-RATINGS, D-REVIEW-PROMPT-1 (+ section 2), D-EVENT-TYPES-1a, D-P9R12-LIST (P9-R12 = migration 214), D-G6-MINIMUMS-23 (text), the routed OQs (D-19: MEDIA_NOT_AVAILABLE quiet case; S-PW-R6: seated publish reads published availability). D-ROUTER-PIN-1 already recorded.
 - Next: OPS-213 steps 1-7 (staging 213, functions, review-prompt sweep); G6 proof at step 7. PRODUCTION NOT_APPLIED for migrations 121–213.
+
+# HANDOFF - JF-CLOSE-027 OPS-213: staging at #213 (OPS track, 2026-11-05)
+
+- Migration 213''' (p9-r10 8d8ab185, D-P9R11-OWNER-ACCEPTANCE) applied to staging and verified: ledger 250 / 169 after #44; 028E state:213 PASS (known push 503 FAIL only); PUBLIC 0 / anon 52 / authenticated 561; review_prompt_sweep_10m active.
+- G6 proof -> D-G6-MINIMUMS-23 (Platform 8d8ab185, Web c416bb8b, Mobile 67829c8). Backup A 477dc24a kept in C:/dev/staging-backups (local).
+- Functions 14 = 8d8ab185 (geocode_address_v1 v3, Google provider; GOOGLE_GEOCODING_KEY / GEOCODE_PROVIDER set). Next: OQ-OPS213-2 PC-MEDIA-WORKER; BUILD-40 client smoke; P9-R12 (D-P9R12-LIST).
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-213-20261105/OPS_213_STAGING.md (SHA-256 61F38F9A7EAD2298F1EFF4F765F723AD9FD03F27AE7DAE9B3DCDEC9EB1C21CE6). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–213.

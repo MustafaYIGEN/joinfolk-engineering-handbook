@@ -8735,3 +8735,10 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
   > OQ to D-19: Mobile comments read treats `MEDIA_NOT_AVAILABLE` as the quiet "may not read" case (→ D-19-R0/REVIEW-140 note).
   > OQ to S-PW-R6: seated-publish client reads published availability, not the layout row.
 - = review 139-R3 OQ-R139R3-2 (D-19) and OQ-R139R3-1 (S-PW-R6). Recorded here and on the P9 node (p9-r11-accept); the D and S-PW nodes are not edited by OPS-213 (their packets carry the note). PRODUCTION NOT_APPLIED for migrations 121–213.
+
+## D-027-OPS-213 (verdict note, not an Owner decision; OPS track; 2026-11-05T19:38:10.000Z)
+
+- JF027-OPS-213: migration 213''' (95F39458) of p9-r10 8d8ab185 **applied to staging** otzfwilsiqrvbpcyahuv with backup / rehearsal / apply / post-check: POSTIMAGE_OK first apply, ledger 169, lock window 11,305 ms, 028E state:213 PASS, grants 0 / 52 / 561, VENDOR_INFO 14, feed 13/13 source columns, smoke 10/10. Backup A 477dc24a88eeeecbb2375f7e55bc473f75a71f1ae97e719fdb6f0849705afa6c (local only).
+- PC-REVIEW-PROMPT staging half: review_prompt_sweep_10m (created paused by 213) activated, every 10 min; the video sweep active (DEV-OPS213-6: Packet C says "once the push path is live"; activated on the brief's order).
+- **PC-GEOCODE + step 5 after the apply (Owner, 2026-11-05):** GOOGLE_GEOCODING_KEY was in staging.env twice with different values; the Owner chose "apply 213 now, key later", then left one entry. GOOGLE_GEOCODING_KEY and GEOCODE_PROVIDER=google set by name; geocode_address_v1 (8d8ab185) deployed, v3: Google 200, 30 d cache row, second call cached; deployed 14/14, dry-run 0. PC-MEDIA-WORKER not in the brief (OQ-OPS213-2).
+- G6 proof -> D-G6-MINIMUMS-23 (Platform p9-r10 8d8ab185, Web spw-b c416bb8b, Mobile 67829c8). S-DE-E node +ops-213 (staging 213); AE scope staging line -> #213. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-213-20261105/OPS_213_STAGING.md (SHA-256 61F38F9A7EAD2298F1EFF4F765F723AD9FD03F27AE7DAE9B3DCDEC9EB1C21CE6). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–213.
