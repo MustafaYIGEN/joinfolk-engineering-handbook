@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-05T03:52:44.000Z",
+  "updated_at": "2026-11-05T04:28:02.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34920,6 +34920,13 @@
           "status": "OPEN",
           "reason": "JF027-BUILD-39: builds of the D-18-ACCEPT head d12 67829c8b = RC1 (no code commits; 0 sub-agents; not pushed), profile staging / EAS environment preview (D-OQ-B35-1), staging otzf (212; 213 pending OPS-213). Checks: config diff vs b30a2dd 1 commit (cf251f1 D18B-AUTH-LINKS): app.json Android App Link intent filter + /u/, /organizers/, /venue/, /auth/ on app.join-folk.com (app.config.js + constants/public-web.json mirror it); eas.json unchanged; permissions app.json blockedPermissions 6 incl. SYSTEM_ALERT_WINDOW; check_permissions.mjs on the EAS APK: ANDROID PASS (expected 11/11, legacy pair maxSdk 32/32, blocked 6/6 absent), IOS PASS 8 keys x 4 languages = 32 (identical to build 38); vs build 38 +1 permission FOREGROUND_SERVICE (react-native-maps 1.20.1 -> androidx.work 2.7.1 SystemForegroundService, type location; OQ-B39-2); versions remote before iOS 38 / Android 38; after iOS 39 / Android 39; urls join-folk.com/privacy/app, /terms, /account/delete HEAD 200 (GET 200, no redirect); the bundle composes the legal links on https://app.join-folk.com (+ /privacy/app, /terms) where they are 404 today: on device the in-app Privacy Policy opens app.join-folk.com 'Not Found' (OQ-B39-1, before the Play closed test). Builds: iOS 346fd5a4-18df-4864-8f51-65fd9f5a14b9 buildNumber 39 FINISHED, TestFlight submission c27432a9-d313-468e-b4f6-c9c92d1b94cc FINISHED (error null); APK e56bab9a-ded5-4560-ba4f-40dba5db1796 versionCode 39 FINISHED; AAB 44b6d0a8-3073-419b-9fa3-661eefad47dc versionCode 39 FINISHED; all three gitCommitHash 67829c8b, profile staging / staging-aab, environment preview. Artefacts: C:/dev/joinfolk-build-copies/build-39/ joinfolk-39.apk sha256 e0944af5242a340fab5e7325d8f9424f99b854418a5715127848badf7623f0bd, joinfolk-39.aab sha256 7856aa879646479c46004d245b1fc6d5d94cac08773c66c1fdcad757209cdf82; aapt com.joinfolk.app versionCode 39 versionName 1.0.0 targetSdk 36; AAB manifest versionCode 39, SAW 0, blocked 0; bundles (identical) name only otzfwilsiqrvbpcyahuv.supabase.co; production id nufwrcqjiwbtydgcsukv count 0. Signing: upload certificate (APK v2 signer = AAB JAR signer = build 38's): SHA-1 B8:BC:CA:E1:5B:85:8D:19:25:C9:E0:B2:62:E4:7F:8E:EB:19:D4:90, SHA-256 61:5C:86:2F:C7:A6:79:B8:6D:CD:47:32:0A:3B:71:EC:B5:57:1E:68:23:A7:89:23:48:85:67:94:FE:96:A8:47. Smoke: yes: APK on r121_api36 (read-only AVD; prior locally signed versionCode 1 uninstalled), cold start 3266 ms to sign-in, user+4 signed in, For you, Event Göl gezisi, Settings > Sign out -> sign-in screen; 4 screenshots; crash buffer empty. 7 declared deviations. New node BUILD-39 +done, BUILT · accepted head 67829c8 (D-18-ACCEPT) · RC1 · Play closed-test candidate, pointer STORE-SHOTS-1; G6 Mobile already 67829c8 (D-18-ACCEPT, D-G6-MINIMUMS-22 = the brief's -14); track pointers unchanged; PRODUCTION NOT_APPLIED for migrations 121–213.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-39-20261105/TASK_RECORD_JF027_BUILD_39.md"
+        },
+        {
+          "at": "2026-11-05T04:28:02.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-P9-R11-R2 (P9 track, implementer, repair: review 139-R1 R139-R1-1 .. -3 and the D-18 server reads A-1 .. A-3, folded into 213 amended in place again) at Platform p9-r10 db3ebef5 (8ba23413 + 3 commits, 0 sub-agents, no live key used); 213 ACA3FEC3 (applied nowhere); 207 - 212 frozen; fresh container; the 212 snapshot -> 213 R2 POSTIMAGE_OK, ledger 169, anon 52 / PUBLIC 0 / authenticated 561; the Storage-74 path 211 -> 212 -> 213 POSTIMAGE_OK; re-run blocked, REAPPLY ok, drift refused, 212 missing refused, catalogue unchanged each; section c plants storage / realtime / vendor_x / pgmq_public VENDOR_INFO, public / jf_rls refused; chain 0->213 169/0, c213 = s213; 213 suite 244/244 (51/175 on 212, 244/244 on Storage-74); battery 93 suites 0 regressions, 213 negatives 121/121; 028E 139/0 state:213 PASS; lock set 41 = R1; dry-run 14/14 none deployed; contracts 3 pre-existing only; 9 declared deviations; P9 node +p9-r11-r2 IMPLEMENTED · awaiting review 139-R2, node pointer REVIEW-139-R2 (binds db3ebef5); track, global, S and D pointers, G6, accepted heads and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–213.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r11-r2-20261105/TASK_RECORD_JF027_P9_R11_R2.md"
         }
       ],
       "execution_subgates": [
@@ -59182,9 +59189,9 @@
         "pointer_rule_20261028_records_3": "node pointer -> STORE-READY (the next packet on the D-13 head); track pointers unchanged (D-LEDGER-POINTERS-1: acceptances move the node pointer only)"
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1",
-        "status": "REPAIR_REQUIRED",
-        "pointer": "P9-R11-R2",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2",
+        "status": "IMPLEMENTED · awaiting review 139-R2",
+        "pointer": "REVIEW-139-R2",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -60017,6 +60024,18 @@
           "report_sha256": "5F85AA0FE32FBF2B8BB244FBAFEAB4109251206D68E1734777F8E0C6D0968D39",
           "next": "P9-R11-R2",
           "see": "p9_independent_review139r1_20261104_review139r1"
+        },
+        "node_before_20261105_p9r11r2": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1",
+        "status_before_20261105_p9r11r2": "REPAIR_REQUIRED",
+        "pointer_before_20261105_p9r11r2": "P9-R11-R2",
+        "implemented_in_p9r11r2_20261105_p9r11r2": {
+          "at": "2026-11-05T04:28:02.000Z",
+          "head": "db3ebef52dbc8cfe0ceb22f68c930eec151adf11",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r11-r2-20261105/TASK_RECORD_JF027_P9_R11_R2.md",
+          "record_sha256": "A2E904425DB964E51147B8ED11F2CF9CF6EDE60CC6E4DCA886FF811F2012B483",
+          "next": "REVIEW-139-R2",
+          "see": "p9_r11_r2_implemented_20261105_p9r11r2",
+          "note": "migration 213 R2 ACA3FEC3 (amended in place again; applied nowhere); review 139-R2 binds db3ebef5; platform_accepted_head unchanged (cc41c43a)"
         }
       },
       "s_de_d_20261024_records_1": {
@@ -70303,6 +70322,85 @@
         "g6": "Mobile 67829c8 already (D-18-ACCEPT, D-G6-MINIMUMS-22); unchanged here; G6 NOT_DONE",
         "accepted_heads": "Mobile 67829c8 (D-18-OWNER-ACCEPTANCE); others unchanged",
         "owner_acceptance": "BUILD-39 needs none",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–213"
+      },
+      "p9_r11_r2_implemented_20261105_p9r11r2": {
+        "at": "2026-11-05T04:28:02.000Z",
+        "date": "2026-11-05",
+        "packet": "JF027-P9-R11-R2 (P9 track; implementer; repair of review 139-R1 + the D-18 server reads A-1 .. A-3, folded into 213 amended in place again)",
+        "node": "+p9-r11-r2",
+        "status": "IMPLEMENTED · awaiting review 139-R2",
+        "pointer": "REVIEW-139-R2",
+        "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r11-r2-20261105/logs/P9-R11-R2.md (sha256 FFEBAEA4A819FEAE2EEC8B78C7F7D6A6F48DB602659D46A084438D64D6F70B0D)",
+        "input": "P9-R11-R2.md; review139-r1-20261104 FINDINGS_139_R1.md / INDEPENDENT_REVIEW_139_R1.md; P9-R11-R1.md; TASK_RECORD_JF027_P9_R11_R1.md; d18-r5-20261104 TASK_RECORD_JF027_D18_R5.md (A-1 .. A-3); docs/P9_SERVER_CONTRACTS.md sections 210 - 213",
+        "rulings_applied": [
+          "D-R139R1-RATINGS (R139-R1-1 P3: allowed, scoped to the Event, 37-row run; R139-R1-2 P4; R139-R1-3 P4 + D-REVIEW-PROMPT-1 section 2)",
+          "D-OQ-D18-SERVER (A-1 .. A-3 folded into 213)",
+          "D-MANAGER-DRAFT-1 (kept)",
+          "D-PREIMAGE-1 a / b / c",
+          "D-UNATTENDED-1 (OQ-P9R11R2-1 .. -5)"
+        ],
+        "binds": "db3ebef52dbc8cfe0ceb22f68c930eec151adf11",
+        "r139r1": "1 manager 4 checks + 37-write matrix run yes | 2 oracle closed yes | 3 personal skip yes",
+        "d18": "A-1 parity yes | A-2 source yes | A-3 read + count yes",
+        "items": [
+          "R139-R1-1 _event_manager_actor_lock_v1 in host_moderate_media_v1 / set_event_presentation_mode_v1 / the two linkers (own Host only, no draft) + _event_layout_can_read_v2; R8_01 .. R8_37 + R8s",
+          "R139-R1-2 like / unlike unreadable = COMMENT_NOT_FOUND (_media_comment_readable_v1)",
+          "R139-R1-3 no review prompt for a personal Event",
+          "A-1 _photo_post_visible_v1 = the feed row rule, accepted by _media_interact_access_v1",
+          "A-2 author / source Host only from a Host Event",
+          "A-3 get_my_followed_hosts_v1, get_my_follow_counts_v1 (users + Hosts)"
+        ],
+        "anon": "52 (unchanged); PUBLIC 0; authenticated 559 -> 561",
+        "realtime_tables": 1,
+        "notifications": "review_prompt only for Host Events (unchanged otherwise)",
+        "bridge": "BRIDGE_P9_R11_R2.txt",
+        "platform": {
+          "worktree": "C:/dev/joinfolk-worktrees/p9-r10",
+          "branch": "p9-r10",
+          "base": "8ba23413da82dbe8d8b81b86e328ed7ed02b8175",
+          "head": "db3ebef52dbc8cfe0ceb22f68c930eec151adf11",
+          "commits": [
+            "f16cd4f3 P9R11R2-213: migration 213 amended in place again (applied nowhere; EDE82C34 -> ACA3FEC3, DDL md5 36236bea) for review 139-R1 (D-R139R1-RATINGS) and the D-18 server reads ",
+            "8e06cd54 P9R11R2-SUPERSEDED-ROWS: the dev battery (93 suites, 213 R1 vs 213 R2) found 1 earlier row reading a value 213 R2 changes on purpose; it keeps its assertion before R2 and ",
+            "db3ebef5 P9R11R2-PINS-DOC: 213 re-pinned ACA3FEC3 (register_213.py --repin: manifest, runbook mode 213, Packet C); runbook mode 213's comment, Packet C's 213 precondition and APPLY"
+          ],
+          "pushed": false
+        },
+        "migration_213": {
+          "file": "20270302120000_p9_r11_launch_gaps.sql",
+          "sha256_lf": "ACA3FEC32AFE04A53860DBCC059BC97C99CE9A6E672F76E09F031D0923956809",
+          "ddl_md5": "36236bea0773daab876ddd16e49a29bc",
+          "change": "amended in place again (R2: review 139-R1 + D-18 server reads A-1 .. A-3)",
+          "applied": "nowhere (local disposable only)"
+        },
+        "migration_213_before_r2": "EDE82C34628562904B3BB9D7FAF43D6756E69054CA6D6CB8B08555E5DFBC6BBC",
+        "migrations_207_212": "frozen, unchanged: 2D8D7021 / AD5C0B22 / FE64931F / 00A3C1E7 / F7463165 / 6EB5DA61 (applied on staging)",
+        "edge_functions": "none changed since R1 (geocode_address_v1 R1 change stands); deployed nowhere; dry-run 14/14; geocode 17/17; all 317 / 2 pre-existing",
+        "no_live_key_used": true,
+        "proof": {
+          "head": "db3ebef5",
+          "folder": "out/proof_db3ebef5",
+          "summary": "fresh container; the 212 snapshot -> 213 R2 POSTIMAGE_OK, ledger 169, anon 52 / PUBLIC 0 / authenticated 561; the Storage-74 path 211 -> 212 -> 213 POSTIMAGE_OK; re-run blocked, REAPPLY ok, drift refused, 212 missing refused, catalogue unchanged each; section c plants storage / realtime / vendor_x / pgmq_public VENDOR_INFO, public / jf_rls refused; chain 0->213 169/0, c213 = s213; 213 suite 244/244 (51/175 on 212, 244/244 on Storage-74); battery 93 suites 0 regressions, 213 negatives 121/121; 028E 139/0 state:213 PASS; lock set 41 = R1; dry-run 14/14 none deployed; contracts 3 pre-existing only"
+        },
+        "open_questions": [
+          "OQ-P9R11R2-1",
+          "OQ-P9R11R2-2",
+          "OQ-P9R11R2-3",
+          "OQ-P9R11R2-4",
+          "OQ-P9R11R2-5"
+        ],
+        "declared_deviations": 9,
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r11-r2-20261105/TASK_RECORD_JF027_P9_R11_R2.md",
+        "record_sha256": "A2E904425DB964E51147B8ED11F2CF9CF6EDE60CC6E4DCA886FF811F2012B483",
+        "record_note": "the SHA-256 of the complete record file, computed after its last section (9, Ledger); the record was frozen before the dry run and is not edited after this write (R113-3 method)",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r11-r2-20261105/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "next": "review 139-R2 (independent, tiered) binds db3ebef5 (213 R2); PASS is not closure; then P9-R11-ACCEPT; then OPS-213; the Edge Function deploy (geocode_address_v1, unchanged since R1) is Packet C's decision; D-19 / S-PW-R6 bind to docs/P9_SERVER_CONTRACTS.md section 213 (R2: the follow reads)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged (platform_accepted_head cc41c43a)",
+        "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–213"
       }
     },
@@ -149805,7 +149903,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P9_R11_R1_REVIEW139_R1_REPAIR_REQUIRED_P_8ba23413",
+  "execution_checkpoint": "JF027_P9_R11_R2_IMPLEMENTED_REVIEW_139_R2_NEXT_P_db3ebef5",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -154952,6 +155050,16 @@
       "change_request": "none",
       "authority": "OWNER (BUILD-39 brief) + RELEASE ENGINEER (D-OQ-B35-1; 0 sub-agents)",
       "reason": "JF027-BUILD-39: builds of the D-18-ACCEPT head d12 67829c8b = RC1 (no code commits; 0 sub-agents; not pushed), profile staging / EAS environment preview (D-OQ-B35-1), staging otzf (212; 213 pending OPS-213). Checks: config diff vs b30a2dd 1 commit (cf251f1 D18B-AUTH-LINKS): app.json Android App Link intent filter + /u/, /organizers/, /venue/, /auth/ on app.join-folk.com (app.config.js + constants/public-web.json mirror it); eas.json unchanged; permissions app.json blockedPermissions 6 incl. SYSTEM_ALERT_WINDOW; check_permissions.mjs on the EAS APK: ANDROID PASS (expected 11/11, legacy pair maxSdk 32/32, blocked 6/6 absent), IOS PASS 8 keys x 4 languages = 32 (identical to build 38); vs build 38 +1 permission FOREGROUND_SERVICE (react-native-maps 1.20.1 -> androidx.work 2.7.1 SystemForegroundService, type location; OQ-B39-2); versions remote before iOS 38 / Android 38; after iOS 39 / Android 39; urls join-folk.com/privacy/app, /terms, /account/delete HEAD 200 (GET 200, no redirect); the bundle composes the legal links on https://app.join-folk.com (+ /privacy/app, /terms) where they are 404 today: on device the in-app Privacy Policy opens app.join-folk.com 'Not Found' (OQ-B39-1, before the Play closed test). Builds: iOS 346fd5a4-18df-4864-8f51-65fd9f5a14b9 buildNumber 39 FINISHED, TestFlight submission c27432a9-d313-468e-b4f6-c9c92d1b94cc FINISHED (error null); APK e56bab9a-ded5-4560-ba4f-40dba5db1796 versionCode 39 FINISHED; AAB 44b6d0a8-3073-419b-9fa3-661eefad47dc versionCode 39 FINISHED; all three gitCommitHash 67829c8b, profile staging / staging-aab, environment preview. Artefacts: C:/dev/joinfolk-build-copies/build-39/ joinfolk-39.apk sha256 e0944af5242a340fab5e7325d8f9424f99b854418a5715127848badf7623f0bd, joinfolk-39.aab sha256 7856aa879646479c46004d245b1fc6d5d94cac08773c66c1fdcad757209cdf82; aapt com.joinfolk.app versionCode 39 versionName 1.0.0 targetSdk 36; AAB manifest versionCode 39, SAW 0, blocked 0; bundles (identical) name only otzfwilsiqrvbpcyahuv.supabase.co; production id nufwrcqjiwbtydgcsukv count 0. Signing: upload certificate (APK v2 signer = AAB JAR signer = build 38's): SHA-1 B8:BC:CA:E1:5B:85:8D:19:25:C9:E0:B2:62:E4:7F:8E:EB:19:D4:90, SHA-256 61:5C:86:2F:C7:A6:79:B8:6D:CD:47:32:0A:3B:71:EC:B5:57:1E:68:23:A7:89:23:48:85:67:94:FE:96:A8:47. Smoke: yes: APK on r121_api36 (read-only AVD; prior locally signed versionCode 1 uninstalled), cold start 3266 ms to sign-in, user+4 signed in, For you, Event Göl gezisi, Settings > Sign out -> sign-in screen; 4 screenshots; crash buffer empty. 7 declared deviations. New node BUILD-39 +done, BUILT · accepted head 67829c8 (D-18-ACCEPT) · RC1 · Play closed-test candidate, pointer STORE-SHOTS-1; G6 Mobile already 67829c8 (D-18-ACCEPT, D-G6-MINIMUMS-22 = the brief's -14); track pointers unchanged; PRODUCTION NOT_APPLIED for migrations 121–213."
+    },
+    {
+      "at": "2026-11-05T04:28:02.000Z",
+      "kind": "JF027_P9_R11_R2_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (P9-R11-R2 brief; D-R139R1-RATINGS; D-OQ-D18-SERVER; D-UNATTENDED-1; 0 sub-agents)",
+      "reason": "JF027-P9-R11-R2 (P9 track, implementer, repair: review 139-R1 R139-R1-1 .. -3 and the D-18 server reads A-1 .. A-3, folded into 213 amended in place again) at Platform p9-r10 db3ebef5 (8ba23413 + 3 commits, 0 sub-agents, no live key used); 213 ACA3FEC3 (applied nowhere); 207 - 212 frozen; fresh container; the 212 snapshot -> 213 R2 POSTIMAGE_OK, ledger 169, anon 52 / PUBLIC 0 / authenticated 561; the Storage-74 path 211 -> 212 -> 213 POSTIMAGE_OK; re-run blocked, REAPPLY ok, drift refused, 212 missing refused, catalogue unchanged each; section c plants storage / realtime / vendor_x / pgmq_public VENDOR_INFO, public / jf_rls refused; chain 0->213 169/0, c213 = s213; 213 suite 244/244 (51/175 on 212, 244/244 on Storage-74); battery 93 suites 0 regressions, 213 negatives 121/121; 028E 139/0 state:213 PASS; lock set 41 = R1; dry-run 14/14 none deployed; contracts 3 pre-existing only; 9 declared deviations; P9 node +p9-r11-r2 IMPLEMENTED · awaiting review 139-R2, node pointer REVIEW-139-R2 (binds db3ebef5); track, global, S and D pointers, G6, accepted heads and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–213."
     }
   ],
   "delegated_decision_policy": {
@@ -179345,7 +179453,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review139-r1-20261104/INDEPENDENT_REVIEW_139_R1.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r11-r2-20261105/TASK_RECORD_JF027_P9_R11_R2.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -289741,6 +289849,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "BUILD-39 built (Mobile d12 67829c8b = RC1, build 39 iOS / APK / AAB; BUILT · accepted head 67829c8 (D-18-ACCEPT) · RC1 · Play closed-test candidate; node pointer STORE-SHOTS-1); G6 Mobile unchanged (67829c8 since D-18-ACCEPT); execution checkpoint and track pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-39-20261105/TASK_RECORD_JF027_BUILD_39.md"
+    },
+    {
+      "at": "2026-11-05T04:28:02.000Z",
+      "previous": "JF027_P9_R11_R1_REVIEW139_R1_REPAIR_REQUIRED_P_8ba23413",
+      "current": "JF027_P9_R11_R2_IMPLEMENTED_REVIEW_139_R2_NEXT_P_db3ebef5",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "P9-R11-R2 amended migration 213 in place again (ACA3FEC3) at Platform p9-r10 db3ebef5 (IMPLEMENTED · awaiting review 139-R2); P9 node pointer REVIEW-139-R2 (binds db3ebef5); track / global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r11-r2-20261105/TASK_RECORD_JF027_P9_R11_R2.md"
     }
   ],
   "next_checkpoint": {
@@ -309027,5 +309143,8 @@
   "updated_at_before_20261104_review139r1": "2026-11-04T22:35:21.000Z",
   "updated_at_before_20261105_review137r5": "2026-11-04T23:06:31.000Z",
   "updated_at_before_20261105_d18_accept": "2026-11-05T01:57:10.000Z",
-  "updated_at_before_20261105_build_39": "2026-11-05T03:13:49.000Z"
+  "updated_at_before_20261105_build_39": "2026-11-05T03:13:49.000Z",
+  "execution_checkpoint_before_20261105_p9r11r2": "JF027_P9_R11_R1_REVIEW139_R1_REPAIR_REQUIRED_P_8ba23413",
+  "checkpoint_evidence_before_20261105_p9r11r2": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review139-r1-20261104/INDEPENDENT_REVIEW_139_R1.md",
+  "updated_at_before_20261105_p9r11r2": "2026-11-05T03:52:44.000Z"
 }
