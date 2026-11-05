@@ -6334,3 +6334,8 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - G6 proof -> D-G6-MINIMUMS-23 (Platform 8d8ab185, Web c416bb8b, Mobile 67829c8). Backup A 477dc24a kept in C:/dev/staging-backups (local).
 - Functions 14 = 8d8ab185 (geocode_address_v1 v3, Google provider; GOOGLE_GEOCODING_KEY / GEOCODE_PROVIDER set). Next: OQ-OPS213-2 PC-MEDIA-WORKER; BUILD-40 client smoke; P9-R12 (D-P9R12-LIST).
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-213-20261105/OPS_213_STAGING.md (SHA-256 61F38F9A7EAD2298F1EFF4F765F723AD9FD03F27AE7DAE9B3DCDEC9EB1C21CE6). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–213.
+
+# HANDOFF - JF-CLOSE-027 OPS-213-ADD-1: PC-MEDIA-WORKER on staging (OPS track, 2026-11-05)
+
+- The shared-media deletion worker job re-installed on staging from 8d8ab185 (every minute; empty queue -> no request). OQ-OPS213-2 closed. Next: BUILD-40 client smoke; P9-R12 (D-P9R12-LIST).
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-213-20261105/OPS_213_STAGING.md section ADD-1 (SHA-256 E63B0CDDEAA49E9C884EE0BE10E83D5157AB91F38652D22C86C684EC73154C44). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–213.

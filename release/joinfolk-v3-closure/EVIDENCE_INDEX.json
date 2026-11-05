@@ -86865,6 +86865,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "staging only; PC-GEOCODE / step 5 ran after the apply (ambiguous key in staging.env until the Owner fixed it; DEV-OPS213-1); PC-MEDIA-WORKER not in the brief (OQ-OPS213-2); client smoke deferred to BUILD-40; implementer self-check; PRODUCTION NOT_APPLIED for migrations 121–213"
+    },
+    {
+      "evidence_id": "EV-JF027-OPS-213-ADD-1-20261105",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-213-20261105/OPS_213_STAGING.md",
+      "sha256": "E63B0CDDEAA49E9C884EE0BE10E83D5157AB91F38652D22C86C684EC73154C44",
+      "observed_at": "2026-11-05T21:50:04.000Z",
+      "status": "DONE",
+      "track": "OPS",
+      "task": "JF-CLOSE-027",
+      "command": "ops-213-20261105/scripts: add1_state.sql, add1_early_exit.sql, add1_post.sql, add1_net_rate.sql, target_check.sh, psql_run.sh, mgmt_read.py; SCHEDULE_SHARED_MEDIA_DELETION_WORKER.sql (8d8ab185) on the local rehearsal then staging; ledger_add1.py (--dry-run on a copy first); psql 17.6 (docker supabase/postgres 17.6.1.167)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-213-ADD-1 (PC-MEDIA-WORKER, staging)",
+      "verdict": "DONE",
+      "files": {
+        "OPS_213_STAGING.md": "E63B0CDDEAA49E9C884EE0BE10E83D5157AB91F38652D22C86C684EC73154C44",
+        "SHA256_EVIDENCE.txt": "re-written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "staging only; the queue was empty, so only the early-exit path ran (no Edge call by the worker); implementer self-check; PRODUCTION NOT_APPLIED for migrations 121–213"
     }
   ],
   "source_references": [
@@ -87357,7 +87376,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R11_R3_REVIEW139_R3_PASS_AWAITING_OWNER_ACCEPTANCE_P_8d8ab185",
-  "updated_at": "2026-11-05T19:38:10.000Z",
+  "updated_at": "2026-11-05T21:50:04.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -87808,5 +87827,6 @@
   "updated_at_before_20261105_d_19b": "2026-11-05T16:48:07.000Z",
   "updated_at_before_20261105_review139r3": "2026-11-05T17:55:26.000Z",
   "execution_checkpoint_before_20261105_review139r3": "JF027_P9_R11_R3_IMPLEMENTED_REVIEW_139_R3_NEXT_P_8d8ab185",
-  "updated_at_before_20261105_ops_213": "2026-11-05T18:20:31.000Z"
+  "updated_at_before_20261105_ops_213": "2026-11-05T18:20:31.000Z",
+  "updated_at_before_20261105_ops_213_add_1": "2026-11-05T19:38:10.000Z"
 }

@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-05T19:38:10.000Z",
+  "updated_at": "2026-11-05T21:50:04.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34983,6 +34983,13 @@
           "status": "OPEN",
           "reason": "JF027-OPS-213 (0 sub-agents; step 0 D-P9R11-OWNER-ACCEPTANCE written before, snapshot 9cfbfe3): migration 213''' (95F39458) of p9-r10 8d8ab185 applied to staging otzfwilsiqrvbpcyahuv: backup A 477dc24a…, rehearsal POSTIMAGE_OK, staging PREIMAGE_OK post-212 / POSTIMAGE_OK first apply, ledger 169, lock window 11,305 ms; 028E state:213 PASS; grants 0 / 52 / 561; buyer snapshot table service-only; the 5 new RPCs authenticated-only; feed 13/13 source columns; review_prompt registered; VENDOR_INFO 14; review_prompt_sweep_10m activated (PC-REVIEW-PROMPT staging half; first run succeeded 19:30Z); video sweep active; smoke 10/10. PC-GEOCODE (GOOGLE_GEOCODING_KEY, GEOCODE_PROVIDER=google; after the Owner left one key entry in staging.env) and geocode_address_v1 deployed (v3, 8d8ab185): google 200, 30 d cache row, second call cached; deployed 14/14, dry-run 0. S-DE-E -> DONE (Owner) · staging 213 · 8d8ab185 (functions 8d8ab185; geocode google); AE scope staging line -> #213; G6 proof -> D-G6-MINIMUMS-23; PRODUCTION NOT_APPLIED for migrations 121–213.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-213-20261105/OPS_213_STAGING.md"
+        },
+        {
+          "at": "2026-11-05T21:50:04.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-OPS-213-ADD-1 (Owner ruling 2026-11-05; answers OQ-OPS213-2; 0 sub-agents): PC-MEDIA-WORKER on staging otzfwilsiqrvbpcyahuv: tools/jf022-media-deletion/SCHEDULE_SHARED_MEDIA_DELETION_WORKER.sql of 8d8ab185 (sha256 b9e7b02c) dry-run on the local rehearsal (2 runs rc 0, idempotent), applied 21:46:53Z rc 0: job joinfolk-shared-media-deletion-worker-v1 (jobid 13 -> 19) every minute active, invoker invoke_shared_media_deletion_worker_v1 with the P9-R11 empty-queue early exit (md5 0c2c937b = rehearsal); runs 21:47 / 21:48 succeeded; early-exit probe NULL, 0 pg_net rows; pg_net responses 2/min -> 1/min. Rehearsal container removed. S-DE-E status unchanged; PRODUCTION NOT_APPLIED for migrations 121–213.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-213-20261105/OPS_213_STAGING.md"
         }
       ],
       "execution_subgates": [
@@ -62202,6 +62209,31 @@
           "g6": "D-G6-MINIMUMS-23: Platform -> 8d8ab185, Web -> c416bb8b, Mobile 67829c8",
           "accepted_heads": "Platform 8d8ab185 (D-P9R11-OWNER-ACCEPTANCE, step 0); others unchanged",
           "pointers": "P9 node OPS-213 (step 0; unchanged here); others unchanged",
+          "production_touched": "NO",
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–213"
+        },
+        "ops_213_add_1": {
+          "at": "2026-11-05T21:50:04.000Z",
+          "date": "2026-11-05",
+          "outcome": "DONE (PC-MEDIA-WORKER on staging; OQ-OPS213-2 answered by the Owner and done)",
+          "authority": "OWNER ruling (OPS-213-ADD-1: run PC-MEDIA-WORKER now on staging) + IMPLEMENTER (one AI session, 0 sub-agents)",
+          "file": "tools/jf022-media-deletion/SCHEDULE_SHARED_MEDIA_DELETION_WORKER.sql of p9-r10 8d8ab185 (LF export; sha256 b9e7b02ca129b54cd3031c0fe73bf3862f191607b959b1cc457a50b1000a6cba = git show)",
+          "schedules": "job joinfolk-shared-media-deletion-worker-v1, schedule '* * * * *', command SELECT public.invoke_shared_media_deletion_worker_v1(); (SECURITY DEFINER; EXECUTE revoked from PUBLIC / anon / authenticated / service_role; empty queue -> NULL, no request; else net.http_post to the shared-media-deletion-worker Edge function, limit 10, max_rounds 5)",
+          "pre": "staging job 13 active every minute, invoker pre-R11 (md5 12becc46, no early exit); queue 0 (due 0, expired leases 0); vault names 3/3; Edge secret name SHARED_MEDIA_DELETION_WORKER_SECRET present; shared-media-deletion-worker ACTIVE v9",
+          "dry_run": "local ops213-rehearsal-db (backup A + 213, vault placeholders): run 1 / run 2 rc 0; jobid 20; invoker md5 0c2c937b; probe NULL, 0 pg_net rows; local runs succeeded",
+          "apply": "staging 2026-11-05T21:46:53Z, role postgres via the session pooler, target check first: BEGIN ... COMMIT rc 0",
+          "verify": "cron.job: jobid 19 joinfolk-shared-media-deletion-worker-v1 * * * * * active; next run by schedule 21:48:00Z (read 21:47:09Z); invoker md5 0c2c937b = rehearsal, prosecdef, ACL postgres only; runs 583822 21:47:00Z and 583826 21:48:00Z succeeded (1 row = NULL); early-exit probe (guarded, rolled back) NULL with 0 new net.http_request_queue rows; pg_net responses 2/min (21:36-21:46) -> 1/min (21:47, 21:48)",
+          "deviations": [
+            "DEV-OPS213-A1-1 (old run history under jobid 13)",
+            "DEV-OPS213-A1-2 (\"0 rows\" = NULL result, 0 pg_net rows)",
+            "DEV-OPS213-A1-3 (runner re-created and removed)"
+          ],
+          "containers": "ops213-rehearsal-db removed (Owner ruling); ops213-runner removed; backup A and LF export kept",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-213-20261105/OPS_213_STAGING.md section ADD-1",
+          "record_sha256": "E63B0CDDEAA49E9C884EE0BE10E83D5157AB91F38652D22C86C684EC73154C44",
+          "record_sha256_before_add_1": "61F38F9A7EAD2298F1EFF4F765F723AD9FD03F27AE7DAE9B3DCDEC9EB1C21CE6",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-213-20261105/SHA256_EVIDENCE.txt (re-written after this ledger write; hash in the bridge)",
+          "evidence_id": "EV-JF027-OPS-213-ADD-1-20261105",
           "production_touched": "NO",
           "production": "PRODUCTION NOT_APPLIED for migrations 121–213"
         }
@@ -155840,6 +155872,16 @@
       "change_request": "none",
       "authority": "OWNER (D-P9R11-OWNER-ACCEPTANCE, via the OPS-213 brief; the key order by the Owner) + IMPLEMENTER (OPS-213; 0 sub-agents)",
       "reason": "JF027-OPS-213 (0 sub-agents; step 0 D-P9R11-OWNER-ACCEPTANCE written before, snapshot 9cfbfe3): migration 213''' (95F39458) of p9-r10 8d8ab185 applied to staging otzfwilsiqrvbpcyahuv: backup A 477dc24a…, rehearsal POSTIMAGE_OK, staging PREIMAGE_OK post-212 / POSTIMAGE_OK first apply, ledger 169, lock window 11,305 ms; 028E state:213 PASS; grants 0 / 52 / 561; buyer snapshot table service-only; the 5 new RPCs authenticated-only; feed 13/13 source columns; review_prompt registered; VENDOR_INFO 14; review_prompt_sweep_10m activated (PC-REVIEW-PROMPT staging half; first run succeeded 19:30Z); video sweep active; smoke 10/10. PC-GEOCODE (GOOGLE_GEOCODING_KEY, GEOCODE_PROVIDER=google; after the Owner left one key entry in staging.env) and geocode_address_v1 deployed (v3, 8d8ab185): google 200, 30 d cache row, second call cached; deployed 14/14, dry-run 0. S-DE-E -> DONE (Owner) · staging 213 · 8d8ab185 (functions 8d8ab185; geocode google); AE scope staging line -> #213; G6 proof -> D-G6-MINIMUMS-23; PRODUCTION NOT_APPLIED for migrations 121–213."
+    },
+    {
+      "at": "2026-11-05T21:50:04.000Z",
+      "kind": "JF027_OPS_213_ADD_1_DONE",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER (OPS-213-ADD-1 ruling) + IMPLEMENTER (0 sub-agents)",
+      "reason": "JF027-OPS-213-ADD-1 (Owner ruling 2026-11-05; answers OQ-OPS213-2; 0 sub-agents): PC-MEDIA-WORKER on staging otzfwilsiqrvbpcyahuv: tools/jf022-media-deletion/SCHEDULE_SHARED_MEDIA_DELETION_WORKER.sql of 8d8ab185 (sha256 b9e7b02c) dry-run on the local rehearsal (2 runs rc 0, idempotent), applied 21:46:53Z rc 0: job joinfolk-shared-media-deletion-worker-v1 (jobid 13 -> 19) every minute active, invoker invoke_shared_media_deletion_worker_v1 with the P9-R11 empty-queue early exit (md5 0c2c937b = rehearsal); runs 21:47 / 21:48 succeeded; early-exit probe NULL, 0 pg_net rows; pg_net responses 2/min -> 1/min. Rehearsal container removed. S-DE-E status unchanged; PRODUCTION NOT_APPLIED for migrations 121–213."
     }
   ],
   "delegated_decision_policy": {
@@ -310020,5 +310062,6 @@
   "checkpoint_evidence_before_20261105_review139r3": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r11-r3-20261105/TASK_RECORD_JF027_P9_R11_R3.md",
   "updated_at_before_20261105_review139r3": "2026-11-05T17:55:26.000Z",
   "updated_at_before_20261105_ops_213_step0": "2026-11-05T18:20:31.000Z",
-  "updated_at_before_20261105_ops_213": "2026-11-05T19:06:14.000Z"
+  "updated_at_before_20261105_ops_213": "2026-11-05T19:06:14.000Z",
+  "updated_at_before_20261105_ops_213_add_1": "2026-11-05T19:38:10.000Z"
 }
