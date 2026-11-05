@@ -86807,6 +86807,25 @@
         "BRIDGE_P9_R11_R3.txt": "the bridge, kept in the evidence folder"
       },
       "limitations": "implementer self-check; review 139-R3 (tiered) follows; local disposable container only (p9r11r3-db 127.0.0.1:59617, re-created fresh for the proof); no Edge Function changed or deployed (dry-run only); no live Stripe key; no Google key value; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–213"
+    },
+    {
+      "evidence_id": "EV-JF027-D-19B-20261105",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d19b-20261105/TASK_RECORD_JF027_D19B.md",
+      "sha256": "BD556DB25DFE6CCD0AB3046842BCBD9BE37ABA7A96207E108B2606D969B872D3",
+      "observed_at": "2026-11-05T17:55:26.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "d19b-20261105/scripts: stack/* (copy_volumes_d19b, stack_up_d19b d8w, apply_213_d19b), gateway_d19b.mjs, dev_d19b.py, emu_d19b.sh, signin.sh, as_user_d19b.sh, swipe_caps_d19b.sh, build_d19b_apk.sh, addkeys_d19b.mjs, polish_scan_d19b.py, eslint_delta_d19b.mjs, ledger_d19b.py (--dry-run first); render-checklist, evaluate-gates, evaluate-gates.test",
+      "exit_code": 0,
+      "scope": "JF027-D-19b merged into the D-19 head (Mobile d12-mobile d12 d1d4f0c3 = D-19a 4e9e473 + 22 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_D19B.md": "BD556DB25DFE6CCD0AB3046842BCBD9BE37ABA7A96207E108B2606D969B872D3",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; DEVICE_RUN_7 section B on release APKs 530b5b4 / 73747d7 / merged 22e217d / final (see the record) against a local 213 R2 stack, API 36 (+ API 31 for the swipe and the merge sample); members-only publish and member groups server-blocked (OQ-D19B-MEMBERS -> P9-R12); DP-A11 cards / DP-A15 not done; iOS not run; PRODUCTION NOT_APPLIED for migrations 121-213"
     }
   ],
   "source_references": [
@@ -87299,7 +87318,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R11_R3_IMPLEMENTED_REVIEW_139_R3_NEXT_P_8d8ab185",
-  "updated_at": "2026-11-05T16:48:07.000Z",
+  "updated_at": "2026-11-05T17:55:26.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -87746,5 +87765,6 @@
   "execution_checkpoint_before_20261105_review139r2": "JF027_P9_R11_R2_IMPLEMENTED_REVIEW_139_R2_NEXT_P_db3ebef5",
   "updated_at_before_20261105_d_19a": "2026-11-05T13:57:34.000Z",
   "updated_at_before_20261105_p9r11r3": "2026-11-05T15:46:22.000Z",
-  "execution_checkpoint_before_20261105_p9r11r3": "JF027_P9_R11_R2_REVIEW139_R2_PASS_PENDING_OWNER_P3_P_db3ebef5"
+  "execution_checkpoint_before_20261105_p9r11r3": "JF027_P9_R11_R2_REVIEW139_R2_PASS_PENDING_OWNER_P3_P_db3ebef5",
+  "updated_at_before_20261105_d_19b": "2026-11-05T16:48:07.000Z"
 }
