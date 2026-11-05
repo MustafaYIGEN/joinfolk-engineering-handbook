@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-05T18:20:31.000Z",
+  "updated_at": "2026-11-05T19:06:14.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34969,6 +34969,13 @@
           "status": "OPEN",
           "reason": "Independent tiered re-review 139-R3 of JF027-P9-R11-R3 (Platform p9-r10 8d8ab185, migration 213 triple-prime 95F39458): PASS. P1 0 P2 0 P3 0 P4 0: R139-R2-1 (shared-mutation-removed; event_buyer_snapshots_v1 private, readers take the Event's copy, fall back to the live layout only after the Host changed the frame; another Event untouched, layout row hash equal; manager matrix 4/4; R8_03 end to end; publish v4 seated as the manager, buyers see 3 seats), R139-R2-2, -3, -4 repaired as ruled; legacy v1 has no client caller (dead, retire in P9-R12); counted proof reproduced (chain 169/0, 254/254, 240/14 on db3ebef5, battery 93/0, 028E state:213 PASS, lock 44, grants 0/52/561) P9 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; P9 node pointer -> P9-R11-ACCEPT; track and global pointers unchanged; JF-CLOSE-015 unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-213.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review139-r3-20261105/INDEPENDENT_REVIEW_139_R3.md"
+        },
+        {
+          "at": "2026-11-05T19:06:14.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-OPS-213 step 0 (0 sub-agents): D-P9R11-OWNER-ACCEPTANCE recorded (P9-R11-ACCEPT, Owner 2026-11-05 19:50): Platform p9 8d8ab185 (= cc41c43a + P9-R11 5 + R1 4 + R2 3 + R3 3), migration 213''' SHA-256 95F39458; reviews 139 REPAIR (D-R139-RATINGS), 139-R1 REPAIR (D-R139R1-RATINGS), 139-R2 PASS-PENDING-OWNER (D-R139R2-RATINGS), 139-R3 PASS 0/0/0/0 (snapshot 7dff63f). Rulings recorded: D-R139-RATINGS, D-R139R1-RATINGS, D-R139R2-RATINGS, D-REVIEW-PROMPT-1 (+ section 2), D-EVENT-TYPES-1a, D-P9R12-LIST, D-G6-MINIMUMS-23 (text; the G6 proof at step 7); already recorded: D-ROUTER-PIN-1. OQs routed to D-19 and S-PW-R6. P9 node -> ACCEPTED (Owner) · 8d8ab185 · Packet C Platform head, pointer OPS-213, platform_accepted_head -> 8d8ab185. G6, the S-DE-E node, task statuses and every track / global pointer unchanged. PRODUCTION NOT_APPLIED for migrations 121–213.",
+          "evidence": "C:/dev/jf-briefs/OPS-213.md"
         }
       ],
       "execution_subgates": [
@@ -59231,9 +59238,9 @@
         "pointer_rule_20261028_records_3": "node pointer -> STORE-READY (the next packet on the D-13 head); track pointers unchanged (D-LEDGER-POINTERS-1: acceptances move the node pointer only)"
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3",
-        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
-        "pointer": "P9-R11-ACCEPT",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept",
+        "status": "ACCEPTED (Owner) · 8d8ab185 · Packet C Platform head",
+        "pointer": "OPS-213",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -59417,9 +59424,9 @@
         "node_before_20261027_records_2b": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114",
         "status_before_20261027_records_2b": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
         "pointer_before_20261027_records_2b": "P9-ACCEPT",
-        "owner_acceptance": "ACCEPTED_BY_OWNER (D-P9R10-OWNER-ACCEPTANCE, 2026-11-03 08:55)",
-        "accepted_date": "2026-11-03",
-        "platform_accepted_head": "cc41c43a2f76bd641ffc9b704aa1f7cddc30e410",
+        "owner_acceptance": "ACCEPTED_BY_OWNER (D-P9R11-OWNER-ACCEPTANCE, 2026-11-05 19:50)",
+        "accepted_date": "2026-11-05",
+        "platform_accepted_head": "8d8ab18542b86d223148e539cc58ba376f1b7fb3",
         "platform_accepted_head_scope": "the Packet C Platform head: #45-#206 (#45-#204 of the accepted P8 head c14254f6 + migration 205 SHA-256 306756696D510E38C34A341EDA2EDB712B98B4D2E34B6F3CA8BB88879C1836AA + migration 206 SHA-256 5366FFD862B69083889251FFA69DF117AA180CD0B7828A4F0C3FEA50498C6D6B, both never applied anywhere) and PACKET_C_RUNBOOK.md (3.5 jobs created disabled incl. event_video_abandon_sweep_15m; 028E state:206 133 / 0 / 2 / 1)",
         "platform_accepted_head_before_note_20261027_records_2b": "no platform_accepted_head leaf existed on the P9 node; the P8-LIVE node keeps c14254f6 as written (superseded as Packet C head by this one)",
         "p9-accept": {
@@ -60118,6 +60125,72 @@
           "report_sha256": "43F1EF26A6C7FBC4A3451077535F54B012A6AF58498052FDA07A973C26C4DACE",
           "next": "P9-R11-ACCEPT",
           "see": "p9_independent_review139r3_20261105_review139r3"
+        },
+        "node_before_20261105_ops_213_step0": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3",
+        "status_before_20261105_ops_213_step0": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer_before_20261105_ops_213_step0": "P9-R11-ACCEPT",
+        "owner_acceptance_before_20261105_ops_213_step0": "ACCEPTED_BY_OWNER (D-P9R10-OWNER-ACCEPTANCE, 2026-11-03 08:55)",
+        "accepted_date_before_20261105_ops_213_step0": "2026-11-03",
+        "platform_accepted_head_before_20261105_ops_213_step0": "cc41c43a2f76bd641ffc9b704aa1f7cddc30e410",
+        "p9-r11-accept": {
+          "at": "2026-11-05T19:06:14.000Z",
+          "date": "2026-11-05",
+          "owner_time": "2026-11-05 19:50 (as the OPS-213 brief states)",
+          "packet": "JF027-OPS-213 step 0 (Owner acceptance to the ledger; OPS track session)",
+          "status": "ACCEPTED (Owner) · 8d8ab185 · Packet C Platform head",
+          "decision": "D-P9R11-OWNER-ACCEPTANCE",
+          "brief": "C:/dev/jf-briefs/OPS-213.md",
+          "brief_sha256": "096E7B2E0234054AE1393BF6AAECA389DF3B3DA22CD05D5C0FCB567B4FE4B86C",
+          "brief_step0_verbatim": "Append P9 node `P9-R11-ACCEPT`: head **`8d8ab185`** = `cc41c43a` + P9-R11 (5) + R1 (4) + R2 (3) + R3 (3) — list from `git log cc41c43a..8d8ab185 --oneline`; 213‴ sha `95F39458E166E091949869F43EFFAF3DAEA6001D06E87079F522DD8AD95C7E45` ; reviews 139 (REPAIR; D-R139-RATINGS), 139-R1 (REPAIR; D-R139R1-RATINGS), 139-R2 (PASS-PENDING-OWNER; D-R139R2-RATINGS), **139-R3 PASS 0/0/0/0** (snapshot 7dff63f; review sha `43F1EF26…`, findings sha `F2291D1F…`, evidence sha `7BE8C077…`). Rulings recorded if missing: D-R139-RATINGS, D-R139R1-RATINGS, D-R139R2-RATINGS, D-REVIEW-PROMPT-1 §2 (personal Events none), D-EVENT-TYPES-1a (write-fallback until 214), D-ROUTER-PIN-1 (already), **D-P9R12-LIST** (P9-R12 = migration 214: seed the 44 `D-EVENT-TYPES-1` keys into `event_types_v1`; `attendance_visibility` + `set_attendance_visibility_v1` (M-114); Host member groups + members-only publish audience; Host slug column + `/organizers/<slug>`; retire `prepare_buyer_snapshot_for_publish_v1`; `assert_published_buyer_snapshot_invariant_v1` raises on a frame without `buyer_snapshot`; unknown-vs-unseen parity on `prepare_buyer_snapshot_for_publish_v2`; D-18 A-* leftovers none). OQ to D-19: Mobile comments read treats `MEDIA_NOT_AVAILABLE` as the quiet \"may not read\" case (→ D-19-R0/REVIEW-140 note). OQ to S-PW-R6: seated-publish client reads published availability, not the layout row. D-G6-MINIMUMS-23: Platform `8d8ab185`, Mobile `67829c8`, Web `c416bb8b` (child-safety deploy). Pointer → OPS-213. Dry-run on a copy, live write, snapshot, no push.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-213-20261105",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-213-20261105/OPS_213_STAGING.md (written at step 7)",
+          "platform_head": "8d8ab18542b86d223148e539cc58ba376f1b7fb3",
+          "migration_213": "20270302120000_p9_r11_launch_gaps.sql (213''', amended in place R1 / R2 / R3, applied nowhere before OPS-213) SHA-256 95F39458E166E091949869F43EFFAF3DAEA6001D06E87079F522DD8AD95C7E45 (LF; = runbook mode 213 PIN = manifest)",
+          "frozen": "207 2D8D7021 / 208 AD5C0B22 / 209 FE64931F / 210 00A3C1E7 / 211 F7463165 / 212 6EB5DA61 unchanged",
+          "chain": "cc41c43a + P9-R11 (5) + R1 (4) + R2 (3) + R3 (3) = 15 commits (git log cc41c43a..8d8ab185 --oneline)",
+          "commits": [
+            "cab63569 P9R11-213",
+            "f8923f00 P9R11-SUPERSEDED-ROWS",
+            "e37b08cf P9R11-EDGE",
+            "db79bbe3 P9R11-PINS-DOC",
+            "e0ceef8b P9R11-RUNBOOK-NOTE",
+            "7b1c189a P9R11R1-213",
+            "9d3b1a21 P9R11R1-SUPERSEDED-ROWS",
+            "314d16ba P9R11R1-EDGE",
+            "8ba23413 P9R11R1-PINS-DOC",
+            "f16cd4f3 P9R11R2-213",
+            "8e06cd54 P9R11R2-SUPERSEDED-ROWS",
+            "db3ebef5 P9R11R2-PINS-DOC",
+            "493ca5b0 P9R11R3-213",
+            "a1a85730 P9R11R3-SUPERSEDED-ROWS",
+            "8d8ab185 P9R11R3-PINS-DOC"
+          ],
+          "reviews": [
+            "139 REPAIR (D-R139-RATINGS: R139-1 P3, R139-2..4 P4)",
+            "139-R1 REPAIR (D-R139R1-RATINGS: R139-R1-1 P3, R139-R1-2 / -3 P4)",
+            "139-R2 PASS-PENDING-OWNER (D-R139R2-RATINGS: R139-R2-1 P3, R139-R2-2..4 P4)",
+            "139-R3 PASS 0/0/0/0 (8d8ab185; snapshot 7dff63f; review 43F1EF26A6C7FBC4A3451077535F54B012A6AF58498052FDA07A973C26C4DACE, findings F2291D1F0C391CC2EBE6AB96BD6E9547B85E9C27750A47235C6B16DD0FE20831, evidence 7BE8C0776B016E0631A7DFC42E96524DA80A2AC0FF8C7ECD14FF7763A864DF13)"
+          ],
+          "rulings_recorded": [
+            "D-R139-RATINGS",
+            "D-R139R1-RATINGS",
+            "D-R139R2-RATINGS",
+            "D-REVIEW-PROMPT-1 (+ section 2)",
+            "D-EVENT-TYPES-1a",
+            "D-P9R12-LIST",
+            "D-G6-MINIMUMS-23"
+          ],
+          "rulings_already_recorded": [
+            "D-ROUTER-PIN-1"
+          ],
+          "p9_r12_list": "P9-R12 = migration 214: seed the 44 `D-EVENT-TYPES-1` keys into `event_types_v1`; `attendance_visibility` + `set_attendance_visibility_v1` (M-114); Host member groups + members-only publish audience; Host slug column + `/organizers/<slug>`; retire `prepare_buyer_snapshot_for_publish_v1`; `assert_published_buyer_snapshot_invariant_v1` raises on a frame without `buyer_snapshot`; unknown-vs-unseen parity on `prepare_buyer_snapshot_for_publish_v2`; D-18 A-* leftovers none",
+          "oq_to_d19": "OQ to D-19: Mobile comments read treats `MEDIA_NOT_AVAILABLE` as the quiet \"may not read\" case (→ D-19-R0/REVIEW-140 note).",
+          "oq_to_s_pw_r6": "OQ to S-PW-R6: seated-publish client reads published availability, not the layout row.",
+          "g6": "D-G6-MINIMUMS-23: Platform `8d8ab185`, Mobile `67829c8`, Web `c416bb8b` (child-safety deploy). The G6 gate proof is changed at OPS-213 step 7 (after the staging apply), as OPS-211+212 did; unchanged here.",
+          "pass_is_not_closure": "implementer and reviewer PASS were not closure; D-P9R11-OWNER-ACCEPTANCE is",
+          "pointer": "OPS-213",
+          "pushed": false,
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–213"
         }
       },
       "s_de_d_20261024_records_1": {
@@ -155691,6 +155764,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 139-R3 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-139-R3 verdict PASS on JF027-P9-R11-R3 (Platform p9-r10 8d8ab185); the P9 node only (D-LEDGER-POINTERS-1), track / global pointers kept; JF-CLOSE-015 untouched; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-213."
+    },
+    {
+      "at": "2026-11-05T19:06:14.000Z",
+      "kind": "JF027_P9_R11_OWNER_ACCEPTANCE",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER (D-P9R11-OWNER-ACCEPTANCE, via the OPS-213 brief) + IMPLEMENTER (OPS-213 step 0; 0 sub-agents)",
+      "reason": "JF027-OPS-213 step 0 (0 sub-agents): D-P9R11-OWNER-ACCEPTANCE recorded (P9-R11-ACCEPT, Owner 2026-11-05 19:50): Platform p9 8d8ab185 (= cc41c43a + P9-R11 5 + R1 4 + R2 3 + R3 3), migration 213''' SHA-256 95F39458; reviews 139 REPAIR (D-R139-RATINGS), 139-R1 REPAIR (D-R139R1-RATINGS), 139-R2 PASS-PENDING-OWNER (D-R139R2-RATINGS), 139-R3 PASS 0/0/0/0 (snapshot 7dff63f). Rulings recorded: D-R139-RATINGS, D-R139R1-RATINGS, D-R139R2-RATINGS, D-REVIEW-PROMPT-1 (+ section 2), D-EVENT-TYPES-1a, D-P9R12-LIST, D-G6-MINIMUMS-23 (text; the G6 proof at step 7); already recorded: D-ROUTER-PIN-1. OQs routed to D-19 and S-PW-R6. P9 node -> ACCEPTED (Owner) · 8d8ab185 · Packet C Platform head, pointer OPS-213, platform_accepted_head -> 8d8ab185. G6, the S-DE-E node, task statuses and every track / global pointer unchanged. PRODUCTION NOT_APPLIED for migrations 121–213."
     }
   ],
   "delegated_decision_policy": {
@@ -309868,5 +309951,6 @@
   "updated_at_before_20261105_d_19b": "2026-11-05T16:48:07.000Z",
   "execution_checkpoint_before_20261105_review139r3": "JF027_P9_R11_R3_IMPLEMENTED_REVIEW_139_R3_NEXT_P_8d8ab185",
   "checkpoint_evidence_before_20261105_review139r3": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r11-r3-20261105/TASK_RECORD_JF027_P9_R11_R3.md",
-  "updated_at_before_20261105_review139r3": "2026-11-05T17:55:26.000Z"
+  "updated_at_before_20261105_review139r3": "2026-11-05T17:55:26.000Z",
+  "updated_at_before_20261105_ops_213_step0": "2026-11-05T18:20:31.000Z"
 }

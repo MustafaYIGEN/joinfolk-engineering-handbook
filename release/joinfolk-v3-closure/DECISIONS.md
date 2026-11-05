@@ -8658,3 +8658,80 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
 - Findings: none
 - Open questions: OQ-R139R3-1 (S-PW-R6): after a v2 prepare the buyer snapshot is no longer in venue_layouts.venue_frame_def; a seated publish client must bind to the Event's published availability | OQ-R139R3-2 (D-19): Mobile getMediaCommentsV2 branches on NOT_AUTHORIZED; from 213 R3 the same case answers MEDIA_NOT_AVAILABLE (and host_* NULL for a personal Event's memory)
 - P9 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE (node +review-139-r3); P9 node pointer -> P9-R11-ACCEPT; track and global pointers unchanged; JF-CLOSE-015 unchanged. No Owner acceptance; task status, accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-213.
+
+## D-P9R11-OWNER-ACCEPTANCE (Owner decision; P9 track; 2026-11-05 19:50; recorded 2026-11-05T19:06:14.000Z by JF027-OPS-213 step 0)
+
+- Source: the OPS-213 brief (C:/dev/jf-briefs/OPS-213.md, SHA-256 096E7B2E0234054AE1393BF6AAECA389DF3B3DA22CD05D5C0FCB567B4FE4B86C), step 0, verbatim:
+  > Append P9 node `P9-R11-ACCEPT`: head **`8d8ab185`** = `cc41c43a` + P9-R11 (5) + R1 (4) + R2 (3) + R3 (3) — list from `git log cc41c43a..8d8ab185 --oneline`; 213‴ sha `95F39458E166E091949869F43EFFAF3DAEA6001D06E87079F522DD8AD95C7E45` ; reviews 139 (REPAIR; D-R139-RATINGS), 139-R1 (REPAIR; D-R139R1-RATINGS), 139-R2 (PASS-PENDING-OWNER; D-R139R2-RATINGS), **139-R3 PASS 0/0/0/0** (snapshot 7dff63f; review sha `43F1EF26…`, findings sha `F2291D1F…`, evidence sha `7BE8C077…`). Rulings recorded if missing: D-R139-RATINGS, D-R139R1-RATINGS, D-R139R2-RATINGS, D-REVIEW-PROMPT-1 §2 (personal Events none), D-EVENT-TYPES-1a (write-fallback until 214), D-ROUTER-PIN-1 (already), **D-P9R12-LIST** (P9-R12 = migration 214: seed the 44 `D-EVENT-TYPES-1` keys into `event_types_v1`; `attendance_visibility` + `set_attendance_visibility_v1` (M-114); Host member groups + members-only publish audience; Host slug column + `/organizers/<slug>`; retire `prepare_buyer_snapshot_for_publish_v1`; `assert_published_buyer_snapshot_invariant_v1` raises on a frame without `buyer_snapshot`; unknown-vs-unseen parity on `prepare_buyer_snapshot_for_publish_v2`; D-18 A-* leftovers none). OQ to D-19: Mobile comments read treats `MEDIA_NOT_AVAILABLE` as the quiet "may not read" case (→ D-19-R0/REVIEW-140 note). OQ to S-PW-R6: seated-publish client reads published availability, not the layout row. D-G6-MINIMUMS-23: Platform `8d8ab185`, Mobile `67829c8`, Web `c416bb8b` (child-safety deploy). Pointer → OPS-213. Dry-run on a copy, live write, snapshot, no push.
+- P9-R11 + R1 + R2 + R3 accepted at Platform p9-r10 `8d8ab18542b86d223148e539cc58ba376f1b7fb3` (= cc41c43a + 15 commits: cab63569, f8923f00, e37b08cf, db79bbe3, e0ceef8b, 7b1c189a, 9d3b1a21, 314d16ba, 8ba23413, f16cd4f3, 8e06cd54, db3ebef5, 493ca5b0, a1a85730, 8d8ab185; migration 213''' `20270302120000_p9_r11_launch_gaps.sql` SHA-256 `95F39458E166E091949869F43EFFAF3DAEA6001D06E87079F522DD8AD95C7E45`; 207–212 frozen) = the Packet C Platform head (supersedes cc41c43a).
+- Reviews: 139 REPAIR, 139-R1 REPAIR, 139-R2 PASS-PENDING-OWNER, **139-R3 PASS 0/0/0/0** (D-027-P9-REVIEW139-R3; snapshot 7dff63f; INDEPENDENT_REVIEW_139_R3.md 43F1EF26A6C7FBC4A3451077535F54B012A6AF58498052FDA07A973C26C4DACE, FINDINGS_139_R3.md F2291D1F0C391CC2EBE6AB96BD6E9547B85E9C27750A47235C6B16DD0FE20831, SHA256_EVIDENCE.txt 7BE8C0776B016E0631A7DFC42E96524DA80A2AC0FF8C7ECD14FF7763A864DF13).
+- P9 node -> ACCEPTED (Owner) · 8d8ab185 · Packet C Platform head (node +p9-r11-accept), pointer -> OPS-213, platform_accepted_head -> 8d8ab185. G6 proof at OPS-213 step 7. PRODUCTION NOT_APPLIED for migrations 121–213.
+
+## D-R139-RATINGS (Owner ratings and rulings; P9 track; 2026-11-04 21:10; pending-record until now; recorded 2026-11-05T19:06:14.000Z by JF027-OPS-213 step 0)
+
+- Source: C:/dev/jf-briefs/P9-R11-R1.md (SHA-256 3867A14DE9EC9CFFA06D6CB63A3CB24280AA501F433B7A12933DC2BD1F969A7F), verbatim:
+  > ## A. Ratings and rulings (D-R139-RATINGS, 2026-11-04 21:10)
+  >
+  > | id | rating | ruling |
+  > |---|---|---|
+  > | R139-1 | **P3** | Geocode cache: Google results cached **30 days** (`geocode_cache_store_v1` TTL by provider; Nominatim rows keep 90 d), cache rows carry `provider`; a hit is served with its **own** provider label and attribution (no relabelling of OSM answers as Google); function + contract updated. |
+  > | R139-2 | P4 | `nv2_deep_link` branch: `wall_poster_decided` → `/city-wall/<slug>` (or id route if no slug), per §213. |
+  > | R139-3 | P4 + **OQ-R139-1 ruling** | Event-level manager: **publish, unpublish, media moderation, ticket approve/reject/remove, venue linking = yes**; **cancel and archive = owner and Host managers only** (fan-out and irreversibility). Enforce in `can_manage_event_row_v1` callers for cancel/archive; §213 lists every write the role may do. |
+  > | R139-4 | P4 + **OQ-R139-2 ruling** | **Yes, hide**: a wall's poster memory with `poster_status` pending or rejected is readable only by its starter and Ops (RLS/read predicate); approved/replaced → public as today. Unsuitable images never reach other users in any surface. |
+- Applied by P9-R11-R1 (7b1c189a .. 8ba23413). PRODUCTION NOT_APPLIED for migrations 121–213.
+
+## D-REVIEW-PROMPT-1 (Owner ruling; P9 track; 2026-11-04 evening, section 2 2026-11-05 04:10; recorded 2026-11-05T19:06:14.000Z by JF027-OPS-213 step 0)
+
+- Source (section 1): C:/dev/jf-briefs/P9-R11-R1.md (SHA-256 3867A14DE9EC9CFFA06D6CB63A3CB24280AA501F433B7A12933DC2BD1F969A7F), section B item 5, verbatim:
+  > 5. **D-REVIEW-PROMPT-1** — notification `review_prompt` (social category): Event → 2 h after `end_at` to attendees eligible under `can_review_host_v2` who have not reviewed; venue reservation → 2 h after check-in to the guest; once per Event/reservation; producer = scheduled sweep (pg_cron, every 10 min, bounded batch, early exit) or trigger on end/check-in with delay — state which; payload `hostId`/`venueId`, `eventId`/`reservationId`, `targetName`; destination = the review screen; push category social.
+- Source (**section 2**, personal Events none): C:/dev/jf-briefs/P9-R11-R2.md (SHA-256 FFEBAEA4A819FEAE2EEC8B78C7F7D6A6F48DB602659D46A084438D64D6F70B0D), D-R139R1-RATINGS row R139-R1-3, verbatim:
+  > | R139-R1-3 review prompt for a personal Event links to `/organizers/<user id>` → IDENTITY_UNAVAILABLE | P4 + **D-REVIEW-PROMPT-1 §2** | **Personal (non-Host) Events get no review prompt at launch** — the sweep skips Events whose organizer is not a Host (`host_id` null); venue reservations unchanged. OQ-P9R11R1-6 answered accordingly; §213 says so. |
+- The OPS-213 brief names it "D-REVIEW-PROMPT-1 §2 (personal Events none)". Implemented in 213 (review_prompt_sweep_v1, pg_cron review_prompt_sweep_10m created paused; R2: personal Events skipped). PRODUCTION NOT_APPLIED for migrations 121–213.
+
+## D-R139R1-RATINGS (Owner ratings and rulings; P9 track; 2026-11-05 04:10; pending-record until now; recorded 2026-11-05T19:06:14.000Z by JF027-OPS-213 step 0)
+
+- Source: C:/dev/jf-briefs/P9-R11-R2.md (SHA-256 FFEBAEA4A819FEAE2EEC8B78C7F7D6A6F48DB602659D46A084438D64D6F70B0D), verbatim:
+  > ## A. Ratings and rulings (D-R139R1-RATINGS, 2026-11-05 04:10)
+  >
+  > | id | rating | ruling |
+  > |---|---|---|
+  > | R139-R1-1 Event-level manager refused on media moderation and venue linking | **P3** | The OQ-R139-1 ruling stands: **allowed**. Fix the four authority checks (`host_moderate_media_v1`, `set_event_presentation_mode_v1`, `set_event_linked_venue_v1`, `link_event_venue_layout_v1`) so an Event-level manager of *that* Event passes — scoped to the Event, never to the Host's other Events or Host settings. §213's role matrix is then **proven by running every listed write as the Event-level manager** (37 rows: allowed → ok, cancel/archive → refused), not by grep. The record's "the rest stays open" sentence is corrected in the R2 record, not edited. |
+  > | R139-R1-2 `unlike_comment_v1` exists-oracle | P4 | Unlike on a comment the caller cannot read answers exactly what an unknown id answers (`COMMENT_NOT_FOUND`); same for `like_comment_v1`. Suite row: third user + anon on a hidden/private comment = same error as random uuid. |
+  > | R139-R1-3 review prompt for a personal Event links to `/organizers/<user id>` → IDENTITY_UNAVAILABLE | P4 + **D-REVIEW-PROMPT-1 §2** | **Personal (non-Host) Events get no review prompt at launch** — the sweep skips Events whose organizer is not a Host (`host_id` null); venue reservations unchanged. OQ-P9R11R1-6 answered accordingly; §213 says so. |
+- Applied by P9-R11-R2 (f16cd4f3 .. db3ebef5). PRODUCTION NOT_APPLIED for migrations 121–213.
+
+## D-R139R2-RATINGS (Owner ratings and rulings; P9 track; 2026-11-05 15:45; pending-record until now; recorded 2026-11-05T19:06:14.000Z by JF027-OPS-213 step 0)
+
+- Source: C:/dev/jf-briefs/P9-R11-R3.md (SHA-256 6408DC9C7311313DEA864E8F1AA75FE3E0DACEFE8B21D6E636DD607EE6BFEEFA), verbatim:
+  > ## Ratings and rulings (D-R139R2-RATINGS, 2026-11-05 15:45)
+  >
+  > | id | rating | ruling |
+  > |---|---|---|
+  > | R139-R2-1 Event-level manager refused `prepare_buyer_snapshot_for_publish_v2` (BUYER_SNAPSHOT_LAYOUT_OWNER_MISMATCH) | **P3** | §213 stays: the manager may publish a seated Event of its own Event. The snapshot is **Event-scoped data**: if the function writes only the Event's buyer snapshot, the owner-mismatch check accepts the Event's own Host layout for an Event-level manager; if it mutates the Host's shared layout row, that mutation is removed (snapshot = copy) and the write stays Event-scoped — state which case applied. Suite row R8_03 re-done end-to-end (a real layout, past LAYOUT_REQUIRED) as manager (ok), stranger (refused), manager on E2 (refused). R2 record deviation 7 corrected in the R3 record (not edited). |
+  > | R139-R2-2 manager clears a draft's venue | P4 | `set_event_linked_venue_v1(draft, NULL)` refused for the manager like every draft write (D-MANAGER-DRAFT-1); owner/Host manager unchanged. Row added. |
+  > | R139-R2-3 personal-Event memory carries `host_*` | P4 | `host_id/host_name/host_avatar` NULL unless the Event has a `host_id`; OQ-P9R11R2-3 closed. Row added (A-2 third case). |
+  > | R139-R2-4 comments read / `get_featured_comment_v1` answer NOT_AUTHORIZED on an unseen photo | P4 | Both answer exactly what an unknown id answers (`MEDIA_NOT_AVAILABLE`), matching like/report. Row: third user + anon on participants-only photo vs random uuid → identical code and shape. |
+- Applied by P9-R11-R3 (493ca5b0 .. 8d8ab185; case: shared-mutation-removed); verified by review 139-R3 (PASS 0/0/0/0). PRODUCTION NOT_APPLIED for migrations 121–213.
+
+## D-EVENT-TYPES-1a (Owner ruling; D / P9 tracks; 2026-11-05; recorded 2026-11-05T19:06:14.000Z by JF027-OPS-213 step 0)
+
+- Source: the OPS-213 brief (SHA-256 096E7B2E0234054AE1393BF6AAECA389DF3B3DA22CD05D5C0FCB567B4FE4B86C), step 0, verbatim: "D-EVENT-TYPES-1a (write-fallback until 214)".
+- Recorder's note (not Owner text): no other Owner text of this id was found in C:/dev/jf-briefs; read with D-EVENT-TYPES-1 (D-EVENT-TYPES-1-LIST.md, 44 keys, "Keys are plain text in `events.event_type` (no migration)") and D-P9R12-LIST below (P9-R12 = migration 214 seeds the 44 keys into `event_types_v1`); the brief gives no further text, so the fallback's exact form is not stated here (the D-19 packet states it). PRODUCTION NOT_APPLIED for migrations 121–213.
+
+## D-P9R12-LIST (Owner decision; P9 track; 2026-11-05 19:50; recorded 2026-11-05T19:06:14.000Z by JF027-OPS-213 step 0)
+
+- Source: the OPS-213 brief (SHA-256 096E7B2E0234054AE1393BF6AAECA389DF3B3DA22CD05D5C0FCB567B4FE4B86C), step 0, verbatim:
+  > **D-P9R12-LIST** (P9-R12 = migration 214: seed the 44 `D-EVENT-TYPES-1` keys into `event_types_v1`; `attendance_visibility` + `set_attendance_visibility_v1` (M-114); Host member groups + members-only publish audience; Host slug column + `/organizers/<slug>`; retire `prepare_buyer_snapshot_for_publish_v1`; `assert_published_buyer_snapshot_invariant_v1` raises on a frame without `buyer_snapshot`; unknown-vs-unseen parity on `prepare_buyer_snapshot_for_publish_v2`; D-18 A-* leftovers none)
+- Review 139-R3 observations O-1 (retire prepare v1), O-2 (invariant raises without buyer_snapshot), O-3 (unknown-vs-unseen parity on prepare v2) are on this list. PRODUCTION NOT_APPLIED for migrations 121–213.
+
+## D-G6-MINIMUMS-23 (Owner decision; G6; 2026-11-05 19:50; text recorded 2026-11-05T19:06:14.000Z by JF027-OPS-213 step 0; the G6 gate proof is changed at step 7)
+
+- Source: the OPS-213 brief (SHA-256 096E7B2E0234054AE1393BF6AAECA389DF3B3DA22CD05D5C0FCB567B4FE4B86C), step 0, verbatim: "D-G6-MINIMUMS-23: Platform `8d8ab185`, Mobile `67829c8`, Web `c416bb8b` (child-safety deploy)."
+- Supersedes D-G6-MINIMUMS-22 (Platform cc41c43a, Mobile 67829c8, Web spw-b 3e6e15b2): Platform -> p9-r10 8d8ab185, Mobile 67829c8 unchanged, Web -> spw-b c416bb8b (S-PW-R6a child-safety deploy). G6 stays NOT_DONE. PRODUCTION NOT_APPLIED for migrations 121–213.
+
+## OQs routed by D-P9R11-OWNER-ACCEPTANCE (Owner; 2026-11-05 19:50; recorded 2026-11-05T19:06:14.000Z by JF027-OPS-213 step 0)
+
+- Source: the OPS-213 brief (SHA-256 096E7B2E0234054AE1393BF6AAECA389DF3B3DA22CD05D5C0FCB567B4FE4B86C), step 0, verbatim:
+  > OQ to D-19: Mobile comments read treats `MEDIA_NOT_AVAILABLE` as the quiet "may not read" case (→ D-19-R0/REVIEW-140 note).
+  > OQ to S-PW-R6: seated-publish client reads published availability, not the layout row.
+- = review 139-R3 OQ-R139R3-2 (D-19) and OQ-R139R3-1 (S-PW-R6). Recorded here and on the P9 node (p9-r11-accept); the D and S-PW nodes are not edited by OPS-213 (their packets carry the note). PRODUCTION NOT_APPLIED for migrations 121–213.
