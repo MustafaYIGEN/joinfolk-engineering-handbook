@@ -86670,6 +86670,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "tiered (D-RC-1 §2): repairs + 137-R4's 2 FAIL rows + a 10 % sample (42) re-run, the rest kept from earlier reviews; release-APK rows against the reviewer's local stack (local-test env, no Maps key, no Realtime, no payment provider, no Edge Functions); 41 rows OW-RIG; reduced scope on DR4-112 / DR4-123"
+    },
+    {
+      "evidence_id": "EV-JF027-D-18-ACCEPT-20261105",
+      "class": "OWNER_ACCEPTANCE_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-18-accept-20261105/TASK_RECORD_JF027_D18_ACCEPT.md",
+      "sha256": "8543338FED02A09EF90889C5F42FBEC290539CC072E103D064CD371B395F407E",
+      "observed_at": "2026-11-05T03:13:49.000Z",
+      "status": "RECORDED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "d-18-accept-20261105: scripts/verify_inputs.sh (git log b30a2dd..67829c8, sha256 + sha256sum -c of 9 evidence lists, review 137-R5 hashes), reads of reviews 137..137-R5 verdicts / findings / LEGACY_CHAIN_FINAL, scripts/ledger_d18accept.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-D-18-ACCEPT (Mobile d12 67829c8, RC1)",
+      "verdict": "ACCEPTED (Owner)",
+      "files": {
+        "TASK_RECORD_JF027_D18_ACCEPT.md": "8543338FED02A09EF90889C5F42FBEC290539CC072E103D064CD371B395F407E",
+        "OWNER_QUEUE_D18.md": "2C9AC0978F2EA53B319D1AD1AEBEAB3FC2B365850EFD1D02CB2BD58FD846BCEA",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "records session; acceptance checks read, not rebuilt; PRODUCTION NOT_APPLIED for migrations 121–213"
     }
   ],
   "source_references": [
@@ -87162,7 +87182,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R11_R1_REVIEW139_R1_REPAIR_REQUIRED_P_8ba23413",
-  "updated_at": "2026-11-05T01:57:10.000Z",
+  "updated_at": "2026-11-05T03:13:49.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -87599,5 +87619,6 @@
   "updated_at_before_20261104_d_18_r5": "2026-11-04T21:55:39.000Z",
   "updated_at_before_20261104_review139r1": "2026-11-04T22:35:21.000Z",
   "execution_checkpoint_before_20261104_review139r1": "JF027_P9_R11_R1_IMPLEMENTED_REVIEW_139_R1_NEXT_P_8ba23413",
-  "updated_at_before_20261105_review137r5": "2026-11-04T23:06:31.000Z"
+  "updated_at_before_20261105_review137r5": "2026-11-04T23:06:31.000Z",
+  "updated_at_before_20261105_d18_accept": "2026-11-05T01:57:10.000Z"
 }

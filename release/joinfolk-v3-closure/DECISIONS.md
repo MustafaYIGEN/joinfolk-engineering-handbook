@@ -8581,3 +8581,50 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
 - Independent tiered review 137-R5 of the D-18 head (Mobile d12 67829c8 (code 4df4e42) = 0b0e90c + 8 D-18-R5; own fresh stack Platform cc41c43a 0->212): **PASS** (condition: R137-R5-1 proposed P4; P3 -> PASS-PENDING-OWNER). Report: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-r5-20261104/INDEPENDENT_REVIEW_137_R5.md (SHA-256 C53AC65C2086F9FBE96BC1FD3C070D8AB55BF90C4A93B10A4FEDEA9FC60B4F0B). Findings: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review137-r5-20261104/FINDINGS_137_R5.md (SHA-256 1965330F1D03F761EBC9D5A9C8A5ECE69D79BA6DB038CDAEC5A9EBED839CB644).
 - P1 0 · P2 0 · P3 0 · P4 1 (R137-R5-1). Legacy chain resealed: 508 rows PASS 416 · SUPERSEDED 39 · ACCEPTED-FAIL 6 · BLOCKED-BY-213 4 · OW-RIG 41 · STAGING-ROW 2 · FAIL 0 · NOT RUN 0 (clean).
 - D-18 head node (d-18-r5) -> REVIEWED PASS, pointer D-18-ACCEPT. No Owner acceptance; task status, accepted heads, G6, the execution checkpoint and every track / global pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-213.
+
+## D-18-OWNER-ACCEPTANCE (Owner decision; D track; recorded 2026-11-05T03:13:49.000Z by JF027-D-18-ACCEPT)
+
+- Source: the D-18-ACCEPT brief (C:/dev/jf-briefs/D-18-ACCEPT.md, SHA-256 255BADACE8D5E60060B106109E7CA67D4DE8FCB8EC183B018AB973C090297C9E), verbatim:
+  > - **D-18-OWNER-ACCEPTANCE** — D-18 accepted at Mobile **`67829c8`** (R0–R5). This head is **RC1 of the launch train (D-RC-1 §1)**: the full legacy chain ran on it (508 rows, FAIL 0); later RCs are tiered unless > 20 commits. BUILD-39 builds from it.
+- Effect: D-18 head node d-18-r5 -> ACCEPTED (Owner) · 67829c8 · RC1 · P4 R137-R5-1 → D-19 (node +d-18-accept, mobile_accepted_head 67829c8bfe4890542393f044a812702a52f76b7f), node pointer BUILD-39; D track pointer -> D-18; global pointer unchanged (D-LEDGER-POINTERS-1). Checks (record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-18-accept-20261105/TASK_RECORD_JF027_D18_ACCEPT.md, SHA-256 8543338FED02A09EF90889C5F42FBEC290539CC072E103D064CD371B395F407E): 130 commits since b30a2dd; records 7/7; 137-R5 PASS hashes equal; LEGACY_CHAIN_FINAL 508 FAIL 0 / NOT RUN 0; no open P1/P2/P3.
+
+## D-R137R5-RATINGS (Owner decision; D track; recorded 2026-11-05T03:13:49.000Z by JF027-D-18-ACCEPT)
+
+- Source: the D-18-ACCEPT brief (C:/dev/jf-briefs/D-18-ACCEPT.md, SHA-256 255BADACE8D5E60060B106109E7CA67D4DE8FCB8EC183B018AB973C090297C9E), verbatim:
+  > - **D-R137R5-RATINGS** — R137-R5-1 (ticket holder shown "Free entry · no ticket needed · Join" instead of "Show ticket" when paid sales are off and no active free ticket type remains; `lib/event-detail-d2.ts` `resolveBottomBar` returns the Join band before the holder check) → **P4, fix in D-19**: the holder check comes first in `resolveBottomBar` — a held valid ticket always yields the "Show ticket" band regardless of the sales switch or type state; unit row + device row in D-19.
+
+## D-R137R4-RATINGS (Owner decision; D track; recorded 2026-11-05T03:13:49.000Z by JF027-D-18-ACCEPT)
+
+- Source: `D-18-R5.md` (SHA-256 DED96C2C44FBB9B301B0EF21311C13D1EBCF564A1FCD40185DDC091DF81E50C7) §Owner ratings, verbatim (the D-18-ACCEPT brief: "if not yet recorded" — it was not):
+
+  > ## Owner ratings and rulings (D-R137R4-RATINGS, 2026-11-04 21:25)
+  > | id | rating | ruling |
+  > |---|---|---|
+  > | R137-R4-4 follow a Host → "Takiptesin" but not in Takip Ettiklerim, count 0 | **P3** | Follow reads merge **users + Hosts**: Takip Ettiklerim lists followed users and followed Hosts (section or mixed, Host rows with the organizer badge), profile "Takip" count = users + Hosts (use the 210 Host-keyed follow reads; if no list read for followed Hosts exists, the client derives from `get_my_host_follows*`/`host_follows` read available to the viewer — state which; if none, BLOCKED-BY-213 and the count still includes Hosts via the count read). Device row: follow from Event page → list + count (36). DR4-150 → PASS. |
+  > | R137-R4-2 sign-in landing (R137-R3-11) not fixed on device | **P4 → fix** | Landing after a fresh sign-in = the ruled destination from R137-R3-11 (read the finding; the ruled target is what the app must open — if the ruled target was Mesajlar for that flow, land there); device row 2/2 after closed session. DR5-B8 → PASS. |
+  > | wall photos past ~#27 never load after a failed download | P4 | Retry on scroll-into-view + tap-to-retry tile. |
+  > | accepted team invite offers "Kabul et" again after reload | P4 | Read the membership state after accept; hide the button. |
+  > | raw "coworking" in the wallet | P4 | Locale key for venue categories in the wallet row. |
+  > | message day separators below their group | P4 | Separator above its group. |
+  > | memory upload refused only after camera + composer | P4 | Gate check before opening the camera (window/eligibility), with the reason copy. |
+  > | OQ-R137R4-1..3 (two server read inconsistencies; seat-plan area taps on this rig) | — | Server reads → P9-R11-R1 addendum list (name them in the record); seat-plan taps → re-test on API 36 with a real plan; if unreproducible, OW row. |
+  > | OQ-R137R4-4 (FAIL states in the sealed table) | — | After this packet the two rows become PASS; REVIEW-137-R5 reseals `LEGACY_CHAIN_FINAL.md` with FAIL 0. |
+
+## D-DEV-HONESTY-D18 (Owner decision; D track; recorded 2026-11-05T03:13:49.000Z by JF027-D-18-ACCEPT)
+
+- Source: the D-18-ACCEPT brief (C:/dev/jf-briefs/D-18-ACCEPT.md, SHA-256 255BADACE8D5E60060B106109E7CA67D4DE8FCB8EC183B018AB973C090297C9E), verbatim:
+  > - **D-DEV-HONESTY-D18** — DEV-D18-HONESTY-1..3 (texts in `D-18-R2.md`/`D-18-R3.md`/`D-18-R5.md`) stand as standing rules for every Mobile implementer: a device PASS is decided on its screenshot; a unit-test-only claim is not a fix; "cover-only"/partial scopes are declared in the bridge.
+- The three texts (OQ-D18ACC-4: the first is in D-18-R1.md, not D-18-R3.md): DEV-D18B-HONESTY-1 (`D-18-R1.md`): "**read every screenshot before a PASS** (R137-1 was a PASS the screenshot contradicted — recorded as DEV-D18B-HONESTY-1, not a rule breach, but the next one is)"; DEV-D18-HONESTY-2 (`D-18-R2.md`): "**read every screenshot before a PASS, and never describe a fix as narrower than it is** (R1b's "cover-only" claim was the second PASS contradicted by evidence — DEV-D18-HONESTY-2; a third becomes a P1 process finding)"; DEV-D18-HONESTY-3 (`D-18-R5.md`): "**Every repair proven on device, screenshot read before PASS — a unit-test-only claim is not a fix (R137-R4-2 lesson; DEV-D18-HONESTY-3).**".
+
+## D-OQ-D18-SERVER (Owner decision; D track; recorded 2026-11-05T03:13:49.000Z by JF027-D-18-ACCEPT)
+
+- Source: the D-18-ACCEPT brief (C:/dev/jf-briefs/D-18-ACCEPT.md, SHA-256 255BADACE8D5E60060B106109E7CA67D4DE8FCB8EC183B018AB973C090297C9E), verbatim:
+  > - **D-OQ-D18-SERVER** — D-18-R5 A-1 (comments read refuses a participants-only photo the feed serves), A-2 (feed shows the Host's name on a Host manager's personal memory), A-3 (no server read of followed Hosts; client derives from own follow rows + public Events + organizer profile until it exists), OQ-R137R4-1/2 → **P9-R12 list** (after P9-R11-ACCEPT); D-19 binds to the reads once §214 exists, otherwise keeps the client derivation.
+
+## D-G6-MINIMUMS-22 (named "D-G6-MINIMUMS-14" in the brief) (Owner decision; D track; recorded 2026-11-05T03:13:49.000Z by JF027-D-18-ACCEPT)
+
+- Source: the D-18-ACCEPT brief (C:/dev/jf-briefs/D-18-ACCEPT.md, SHA-256 255BADACE8D5E60060B106109E7CA67D4DE8FCB8EC183B018AB973C090297C9E), verbatim:
+  > - **D-G6-MINIMUMS-14** — accepted Mobile minimum = `67829c8`; Platform `cc41c43a` (213 `8ba23413` pending 139-R1); Web `3e6e15b`.
+- The id D-G6-MINIMUMS-14 is already P7-ACCEPT's (2026-10-22, Platform train); the recorder assigns **D-G6-MINIMUMS-22** (OQ-D18ACC-3). G6 proof: Mobile >= 67829c8 (supersedes b30a2dd, D-G6-MINIMUMS-21), Web >= spw-b 3e6e15b2 (supersedes spw d1d4224), Platform p9 cc41c43a unchanged. G6 NOT_DONE. PRODUCTION NOT_APPLIED for migrations 121–213.
+
+- Owner queue (brief §3 last bullet): C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-18-accept-20261105/OWNER_QUEUE_D18.md (SHA-256 2C9AC0978F2EA53B319D1AD1AEBEAB3FC2B365850EFD1D02CB2BD58FD846BCEA), 7 rows, ruled in batch at the D-19 rulings.
