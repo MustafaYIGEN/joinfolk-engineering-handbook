@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-05T13:57:34.000Z",
+  "updated_at": "2026-11-05T15:46:22.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -34941,6 +34941,13 @@
           "status": "OPEN",
           "reason": "Independent tiered re-review 139-R2 of JF027-P9-R11-R2 (Platform p9-r10 db3ebef5, migration 213 double-prime): PASS-PENDING-OWNER. P1 0 P2 0 P3 1 P4 3: R139-R2-1 (P3 proposed) prepare_buyer_snapshot_for_publish_v2, a section 213 publish write, still refuses the Event-level manager on its own Host's layout (Host content check; R8_03 never reached it); R139-R2-2 (P4) the manager clears a draft's venue (one-line predicate, measured); R139-R2-3 (P4) personal Event memory names its organizer as host_*; R139-R2-4 (P4) comments / featured read NOT_AUTHORIZED vs MEDIA_NOT_AVAILABLE for an unknown id (pre-existing); everything else reproduced (matrix 36/37 on E with E2 / other-Host / stranger refused, cancel / archive refused, drafts refused but venue clear, oracle closed, personal skip, A-1 one predicate + reports not widened beyond the feed, A-2 3 cases, A-3, chain 169/0, suites 244/244, battery 0 regressions, 028E state:213 PASS, grants 0 / 52 / 561) P9 -> VERIFIED_BY_INDEPENDENT_REVIEW_PENDING_OWNER_RATING_OF_P3; P9 node pointer -> P9-R11-ACCEPT; track and global pointers unchanged; JF-CLOSE-015 unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-213.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review139-r2-20261105/INDEPENDENT_REVIEW_139_R2.md"
+        },
+        {
+          "at": "2026-11-05T15:46:22.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-19a: Mobile build 40 part A (content surfaces: feed v5, comments, post page, polls, Event page, Event types, review prompt, 213 rows, wallet, polish / theme; Owner addendum M-114..M-116) at d12-mobile d12 4e9e473b (67829c8 + 19 commits, 0 sub-agents, not pushed; local stack Platform db3ebef5 = 213 R2). Proof (counted once): unit d19a 23/23 (components/d0/d19a.test.mjs); fails-before 23/23 d19a rows fail on 67829c8 (proofs/FAILS_BEFORE_D19A.txt); 23/23 pass at the head; device rows DEVICE_RUN_7 section A, 48 rows on release APKs a890e1c / 310db49 / final 947e2d3 (32827a59..., no Maps key) against the local d19a stack at Platform db3ebef5 (213 R2), API 36 only: feed v5 three kinds + source card + follow, comments like / featured / menus, post page 5 origins + back, polls 1 / 3, map fallback, type sheet, holder band, review prompt warm / cold, manager matrix, cancelled visitor (DR2-13 / DR2-18 / DR4-168), M-114 2 / 7, M-116; 5 device findings fixed (DEVICE-1..5) and re-run; NOT RUN: API 31, Öne çıkanlar, key-present map, vote-in-place, DR4-151, M-114 0 (not confirmed), consent card (BLOCKED-SERVER); every PASS decided on its screenshot; idle block declared NOT idle; suite 1510/1510 at 947e2d3 (118 files; 1487 + 23; archive +0; declared legacy assertion edits with before-copies) on a fresh clone per docs/TEST_ENV.md; ESLint touched 55 files: errors 0 = 0, warnings 227 = 227, per-file growth 0 (base 67829c8 via lintText); locales 4/4 (suite C4 / C5 + keysIn4 rows); emoji 0 in the touched files (before 0); theme dark literals in the touched non-media files 14 -> 0 (media tokens); D_THEME_1_EXCEPTIONS 104 -> 90 rows. Items: feed v5 yes | comments yes (API 31 not run) | post page yes (5/6 origins on 36) | polls yes | event page yes (map key row not runnable) | types BLOCKED-LIST | review prompt yes | 213 rows 3/4 re-run + matrix yes | wallet yes (unit) | polish 7 screens | addendum M-114 row yes / consent BLOCKED-SERVER, M-115, M-116. D-LOCAL-HYGIENE-1: /c/jfb d19a build trees, test clones and intermediate APKs deleted; final APK apk_d19a_947e2d3.apk kept (logs/JFB_DELETED.txt). 6 declared deviations, OQ-D19A-1..10. New node D +d-19a, IMPLEMENTED · D-19 part A (D-19a on 67829c8) · awaiting the D-19 merge and D-19-R0, pointer D-19-R0; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-213.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d19a-20261105/TASK_RECORD_JF027_D19A.md"
         }
       ],
       "execution_subgates": [
@@ -70596,6 +70603,86 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-213",
         "jf027_verified": false
+      },
+      "d_19a_20261105_d_19a": {
+        "at": "2026-11-05T15:46:22.000Z",
+        "date": "2026-11-05",
+        "packet": "JF027-D-19a (D track; Mobile build 40 part A: feed grammar v5, comments, photo post page and back stack, polls, Event page fixes, Event types, review prompt, 213 bindings, wallet, polish / theme; Owner addendum M-114..M-116)",
+        "node": "D +d-19a",
+        "status": "IMPLEMENTED · D-19 part A (D-19a on 67829c8) · awaiting the D-19 merge and D-19-R0",
+        "pointer": "D-19-R0",
+        "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-19a.md (sha256 CD97F14F4DB641F6988C6524ED9551433BFA2F8068E777F879B53267BF4E5D14)",
+        "rulings": "D-UNATTENDED-1; the brief lines for D-FEED-GRAMMAR-1 v5, D-COMMENTS-1, D-GALLERY-1 (M-110), D-POLLS-1, D-EVENT-TYPES-1 (BLOCKED-LIST), D-REVIEW-PROMPT-1, R137-R5-1; OWNER_QUEUE_D18 rows per brief section C; Owner addendum 2026-11-05 15:35 M-114 (consent card BLOCKED-SERVER) / M-115 / M-116",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d12",
+          "base": "67829c8bfe4890542393f044a812702a52f76b7f (D-18-ACCEPT, RC1, build 39)",
+          "head": "4e9e473bdfd9d0add40c552d5a1dca61d1266146",
+          "commits": [
+            "D19A-SHIMS c5c124317f907aa41428d4bb73cb3f4cf1ed1e88",
+            "D19A-FEED-V5 49ee3f4beb0a850c53d0695ac32169aa4c4a453e",
+            "D19A-COMMENTS 164c900ae228dee08d50a8dc205a4a8a71be7760",
+            "D19A-POST-PAGE 64f4b1d5dcec26a5041ae50be4832f068bbd3239",
+            "D19A-POLLS 5db4b46969a352dbf384eb41c4105ddfe6d5e510",
+            "D19A-EVENT-PAGE 4d04ae591a938cdcd1331ab9de24cc968ae5762d",
+            "D19A-EVENT-TYPES ab5480305b14092726e58946aad8e54afaa245b0",
+            "D19A-REVIEW-PROMPT edde1be55f536b6eb907743b69c22ef41b7b5eae",
+            "D19A-213-ROWS eb550016dcb320417e7f62113191eb126bc6a94a",
+            "D19A-WALLET a890e1c8590c6c2ab46f663d1b8c2338234f0665",
+            "D19A-POLISH-THEME 84cde31ecf05d4e325d47f56073636a2b8504ff7",
+            "D19A-DEVICE-1 cc6acdcee6cd84fdd250e64f6dcb33dfac78118d",
+            "D19A-DEVICE-2 9a3d75596e591747857ed59243dedd37d4065b18",
+            "D19A-DEVICE-3 5f002c559e22ec5148f110870417fb6e0ef2315f",
+            "D19A-DEVICE-4 310db49fd01cfe29a318db63991734ff764a1c49",
+            "D19A-LINT 8905d0664f91b085c34d3c45aa0d66e32aa0752e",
+            "D19A-ADDENDUM-M114 f32a46da82ec858e3a4adb024441d88ec0ba8476",
+            "D19A-DEVICE-5 947e2d33dad8ad76e7c1f0ef518757ae13943b3e",
+            "D19A-DOC 4e9e473bdfd9d0add40c552d5a1dca61d1266146"
+          ],
+          "pushed": false,
+          "history_rewrite": "none"
+        },
+        "platform": "none changed (local stack d19a-* on byte copies of the d18r0 volumes, 213 R2 ACA3FEC3 from db3ebef5 applied locally: PREIMAGE_OK / POSTIMAGE_OK; plants in logs/PLANTS_D19A.txt; staging never targeted)",
+        "proof": {
+          "unit": "d19a 23/23 (components/d0/d19a.test.mjs)",
+          "fails_before": "23/23 d19a rows fail on 67829c8 (proofs/FAILS_BEFORE_D19A.txt); 23/23 pass at the head",
+          "device_rows": "DEVICE_RUN_7 section A, 48 rows on release APKs a890e1c / 310db49 / final 947e2d3 (32827a59..., no Maps key) against the local d19a stack at Platform db3ebef5 (213 R2), API 36 only: feed v5 three kinds + source card + follow, comments like / featured / menus, post page 5 origins + back, polls 1 / 3, map fallback, type sheet, holder band, review prompt warm / cold, manager matrix, cancelled visitor (DR2-13 / DR2-18 / DR4-168), M-114 2 / 7, M-116; 5 device findings fixed (DEVICE-1..5) and re-run; NOT RUN: API 31, Öne çıkanlar, key-present map, vote-in-place, DR4-151, M-114 0 (not confirmed), consent card (BLOCKED-SERVER); every PASS decided on its screenshot; idle block declared NOT idle",
+          "suite": "1510/1510 at 947e2d3 (118 files; 1487 + 23; archive +0; declared legacy assertion edits with before-copies) on a fresh clone per docs/TEST_ENV.md",
+          "eslint": "touched 55 files: errors 0 = 0, warnings 227 = 227, per-file growth 0 (base 67829c8 via lintText)",
+          "locales": "4/4 (suite C4 / C5 + keysIn4 rows)",
+          "emoji_grep": "0 in the touched files (before 0)",
+          "theme": "dark literals in the touched non-media files 14 -> 0 (media tokens); D_THEME_1_EXCEPTIONS 104 -> 90 rows",
+          "export": "yes (fresh clone 947e2d3, expo export exit 0, 44 MB, publish v4 only)",
+          "frozen": "yes (yarn --frozen-lockfile exit 0, lockfile unchanged, tsc 0 + 0)",
+          "items": "feed v5 yes | comments yes (API 31 not run) | post page yes (5/6 origins on 36) | polls yes | event page yes (map key row not runnable) | types BLOCKED-LIST | review prompt yes | 213 rows 3/4 re-run + matrix yes | wallet yes (unit) | polish 7 screens | addendum M-114 row yes / consent BLOCKED-SERVER, M-115, M-116",
+          "cleanup": "D-LOCAL-HYGIENE-1: /c/jfb d19a build trees, test clones and intermediate APKs deleted; final APK apk_d19a_947e2d3.apk kept (logs/JFB_DELETED.txt)",
+          "packages_changed": "none"
+        },
+        "dependencies_added": "none",
+        "open_questions": [
+          "OQ-D18R5-1",
+          "OQ-D18R5-2",
+          "OQ-D18R5-3",
+          "OQ-D18R5-4",
+          "OQ-D18R5-5",
+          "OQ-D18R5-6",
+          "OQ-D18R5-7",
+          "OQ-D18R5-8",
+          "OQ-D18R5-9",
+          "OQ-D18R5-10"
+        ],
+        "declared_deviations": 6,
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d19a-20261105/TASK_RECORD_JF027_D19A.md",
+        "record_sha256": "639EBEB7497A198364857570ED0829BBD9AB995EC5B3B5C1DAE45DC2AF226D82",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d19a-20261105/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "merge with D-19b (D-17a section 4, MERGE_D19.md) -> D-19-R0 -> REVIEW-140 -> D-19-ACCEPT -> BUILD-40",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-213"
       }
     },
     {
@@ -155274,6 +155361,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 139-R2 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-139-R2 verdict PASS-PENDING-OWNER on JF027-P9-R11-R2 (Platform p9-r10 db3ebef5); the P9 node only (D-LEDGER-POINTERS-1), track / global pointers kept; JF-CLOSE-015 untouched; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-213."
+    },
+    {
+      "at": "2026-11-05T15:46:22.000Z",
+      "kind": "JF027_D19A_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-19a brief; 0 sub-agents)",
+      "reason": "JF027-D-19a: Mobile build 40 part A (content surfaces: feed v5, comments, post page, polls, Event page, Event types, review prompt, 213 rows, wallet, polish / theme; Owner addendum M-114..M-116) at d12-mobile d12 4e9e473b (67829c8 + 19 commits, 0 sub-agents, not pushed; local stack Platform db3ebef5 = 213 R2). Proof (counted once): unit d19a 23/23 (components/d0/d19a.test.mjs); fails-before 23/23 d19a rows fail on 67829c8 (proofs/FAILS_BEFORE_D19A.txt); 23/23 pass at the head; device rows DEVICE_RUN_7 section A, 48 rows on release APKs a890e1c / 310db49 / final 947e2d3 (32827a59..., no Maps key) against the local d19a stack at Platform db3ebef5 (213 R2), API 36 only: feed v5 three kinds + source card + follow, comments like / featured / menus, post page 5 origins + back, polls 1 / 3, map fallback, type sheet, holder band, review prompt warm / cold, manager matrix, cancelled visitor (DR2-13 / DR2-18 / DR4-168), M-114 2 / 7, M-116; 5 device findings fixed (DEVICE-1..5) and re-run; NOT RUN: API 31, Öne çıkanlar, key-present map, vote-in-place, DR4-151, M-114 0 (not confirmed), consent card (BLOCKED-SERVER); every PASS decided on its screenshot; idle block declared NOT idle; suite 1510/1510 at 947e2d3 (118 files; 1487 + 23; archive +0; declared legacy assertion edits with before-copies) on a fresh clone per docs/TEST_ENV.md; ESLint touched 55 files: errors 0 = 0, warnings 227 = 227, per-file growth 0 (base 67829c8 via lintText); locales 4/4 (suite C4 / C5 + keysIn4 rows); emoji 0 in the touched files (before 0); theme dark literals in the touched non-media files 14 -> 0 (media tokens); D_THEME_1_EXCEPTIONS 104 -> 90 rows. Items: feed v5 yes | comments yes (API 31 not run) | post page yes (5/6 origins on 36) | polls yes | event page yes (map key row not runnable) | types BLOCKED-LIST | review prompt yes | 213 rows 3/4 re-run + matrix yes | wallet yes (unit) | polish 7 screens | addendum M-114 row yes / consent BLOCKED-SERVER, M-115, M-116. D-LOCAL-HYGIENE-1: /c/jfb d19a build trees, test clones and intermediate APKs deleted; final APK apk_d19a_947e2d3.apk kept (logs/JFB_DELETED.txt). 6 declared deviations, OQ-D19A-1..10. New node D +d-19a, IMPLEMENTED · D-19 part A (D-19a on 67829c8) · awaiting the D-19 merge and D-19-R0, pointer D-19-R0; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-213."
     }
   ],
   "delegated_decision_policy": {
@@ -290109,6 +290206,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 139-R2 of JF027-P9-R11-R2 at Platform p9-r10 db3ebef5: PASS-PENDING-OWNER; P9 node pointer P9-R11-ACCEPT; track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review139-r2-20261105/INDEPENDENT_REVIEW_139_R2.md"
+    },
+    {
+      "at": "2026-11-05T15:46:22.000Z",
+      "previous": "JF027_P9_R11_R2_REVIEW139_R2_PASS_PENDING_OWNER_P3_P_db3ebef5",
+      "current": "JF027_P9_R11_R2_REVIEW139_R2_PASS_PENDING_OWNER_P3_P_db3ebef5",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-19a implemented (Mobile d12-mobile d12 4e9e473b; IMPLEMENTED · D-19 part A (D-19a on 67829c8) · awaiting the D-19 merge and D-19-R0; node pointer D-19-R0); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d19a-20261105/TASK_RECORD_JF027_D19A.md"
     }
   ],
   "next_checkpoint": {
@@ -309402,5 +309507,6 @@
   "updated_at_before_20261105_spwr6a_cs": "2026-11-05T04:28:02.000Z",
   "execution_checkpoint_before_20261105_review139r2": "JF027_P9_R11_R2_IMPLEMENTED_REVIEW_139_R2_NEXT_P_db3ebef5",
   "checkpoint_evidence_before_20261105_review139r2": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r11-r2-20261105/TASK_RECORD_JF027_P9_R11_R2.md",
-  "updated_at_before_20261105_review139r2": "2026-11-05T12:07:37.000Z"
+  "updated_at_before_20261105_review139r2": "2026-11-05T12:07:37.000Z",
+  "updated_at_before_20261105_d_19a": "2026-11-05T13:57:34.000Z"
 }
