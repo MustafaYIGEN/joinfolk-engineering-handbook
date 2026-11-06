@@ -86884,6 +86884,25 @@
         "SHA256_EVIDENCE.txt": "re-written after this ledger write (hash in the bridge)"
       },
       "limitations": "staging only; the queue was empty, so only the early-exit path ran (no Edge call by the worker); implementer self-check; PRODUCTION NOT_APPLIED for migrations 121–213"
+    },
+    {
+      "evidence_id": "EV-JF027-D-19-R0-20261106",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d19-r0-20261105/TASK_RECORD_JF027_D19_R0.md",
+      "sha256": "E2F6CFA4BBCC9DC0DE4C870BA5ECA9132D4146882D142064AD84A7D1199211CE",
+      "observed_at": "2026-11-06T00:16:31.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "d19-r0-20261105/scripts: stack/* (copy_volumes, stack_up d8w, apply_213, realtime_up, plants / reverse), gateway_d19r0.mjs, dev_d19r0.py, f.sh, blocks_d19r0.sh, emu_d19r0.sh, swipe_caps_d19r0.sh, build_d19r0_apk.sh, a1_sweep_d19r0.py, hero_*.py, fix4_d19r0.py, eslint_delta_d19r0.mjs, test_env_check_d19r0.sh, ledger_d19r0.py (--dry-run first); render-checklist, evaluate-gates, evaluate-gates.test",
+      "exit_code": 0,
+      "scope": "JF027-D-19-R0 on the D-19 head (Mobile d12-mobile d12 be931eb5 = d1d4f0c + 12 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_D19_R0.md": "E2F6CFA4BBCC9DC0DE4C870BA5ECA9132D4146882D142064AD84A7D1199211CE",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; DEVICE_RUN_7 section R0 on ONE final release APK 578daf1 against a local 213 R3 stack, API 36 + API 31; personal Event types server-blocked (OQ-D19R0-1 BLOCKED-SERVER-PERSONAL-TYPES); the playing video frame not capturable; 3 legacy sample rows not run; iOS not run; PRODUCTION NOT_APPLIED for migrations 121-213"
     }
   ],
   "source_references": [
@@ -87376,7 +87395,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R11_R3_REVIEW139_R3_PASS_AWAITING_OWNER_ACCEPTANCE_P_8d8ab185",
-  "updated_at": "2026-11-05T21:50:04.000Z",
+  "updated_at": "2026-11-06T00:16:31.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -87828,5 +87847,6 @@
   "updated_at_before_20261105_review139r3": "2026-11-05T17:55:26.000Z",
   "execution_checkpoint_before_20261105_review139r3": "JF027_P9_R11_R3_IMPLEMENTED_REVIEW_139_R3_NEXT_P_8d8ab185",
   "updated_at_before_20261105_ops_213": "2026-11-05T18:20:31.000Z",
-  "updated_at_before_20261105_ops_213_add_1": "2026-11-05T19:38:10.000Z"
+  "updated_at_before_20261105_ops_213_add_1": "2026-11-05T19:38:10.000Z",
+  "updated_at_before_20261106_d_19_r0": "2026-11-05T21:50:04.000Z"
 }
