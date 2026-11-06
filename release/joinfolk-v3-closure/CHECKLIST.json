@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-06T14:10:48.000Z",
+  "updated_at": "2026-11-06T14:32:44.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35018,6 +35018,13 @@
           "status": "OPEN",
           "reason": "Independent tiered re-review 140-R1 of the D-19 head after D-19-R1 (Mobile d12-mobile d12 c952fca (code b7899fc) = be931eb + 8 (D-19-R1); own stack Platform 8d8ab185 = 213‴): PASS-PENDING-OWNER (tiered re-review after D-19-R1): R140-1..6 hold on the reviewer APK b7899fc (manager sheet without cancel + stranger refused; featured re-selection 36 + 31; outsider Anılar / Öne çıkanlar -> post page; role union + matrix 4/4; sign-in return Host-role cold/warm 36 + 31 <= ~2 s, no-role unchanged, forced fallback lands personal + THE strip in ~5.5-5.8 s; ESLint 0; map tiles + no-key fallback); P1 0 P2 0 P3 1 (R140-R1-5: the strip does not clear after the retry succeeds) P4 5. Static green (suite 1559/1559, tsc 0, export v4 only, frozen, locales 4/4, emoji 0, Alert.alert 0, secrets 0, permissions unchanged, ESLint growth 0 over 232 files incl. tests). Legacy: review 140 10 NOT RUN rows 10/10 PASS, re-sample 30/30 PASS, the 3 BLOCKED-BY-213 rows PASS against 213‴, video cover STAGING-ROW; resealed total 508 = PASS 408 · SUPERSEDED 50 · ACCEPTED-FAIL 6 · BLOCKED-BY-213 0 · BLOCKED-BY-214 0 · OW-RIG 41 · STAGING-ROW 3 · FAIL 0 · NOT RUN 0 (clean). Pointer D-19-R2 (brief: ACCEPT only on PASS).",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review140-r1-20261106/INDEPENDENT_REVIEW_140_R1.md"
+        },
+        {
+          "at": "2026-11-06T14:32:44.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-19-ACCEPT recorded (BUILD-40 step 0; D-D19-OWNER-ACCEPTANCE 2026-11-06 15:25): D-19 (a + b + R0 + R1) ACCEPTED (Owner) at Mobile d12 c952fcae = 67829c8 + 61 (D-19a 19 + D-19b 22 + R0 12 + R1 8), RC2 of the launch train (D-RC-1 §2: tiered-large review done; the full chain was RC1); reviews 140 BLOCKED (D-R140-RATINGS), 140-R1 PASS-PENDING-OWNER -> PASS by D-R140R1-RATINGS (R140-R1-5 P3 -> P4, D-20; R140-R1-1..4, -6 P4 -> D-20); LEGACY_CHAIN_FINAL 508 FAIL 0 / NOT RUN 0 (sha 4787f47e). New node D +d-19-accept, pointer BUILD-40; D-19 head node d_19_r1_20261106_d_19_r1 -> ACCEPTED (Owner) · c952fca · RC2 · R140-R1-1..6 P4 → D-20, pointer D-19-R2 -> BUILD-40 (append-only correction row); track / global pointers unchanged; G6 Mobile 67829c8 -> c952fca (D-G6-MINIMUMS-24; Platform 8d8ab185, Web c416bb8b already; G6 NOT_DONE). 21 decisions recorded. PRODUCTION NOT_APPLIED for migrations 121–213.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-19-accept-20261106/TASK_RECORD_JF027_D19_ACCEPT.md"
         }
       ],
       "execution_subgates": [
@@ -71359,9 +71366,9 @@
         "at": "2026-11-06T11:07:27.000Z",
         "date": "2026-11-06",
         "packet": "JF027-D-19-R1 (D track, repair of review 140 R140-1..6 on the D-19 head; one final APK)",
-        "node": "D +d-19-r1 +review-140-r1",
-        "status": "REVIEWED · PASS-PENDING-OWNER (review 140-R1: chain clean FAIL 0 / NOT RUN 0; new P3 1 = R140-R1-5) · awaiting the Owner (D-19-R2, or D-19-ACCEPT if R140-R1-5 is rated down)",
-        "pointer": "D-19-R2",
+        "node": "D +d-19-r1 +review-140-r1 +d-19-accept",
+        "status": "ACCEPTED (Owner) · c952fca · RC2 · R140-R1-1..6 P4 → D-20",
+        "pointer": "BUILD-40",
         "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/D-19-R1.md (sha256 0CF0405772294E79184A26F49DF38E0884A023B82C043B509DA8740C529849E7)",
         "rulings": "D-UNATTENDED-1; D-R140-RATINGS 2026-11-06 09:55 (R140-1 P3 + DEV-D19-HONESTY-1, R140-2..5 P3, R140-6 P4, map rule)",
@@ -71415,7 +71422,7 @@
         "review": "D-19-R1 -> REVIEW-140-R1 -> D-19-ACCEPT -> BUILD-40",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
-        "owner_acceptance": "NOT_RECORDED",
+        "owner_acceptance": "ACCEPTED_BY_OWNER (D-D19-OWNER-ACCEPTANCE 2026-11-06 15:25, recorded by JF027-D-19-ACCEPT = BUILD-40 step 0)",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-213",
         "node_before_20261106_review140r1": "D +d-19-r1",
         "status_before_20261106_review140r1": "IMPLEMENTED · D-19-R1 (repair of review 140 R140-1..6 on the D-19 head; one final APK b7899fc) · awaiting REVIEW-140-R1",
@@ -71427,6 +71434,23 @@
           "report_sha256": "4388F906D0FD646E3A7E6095830A29F3BCAFD33A7C0E316EF8FE0280E3E52758",
           "next": "D-19-R2",
           "see": "d_19_independent_review140r1_20261106_review140r1"
+        },
+        "node_before_20261106_d19_accept": "D +d-19-r1 +review-140-r1",
+        "status_before_20261106_d19_accept": "REVIEWED · PASS-PENDING-OWNER (review 140-R1: chain clean FAIL 0 / NOT RUN 0; new P3 1 = R140-R1-5) · awaiting the Owner (D-19-R2, or D-19-ACCEPT if R140-R1-5 is rated down)",
+        "pointer_before_20261106_d19_accept": "D-19-R2",
+        "owner_acceptance_before_20261106_d19_accept": "NOT_RECORDED",
+        "accepted_date": "2026-11-06",
+        "mobile_accepted_head": "c952fcae9214fd52714444962ec447701e7b5a7a",
+        "rc": "RC2 of the launch train (D-RC-1 §2)",
+        "pointer_correction_20261106_d19_accept": {
+          "at": "2026-11-06T14:32:44.000Z",
+          "kind": "APPEND_ONLY_CORRECTION",
+          "field": "pointer",
+          "from": "D-19-R2",
+          "to": "BUILD-40",
+          "reason": "review 140-R1 set the provisional pointer D-19-R2 (R140-R1-5 P3 pending the Owner); D-R140R1-RATINGS rates R140-R1-5 P4 -> D-20, so no D-19-R2 runs; the BUILD-40 brief overrides the pointer to BUILD-40",
+          "new_node": "d_19_accept_20261106_d19_accept",
+          "authority": "OWNER (BUILD-40 brief step 0)"
         }
       },
       "d_19_independent_review140r1_20261106_review140r1": {
@@ -71524,6 +71548,52 @@
         "owner_acceptance": "NOT_RECORDED",
         "pushed": false,
         "production": "PRODUCTION NOT_APPLIED for migrations 121-213"
+      },
+      "d_19_accept_20261106_d19_accept": {
+        "at": "2026-11-06T14:32:44.000Z",
+        "date": "2026-11-06",
+        "packet": "JF027-D-19-ACCEPT (D track; records session = BUILD-40 step 0; Owner acceptance D-D19-OWNER-ACCEPTANCE 2026-11-06 15:25)",
+        "node": "D +d-19-accept",
+        "status": "ACCEPTED (Owner) · c952fca · RC2 · R140-R1-1..6 P4 → D-20",
+        "pointer": "BUILD-40",
+        "mobile_accepted_head": "c952fcae9214fd52714444962ec447701e7b5a7a",
+        "rc": "RC2 (D-RC-1 §2: tiered-large review done; the full chain was RC1)",
+        "scope": "67829c8 + D-19a 19 (67829c8..4e9e473) + D-19b 22 incl. the merge (4e9e473..d1d4f0c, second finisher) + D-19-R0 12 (..be931eb) + D-19-R1 8 (..c952fca, code / final APK b7899fc) = 61 commits = d12 c952fcae9214fd52714444962ec447701e7b5a7a",
+        "reviews": "140 BLOCKED (legacy NOT RUN 10; P3 5; D-R140-RATINGS); 140-R1 PASS-PENDING-OWNER -> PASS by D-R140R1-RATINGS (snapshot 3912795; review sha 4388F906D0FD646E3A7E6095830A29F3BCAFD33A7C0E316EF8FE0280E3E52758, findings sha 56FBEB0933E6AB5F5D1C31F084A01BA679D8F2D2EB9F9067266A4E05CB21ED5B; P1 0 P2 0 P3 1 -> P4, P4 5)",
+        "legacy_chain_final": "LEGACY_CHAIN_FINAL.md resealed clean: 508 · PASS 408 · SUPERSEDED 50 · ACCEPTED-FAIL 6 · OW-RIG 41 · STAGING-ROW 3 · FAIL 0 · NOT RUN 0; sha256 4787F47E79546F0E6E9D8FDC87C14016124202347603D7C64E04C20F5A4E9EFA",
+        "carried": "D-20 (D-R140R1-RATINGS): R140-R1-5 (reconnect strip does not clear after the forced roles-read failure: clear it on the next successful read; add a 30 s auto-clear); R140-R1-1 post age on Öne çıkanlar; -2 empty \"Work access\" entry for Event-level-only managers; -3 stale For-you comment count; -4 gift copy at the limit; -6 revoked-session Event link -> root sign-in instead of the Event",
+        "decisions": [
+          "D-D19-OWNER-ACCEPTANCE",
+          "D-R140R1-RATINGS",
+          "D-G6-MINIMUMS-24",
+          "D-R140-RATINGS",
+          "DEV-D19-HONESTY-1",
+          "D-EVENT-HERO-2 (M-117)",
+          "M-118",
+          "D-ATTENDANCE-ROW-1 (M-114)",
+          "D-SWIPE-1 v2",
+          "D-NOTIF-PERSONA-1",
+          "D-HOST-MENU-1 v2a",
+          "D-MEMBERS-1",
+          "D-GALLERY-1",
+          "D-LEGAL-LINKS-1 §2",
+          "D-SEATMAP-LAUNCH-2",
+          "D-CITY-LIST-2",
+          "D-MESSAGES-2 (M-119)",
+          "D-LISTS-2 (M-120)",
+          "D-MAP-1 v3",
+          "M-121 (D-TASKS-4 pending INV-TASKS-1)",
+          "D-SEATMAP-2 (post-launch train; dates per LAUNCH-PLAN-v2)"
+        ],
+        "already_recorded": [],
+        "g6": "D-G6-MINIMUMS-24: Mobile c952fca, Platform 8d8ab185, Web c416bb8b",
+        "head_node": "d_19_r1_20261106_d_19_r1 (pointer D-19-R2 -> BUILD-40 by an append-only correction row)",
+        "implementer": "one AI session, 0 sub-agents (the BUILD-40 session)",
+        "brief": "C:/dev/jf-briefs/BUILD-40.md (sha256 90586078473BB35455EFB5E4FCA5225E46804190FDD0BCAE5DBB3565BCD3BC38)",
+        "track_pointers": "D (D-18), S, AE and global asserted unchanged (D-LEDGER-POINTERS-1: acceptances move the node pointer only; the brief names no track move)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-19-accept-20261106/TASK_RECORD_JF027_D19_ACCEPT.md",
+        "record_sha256": "795508C413CA7279F589733522D0846D2EBB45842B527F1E8BCEA74E5202C2EE",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–213"
       }
     },
     {
@@ -120358,7 +120428,7 @@
         {
           "gate": "G6",
           "migrations": "client minimums; every earlier gate for 121-159",
-          "proof": "Platform: Packet C Platform head >= p9-r10 8d8ab185 (= p9 cc41c43a (p9 branch: 0619e58a (P9 + R1..R4, #45-#206, D-P9-OWNER-ACCEPTANCE) + P9-R5..R5-R2 (migration 207 20270224120000 SHA-256 2D8D7021E2EB32127EEEAA25ABE6F767F149340817BB3A96B98C7065DA722847) + P9-R6 (migration 208 20270225120000 SHA-256 AD5C0B226C2A95D61C09937E4FC4BDC224E3BAE2D8DF2E2ADD73A698477A860E) + P9-R7..R7-R2 (migration 209 20270226120000 SHA-256 FE64931F9FAA8E823F14D23B52C72346EB3B7806AE3B50458091FB8E58F13192, PC-DB before 2.38e; D-P9R7-OWNER-ACCEPTANCE) + P9-R8..R8-R1 (migration 210 20270227120000 SHA-256 00A3C1E7C9A56E03EB0EACBBFB2874F438413113324C6B52849793A59CEE858C at 2.38f, ledger 166 after #44; 028E state:210; the host_follows / host_ratings rows naming no Host and the user-opened walls counted first); reviews 134 / 134-R1 PASS; D-P9R8-OWNER-ACCEPTANCE) + P9-R9..R9-R1 + P9-R10..R10-R1 (migration 211 20270228120000 (211 R2', amended in place: BCF1057C -> ED5C4735 -> F7463165) SHA-256 F7463165844BB3DFC4E436DBFE1F68A2D31497914916CDEED77FA3C78BAB2DBF at 2.38g, ledger 167; migration 212 20270301120000 SHA-256 6EB5DA61170841B74DF73B7D67648B21DA9F712C5A505266227A1EFF6D019DB9 at 2.38h, ledger 168 after #44; 028E state:211 / state:212; D-PREIMAGE-1; staging 212 by OPS-211+212); reviews 136 / 136-R1, 138 / 138-R1 PASS; D-P9R9-OWNER-ACCEPTANCE, D-P9R10-OWNER-ACCEPTANCE with the D-G6-MINIMUMS-21 addendum (Platform line); supersedes p9 0fcbe4d6); ) + P9-R11..R11-R3 (15 commits; migration 213 20270302120000 (213''', amended in place R1 / R2 / R3) SHA-256 95F39458E166E091949869F43EFFAF3DAEA6001D06E87079F522DD8AD95C7E45 at 2.38i, ledger 169 after #44; 028E state:213; D-PREIMAGE-1 section c; staging 213 by OPS-213); reviews 139 / 139-R1 / 139-R2 / 139-R3 PASS 0/0/0/0; D-P9R11-OWNER-ACCEPTANCE with D-G6-MINIMUMS-23; supersedes p9 cc41c43a); integration into final-integrated-platform-v1 is a Packet C step, Web >= c416bb8b (spw-b branch, S-PW-R6a child-safety deploy: deployed commit 808b6ecf via Pages joinfolk-web 0eeb3390, router version 34571ecf (D-ROUTER-PIN-1); D-G6-MINIMUMS-23 (the OPS-213 brief: \"Web `c416bb8b` (child-safety deploy)\"); supersedes spw-b 3e6e15b2 (D-G6-MINIMUMS-22); integration into final-integrated-web-v1 is a Packet C step), Mobile >= 67829c8 (d12 branch, D-18: D-18a + D-18b merge + D-18-R0 1081601 + R1/R1b 996846c + R2 cff157e + R3 e8eb3a2 + R4 0b0e90c + R5 8 commits = 67829c8bfe4890542393f044a812702a52f76b7f (code head 4df4e42); reviews 137 .. 137-R4 REPAIR_REQUIRED / 137-R5 PASS; D-18-OWNER-ACCEPTANCE with D-G6-MINIMUMS-22, recorded at D-18-ACCEPT; RC1 of the launch train (D-RC-1 §1); supersedes b30a2dd (D-17, which the chain contains); build 39 (iOS / APK / AAB, staging) cut from it; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
+          "proof": "Platform: Packet C Platform head >= p9-r10 8d8ab185 (= p9 cc41c43a (p9 branch: 0619e58a (P9 + R1..R4, #45-#206, D-P9-OWNER-ACCEPTANCE) + P9-R5..R5-R2 (migration 207 20270224120000 SHA-256 2D8D7021E2EB32127EEEAA25ABE6F767F149340817BB3A96B98C7065DA722847) + P9-R6 (migration 208 20270225120000 SHA-256 AD5C0B226C2A95D61C09937E4FC4BDC224E3BAE2D8DF2E2ADD73A698477A860E) + P9-R7..R7-R2 (migration 209 20270226120000 SHA-256 FE64931F9FAA8E823F14D23B52C72346EB3B7806AE3B50458091FB8E58F13192, PC-DB before 2.38e; D-P9R7-OWNER-ACCEPTANCE) + P9-R8..R8-R1 (migration 210 20270227120000 SHA-256 00A3C1E7C9A56E03EB0EACBBFB2874F438413113324C6B52849793A59CEE858C at 2.38f, ledger 166 after #44; 028E state:210; the host_follows / host_ratings rows naming no Host and the user-opened walls counted first); reviews 134 / 134-R1 PASS; D-P9R8-OWNER-ACCEPTANCE) + P9-R9..R9-R1 + P9-R10..R10-R1 (migration 211 20270228120000 (211 R2', amended in place: BCF1057C -> ED5C4735 -> F7463165) SHA-256 F7463165844BB3DFC4E436DBFE1F68A2D31497914916CDEED77FA3C78BAB2DBF at 2.38g, ledger 167; migration 212 20270301120000 SHA-256 6EB5DA61170841B74DF73B7D67648B21DA9F712C5A505266227A1EFF6D019DB9 at 2.38h, ledger 168 after #44; 028E state:211 / state:212; D-PREIMAGE-1; staging 212 by OPS-211+212); reviews 136 / 136-R1, 138 / 138-R1 PASS; D-P9R9-OWNER-ACCEPTANCE, D-P9R10-OWNER-ACCEPTANCE with the D-G6-MINIMUMS-21 addendum (Platform line); supersedes p9 0fcbe4d6); ) + P9-R11..R11-R3 (15 commits; migration 213 20270302120000 (213''', amended in place R1 / R2 / R3) SHA-256 95F39458E166E091949869F43EFFAF3DAEA6001D06E87079F522DD8AD95C7E45 at 2.38i, ledger 169 after #44; 028E state:213; D-PREIMAGE-1 section c; staging 213 by OPS-213); reviews 139 / 139-R1 / 139-R2 / 139-R3 PASS 0/0/0/0; D-P9R11-OWNER-ACCEPTANCE with D-G6-MINIMUMS-23; supersedes p9 cc41c43a); integration into final-integrated-platform-v1 is a Packet C step, Web >= c416bb8b (spw-b branch, S-PW-R6a child-safety deploy: deployed commit 808b6ecf via Pages joinfolk-web 0eeb3390, router version 34571ecf (D-ROUTER-PIN-1); D-G6-MINIMUMS-23 (the OPS-213 brief: \"Web `c416bb8b` (child-safety deploy)\"); supersedes spw-b 3e6e15b2 (D-G6-MINIMUMS-22); integration into final-integrated-web-v1 is a Packet C step), Mobile >= c952fca (d12 branch, D-19: 67829c8 + D-19a 19 + D-19b 22 (incl. the merge) + D-19-R0 12 + D-19-R1 8 = 61 commits = c952fcae9214fd52714444962ec447701e7b5a7a (code / final APK commit b7899fc); reviews 140 BLOCKED / 140-R1 PASS-PENDING-OWNER -> PASS (D-R140R1-RATINGS); D-D19-OWNER-ACCEPTANCE with D-G6-MINIMUMS-24, recorded at D-19-ACCEPT (BUILD-40 step 0); RC2 of the launch train (D-RC-1 §2); supersedes 67829c8 (D-18, RC1, which the chain contains); build 40 (iOS / APK / AAB, staging) cut from it; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
           "owner_amendment_d3b": "D-D3B-REACCEPTANCE-SCOPE-NOTE: minimums unchanged; F027-WEB-P1 (EventDetailPage.tsx:298) is not part of this reacceptance, routed to a separate Web pass before Ring 3",
           "owner_amendment_ring3": "D-G6-CLIENT-MINIMUMS-2: minimums move from Web ab3ee1c2 / Mobile cf257dc6 to Web 51a05cc0 / Mobile ae43f377 (F027-WEB-P1 fix + Packet A2 included)",
           "status": "NOT_DONE",
@@ -120416,7 +120486,9 @@
           "owner_amendment_d18_accept": "D-G6-MINIMUMS-22 (the D-18-ACCEPT brief names it \"D-G6-MINIMUMS-14\"; that id is P7-ACCEPT's, 2026-10-22, so the recorder assigns -22; OQ-D18ACC-3): accepted Mobile minimum = d12 67829c8 (supersedes b30a2dd, D-G6-MINIMUMS-21); Platform cc41c43a (unchanged; 213 8ba23413 pending 139-R1 / P9-R11-R2); Web spw-b 3e6e15b2 (supersedes spw d1d4224). G6 stays NOT_DONE.",
           "note_build_39": "BUILD-39 (2026-11-05): the Mobile line already reads 67829c8 (D-18-ACCEPT, D-G6-MINIMUMS-22 = the BUILD-39 brief's \"D-G6-MINIMUMS-14 Mobile -> 67829c8\"); build 39 (iOS / APK / AAB, staging) cut from it; no proof change. G6 NOT_DONE.",
           "proof_before_20261105_ops_213": "Platform: Packet C Platform head >= p9 cc41c43a (p9 branch: 0619e58a (P9 + R1..R4, #45-#206, D-P9-OWNER-ACCEPTANCE) + P9-R5..R5-R2 (migration 207 20270224120000 SHA-256 2D8D7021E2EB32127EEEAA25ABE6F767F149340817BB3A96B98C7065DA722847) + P9-R6 (migration 208 20270225120000 SHA-256 AD5C0B226C2A95D61C09937E4FC4BDC224E3BAE2D8DF2E2ADD73A698477A860E) + P9-R7..R7-R2 (migration 209 20270226120000 SHA-256 FE64931F9FAA8E823F14D23B52C72346EB3B7806AE3B50458091FB8E58F13192, PC-DB before 2.38e; D-P9R7-OWNER-ACCEPTANCE) + P9-R8..R8-R1 (migration 210 20270227120000 SHA-256 00A3C1E7C9A56E03EB0EACBBFB2874F438413113324C6B52849793A59CEE858C at 2.38f, ledger 166 after #44; 028E state:210; the host_follows / host_ratings rows naming no Host and the user-opened walls counted first); reviews 134 / 134-R1 PASS; D-P9R8-OWNER-ACCEPTANCE) + P9-R9..R9-R1 + P9-R10..R10-R1 (migration 211 20270228120000 (211 R2', amended in place: BCF1057C -> ED5C4735 -> F7463165) SHA-256 F7463165844BB3DFC4E436DBFE1F68A2D31497914916CDEED77FA3C78BAB2DBF at 2.38g, ledger 167; migration 212 20270301120000 SHA-256 6EB5DA61170841B74DF73B7D67648B21DA9F712C5A505266227A1EFF6D019DB9 at 2.38h, ledger 168 after #44; 028E state:211 / state:212; D-PREIMAGE-1; staging 212 by OPS-211+212); reviews 136 / 136-R1, 138 / 138-R1 PASS; D-P9R9-OWNER-ACCEPTANCE, D-P9R10-OWNER-ACCEPTANCE with the D-G6-MINIMUMS-21 addendum (Platform line); supersedes p9 0fcbe4d6); integration into final-integrated-platform-v1 is a Packet C step, Web >= 3e6e15b2 (spw-b branch, S-PW-R6a + ADDENDUM-1 = 3e6e15b2cb549a62bdf37cf9ac402880a42f3396; D-G6-MINIMUMS-22 (the D-18-ACCEPT brief: \"Web 3e6e15b\"); supersedes spw d1d4224; integration into final-integrated-web-v1 is a Packet C step), Mobile >= 67829c8 (d12 branch, D-18: D-18a + D-18b merge + D-18-R0 1081601 + R1/R1b 996846c + R2 cff157e + R3 e8eb3a2 + R4 0b0e90c + R5 8 commits = 67829c8bfe4890542393f044a812702a52f76b7f (code head 4df4e42); reviews 137 .. 137-R4 REPAIR_REQUIRED / 137-R5 PASS; D-18-OWNER-ACCEPTANCE with D-G6-MINIMUMS-22, recorded at D-18-ACCEPT; RC1 of the launch train (D-RC-1 §1); supersedes b30a2dd (D-17, which the chain contains); build 39 (iOS / APK / AAB, staging) cut from it; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
-          "owner_amendment_ops_213": "D-G6-MINIMUMS-23 (with D-P9R11-OWNER-ACCEPTANCE; supersedes D-G6-MINIMUMS-22): Platform = p9-r10 8d8ab185 (P9-R11-ACCEPT: 213''' 95F39458; staging 213 by OPS-213), the Packet C Platform head, superseding cc41c43a; Web = spw-b c416bb8b (child-safety deploy), superseding 3e6e15b2; Mobile = d12 67829c8 unchanged. G6 stays NOT_DONE."
+          "owner_amendment_ops_213": "D-G6-MINIMUMS-23 (with D-P9R11-OWNER-ACCEPTANCE; supersedes D-G6-MINIMUMS-22): Platform = p9-r10 8d8ab185 (P9-R11-ACCEPT: 213''' 95F39458; staging 213 by OPS-213), the Packet C Platform head, superseding cc41c43a; Web = spw-b c416bb8b (child-safety deploy), superseding 3e6e15b2; Mobile = d12 67829c8 unchanged. G6 stays NOT_DONE.",
+          "proof_before_20261106_d19_accept": "Platform: Packet C Platform head >= p9-r10 8d8ab185 (= p9 cc41c43a (p9 branch: 0619e58a (P9 + R1..R4, #45-#206, D-P9-OWNER-ACCEPTANCE) + P9-R5..R5-R2 (migration 207 20270224120000 SHA-256 2D8D7021E2EB32127EEEAA25ABE6F767F149340817BB3A96B98C7065DA722847) + P9-R6 (migration 208 20270225120000 SHA-256 AD5C0B226C2A95D61C09937E4FC4BDC224E3BAE2D8DF2E2ADD73A698477A860E) + P9-R7..R7-R2 (migration 209 20270226120000 SHA-256 FE64931F9FAA8E823F14D23B52C72346EB3B7806AE3B50458091FB8E58F13192, PC-DB before 2.38e; D-P9R7-OWNER-ACCEPTANCE) + P9-R8..R8-R1 (migration 210 20270227120000 SHA-256 00A3C1E7C9A56E03EB0EACBBFB2874F438413113324C6B52849793A59CEE858C at 2.38f, ledger 166 after #44; 028E state:210; the host_follows / host_ratings rows naming no Host and the user-opened walls counted first); reviews 134 / 134-R1 PASS; D-P9R8-OWNER-ACCEPTANCE) + P9-R9..R9-R1 + P9-R10..R10-R1 (migration 211 20270228120000 (211 R2', amended in place: BCF1057C -> ED5C4735 -> F7463165) SHA-256 F7463165844BB3DFC4E436DBFE1F68A2D31497914916CDEED77FA3C78BAB2DBF at 2.38g, ledger 167; migration 212 20270301120000 SHA-256 6EB5DA61170841B74DF73B7D67648B21DA9F712C5A505266227A1EFF6D019DB9 at 2.38h, ledger 168 after #44; 028E state:211 / state:212; D-PREIMAGE-1; staging 212 by OPS-211+212); reviews 136 / 136-R1, 138 / 138-R1 PASS; D-P9R9-OWNER-ACCEPTANCE, D-P9R10-OWNER-ACCEPTANCE with the D-G6-MINIMUMS-21 addendum (Platform line); supersedes p9 0fcbe4d6); ) + P9-R11..R11-R3 (15 commits; migration 213 20270302120000 (213''', amended in place R1 / R2 / R3) SHA-256 95F39458E166E091949869F43EFFAF3DAEA6001D06E87079F522DD8AD95C7E45 at 2.38i, ledger 169 after #44; 028E state:213; D-PREIMAGE-1 section c; staging 213 by OPS-213); reviews 139 / 139-R1 / 139-R2 / 139-R3 PASS 0/0/0/0; D-P9R11-OWNER-ACCEPTANCE with D-G6-MINIMUMS-23; supersedes p9 cc41c43a); integration into final-integrated-platform-v1 is a Packet C step, Web >= c416bb8b (spw-b branch, S-PW-R6a child-safety deploy: deployed commit 808b6ecf via Pages joinfolk-web 0eeb3390, router version 34571ecf (D-ROUTER-PIN-1); D-G6-MINIMUMS-23 (the OPS-213 brief: \"Web `c416bb8b` (child-safety deploy)\"); supersedes spw-b 3e6e15b2 (D-G6-MINIMUMS-22); integration into final-integrated-web-v1 is a Packet C step), Mobile >= 67829c8 (d12 branch, D-18: D-18a + D-18b merge + D-18-R0 1081601 + R1/R1b 996846c + R2 cff157e + R3 e8eb3a2 + R4 0b0e90c + R5 8 commits = 67829c8bfe4890542393f044a812702a52f76b7f (code head 4df4e42); reviews 137 .. 137-R4 REPAIR_REQUIRED / 137-R5 PASS; D-18-OWNER-ACCEPTANCE with D-G6-MINIMUMS-22, recorded at D-18-ACCEPT; RC1 of the launch train (D-RC-1 §1); supersedes b30a2dd (D-17, which the chain contains); build 39 (iOS / APK / AAB, staging) cut from it; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
+          "owner_amendment_d19_accept": "D-G6-MINIMUMS-24 (BUILD-40 brief step 0: \"D-G6-MINIMUMS-24: Mobile c952fca, Platform 8d8ab185, Web c416bb8b\"): accepted Mobile minimum = d12 c952fca (supersedes 67829c8, D-G6-MINIMUMS-22); Platform p9-r10 8d8ab185 and Web c416bb8b already in the proof (D-G6-MINIMUMS-23; unchanged). G6 stays NOT_DONE."
         },
         {
           "gate": "G7",
@@ -156314,6 +156386,16 @@
       "change_request": "none",
       "authority": "INDEPENDENT REVIEWER (REVIEW-140-R1 brief; 0 sub-agents)",
       "reason": "PASS-PENDING-OWNER (tiered re-review after D-19-R1): R140-1..6 hold on the reviewer APK b7899fc (manager sheet without cancel + stranger refused; featured re-selection 36 + 31; outsider Anılar / Öne çıkanlar -> post page; role union + matrix 4/4; sign-in return Host-role cold/warm 36 + 31 <= ~2 s, no-role unchanged, forced fallback lands personal + THE strip in ~5.5-5.8 s; ESLint 0; map tiles + no-key fallback); P1 0 P2 0 P3 1 (R140-R1-5: the strip does not clear after the retry succeeds) P4 5. Static green (suite 1559/1559, tsc 0, export v4 only, frozen, locales 4/4, emoji 0, Alert.alert 0, secrets 0, permissions unchanged, ESLint growth 0 over 232 files incl. tests). Legacy: review 140 10 NOT RUN rows 10/10 PASS, re-sample 30/30 PASS, the 3 BLOCKED-BY-213 rows PASS against 213‴, video cover STAGING-ROW; resealed total 508 = PASS 408 · SUPERSEDED 50 · ACCEPTED-FAIL 6 · BLOCKED-BY-213 0 · BLOCKED-BY-214 0 · OW-RIG 41 · STAGING-ROW 3 · FAIL 0 · NOT RUN 0 (clean). Pointer D-19-R2 (brief: ACCEPT only on PASS)."
+    },
+    {
+      "at": "2026-11-06T14:32:44.000Z",
+      "kind": "JF027_D19_OWNER_ACCEPTANCE",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER (BUILD-40 brief step 0: D-D19-OWNER-ACCEPTANCE, D-R140R1-RATINGS, D-G6-MINIMUMS-24)",
+      "reason": "JF027-D-19-ACCEPT recorded (BUILD-40 step 0; D-D19-OWNER-ACCEPTANCE 2026-11-06 15:25): D-19 (a + b + R0 + R1) ACCEPTED (Owner) at Mobile d12 c952fcae = 67829c8 + 61 (D-19a 19 + D-19b 22 + R0 12 + R1 8), RC2 of the launch train (D-RC-1 §2: tiered-large review done; the full chain was RC1); reviews 140 BLOCKED (D-R140-RATINGS), 140-R1 PASS-PENDING-OWNER -> PASS by D-R140R1-RATINGS (R140-R1-5 P3 -> P4, D-20; R140-R1-1..4, -6 P4 -> D-20); LEGACY_CHAIN_FINAL 508 FAIL 0 / NOT RUN 0 (sha 4787f47e). New node D +d-19-accept, pointer BUILD-40; D-19 head node d_19_r1_20261106_d_19_r1 -> ACCEPTED (Owner) · c952fca · RC2 · R140-R1-1..6 P4 → D-20, pointer D-19-R2 -> BUILD-40 (append-only correction row); track / global pointers unchanged; G6 Mobile 67829c8 -> c952fca (D-G6-MINIMUMS-24; Platform 8d8ab185, Web c416bb8b already; G6 NOT_DONE). 21 decisions recorded. PRODUCTION NOT_APPLIED for migrations 121–213."
     }
   ],
   "delegated_decision_policy": {
@@ -291222,6 +291304,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "REVIEW-140-R1 of the D-19 head c952fca: PASS-PENDING-OWNER (node pointer D-19-R2); execution checkpoint, track pointers and every other node unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review140-r1-20261106/INDEPENDENT_REVIEW_140_R1.md"
+    },
+    {
+      "at": "2026-11-06T14:32:44.000Z",
+      "previous": "JF027_P9_R11_R3_REVIEW139_R3_PASS_AWAITING_OWNER_ACCEPTANCE_P_8d8ab185",
+      "current": "JF027_P9_R11_R3_REVIEW139_R3_PASS_AWAITING_OWNER_ACCEPTANCE_P_8d8ab185",
+      "kind": "OWNER_ACCEPTANCE_RECORDED",
+      "detail": "D-19-ACCEPT recorded: new node D +d-19-accept (ACCEPTED (Owner) · c952fca · RC2 · R140-R1-1..6 P4 → D-20), pointer BUILD-40; D-19 head node pointer D-19-R2 -> BUILD-40 (correction row); D-G6-MINIMUMS-24; execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-19-accept-20261106/TASK_RECORD_JF027_D19_ACCEPT.md"
     }
   ],
   "next_checkpoint": {
@@ -310531,5 +310621,6 @@
   "updated_at_before_20261106_d_19_r0": "2026-11-05T21:50:04.000Z",
   "updated_at_before_20261106_review140": "2026-11-06T00:16:31.000Z",
   "updated_at_before_20261106_d_19_r1": "2026-11-06T08:41:57.000Z",
-  "updated_at_before_20261106_review140r1": "2026-11-06T11:07:27.000Z"
+  "updated_at_before_20261106_review140r1": "2026-11-06T11:07:27.000Z",
+  "updated_at_before_20261106_d19_accept": "2026-11-06T14:10:48.000Z"
 }

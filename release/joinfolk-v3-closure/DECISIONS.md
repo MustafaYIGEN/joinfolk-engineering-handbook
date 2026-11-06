@@ -8759,3 +8759,113 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
 - Independent tiered re-review 140-R1 of the D-19 head after D-19-R1 (Mobile d12-mobile d12 c952fca (code b7899fc) = be931eb + 8 (D-19-R1)): **PASS-PENDING-OWNER** (one new P3). Report: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review140-r1-20261106/INDEPENDENT_REVIEW_140_R1.md (SHA-256 4388F906D0FD646E3A7E6095830A29F3BCAFD33A7C0E316EF8FE0280E3E52758). Findings: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review140-r1-20261106/FINDINGS_140_R1.md (SHA-256 56FBEB0933E6AB5F5D1C31F084A01BA679D8F2D2EB9F9067266A4E05CB21ED5B).
 - P1 0 · P2 0 · P3 1 (R140-R1-5) · P4 5 (R140-R1-1..4, -6). Legacy chain resealed: total 508 = PASS 408 · SUPERSEDED 50 · ACCEPTED-FAIL 6 · BLOCKED-BY-213 0 · BLOCKED-BY-214 0 · OW-RIG 41 · STAGING-ROW 3 · FAIL 0 · NOT RUN 0 (clean).
 - D-19 head node (d-19-r1) -> REVIEWED PASS-PENDING-OWNER, pointer D-19-R2 (brief: D-19-ACCEPT only on PASS). No Owner acceptance; task status, accepted heads, G6, the execution checkpoint and every track / global pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-213.
+
+## D-D19-OWNER-ACCEPTANCE (Owner decision; D track; recorded 2026-11-06T14:32:44.000Z by JF027-D-19-ACCEPT = BUILD-40 step 0)
+
+- Source: the BUILD-40 brief (C:/dev/jf-briefs/BUILD-40.md, SHA-256 90586078473BB35455EFB5E4FCA5225E46804190FDD0BCAE5DBB3565BCD3BC38) step 0, verbatim:
+  > Append D-19 node `D-19-ACCEPT`: head **`c952fca`** = `67829c8` + D-19a 19 + D-19b 22 + R0 12 + R1 8 (list from `git log 67829c8..c952fca --oneline`, count); reviews 140 (BLOCKED; D-R140-RATINGS) + **140-R1 PASS-PENDING-OWNER → PASS** (snapshot 3912795; review sha `4388f906…`, findings sha `56fbeb09…`); **D-R140R1-RATINGS**: R140-R1-5 (reconnect strip does not clear after the forced roles-read failure) → **P4, D-20** (clear the strip on the next successful read; add a 30 s auto-clear); R140-R1-1..4, -6 → P4, D-20 (post age on Öne çıkanlar; empty "Work access" entry for Event-level-only managers; stale For-you comment count; gift copy at the limit; revoked-session Event link → root sign-in instead of the Event). `LEGACY_CHAIN_FINAL.md` resealed clean: 508 · PASS 408 · SUPERSEDED 50 · ACCEPTED-FAIL 6 · OW-RIG 41 · STAGING-ROW 3 · FAIL 0 · NOT RUN 0; sha
+  > `4787f47e79546f0e6e9d8fdc87c14016124202347603d7c64e04c20f5a4e9efa`
+  > . **RC2** (D-RC-1 §2: tiered-large review done; full chain was RC1). D-G6-MINIMUMS-24: Mobile `c952fca`, Platform `8d8ab185`, Web `c416bb8b`. Rulings recorded if missing: D-R140-RATINGS, DEV-D19-HONESTY-1, D-EVENT-HERO-2 (M-117), M-118, D-ATTENDANCE-ROW-1 (M-114), D-SWIPE-1 v2, D-NOTIF-PERSONA-1, D-HOST-MENU-1 v2a, D-MEMBERS-1, D-GALLERY-1, D-LEGAL-LINKS-1 §2, D-SEATMAP-LAUNCH-2, D-CITY-LIST-2, D-MESSAGES-2 (M-119), D-LISTS-2 (M-120), D-MAP-1 v3, M-121 (D-TASKS-4 pending INV-TASKS-1), D-SEATMAP-2 (post-launch train; dates per LAUNCH-PLAN-v2). Pointer: D-19 node → BUILD-40 (overriding the review's provisional D-19-R2 pointer; append-only correction row). Dry-run on a copy, live write, snapshot, no push.
+- Effect: new node D +d-19-accept -> ACCEPTED (Owner) · c952fca · RC2 · R140-R1-1..6 P4 → D-20, pointer BUILD-40; D-19 head node d_19_r1_20261106_d_19_r1 pointer D-19-R2 -> BUILD-40 (append-only correction row); track / global pointers unchanged (D-LEDGER-POINTERS-1). Checks (record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-19-accept-20261106/TASK_RECORD_JF027_D19_ACCEPT.md, SHA-256 795508C413CA7279F589733522D0846D2EBB45842B527F1E8BCEA74E5202C2EE): 67829c8..c952fca = 61 commits (19 + 22 + 12 + 8); review 140-R1 hashes equal the brief; LEGACY_CHAIN_FINAL.md resealed clean: 508 · PASS 408 · SUPERSEDED 50 · ACCEPTED-FAIL 6 · OW-RIG 41 · STAGING-ROW 3 · FAIL 0 · NOT RUN 0; sha256 4787F47E79546F0E6E9D8FDC87C14016124202347603D7C64E04C20F5A4E9EFA.
+
+## D-R140R1-RATINGS (Owner decision; D track; recorded 2026-11-06T14:32:44.000Z by JF027-D-19-ACCEPT = BUILD-40 step 0)
+
+- Source: the BUILD-40 brief (C:/dev/jf-briefs/BUILD-40.md, SHA-256 90586078473BB35455EFB5E4FCA5225E46804190FDD0BCAE5DBB3565BCD3BC38) step 0, verbatim (the D-R140R1-RATINGS sentence of the paragraph above). R140-R1-5 (P3 at review 140-R1) -> **P4, D-20** (clear the strip on the next successful read; add a 30 s auto-clear); R140-R1-1..4, -6 -> P4, D-20. Review 140-R1 PASS-PENDING-OWNER -> **PASS**.
+
+## D-G6-MINIMUMS-24 (Owner decision; D track; recorded 2026-11-06T14:32:44.000Z by JF027-D-19-ACCEPT = BUILD-40 step 0)
+
+- Source: the BUILD-40 brief (C:/dev/jf-briefs/BUILD-40.md, SHA-256 90586078473BB35455EFB5E4FCA5225E46804190FDD0BCAE5DBB3565BCD3BC38) step 0, verbatim: "D-G6-MINIMUMS-24: Mobile `c952fca`, Platform `8d8ab185`, Web `c416bb8b`." G6 proof: Mobile >= c952fca (supersedes 67829c8, D-G6-MINIMUMS-22); Platform p9-r10 8d8ab185 and Web c416bb8b already there (D-G6-MINIMUMS-23). G6 NOT_DONE. PRODUCTION NOT_APPLIED for migrations 121–213.
+
+## D-R140-RATINGS (Owner decision; D track; recorded 2026-11-06T14:32:44.000Z by JF027-D-19-ACCEPT = BUILD-40 step 0)
+
+- Named in the BUILD-40 brief step 0 ("Rulings recorded if missing"); text from `C:/dev/jf-briefs/D-19-R1.md`, verbatim (status: delivered in D-19 at c952fca unless the text defers it):
+  > ## Owner ratings and rulings (D-R140-RATINGS, 2026-11-06 09:55)
+  > | id | rating | ruling |
+  > |---|---|---|
+  > | R140-1 Event-level manager offered "Etkinliği iptal et" → "Action failed" | **P3** + **DEV-D19-HONESTY-1** | The manager authority rules (D-19a `D19A-213-ROWS`) are wired into every management screen: ⋯ sheet, Yönetim › Event, Modüller, Biletler, venue linking. Event-level manager: publish/unpublish, media moderation, presentation, ticket approve/reject/remove, venue/layout linking **shown and working**; cancel/archive **not offered** (row hidden, not disabled); drafts: definition/audience/ticket types not offered. Device: manager on E (36): sheet contents + one allowed write + absence of cancel; stranger refused. The R0 record's claim is corrected in the R1 record (not edited). |
+  > | R140-2 featured comment stays after deletion | P3 | Deleting/hiding a comment invalidates the post's feed card + post page (featured re-read from `get_featured_comment_v1` / feed column); device: delete featured → card shows the next one or none, same session. |
+  > | R140-3 outsider Host profile: Anılar hard-coded empty, Öne çıkanlar tiles dead | P3 | Anılar tab binds to the Host's public memories grid (same read as the owner's view, viewer-scoped); Öne çıkanlar tiles open the post page (M-110). Device as third user: both tabs with planted data (winner photo). |
+  > | R140-4 business staff + Event manager → empty Host list | P3 | Role shell union: the Host view lists Events from **every** role the user holds on that Host (staff venue scope ∪ managed Events); persona switcher shows the Host once. Device: plant the double role, list non-empty, 4/4 matrix re-run. |
+  > | R140-5 "Devam etmek için giriş yap" → sign-in hangs on "Yükleniyor…" for Host-role accounts (pre-existing) | **P3** (launch blocker) | After sign-in from an Event deep entry, persona resolution waits for the roles read with a 5 s budget; on timeout → personal persona + the calm strip (D-CALM-1), never a spinner; then returns to the Event (R137-R3-11 destination rule). Device: Host-role account from Event sign-in (36 + 31), cold + warm; a no-role account unchanged. |
+  > | R140-6 unused import in a new test | P4 | Remove; ESLint growth 0 restored. |
+  > | STAGING-ROW video cover / map tiles | — | Not yours. Map: the Owner adds the debug SHA-1 to the key; if present when you build, include one map screenshot. |
+
+## DEV-D19-HONESTY-1 (Owner decision; D track; recorded 2026-11-06T14:32:44.000Z by JF027-D-19-ACCEPT = BUILD-40 step 0)
+
+- Named in the BUILD-40 brief step 0 ("Rulings recorded if missing"); text from `C:/dev/jf-briefs/D-19-R1.md`, verbatim (status: delivered in D-19 at c952fca unless the text defers it):
+  > **DEV-D18-HONESTY-1..3 + DEV-D19-HONESTY-1 (below): every repair proven on device, screenshot read before PASS; "implemented in a library" without a screen using it is not implemented.** / | R140-1 Event-level manager offered "Etkinliği iptal et" → "Action failed" | **P3** + **DEV-D19-HONESTY-1** | The manager authority rules (D-19a `D19A-213-ROWS`) are wired into every management screen: ⋯ sheet, Yönetim › Event, Modüller, Biletler, venue linking. Event-level manager: publish/unpublish, media moderation, presentation, ticket approve/reject/remove, venue/layout linking **shown and working**; cancel/archive **not offered** (row hidden, not disabled); drafts: definition/audience/ticket types not offered. Device: manager on E (36): sheet contents + one allowed write + absence of cancel; stranger refused. The R0 record's claim is corrected in the R1 record (not edited). |
+
+## D-EVENT-HERO-2 (M-117) (Owner decision; D track; recorded 2026-11-06T14:32:44.000Z by JF027-D-19-ACCEPT = BUILD-40 step 0)
+
+- Named in the BUILD-40 brief step 0 ("Rulings recorded if missing"); text from `C:/dev/jf-briefs/REVIEW-140.md`, verbatim (status: delivered in D-19 at c952fca unless the text defers it):
+  > 4. **R0 additions**: M-117 cover (4:5, square bottom, only back/share/heart, no text; image / none / video / long title) 36 + 31; M-118 Takip et on the organizer row (→ Takiptesin, list + count); M-114 single attendance row 0/2/7 + module switch off = count only; M-116 copy; the 7 R0 fixes each re-proven; the 2 "not run" rows (no-key fallback, DR3-17/46, DR4-155) run now.
+
+## M-118 (Owner decision; D track; recorded 2026-11-06T14:32:44.000Z by JF027-D-19-ACCEPT = BUILD-40 step 0)
+
+- Named in the BUILD-40 brief step 0 ("Rulings recorded if missing"); text from `C:/dev/jf-briefs/REVIEW-140.md`, verbatim (status: delivered in D-19 at c952fca unless the text defers it):
+  > 4. **R0 additions**: M-117 cover (4:5, square bottom, only back/share/heart, no text; image / none / video / long title) 36 + 31; M-118 Takip et on the organizer row (→ Takiptesin, list + count); M-114 single attendance row 0/2/7 + module switch off = count only; M-116 copy; the 7 R0 fixes each re-proven; the 2 "not run" rows (no-key fallback, DR3-17/46, DR4-155) run now.
+
+## D-ATTENDANCE-ROW-1 (M-114) (Owner decision; D track; recorded 2026-11-06T14:32:44.000Z by JF027-D-19-ACCEPT = BUILD-40 step 0)
+
+- Named in the BUILD-40 brief step 0 ("Rulings recorded if missing"); text from `C:/dev/jf-briefs/REVIEW-140.md + D-19-R0.md`, verbatim (status: delivered in D-19 at c952fca unless the text defers it):
+  > 4. **R0 additions**: M-117 cover (4:5, square bottom, only back/share/heart, no text; image / none / video / long title) 36 + 31; M-118 Takip et on the organizer row (→ Takiptesin, list + count); M-114 single attendance row 0/2/7 + module switch off = count only; M-116 copy; the 7 R0 fixes each re-proven; the 2 "not run" rows (no-key fallback, DR3-17/46, DR4-155) run now. / - OQ-D19B-MEMBERS: one default group "Üyeler" ships in build 40; groups + members-only publish → P9-R12 (recorded). OQ-D19B-3: `/organizers/<id>` until a Host slug exists (P9-R12). M-114 share card → P9-R12 (`attendance_visibility`). M-115 → S-PW-R6. D-19a's stand-in components: **all replaced** by D-19b's (grep: zero stand-ins left; the two prop differences resolved in favour of D-19b's props).
+
+## D-SWIPE-1 v2 (Owner decision; D track; recorded 2026-11-06T14:32:44.000Z by JF027-D-19-ACCEPT = BUILD-40 step 0)
+
+- Named in the BUILD-40 brief step 0 ("Rulings recorded if missing"); text from `C:/dev/jf-briefs/D-19b.md`, verbatim (status: delivered in D-19 at c952fca unless the text defers it):
+  > 2. `D19B-SWIPE` — **D-SWIPE-1 v2 (M-108, P3)**: horizontal tab swipe responds only in the **lower 65 % of the screen height** (the upper 35 % — headers, search, chips — never captures a horizontal pan); adjacent tab screens are **pre-mounted** so the first frame of a swipe already shows the incoming screen (the blank/white gap in build 39 is the defect); a frosted translucent **indicator capsule** in the tab bar follows the finger icon-to-icon, the incoming screen appears behind a matching frosted translucency and settles sharp on release; vertical scroll wins on diagonal; same in personal and Host shells; reduced-motion = no blur, instant switch. Device: slow drag with 3 mid-frames captured on 36 and 31, header-area pan does nothing.
+
+## D-NOTIF-PERSONA-1 (Owner decision; D track; recorded 2026-11-06T14:32:44.000Z by JF027-D-19-ACCEPT = BUILD-40 step 0)
+
+- Named in the BUILD-40 brief step 0 ("Rulings recorded if missing"); text from `C:/dev/jf-briefs/D-19b.md`, verbatim (status: delivered in D-19 at c952fca unless the text defers it):
+  > 3. `D19B-NOTIF-PERSONA` — **D-NOTIF-PERSONA-1 (M-109, P3)**: Host shell notification list = only categories concerning the active Host (tickets/reservations, team, moderation, reviews, venue, relic/poster decisions for Host Events); personal shell = personal categories only; **"Hatırlatmalar" only in the personal shell**; one unread counter per persona feeds every badge (Mesajlar tab dot, butterfly dot, persona-switch dot) and all clear together on open/"Tümünü okundu işaretle"; a dot that stays lit with zero unread is a defect — prove with a planted mix (36: 3 Host + 3 personal notifications; switch persona; mark read; cold start); DP-A13 icon tiles + DP-A12 sender slot.
+
+## D-HOST-MENU-1 v2a (Owner decision; D track; recorded 2026-11-06T14:32:44.000Z by JF027-D-19-ACCEPT = BUILD-40 step 0)
+
+- Named in the BUILD-40 brief step 0 ("Rulings recorded if missing"); text from `C:/dev/jf-briefs/D-19b.md`, verbatim (status: delivered in D-19 at c952fca unless the text defers it):
+  > 4. `D19B-HOST-MENU` — **D-HOST-MENU-1 v2 (M-111)**: Yönetim page loses the "Organizatör ayarları" and "Ekip" chips; Host profile ⋯ sheet rows, each with an icon, in this order: **Hesap değiştir** (first — on the personal profile ⋯ sheet too, v2a) · ⚙ **Organizatör ayarları** (→ Organizatör profili · Sahiplik only) · **Mekân** · **Üyeler** · **Ekip yönetimi** · Herkese açık sayfa · QR. Profile stats = Etkinlikler · Takipçi · **Üyeler** (count); the Mekânlar tab stays.
+
+## D-MEMBERS-1 (Owner decision; D track; recorded 2026-11-06T14:32:44.000Z by JF027-D-19-ACCEPT = BUILD-40 step 0)
+
+- Named in the BUILD-40 brief step 0 ("Rulings recorded if missing"); text from `C:/dev/jf-briefs/D-19b.md`, verbatim (status: delivered in D-19 at c952fca unless the text defers it):
+  > 5. `D19B-MEMBERS` — **D-MEMBERS-1**: Üyeler = the Host's own audience, structured like personal people lists — the Host can create several **member groups** with their own titles, add/remove people (people picker + e-mail fallback), and a "sadece üyelere" Event picks groups at publish; member count = distinct people across groups. **Server**: bind to the Host member reads/writes §210–§213 expose; if they carry no group concept, ship **one default group "Üyeler"** with the multi-group UI behind it and report `OQ-D19B-MEMBERS: groups need P9-R12` — do not fake groups client-side. / - OQ-D19B-MEMBERS: one default group "Üyeler" ships in build 40; groups + members-only publish → P9-R12 (recorded). OQ-D19B-3: `/organizers/<id>` until a Host slug exists (P9-R12). M-114 share card → P9-R12 (`attendance_visibility`). M-115 → S-PW-R6. D-19a's stand-in components: **all replaced** by D-19b's (grep: zero stand-ins left; the two prop differences resolved in favour of D-19b's props).
+
+## D-GALLERY-1 (Owner decision; D track; recorded 2026-11-06T14:32:44.000Z by JF027-D-19-ACCEPT = BUILD-40 step 0)
+
+- Named in the BUILD-40 brief step 0 ("Rulings recorded if missing"); text from `C:/dev/jf-briefs/D-19a.md + D-19b.md`, verbatim (status: delivered in D-19 at c952fca unless the text defers it):
+  > 3. `D19A-POST-PAGE` — **D-GALLERY-1 (M-110)**: a grid tile (profile · city wall · Event memories · Öne çıkanlar) opens the **post page** = the feed card grammar (v5) for that photo, in a vertical list starting at that photo (neighbours above/below from the same grid source); pinch-zoom inside the media; **back always returns to the origin** (grid scroll position kept; notification → post → back = notification list; profile grid → post → back = grid); the zoom-only `PhotoViewer` remains only for full-screen from the post page. Notification destinations for photo/comment/like/relic types open the post page directly (cold + warm) — fixes "lands on Keşfet". Device: 6 origins × back (36), 2 on 31. / - **M-110 D-GALLERY-1** — D-19a (post page + back stack); you provide the notification routing into it (destinations table updated: photo/comment/like/relic/memory-time → post page; back → origin).
+
+## D-LEGAL-LINKS-1 §2 (Owner decision; D track; recorded 2026-11-06T14:32:44.000Z by JF027-D-19-ACCEPT = BUILD-40 step 0)
+
+- Named in the BUILD-40 brief step 0 ("Rulings recorded if missing"); text from `C:/dev/jf-briefs/D-19b.md`, verbatim (status: delivered in D-19 at c952fca unless the text defers it):
+  > 7. `D19B-LINKS` — **D-LEGAL-LINKS-1 §2 + M-113**: two origins — `EXPO_PUBLIC_PUBLIC_ORIGIN` (`https://join-folk.com`) for `/privacy/*`, `/terms`, `/account/delete`, `/u/`, `/organizers/`, `/venue/`, `/city-wall/`, shared links and QR payloads; `EXPO_PUBLIC_DASHBOARD_ORIGIN` (`https://app.join-folk.com`) only for dashboard hand-offs; "Herkese açık sayfa" shows `join-folk.com/organizers/<slug>` (id when no slug); App Link / universal-link paths updated for both hosts (both must open the app); EAS `preview` env gets the two names (value = the public URLs, not secrets — state in the record that the Owner adds them; do not run `eas env` writes). Device: Privacy Policy from the sign-in screen opens join-folk.com without the Cloudflare hop (verify final URL).
+
+## D-SEATMAP-LAUNCH-2 (Owner decision; D track; recorded 2026-11-06T14:32:44.000Z by JF027-D-19-ACCEPT = BUILD-40 step 0)
+
+- Named in the BUILD-40 brief step 0 ("Rulings recorded if missing") as "D-SEATMAP-LAUNCH-2"; **no ruling text exists in any brief, review or ledger file** read by this session (OQ-D19ACC-1): recorded by name as the Owner ruled; its text to be supplied by the Owner (LAUNCH-PLAN-v2 for the dates). Not a D-19 delivery.
+
+## D-CITY-LIST-2 (Owner decision; D track; recorded 2026-11-06T14:32:44.000Z by JF027-D-19-ACCEPT = BUILD-40 step 0)
+
+- Named in the BUILD-40 brief step 0 ("Rulings recorded if missing") as "D-CITY-LIST-2"; **no ruling text exists in any brief, review or ledger file** read by this session (OQ-D19ACC-1): recorded by name as the Owner ruled; its text to be supplied by the Owner (LAUNCH-PLAN-v2 for the dates). Not a D-19 delivery.
+
+## D-MESSAGES-2 (M-119) (Owner decision; D track; recorded 2026-11-06T14:32:44.000Z by JF027-D-19-ACCEPT = BUILD-40 step 0)
+
+- Named in the BUILD-40 brief step 0 ("Rulings recorded if missing") as "D-MESSAGES-2 (M-119)"; **no ruling text exists in any brief, review or ledger file** read by this session (OQ-D19ACC-1): recorded by name as the Owner ruled; its text to be supplied by the Owner (LAUNCH-PLAN-v2 for the dates). Not a D-19 delivery.
+
+## D-LISTS-2 (M-120) (Owner decision; D track; recorded 2026-11-06T14:32:44.000Z by JF027-D-19-ACCEPT = BUILD-40 step 0)
+
+- Named in the BUILD-40 brief step 0 ("Rulings recorded if missing") as "D-LISTS-2 (M-120)"; **no ruling text exists in any brief, review or ledger file** read by this session (OQ-D19ACC-1): recorded by name as the Owner ruled; its text to be supplied by the Owner (LAUNCH-PLAN-v2 for the dates). Not a D-19 delivery.
+
+## D-MAP-1 v3 (Owner decision; D track; recorded 2026-11-06T14:32:44.000Z by JF027-D-19-ACCEPT = BUILD-40 step 0)
+
+- Named in the BUILD-40 brief step 0 ("Rulings recorded if missing"); text from `C:/dev/jf-briefs/D-18-R0.md + REVIEW-140-R1.md`, composite: the quoted parts verbatim (status: delivered in D-19 at c952fca; tiles on the release APK proven at BUILD-40 step 4):
+  > no "v3" text in any brief; the last written text is D-MAP-1 v2: - OQ-D18A-16 → **D-MAP-1 v2**: no OSM/public tile servers in the app. `react-native-maps` with the platform default providers: iOS Apple Maps (no key), Android Google Maps with `GOOGLE_MAPS_ANDROID_KEY` injected via `app.config.(js|ts)` from env (`android.config.googleMaps.apiKey`), key restricted by the Owner to package + SHA-1. Map card 150 dp, one pin, "Yol tarifi ›" → system maps; create-flow address card = draggable pin (same component). Without a key at build time the card renders the address + "Yol tarifi" only (no crash, unit-tested). / the BUILD-40 brief adds: map tiles draw on the release APK because the upload-cert SHA-1 is on the key; REVIEW-140-R1.md: "the key now accepts the debug SHA-1"
+
+## M-121 (D-TASKS-4 pending INV-TASKS-1) (Owner decision; D track; recorded 2026-11-06T14:32:44.000Z by JF027-D-19-ACCEPT = BUILD-40 step 0)
+
+- Named in the BUILD-40 brief step 0 ("Rulings recorded if missing"); text from `C:/dev/jf-briefs/INV-TASKS-1.md`, verbatim (status: NOT a D-19 delivery — the Owner observation that opens D-TASKS-4 in D-20, after the read-only inventory INV-TASKS-1):
+  > Owner observation (M-121, 2026-11-06 14:44): the page `/event/[id]/manage` › "Görevler ve atamalar" shows two sections — **"GÖREVLER"** (flat tasks "Ahmet / Mehmet / Cebir" with checkbox, "Alt görev ekle", per-task **Ata** / **Üstlen**, "Yeni görev" + "Görev ekle") and **"BU ETKİNLİK"** (task **lists** "Ahmet · 1 görev · 0/1 tamamlandı · Henüz atanmadı" with items, "+ Görev ekle", "+ Yeni liste", the sentence "Bir görev hiçbir zaman Ekip veya Etkinlik erişimi vermez"). Two models doing the same job two ways; the Owner wants one.
+
+## D-SEATMAP-2 (post-launch train; dates per LAUNCH-PLAN-v2) (Owner decision; D track; recorded 2026-11-06T14:32:44.000Z by JF027-D-19-ACCEPT = BUILD-40 step 0)
+
+- Named in the BUILD-40 brief step 0 ("Rulings recorded if missing") as "D-SEATMAP-2 (post-launch train; dates per LAUNCH-PLAN-v2)"; **no ruling text exists in any brief, review or ledger file** read by this session (OQ-D19ACC-1): recorded by name as the Owner ruled; its text to be supplied by the Owner (LAUNCH-PLAN-v2 for the dates). Not a D-19 delivery.

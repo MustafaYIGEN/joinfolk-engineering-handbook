@@ -86966,6 +86966,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "tiered (re-review): repairs in depth + review 140 NOT RUN rows + a 30-row re-sample; release-APK rows against the reviewer local stack (debug-signed APK; video frame not capturable -> STAGING-ROW); 41 rows OW-RIG; iOS not run; PRODUCTION NOT_APPLIED for migrations 121-213"
+    },
+    {
+      "evidence_id": "EV-JF027-D-19-ACCEPT-20261106",
+      "class": "OWNER_ACCEPTANCE_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-19-accept-20261106/TASK_RECORD_JF027_D19_ACCEPT.md",
+      "sha256": "795508C413CA7279F589733522D0846D2EBB45842B527F1E8BCEA74E5202C2EE",
+      "observed_at": "2026-11-06T14:32:44.000Z",
+      "status": "RECORDED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "d-19-accept-20261106: scripts/verify_inputs.sh (git log 67829c8..c952fca, segment counts, review 140-R1 hashes + sha256sum -c of its evidence list, verdict / chain counts), scripts/ledger_d19accept.py (--dry-run first on a copy)",
+      "exit_code": 0,
+      "scope": "JF027-D-19-ACCEPT (Mobile d12 c952fca, RC2)",
+      "verdict": "ACCEPTED (Owner)",
+      "files": {
+        "TASK_RECORD_JF027_D19_ACCEPT.md": "795508C413CA7279F589733522D0846D2EBB45842B527F1E8BCEA74E5202C2EE",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the BUILD-40 bridge)"
+      },
+      "limitations": "records session; acceptance checks read, not rebuilt; PRODUCTION NOT_APPLIED for migrations 121–213"
     }
   ],
   "source_references": [
@@ -87458,7 +87477,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R11_R3_REVIEW139_R3_PASS_AWAITING_OWNER_ACCEPTANCE_P_8d8ab185",
-  "updated_at": "2026-11-06T14:10:48.000Z",
+  "updated_at": "2026-11-06T14:32:44.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -87914,5 +87933,6 @@
   "updated_at_before_20261106_d_19_r0": "2026-11-05T21:50:04.000Z",
   "updated_at_before_20261106_review140": "2026-11-06T00:16:31.000Z",
   "updated_at_before_20261106_d_19_r1": "2026-11-06T08:41:57.000Z",
-  "updated_at_before_20261106_review140r1": "2026-11-06T11:07:27.000Z"
+  "updated_at_before_20261106_review140r1": "2026-11-06T11:07:27.000Z",
+  "updated_at_before_20261106_d19_accept": "2026-11-06T14:10:48.000Z"
 }
