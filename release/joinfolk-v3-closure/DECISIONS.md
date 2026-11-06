@@ -8747,3 +8747,9 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
 
 - OPS-213-ADD-1 (Owner ruling: run PC-MEDIA-WORKER now on staging; answers OQ-OPS213-2): SCHEDULE_SHARED_MEDIA_DELETION_WORKER.sql of 8d8ab185 dry-run on the local rehearsal, then applied to staging (rc 0). Job joinfolk-shared-media-deletion-worker-v1 every minute active (jobid 19); the invoker now exits early on an empty queue (NULL, no pg_net request); runs 21:47 / 21:48Z succeeded. Rehearsal container removed.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-213-20261105/OPS_213_STAGING.md section ADD-1 (SHA-256 E63B0CDDEAA49E9C884EE0BE10E83D5157AB91F38652D22C86C684EC73154C44). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–213.
+
+## D-027-D19-REVIEW140 (verdict note, not an Owner decision; D track, D-19 head node pointer; 2026-11-06T08:41:57.000Z)
+
+- Independent tiered-large review 140 of the D-19 head (Mobile d12-mobile d12 be931eb (code 578daf1) = 67829c8 + 53 (D-19a 19 + D-19b 22 + D-19-R0 12)): **BLOCKED** (review incomplete: legacy NOT RUN 10). Report: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review140-20261106/INDEPENDENT_REVIEW_140.md (SHA-256 28FBBAAC529ECB96E4D3026CC709AD974862EF5FCAFECE821868F4485DE4E8ED). Findings: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review140-20261106/FINDINGS_140.md (SHA-256 971E91192337D585E529719322D6A83FF661F602E3F255192693C8C19FCDC838).
+- P1 0 · P2 0 · P3 5 (R140-1..5, R140-5 inherited) · P4 8 (R140-6..13). Legacy chain resealed: total 508 = PASS 395 · SUPERSEDED 50 · ACCEPTED-FAIL 6 · BLOCKED-BY-213 3 · OW-RIG 41 · STAGING-ROW 3 · FAIL 0 · NOT RUN 10 (not clean).
+- D-19 head node (d-19-r0) -> REVIEWED BLOCKED, pointer D-19-R1. No Owner acceptance; task status, accepted heads, G6, the execution checkpoint and every track / global pointer unchanged; PRODUCTION NOT_APPLIED for migrations 121-213.
