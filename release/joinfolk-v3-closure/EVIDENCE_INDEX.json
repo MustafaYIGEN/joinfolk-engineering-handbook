@@ -87044,6 +87044,26 @@
         "BRIDGE_P9_R12_R1.txt": "the bridge, kept in the evidence folder"
       },
       "limitations": "implementer self-check; review 142 follows; local disposable container only (p9r12r1-db 127.0.0.1:59623, re-created fresh for the proof); no Edge Function changed since 631eae21, deployed nowhere (dry-run only); no live Stripe key; no Google key value; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–214"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-REVIEW142-20261107",
+      "class": "INDEPENDENT_REVIEW_FULL+SNAPSHOT_212_RUNBOOK_213_214+SNAPSHOT_213_RESTORED_214+STORAGE74_211_212_213_214+IDEMPOTENCY+DRIFT_PLANTS+PREREQUISITE+PREIMAGE_C_VENDOR_PLANTS+CONTROLS_PUBLIC_JF_RLS+FULL_V4_CHAIN_REAPPLY+SUITES_FAILS_BEFORE+OWN_ROWS+AUDIENCE_MATRIX_6X6+CITY_RACES+SEAT_RACE_SWITCH_ON+SEATED_SUITES_SWITCH_ON+TASK_COUNTS_INDEPENDENT+BEHAVIOUR_BATTERY+028E_AFTER_OPERATOR_STEPS+LOCK_SET+SECURITY_CATALOGUE+EDGE_DRY_RUN+CONTRACTS+RECORD_READ+LEDGER_DIFF",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review142-20261107/INDEPENDENT_REVIEW_142.md",
+      "sha256": "ADC7BBE55C567F35435DF04EE356B3394A716AFF88767F51CD5EF9AA9CDEB4EA",
+      "observed_at": "2026-11-07T10:21:17.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS-PENDING-OWNER",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review142-20261107/scripts (h/lib.sh, proof_r142.sh, race_r142.sh, race_seat_r142.sh, seated_on_r142.sh, probe_setup.sh, r142_rows.sql, r142_gallery_oracle.sql, restore208.sh / lockset.sh / operator_steps_local.sh / fn_changed.py / battery_r142.sh (copied from P9-R12-R1, declared); the Platform tools chain.sh / apply_022s_migration.sh / 028E from the d3f663e2 checkout; ledger_review142.py --dry-run first); logs under C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review142-20261107/out",
+      "exit_code": 0,
+      "scope": "JF027-P9-R12 + R1 at Platform p9-r10 d3f663e2; own disposable stacks r142-db / r142-probe (removed at the end); checkout C:/dev/jf-review-142 (emptied at the end; the p9-r10 worktree not used as evidence); other sessions stacks not touched",
+      "verdict": "PASS-PENDING-OWNER",
+      "files": {
+        "FINDINGS_142.md": "0AE9BD3097A9E190FBF2363B9865EDFCC5BA172D1A86894E5C3B1C913950ADED",
+        "VERDICT_R142.json": "D078DA3EFF679FF065758928603C79F6FA82FB3B3A30F84079327A1C0944C0F2",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Platform only (Mobile c952fca / Web c416bb8b not executed); procedural AI-session independence, not an external audit"
     }
   ],
   "source_references": [
@@ -87535,8 +87555,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R12_R1_IMPLEMENTED_REVIEW_142_NEXT_P_d3f663e2",
-  "updated_at": "2026-11-07T09:22:00.000Z",
+  "execution_checkpoint": "JF027_P9_R12_R1_REVIEW142_PASS_PENDING_OWNER_P3_P_d3f663e2",
+  "updated_at": "2026-11-07T10:21:17.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -87998,5 +88018,7 @@
   "updated_at_before_20261107_p9r12": "2026-11-06T15:00:35.000Z",
   "execution_checkpoint_before_20261107_p9r12": "JF027_P9_R11_R3_REVIEW139_R3_PASS_AWAITING_OWNER_ACCEPTANCE_P_8d8ab185",
   "updated_at_before_20261107_p9r12r1": "2026-11-07T08:04:12.000Z",
-  "execution_checkpoint_before_20261107_p9r12r1": "JF027_P9_R12_IMPLEMENTED_REVIEW_142_NEXT_P_631eae21"
+  "execution_checkpoint_before_20261107_p9r12r1": "JF027_P9_R12_IMPLEMENTED_REVIEW_142_NEXT_P_631eae21",
+  "updated_at_before_20261107_review142": "2026-11-07T09:22:00.000Z",
+  "execution_checkpoint_before_20261107_review142": "JF027_P9_R12_R1_IMPLEMENTED_REVIEW_142_NEXT_P_d3f663e2"
 }
