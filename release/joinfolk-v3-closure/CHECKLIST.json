@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-07T11:19:33.000Z",
+  "updated_at": "2026-11-07T19:28:40.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35067,6 +35067,13 @@
           "status": "OPEN",
           "reason": "JF027-OPS-214 (0 sub-agents; step 0 D-P9R12-OWNER-ACCEPTANCE written before, snapshot f7d114a): migration 214' (4B05A5C4) of p9-r10 d3f663e2 applied to staging otzfwilsiqrvbpcyahuv: backup A f8c4549b…, rehearsal POSTIMAGE_OK, staging PREIMAGE_OK post-213 / POSTIMAGE_OK first apply, ledger 170, lock window 11,892 ms; task migration checklist_items 79 -> 79 tasks, host_task_items 10 (host_assignments 5) -> 10 tasks, mirrored_tasks 89, mirrored_assignees 25, host_items_collapsed 0, checklist_pending_consent_not_carried 1 (Storage-74 path: 75 / 8 / 5 -> 83 tasks, 25, 0, 1; +4 checklist / +2 Host items = live data); 028E state:214 PASS; grants 0 / 54 / 581; 6/6 new tables RLS on; personal types 44; seated_ticketing off; 18 old task RPCs callable; hosts.slug 7/7; activate_city_wall_v2 + city_wall_created; VENDOR_INFO 14; smoke 16/16. geocode_address_v1 deployed (v4, d3f663e2, city mode): Bielefeld locality + place_id, Kreuzberg sublocality -> NOT_A_CITY; deployed 14/14, dry-run 0. S-DE-E -> DONE (Owner) · staging 214 · d3f663e2 (functions d3f663e2; geocode google, city mode); AE scope staging line -> #214; G6 proof -> D-G6-MINIMUMS-25; PRODUCTION NOT_APPLIED for migrations 121–214.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-214-20261107/OPS_214_STAGING.md"
+        },
+        {
+          "at": "2026-11-07T19:28:40.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-20: Mobile build 41 store candidate (Owner walk M-108..M-148 remainder incl. addenda M-123a / M-148, DP-B1/B3-B8 + A11, 214 bindings, seated switch off) d12-mobile d12 068b1d4d (c952fca + 22 commits, 0 sub-agents, not pushed; local stack Platform d3f663e2 = 214 prime). Proof (counted once): unit d20 46/46 (components/d0/d20.test.mjs); fails-before 46/46 d20 rows fail on a clean archive of c952fca (26 missing D-20 modules, 14 assertion failures, 0 missing packages; logs/FAILS_BEFORE_D20.txt); all pass at the head; device rows DEVICE_RUN_8 on ONE final release APK 068b1d4 (34bdd88c...) against the local d20 stack at Platform d3f663e2 (214'), gateway 59589 (GEOCODE_STUB declared): API 36 46 rows + API 31 4 rows (swipe/chips, video, messages + lists, create audience) - 49 PASS (11 with a declared plant / stub / capture limit), 1 NOT RUN (M-148 Host comment, OQ-D20-17); six earlier release APKs run on the device, their defects fixed in commits 17-20 / 22 and every row re-run on the final APK; video picture not capturable on the emulator (declared); every PASS decided on its read screenshot; suite 1605/1605 (122 files) on a fresh clone of 068b1d4 (logs/TEST_ENV_CHECK_068b1d4.txt; tsc 0 + 0; export 44 MB, publish v4 1 / v3 0); archive +0 (1558 unique c952fca titles present, + 46); 96 declared marker lines in 27 legacy test files (before-copies); ESLint per-file delta c952fca -> 068b1d4 over 165 files, tests included: 1/231 -> 1/231, files that grew 0 (logs/ESLINT_DELTA_D20.txt); locales 4/4 (C2 / C4 rows pass; ~150 D-20 keys x 4); emoji 0 in the added lines (logs/STATIC_D20.txt); theme hex / rgba added 0; 188 -> 174 literal lines in 16 touched files by value-identical media.* swaps. Items: 214 bind yes | pills (+M-123a) yes | feed cards (126 P3, 127, 128, 129 P3) yes | detail (130,131,143,144,145) yes | shell (132,133,139,140,141,142,122) yes + M-148 3/4 | create (134, 135 audience + attendees-only address + limit, 136/137) yes | messages v2 yes | lists v2 + members + Uyeler icon yes | tasks one engine yes | city v2 yes | seated off UI yes (block purchase unit-only) | map v3 3/3 yes | account e-mail yes | polish B1,B3-B8 + A11 8/8 | housekeeping yes | export v4 only | frozen | permissions unchanged (37). C:/jfb: this session's build trees, test clones and fails-before archive deleted, final d20_final (068b1d4) kept; other packets' artefacts left (a delete outside the evidence stops under D-UNATTENDED-1, declared; logs/JFB_FINAL_D20.txt); plants restored (logs/PLANT_*.txt); stack d20-* stopped (volumes kept), emulators 5580 / 5582 stopped, gateway stopped. 10 declared deviations, OQ-D20-1..17. New node D +d-20, IMPLEMENTED · D-20 (Mobile build 41 store candidate: Owner walk M-108..M-148 remainder incl. addenda M-123a / M-148, DP-B1/B3-B8 + A11, 214 bindings, seated switch off; one final APK 068b1d4) · awaiting REVIEW-143, pointer REVIEW-143; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-214.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d20-20261107/TASK_RECORD_JF027_D20.md"
         }
       ],
       "execution_subgates": [
@@ -72071,6 +72078,94 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-214",
         "jf027_verified": false
+      },
+      "d_20_20261107_d_20": {
+        "at": "2026-11-07T19:28:40.000Z",
+        "date": "2026-11-07",
+        "packet": "JF027-D-20 (D track, Mobile build 41 store candidate; one final APK)",
+        "node": "D +d-20",
+        "status": "IMPLEMENTED · D-20 (Mobile build 41 store candidate: Owner walk M-108..M-148 remainder incl. addenda M-123a / M-148, DP-B1/B3-B8 + A11, 214 bindings, seated switch off; one final APK 068b1d4) · awaiting REVIEW-143",
+        "pointer": "REVIEW-143",
+        "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-20.md (sha256 A7BE8666053FBD410C09443219B8A565528503DEC763B535E7516601111CAAE2)",
+        "rulings": "D-UNATTENDED-1; RULINGS-20261106 (D-SEATMAP-LAUNCH-2, D-CITY-LIST-2, D-MESSAGES-2, D-LISTS-2, D-MEMBERS-1 2, D-TASKS-4, D-CAMERA-2, D-MAP-1 v3, D-R140R1-RATINGS); DESIGN-POLISH-1 B; Owner addenda M-123a (2026-11-07 14:50) and M-148 (2026-11-07 18:33)",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d12",
+          "base": "c952fca (RC2, build 40, the D-19-ACCEPT head)",
+          "head": "068b1d4dd019ee62941284d5819e2afc61c81c2a",
+          "commits": [
+            "D20-214-BIND 1746698983662a9d3fa8e1df3d2e5594f04a7522",
+            "D20-PILLS ae603b05401796d0c0c794554e59dd0134d2e9a0",
+            "D20-FEED-CARDS d5b05861bc83d0f081dd650154916aeeaf103575",
+            "D20-DETAIL da2f619994c32daf1011e345536deeff2f86492a",
+            "D20-SHELL 4da424fecabc38359e1ff19fda4228271bfa7596",
+            "D20-CREATE 4498842054e12b8d8ac28dc92af911299dd4025c",
+            "D20-MESSAGES 81fe70cc3f58e087b91826f13d3df9891bf7271d",
+            "D20-LISTS 712ab2d30f97f8c770f547fb14afdac866fd225d",
+            "D20-TASKS 003e14da56d8a053130e0b9fa27db6ebd231cfa3",
+            "D20-CITY 2c4d834379881de617769260d125e6a94f6c79d6",
+            "D20-SEATED-OFF 602f8f8f0410ac12868896872a7e91ba2de9e1f7",
+            "D20-MAP-V3 fe371389b545eb46a911514923cd68d03e51f3a4",
+            "D20-ACCOUNT faab492c740c070752517149b81b762c67c2c615",
+            "D20-PILLS f82b7de5a354d203b1f363e90c01d73e865f1050",
+            "D20-POLISH-B fc7590a07219cd7bc38b8c212924731e417ad95c",
+            "D20-HOUSEKEEPING 0b8631352de9cada8e6301a31ff300d3cad2365e",
+            "D20-DEVICE-FIX 030e28553d89d24094d3fe857ab7c275a75c448e",
+            "D20-DEVICE-FIX a4928801437df0b106df0d27ebb1d42e19faae87",
+            "D20-DEVICE-FIX b75197266477b04b642ce10883b8948b57830008",
+            "D20-DEVICE-FIX fad608dca9f72dc1bd9c3653ff3b071fe47669e3",
+            "D20-SHELL a4a3f0cb0de4e9cb9429b8ef0ec91f9303f13219",
+            "D20-SHELL 068b1d4dd019ee62941284d5819e2afc61c81c2a"
+          ],
+          "pushed": false,
+          "history_rewrite": "none"
+        },
+        "platform": "none changed (local d20-* stack at Platform d3f663e2 = 214 prime (P9-R12-R1), gateway 59589 with a declared geocode STUB; plants in logs/PLANT_*.txt, restored; staging never targeted)",
+        "proof": {
+          "unit": "d20 46/46 (components/d0/d20.test.mjs)",
+          "fails_before": "46/46 d20 rows fail on a clean archive of c952fca (26 missing D-20 modules, 14 assertion failures, 0 missing packages; logs/FAILS_BEFORE_D20.txt); all pass at the head",
+          "device_rows": "DEVICE_RUN_8 on ONE final release APK 068b1d4 (34bdd88c...) against the local d20 stack at Platform d3f663e2 (214'), gateway 59589 (GEOCODE_STUB declared): API 36 46 rows + API 31 4 rows (swipe/chips, video, messages + lists, create audience) - 49 PASS (11 with a declared plant / stub / capture limit), 1 NOT RUN (M-148 Host comment, OQ-D20-17); six earlier release APKs run on the device, their defects fixed in commits 17-20 / 22 and every row re-run on the final APK; video picture not capturable on the emulator (declared); every PASS decided on its read screenshot",
+          "suite": "1605/1605 (122 files) on a fresh clone of 068b1d4 (logs/TEST_ENV_CHECK_068b1d4.txt; tsc 0 + 0; export 44 MB, publish v4 1 / v3 0); archive +0 (1558 unique c952fca titles present, + 46); 96 declared marker lines in 27 legacy test files (before-copies)",
+          "eslint": "per-file delta c952fca -> 068b1d4 over 165 files, tests included: 1/231 -> 1/231, files that grew 0 (logs/ESLINT_DELTA_D20.txt)",
+          "locales": "4/4 (C2 / C4 rows pass; ~150 D-20 keys x 4)",
+          "emoji_grep": "0 in the added lines (logs/STATIC_D20.txt)",
+          "theme": "hex / rgba added 0; 188 -> 174 literal lines in 16 touched files by value-identical media.* swaps",
+          "items": "214 bind yes | pills (+M-123a) yes | feed cards (126 P3, 127, 128, 129 P3) yes | detail (130,131,143,144,145) yes | shell (132,133,139,140,141,142,122) yes + M-148 3/4 | create (134, 135 audience + attendees-only address + limit, 136/137) yes | messages v2 yes | lists v2 + members + Uyeler icon yes | tasks one engine yes | city v2 yes | seated off UI yes (block purchase unit-only) | map v3 3/3 yes | account e-mail yes | polish B1,B3-B8 + A11 8/8 | housekeeping yes | export v4 only | frozen | permissions unchanged (37)",
+          "cleanup": "C:/jfb: this session's build trees, test clones and fails-before archive deleted, final d20_final (068b1d4) kept; other packets' artefacts left (a delete outside the evidence stops under D-UNATTENDED-1, declared; logs/JFB_FINAL_D20.txt); plants restored (logs/PLANT_*.txt); stack d20-* stopped (volumes kept), emulators 5580 / 5582 stopped, gateway stopped",
+          "packages_changed": "none"
+        },
+        "dependencies_added": "none",
+        "open_questions": [
+          "OQ-D20-1",
+          "OQ-D20-2",
+          "OQ-D20-3",
+          "OQ-D20-4",
+          "OQ-D20-5",
+          "OQ-D20-6",
+          "OQ-D20-7",
+          "OQ-D20-8",
+          "OQ-D20-9",
+          "OQ-D20-10",
+          "OQ-D20-11",
+          "OQ-D20-12",
+          "OQ-D20-13",
+          "OQ-D20-14",
+          "OQ-D20-15",
+          "OQ-D20-16",
+          "OQ-D20-17"
+        ],
+        "declared_deviations": 10,
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d20-20261107/TASK_RECORD_JF027_D20.md",
+        "record_sha256": "7F0CEF629BECE6D5EEAB3B58EB514C2A0F1F40BDABA7D24979AC27C4178A44E5",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d20-20261107/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "D-20 -> REVIEW-143 (tiered-large) -> D-20-ACCEPT -> BUILD-41 (after Packet C)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-214"
       }
     },
     {
@@ -156936,6 +157031,16 @@
       "change_request": "none",
       "authority": "OWNER (D-P9R12-OWNER-ACCEPTANCE, via the OPS-214 brief) + IMPLEMENTER (OPS-214; 0 sub-agents)",
       "reason": "JF027-OPS-214 (0 sub-agents; step 0 D-P9R12-OWNER-ACCEPTANCE written before, snapshot f7d114a): migration 214' (4B05A5C4) of p9-r10 d3f663e2 applied to staging otzfwilsiqrvbpcyahuv: backup A f8c4549b…, rehearsal POSTIMAGE_OK, staging PREIMAGE_OK post-213 / POSTIMAGE_OK first apply, ledger 170, lock window 11,892 ms; task migration checklist_items 79 -> 79 tasks, host_task_items 10 (host_assignments 5) -> 10 tasks, mirrored_tasks 89, mirrored_assignees 25, host_items_collapsed 0, checklist_pending_consent_not_carried 1 (Storage-74 path: 75 / 8 / 5 -> 83 tasks, 25, 0, 1; +4 checklist / +2 Host items = live data); 028E state:214 PASS; grants 0 / 54 / 581; 6/6 new tables RLS on; personal types 44; seated_ticketing off; 18 old task RPCs callable; hosts.slug 7/7; activate_city_wall_v2 + city_wall_created; VENDOR_INFO 14; smoke 16/16. geocode_address_v1 deployed (v4, d3f663e2, city mode): Bielefeld locality + place_id, Kreuzberg sublocality -> NOT_A_CITY; deployed 14/14, dry-run 0. S-DE-E -> DONE (Owner) · staging 214 · d3f663e2 (functions d3f663e2; geocode google, city mode); AE scope staging line -> #214; G6 proof -> D-G6-MINIMUMS-25; PRODUCTION NOT_APPLIED for migrations 121–214."
+    },
+    {
+      "at": "2026-11-07T19:28:40.000Z",
+      "kind": "JF027_D20_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-20 brief + Owner addenda M-123a / M-148; 0 sub-agents)",
+      "reason": "JF027-D-20: Mobile build 41 store candidate (Owner walk M-108..M-148 remainder incl. addenda M-123a / M-148, DP-B1/B3-B8 + A11, 214 bindings, seated switch off) d12-mobile d12 068b1d4d (c952fca + 22 commits, 0 sub-agents, not pushed; local stack Platform d3f663e2 = 214 prime). Proof (counted once): unit d20 46/46 (components/d0/d20.test.mjs); fails-before 46/46 d20 rows fail on a clean archive of c952fca (26 missing D-20 modules, 14 assertion failures, 0 missing packages; logs/FAILS_BEFORE_D20.txt); all pass at the head; device rows DEVICE_RUN_8 on ONE final release APK 068b1d4 (34bdd88c...) against the local d20 stack at Platform d3f663e2 (214'), gateway 59589 (GEOCODE_STUB declared): API 36 46 rows + API 31 4 rows (swipe/chips, video, messages + lists, create audience) - 49 PASS (11 with a declared plant / stub / capture limit), 1 NOT RUN (M-148 Host comment, OQ-D20-17); six earlier release APKs run on the device, their defects fixed in commits 17-20 / 22 and every row re-run on the final APK; video picture not capturable on the emulator (declared); every PASS decided on its read screenshot; suite 1605/1605 (122 files) on a fresh clone of 068b1d4 (logs/TEST_ENV_CHECK_068b1d4.txt; tsc 0 + 0; export 44 MB, publish v4 1 / v3 0); archive +0 (1558 unique c952fca titles present, + 46); 96 declared marker lines in 27 legacy test files (before-copies); ESLint per-file delta c952fca -> 068b1d4 over 165 files, tests included: 1/231 -> 1/231, files that grew 0 (logs/ESLINT_DELTA_D20.txt); locales 4/4 (C2 / C4 rows pass; ~150 D-20 keys x 4); emoji 0 in the added lines (logs/STATIC_D20.txt); theme hex / rgba added 0; 188 -> 174 literal lines in 16 touched files by value-identical media.* swaps. Items: 214 bind yes | pills (+M-123a) yes | feed cards (126 P3, 127, 128, 129 P3) yes | detail (130,131,143,144,145) yes | shell (132,133,139,140,141,142,122) yes + M-148 3/4 | create (134, 135 audience + attendees-only address + limit, 136/137) yes | messages v2 yes | lists v2 + members + Uyeler icon yes | tasks one engine yes | city v2 yes | seated off UI yes (block purchase unit-only) | map v3 3/3 yes | account e-mail yes | polish B1,B3-B8 + A11 8/8 | housekeeping yes | export v4 only | frozen | permissions unchanged (37). C:/jfb: this session's build trees, test clones and fails-before archive deleted, final d20_final (068b1d4) kept; other packets' artefacts left (a delete outside the evidence stops under D-UNATTENDED-1, declared; logs/JFB_FINAL_D20.txt); plants restored (logs/PLANT_*.txt); stack d20-* stopped (volumes kept), emulators 5580 / 5582 stopped, gateway stopped. 10 declared deviations, OQ-D20-1..17. New node D +d-20, IMPLEMENTED · D-20 (Mobile build 41 store candidate: Owner walk M-108..M-148 remainder incl. addenda M-123a / M-148, DP-B1/B3-B8 + A11, 214 bindings, seated switch off; one final APK 068b1d4) · awaiting REVIEW-143, pointer REVIEW-143; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-214."
     }
   ],
   "delegated_decision_policy": {
@@ -291909,6 +292014,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 142 of JF027-P9-R12 + R1 at Platform p9-r10 d3f663e2: PASS-PENDING-OWNER; P9 node pointer P9-R12-ACCEPT; track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review142-20261107/INDEPENDENT_REVIEW_142.md"
+    },
+    {
+      "at": "2026-11-07T19:28:40.000Z",
+      "previous": "JF027_P9_R12_R1_REVIEW142_PASS_PENDING_OWNER_P3_P_d3f663e2",
+      "current": "JF027_P9_R12_R1_REVIEW142_PASS_PENDING_OWNER_P3_P_d3f663e2",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-20 implemented (d12-mobile d12 068b1d4d; IMPLEMENTED · D-20 (Mobile build 41 store candidate: Owner walk M-108..M-148 remainder incl. addenda M-123a / M-148, DP-B1/B3-B8 + A11, 214 bindings, seated switch off; one final APK 068b1d4) · awaiting REVIEW-143; node pointer REVIEW-143); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d20-20261107/TASK_RECORD_JF027_D20.md"
     }
   ],
   "next_checkpoint": {
@@ -311232,5 +311345,6 @@
   "checkpoint_evidence_before_20261107_review142": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r12-r1-20261107/TASK_RECORD_JF027_P9_R12_R1.md",
   "updated_at_before_20261107_review142": "2026-11-07T09:22:00.000Z",
   "updated_at_before_20261107_ops_214_step0": "2026-11-07T10:21:17.000Z",
-  "updated_at_before_20261107_ops_214": "2026-11-07T10:58:44.000Z"
+  "updated_at_before_20261107_ops_214": "2026-11-07T10:58:44.000Z",
+  "updated_at_before_20261107_d_20": "2026-11-07T11:19:33.000Z"
 }
