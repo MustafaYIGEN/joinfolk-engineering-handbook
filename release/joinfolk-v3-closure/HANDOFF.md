@@ -6421,3 +6421,10 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - D-P9R12-OWNER-ACCEPTANCE (2026-11-07 11:40): Platform p9-r10 d3f663e2 (214' 4B05A5C4; review 142 PASS) is the accepted Platform head (supersedes 8d8ab185). P9 node pointer -> OPS-214.
 - Recorded in DECISIONS.md: D-R142-RATINGS (R142-1 / -2 / -3 P4, 215), D-AUDIENCE-MEMBERS-1 (+ section 2: staff / Event-level managers are team), D-P9R13-LIST (215), D-G6-MINIMUMS-25 (text).
 - Next: OPS-214 steps 1-7 (staging 214', geocode_address_v1 city mode); G6 proof at step 7. PRODUCTION NOT_APPLIED for migrations 121–214.
+
+# HANDOFF - JF-CLOSE-027 OPS-214: staging at #214 (OPS track, 2026-11-07)
+
+- Migration 214' (p9-r10 d3f663e2, D-P9R12-OWNER-ACCEPTANCE) applied to staging and verified: ledger 251 / 170 after #44; 028E state:214 PASS (known push 503 FAIL only); PUBLIC 0 / anon 54 / authenticated 581; seated_ticketing off; 89 legacy tasks migrated.
+- G6 proof -> D-G6-MINIMUMS-25 (Platform d3f663e2, Mobile c952fca, Web c416bb8b). Backup A f8c4549b kept in C:/dev/staging-backups (local).
+- Functions 14 = d3f663e2 (geocode_address_v1 v4, city search). Next: BUILD-41 client smoke; P9-R13 = 215 (D-P9R13-LIST).
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-214-20261107/OPS_214_STAGING.md (SHA-256 637A54B89D7C0FC7AAA0C87B10D925B34C65695CAC0019E5ACA6663CB180BE9D). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–214.

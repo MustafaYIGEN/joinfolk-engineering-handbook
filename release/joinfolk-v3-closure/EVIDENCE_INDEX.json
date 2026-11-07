@@ -87064,6 +87064,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "Platform only (Mobile c952fca / Web c416bb8b not executed); procedural AI-session independence, not an external audit"
+    },
+    {
+      "evidence_id": "EV-JF027-OPS-214-20261107",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-214-20261107/OPS_214_STAGING.md",
+      "sha256": "637A54B89D7C0FC7AAA0C87B10D925B34C65695CAC0019E5ACA6663CB180BE9D",
+      "observed_at": "2026-11-07T11:19:33.000Z",
+      "status": "DONE",
+      "track": "OPS",
+      "task": "JF-CLOSE-027",
+      "command": "ops-214-20261107/scripts: ledger_step0.py (step 0, --dry-run on a copy first), target_check.sh, pre214.sql, catalog_md5.sql, fingerprint.sql, row_counts.sql, mgmt_read.py (secret names / functions list), fn_changed.py, health_read.py, RELEASE_PREFLIGHT_028E.sql (state:213 / 214), sum028e.py, dump.sh (backup A), rehearsal_restore.sh, apply_mig.sh (apply_022s_migration.sh 214: rehearsal, staging, re-runs), activity_pre_apply.sql, post214.sql, slug_check.sql, geocode_db.sql, geocode_city_calls.py, smoke_ctx214.sql, smoke_214.py, npx supabase (functions download / deploy), ledger_ops214.py (--dry-run on a copy first); psql / pg_dump 17.6 (docker supabase/postgres 17.6.1.167)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-214 (staging 214, p9-r10 d3f663e2; step 0 D-P9R12-OWNER-ACCEPTANCE)",
+      "verdict": "DONE",
+      "files": {
+        "OPS_214_STAGING.md": "637A54B89D7C0FC7AAA0C87B10D925B34C65695CAC0019E5ACA6663CB180BE9D",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "staging only; the refused city type is taken from activate_city_wall_v2 (the Edge function names the type, DEV-OPS214-2); client smoke deferred to BUILD-41; implementer self-check; PRODUCTION NOT_APPLIED for migrations 121–214"
     }
   ],
   "source_references": [
@@ -87556,7 +87575,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R12_R1_REVIEW142_PASS_PENDING_OWNER_P3_P_d3f663e2",
-  "updated_at": "2026-11-07T10:21:17.000Z",
+  "updated_at": "2026-11-07T11:19:33.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -88020,5 +88039,6 @@
   "updated_at_before_20261107_p9r12r1": "2026-11-07T08:04:12.000Z",
   "execution_checkpoint_before_20261107_p9r12r1": "JF027_P9_R12_IMPLEMENTED_REVIEW_142_NEXT_P_631eae21",
   "updated_at_before_20261107_review142": "2026-11-07T09:22:00.000Z",
-  "execution_checkpoint_before_20261107_review142": "JF027_P9_R12_R1_IMPLEMENTED_REVIEW_142_NEXT_P_d3f663e2"
+  "execution_checkpoint_before_20261107_review142": "JF027_P9_R12_R1_IMPLEMENTED_REVIEW_142_NEXT_P_d3f663e2",
+  "updated_at_before_20261107_ops_214": "2026-11-07T10:21:17.000Z"
 }

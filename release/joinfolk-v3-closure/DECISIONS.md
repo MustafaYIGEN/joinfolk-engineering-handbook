@@ -8912,3 +8912,10 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
 
 - Source: the OPS-214 brief (SHA-256 18CA32F16CF7EAB0E2A768D6E2615990E9C711EE54BF43675FCEA71EE6D5DDEE), step 0, verbatim: "D-G6-MINIMUMS-25: Platform `d3f663e2`, Mobile `c952fca`, Web `c416bb8b`."
 - Supersedes D-G6-MINIMUMS-24 (Platform 8d8ab185, Mobile c952fca, Web c416bb8b): Platform -> p9-r10 d3f663e2; Mobile c952fca and Web c416bb8b unchanged. G6 stays NOT_DONE. PRODUCTION NOT_APPLIED for migrations 121–214.
+
+## D-027-OPS-214 (verdict note, not an Owner decision; OPS track; 2026-11-07T11:19:33.000Z)
+
+- JF027-OPS-214: migration 214' (4B05A5C4) of p9-r10 d3f663e2 **applied to staging** otzfwilsiqrvbpcyahuv with backup / rehearsal / apply / post-check: POSTIMAGE_OK first apply, ledger 170, one lock window 11,892 ms (build 40 live; 214' additive for it), 028E state:214 PASS, grants 0 / 54 / 581, 6/6 new tables RLS on, personal types 44, seated_ticketing off, VENDOR_INFO 14, smoke 16/16. Backup A f8c4549bcdb08d4013a490bfd31850eb662d3cb495d2fee268a64ba93155f37b (local only).
+- Task migration on staging: checklist_items 79 -> 79 tasks, host_task_items 10 (host_assignments 5) -> 10 tasks, mirrored_tasks 89, mirrored_assignees 25, host_items_collapsed 0, checklist_pending_consent_not_carried 1 (Storage-74 path: 75 / 8 / 5 -> 83 tasks, 25, 0, 1; +4 checklist / +2 Host items = live data).
+- PC-GEOCODE-214: geocode_address_v1 (d3f663e2, city search) deployed, v4; Bielefeld -> locality + place_id; Kreuzberg -> sublocality -> activate_city_wall_v2 NOT_A_CITY; deployed 14/14, dry-run 0.
+- G6 proof -> D-G6-MINIMUMS-25 (Platform p9-r10 d3f663e2, Mobile c952fca, Web c416bb8b). S-DE-E node +ops-214 (staging 214); AE scope staging line -> #214. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-214-20261107/OPS_214_STAGING.md (SHA-256 637A54B89D7C0FC7AAA0C87B10D925B34C65695CAC0019E5ACA6663CB180BE9D). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–214.
