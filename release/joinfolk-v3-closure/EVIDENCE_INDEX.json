@@ -87004,6 +87004,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "release-engineer self-check; TestFlight group add and the Play closed-test upload are Owner actions; PRODUCTION NOT_APPLIED for migrations 121–213"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R12-20261107",
+      "class": "TASK_RECORD+V4_CHAINS+SNAPSHOT_APPLY+STAGING_DUMP_REHEARSAL+028E+BEHAVIOUR+FUNCTION_TESTS+CONTRACTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r12-20261107/TASK_RECORD_JF027_P9_R12.md",
+      "sha256": "1A9B4CEEE9E05C1BA1B02063439EB41CCD64BDBF20E6244AFEA5FF71D2E8FB2C",
+      "observed_at": "2026-11-07T08:04:12.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "p9-r12-20261107/scripts: gen/mk_ddl214.py (ddl214_src_a/b/c.sql, seed214_types.sql) + gen/gen_p9.py 214 (P9_CONFIG=p9r12_config, header214.txt), regen214.sh, edit_superseded_r12.py, edit_geocode_r12.py, register_214.py, widen_r12*.py, pin_test_214.py, mk_md5_r12.py + edit_028e_r12.py, sync_lockpin.py, edit_docs_r12.py, race_city_214.sh, proof_r12.sh, port_ledger_r12.py -> ledger_p9r12.py (--dry-run first), mk_ledger_inputs_r12.py, manifest_r12.py; ported unchanged from p9-r11-r3-20261105/scripts: gen/gen_p9.py, operator_steps_local.sh, lockset.sh, fn_changed.py, battery_behaviour_p9.sh, restore208.sh",
+      "exit_code": 0,
+      "scope": "JF027-P9-R12 (Platform p9-r10 631eae21 = 8d8ab185 + 5 commits; migration 214 and its suite p9_r12_d20_server_v1; the superseded rows; the Edge city search; 214 registered; the 214 contract test; 028E state:214; docs/P9_SERVER_CONTRACTS.md section 214)",
+      "verdict": "IMPLEMENTED_AWAITING_REVIEW_142",
+      "files": {
+        "TASK_RECORD_JF027_P9_R12.md (final, all sections)": "1A9B4CEEE9E05C1BA1B02063439EB41CCD64BDBF20E6244AFEA5FF71D2E8FB2C",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_P9_R12.txt": "the bridge, kept in the evidence folder"
+      },
+      "limitations": "implementer self-check; review 142 follows; local disposable container only (p9r12-db 127.0.0.1:59621, re-created fresh for the proof); one Edge Function changed (geocode_address_v1), deployed nowhere (dry-run only); no live Stripe key; no Google key value; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–214"
     }
   ],
   "source_references": [
@@ -87495,8 +87515,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R11_R3_REVIEW139_R3_PASS_AWAITING_OWNER_ACCEPTANCE_P_8d8ab185",
-  "updated_at": "2026-11-06T15:00:35.000Z",
+  "execution_checkpoint": "JF027_P9_R12_IMPLEMENTED_REVIEW_142_NEXT_P_631eae21",
+  "updated_at": "2026-11-07T08:04:12.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -87954,5 +87974,7 @@
   "updated_at_before_20261106_d_19_r1": "2026-11-06T08:41:57.000Z",
   "updated_at_before_20261106_review140r1": "2026-11-06T11:07:27.000Z",
   "updated_at_before_20261106_d19_accept": "2026-11-06T14:10:48.000Z",
-  "updated_at_before_20261106_build_40": "2026-11-06T14:32:44.000Z"
+  "updated_at_before_20261106_build_40": "2026-11-06T14:32:44.000Z",
+  "updated_at_before_20261107_p9r12": "2026-11-06T15:00:35.000Z",
+  "execution_checkpoint_before_20261107_p9r12": "JF027_P9_R11_R3_REVIEW139_R3_PASS_AWAITING_OWNER_ACCEPTANCE_P_8d8ab185"
 }
