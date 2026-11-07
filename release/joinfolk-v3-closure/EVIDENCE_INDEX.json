@@ -87024,6 +87024,26 @@
         "BRIDGE_P9_R12.txt": "the bridge, kept in the evidence folder"
       },
       "limitations": "implementer self-check; review 142 follows; local disposable container only (p9r12-db 127.0.0.1:59621, re-created fresh for the proof); one Edge Function changed (geocode_address_v1), deployed nowhere (dry-run only); no live Stripe key; no Google key value; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–214"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R12-R1-20261107",
+      "class": "TASK_RECORD+V4_CHAINS+SNAPSHOT_APPLY+STAGING_DUMP_REHEARSAL+028E+BEHAVIOUR+FUNCTION_TESTS+CONTRACTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r12-r1-20261107/TASK_RECORD_JF027_P9_R12_R1.md",
+      "sha256": "4CF48F72764BA3106C05B25DB5E9680274546652252FD46C49E0BFC00E21E286",
+      "observed_at": "2026-11-07T09:22:00.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "p9-r12-r1-20261107/scripts: gen/edit_r1_214.py (P9-R12's mk_ddl214.py / ddl214_src_b.sql / p9r12_config.py / header214.txt from logs/before_r1/gen) + gen/gen_p9.py 214 (regen214.sh), dev_setup_r12r1.sh, probe.sh, suite214_r1_section.sql + edit_suite214_r1.py, runsuite214.sh, mk_md5_r12.py (retargeted) + edit_028e_r12r1.py, sync_lockpin.py, register_214.py --repin, pin_test_214.py, edit_pins_doc_r12r1.py (+ doc214_r1_section.md), proof_r12r1.sh, port_ledger_r12r1.py -> ledger_p9r12r1.py (--dry-run first), mk_ledger_inputs_r12r1.py, manifest_r12r1.py; ported unchanged from p9-r12-20261107/scripts: gen/gen_p9.py, operator_steps_local.sh, lockset.sh, fn_changed.py, battery_behaviour_p9.sh, restore208.sh, race_city_214.sh",
+      "exit_code": 0,
+      "scope": "JF027-P9-R12-R1 (Platform p9-r10 d3f663e2 = 631eae21 + 2 commits; migration 214 amended in place (D-AUDIENCE-MEMBERS-1: six call sites, the members polls read) and its suite (+ section A, 9 rows); 214 re-pinned; the 214 contract test (+1); 028E (3 team-read bodies admitted) + lock pin; docs/P9_SERVER_CONTRACTS.md section 214 R1)",
+      "verdict": "IMPLEMENTED_AWAITING_REVIEW_142",
+      "files": {
+        "TASK_RECORD_JF027_P9_R12_R1.md (final, all sections)": "4CF48F72764BA3106C05B25DB5E9680274546652252FD46C49E0BFC00E21E286",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_P9_R12_R1.txt": "the bridge, kept in the evidence folder"
+      },
+      "limitations": "implementer self-check; review 142 follows; local disposable container only (p9r12r1-db 127.0.0.1:59623, re-created fresh for the proof); no Edge Function changed since 631eae21, deployed nowhere (dry-run only); no live Stripe key; no Google key value; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–214"
     }
   ],
   "source_references": [
@@ -87515,8 +87535,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R12_IMPLEMENTED_REVIEW_142_NEXT_P_631eae21",
-  "updated_at": "2026-11-07T08:04:12.000Z",
+  "execution_checkpoint": "JF027_P9_R12_R1_IMPLEMENTED_REVIEW_142_NEXT_P_d3f663e2",
+  "updated_at": "2026-11-07T09:22:00.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -87976,5 +87996,7 @@
   "updated_at_before_20261106_d19_accept": "2026-11-06T14:10:48.000Z",
   "updated_at_before_20261106_build_40": "2026-11-06T14:32:44.000Z",
   "updated_at_before_20261107_p9r12": "2026-11-06T15:00:35.000Z",
-  "execution_checkpoint_before_20261107_p9r12": "JF027_P9_R11_R3_REVIEW139_R3_PASS_AWAITING_OWNER_ACCEPTANCE_P_8d8ab185"
+  "execution_checkpoint_before_20261107_p9r12": "JF027_P9_R11_R3_REVIEW139_R3_PASS_AWAITING_OWNER_ACCEPTANCE_P_8d8ab185",
+  "updated_at_before_20261107_p9r12r1": "2026-11-07T08:04:12.000Z",
+  "execution_checkpoint_before_20261107_p9r12r1": "JF027_P9_R12_IMPLEMENTED_REVIEW_142_NEXT_P_631eae21"
 }
