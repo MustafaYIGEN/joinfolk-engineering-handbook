@@ -6415,3 +6415,9 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Open questions: none
 - Next on the P9 node: P9-R12-ACCEPT: Owner rating of the P3 finding(s) and acceptance of JF027-P9-R12 (+R1) at Platform p9-r10 d3f663e2 (review 142 PASS-PENDING-OWNER: 214 prime holds on every item and the counted proof (chain 170/0, 213 snapshot and Storage-74 paths, REAPPLY / drift / missing-213, section c, battery 94/0 regressions, 028E state:214, lock set 60, grants 0/54/581, Edge 14/14 none deployed, contracts pre-existing only); one P3: the task mirror is one-way (engine writes never reach the old reads kept until 215), against the ruling text 'vice versa for reads'); 3 findings to rate. OPS-214 (214 on staging) only after P9-R12-ACCEPT. PRODUCTION NOT_APPLIED for migrations 121-214.
 - Report: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review142-20261107/INDEPENDENT_REVIEW_142.md (SHA-256 ADC7BBE55C567F35435DF04EE356B3394A716AFF88767F51CD5EF9AA9CDEB4EA); evidence C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review142-20261107.
+
+# HANDOFF - JF-CLOSE-027 OPS-214 step 0: P9-R12-ACCEPT recorded (OPS track, 2026-11-07)
+
+- D-P9R12-OWNER-ACCEPTANCE (2026-11-07 11:40): Platform p9-r10 d3f663e2 (214' 4B05A5C4; review 142 PASS) is the accepted Platform head (supersedes 8d8ab185). P9 node pointer -> OPS-214.
+- Recorded in DECISIONS.md: D-R142-RATINGS (R142-1 / -2 / -3 P4, 215), D-AUDIENCE-MEMBERS-1 (+ section 2: staff / Event-level managers are team), D-P9R13-LIST (215), D-G6-MINIMUMS-25 (text).
+- Next: OPS-214 steps 1-7 (staging 214', geocode_address_v1 city mode); G6 proof at step 7. PRODUCTION NOT_APPLIED for migrations 121–214.

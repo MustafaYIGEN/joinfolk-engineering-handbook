@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-07T10:21:17.000Z",
+  "updated_at": "2026-11-07T10:58:44.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35053,6 +35053,13 @@
           "status": "OPEN",
           "reason": "Independent full review 142 of JF027-P9-R12 + R1 (Platform p9-r10 d3f663e2, migration 214 prime 4B05A5C4): PASS-PENDING-OWNER. 214 prime holds on every item and the counted proof (chain 170/0, 213 snapshot and Storage-74 paths, REAPPLY / drift / missing-213, section c, battery 94/0 regressions, 028E state:214, lock set 60, grants 0/54/581, Edge 14/14 none deployed, contracts pre-existing only); one P3: the task mirror is one-way (engine writes never reach the old reads kept until 215), against the ruling text 'vice versa for reads' P9 -> VERIFIED_BY_INDEPENDENT_REVIEW_PENDING_OWNER_RATING_OF_P3; P9 node pointer -> P9-R12-ACCEPT; track and global pointers unchanged; JF-CLOSE-015 unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-214.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review142-20261107/INDEPENDENT_REVIEW_142.md"
+        },
+        {
+          "at": "2026-11-07T10:58:44.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-OPS-214 step 0 (0 sub-agents): D-P9R12-OWNER-ACCEPTANCE recorded (P9-R12-ACCEPT, Owner 2026-11-07 11:40): Platform p9-r10 d3f663e2 (= 8d8ab185 + P9-R12 5 + R1 2), migration 214' SHA-256 4B05A5C4; review 142 PASS-PENDING-OWNER -> PASS (snapshot 46f4e90). Rulings recorded: D-R142-RATINGS (R142-1 P4 until 215, R142-2 P4 215, R142-3 P4 215 under D-AUDIENCE-MEMBERS-1 section 2), D-AUDIENCE-MEMBERS-1, D-P9R13-LIST, D-G6-MINIMUMS-25 (text; the G6 proof at step 7). P9 node -> ACCEPTED (Owner) · d3f663e2 · Packet C Platform head, pointer OPS-214, platform_accepted_head -> d3f663e2 (P9-R12 / P9-R12-R1 keys likewise). G6, the S-DE-E node, task statuses and every track / global pointer unchanged. PRODUCTION NOT_APPLIED for migrations 121–214.",
+          "evidence": "C:/dev/jf-briefs/OPS-214.md"
         }
       ],
       "execution_subgates": [
@@ -59315,9 +59322,9 @@
         "pointer_rule_20261028_records_3": "node pointer -> STORE-READY (the next packet on the D-13 head); track pointers unchanged (D-LEDGER-POINTERS-1: acceptances move the node pointer only)"
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142",
-        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_PENDING_OWNER_RATING_OF_P3",
-        "pointer": "P9-R12-ACCEPT",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept",
+        "status": "ACCEPTED (Owner) · d3f663e2 · Packet C Platform head",
+        "pointer": "OPS-214",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -59501,9 +59508,9 @@
         "node_before_20261027_records_2b": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114",
         "status_before_20261027_records_2b": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
         "pointer_before_20261027_records_2b": "P9-ACCEPT",
-        "owner_acceptance": "ACCEPTED_BY_OWNER (D-P9R11-OWNER-ACCEPTANCE, 2026-11-05 19:50)",
-        "accepted_date": "2026-11-05",
-        "platform_accepted_head": "8d8ab18542b86d223148e539cc58ba376f1b7fb3",
+        "owner_acceptance": "ACCEPTED_BY_OWNER (D-P9R12-OWNER-ACCEPTANCE, 2026-11-07 11:40)",
+        "accepted_date": "2026-11-07",
+        "platform_accepted_head": "d3f663e228273ce4b46dbd1ece358b6870f80537",
         "platform_accepted_head_scope": "the Packet C Platform head: #45-#206 (#45-#204 of the accepted P8 head c14254f6 + migration 205 SHA-256 306756696D510E38C34A341EDA2EDB712B98B4D2E34B6F3CA8BB88879C1836AA + migration 206 SHA-256 5366FFD862B69083889251FFA69DF117AA180CD0B7828A4F0C3FEA50498C6D6B, both never applied anywhere) and PACKET_C_RUNBOOK.md (3.5 jobs created disabled incl. event_video_abandon_sweep_15m; 028E state:206 133 / 0 / 2 / 1)",
         "platform_accepted_head_before_note_20261027_records_2b": "no platform_accepted_head leaf existed on the P9 node; the P8-LIVE node keeps c14254f6 as written (superseded as Packet C head by this one)",
         "p9-accept": {
@@ -60305,6 +60312,54 @@
           "report_sha256": "ADC7BBE55C567F35435DF04EE356B3394A716AFF88767F51CD5EF9AA9CDEB4EA",
           "next": "P9-R12-ACCEPT",
           "see": "p9_independent_review142_20261107_review142"
+        },
+        "node_before_20261107_ops_214_step0": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142",
+        "status_before_20261107_ops_214_step0": "VERIFIED_BY_INDEPENDENT_REVIEW_PENDING_OWNER_RATING_OF_P3",
+        "pointer_before_20261107_ops_214_step0": "P9-R12-ACCEPT",
+        "owner_acceptance_before_20261107_ops_214_step0": "ACCEPTED_BY_OWNER (D-P9R11-OWNER-ACCEPTANCE, 2026-11-05 19:50)",
+        "accepted_date_before_20261107_ops_214_step0": "2026-11-05",
+        "platform_accepted_head_before_20261107_ops_214_step0": "8d8ab18542b86d223148e539cc58ba376f1b7fb3",
+        "p9-r12-accept": {
+          "at": "2026-11-07T10:58:44.000Z",
+          "date": "2026-11-07",
+          "owner_time": "2026-11-07 11:40 (as the OPS-214 brief states)",
+          "packet": "JF027-OPS-214 step 0 (Owner acceptance to the ledger; OPS track session)",
+          "status": "ACCEPTED (Owner) · d3f663e2 · Packet C Platform head",
+          "decision": "D-P9R12-OWNER-ACCEPTANCE",
+          "brief": "C:/dev/jf-briefs/OPS-214.md",
+          "brief_sha256": "18CA32F16CF7EAB0E2A768D6E2615990E9C711EE54BF43675FCEA71EE6D5DDEE",
+          "brief_step0_verbatim": "Append P9 node `P9-R12-ACCEPT`: head **`d3f663e2`** = `8d8ab185` + 7 (list); 214′ sha `4B05A5C41FCE3F6418B3F251D1593CBCAA89D4A1940AA737DECC7290D0490F3E` ; review 142 PASS-PENDING-OWNER → **PASS** (snapshot 46f4e90; review sha `ADC7BBE5…`, findings sha `0AE9BD30…`, evidence sha `6C256AD4…`). Rulings recorded: **D-R142-RATINGS** — R142-1 (task mirror one-way: engine-created tasks invisible to the old checklist reads) → **P4, accepted until 215**: the only engine-writing client is build 41+, and the old reads are retired in 215 behind the minimum-version check; R142-2 (gallery read exists-oracle, pre-213) → P4, 215; R142-3 (staff / Event-level manager cannot open a members-only Event via the main read/feed) → P4, 215 under **D-AUDIENCE-MEMBERS-1 §2** (staff and Event-level managers are team: they read the members-only Events in their scope). **D-AUDIENCE-MEMBERS-1** (text in `P9-R12-R1.md`), **D-P9R13-LIST** (215: retire the 18 deprecated task RPCs + `prepare_v1` stub behind the min-version check; R142-2/-3; seat-map v2 server items per D-SEATMAP-2: category→block mapping, row/seat labels, obstacle mask, mixed basket; attendee-only address read if D-20 reports it missing; city summary counters (M-147) if missing). D-G6-MINIMUMS-25: Platform `d3f663e2`, Mobile `c952fca`, Web `c416bb8b`. Pointer → OPS-214. Dry-run, live, snapshot, no push.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-214-20261107",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-214-20261107/OPS_214_STAGING.md (written at step 7)",
+          "platform_head": "d3f663e228273ce4b46dbd1ece358b6870f80537",
+          "migration_214": "20270303120000_p9_r12_d20_server.sql (214', amended in place by P9-R12-R1, was B1AC05F3; applied nowhere before OPS-214) SHA-256 4B05A5C41FCE3F6418B3F251D1593CBCAA89D4A1940AA737DECC7290D0490F3E (LF; = runbook mode 214 PIN = manifest)",
+          "frozen": "207 2D8D7021 / 208 AD5C0B22 / 209 FE64931F / 210 00A3C1E7 / 211 F7463165 / 212 6EB5DA61 / 213 95F39458 unchanged",
+          "chain": "8d8ab185 + P9-R12 (5) + R1 (2) = 7 commits (git log 8d8ab185..d3f663e2 --oneline)",
+          "commits": [
+            "294f15d1 P9R12-214",
+            "0e95ceb2 P9R12-SUPERSEDED-ROWS",
+            "b33cddd8 P9R12-EDGE",
+            "698323e3 P9R12-PINS-DOC",
+            "631eae21 P9R12-RUNBOOK-NOTE",
+            "a8a9980d P9R12R1-214",
+            "d3f663e2 P9R12R1-PINS-DOC"
+          ],
+          "reviews": [
+            "142 PASS-PENDING-OWNER -> PASS by D-P9R12-OWNER-ACCEPTANCE / D-R142-RATINGS (P1 0 / P2 0 / P3 1 R142-1 -> P4 / P4 2; d3f663e2; snapshot 46f4e90; review ADC7BBE55C567F35435DF04EE356B3394A716AFF88767F51CD5EF9AA9CDEB4EA, findings 0AE9BD3097A9E190FBF2363B9865EDFCC5BA172D1A86894E5C3B1C913950ADED, evidence 6C256AD4AFE0873937D855AAC9D7A8A358099707D0CFC04F0738657EBDAC0417)"
+          ],
+          "rulings_recorded": [
+            "D-R142-RATINGS",
+            "D-AUDIENCE-MEMBERS-1 (+ section 2)",
+            "D-P9R13-LIST",
+            "D-G6-MINIMUMS-25"
+          ],
+          "rulings_already_recorded": [],
+          "p9_r13_list": "**D-P9R13-LIST** (215: retire the 18 deprecated task RPCs + `prepare_v1` stub behind the min-version check; R142-2/-3; seat-map v2 server items per D-SEATMAP-2: category→block mapping, row/seat labels, obstacle mask, mixed basket; attendee-only address read if D-20 reports it missing; city summary counters (M-147) if missing)",
+          "g6": "D-G6-MINIMUMS-25: Platform `d3f663e2`, Mobile `c952fca`, Web `c416bb8b`. The G6 gate proof is changed at OPS-214 step 7 (after the staging apply), as OPS-213 did; unchanged here.",
+          "pass_is_not_closure": "implementer and reviewer PASS were not closure; D-P9R12-OWNER-ACCEPTANCE is",
+          "pointer": "OPS-214",
+          "pushed": false,
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–214"
         }
       },
       "s_de_d_20261024_records_1": {
@@ -71715,8 +71770,8 @@
         "date": "2026-11-07",
         "packet": "JF027-P9-R12 (P9 track; implementer; migration 214 = the server half of D-20, items 1 - 10)",
         "node": "+p9-r12",
-        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_PENDING_OWNER_RATING_OF_P3",
-        "pointer": "P9-R12-ACCEPT",
+        "status": "ACCEPTED (Owner) · d3f663e2 (D-P9R12-OWNER-ACCEPTANCE)",
+        "pointer": "OPS-214",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r12-20261107/logs/P9-R12.md (sha256 0B3F60EA763D59216DA9539BE0C7D6CE65F81319FF0B6333C3A3DBD3ABA15FEE)",
         "input": "P9-R12.md; RULINGS-20261106.md; D-EVENT-TYPES-1-LIST.md; inv-tasks-1-20261106 INV_TASKS_1.md / TASKS_OVERLAP_MATRIX.md; d19-r0-20261105 TASK_RECORD_JF027_D19_R0.md (OQ-D19R0-1 / -7); review139-r3-20261105 INDEPENDENT_REVIEW_139_R3.md / FINDINGS_139_R3.md; DECISIONS.md D-P9R12-LIST; docs/P9_SERVER_CONTRACTS.md sections 210 - 213",
@@ -71804,15 +71859,17 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–214",
         "status_before_20261107_review142": "IMPLEMENTED · awaiting review 142",
-        "pointer_before_20261107_review142": "REVIEW-142"
+        "pointer_before_20261107_review142": "REVIEW-142",
+        "status_before_20261107_ops_214_step0": "VERIFIED_BY_INDEPENDENT_REVIEW_PENDING_OWNER_RATING_OF_P3",
+        "pointer_before_20261107_ops_214_step0": "P9-R12-ACCEPT"
       },
       "p9_r12_r1_implemented_20261107_p9r12r1": {
         "at": "2026-11-07T09:22:00.000Z",
         "date": "2026-11-07",
         "packet": "JF027-P9-R12-R1 (P9 track; implementer; repair: D-AUDIENCE-MEMBERS-1 / OQ-P9R12-1, 214 amended in place)",
         "node": "+p9-r12-r1",
-        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_PENDING_OWNER_RATING_OF_P3",
-        "pointer": "P9-R12-ACCEPT",
+        "status": "ACCEPTED (Owner) · d3f663e2 (D-P9R12-OWNER-ACCEPTANCE)",
+        "pointer": "OPS-214",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r12-r1-20261107/logs/P9-R12-R1.md (sha256 8EA73BDCAAA862DF3422714D557CE8EB7682466326107BF03D70B289DD06CF51)",
         "input": "P9-R12-R1.md; p9-r12-20261107 TASK_RECORD_JF027_P9_R12.md (OQ-P9R12-1, 20 deviations) and BRIDGE_P9_R12.txt; docs/P9_SERVER_CONTRACTS.md section 214",
@@ -71879,7 +71936,9 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–214",
         "status_before_20261107_review142": "IMPLEMENTED · awaiting review 142",
-        "pointer_before_20261107_review142": "REVIEW-142"
+        "pointer_before_20261107_review142": "REVIEW-142",
+        "status_before_20261107_ops_214_step0": "VERIFIED_BY_INDEPENDENT_REVIEW_PENDING_OWNER_RATING_OF_P3",
+        "pointer_before_20261107_ops_214_step0": "P9-R12-ACCEPT"
       },
       "p9_independent_review142_20261107_review142": {
         "at": "2026-11-07T10:21:17.000Z",
@@ -156807,6 +156866,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 142 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-142 verdict PASS-PENDING-OWNER on JF027-P9-R12 + R1 (Platform p9-r10 d3f663e2); the P9 node only (D-LEDGER-POINTERS-1), track / global pointers kept; JF-CLOSE-015 untouched; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-214."
+    },
+    {
+      "at": "2026-11-07T10:58:44.000Z",
+      "kind": "JF027_P9_R12_OWNER_ACCEPTANCE",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER (D-P9R12-OWNER-ACCEPTANCE, via the OPS-214 brief) + IMPLEMENTER (OPS-214 step 0; 0 sub-agents)",
+      "reason": "JF027-OPS-214 step 0 (0 sub-agents): D-P9R12-OWNER-ACCEPTANCE recorded (P9-R12-ACCEPT, Owner 2026-11-07 11:40): Platform p9-r10 d3f663e2 (= 8d8ab185 + P9-R12 5 + R1 2), migration 214' SHA-256 4B05A5C4; review 142 PASS-PENDING-OWNER -> PASS (snapshot 46f4e90). Rulings recorded: D-R142-RATINGS (R142-1 P4 until 215, R142-2 P4 215, R142-3 P4 215 under D-AUDIENCE-MEMBERS-1 section 2), D-AUDIENCE-MEMBERS-1, D-P9R13-LIST, D-G6-MINIMUMS-25 (text; the G6 proof at step 7). P9 node -> ACCEPTED (Owner) · d3f663e2 · Packet C Platform head, pointer OPS-214, platform_accepted_head -> d3f663e2 (P9-R12 / P9-R12-R1 keys likewise). G6, the S-DE-E node, task statuses and every track / global pointer unchanged. PRODUCTION NOT_APPLIED for migrations 121–214."
     }
   ],
   "delegated_decision_policy": {
@@ -311100,5 +311169,6 @@
   "updated_at_before_20261107_p9r12r1": "2026-11-07T08:04:12.000Z",
   "execution_checkpoint_before_20261107_review142": "JF027_P9_R12_R1_IMPLEMENTED_REVIEW_142_NEXT_P_d3f663e2",
   "checkpoint_evidence_before_20261107_review142": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r12-r1-20261107/TASK_RECORD_JF027_P9_R12_R1.md",
-  "updated_at_before_20261107_review142": "2026-11-07T09:22:00.000Z"
+  "updated_at_before_20261107_review142": "2026-11-07T09:22:00.000Z",
+  "updated_at_before_20261107_ops_214_step0": "2026-11-07T10:21:17.000Z"
 }
