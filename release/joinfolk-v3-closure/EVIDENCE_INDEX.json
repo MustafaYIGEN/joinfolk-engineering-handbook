@@ -87222,6 +87222,27 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "dashboard screens are harness renders (no signed-in staging session); live join-folk.com reads production; PRODUCTION NOT_APPLIED for migrations 121–215"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW145-20261110",
+      "class": "INDEPENDENT_REVIEW+INTEGRITY+BUILDS_TESTS_HEAD_BASE+FAIL_BEFORE+PUBLIC_WALK_STAGING_390_1280+EDGE_HEADS+SIGNED_IN_DASHBOARD_WALK+HAR_RETIRED_RPC+LIGHTHOUSE",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145-20261110/TASK_RECORD_JF027_REVIEW_145.md",
+      "sha256": "B9A84E58BF23F31CFA68142A56B751D9B2C8FADD3770C21A28FA5AE2DFC17D10",
+      "observed_at": "2026-11-10T11:45:30.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/gate.sh (npm ci / build / typecheck / tests, head + base); fail-before of the two new test files on c416bb8b; scripts/r145_public.mjs (playwright-core, system Chrome tr-TR, wrangler pages dev 8789 on the built dist + functions, staging anon); scripts/r145_edge.py; scripts/r145_dash_walk.mjs + r145_dash_signout.mjs (test Host, vite preview 4181, read-only); lighthouse@13.5.0 x3 head / base; ledger_review145.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-145 of JF027-S-PW-R6 (Web spw-r6 93e4d4af)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_145.md": "B9A84E58BF23F31CFA68142A56B751D9B2C8FADD3770C21A28FA5AE2DFC17D10",
+        "FINDINGS_145.md": "DA16FE1A4A13AAE1753F0AF5DA46DAC6CE752AE4446A3B9494D8C84A4D691CC1",
+        "VERDICT_R145.json": "B802A9A0E97A75557E325CD72DEBF1E69EC9C668C432EEEBB273723001B605B6",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "procedural AI-session independence, not an external audit; staging data only (live join-folk.com reads production); dashboard VIP variants not on real data; 390 overflow not compared with c416bb8b; production never touched; PRODUCTION NOT_APPLIED for migrations 121–215"
     }
   ],
   "source_references": [
@@ -87714,7 +87735,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4",
-  "updated_at": "2026-11-10T10:29:58.000Z",
+  "updated_at": "2026-11-10T11:45:30.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -88188,5 +88209,6 @@
   "updated_at_before_20261110_review144": "2026-11-10T04:59:00.000Z",
   "execution_checkpoint_before_20261110_review144": "JF027_P9_R13_IMPLEMENTED_REVIEW_144_NEXT_P_df209ff4",
   "updated_at_before_20261110_review143r1": "2026-11-10T08:26:00.000Z",
-  "updated_at_before_20261110_spwr6": "2026-11-10T09:18:43.000Z"
+  "updated_at_before_20261110_spwr6": "2026-11-10T09:18:43.000Z",
+  "updated_at_before_20261110_review145": "2026-11-10T10:29:58.000Z"
 }

@@ -6504,3 +6504,12 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Proof: web 195/0 +1 skipped; dashboard node 687/0, vitest 1207 / 1 pre-existing fail; new tests 8/8 + 10/10 (fail on c416bb8b); screenshots 38/38 read; Lighthouse Event page 63 vs 65.
 - Open: OQ-SPWR6-1..9 (OQ-SPWR6-1: dashboard not walked signed in on staging). Next for S-PW: REVIEW-145. Track / global pointers unchanged.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6-20261110/TASK_RECORD_JF027_S_PW_R6.md (SHA-256 D0CEE4DD7CD85FE1AC00A3F474808F565786F2D4B0DFDF393B47A993EAE1CF66). PRODUCTION NOT_APPLIED for migrations 121–215.
+
+# HANDOFF - JF-CLOSE-027 REVIEW-145 REPAIR_REQUIRED (S-PW track, Web; 2026-11-10)
+
+- Independent review 145 of S-PW-R6 at Web spw-r6 93e4d4af (c416bb8b + 5; 0 sub-agents; signed-in dashboard walk on the test Host, 0 staging writes).
+- Repair (P2): R145-01 ticket-type editor still offers "Mekan duzenini ac" into the seat-plan editor with seated_ticketing off; R145-02 the seat-plan editor has no "Koltuk secimi yakinda" note and tells Hosts buyers pick seats in the app (also Biletler lead, reserved branch).
+- P3: R145-03 Birak (unassign_event_task_v1 self-removal exists in 213/214-prime; Owner ruling), R145-04 child-safety head without canonical / og:url, R145-05 video cards show the initial, R145-06 Host page lists an Event its reads answer EVENT_NOT_FOUND (P9-R14). P4 12.
+- Verified: builds / tests as recorded (vitest 1 pre-existing fail = c416bb8b), new tests fail before; W-01..W-08 + W-09 public on staging 390 / 1280 tr-TR; 0 retired task RPC calls in the HAR; Lighthouse Event page 64 vs 64.
+- S-PW node -> REPAIR_REQUIRED, pointer S-PW-R6-R1. Track / global pointers, execution checkpoint, accepted heads, G6, task statuses unchanged. No Owner acceptance.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145-20261110/TASK_RECORD_JF027_REVIEW_145.md (SHA-256 B9A84E58BF23F31CFA68142A56B751D9B2C8FADD3770C21A28FA5AE2DFC17D10). PRODUCTION NOT_APPLIED for migrations 121–215.
