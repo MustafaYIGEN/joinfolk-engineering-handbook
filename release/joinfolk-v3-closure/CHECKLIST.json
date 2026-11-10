@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-10T13:18:58.000Z",
+  "updated_at": "2026-11-10T13:59:38.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35137,6 +35137,13 @@
           "status": "OPEN",
           "reason": "Independent re-review 145-R1 of JF027-S-PW-R6 after S-PW-R6-R1 (Web spw-r6 7ea22e0a): REPAIR_REQUIRED. P1 0 / P2 1 (R145R1-01: the Event Genel page's open task 'Mekan duzeni' / 'Oturma alanlari' routes into the seat-plan editor with seated_ticketing off; the 10th /venue entry, missed by the 9/9 inventory) / P3 0 / P4 6; R145-01 no (add + edit forms clean, inventory 10 not 9, 9/10 gated), R145-02..05 yes; P4s 6 applied verified, 6 carried as OQ; builds / tests as recorded, 18 new tests fail on 93e4d4a; regression 10/11 + touched rows 8/8; HAR retired 0; Lighthouse Event page 56 vs 59 (-3) S-PW node -> REPAIR_REQUIRED, pointer S-PW-R6-R2; track and global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145r1-20261110/TASK_RECORD_JF027_REVIEW_145_R1.md"
+        },
+        {
+          "at": "2026-11-10T13:59:38.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent re-review 143-R1 of the D-20-R1 head (Mobile d12-mobile d12 a7d962f = 068b1d4 + 7 (D-20-R1)), resumed under D-WORLD-1: PASS (D-WORLD-1 resume): own 214' stack = Baseline V4 + #45..#214 from Platform d3f663e2 (214' LF 4B05A5C4, 170 applied / 0 stops / 0 warnings) + the standard seed + own plants; own APK 4b97420a (JS bundle identical to the implementer's 18ee9761); suite 1621/1621, fails-before 16/16, tsc 0+0, export v4-only, ESLint growth 0, locales 4/4, emoji 0, Alert.alert 0, permissions 37; repairs all PASS (36 + 31); cold swipe API36 10/10/10, API31 a 10/9/9 (1 input loss, 1 void replaced) b 10/10/10; 77 NOT RUN rows: PASS 75, STAGING-ROW 1, SUPERSEDED 1, FAIL 0; regression 24/24; reseal 10/10; stub remnants none; deviation 9 clean; findings P1 0 / P2 0 / P3 1 / P4 4.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review143r1-20261110/TASK_RECORD_JF027_REVIEW_143_R1.md"
         }
       ],
       "execution_subgates": [
@@ -72547,8 +72554,8 @@
         "date": "2026-11-10",
         "packet": "JF027-D-20-R1 (D track, repair of review 143; one final APK)",
         "node": "D +d-20-r1 +review-143-r1",
-        "status": "REVIEWED · BLOCKED (review 143-R1: static / suite / fails-before / APK / stub / deviation-9 checks green; the device sections not run - the local 214p world volumes are gone) · resume REVIEW-143-R1 after the Owner rules the stack",
-        "pointer": "REVIEW-143-R1",
+        "status": "REVIEWED · PASS (review 143-R1 on the reviewer own 214p stack, D-WORLD-1: P1 0 / P2 0 / P3 1 / P4 4; 77 NOT RUN rows run, chain rows FAIL 0) · next D-20-ACCEPT",
+        "pointer": "D-20-ACCEPT",
         "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/D-20-R1.md (sha256 00FE7E5AE76780BCED3D7AEC7CB30498C07E39E4677D543A15386EFD3FB474D1)",
         "rulings": "D-UNATTENDED-1; D-R143-RATINGS (2026-11-08 03:40) incl. D-HOST-PRIVACY-1, D-MESSAGES-2 v2 (M-155), M-156, M-157, D-DISCOVER-3 (M-153), D-VENUE-LIST-2 (M-154), M-150, M-151, M-152; DEV-D18-HONESTY-1..3, DEV-D19-HONESTY-1",
@@ -72618,6 +72625,17 @@
           "report_sha256": "891450E6E315DED6D1E2268FED0D257B0A44AF742ABA198E5F6FDD657BAFE7A6",
           "next": "REVIEW-143-R1",
           "see": "d_20_independent_review143r1_20261110_review143r1"
+        },
+        "status_before_20261110_review143r1_resume": "REVIEWED · BLOCKED (review 143-R1: static / suite / fails-before / APK / stub / deviation-9 checks green; the device sections not run - the local 214p world volumes are gone) · resume REVIEW-143-R1 after the Owner rules the stack",
+        "pointer_before_20261110_review143r1_resume": "REVIEW-143-R1",
+        "reviewed_in_20261110_review143r1_resume": {
+          "at": "2026-11-10T13:59:38.000Z",
+          "verdict": "PASS",
+          "replaces": "the BLOCKED first pass (D-027-D20R1-REVIEW143R1)",
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review143r1-20261110/TASK_RECORD_JF027_REVIEW_143_R1.md",
+          "report_sha256": "5F22D446F64EA07AA8B680BFA1E117977CF4C921425EE7FD8FAED66F3E1AF1BA",
+          "next": "D-20-ACCEPT",
+          "see": "d_20_independent_review143r1_resume_20261110_review143r1_resume"
         }
       },
       "p9_independent_review144_20261110_review144": {
@@ -73436,6 +73454,131 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–215"
+      },
+      "d_20_independent_review143r1_resume_20261110_review143r1_resume": {
+        "at": "2026-11-10T13:59:38.000Z",
+        "date": "2026-11-10",
+        "packet": "JF027-REVIEW-143-R1 resume under the Owner ruling D-WORLD-1 (REVIEW track, independent re-review of D-20 after D-20-R1 on Mobile a7d962f; gate for D-20-ACCEPT / BUILD-41)",
+        "node": "D +review-143-r1 (resume)",
+        "review": "independent re-review of Mobile d12-mobile d12 a7d962f = 068b1d4 + 7 (D-20-R1) on the reviewer's own 214p stack (Baseline V4 + #45..#214 from Platform d3f663e2, 214p LF 4B05A5C4, 170 applied / 0 stops / 0 warnings; standard seed + own plants) and the reviewer's own release APK 4b97420a (JS bundle identical to the implementer's): PASS (D-WORLD-1 resume): own 214' stack = Baseline V4 + #45..#214 from Platform d3f663e2 (214' LF 4B05A5C4, 170 applied / 0 stops / 0 warnings) + the standard seed + own plants; own APK 4b97420a (JS bundle identical to the implementer's 18ee9761); suite 1621/1621, fails-before 16/16, tsc 0+0, export v4-only, ESLint growth 0, locales 4/4, emoji 0, Alert.alert 0, permissions 37; repairs all PASS (36 + 31); cold swipe API36 10/10/10, API31 a 10/9/9 (1 input loss, 1 void replaced) b 10/10/10; 77 NOT RUN rows: PASS 75, STAGING-ROW 1, SUPERSEDED 1, FAIL 0; regression 24/24; reseal 10/10; stub remnants none; deviation 9 clean; findings P1 0 / P2 0 / P3 1 / P4 4.",
+        "brief": "C:/dev/jf-briefs/REVIEW-143-R1.md (sha256 34DCAE3DA3B7CE80BB7C44156F0E7793B8DF50259306C55C57F4859979BAD026)",
+        "owner_ruling": "D-WORLD-1 (2026-11-10, recorded in DECISIONS.md by this write)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review143r1-20261110/TASK_RECORD_JF027_REVIEW_143_R1.md",
+        "report_sha256": "5F22D446F64EA07AA8B680BFA1E117977CF4C921425EE7FD8FAED66F3E1AF1BA",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review143r1-20261110/FINDINGS_143_R1.md",
+        "findings_sha256": "BFD00CF45E8914804DE7897C4532F102B1056810C57C632C0B03D00C5358111A",
+        "verdict_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review143r1-20261110/VERDICT_R143R1.json",
+        "verdict_sha256": "DF0F21173570A67E24AE89C8ACC227297BC630EDCE437DECBC394615EA298EE1",
+        "device_run": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review143r1-20261110/DEVICE_RUN_R143R1.md",
+        "device_run_sha256": "24A9CEA53AA1B405410677B9B04A68AB26B4933FDF9F9F54278709E24025A18F",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review143r1-20261110",
+        "reviewer": "AI session, not the author of D-20 / D-20-R1; 0 sub-agents; procedural AI-session independence, not an external professional audit",
+        "verdict": "PASS",
+        "verdict_reason": "No P1 / P2 after the full re-review on the reviewer's own 214' stack (Owner D-WORLD-1): integrity, suite 1621/1621, fails-before 16/16, static green, stub remnants none, deviation 9 clean; section 1 repairs PASS on API 36 + 31; R143-13 per ruling 0 reached-not-switched; 77 NOT RUN rows run (75 PASS, 1 STAGING-ROW, 1 SUPERSEDED, 0 FAIL); regression 24/24; reseal 10/10. Findings P3 1 (R143R1-4), P4 4.",
+        "checks": {
+          "head": "yes",
+          "commits": 7,
+          "merges": 0,
+          "clean_tree": true,
+          "pushed": false,
+          "frozen": "unchanged",
+          "manifest": "875/875",
+          "record_sha256": "1A3BE3A6CEB6CFE946539102CF443CC6E4B618422E01ABA20AD5CD87821DDFA1",
+          "implementer_apk_sha256": "18ee9761942933c6a75bbc29332bc3916748a80f968001b4ced361d8216f3838",
+          "own_apk_sha256": "4b97420a637c6d83921e7d0ac457b44e3bafcbfebe0033867c1ff90c9a1a2643",
+          "own_apk_equal": false,
+          "apk_difference": "JS bundle identical; 8 .so differ in the GNU build-id note only, libreact_codegen_rnscreens.so 8441 bytes, assets/app.manifest id/commitTime",
+          "suite": "1621/1621 (123 files)",
+          "fails_before": "16/16",
+          "tsc": "0+0",
+          "export": "exit 0, publish v4 1 / v3 0",
+          "eslint": "55 files, 1/155 -> 1/155, grew 0",
+          "locales": "4/4 (5906)",
+          "emoji": 0,
+          "alert_alert": 0,
+          "todo_21x": 0,
+          "permissions": 37,
+          "stub_remnants": "none (client calls the proposal-named RPCs = OQ-D20R1-11, D-21 by ruling)",
+          "deviation9_byte_check": "yes, clean (no P1)",
+          "handbook_snapshot_a34ef77": "release/ only (3 files)"
+        },
+        "bridge_fields": {
+          "repairs": "R143-11 yes | R143-1 yes | R143-4 yes (214' per ruling) | R143-6 yes | R143-12 STAGING-ROW+OW | R143-15 yes | M-150 yes | M-151 yes | M-152 yes | M-153 yes | M-154 yes | M-155 yes | M-156 yes | M-157 yes (QR OW) | gutters 16/16/16 yes | DR2-23 yes | DR2-7 yes | OQ-D20R1-10 D-21 carry",
+          "cold_swipe": "API31 a: attempts 10 / reached 9 / switched 9 (1 not-run input loss; 1 void external input, replaced); b: 10 / 10 / 10 | API36 10 / 10 / 10",
+          "notrun77": "run 77 / pass 75 / fail 0 (STAGING-ROW 1, SUPERSEDED 1)",
+          "touched_screen_regression": "24/24",
+          "reseal": "10/10"
+        },
+        "findings": [
+          {
+            "id": "R143R1-4",
+            "proposed_rating": "P3",
+            "title": "create-flow helper (step 3) is not an invitee and loses access after publish (Etkinlik bulunamadi); Helpers page couples helper + invitee",
+            "route": "D-21 / Owner"
+          },
+          {
+            "id": "R143R1-1",
+            "proposed_rating": "P4",
+            "title": "Host-direct composer header reads the generic \"Host\"",
+            "route": "D-21"
+          },
+          {
+            "id": "R143R1-2",
+            "proposed_rating": "P4",
+            "title": "global search does not find a Host conversation by the Host name",
+            "route": "D-21"
+          },
+          {
+            "id": "R143R1-3",
+            "proposed_rating": "P4",
+            "title": "likers sheet offers Add friend for a pending outgoing request",
+            "route": "D-21"
+          },
+          {
+            "id": "R143R1-5",
+            "proposed_rating": "P4",
+            "title": "M-153 empty line names \"My interests\" while the filter is a single type",
+            "route": "D-21"
+          }
+        ],
+        "totals": {
+          "P1": 0,
+          "P2": 0,
+          "P3": 1,
+          "P4": 4
+        },
+        "carries": [
+          "D-21: limited card vs D-HOST-PRIVACY-1 section 2 (a7d962f draws the rating, no follower count / username-slug) with the 215 limited:true parse (OQ-D20R1-11)",
+          "D-21: OQ-D20R1-10 thread-bar \"Arkadaş\" header after an accepted request"
+        ],
+        "deviations_of_this_review": [
+          "DEV-R143R1-1 session folder C:/dev/jf-review-143-R1 (the brief: C:/dev/jf-review-143r1; the existing empty folder used)",
+          "DEV-R143R1-2 (first pass) device sections BLOCKED - resolved by the Owner ruling D-WORLD-1: own stack built from the chain + standard seed + own plants",
+          "DEV-R143R1-3 (first pass) pointer kept REVIEW-143-R1 - replaced by this resume: pointer D-20-ACCEPT",
+          "DEV-R143R1-4 two Owner rulings (D-ADDR-LEAK-1, D-HOST-PRIVACY-1 section 2) recorded in the first ledger write; D-WORLD-1 recorded in the resume write",
+          "DEV-R143R1-5 a stray empty .keep (first pass), removed",
+          "DEV-R143R1-6 storage_base_url set to the local storage origin for the publish rows (P-ST1; R143-15 read before it, NULL)",
+          "DEV-R143R1-7 fixture rows where no client path or the gate needs facts this world lacks (logs/PLANTS_R143R1.txt; each named per row); the reviewer's M-156 tap removed a friendship (re-planted); DR5-30 attempt 1 void (incomplete plant)",
+          "DEV-R143R1-8 DR5-35 reduced (4 of 22 forms re-measured), DR5-34 API 31 only, DR6-B19 tile half SUPERSEDED by M-148, DR7-R7-B7 SUPERSEDED by D-FEED-GRAMMAR-1 v5, DR4-146 STAGING-ROW (R143-12)",
+          "DEV-R143R1-9 the service images gotrue / storage-api / postgrest / realtime pulled (absent before), left in the image cache"
+        ],
+        "open_questions": [
+          "OQ-R143R1-2 APK reproducibility: build-id / codegen / expo-updates stamp differences - accept a JS-bundle-identity rule for reviewer APKs?",
+          "OQ-R143R1-3 R143R1-4: should a create-flow helper keep access after publish (helper = invitee, as the Helpers page)?"
+        ],
+        "owner_rulings_recorded": [
+          "D-WORLD-1"
+        ],
+        "stacks": "own r143r1-* (r143r1-db 59410 ... gateway 59419), world w143 from chain d3f663e2; removed at the end (docker rm -v, volume r143r1-files and network removed); emulators API 36 / 31 killed; production and staging never targets",
+        "item_states": {
+          "D-20-R1": "REVIEWED PASS -> D-20-ACCEPT"
+        },
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "pushed": false,
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-215"
       }
     },
     {
@@ -158401,6 +158544,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent re-review 145-R1 (review-only clean session; 0 sub-agents)",
       "reason": "Independent re-review 145-R1 of JF027-S-PW-R6 after S-PW-R6-R1 (Web spw-r6 7ea22e0a): REPAIR_REQUIRED. P1 0 / P2 1 (R145R1-01: the Event Genel page's open task 'Mekan duzeni' / 'Oturma alanlari' routes into the seat-plan editor with seated_ticketing off; the 10th /venue entry, missed by the 9/9 inventory) / P3 0 / P4 6; R145-01 no (add + edit forms clean, inventory 10 not 9, 9/10 gated), R145-02..05 yes; P4s 6 applied verified, 6 carried as OQ; builds / tests as recorded, 18 new tests fail on 93e4d4a; regression 10/11 + touched rows 8/8; HAR retired 0; Lighthouse Event page 56 vs 59 (-3) S-PW node -> REPAIR_REQUIRED, pointer S-PW-R6-R2; track and global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215."
+    },
+    {
+      "at": "2026-11-10T13:59:38.000Z",
+      "kind": "JF027_REVIEW143R1_PASS",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "INDEPENDENT REVIEWER (REVIEW-143-R1 brief; 0 sub-agents) + Owner ruling D-WORLD-1 (2026-11-10) recorded as given",
+      "reason": "PASS (D-WORLD-1 resume): own 214' stack = Baseline V4 + #45..#214 from Platform d3f663e2 (214' LF 4B05A5C4, 170 applied / 0 stops / 0 warnings) + the standard seed + own plants; own APK 4b97420a (JS bundle identical to the implementer's 18ee9761); suite 1621/1621, fails-before 16/16, tsc 0+0, export v4-only, ESLint growth 0, locales 4/4, emoji 0, Alert.alert 0, permissions 37; repairs all PASS (36 + 31); cold swipe API36 10/10/10, API31 a 10/9/9 (1 input loss, 1 void replaced) b 10/10/10; 77 NOT RUN rows: PASS 75, STAGING-ROW 1, SUPERSEDED 1, FAIL 0; regression 24/24; reseal 10/10; stub remnants none; deviation 9 clean; findings P1 0 / P2 0 / P3 1 / P4 4."
     }
   ],
   "delegated_decision_policy": {
@@ -183018,6 +183171,46 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145r1-20261110/TASK_RECORD_JF027_REVIEW_145_R1.md"
+    },
+    {
+      "id": "D-027-D20R1-REVIEW143R1-PASS",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "at": "2026-11-10T13:59:38.000Z",
+      "note": "verdict note, not an Owner decision; replaces the BLOCKED note D-027-D20R1-REVIEW143R1",
+      "track": "D",
+      "findings": [
+        {
+          "id": "R143R1-4",
+          "proposed_rating": "P3",
+          "title": "create-flow helper (step 3) is not an invitee and loses access after publish (Etkinlik bulunamadi); Helpers page couples helper + invitee",
+          "route": "D-21 / Owner"
+        },
+        {
+          "id": "R143R1-1",
+          "proposed_rating": "P4",
+          "title": "Host-direct composer header reads the generic \"Host\"",
+          "route": "D-21"
+        },
+        {
+          "id": "R143R1-2",
+          "proposed_rating": "P4",
+          "title": "global search does not find a Host conversation by the Host name",
+          "route": "D-21"
+        },
+        {
+          "id": "R143R1-3",
+          "proposed_rating": "P4",
+          "title": "likers sheet offers Add friend for a pending outgoing request",
+          "route": "D-21"
+        },
+        {
+          "id": "R143R1-5",
+          "proposed_rating": "P4",
+          "title": "M-153 empty line names \"My interests\" while the filter is a single type",
+          "route": "D-21"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review143r1-20261110/TASK_RECORD_JF027_REVIEW_143_R1.md"
     }
   ],
   "scope_dispositions": [
@@ -293709,6 +293902,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 145-R1 of JF027-S-PW-R6 (after S-PW-R6-R1) at Web spw-r6 7ea22e0a: REPAIR_REQUIRED; S-PW node pointer S-PW-R6-R2; the execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145r1-20261110/TASK_RECORD_JF027_REVIEW_145_R1.md"
+    },
+    {
+      "at": "2026-11-10T13:59:38.000Z",
+      "previous": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4",
+      "current": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "REVIEW-143-R1 (resume, D-WORLD-1) of the D-20-R1 head a7d962f: PASS (node pointer D-20-ACCEPT); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review143r1-20261110/TASK_RECORD_JF027_REVIEW_143_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -313046,5 +313247,6 @@
   "updated_at_before_20261110_spwr6": "2026-11-10T09:18:43.000Z",
   "updated_at_before_20261110_review145": "2026-11-10T10:29:58.000Z",
   "updated_at_before_20261110_spwr6r1": "2026-11-10T11:45:30.000Z",
-  "updated_at_before_20261110_review145r1": "2026-11-10T12:43:40.000Z"
+  "updated_at_before_20261110_review145r1": "2026-11-10T12:43:40.000Z",
+  "updated_at_before_20261110_review143r1_resume": "2026-11-10T13:18:58.000Z"
 }
