@@ -87304,6 +87304,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "rows on the reviewer local stack (debug-signed APK; own world from the standard seed + own plants, not the d8w lineage); emulator in-app camera stills not capturable (R143-12, STAGING-ROW); QR scan OW; DR5-35 reduced (4 of 22 forms); iOS not run; PRODUCTION NOT_APPLIED for migrations 121-215"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R6-R2-20261110",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6-r2-20261110/TASK_RECORD_JF027_S_PW_R6_R2.md",
+      "sha256": "6A48C96B6D96ED643935C0D1C0CA3FE33BAC9416D83C056C6901385E586E2E13",
+      "observed_at": "2026-11-10T14:04:01.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "web: tsc / npm test / build; dashboard: tsc -b / vite build --mode spw / test:node / vitest; scripts/r2_walk.mjs (signed-in staging walk, read only, playwright-core, system Chrome, dashboard vite dev 4191, web vite dev 4192); scripts/locale_grep.mjs; fail-before on 7ea22e0; scripts/pii_scan.mjs; ledger_spwr6r2.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R6-R2 (Web spw-r6 ec2d99da = 7ea22e0a + 2 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R6_R2.md": "6A48C96B6D96ED643935C0D1C0CA3FE33BAC9416D83C056C6901385E586E2E13",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "the reserved Genel / header state on staging is a client-side response rewrite (no reserved Event on the test Host); live join-folk.com untouched; PRODUCTION NOT_APPLIED for migrations 121–215"
     }
   ],
   "source_references": [
@@ -87796,7 +87815,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4",
-  "updated_at": "2026-11-10T13:59:38.000Z",
+  "updated_at": "2026-11-10T14:04:01.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -88274,5 +88293,6 @@
   "updated_at_before_20261110_review145": "2026-11-10T10:29:58.000Z",
   "updated_at_before_20261110_spwr6r1": "2026-11-10T11:45:30.000Z",
   "updated_at_before_20261110_review145r1": "2026-11-10T12:43:40.000Z",
-  "updated_at_before_20261110_review143r1_resume": "2026-11-10T13:18:58.000Z"
+  "updated_at_before_20261110_review143r1_resume": "2026-11-10T13:18:58.000Z",
+  "updated_at_before_20261110_spwr6r2": "2026-11-10T13:59:38.000Z"
 }
