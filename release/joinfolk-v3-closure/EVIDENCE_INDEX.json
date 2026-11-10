@@ -87344,6 +87344,24 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "staging test Host has no reserved Event (client-side rewrite); Lighthouse not run (not required); PRODUCTION NOT_APPLIED for migrations 121–215"
+    },
+    {
+      "evidence_id": "EV-JF027-OPS-WEB-1-20261110",
+      "class": "PRODUCTION_DEPLOY_PUBLIC_SITE+ROUTER_PIN+PREVIEW_DEPLOY+SMOKE+LIGHTHOUSE+STATIC_RPC_GAP+PREVIEW_PROJECT+PII_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-1-20261110/TASK_RECORD_JF027_OPS_WEB_1.md",
+      "sha256": "2B69912AA064CA4D8FF95CA79C8A23F149D3925F754924C147562D28767EC397",
+      "observed_at": "2026-11-10T14:58:29.000Z",
+      "status": "DEPLOYED",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/build_prod.sh; cf.sh pages deploy (preview ops-web-1); smoke12.sh; shots.mjs; rpc_gap.py; router versions upload / deploy (D-ROUTER-PIN-1); router_smoke.sh; lighthouse@13.5.0; rollback --dry-run; build_preview.sh; cfapi.sh (project, domain); pii_scan.py; ledger_opsweb1_accept.py + ledger_opsweb1.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-WEB-1 (Web spw-r6 ec2d99d; preview abed4cf)",
+      "files": {
+        "TASK_RECORD_JF027_OPS_WEB_1.md": "2B69912AA064CA4D8FF95CA79C8A23F149D3925F754924C147562D28767EC397",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "dashboard not deployed (production at 120); preview.join-folk.com pending DNS (token scope); X-Robots-Tag only on static preview paths; entity pages stay RC-B; PRODUCTION NOT_APPLIED for migrations 121–215"
     }
   ],
   "source_references": [
@@ -87836,7 +87854,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4",
-  "updated_at": "2026-11-10T14:22:47.000Z",
+  "updated_at": "2026-11-10T14:58:29.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -88316,5 +88334,6 @@
   "updated_at_before_20261110_review145r1": "2026-11-10T12:43:40.000Z",
   "updated_at_before_20261110_review143r1_resume": "2026-11-10T13:18:58.000Z",
   "updated_at_before_20261110_spwr6r2": "2026-11-10T13:59:38.000Z",
-  "updated_at_before_20261110_review145r2": "2026-11-10T14:04:01.000Z"
+  "updated_at_before_20261110_review145r2": "2026-11-10T14:04:01.000Z",
+  "updated_at_before_20261110_opsweb1": "2026-11-10T14:22:47.000Z"
 }

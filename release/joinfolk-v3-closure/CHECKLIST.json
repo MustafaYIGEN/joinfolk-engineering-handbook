@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-10T14:22:47.000Z",
+  "updated_at": "2026-11-10T14:58:29.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35158,6 +35158,20 @@
           "status": "OPEN",
           "reason": "Independent closing check 145-R2 of JF027-S-PW-R6 after S-PW-R6-R2 (Web spw-r6 ec2d99da): PASS. P1 0 / P2 0 / P3 0 / P4 5 (notes); R145R1-01 repaired: reviewer's own /venue scan 10 editor navigations, 10/10 behind seatedOn() (= the implementer's 10; + the editor route itself and 12 non-entry literals); gate-scan test fails on 7ea22e0 (6/8, names EventSummary.tsx:307) and passes on head (8/8), web test 1/1 fails before; reviewer render probe Genel reserved/off: hint, no /venue (3/3 head, 2/3 fail on 7ea22e0); screenshots 8/8 read (390 + 1280) with walk checks 18/18, 0 staging writes; locale grep clean (tr/en/de/es); builds + typecheck 0; vitest 1228 pass + the pre-existing STATE-3 failure only (identical on 7ea22e0) S-PW node -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE, pointer S-PW-R6-ACCEPT; track and global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145r2-20261110/TASK_RECORD_JF027_REVIEW_145_R2.md"
+        },
+        {
+          "at": "2026-11-10T14:36:02.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Owner acceptance S-PW-R6-ACCEPT recorded by JF027-OPS-WEB-1 step 0: S-PW-R6 accepted at Web spw-r6 ec2d99d (c416bb8b + 12) on REVIEW-145-R2 PASS; S-PW node -> ACCEPTED (Owner) · ec2d99d, pointer OPS-WEB-1; D-EVIDENCE-PII-2 recorded; track and global pointers, execution checkpoint, task statuses and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121–215.",
+          "evidence": "C:/dev/jf-briefs/OPS-WEB-1.md"
+        },
+        {
+          "at": "2026-11-10T14:58:29.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-OPS-WEB-1: join-folk.com public site live from Web spw-r6 ec2d99d (Pages joinfolk-web 5fb8732f; router joinfolk-public-router-v1 34571ecf -> 4f7385a1 under D-ROUTER-PIN-1, 2026-11-10T14:46:16Z); dashboard held (Owner \"go web only\": 55 of 148 dashboard RPCs absent on production); staging preview project joinfolk-web-preview 078c5edf (domain pending DNS). S-PW node -> DEPLOYED, pointer S-PW-R7a; track / global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121–215.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-1-20261110/TASK_RECORD_JF027_OPS_WEB_1.md"
         }
       ],
       "execution_subgates": [
@@ -55759,9 +55773,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2",
-        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
-        "pointer": "S-PW-R6-ACCEPT",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1",
+        "status": "DEPLOYED · public site ec2d99d live (router 4f7385a1, W 5fb8732f); dashboard held (production at 120)",
+        "pointer": "S-PW-R7a",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -55859,7 +55873,7 @@
         "review": "independent review 100 next",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
-        "owner_acceptance": "ACCEPTED_BY_OWNER (D-SPW-R3-OWNER-ACCEPTANCE, 2026-10-29)",
+        "owner_acceptance": "ACCEPTED_BY_OWNER (S-PW-R6-ACCEPT, 2026-11-10)",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-202",
         "node_before_20261022_review100": "S-PW +s-pw",
         "status_before_20261022_review100": "IMPLEMENTED · awaiting review 100",
@@ -55925,9 +55939,9 @@
         "status_before_20261024_records_1": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
         "pointer_before_20261024_records_1": "S-PW-ACCEPT",
         "owner_acceptance_before_20261024_records_1": "NOT_RECORDED",
-        "accepted_date": "2026-10-29",
-        "web_accepted_head": "d1d4224912cd9ce2e41764e37060c6f89a11d9e0",
-        "web_accepted_head_scope": "S-PW-R3 (91d34f3 = d32e64f7 + 20) + S-PW-R3-R1 (+ 8) on the spw branch; reviews 118 REPAIR_REQUIRED / 120 PASS; Packet C Web head; supersedes d32e64f7 (an ancestor)",
+        "accepted_date": "2026-11-10",
+        "web_accepted_head": "ec2d99da6f5d280f740921d793d6fb578b2b3b26",
+        "web_accepted_head_scope": "S-PW-R6 + R1 + R2 on spw-r6 (c416bb8b + 12); review 145-R2 PASS; the OPS-WEB-1 deploy object",
         "web_accepted_head_before_note_20261024_records_1": "no web_accepted_head leaf existed on the S-PW node; the D-5 node keeps 5e255284 as written",
         "s-pw-accept": {
           "at": "2026-10-24T08:29:40.000Z",
@@ -56254,7 +56268,112 @@
           "record_sha256": "EA000254DFB0863B36EEB0A6E0E6D0474F489AB9DFF684B91916C26B299CF915",
           "next": "S-PW-R6-ACCEPT",
           "see": "review_145_r2_20261110_review145r2"
-        }
+        },
+        "s-pw-r6-accept": {
+          "at": "2026-11-10T14:36:02.000Z",
+          "date": "2026-11-10",
+          "packet": "JF027-OPS-WEB-1 step 0 (operator)",
+          "status": "ACCEPTED (Owner) · ec2d99d",
+          "decision": "S-PW-R6-ACCEPT",
+          "text": "S-PW-R6 accepted at Web `ec2d99d` (c416bb8b + 12) on REVIEW-145-R2 PASS; W-01..W-09 as ruled; 135-R1 dropped; Event slug, profile state read, Host-list/Event-read parity → P9-R14; OQ-SPWR6R2-1/-2, English date format, Analitik edge → S-PW-R7a.",
+          "brief": "C:/dev/jf-briefs/OPS-WEB-1.md",
+          "brief_sha256": "C9330E4C4620AC12E039EA0C6D64B1A611E42D03E44047D098D7F3541A97691D",
+          "web_head": "ec2d99da6f5d280f740921d793d6fb578b2b3b26",
+          "web_head_scope": "spw-web branch spw-r6 = c416bb8b + 12 (S-PW-R6 5, R1 5, R2 2)",
+          "review": "REVIEW-145-R2 PASS (P1 0 P2 0 P3 0 P4 5)",
+          "local_tag": "spw-r6-accept -> ec2d99da6f5d280f740921d793d6fb578b2b3b26",
+          "carried": {
+            "P9-R14": [
+              "Event slug",
+              "profile state read",
+              "Host-list/Event-read parity"
+            ],
+            "S-PW-R7a": [
+              "OQ-SPWR6R2-1",
+              "OQ-SPWR6R2-2",
+              "English date format",
+              "Analitik edge"
+            ]
+          },
+          "dropped": [
+            "135-R1"
+          ],
+          "also_recorded": "D-EVIDENCE-PII-2",
+          "next": "OPS-WEB-1",
+          "g6": "unchanged",
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–215"
+        },
+        "node_before_20261110_spwr6accept": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2",
+        "status_before_20261110_spwr6accept": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer_before_20261110_spwr6accept": "S-PW-R6-ACCEPT",
+        "owner_acceptance_before_20261110_spwr6accept": "ACCEPTED_BY_OWNER (D-SPW-R3-OWNER-ACCEPTANCE, 2026-10-29)",
+        "accepted_date_before_20261110_spwr6accept": "2026-10-29",
+        "web_accepted_head_before_20261110_spwr6accept": "d1d4224912cd9ce2e41764e37060c6f89a11d9e0",
+        "web_accepted_head_scope_before_20261110_spwr6accept": "S-PW-R3 (91d34f3 = d32e64f7 + 20) + S-PW-R3-R1 (+ 8) on the spw branch; reviews 118 REPAIR_REQUIRED / 120 PASS; Packet C Web head; supersedes d32e64f7 (an ancestor)",
+        "ops-web-1": {
+          "at": "2026-11-10T14:58:29.000Z",
+          "date": "2026-11-10",
+          "packet": "JF027-OPS-WEB-1 (operator; Owner gates: step 3 \"go web only\", step 4 \"go\")",
+          "status": "DEPLOYED · public site ec2d99d live (router 4f7385a1, W 5fb8732f); dashboard held (production at 120)",
+          "brief": "C:/dev/jf-briefs/OPS-WEB-1.md",
+          "brief_sha256": "C9330E4C4620AC12E039EA0C6D64B1A611E42D03E44047D098D7F3541A97691D",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-1-20261110/TASK_RECORD_JF027_OPS_WEB_1.md",
+          "record_sha256": "2B69912AA064CA4D8FF95CA79C8A23F149D3925F754924C147562D28767EC397",
+          "web_head": "ec2d99da6f5d280f740921d793d6fb578b2b3b26",
+          "preview_banner_commit": "abed4cf17be9dfdd953e76768df8688657ad8d6c (spw-r6, ec2d99d + 1, not pushed)",
+          "builds": {
+            "web": "ok (tests 199/0/3, legal gate 21)",
+            "dashboard": "ok (production mode, governed config validated)",
+            "staging_ref_in_production_bundles": 0
+          },
+          "bundle_list_sha256": {
+            "web-dist-ec2d99d": "14c617445970a2249512aad6122f9ca6dc0934f094d761cb0cd1c2cd182faa48",
+            "web-functions-ec2d99d": "0c5b5be2f2a7c7de56fd72e1ae205b1f6714e3447211b520bd1c753b88a91fa3",
+            "dashboard-dist-ec2d99d": "6fd5f867af4459d88578c696a9fc19f7e129caf4829184bb38a21293d6dbd549",
+            "web-preview-dist-abed4cf": "eb52ca72522d1e6c65df0ebe0ecca0482ec71c38900f75471e7d2adbf96f8c97"
+          },
+          "preview": {
+            "web": "5fb8732f-5454-4013-a04b-a87aaebfb217",
+            "dashboard": "54fc6fcc-5e7c-406f-918d-5c9c5dcacda5",
+            "smoke": "9/12 (entity rows 502: RPCs absent on production)"
+          },
+          "production": {
+            "web_deployment": "5fb8732f-5454-4013-a04b-a87aaebfb217",
+            "dashboard_deployment": "not deployed (d591e4e9-10e1-451d-ac49-dc51b9eb3bdf unchanged)",
+            "router_old": "34571ecf-d8e1-48a4-923b-b2ebbcd5665c",
+            "router_new": "4f7385a1-e252-4852-a928-3b54b02bcd44",
+            "golive_utc": "2026-11-10T14:46:16Z",
+            "worker_source_sha256": "2eac9a075a1d1672995ef2d0041ea21430a2fdbdcdebbab65867f37ee199b51c (byte-identical)",
+            "legal_redirect": "3/3",
+            "smoke": "12/12",
+            "lighthouse_e_x": "94/94/96/54 (no gate)",
+            "rollback": "npx wrangler@4.157.0 versions deploy 34571ecf-d8e1-48a4-923b-b2ebbcd5665c@100% --config wrangler.jsonc --yes (dry run only)"
+          },
+          "dashboard_rpc_gap": "148 called, 55 only in migrations 121-215 (logs/rpc-gap.json)",
+          "preview_project": {
+            "name": "joinfolk-web-preview",
+            "id": "aeea1a2e-a819-40da-983b-8bee11f5c18b",
+            "deployment": "078c5edf-3cb5-49d9-b711-16ee7de47af0",
+            "env": "staging",
+            "domain": "preview.join-folk.com attached (19f8ab9b-3bf1-4d45-9fe7-a5cddb64542c), pending: CNAME not set (token has no DNS scope); DNS record id none",
+            "robots_txt": "Disallow: / yes",
+            "x_robots_tag": "static files only (Pages Functions responses lack it)",
+            "banner": "yes"
+          },
+          "deviations": [
+            "DEV-OPSWEB1-1 CF credentials from web.env.production",
+            "DEV-OPSWEB1-2 web prod = router pin to 5fb8732f",
+            "DEV-OPSWEB1-3 dashboard held (Owner)",
+            "DEV-OPSWEB1-4 preview build abed4cf + staging env",
+            "DEV-OPSWEB1-5 preview project via API; DNS pending; noindex partial"
+          ],
+          "next": "S-PW-R7a",
+          "g6": "unchanged",
+          "production_db": "PRODUCTION NOT_APPLIED for migrations 121–215"
+        },
+        "node_before_20261110_opsweb1": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept",
+        "status_before_20261110_opsweb1": "ACCEPTED (Owner) · ec2d99d",
+        "pointer_before_20261110_opsweb1": "OPS-WEB-1"
       },
       "p67_merge_20261022_p6_accept": {
         "node": "P67-MERGE +p67-merge +review-101 +p67-r1 +review-104 +p67-r2 +p67-accept",
@@ -158781,6 +158900,26 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent closing check 145-R2 (review-only clean session; 0 sub-agents)",
       "reason": "Independent closing check 145-R2 of JF027-S-PW-R6 after S-PW-R6-R2 (Web spw-r6 ec2d99da): PASS. P1 0 / P2 0 / P3 0 / P4 5 (notes); R145R1-01 repaired: reviewer's own /venue scan 10 editor navigations, 10/10 behind seatedOn() (= the implementer's 10; + the editor route itself and 12 non-entry literals); gate-scan test fails on 7ea22e0 (6/8, names EventSummary.tsx:307) and passes on head (8/8), web test 1/1 fails before; reviewer render probe Genel reserved/off: hint, no /venue (3/3 head, 2/3 fail on 7ea22e0); screenshots 8/8 read (390 + 1280) with walk checks 18/18, 0 staging writes; locale grep clean (tr/en/de/es); builds + typecheck 0; vitest 1228 pass + the pre-existing STATE-3 failure only (identical on 7ea22e0) S-PW node -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE, pointer S-PW-R6-ACCEPT; track and global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215."
+    },
+    {
+      "at": "2026-11-10T14:36:02.000Z",
+      "kind": "JF027_SPW_R6_ACCEPT_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "Owner (brief OPS-WEB-1 step 0, recorded by the operator session)",
+      "reason": "Owner acceptance S-PW-R6-ACCEPT recorded by JF027-OPS-WEB-1 step 0: S-PW-R6 accepted at Web spw-r6 ec2d99d (c416bb8b + 12) on REVIEW-145-R2 PASS; S-PW node -> ACCEPTED (Owner) · ec2d99d, pointer OPS-WEB-1; D-EVIDENCE-PII-2 recorded; track and global pointers, execution checkpoint, task statuses and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121–215."
+    },
+    {
+      "at": "2026-11-10T14:58:29.000Z",
+      "kind": "JF027_OPS_WEB_1_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF027-OPS-WEB-1 operator session (Owner gates in chat)",
+      "reason": "JF027-OPS-WEB-1: join-folk.com public site live from Web spw-r6 ec2d99d (Pages joinfolk-web 5fb8732f; router joinfolk-public-router-v1 34571ecf -> 4f7385a1 under D-ROUTER-PIN-1, 2026-11-10T14:46:16Z); dashboard held (Owner \"go web only\": 55 of 148 dashboard RPCs absent on production); staging preview project joinfolk-web-preview 078c5edf (domain pending DNS). S-PW node -> DEPLOYED, pointer S-PW-R7a; track / global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121–215."
     }
   ],
   "delegated_decision_policy": {
@@ -183473,6 +183612,30 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145r2-20261110/TASK_RECORD_JF027_REVIEW_145_R2.md"
+    },
+    {
+      "id": "D-027-SPW-R6-ACCEPT",
+      "status": "OWNER_ACCEPTED",
+      "at": "2026-11-10T14:36:02.000Z",
+      "track": "S",
+      "note": "Owner acceptance S-PW-R6-ACCEPT (text in DECISIONS.md)",
+      "evidence": "C:/dev/jf-briefs/OPS-WEB-1.md"
+    },
+    {
+      "id": "D-EVIDENCE-PII-2",
+      "status": "OWNER_RULE",
+      "at": "2026-11-10T14:36:02.000Z",
+      "track": "all",
+      "note": "minors' faces in evidence screenshots are blurred before the manifest",
+      "evidence": "C:/dev/jf-briefs/OPS-WEB-1.md"
+    },
+    {
+      "id": "D-027-OPS-WEB-1",
+      "status": "DEPLOYED",
+      "at": "2026-11-10T14:58:29.000Z",
+      "track": "S",
+      "note": "deploy note, not an Owner decision; Owner gate answers recorded in the record",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-1-20261110/TASK_RECORD_JF027_OPS_WEB_1.md"
     }
   ],
   "scope_dispositions": [
@@ -294188,6 +294351,22 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 145-R2 of JF027-S-PW-R6 (after S-PW-R6-R2) at Web spw-r6 ec2d99da: PASS; S-PW node pointer S-PW-R6-ACCEPT; the execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145r2-20261110/TASK_RECORD_JF027_REVIEW_145_R2.md"
+    },
+    {
+      "at": "2026-11-10T14:36:02.000Z",
+      "previous": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4",
+      "current": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4",
+      "kind": "OWNER_ACCEPTANCE_RECORDED",
+      "detail": "S-PW-R6-ACCEPT at Web spw-r6 ec2d99d; S-PW node pointer OPS-WEB-1; the execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/jf-briefs/OPS-WEB-1.md"
+    },
+    {
+      "at": "2026-11-10T14:58:29.000Z",
+      "previous": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4",
+      "current": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4",
+      "kind": "DEPLOY_RECORDED",
+      "detail": "OPS-WEB-1 public site ec2d99d live via router 4f7385a1; dashboard held; S-PW node pointer S-PW-R7a; checkpoint and pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-1-20261110/TASK_RECORD_JF027_OPS_WEB_1.md"
     }
   ],
   "next_checkpoint": {
@@ -313528,5 +313707,7 @@
   "updated_at_before_20261110_review145r1": "2026-11-10T12:43:40.000Z",
   "updated_at_before_20261110_review143r1_resume": "2026-11-10T13:18:58.000Z",
   "updated_at_before_20261110_spwr6r2": "2026-11-10T13:59:38.000Z",
-  "updated_at_before_20261110_review145r2": "2026-11-10T14:04:01.000Z"
+  "updated_at_before_20261110_review145r2": "2026-11-10T14:04:01.000Z",
+  "updated_at_before_20261110_spwr6accept": "2026-11-10T14:22:47.000Z",
+  "updated_at_before_20261110_opsweb1": "2026-11-10T14:36:02.000Z"
 }

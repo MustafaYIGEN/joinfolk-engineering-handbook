@@ -8982,3 +8982,56 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
 - Source: the S-PW-R6-R2 brief C:/dev/jf-briefs/S-PW-R6-R2.md (SHA-256 32C44330F6B3CADA6D72ED8F14B83F317AC5631D95A116A9615F159830AC8211), "Inputs", verbatim:
   > record **D-R145R1-RATINGS**: R145R1-01 stays P2; P4s 2–4 below applied; P4 1 "Görevlerim Bırak" → D-21/web later; P4 5 lazy poster → carry; P4 6 other accounts' names in Ekip screenshots → evidence hygiene note only
 - Mapping to FINDINGS_145_R1.md: P4 1 = R145R1-02, P4s 2–4 = R145R1-03 / -04 / -05 (the brief's repairs 2–4), P4 5 = R145R1-06, P4 6 = R145R1-07. Applied by S-PW-R6-R2 (Web spw-r6 ec2d99da). PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## S-PW-R6-ACCEPT (Owner acceptance; S-PW track, Web; 2026-11-10; recorded 2026-11-10T14:36:02.000Z by JF027-OPS-WEB-1 step 0)
+
+- Source: the OPS-WEB-1 brief C:/dev/jf-briefs/OPS-WEB-1.md (SHA-256 C9330E4C4620AC12E039EA0C6D64B1A611E42D03E44047D098D7F3541A97691D), "Step 0 — Acceptance", verbatim:
+  > S-PW-R6 accepted at Web `ec2d99d` (c416bb8b + 12) on REVIEW-145-R2 PASS; W-01..W-09 as ruled; 135-R1 dropped; Event slug, profile state read, Host-list/Event-read parity → P9-R14; OQ-SPWR6R2-1/-2, English date format, Analitik edge → S-PW-R7a.
+- Web head: spw-web branch spw-r6 ec2d99da6f5d280f740921d793d6fb578b2b3b26; local tag `spw-r6-accept`. S-PW node -> ACCEPTED (Owner) · ec2d99d, pointer OPS-WEB-1. G6, task statuses, track / global pointers unchanged. PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-EVIDENCE-PII-2 (Owner rule for evidence; all tracks; 2026-11-10; recorded 2026-11-10T14:36:02.000Z by JF027-OPS-WEB-1 step 0)
+
+- Source: the OPS-WEB-1 brief (SHA-256 C9330E4C4620AC12E039EA0C6D64B1A611E42D03E44047D098D7F3541A97691D), "Step 0 — Acceptance", verbatim:
+  > Record **D-EVIDENCE-PII-2** (minors' faces in evidence screenshots are blurred before the manifest).
+- Extends D-EVIDENCE-PII-1 (blank e-mail / name, redact the anon key, scan before the manifest).
+
+## D-R144-RATINGS (Owner ratings and rulings of review 144; P9 track; 2026-11-10; recorded 2026-11-10T14:42:42.000Z by JF027-P9-R13-R1 step 0)
+
+- Source: C:/dev/jf-briefs/P9-R13-R1.md (SHA-256 729C97C17A6DDC1EEA62488297C0DB73321A98348B93DE7BD41289A9DE82E4A3; copy in the task evidence JF-CLOSE-027/p9-r13-r1-20261110/logs/), "Owner rulings (binding)", verbatim:
+  > - **D-GATE-1**: the minimum-client gate becomes a setting: `platform_settings_v1.min_client_build` (integer, **default NULL = gate off**). While NULL, the 18 retired task RPCs and `prepare_v1` keep working as deprecated shims (their 214′ behaviour; the new 212 engine untouched) and a missing `x-client-build` header is **not** an error. When set to N, calls with header < N or missing header get `UPGRADE_REQUIRED`. Setting write = Ops/service role only; change audited. Shims are removed in 216 after build 42 is on the stores. Client fixes (header + removing the 6 remaining retired calls) go to D-21, not here.
+  > - **D-ADDR-LEAK-1 (P1)**: for Events with `address_visibility = attendees`, every read that a non-attendee can reach returns **no street / house number**, coordinates rounded to the district centroid (or omitted when none), `address_masked = true`, district + city shown. Scope: `get_home_feed_events_v3`, `_v4`, `get_event_share`, plus any other read you find by grepping for the address/location columns (list them all in the record). Attendees (ticket/RSVP holders), the Host, team members and Ops see the full address. Negative suite rows for every read.
+  > - **D-ADDR-BACKFILL-1 (OQ-P9R13-3)**: pre-215 **personal** Events (non-Host creator) are backfilled to `attendees`; Host/business Events keep `public`. Report counts. Attendees of those Events are unaffected.
+  > - P3s: fix the publish-limit trigger (insert already-published personal Event must not FK-fail; count it toward the monthly 10); add block label / `section_key` to the my-tickets read for block-only orders (OQ-D20R1-9); correct the task record's description of the two-sitting proof (REVIEW-144 found the first sitting completed and the resume re-ran five parts with identical results — write what happened). The 9 stub-vs-215 mismatches are **not** fixed server-side; they go to D-21 as a list copied into the record.
+  > - P4 notes (11): apply the trivial ones within budget; list the rest as OQ carry.
+
+- Ratings: R144-ADDR → **P1** (D-ADDR-LEAK-1, a privacy control); R144-GATE → repaired by **D-GATE-1** (the gate becomes a setting; the client header and the 6 remaining retired calls → D-21); R144-STUB → D-21 (no server change; the 9 mismatches copied into the P9-R13-R1 record); R144-TICKETS, R144-PUBLOG, R144-PROOFREC → P3, repaired in P9-R13-R1; OQ-P9R13-3 → **D-ADDR-BACKFILL-1**; R144-DISTRICT → D-ADDR-LEAK-1 (addendum); R144-CARD → D-HOST-PRIVACY-1 section 2 (addendum); the other P4s: trivial ones applied within budget, the rest carried as OQ. PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-GATE-1 (Owner ruling; P9 track; 2026-11-10; recorded 2026-11-10T14:42:42.000Z by JF027-P9-R13-R1 step 0)
+
+- Source: C:/dev/jf-briefs/P9-R13-R1.md (SHA-256 729C97C17A6DDC1EEA62488297C0DB73321A98348B93DE7BD41289A9DE82E4A3; copy in the task evidence JF-CLOSE-027/p9-r13-r1-20261110/logs/), verbatim:
+  > - **D-GATE-1**: the minimum-client gate becomes a setting: `platform_settings_v1.min_client_build` (integer, **default NULL = gate off**). While NULL, the 18 retired task RPCs and `prepare_v1` keep working as deprecated shims (their 214′ behaviour; the new 212 engine untouched) and a missing `x-client-build` header is **not** an error. When set to N, calls with header < N or missing header get `UPGRADE_REQUIRED`. Setting write = Ops/service role only; change audited. Shims are removed in 216 after build 42 is on the stores. Client fixes (header + removing the 6 remaining retired calls) go to D-21, not here.
+
+- Applied by P9-R13-R1 (215 amended in place, 215′): platform_settings_v1.min_client_build nullable (NULL = off), ops_set_min_client_build_v1 (MFA Ops / service role, audited); the 19 retired RPCs are their 214′ bodies after the gate call. PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-ADDR-LEAK-1 (Owner ruling, P1; P9 track; 2026-11-10; recorded 2026-11-10T14:42:42.000Z by JF027-P9-R13-R1 step 0; the R144-DISTRICT sentence also recorded earlier by JF027-REVIEW-143-R1)
+
+- Source: C:/dev/jf-briefs/P9-R13-R1.md (SHA-256 729C97C17A6DDC1EEA62488297C0DB73321A98348B93DE7BD41289A9DE82E4A3; copy in the task evidence JF-CLOSE-027/p9-r13-r1-20261110/logs/), verbatim:
+  > - **D-ADDR-LEAK-1 (P1)**: for Events with `address_visibility = attendees`, every read that a non-attendee can reach returns **no street / house number**, coordinates rounded to the district centroid (or omitted when none), `address_masked = true`, district + city shown. Scope: `get_home_feed_events_v3`, `_v4`, `get_event_share`, plus any other read you find by grepping for the address/location columns (list them all in the record). Attendees (ticket/RSVP holders), the Host, team members and Ops see the full address. Negative suite rows for every read.
+- Addendum (the Owner rulings addendum sent in the JF027-P9-R13-R1 session on 2026-11-10, recorded here under D-ADDR-LEAK-1 as asked), verbatim:
+  > R144-DISTRICT → the masked view shows district + city (never street/number); coordinates = district centroid.
+
+- Applied by P9-R13-R1 (215′): every client read of an attendee-only address masks it for a non-attendee (the reads listed in the P9-R13-R1 record); the direct table read of public.events (RLS rows, all columns) is not maskable by the server without breaking build 40 / the build-41 candidate (record OQ). PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-ADDR-BACKFILL-1 (Owner ruling; P9 track; 2026-11-10; recorded 2026-11-10T14:42:42.000Z by JF027-P9-R13-R1 step 0)
+
+- Source: C:/dev/jf-briefs/P9-R13-R1.md (SHA-256 729C97C17A6DDC1EEA62488297C0DB73321A98348B93DE7BD41289A9DE82E4A3; copy in the task evidence JF-CLOSE-027/p9-r13-r1-20261110/logs/), verbatim:
+  > - **D-ADDR-BACKFILL-1 (OQ-P9R13-3)**: pre-215 **personal** Events (non-Host creator) are backfilled to `attendees`; Host/business Events keep `public`. Report counts. Attendees of those Events are unaffected.
+
+- Closes OQ-P9R13-3. Applied by P9-R13-R1 (215′, first apply; counts in the NOTICE JF027P9215_ADDRESS_BACKFILL and the record). PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-HOST-PRIVACY-1 section 2 (Owner ruling; D / P9 tracks; 2026-11-10; re-sent in the JF027-P9-R13-R1 session, recorded 2026-11-10T14:42:42.000Z by JF027-P9-R13-R1 step 0; first recorded by JF027-REVIEW-143-R1)
+
+- Source: the Owner rulings addendum sent in the JF027-P9-R13-R1 session on 2026-11-10, verbatim (unchanged from the text recorded by REVIEW-143-R1):
+  > R144-CARD → the private Host limited card keeps name, avatar, username/slug (link target), follower count and the follow state; rating, Events, members and description are hidden.
+
+- Applied by P9-R13-R1 (215′): _host_limited_card_v1 without the rating; name, avatar, slug, follower count and follow state kept. PRODUCTION NOT_APPLIED for migrations 121–215.

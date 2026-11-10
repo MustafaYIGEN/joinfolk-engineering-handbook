@@ -6555,3 +6555,16 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Findings P1 0 / P2 0 / P3 0 / P4 5 (OQ-SPWR6R2-1 / -2 carried; notes). S-PW node -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE, pointer S-PW-R6-ACCEPT. Track / global pointers, execution checkpoint, accepted heads, G6, task statuses unchanged. No Owner acceptance.
 - S-PW node -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE, pointer S-PW-R6-ACCEPT. Track / global pointers, execution checkpoint, accepted heads, G6, task statuses unchanged. No Owner acceptance.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145r2-20261110/TASK_RECORD_JF027_REVIEW_145_R2.md (SHA-256 EA000254DFB0863B36EEB0A6E0E6D0474F489AB9DFF684B91916C26B299CF915). PRODUCTION NOT_APPLIED for migrations 121–215.
+
+# HANDOFF - JF-CLOSE-027 S-PW-R6-ACCEPT recorded (S-PW track, Web; 2026-11-10; by OPS-WEB-1 step 0)
+
+- Owner accepted S-PW-R6 at Web spw-r6 ec2d99d (c416bb8b + 12) on REVIEW-145-R2 PASS; carried: P9-R14 (Event slug, profile state read, Host-list/Event-read parity), S-PW-R7a (OQ-SPWR6R2-1/-2, English date format, Analitik edge); 135-R1 dropped.
+- D-EVIDENCE-PII-2 recorded (minors' faces blurred in evidence screenshots before the manifest).
+- S-PW node -> ACCEPTED (Owner) · ec2d99d, pointer OPS-WEB-1. Track / global pointers, execution checkpoint, G6, task statuses unchanged. Local tag spw-r6-accept. PRODUCTION NOT_APPLIED for migrations 121–215.
+
+# HANDOFF - JF-CLOSE-027 OPS-WEB-1 DEPLOYED (S-PW track, Web; 2026-11-10)
+
+- join-folk.com public site live from Web spw-r6 ec2d99d: Pages joinfolk-web 5fb8732f; router 34571ecf -> 4f7385a1 (D-ROUTER-PIN-1, worker byte-identical), go-live 2026-11-10T14:46:16Z; legal redirect 3/3; prod smoke 12/12; rollback = versions deploy 34571ecf@100%.
+- Dashboard NOT deployed (Owner "go web only"): the ec2d99d dashboard calls 55 RPCs absent on production; app.join-folk.com stays d591e4e9; preview alias ops-web-1.joinfolk-dashboard-live.pages.dev.
+- OPS-WEB-PREVIEW-1: project joinfolk-web-preview (staging env, banner commit abed4cf on spw-r6, deployment 078c5edf); preview.join-folk.com attached but pending: the token cannot write DNS (Owner adds the CNAME); X-Robots-Tag missing on Functions routes (robots.txt Disallow: / present).
+- S-PW node -> DEPLOYED, pointer S-PW-R7a. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-1-20261110/TASK_RECORD_JF027_OPS_WEB_1.md (SHA-256 2B69912AA064CA4D8FF95CA79C8A23F149D3925F754924C147562D28767EC397). PRODUCTION NOT_APPLIED for migrations 121–215.
