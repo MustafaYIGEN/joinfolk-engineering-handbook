@@ -87382,6 +87382,26 @@
         "BRIDGE_P9_R13_R1.txt": "the bridge, kept in the evidence folder"
       },
       "limitations": "implementer self-check; review 144-R1 follows; local disposable container only (p9r13r1-db 127.0.0.1:59627, re-created fresh for the proof); the battery a declared 33 % sample (R1); no Edge Function changed (dry-run only); no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–215"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-REVIEW144R1-20261110",
+      "class": "INDEPENDENT_REVIEW+INTEGRITY_SEALED_MANIFESTS+SNAPSHOT_214_RESTORED_215P+FAILS_BEFORE_DF209FF4_215+IDEMPOTENCY+DRIFT_PLANTS_BODY_ACL+PREREQUISITE+STORAGE74_PATH+PREIMAGE_C_VENDOR_PLANTS+CONTROLS_PUBLIC_JF_RLS+FULL_V4_CHAIN_REAPPLY_C214_C215+INVENTORY_DIFF_O215_S215+SUITES_FAILS_BEFORE+SAMPLED_BATTERY_44_95+028E_AFTER_OPERATOR_STEPS+LOCK_SET+EDGE_DRY_RUN+CONTRACTS+GATE_MATRIX_OWN_FIXTURE+ADDRESS_MATRIX_OWN_FIXTURE+CLIENT_FUNCTION_SWEEP_606+STATIC_RESULT_COLUMN_AUDIT+LEAK_REPRO+BACKFILL_OWN_PRE215_EVENTS+PUBLISH_LIMIT+MY_TICKETS_BLOCK+LIMITED_CARD+HOLD_RACE_TWO_SESSIONS+CLIENT_REACH_GREP+LEDGER_DIFF",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review144r1-20261110/TASK_RECORD_JF027_REVIEW_144_R1.md",
+      "sha256": "F9DD31D1F0895B74ABC7A80F919319C532F2CE0B50B57CD6BC6AF06C2DC12703",
+      "observed_at": "2026-11-10T16:43:47.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review144r1-20261110/scripts (h/lib.sh, integrity_r144r1.sh, proof_r144r1.sh, battery_r144r1.sh, battery2_r144r1.sh, inv_diff_r144r1.sh, suite_rows_r144r1.py, probe_setup_r144r1.sh, run_fixture_r144r1.sh, gate_run_r144r1.sh, sweep_gen_r144r1.py, sweep_run_r144r1.sh, addr_audit_r144r1.py, addr_matrix_table.py, backfill_run_r144r1.sh, race_r144r1.sh, port_ledger_r144r1.py, ledger_review144r1.py; restore208.sh / lockset.sh / operator_steps_local.sh / fn_changed.py copied from review 144, declared) + fixtures/ (r144r1_*.sql); the Platform tools chain.sh / apply_022s_migration.sh / 028E from the 254460c5 archive; ledger_review144r1.py --dry-run first; logs under C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review144r1-20261110/out",
+      "exit_code": 0,
+      "scope": "JF027-P9-R13 after P9-R13-R1 at Platform p9-r10 254460c5; own disposable stacks r144r1-db / r144r1-probe (removed with their volumes); files from git archive (C:/dev/jf-review-144-R1/src and /base, removed at the end; the p9-r10 worktree read-only); Mobile d10-mobile c952fca and d12-mobile a7d962f read-only (git grep)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_144_R1.md": "641277DD3B538C9FEEAEF3E6EBDAB0A560580783F144441867973412065BC747",
+        "VERDICT_R144R1.json": "CB9750D3119387123C6CAE27763185236B1C4489B33D2059481B6AE96F2A4FCC",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "AI-session review; the sweep calls every client function with heuristic arguments (225 calls reached a sentinel Event across 35 functions) - complemented by the static result-column audit; the paid path not exercised (R144-PAID carried)"
     }
   ],
   "source_references": [
@@ -87873,8 +87893,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R13_R1_IMPLEMENTED_REVIEW_144_R1_NEXT_P_254460c5",
-  "updated_at": "2026-11-10T15:44:41.000Z",
+  "execution_checkpoint": "JF027_P9_R13_REVIEW144R1_REPAIR_REQUIRED_P_254460c5",
+  "updated_at": "2026-11-10T16:43:47.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -88357,5 +88377,7 @@
   "updated_at_before_20261110_review145r2": "2026-11-10T14:04:01.000Z",
   "updated_at_before_20261110_opsweb1": "2026-11-10T14:22:47.000Z",
   "updated_at_before_20261110_p9r13r1": "2026-11-10T14:58:29.000Z",
-  "execution_checkpoint_before_20261110_p9r13r1": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4"
+  "execution_checkpoint_before_20261110_p9r13r1": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4",
+  "updated_at_before_20261110_review144r1": "2026-11-10T15:44:41.000Z",
+  "execution_checkpoint_before_20261110_review144r1": "JF027_P9_R13_R1_IMPLEMENTED_REVIEW_144_R1_NEXT_P_254460c5"
 }

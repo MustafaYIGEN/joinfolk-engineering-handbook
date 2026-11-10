@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-10T15:44:41.000Z",
+  "updated_at": "2026-11-10T16:43:47.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35179,6 +35179,13 @@
           "status": "OPEN",
           "reason": "JF027-P9-R13-R1 (P9 track, implementer: the repairs to migration 215 after review 144 - D-GATE-1, D-ADDR-LEAK-1 (P1), D-ADDR-BACKFILL-1, D-HOST-PRIVACY-1 section 2, the P3s and P4s) at Platform p9-r10 254460c5 (df209ff4 + 3 commits, 0 sub-agents, no live key used); 215 amended in place -> 215′ 50A7CD12 (applied nowhere); 207 - 214 frozen; counted once at 254460c5 (fresh container; out/proof_254460c5/ALL.txt 2026-11-10T15:04:59Z -> 15:40:45Z, one sitting): 214 snapshot -> 215' POSTIMAGE_OK (COMMITTED 8,273 ms; backfill 450 personal -> attendees, 162 Host / system public; the gate NULL = off); re-run blocked, REAPPLY ok, catalogue unchanged; drift refused; Storage-74 path 211 -> 212 -> 213 -> 214 -> 215' POSTIMAGE_OK (8,251 ms); 215' on the 213 snapshot refused; plants storage / realtime / vendor_x / pgmq_public applied (VENDOR_INFO), public / jf_rls refused (UNLISTED_HIT); 215 suite 99/99 on s215 and t215, 78/21 on the df209ff4 215 (18/18 new + 3/3 changed rows fail, the other 78 pass), 1/30 on 214; 214 78/78, 213 255/255; hold race PASS; chain 0->215' 171/0/0, reapplied 171, c215 = s215 EQUAL; grants PUBLIC 0 / anon 60 / authenticated 628 (added 5, removed 1 = the 2-argument address writer, grant changed 0, body changed 43); battery sample 32/95 (33 %), 0 regressions against P9-R13's counted battery; 028E c215 / s215 141 / 131 PASS 0 FAIL after the operator steps (state:215 PASS), s214 PRE_215; lock set 63 = P9-R13's; Edge none changed, dry-run 14/14; contracts 1538 / 1530 (the 3 pre-existing); 17 declared deviations; P9 node +p9-r13-r1 IMPLEMENTED · awaiting review 144-R1, node pointer REVIEW-144-R1 (binds 254460c5); track, global, S and D pointers, G6, accepted heads and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–215.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r13-r1-20261110/TASK_RECORD_JF027_P9_R13_R1.md"
+        },
+        {
+          "at": "2026-11-10T16:43:47.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Focused re-review 144-R1 of JF027-P9-R13 after P9-R13-R1 (Platform p9-r10 254460c5, migration 215-prime 50A7CD12): REPAIR_REQUIRED. P1 1 / P2 0 / P3 0 / P4 4: R144R1-01 (P1) get_rising_events_v2 and get_discover_events_v3 (anon + authenticated) still return the street and the exact point of attendee-only Events to non-attendees and anon (the Discover Rising / discover reads of build 40 and of the build-41 candidate); every read the implementer lists is masked (314 cells, 0 leak / 0 overmask), the gate matrix holds (no bypass), backfill 450 / 162, publish limit, my-tickets label, the limited card and the seat-map race hold; chain 171/0, suite 99/99 and 78/21 before, grants 0/60/628 (+5/-1) P9 -> REPAIR_REQUIRED; P9 node pointer -> P9-R13-R2; track and global pointers unchanged; JF-CLOSE-015 unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-215.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review144r1-20261110/TASK_RECORD_JF027_REVIEW_144_R1.md"
         }
       ],
       "execution_subgates": [
@@ -59620,9 +59627,9 @@
         "pointer_rule_20261028_records_3": "node pointer -> STORE-READY (the next packet on the D-13 head); track pointers unchanged (D-LEDGER-POINTERS-1: acceptances move the node pointer only)"
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1",
-        "status": "IMPLEMENTED · awaiting review 144-R1",
-        "pointer": "REVIEW-144-R1",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "P9-R13-R2",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -60703,6 +60710,21 @@
           "next": "REVIEW-144-R1",
           "see": "p9_r13_r1_implemented_20261110_p9r13r1",
           "note": "migration 215 amended in place -> 215′ 50A7CD12 (applied nowhere); review 144-R1 binds 254460c5; platform_accepted_head unchanged (d3f663e2)"
+        },
+        "node_before_20261110_review144r1": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1",
+        "status_before_20261110_review144r1": "IMPLEMENTED · awaiting review 144-R1",
+        "pointer_before_20261110_review144r1": "REVIEW-144-R1",
+        "reviewed_in_review144r1_20261110_review144r1": {
+          "at": "2026-11-10T16:43:47.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R144R1-01"
+          ],
+          "p3": [],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review144r1-20261110/TASK_RECORD_JF027_REVIEW_144_R1.md",
+          "report_sha256": "F9DD31D1F0895B74ABC7A80F919319C532F2CE0B50B57CD6BC6AF06C2DC12703",
+          "next": "P9-R13-R2",
+          "see": "p9_independent_review144r1_20261110_review144r1"
         }
       },
       "s_de_d_20261024_records_1": {
@@ -73930,8 +73952,8 @@
         "date": "2026-11-10",
         "packet": "JF027-P9-R13-R1 (P9 track; implementer; 215 amended in place after review 144: D-GATE-1, D-ADDR-LEAK-1, D-ADDR-BACKFILL-1, D-HOST-PRIVACY-1 section 2, P3 / P4)",
         "node": "+p9-r13-r1",
-        "status": "IMPLEMENTED · awaiting review 144-R1",
-        "pointer": "REVIEW-144-R1",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "P9-R13-R2",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r13-r1-20261110/logs/P9-R13-R1.md (sha256 729C97C17A6DDC1EEA62488297C0DB73321A98348B93DE7BD41289A9DE82E4A3)",
         "input": "P9-R13-R1.md (+ the Owner rulings addendum of the session: R144-DISTRICT, R144-CARD); review144-20261110 FINDINGS_144.md, TASK_RECORD_JF027_REVIEW_144.md, VERDICT_R144.json; the P9-R13 record and brief; D-SEATMAP-2-DESIGN.md; RULINGS-20261106.md",
@@ -74010,7 +74032,108 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged (platform_accepted_head d3f663e2)",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121–215"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–215",
+        "status_before_20261110_review144r1": "IMPLEMENTED · awaiting review 144-R1",
+        "pointer_before_20261110_review144r1": "REVIEW-144-R1"
+      },
+      "p9_independent_review144r1_20261110_review144r1": {
+        "at": "2026-11-10T16:43:47.000Z",
+        "date": "2026-11-10",
+        "packet": "JF027-REVIEW-144-R1 (P9 track; focused independent re-review of JF027-P9-R13 after JF027-P9-R13-R1 = migration 215 amended in place -> 215-prime 50A7CD12; 207 - 214 frozen)",
+        "node": "+review-144-r1",
+        "review": "focused re-review 144-R1 at Platform p9-r10 254460c5 (df209ff4 + 3, no merges): own stacks r144r1-db (127.0.0.1:59890, counted proof) / r144r1-probe (127.0.0.1:59891, fixtures); files from git archive 254460c5 / df209ff4 (the worktree read-only); counted proof once (proof_r144r1.sh): P9-R13 214 dump -> o215 (the df209ff4 215 file) / s215 (runbook 215-prime first apply, re-run blocked, REAPPLY), own drifts refused, 213 snapshot refused, Storage-74 path 211 -> 215-prime (t215), own D-PREIMAGE-1 plants, suites 215 / 214 / 213, chain Baseline V4 -> 214 -> 215-prime --reapply in one database (c214 / c215), inventory o215 -> s215 (+5 / -1), battery 44 / 95 c214 vs c215, 028E, lock set, Edge dry-run, contracts; own fixtures: the gate matrix (214-prime vs 215-prime diff, set / unset / audit), the address matrix (29 signatures x actors, 314 cells) + a dynamic sweep of all 606 client functions (5,088 calls) + a static result-column audit, the P1 repro, the backfill (snapshot + own pre-215 Events through the runbook), the publish limit, my-tickets (seated / block-only orders), the limited card, the two-session hold race, plan / best-available smoke",
+        "brief": "C:/dev/jf-briefs/REVIEW-144-R1.md (sha256 35A8983D275A9A75539C2AAF9CF205879F7A54AE0EC07C82791AD27B4562AE1E)",
+        "record_reviewed": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r13-r1-20261110/TASK_RECORD_JF027_P9_R13_R1.md (sha256 4BA12D2449AEE458BF8C945273F066E861AE9AA2E35056E3831A69E23B384E8E)",
+        "record_evidence_sha256": "736DDB2ED133BE584ECA8B15107D1444F17BA9D40A18EE3743794283B3B94208 (p9-r13-r1-20261110/SHA256_EVIDENCE.txt; 2,087 / 2,087 entries verified; the sealed P9-R13 manifest 2,598 / 2,598 incl. logs/SHA_SYNC.tsv)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review144r1-20261110/TASK_RECORD_JF027_REVIEW_144_R1.md",
+        "report_sha256": "F9DD31D1F0895B74ABC7A80F919319C532F2CE0B50B57CD6BC6AF06C2DC12703",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review144r1-20261110/FINDINGS_144_R1.md",
+        "findings_sha256": "641277DD3B538C9FEEAEF3E6EBDAB0A560580783F144441867973412065BC747",
+        "verdict_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review144r1-20261110/VERDICT_R144R1.json",
+        "verdict_sha256": "CB9750D3119387123C6CAE27763185236B1C4489B33D2059481B6AE96F2A4FCC",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review144r1-20261110",
+        "reviewer": "clean AI session (CLEAN: no prior context), not the author of P9-R13 or P9-R13-R1; 0 sub-agents (D-SUBAGENT-LIMIT); procedural AI-session independence, not an external professional audit",
+        "bound": "Platform p9-r10 254460c58fe0bbfac3927edb00ebf87b352482d6 (df209ff4 + 3); migration 215' 20270304120000_p9_r13_seatmap_v2.sql LF SHA-256 50A7CD12E5CF8CC82D94530F8CB005A8A742A46C32B3105F06A6CEF66CA1E696",
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R144R1-01"
+        ],
+        "items": {
+          "integrity": "yes: head 254460c5 = df209ff4 + 3, 0 merges, clean, not pushed; 207-214 identical (214 4B05A5C4); 215' 50A7CD12; P9-R13 sealed manifest 2598/2598 incl. SHA_SYNC.tsv D8C7887A; R1 manifest 2087/2087; ledger +p9-r13-r1 -> REVIEW-144-R1; snapshot 09621ba ledger files only; DECISIONS verbatim",
+          "chain": "0 -> 215' 171 / 0 stops / 0 warnings, reapplied 171; c215 = s215 (functions, ACL, secdef, proconfig; settings shape; gate NULL)",
+          "suite": "99/99 on s215 and t215; df209ff4 215 78/21 (the 21 = 18 new + D3 / K1 / Z1)",
+          "battery": "44/95 sampled (26 + 18), 27 row-producing; 0 regressions c214 -> c215",
+          "grants": "PUBLIC 0 / anon 60 / authenticated 628; +5 (_event_address_masked_v1, _event_location_label_v1, _event_row_address_masked_v1, ops_set_min_client_build_v1, set_event_address_visibility_v1 5-arg) / -1 (set_event_address_visibility_v1(uuid,text)); each in section 215'",
+          "gate_matrix": "yes (NULL = 214' for missing / 40 / 41 / garbage, 88/88; at 41 76/76; Host refused; audited; engine unaffected)",
+          "address_reads": "the implementer's reads in the matrix: 29 signatures (28 names) x actors x Events = 314 cells, 0 leak / 0 overmask; the dynamic sweep: all 606 callable client functions x (non-attendee, stranger, anon) x 4 Events = 5,088 calls, street / point hits only in get_rising_events_v2 and get_discover_events_v3 -> leaks 2 reads (R144R1-01)",
+          "table_path_ruled": "yes (D-ADDR-LEAK-1 section 2; documented in docs section 215' and the record)",
+          "backfill": "450 personal -> attendees / 162 Host or system public (own classification = NOTICE); own pre-215 Events: attendees full, stranger / anon masked",
+          "publish_limit": "yes (insert-born-published counted, no FK error; 11th refused by insert and by update)",
+          "my_tickets": "yes (block label; section_key NULL: R144R1-02); seated rows unchanged",
+          "card": "yes (name, avatar, slug, follower count, follow state; no rating / Events / members / description)",
+          "hold_race": "yes (2,232 ms wait then SEAT_TAKEN + clean alternative; 6/6 one winner)"
+        },
+        "findings": [
+          {
+            "id": "R144R1-01",
+            "proposed_rating": "P1",
+            "title": "get_rising_events_v2(integer,text) and get_discover_events_v3(integer) (SECURITY DEFINER, anon + authenticated) return location_name / lat / lng / location_lat / location_lng of attendee-only Events unmasked to non-attendees and anon; called by build 40 c952fca and the build-41 candidate a7d962f (lib/feed.v2.ts, Discover Rising); not in the P9-R13-R1 read list; the only 2 of 606 client functions the reviewer's sweep finds leaking on 215'",
+            "route": "P9-R13-R2 (row mask in both bodies + N-rows; catalogue-wide check by result columns)"
+          },
+          {
+            "id": "R144R1-02",
+            "proposed_rating": "P4",
+            "title": "get_my_tickets_v3 names the block of a v2 block-only order (section_label / seat_label), but section_key is NULL for v2 area orders (the v1 key column; the area id is not in the read)",
+            "route": "D-21 note; P9-R14 if the client needs the area id"
+          },
+          {
+            "id": "R144R1-03",
+            "proposed_rating": "P4",
+            "title": "17 of the reviewer's first 26 sampled behaviour suites print no row on c214 nor c215 (stale fixtures, identical on both states); 18 row-producing suites added",
+            "route": "suite maintenance task"
+          },
+          {
+            "id": "R144R1-04",
+            "proposed_rating": "P4",
+            "title": "30 scripts/gen/__pycache__/*.pyc files in each of the P9-R13 and P9-R13-R1 evidence folders are not in their manifests (manifests themselves verify 0 failures)",
+            "route": "evidence hygiene note"
+          },
+          {
+            "id": "R144R1-05",
+            "proposed_rating": "P4",
+            "title": "'grant changed 0' holds for the ACLs, but 12 shims also change proconfig back to their 214' search_path (equal to s214), unstated",
+            "route": "note"
+          }
+        ],
+        "totals": {
+          "P1": 1,
+          "P2": 0,
+          "P3": 0,
+          "P4": 4
+        },
+        "open_questions": [],
+        "answers_to_record_oqs": {
+          "OQ-P9R13R1-2": "ruled by the Owner for this review: D-ADDR-LEAK-1 section 2 (the direct events table read is an accepted interim gap; D-21 moves the clients to RPC reads, 216 revokes the columns); verified recorded in the record and docs section 215' (DECISIONS.md: recorded by this review's ledger step)",
+          "OQ-P9R13R1-3": "ruled: no district data yet -> city only (accepted); the 5-argument writer sets a district + centroid (verified A0.1 / e2)"
+        },
+        "deviations_of_this_review": [
+          "R144R1-DEV-1 proof part I joined the 5-column inventories with wrong column offsets (body / grant compares void in PROOF_I.txt); recomputed from the counted INV files (scripts/inv_diff_r144r1.sh, PROOF_I_recomputed.txt); added / removed / totals unaffected",
+          "R144R1-DEV-2 battery sample extended with 18 row-producing suites (B2, scripts/battery2_r144r1.sh) after the counted proof, on its c214 / c215 databases, because 17 of the first 26 printed no row",
+          "R144R1-DEV-3 reviewer fixtures iterated on disposable clones of the probe container (out/*_try*.txt kept; final runs named *_final / *_215p / *_df209ff4)",
+          "R144R1-DEV-4 the backfill pre-215 seed removes the reviewer's own helper functions before the runbook (215''s D-PREIMAGE-1 guard refused them: UNLISTED_HIT, first attempt in out/backfill was re-run)",
+          "R144R1-DEV-5 own staging dumps restored locally only (OPS-211 Storage-74 dump; contents never printed); D-MACHINE-IDLE-2: no emulator packet ran"
+        ],
+        "stacks": "r144r1-db (127.0.0.1:59890, the counted proof) and r144r1-probe (127.0.0.1:59891, the reviewer fixtures), local disposable Postgres, removed with docker rm -f -v (0 containers / 0 volumes after); no hosted project touched (production and staging never targets); no other session container existed; D-MACHINE-IDLE-2 (no emulator packet ran)",
+        "item_states": {
+          "P9": "REPAIR_REQUIRED"
+        },
+        "track_pointers": "unchanged (AE, S, D, global)",
+        "jf_close_015": "unchanged",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-215",
+        "jf027_verified": false
       }
     },
     {
@@ -153519,7 +153642,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P9_R13_R1_IMPLEMENTED_REVIEW_144_R1_NEXT_P_254460c5",
+  "execution_checkpoint": "JF027_P9_R13_REVIEW144R1_REPAIR_REQUIRED_P_254460c5",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -159036,6 +159159,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (P9-R13-R1 brief; D-R144-RATINGS, D-GATE-1, D-ADDR-LEAK-1, D-ADDR-BACKFILL-1, D-HOST-PRIVACY-1 section 2; D-UNATTENDED-1; 0 sub-agents)",
       "reason": "JF027-P9-R13-R1 (P9 track, implementer: the repairs to migration 215 after review 144 - D-GATE-1, D-ADDR-LEAK-1 (P1), D-ADDR-BACKFILL-1, D-HOST-PRIVACY-1 section 2, the P3s and P4s) at Platform p9-r10 254460c5 (df209ff4 + 3 commits, 0 sub-agents, no live key used); 215 amended in place -> 215′ 50A7CD12 (applied nowhere); 207 - 214 frozen; counted once at 254460c5 (fresh container; out/proof_254460c5/ALL.txt 2026-11-10T15:04:59Z -> 15:40:45Z, one sitting): 214 snapshot -> 215' POSTIMAGE_OK (COMMITTED 8,273 ms; backfill 450 personal -> attendees, 162 Host / system public; the gate NULL = off); re-run blocked, REAPPLY ok, catalogue unchanged; drift refused; Storage-74 path 211 -> 212 -> 213 -> 214 -> 215' POSTIMAGE_OK (8,251 ms); 215' on the 213 snapshot refused; plants storage / realtime / vendor_x / pgmq_public applied (VENDOR_INFO), public / jf_rls refused (UNLISTED_HIT); 215 suite 99/99 on s215 and t215, 78/21 on the df209ff4 215 (18/18 new + 3/3 changed rows fail, the other 78 pass), 1/30 on 214; 214 78/78, 213 255/255; hold race PASS; chain 0->215' 171/0/0, reapplied 171, c215 = s215 EQUAL; grants PUBLIC 0 / anon 60 / authenticated 628 (added 5, removed 1 = the 2-argument address writer, grant changed 0, body changed 43); battery sample 32/95 (33 %), 0 regressions against P9-R13's counted battery; 028E c215 / s215 141 / 131 PASS 0 FAIL after the operator steps (state:215 PASS), s214 PRE_215; lock set 63 = P9-R13's; Edge none changed, dry-run 14/14; contracts 1538 / 1530 (the 3 pre-existing); 17 declared deviations; P9 node +p9-r13-r1 IMPLEMENTED · awaiting review 144-R1, node pointer REVIEW-144-R1 (binds 254460c5); track, global, S and D pointers, G6, accepted heads and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–215."
+    },
+    {
+      "at": "2026-11-10T16:43:47.000Z",
+      "kind": "JF027_P9_REVIEW144R1_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 144-R1 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-144-R1 verdict REPAIR_REQUIRED on JF027-P9-R13 after P9-R13-R1 (Platform p9-r10 254460c5) and the brief Owner rulings D-R144R1-RULINGS (DECISIONS.md); the P9 node only (D-LEDGER-POINTERS-1), track / global pointers kept; JF-CLOSE-015 untouched; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-215."
     }
   ],
   "delegated_decision_policy": {
@@ -183752,6 +183885,41 @@
       "track": "S",
       "note": "deploy note, not an Owner decision; Owner gate answers recorded in the record",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-1-20261110/TASK_RECORD_JF027_OPS_WEB_1.md"
+    },
+    {
+      "id": "D-027-P9-REVIEW144R1",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-11-10T16:43:47.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "P9",
+      "findings": [
+        {
+          "id": "R144R1-01",
+          "proposed_rating": "P1",
+          "title": "get_rising_events_v2(integer,text) and get_discover_events_v3(integer) (SECURITY DEFINER, anon + authenticated) return location_name / lat / lng / location_lat / location_lng of attendee-only Events unmasked to non-attendees and anon; called by build 40 c952fca and the build-41 candidate a7d962f (lib/feed.v2.ts, Discover Rising); not in the P9-R13-R1 read list; the only 2 of 606 client functions the reviewer's sweep finds leaking on 215'"
+        },
+        {
+          "id": "R144R1-02",
+          "proposed_rating": "P4",
+          "title": "get_my_tickets_v3 names the block of a v2 block-only order (section_label / seat_label), but section_key is NULL for v2 area orders (the v1 key column; the area id is not in the read)"
+        },
+        {
+          "id": "R144R1-03",
+          "proposed_rating": "P4",
+          "title": "17 of the reviewer's first 26 sampled behaviour suites print no row on c214 nor c215 (stale fixtures, identical on both states); 18 row-producing suites added"
+        },
+        {
+          "id": "R144R1-04",
+          "proposed_rating": "P4",
+          "title": "30 scripts/gen/__pycache__/*.pyc files in each of the P9-R13 and P9-R13-R1 evidence folders are not in their manifests (manifests themselves verify 0 failures)"
+        },
+        {
+          "id": "R144R1-05",
+          "proposed_rating": "P4",
+          "title": "'grant changed 0' holds for the ACLs, but 12 shims also change proconfig back to their 214' search_path (equal to s214), unstated"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review144r1-20261110/TASK_RECORD_JF027_REVIEW_144_R1.md"
     }
   ],
   "scope_dispositions": [
@@ -183847,7 +184015,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r13-r1-20261110/TASK_RECORD_JF027_P9_R13_R1.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review144r1-20261110/TASK_RECORD_JF027_REVIEW_144_R1.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -294491,6 +294659,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "P9-R13-R1 amended migration 215 in place (215′ 50A7CD12) at Platform p9-r10 254460c5 (IMPLEMENTED · awaiting review 144-R1); P9 node pointer REVIEW-144-R1 (binds 254460c5); track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r13-r1-20261110/TASK_RECORD_JF027_P9_R13_R1.md"
+    },
+    {
+      "at": "2026-11-10T16:43:47.000Z",
+      "previous": "JF027_P9_R13_R1_IMPLEMENTED_REVIEW_144_R1_NEXT_P_254460c5",
+      "current": "JF027_P9_R13_REVIEW144R1_REPAIR_REQUIRED_P_254460c5",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 144-R1 of JF027-P9-R13 after P9-R13-R1 at Platform p9-r10 254460c5: REPAIR_REQUIRED; P9 node pointer P9-R13-R2; track / global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review144r1-20261110/TASK_RECORD_JF027_REVIEW_144_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -313836,5 +314012,8 @@
   "updated_at_before_20261110_opsweb1": "2026-11-10T14:36:02.000Z",
   "execution_checkpoint_before_20261110_p9r13r1": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4",
   "checkpoint_evidence_before_20261110_p9r13r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review144-20261110/INDEPENDENT_REVIEW_144.md",
-  "updated_at_before_20261110_p9r13r1": "2026-11-10T14:58:29.000Z"
+  "updated_at_before_20261110_p9r13r1": "2026-11-10T14:58:29.000Z",
+  "execution_checkpoint_before_20261110_review144r1": "JF027_P9_R13_R1_IMPLEMENTED_REVIEW_144_R1_NEXT_P_254460c5",
+  "checkpoint_evidence_before_20261110_review144r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r13-r1-20261110/TASK_RECORD_JF027_P9_R13_R1.md",
+  "updated_at_before_20261110_review144r1": "2026-11-10T15:44:41.000Z"
 }
