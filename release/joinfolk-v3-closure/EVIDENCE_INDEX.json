@@ -87362,6 +87362,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "dashboard not deployed (production at 120); preview.join-folk.com pending DNS (token scope); X-Robots-Tag only on static preview paths; entity pages stay RC-B; PRODUCTION NOT_APPLIED for migrations 121–215"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R13-R1-20261110",
+      "class": "TASK_RECORD+V4_CHAINS+SNAPSHOT_APPLY+STAGING_DUMP_REHEARSAL+028E+BEHAVIOUR+FUNCTION_TESTS+CONTRACTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r13-r1-20261110/TASK_RECORD_JF027_P9_R13_R1.md",
+      "sha256": "4BA12D2449AEE458BF8C945273F066E861AE9AA2E35056E3831A69E23B384E8E",
+      "observed_at": "2026-11-10T15:44:41.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "p9-r13-r1-20261110/scripts: gen/edit_r1_215.py (on the P9-R13 generator inputs, before-copies logs/before_r1/gen) + gen/mk_ddl215.py + gen/gen_p9.py 215 (P9_CONFIG=p9r13_config), regen215.sh, dev_setup_r13r1.sh, edit_suite215_r1.py, runsuite215.sh, edit_superseded_r13r1.py, step0_decisions_r13r1.py, mk_md5_r13r1.py + edit_028e_r13r1.py, sync_lockpin.py, register_215.py --repin, pin_test_215r1.py, pin_docs_215r1.py (+ doc215_r1_section.md), battery_sample_p9.sh (battery_sample_r13r1.txt), proof_r13r1.sh, ledger_p9r13r1.py (--dry-run first), mk_ledger_inputs_r13r1.py, manifest_r13r1.py; ported unchanged from p9-r13-20261109/scripts: gen/gen_p9.py, operator_steps_local.sh, lockset.sh, fn_changed.py, battery_behaviour_p9.sh, restore208.sh, race_seat_215.sh",
+      "exit_code": 0,
+      "scope": "JF027-P9-R13 (Platform p9-r10 254460c5 = df209ff4 + 3 commits; migration 215 and its suite p9_r13_seatmap_v2_v1; the superseded rows; 215 registered; the 215 contract test; 028E state:215; docs/P9_SERVER_CONTRACTS.md section 215)",
+      "verdict": "IMPLEMENTED_AWAITING_REVIEW_144_R1",
+      "files": {
+        "TASK_RECORD_JF027_P9_R13_R1.md (final, all sections)": "4BA12D2449AEE458BF8C945273F066E861AE9AA2E35056E3831A69E23B384E8E",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_P9_R13_R1.txt": "the bridge, kept in the evidence folder"
+      },
+      "limitations": "implementer self-check; review 144-R1 follows; local disposable container only (p9r13r1-db 127.0.0.1:59627, re-created fresh for the proof); the battery a declared 33 % sample (R1); no Edge Function changed (dry-run only); no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–215"
     }
   ],
   "source_references": [
@@ -87853,8 +87873,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4",
-  "updated_at": "2026-11-10T14:58:29.000Z",
+  "execution_checkpoint": "JF027_P9_R13_R1_IMPLEMENTED_REVIEW_144_R1_NEXT_P_254460c5",
+  "updated_at": "2026-11-10T15:44:41.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -88335,5 +88355,7 @@
   "updated_at_before_20261110_review143r1_resume": "2026-11-10T13:18:58.000Z",
   "updated_at_before_20261110_spwr6r2": "2026-11-10T13:59:38.000Z",
   "updated_at_before_20261110_review145r2": "2026-11-10T14:04:01.000Z",
-  "updated_at_before_20261110_opsweb1": "2026-11-10T14:22:47.000Z"
+  "updated_at_before_20261110_opsweb1": "2026-11-10T14:22:47.000Z",
+  "updated_at_before_20261110_p9r13r1": "2026-11-10T14:58:29.000Z",
+  "execution_checkpoint_before_20261110_p9r13r1": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4"
 }
