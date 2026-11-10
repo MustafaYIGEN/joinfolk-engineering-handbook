@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-10T08:26:00.000Z",
+  "updated_at": "2026-11-10T09:18:43.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35102,6 +35102,13 @@
           "status": "OPEN",
           "reason": "Independent review 144 of JF027-P9-R13 (Platform p9-r10 df209ff4, migration 215 9A098896): REPAIR_REQUIRED. P1 0 / P2 2 (R144-GATE: build 40 reaches 17 of the 18 retired task RPCs and no build sends x-client-build, the build-41 candidate still reaches 6, so OPS-215 breaks the current apps' task surfaces; R144-ADDR: the attendee-only address leaks through get_home_feed_events_v3/v4 and get_event_share, which the current apps call) / P3 4 / P4 11; chain 0->215 171/0/0, inventories c215 = s215 = r215, grants 0/60/627, 215 suite 81/81 (1/28 before), sampled battery 36/95 0 regressions, 028E c215 141/0, lock set 63 = measured, Edge none changed 14/14, contracts 3 pre-existing; seat-map §2 items 1-12 verified on the reviewer's own fixtures (two-session race 10/10); list items 10-16 and 18 verified, 17 partial P9 -> REPAIR_REQUIRED; P9 node pointer -> P9-R13-R1; track and global pointers unchanged; JF-CLOSE-015 unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-215.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review144-20261110/INDEPENDENT_REVIEW_144.md"
+        },
+        {
+          "at": "2026-11-10T09:18:43.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent re-review 143-R1 of the D-20-R1 head (Mobile d12-mobile d12 a7d962f = 068b1d4 + 7 (D-20-R1)): BLOCKED: integrity green (head a7d962f = 068b1d4 + 7, 0 merges, clean, not pushed, frozen, manifest 875/875, record sha = bridge); suite 1621/1621 on a fresh clone; fails-before 16/16 on 068b1d4; tsc 0+0, export v4-only; ESLint growth 0 (55 files); locales 4/4; emoji 0; Alert.alert 0; permissions 37; own release APK 4b97420a != implementer 18ee9761 (identical JS bundle; build-id notes, rnscreens codegen lib, expo-updates stamp); stub remnants none; deviation 9 byte check clean (no P1). Device sections 1-3 (repairs, cold swipe, 77 NOT RUN rows, touched-screen regression 24, reseal 10) NOT RUN: the local 214p world volumes are gone. Findings P1 0 / P2 0 / P3 0 / P4 0.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review143r1-20261110/TASK_RECORD_JF027_REVIEW_143_R1.md"
         }
       ],
       "execution_subgates": [
@@ -72460,8 +72467,8 @@
         "at": "2026-11-10T04:59:00.000Z",
         "date": "2026-11-10",
         "packet": "JF027-D-20-R1 (D track, repair of review 143; one final APK)",
-        "node": "D +d-20-r1",
-        "status": "IMPLEMENTED · D-20-R1 (repair of review 143: R143-11 P2, R143-1/4/6/13 P3, M-150..M-157, P4s, legacy 3; one final APK a7d962f) · awaiting REVIEW-143-R1",
+        "node": "D +d-20-r1 +review-143-r1",
+        "status": "REVIEWED · BLOCKED (review 143-R1: static / suite / fails-before / APK / stub / deviation-9 checks green; the device sections not run - the local 214p world volumes are gone) · resume REVIEW-143-R1 after the Owner rules the stack",
         "pointer": "REVIEW-143-R1",
         "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/D-20-R1.md (sha256 00FE7E5AE76780BCED3D7AEC7CB30498C07E39E4677D543A15386EFD3FB474D1)",
@@ -72522,7 +72529,17 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121-214"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-214",
+        "node_before_20261110_review143r1": "D +d-20-r1",
+        "status_before_20261110_review143r1": "IMPLEMENTED · D-20-R1 (repair of review 143: R143-11 P2, R143-1/4/6/13 P3, M-150..M-157, P4s, legacy 3; one final APK a7d962f) · awaiting REVIEW-143-R1",
+        "reviewed_in_20261110_review143r1": {
+          "at": "2026-11-10T09:18:43.000Z",
+          "verdict": "BLOCKED",
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review143r1-20261110/TASK_RECORD_JF027_REVIEW_143_R1.md",
+          "report_sha256": "891450E6E315DED6D1E2268FED0D257B0A44AF742ABA198E5F6FDD657BAFE7A6",
+          "next": "REVIEW-143-R1",
+          "see": "d_20_independent_review143r1_20261110_review143r1"
+        }
       },
       "p9_independent_review144_20261110_review144": {
         "at": "2026-11-10T08:26:00.000Z",
@@ -72763,6 +72780,94 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-215",
         "jf027_verified": false
+      },
+      "d_20_independent_review143r1_20261110_review143r1": {
+        "at": "2026-11-10T09:18:43.000Z",
+        "date": "2026-11-10",
+        "packet": "JF027-REVIEW-143-R1 (REVIEW track, independent re-review of D-20 after D-20-R1 on Mobile a7d962f; gate for D-20-ACCEPT / BUILD-41)",
+        "node": "D +review-143-r1",
+        "review": "independent re-review of Mobile d12-mobile d12 a7d962f = 068b1d4 + 7 (D-20-R1) (reviewer clones C:/dev/jf-review-143-R1/{a7,b068}, emptied at the end): BLOCKED: integrity green (head a7d962f = 068b1d4 + 7, 0 merges, clean, not pushed, frozen, manifest 875/875, record sha = bridge); suite 1621/1621 on a fresh clone; fails-before 16/16 on 068b1d4; tsc 0+0, export v4-only; ESLint growth 0 (55 files); locales 4/4; emoji 0; Alert.alert 0; permissions 37; own release APK 4b97420a != implementer 18ee9761 (identical JS bundle; build-id notes, rnscreens codegen lib, expo-updates stamp); stub remnants none; deviation 9 byte check clean (no P1). Device sections 1-3 (repairs, cold swipe, 77 NOT RUN rows, touched-screen regression 24, reseal 10) NOT RUN: the local 214p world volumes are gone. Findings P1 0 / P2 0 / P3 0 / P4 0.",
+        "brief": "C:/dev/jf-briefs/REVIEW-143-R1.md (sha256 34DCAE3DA3B7CE80BB7C44156F0E7793B8DF50259306C55C57F4859979BAD026)",
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review143r1-20261110/TASK_RECORD_JF027_REVIEW_143_R1.md",
+        "report_sha256": "891450E6E315DED6D1E2268FED0D257B0A44AF742ABA198E5F6FDD657BAFE7A6",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review143r1-20261110/FINDINGS_143_R1.md",
+        "findings_sha256": "8BB7345F39DE7BF7C4CA815040C89A7D1B55C49CA7C95D9BD0C65980EA020351",
+        "verdict_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review143r1-20261110/VERDICT_R143R1.json",
+        "verdict_sha256": "8F59D552274173FA3F5612AA53B7B3A4D3AC806B4289EFDD1B9019DD1EB61FA1",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review143r1-20261110",
+        "reviewer": "AI session, not the author of D-20 / D-20-R1; 0 sub-agents; procedural AI-session independence, not an external professional audit",
+        "verdict": "BLOCKED",
+        "verdict_reason": "The local 214p world volumes (d20r1-v4db / d20r1-files, kept by D-20-R1; their r143-* sources) are absent from the Docker engine (0 volumes, 0 containers, postgres image only; already empty at review 144 07:45Z); no backup of the d8w world exists. Sections 1-3 need that stack and could not run; no P1 / P2 was found in the parts that ran.",
+        "checks": {
+          "head": "yes",
+          "commits": 7,
+          "merges": 0,
+          "clean_tree": true,
+          "pushed": false,
+          "frozen": "unchanged",
+          "manifest": "875/875",
+          "record_sha256": "1A3BE3A6CEB6CFE946539102CF443CC6E4B618422E01ABA20AD5CD87821DDFA1",
+          "implementer_apk_sha256": "18ee9761942933c6a75bbc29332bc3916748a80f968001b4ced361d8216f3838",
+          "own_apk_sha256": "4b97420a637c6d83921e7d0ac457b44e3bafcbfebe0033867c1ff90c9a1a2643",
+          "own_apk_equal": false,
+          "apk_difference": "JS bundle identical; 8 .so differ in the GNU build-id note only, libreact_codegen_rnscreens.so 8441 bytes, assets/app.manifest id/commitTime",
+          "suite": "1621/1621 (123 files)",
+          "fails_before": "16/16",
+          "tsc": "0+0",
+          "export": "exit 0, publish v4 1 / v3 0",
+          "eslint": "55 files, 1/155 -> 1/155, grew 0",
+          "locales": "4/4 (5906)",
+          "emoji": 0,
+          "alert_alert": 0,
+          "todo_21x": 0,
+          "permissions": 37,
+          "stub_remnants": "none (client calls the proposal-named RPCs = OQ-D20R1-11, D-21 by ruling)",
+          "deviation9_byte_check": "yes, clean (no P1)",
+          "handbook_snapshot_a34ef77": "release/ only (3 files)"
+        },
+        "bridge_fields": {
+          "repairs": "all BLOCKED (not run)",
+          "cold_swipe": "API31 2x10 attempts 0 / reached 0 / switched 0; API36 1x10 0/0/0 (BLOCKED)",
+          "notrun77": "run 0 / pass 0 / fail 0 (77 BLOCKED)",
+          "touched_screen_regression": "0/24 (BLOCKED)",
+          "reseal": "0/10 (BLOCKED)"
+        },
+        "findings": [
+          {
+            "id": "R143R1-B1",
+            "proposed_rating": "BLOCKED (environment, not a product rating)",
+            "title": "the local 214p world volumes are gone - device sections 1-3 not run"
+          }
+        ],
+        "carries": [
+          "D-21: limited card vs D-HOST-PRIVACY-1 section 2 (a7d962f draws the rating, no follower count / username-slug) with the 215 limited:true parse (OQ-D20R1-11)",
+          "D-21: OQ-D20R1-10 thread-bar \"Arkadaş\" header after an accepted request"
+        ],
+        "deviations_of_this_review": [
+          "DEV-R143R1-1 session folder C:/dev/jf-review-143-R1 (the brief: C:/dev/jf-review-143r1; the existing empty folder used)",
+          "DEV-R143R1-2 device sections 1-3 not run (stack volumes absent); no world rebuilt (would be a different object; Owner choice)",
+          "DEV-R143R1-3 the node pointer kept REVIEW-143-R1 (resume): the brief names D-20-ACCEPT (PASS) or D-20-R2 (repair); BLOCKED is neither",
+          "DEV-R143R1-4 two Owner rulings given mid-session recorded in DECISIONS.md in this ledger write (D-ADDR-LEAK-1, D-HOST-PRIVACY-1 section 2)",
+          "DEV-R143R1-5 a first draft command left an empty .keep in the session folder (stdin read); removed before any clone"
+        ],
+        "open_questions": [
+          "OQ-R143R1-1 Owner: restore / rebuild the 214p world (new byte source of d8w) and resume REVIEW-143-R1 sections 1-3, or another rule for the device half",
+          "OQ-R143R1-2 APK reproducibility: build-id / codegen / expo-updates stamp differences - accept a JS-bundle-identity rule for reviewer APKs?"
+        ],
+        "owner_rulings_recorded": [
+          "D-ADDR-LEAK-1 (R144-DISTRICT)",
+          "D-HOST-PRIVACY-1 section 2 (R144-CARD)"
+        ],
+        "stacks": "none started (the 214p world volumes absent); no emulator started; production and staging never targets",
+        "item_states": {
+          "D-20-R1": "REVIEWED BLOCKED -> resume REVIEW-143-R1"
+        },
+        "track_pointers": "unchanged (D-LEDGER-POINTERS-1)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "pushed": false,
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-215"
       }
     },
     {
@@ -157678,6 +157783,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 144 (review-only clean session; 0 sub-agents)",
       "reason": "Record the review-144 verdict REPAIR_REQUIRED on JF027-P9-R13 (Platform p9-r10 df209ff4); the P9 node only (D-LEDGER-POINTERS-1), track / global pointers kept; JF-CLOSE-015 untouched; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-215."
+    },
+    {
+      "at": "2026-11-10T09:18:43.000Z",
+      "kind": "JF027_REVIEW143R1_BLOCKED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "INDEPENDENT REVIEWER (REVIEW-143-R1 brief; 0 sub-agents) + Owner rulings 2026-11-10 (D-ADDR-LEAK-1, D-HOST-PRIVACY-1 section 2) recorded as given",
+      "reason": "BLOCKED: integrity green (head a7d962f = 068b1d4 + 7, 0 merges, clean, not pushed, frozen, manifest 875/875, record sha = bridge); suite 1621/1621 on a fresh clone; fails-before 16/16 on 068b1d4; tsc 0+0, export v4-only; ESLint growth 0 (55 files); locales 4/4; emoji 0; Alert.alert 0; permissions 37; own release APK 4b97420a != implementer 18ee9761 (identical JS bundle; build-id notes, rnscreens codegen lib, expo-updates stamp); stub remnants none; deviation 9 byte check clean (no P1). Device sections 1-3 (repairs, cold swipe, 77 NOT RUN rows, touched-screen regression 24, reseal 10) NOT RUN: the local 214p world volumes are gone. Findings P1 0 / P2 0 / P3 0 / P4 0."
     }
   ],
   "delegated_decision_policy": {
@@ -182135,6 +182250,21 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review144-20261110/INDEPENDENT_REVIEW_144.md"
+    },
+    {
+      "id": "D-027-D20R1-REVIEW143R1",
+      "status": "INDEPENDENT_REVIEW_BLOCKED",
+      "at": "2026-11-10T09:18:43.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "D",
+      "findings": [
+        {
+          "id": "R143R1-B1",
+          "proposed_rating": "BLOCKED (environment, not a product rating)",
+          "title": "the local 214p world volumes are gone - device sections 1-3 not run"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review143r1-20261110/TASK_RECORD_JF027_REVIEW_143_R1.md"
     }
   ],
   "scope_dispositions": [
@@ -292786,6 +292916,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 144 of JF027-P9-R13 at Platform p9-r10 df209ff4: REPAIR_REQUIRED; P9 node pointer P9-R13-R1; track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review144-20261110/INDEPENDENT_REVIEW_144.md"
+    },
+    {
+      "at": "2026-11-10T09:18:43.000Z",
+      "previous": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4",
+      "current": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "REVIEW-143-R1 of the D-20-R1 head a7d962f: BLOCKED (node pointer kept REVIEW-143-R1); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review143r1-20261110/TASK_RECORD_JF027_REVIEW_143_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -312118,5 +312256,6 @@
   "updated_at_before_20261110_d_20_r1": "2026-11-10T01:53:06.000Z",
   "execution_checkpoint_before_20261110_review144": "JF027_P9_R13_IMPLEMENTED_REVIEW_144_NEXT_P_df209ff4",
   "checkpoint_evidence_before_20261110_review144": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r13-20261109/TASK_RECORD_JF027_P9_R13.md",
-  "updated_at_before_20261110_review144": "2026-11-10T04:59:00.000Z"
+  "updated_at_before_20261110_review144": "2026-11-10T04:59:00.000Z",
+  "updated_at_before_20261110_review143r1": "2026-11-10T08:26:00.000Z"
 }
