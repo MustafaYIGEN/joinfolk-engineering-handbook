@@ -9056,3 +9056,43 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
   > 4. **R144R1-04 (P4)**: remove the unlisted `__pycache__` from the R13 and R1 evidence folders **only if** they are outside the sealed manifests' entry sets (they are unlisted, so deleting them does not change any sha); record what was removed. **R144R1-05**: state the 12 shims' `search_path`/proconfig reverting to 214′ in the record and in §215″. **R144R1-03** (17 battery suites print no rows): not fixed here — list them in the record as OQ for a BATTERY-HYGIENE-1 packet.
 
 - Ratings: R144R1-01 → **P1**, fixed in P9-R13-R2 (get_rising_events_v2 / get_discover_events_v3 through _event_row_address_masked_v1; the reviewer's 18-row repro in the 215 suite; a permanent catalogue-wide leak sweep suite); R144R1-02 → P4, fixed in P9-R13-R2 (section_key on v2 block-only orders); R144R1-03 → not fixed, carried as OQ for a BATTERY-HYGIENE-1 packet; R144R1-04 → P4, the unlisted __pycache__ removed from the P9-R13 / P9-R13-R1 evidence only if outside the sealed manifests; R144R1-05 → P4, the 12 shims' proconfig stated in the record and in section 215″. 215′ amended in place → 215″ (applied nowhere). PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-20-ACCEPT (Owner decision; D track; recorded 2026-11-10T18:14:46.000Z by JF027-D-20-ACCEPT = BUILD-41 step 0)
+
+- Source: the BUILD-41 brief (C:/dev/jf-briefs/BUILD-41.md, SHA-256 4539016EE1FB922882AA1D3F5479F27D6C71546CA1F311DE70CAF474C6E61A10) step 0, verbatim:
+  > D-20 accepted at Mobile `a7d962f` (068b1d4 + 7) on REVIEW-143-R1 PASS; D-20-R1 repairs included; message-request binding to 215, private-Host card §2 shape, OQ-D20R1-9/-10/-11, R143R1-1..5 and D-HELPERS-ACCESS-1 carried to D-21 (build 42).
+- Effect: new node D +d-20-accept -> ACCEPTED (Owner) · a7d962f · RC3 (build 41) · carried to D-21 (build 42), pointer BUILD-41; D-20-R1 node d_20_r1_20261110_d_20_r1 pointer D-20-ACCEPT -> BUILD-41; track / global pointers and G6 unchanged (no G6 decision named, OQ-B41-2). Checks (record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-41-20261110/d-20-accept/TASK_RECORD_JF027_D20_ACCEPT.md, SHA-256 6E624271F55D381107E4660B3F8749A0B7B040C13466A3A49F7A0E219C7E1F90): 068b1d4..a7d962f = 7 commits; review 143-R1 verdict PASS; findings SHA-256 BFD00CF45E8914804DE7897C4532F102B1056810C57C632C0B03D00C5358111A. a7d962f is RC3 of the launch train (build 41); local tag d20-accept. PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-HELPERS-ACCESS-1 (Owner decision; D track; recorded 2026-11-10T18:14:46.000Z by JF027-D-20-ACCEPT = BUILD-41 step 0)
+
+- Source: the BUILD-41 brief (C:/dev/jf-briefs/BUILD-41.md, SHA-256 4539016EE1FB922882AA1D3F5479F27D6C71546CA1F311DE70CAF474C6E61A10) step 0, verbatim:
+  > helpers chosen in create step 3 become invitees on publish, same path as the Helpers page.
+- Status: carried to D-21 (build 42) by D-20-ACCEPT; repairs R143R1-4 (P3).
+
+## D-RELICS-1 (Owner decision; D track / P9 track; recorded 2026-11-10T18:14:46.000Z by JF027-D-20-ACCEPT = BUILD-41 step 0)
+
+- Source: the BUILD-41 brief (C:/dev/jf-briefs/BUILD-41.md, SHA-256 4539016EE1FB922882AA1D3F5479F27D6C71546CA1F311DE70CAF474C6E61A10) step 0, verbatim:
+  > Record **D-RELICS-1** (approved 2026-11-10 14:47 with §6 defaults; design file `C:\dev\jf-briefs\D-RELICS-1-DESIGN.md`; server P9-R14, screen D-21)
+- Design file `C:/dev/jf-briefs/D-RELICS-1-DESIGN.md` (SHA-256 DC093EB6B2CA61F143FCD64BF60E831F305A4DF88E682CDAC75B09B933BA098E): "D-RELICS-1 — Relics page as a collection showcase + one "social power" ring; honest, slow, no-punishment earning model — for Owner approval (2026-11-10)"; the approved §6 defaults (the bold choices), verbatim:
+  > ## §6 Open choices (defaults bold)
+  > a) Vitrin slots: **3** / 5. b) Tier names: **Mahalle · Semt · Şehir · Sahne · Efsane** / keep aura names. c) Miras ribbon: **shown** / hidden. d) Locked city list: **collapsed** / full. e) Daily caps as in §3: **yes** / no caps.
+
+## D-PERSONA-POST-1 (Owner decision; D track / P9 track; recorded 2026-11-10T18:14:46.000Z by JF027-D-20-ACCEPT = BUILD-41 step 0)
+
+- Named in the BUILD-41 brief (C:/dev/jf-briefs/BUILD-41.md, SHA-256 4539016EE1FB922882AA1D3F5479F27D6C71546CA1F311DE70CAF474C6E61A10) step 0; **no ruling text exists in any brief read** by this session (OQ-B41-1). The one line that names it, from `C:/dev/jf-briefs/D-RELICS-1-DESIGN.md` §5, verbatim:
+  > - **P9-R14** (216): catalogue table + `get_relic_catalog_v1`, award-on-act + backfill, `get_profile_prestige_v4` with caps/tiers/tier_floor, legacy checklist → Topluluk conversion, Event slug, profile state read (private/deleted/unknown), persona on posts (D-PERSONA-POST-1), my-tickets block label if not in 215′, R145-06 Host list vs Event read. Full chain proof.
+- Recorded by name; its text to be supplied by the Owner.
+
+## D-TASK-NOTICE-1 (Owner decision; D track; recorded 2026-11-10T18:14:46.000Z by JF027-D-20-ACCEPT = BUILD-41 step 0)
+
+- Named in the BUILD-41 brief (C:/dev/jf-briefs/BUILD-41.md, SHA-256 4539016EE1FB922882AA1D3F5479F27D6C71546CA1F311DE70CAF474C6E61A10) step 0; **no ruling text exists in any brief, review or ledger file read** by this session (OQ-B41-1): recorded by name as the Owner ruled; its text to be supplied by the Owner.
+
+## D-MACHINE-IDLE-2 (Owner decision; D track / all tracks; recorded 2026-11-10T18:14:46.000Z by JF027-D-20-ACCEPT = BUILD-41 step 0)
+
+- Source: the BUILD-41 brief (C:/dev/jf-briefs/BUILD-41.md, SHA-256 4539016EE1FB922882AA1D3F5479F27D6C71546CA1F311DE70CAF474C6E61A10) step 0, verbatim:
+  > **D-MACHINE-IDLE-2** (emulator packet and Docker chain proof never run concurrently)
+- Also applied in `C:/dev/jf-briefs/REVIEW-144-R1.md`, verbatim:
+  > Role: reviewer. Fresh, empty folder `C:\dev\jf-review-144-R1`; you wrote none of this. Read-only on `C:\dev\joinfolk-worktrees\p9-r10` (head **`254460c5`** = `df209ff4` + 3; verify). Docker only, your own container names, 59xxx; **D-MACHINE-IDLE-2**: no emulator packet runs alongside; remove your containers **and volumes** at the end. Production/staging never targets. No `find /`. No secrets. Subagents 0. D-UNATTENDED-1. Owner's `10_Status` untouched. Evidence root `…\JF-CLOSE-027\review144r1-20261110\`.
+- Extends D-MACHINE-IDLE-1.
+
+- Already present (checked by header by JF027-D-20-ACCEPT, not appended again): D-GATE-1, D-ADDR-LEAK-1, D-ADDR-BACKFILL-1, D-R144-RATINGS, D-R145-RATINGS, D-R145R1-RATINGS, D-EVIDENCE-PII-1, D-WORLD-1.
