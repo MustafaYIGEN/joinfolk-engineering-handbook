@@ -87402,6 +87402,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "AI-session review; the sweep calls every client function with heuristic arguments (225 calls reached a sentinel Event across 35 functions) - complemented by the static result-column audit; the paid path not exercised (R144-PAID carried)"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R13-R2-20261110",
+      "class": "TASK_RECORD+V4_CHAINS+SNAPSHOT_APPLY+STAGING_DUMP_REHEARSAL+028E+BEHAVIOUR+LEAK_SWEEP+FUNCTION_TESTS+CONTRACTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r13-r2-20261110/TASK_RECORD_JF027_P9_R13_R2.md",
+      "sha256": "7BC60789217732FE24BD13FDB3D09A7FD320EABDB8066C25510E0BB1E6CB3078",
+      "observed_at": "2026-11-10T18:08:42.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "p9-r13-r2-20261110/scripts: step0_decisions_r13r2.py, dev_setup_r13r2.sh, gen/edit_r2_215.py (on the P9-R13-R1 generator inputs, before-copies logs/before_r2/gen) + gen/mk_ddl215.py + gen/gen_p9.py 215 (P9_CONFIG=p9r13_config), mk_suites_r2.py (r2_world.sql, r2_repro.sql, r2_sweep_body.sql), mk_md5_r13r2.py + edit_028e_r13r2.py, sync_lockpin.py, register_215.py --repin, pin_test_215r2.py, pin_docs_215r2.py (+ doc215_r2_section.md), battery_sample_p9.sh (battery_sample_r13r2.txt), proof_r13r2.sh, ledger_p9r13r2.py (--dry-run first), mk_ledger_inputs_r13r2.py, manifest_r13r2.py; ported unchanged from p9-r13-r1-20261110/scripts: gen/gen_p9.py, operator_steps_local.sh, lockset.sh, fn_changed.py, battery_behaviour_p9.sh, restore208.sh",
+      "exit_code": 0,
+      "scope": "JF027-P9-R13 (Platform p9-r10 98347448 = 254460c5 + 2 commits; migration 215 and its suite p9_r13_seatmap_v2_v1; the sweep suite suite_215_address_sweep_v1; 215 re-registered; the 215 contract test; 028E state:215; docs/P9_SERVER_CONTRACTS.md section 215)",
+      "verdict": "IMPLEMENTED_AWAITING_REVIEW_144_R2",
+      "files": {
+        "TASK_RECORD_JF027_P9_R13_R2.md (final, all sections)": "7BC60789217732FE24BD13FDB3D09A7FD320EABDB8066C25510E0BB1E6CB3078",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_P9_R13_R2.txt": "the bridge, kept in the evidence folder"
+      },
+      "limitations": "implementer self-check; review 144-R2 follows; local disposable container only (p9r13r2-db 127.0.0.1:59629, re-created fresh for the proof); the battery a declared 38 % sample of row-producing suites; no Edge Function changed (dry-run only); no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–215"
     }
   ],
   "source_references": [
@@ -87893,8 +87913,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R13_REVIEW144R1_REPAIR_REQUIRED_P_254460c5",
-  "updated_at": "2026-11-10T16:43:47.000Z",
+  "execution_checkpoint": "JF027_P9_R13_R2_IMPLEMENTED_REVIEW_144_R2_NEXT_P_98347448",
+  "updated_at": "2026-11-10T18:08:42.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -88379,5 +88399,7 @@
   "updated_at_before_20261110_p9r13r1": "2026-11-10T14:58:29.000Z",
   "execution_checkpoint_before_20261110_p9r13r1": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4",
   "updated_at_before_20261110_review144r1": "2026-11-10T15:44:41.000Z",
-  "execution_checkpoint_before_20261110_review144r1": "JF027_P9_R13_R1_IMPLEMENTED_REVIEW_144_R1_NEXT_P_254460c5"
+  "execution_checkpoint_before_20261110_review144r1": "JF027_P9_R13_R1_IMPLEMENTED_REVIEW_144_R1_NEXT_P_254460c5",
+  "updated_at_before_20261110_p9r13r2": "2026-11-10T16:43:47.000Z",
+  "execution_checkpoint_before_20261110_p9r13r2": "JF027_P9_R13_REVIEW144R1_REPAIR_REQUIRED_P_254460c5"
 }
