@@ -6522,3 +6522,11 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Staging: test Host task assign + Birak twice, end state = start (2 self notifications remain). DECISIONS.md: D-R145-RATINGS, D-EVIDENCE-PII-1.
 - Open: OQ-SPWR6R1-1..5 + carried P4s. Next for S-PW: REVIEW-145-R1. Track / global pointers unchanged.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6-r1-20261110/TASK_RECORD_JF027_S_PW_R6_R1.md (SHA-256 1A6F383FEFB83A6016A013C4F0517216B45459C62148CFB424F1D125F1E6E46D). PRODUCTION NOT_APPLIED for migrations 121–215.
+
+# HANDOFF - JF-CLOSE-027 REVIEW-145-R1 REPAIR_REQUIRED (S-PW track, Web; 2026-11-10)
+
+- Focused re-review 145-R1 of S-PW-R6 after S-PW-R6-R1 at Web spw-r6 7ea22e0a (93e4d4a + 5; 0 sub-agents; signed-in walk on the test Host, one assign + Birak reversed).
+- Repair (P2): R145R1-01 the Event Genel page (EventSummary.tsx:307) open task "Mekan duzeni" / "Oturma alanlari" routes into the seat-plan editor with seated_ticketing off (reserved Event without a layout); the 10th /venue entry, missed by the 9/9 inventory. The Owner may rate P3 (narrow reach).
+- Verified: R145-01 add + edit forms clean (inventory 9/10 gated), R145-02..05 yes, P4s 6 applied, 6 carried as OQ; builds / tests as recorded (STATE-3 pre-existing), 18 new tests fail on 93e4d4a; regression 10/11 + touched rows 8/8; 0 retired task RPC calls; Lighthouse Event page 56 vs 59 (-3); PII scan clean. P4 6.
+- S-PW node -> REPAIR_REQUIRED, pointer S-PW-R6-R2. Track / global pointers, execution checkpoint, accepted heads, G6, task statuses unchanged. No Owner acceptance.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145r1-20261110/TASK_RECORD_JF027_REVIEW_145_R1.md (SHA-256 27DAF2415C6AC3EBB4EBECA90ECA887C2AE27A7378EE4D79892009B427E675E4). PRODUCTION NOT_APPLIED for migrations 121–215.

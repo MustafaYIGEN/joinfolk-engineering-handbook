@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-10T12:43:40.000Z",
+  "updated_at": "2026-11-10T13:18:58.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35130,6 +35130,13 @@
           "status": "OPEN",
           "reason": "S-PW-R6-R1 implemented (repairs after REVIEW-145; 214-prime incl. 213 item 2; Web spw-r6 7ea22e0a = 93e4d4af + 5 commits, not pushed; 0 sub-agents): R145-01 yes (one seatedOn(); editor entries gated 9/9, the route stays by URL), R145-02 yes (no seat-picking copy while seated_ticketing is off: editor banner incl. the 390 notice, entry subtitle, Biletler lead, reserved branch, seated-type note), R145-03 yes (Bırak = unassign_event_task_v1 self, optimistic, toast; OQ-SPWR6-7 corrected), R145-04 yes (child-safety head via the OG builder: Pages function + SPA), R145-05 yes (video glyph on Host page cards); P4s 6/12 (R145-08, -09, -10, -12, -14, -18), rest OQ carry; R145-06 = P9-R14 untouched; web 201/200/0 +1 skipped, dashboard node 687/687, vitest 1232/1220/1 pre-existing (STATE-3, same on 93e4d4af)/11 skipped; new tests 13/13 + 5/5, fail on 93e4d4af; screenshots 20 read 20 (signed-in staging walk); HAR retired 0, unassign 1; Lighthouse Event page 63 vs 63; PII scan clean; staging task change reversed; S-PW node -> IMPLEMENTED · awaiting review 145-R1, pointer REVIEW-145-R1; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6-r1-20261110/TASK_RECORD_JF027_S_PW_R6_R1.md"
+        },
+        {
+          "at": "2026-11-10T13:18:58.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent re-review 145-R1 of JF027-S-PW-R6 after S-PW-R6-R1 (Web spw-r6 7ea22e0a): REPAIR_REQUIRED. P1 0 / P2 1 (R145R1-01: the Event Genel page's open task 'Mekan duzeni' / 'Oturma alanlari' routes into the seat-plan editor with seated_ticketing off; the 10th /venue entry, missed by the 9/9 inventory) / P3 0 / P4 6; R145-01 no (add + edit forms clean, inventory 10 not 9, 9/10 gated), R145-02..05 yes; P4s 6 applied verified, 6 carried as OQ; builds / tests as recorded, 18 new tests fail on 93e4d4a; regression 10/11 + touched rows 8/8; HAR retired 0; Lighthouse Event page 56 vs 59 (-3) S-PW node -> REPAIR_REQUIRED, pointer S-PW-R6-R2; track and global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145r1-20261110/TASK_RECORD_JF027_REVIEW_145_R1.md"
         }
       ],
       "execution_subgates": [
@@ -55731,9 +55738,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1",
-        "status": "IMPLEMENTED · awaiting review 145-R1",
-        "pointer": "REVIEW-145-R1",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "S-PW-R6-R2",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -56189,6 +56196,20 @@
           "record_sha256": "1A6F383FEFB83A6016A013C4F0517216B45459C62148CFB424F1D125F1E6E46D",
           "next": "REVIEW-145-R1",
           "see": "spw_r6_r1_20261110_spwr6r1"
+        },
+        "node_before_20261110_review145r1": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1",
+        "status_before_20261110_review145r1": "IMPLEMENTED · awaiting review 145-R1",
+        "pointer_before_20261110_review145r1": "REVIEW-145-R1",
+        "reviewed_in_review145r1_20261110_review145r1": {
+          "at": "2026-11-10T13:18:58.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R145R1-01"
+          ],
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145r1-20261110/TASK_RECORD_JF027_REVIEW_145_R1.md",
+          "record_sha256": "27DAF2415C6AC3EBB4EBECA90ECA887C2AE27A7378EE4D79892009B427E675E4",
+          "next": "S-PW-R6-R2",
+          "see": "review_145_r1_20261110_review145r1"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -73281,6 +73302,136 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6-r1-20261110/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "review": "REVIEW-145-R1 next",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–215"
+      },
+      "review_145_r1_20261110_review145r1": {
+        "at": "2026-11-10T13:18:58.000Z",
+        "date": "2026-11-10",
+        "packet": "JF027-REVIEW-145-R1 (focused independent re-review, Web) of JF027-S-PW-R6 after JF027-S-PW-R6-R1",
+        "node": "+review-145-r1",
+        "reviewer": "one clean AI session, 0 sub-agents (wrote neither S-PW-R6 nor S-PW-R6-R1)",
+        "brief": "C:/dev/jf-briefs/REVIEW-145-R1.md (sha256 56FE8536CD2CE1C8882088248DAE8697A8D2C00DEB91479B6DEFA4851CFFB30B)",
+        "bound": {
+          "web_head": "7ea22e0a7a5b3c0bef96eeca18d17fc9ad2d6842",
+          "base": "93e4d4afa2c159c3e50548fa6fb978498b47debb",
+          "commits": 5,
+          "implementer_record_sha256": "1A6F383FEFB83A6016A013C4F0517216B45459C62148CFB424F1D125F1E6E46D",
+          "implementer_evidence_sha256": "5E7721A8E74906DBBBFF6AED0962FD2EC4BD32460A9D159EEE7BF8A5FB6950B8"
+        },
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R145R1-01"
+        ],
+        "items": {
+          "integrity": "head 7ea22e0 = 93e4d4a + 5, 0 merges, no upstream; tree: package-lock EOL + untracked HANDOFF_R5B.md (pre-existing); implementer manifest 155/155, record 1A6F383F / evidence 5E7721A8 = bridge; live ledger = s-pw-r6-r1 ledger/after (19/19); S-PW node +s-pw-r6-r1, IMPLEMENTED awaiting review 145-R1, pointer REVIEW-145-R1; DECISIONS D-R145-RATINGS + D-EVIDENCE-PII-1 recorded; snapshot 7ff5930 release/ only (4 files), handbook not pushed",
+          "web": "npm ci 0; build 0; typecheck 0; test 201: 199 pass / 0 fail / 2 skipped (1 env-only: the Mobile-sibling row, 13/13 from the worktree location) = 200 / 1 as recorded; base 196: 194 / 0 / 2",
+          "dashboard": "npm ci 0; tsc -b + vite build --mode spw 0 (production-artifact verifier refuses the staging bundle by design, same on base); typecheck 0; node 687/687; vitest 1232: 1220 pass / 1 fail (spw5a-state STATE-3, identical on 93e4d4a: 1207 / 1) / 11 skipped",
+          "new_tests": "spwr6r1-dash.test.tsx 13/13 head, 13/13 fail on 93e4d4a; spwr6r1-public.test.mjs 5/5 head, fails on 93e4d4a (childSafetyHead.ts absent)",
+          "R145": {
+            "R145-01": "no (add + edit forms and ticket step clean at 390 + 1280; /venue entries 10, 9 gated: EventSummary.tsx:307 ungated, R145R1-01)",
+            "R145-02": "yes (reserved branch by render test: staging Event GA)",
+            "R145-03": "yes",
+            "R145-04": "yes",
+            "R145-05": "yes"
+          },
+          "venue_entries": "9/10 gated (implementer 9; EventSummary open-task shortcut not counted, not gated)",
+          "locale_grep_clean": "yes (tr/en/de/es: every buyers-pick-seats value gated, negated or without caller)",
+          "regression": "W 10/11 (W-09 dashboard partial: R145R1-01) + touched dashboard rows 8/8",
+          "retired_rpc_calls_in_har": 0,
+          "lighthouse": {
+            "performance": "56 vs 59 (-3)",
+            "accessibility": "100 vs 100",
+            "best_practices": "100 vs 100",
+            "seo": "100 vs 100"
+          },
+          "screenshots": {
+            "taken": 63,
+            "read": 63
+          },
+          "staging_writes": "assign_event_task_v2 (test Host on 'Sandalye masa suesleme') + unassign_event_task_v1 (Birak) = reversed; one self assignment notification remains",
+          "pii_scan": "clean (180 files, 0 hits)"
+        },
+        "findings": [
+          {
+            "id": "R145R1-01",
+            "proposed_rating": "P2",
+            "title": "Event Genel (EventSummary.tsx:307) open task 'Mekan duzeni' / 'Oturma alanlari' navigates to /host/events/<id>/venue with seated_ticketing off (reserved Event without a layout); the 10th editor entry, not in the 9/9 inventory (test regex matches only /venue + backtick)",
+            "route": "S-PW-R6-R2"
+          },
+          {
+            "id": "R145R1-02",
+            "proposed_rating": "P4",
+            "title": "Goerevlerim (/staff) shows own open tasks without Birak (D-TASKS-4 Ustlen/Birak; R145-03 ruled for the Goerevler list card only)",
+            "route": "OQ"
+          },
+          {
+            "id": "R145R1-03",
+            "proposed_rating": "P4",
+            "title": "Event header labels a reserved Event 'Koltuk secimi' while the switch is off (mode label)",
+            "route": "note"
+          },
+          {
+            "id": "R145R1-04",
+            "proposed_rating": "P4",
+            "title": "ticket-type edit form title input shows stored 'Vip' (dotless) while card / summary show VIP (pre-existing)",
+            "route": "note"
+          },
+          {
+            "id": "R145R1-05",
+            "proposed_rating": "P4",
+            "title": "Host page: 'Yakinda App Store ve Google Play'de.' sits on the YAKLASAN ETKINLIKLER eyebrow without spacing",
+            "route": "note"
+          },
+          {
+            "id": "R145R1-06",
+            "proposed_rating": "P4",
+            "title": "R145-14: a mid-decode lazy poster can paint as an empty dark box for a moment",
+            "route": "note"
+          },
+          {
+            "id": "R145R1-07",
+            "proposed_rating": "P4",
+            "title": "evidence hygiene: other staging accounts' names visible in Ekip screenshots (rule covers the test account only)",
+            "route": "note"
+          }
+        ],
+        "totals": {
+          "P1": 0,
+          "P2": 1,
+          "P3": 0,
+          "P4": 6
+        },
+        "open_questions": [
+          "R145R1-01: the Owner may rate P3 (narrow reach: no reserved Event on the test Host); as P2 it routes S-PW-R6-R2",
+          "R145R1-02: Birak on Goerevlerim too?",
+          "R145R1-07: extend D-EVIDENCE-PII-1 to third-party names in captures?"
+        ],
+        "answers_to_record_oqs": {
+          "OQ-SPWR6R1-1": "carried (R145-11, note)",
+          "OQ-SPWR6R1-2": "confirmed (one get_public_event_v2 per fallback card until P9-R14)",
+          "OQ-SPWR6R1-3": "accepted (Birak self-only as ruled)",
+          "OQ-SPWR6R1-4": "reproduced (one more self assignment notification from this review)",
+          "OQ-SPWR6R1-5": "accepted (harmless)"
+        },
+        "deviations": [
+          "R145R1-DEV-1 server HTML / public walk on a local node stand-in of Pages (scripts/edge_server.mjs: built dist + functions; no wrangler / Cloudflare per the brief) instead of wrangler pages dev (REVIEW-145) or vite dev",
+          "R145R1-DEV-2 Lighthouse on the same stand-in (uncompressed): head and base on equal footing, absolute scores lower than REVIEW-145's vite preview",
+          "R145R1-DEV-3 the reserved-branch copy and the 10th editor entry proven by render (staging has no reserved Event on the test Host)",
+          "R145R1-DEV-4 the public HARs were recorded raw and sanitized in place before the manifest; the profile name / handle replaced by placeholders in text evidence; the 01 profile screenshots recaptured with the avatar photo hidden"
+        ],
+        "staging_writes": "assign_event_task_v2 (test Host on 'Sandalye masa suesleme') + unassign_event_task_v1 (Birak) = reversed; one self assignment notification remains",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145r1-20261110/TASK_RECORD_JF027_REVIEW_145_R1.md",
+        "record_sha256": "27DAF2415C6AC3EBB4EBECA90ECA887C2AE27A7378EE4D79892009B427E675E4",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145r1-20261110/FINDINGS_145_R1.md",
+        "findings_sha256": "61C0B1A6AC87EBF04A5A4FC222C4ED334724ED35F235C66862E58B278A0FB599",
+        "verdict_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145r1-20261110/VERDICT_R145R1.json",
+        "verdict_sha256": "867315B826C5B2D9E670361C4299B98001B5CB36DF6D4A32A88128098437072E",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145r1-20261110/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "next": "S-PW-R6-R2",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -158240,6 +158391,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-PW-R6-R1 brief 2026-11-10; 0 sub-agents)",
       "reason": "S-PW-R6-R1 implemented (repairs after REVIEW-145; 214-prime incl. 213 item 2; Web spw-r6 7ea22e0a = 93e4d4af + 5 commits, not pushed; 0 sub-agents): R145-01 yes (one seatedOn(); editor entries gated 9/9, the route stays by URL), R145-02 yes (no seat-picking copy while seated_ticketing is off: editor banner incl. the 390 notice, entry subtitle, Biletler lead, reserved branch, seated-type note), R145-03 yes (Bırak = unassign_event_task_v1 self, optimistic, toast; OQ-SPWR6-7 corrected), R145-04 yes (child-safety head via the OG builder: Pages function + SPA), R145-05 yes (video glyph on Host page cards); P4s 6/12 (R145-08, -09, -10, -12, -14, -18), rest OQ carry; R145-06 = P9-R14 untouched; web 201/200/0 +1 skipped, dashboard node 687/687, vitest 1232/1220/1 pre-existing (STATE-3, same on 93e4d4af)/11 skipped; new tests 13/13 + 5/5, fail on 93e4d4af; screenshots 20 read 20 (signed-in staging walk); HAR retired 0, unassign 1; Lighthouse Event page 63 vs 63; PII scan clean; staging task change reversed; S-PW node -> IMPLEMENTED · awaiting review 145-R1, pointer REVIEW-145-R1; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215."
+    },
+    {
+      "at": "2026-11-10T13:18:58.000Z",
+      "kind": "JF027_SPW_REVIEW145R1_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent re-review 145-R1 (review-only clean session; 0 sub-agents)",
+      "reason": "Independent re-review 145-R1 of JF027-S-PW-R6 after S-PW-R6-R1 (Web spw-r6 7ea22e0a): REPAIR_REQUIRED. P1 0 / P2 1 (R145R1-01: the Event Genel page's open task 'Mekan duzeni' / 'Oturma alanlari' routes into the seat-plan editor with seated_ticketing off; the 10th /venue entry, missed by the 9/9 inventory) / P3 0 / P4 6; R145-01 no (add + edit forms clean, inventory 10 not 9, 9/10 gated), R145-02..05 yes; P4s 6 applied verified, 6 carried as OQ; builds / tests as recorded, 18 new tests fail on 93e4d4a; regression 10/11 + touched rows 8/8; HAR retired 0; Lighthouse Event page 56 vs 59 (-3) S-PW node -> REPAIR_REQUIRED, pointer S-PW-R6-R2; track and global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215."
     }
   ],
   "delegated_decision_policy": {
@@ -182812,6 +182973,51 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145-20261110/TASK_RECORD_JF027_REVIEW_145.md"
+    },
+    {
+      "id": "D-027-SPW-REVIEW145R1",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-11-10T13:18:58.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "S",
+      "findings": [
+        {
+          "id": "R145R1-01",
+          "proposed_rating": "P2",
+          "title": "Event Genel (EventSummary.tsx:307) open task 'Mekan duzeni' / 'Oturma alanlari' navigates to /host/events/<id>/venue with seated_ticketing off (reserved Event without a layout); the 10th editor entry, not in the 9/9 inventory (test regex matches only /venue + backtick)"
+        },
+        {
+          "id": "R145R1-02",
+          "proposed_rating": "P4",
+          "title": "Goerevlerim (/staff) shows own open tasks without Birak (D-TASKS-4 Ustlen/Birak; R145-03 ruled for the Goerevler list card only)"
+        },
+        {
+          "id": "R145R1-03",
+          "proposed_rating": "P4",
+          "title": "Event header labels a reserved Event 'Koltuk secimi' while the switch is off (mode label)"
+        },
+        {
+          "id": "R145R1-04",
+          "proposed_rating": "P4",
+          "title": "ticket-type edit form title input shows stored 'Vip' (dotless) while card / summary show VIP (pre-existing)"
+        },
+        {
+          "id": "R145R1-05",
+          "proposed_rating": "P4",
+          "title": "Host page: 'Yakinda App Store ve Google Play'de.' sits on the YAKLASAN ETKINLIKLER eyebrow without spacing"
+        },
+        {
+          "id": "R145R1-06",
+          "proposed_rating": "P4",
+          "title": "R145-14: a mid-decode lazy poster can paint as an empty dark box for a moment"
+        },
+        {
+          "id": "R145R1-07",
+          "proposed_rating": "P4",
+          "title": "evidence hygiene: other staging accounts' names visible in Ekip screenshots (rule covers the test account only)"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145r1-20261110/TASK_RECORD_JF027_REVIEW_145_R1.md"
     }
   ],
   "scope_dispositions": [
@@ -293495,6 +293701,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "S-PW-R6-R1 (Web spw-r6 7ea22e0a, IMPLEMENTED · awaiting review 145-R1; S-PW node pointer REVIEW-145-R1); the accepted Web head, execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6-r1-20261110/TASK_RECORD_JF027_S_PW_R6_R1.md"
+    },
+    {
+      "at": "2026-11-10T13:18:58.000Z",
+      "previous": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4",
+      "current": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 145-R1 of JF027-S-PW-R6 (after S-PW-R6-R1) at Web spw-r6 7ea22e0a: REPAIR_REQUIRED; S-PW node pointer S-PW-R6-R2; the execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145r1-20261110/TASK_RECORD_JF027_REVIEW_145_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -312831,5 +313045,6 @@
   "updated_at_before_20261110_review143r1": "2026-11-10T08:26:00.000Z",
   "updated_at_before_20261110_spwr6": "2026-11-10T09:18:43.000Z",
   "updated_at_before_20261110_review145": "2026-11-10T10:29:58.000Z",
-  "updated_at_before_20261110_spwr6r1": "2026-11-10T11:45:30.000Z"
+  "updated_at_before_20261110_spwr6r1": "2026-11-10T11:45:30.000Z",
+  "updated_at_before_20261110_review145r1": "2026-11-10T12:43:40.000Z"
 }
