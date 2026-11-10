@@ -87323,6 +87323,27 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "the reserved Genel / header state on staging is a client-side response rewrite (no reserved Event on the test Host); live join-folk.com untouched; PRODUCTION NOT_APPLIED for migrations 121–215"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW145R2-20261110",
+      "class": "INDEPENDENT_REVIEW+INTEGRITY+BUILDS_TESTS_HEAD_BASE+FAIL_BEFORE+OWN_VENUE_SCAN+GENEL_RENDER_PROBE+SIGNED_IN_DASHBOARD_WALK_READ_ONLY+PUBLIC_HOST_PAGE_390_1280+LOCALE_GREP+PII_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145r2-20261110/TASK_RECORD_JF027_REVIEW_145_R2.md",
+      "sha256": "EA000254DFB0863B36EEB0A6E0E6D0474F489AB9DFF684B91916C26B299CF915",
+      "observed_at": "2026-11-10T14:22:47.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/gate.sh (npm ci / build / typecheck / tests, head + base); fail-before of spwr6r2-dash / spwr6r2-public on 7ea22e0; scripts/venue_scan.py (own /venue scan); scripts/r145r2-reviewer.test.tsx (Genel render probe, head + 7ea22e0); scripts/locale_seat_grep.py; scripts/r2r_walk.mjs + r2r_signout.mjs (test Host, vite preview 4381 / 4382, read only); r2r_pii_scan.mjs; ledger_review145r2.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-145-R2 of JF027-S-PW-R6 after S-PW-R6-R2 (Web spw-r6 ec2d99da)",
+      "verdict": "PASS",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_145_R2.md": "EA000254DFB0863B36EEB0A6E0E6D0474F489AB9DFF684B91916C26B299CF915",
+        "FINDINGS_145_R2.md": "AB2177B556B0B723BCDCE59862C87898917AE698825E3D4A15091F0DBC7673B8",
+        "VERDICT_R145R2.json": "C766AC20A6A937F2E309A72A7D18A777094F24B6E4C027697A750633F6F8D31B",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "staging test Host has no reserved Event (client-side rewrite); Lighthouse not run (not required); PRODUCTION NOT_APPLIED for migrations 121–215"
     }
   ],
   "source_references": [
@@ -87815,7 +87836,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4",
-  "updated_at": "2026-11-10T14:04:01.000Z",
+  "updated_at": "2026-11-10T14:22:47.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -88294,5 +88315,6 @@
   "updated_at_before_20261110_spwr6r1": "2026-11-10T11:45:30.000Z",
   "updated_at_before_20261110_review145r1": "2026-11-10T12:43:40.000Z",
   "updated_at_before_20261110_review143r1_resume": "2026-11-10T13:18:58.000Z",
-  "updated_at_before_20261110_spwr6r2": "2026-11-10T13:59:38.000Z"
+  "updated_at_before_20261110_spwr6r2": "2026-11-10T13:59:38.000Z",
+  "updated_at_before_20261110_review145r2": "2026-11-10T14:04:01.000Z"
 }
