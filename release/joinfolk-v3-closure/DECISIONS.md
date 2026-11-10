@@ -8952,3 +8952,15 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
 - Source (**section 2**): the Owner rulings addendum sent in the JF027-REVIEW-143-R1 session on 2026-11-10, verbatim:
   > R144-CARD → the private Host limited card keeps name, avatar, username/slug (link target), follower count and the follow state; rating, Events, members and description are hidden.
 - Section 2 answers review 144's open question R144-CARD and narrows section 1's field list (the rating is hidden). The D-20-R1 client a7d962f draws the rating and no follower count / username: D-21 with the 215 limited:true parse (OQ-D20R1-11); the server shape P9-R13-R1. PRODUCTION NOT_APPLIED for migrations 121-215.
+
+## D-R145-RATINGS (Owner ratings and rulings; S-PW track; 2026-11-10; recorded 2026-11-10T12:43:40.000Z by JF027-S-PW-R6-R1 step 0)
+
+- Source: the S-PW-R6-R1 brief C:/dev/jf-briefs/S-PW-R6-R1.md (SHA-256 4752EA71275F0FF29A15B3F3AF8B095DE02661F2E24E4C2F02E482A73072F9E4), "Repairs", verbatim:
+  > **R145-01 (P2)** `ProductsPage.tsx` "C. Alan erişimi" → "Mekan düzenini aç" button hidden while `seated_ticketing` is off · **R145-02 (P2)** While the switch is off: the seat-plan editor page shows the banner "Koltuk seçimi yakında · bu sürümde blok + adet" · **R145-03 (P3, ruled)** Görevler list-card: "Bırak" on tasks assigned to the signed-in user → `unassign_event_task_v1` · **R145-04 (P3)** `/safety/child-safety` gets its own title/description, canonical link and `og:url` · **R145-05 (P3)** Host page cards: video Event without usable poster → gradient + play glyph · **P4s (12)**: apply within budget; list the rest as OQ carry. R145-06 is **P9-R14** — do not touch.
+- Review 145 (FINDINGS_145.md) proposed the same severities and left R145-03 to an Owner ruling; the ruling is Bırak via unassign_event_task_v1(task, self). Applied by S-PW-R6-R1 (Web spw-r6 7ea22e0a). PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-EVIDENCE-PII-1 (Owner rule for evidence; all tracks; 2026-11-10; recorded 2026-11-10T12:43:40.000Z by JF027-S-PW-R6-R1 step 0)
+
+- Source: the S-PW-R6-R1 brief C:/dev/jf-briefs/S-PW-R6-R1.md (SHA-256 4752EA71275F0FF29A15B3F3AF8B095DE02661F2E24E4C2F02E482A73072F9E4), header, verbatim:
+  > **D-EVIDENCE-PII-1**: blank the account e-mail/name on the page before every capture, redact the anon key in HARs, scan the evidence for e-mail/key before the manifest.
+- Applied by S-PW-R6-R1 (scripts/r1_lib.mjs redact + sanitizeHar, scripts/pii_scan.mjs: clean). PRODUCTION NOT_APPLIED for migrations 121–215.

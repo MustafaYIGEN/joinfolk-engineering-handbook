@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-10T11:45:30.000Z",
+  "updated_at": "2026-11-10T12:43:40.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35123,6 +35123,13 @@
           "status": "OPEN",
           "reason": "Independent review 145 of JF027-S-PW-R6 (Web spw-r6 93e4d4af): REPAIR_REQUIRED. P1 0 / P2 2 (R145-01: the ticket-type editor still offers 'Mekan duzenini ac' into the seat-plan editor with seated_ticketing off; R145-02: the seat-plan editor carries no 'Koltuk secimi yakinda' note and, with Biletler and the reserved branch, tells Hosts buyers pick seats in the app) / P3 4 / P4 12; builds, typecheck, tests as recorded (vitest's one failure pre-existing, identical on c416bb8b); new tests fail before, pass after; W-01..W-08 verified on staging at 390 / 1280 under a tr-TR browser, W-09 public verified; signed-in dashboard walk done on the test Host (0 staging writes), 0 calls to the 18 retired task RPCs in the HAR; Lighthouse Event page performance 64 vs 64 (0), a11y 100 / 100 S-PW node -> REPAIR_REQUIRED, pointer S-PW-R6-R1; track and global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145-20261110/TASK_RECORD_JF027_REVIEW_145.md"
+        },
+        {
+          "at": "2026-11-10T12:43:40.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "S-PW-R6-R1 implemented (repairs after REVIEW-145; 214-prime incl. 213 item 2; Web spw-r6 7ea22e0a = 93e4d4af + 5 commits, not pushed; 0 sub-agents): R145-01 yes (one seatedOn(); editor entries gated 9/9, the route stays by URL), R145-02 yes (no seat-picking copy while seated_ticketing is off: editor banner incl. the 390 notice, entry subtitle, Biletler lead, reserved branch, seated-type note), R145-03 yes (Bırak = unassign_event_task_v1 self, optimistic, toast; OQ-SPWR6-7 corrected), R145-04 yes (child-safety head via the OG builder: Pages function + SPA), R145-05 yes (video glyph on Host page cards); P4s 6/12 (R145-08, -09, -10, -12, -14, -18), rest OQ carry; R145-06 = P9-R14 untouched; web 201/200/0 +1 skipped, dashboard node 687/687, vitest 1232/1220/1 pre-existing (STATE-3, same on 93e4d4af)/11 skipped; new tests 13/13 + 5/5, fail on 93e4d4af; screenshots 20 read 20 (signed-in staging walk); HAR retired 0, unassign 1; Lighthouse Event page 63 vs 63; PII scan clean; staging task change reversed; S-PW node -> IMPLEMENTED · awaiting review 145-R1, pointer REVIEW-145-R1; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6-r1-20261110/TASK_RECORD_JF027_S_PW_R6_R1.md"
         }
       ],
       "execution_subgates": [
@@ -55724,9 +55731,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145",
-        "status": "REPAIR_REQUIRED",
-        "pointer": "S-PW-R6-R1",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1",
+        "status": "IMPLEMENTED · awaiting review 145-R1",
+        "pointer": "REVIEW-145-R1",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -56171,6 +56178,17 @@
           "record_sha256": "B9A84E58BF23F31CFA68142A56B751D9B2C8FADD3770C21A28FA5AE2DFC17D10",
           "next": "S-PW-R6-R1",
           "see": "review_145_20261110_review145"
+        },
+        "node_before_20261110_spwr6r1": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145",
+        "status_before_20261110_spwr6r1": "REPAIR_REQUIRED",
+        "pointer_before_20261110_spwr6r1": "S-PW-R6-R1",
+        "implemented_in_spwr6r1_20261110_spwr6r1": {
+          "at": "2026-11-10T12:43:40.000Z",
+          "web_head": "7ea22e0a7a5b3c0bef96eeca18d17fc9ad2d6842",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6-r1-20261110/TASK_RECORD_JF027_S_PW_R6_R1.md",
+          "record_sha256": "1A6F383FEFB83A6016A013C4F0517216B45459C62148CFB424F1D125F1E6E46D",
+          "next": "REVIEW-145-R1",
+          "see": "spw_r6_r1_20261110_spwr6r1"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -73184,6 +73202,85 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145-20261110/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "next": "S-PW-R6-R1",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–215"
+      },
+      "spw_r6_r1_20261110_spwr6r1": {
+        "at": "2026-11-10T12:43:40.000Z",
+        "date": "2026-11-10",
+        "packet": "JF027-S-PW-R6-R1 (S-PW track, Web: repairs after REVIEW-145)",
+        "node": "+s-pw-r6-r1",
+        "implementer": "one AI session, 0 sub-agents",
+        "brief": "C:/dev/jf-briefs/S-PW-R6-R1.md (sha256 4752EA71275F0FF29A15B3F3AF8B095DE02661F2E24E4C2F02E482A73072F9E4)",
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/spw-web",
+          "branch": "spw-r6",
+          "base": "93e4d4afa2c159c3e50548fa6fb978498b47debb",
+          "head": "7ea22e0a7a5b3c0bef96eeca18d17fc9ad2d6842",
+          "counted_code_head": "982e2a136c19111a3a2ba16320abe89c5cb38919",
+          "commits": [
+            "b8b5e1dcb686a29d7108386e986d66b9314aba08 SPWR6R1-SEATED",
+            "9757a9d71370848f8dbdf137979f0c63262a7366 SPWR6R1-TASKS",
+            "23bde78a7c2b59ecd7d48204b9ae384a90fdb979 SPWR6R1-PUBLIC",
+            "982e2a136c19111a3a2ba16320abe89c5cb38919 SPWR6R1-EDITOR-FIX",
+            "7ea22e0a7a5b3c0bef96eeca18d17fc9ad2d6842 SPWR6R1-DOC"
+          ],
+          "pushed": false
+        },
+        "platform": "unchanged (binds 214-prime: get_public_platform_flags_v1.seated_ticketing, unassign_event_task_v1 (213 item 2), get_public_event_v2)",
+        "mobile": "unchanged",
+        "bridge": {
+          "R145-01": "yes",
+          "R145-02": "yes",
+          "R145-03": "yes",
+          "R145-04": "yes",
+          "R145-05": "yes",
+          "editor_entries_gated": "9/9",
+          "p4s": "6/12",
+          "tests_fail_before": "13/13 + 5/5 (web file fails at import)",
+          "screenshots_read": "20/20",
+          "har_retired_0": "yes",
+          "unassign_in_har": "yes",
+          "pii_scan_clean": "yes",
+          "commits": "5/6"
+        },
+        "proof": {
+          "web": "tsc 0; test 201/200/0/1 skipped; build 0",
+          "dashboard": "tsc 0; tsc -b + vite build --mode spw 0; node 687/687; vitest 1232/1220/1 (pre-existing spw5a-state STATE-3, also on 93e4d4a)/11 skipped",
+          "new_tests": "spwr6r1-dash 13/13, spwr6r1-public 5/5; both fail on 93e4d4a",
+          "eslint": "not configured in either app (growth 0, N/A)",
+          "screenshots": "20 read 20 (14 dashboard signed in on staging, 6 public)",
+          "lighthouse_13_5_0_event_page": "perf 63 vs 63 (0); a11y 100/100; bp 100/100; seo 92/92",
+          "har": "retired 18 names 0 hits; unassign_event_task_v1 1 call (own task, self)",
+          "pii_scan": "clean (logs/PII_SCAN.txt)"
+        },
+        "decisions_recorded": [
+          "D-R145-RATINGS",
+          "D-EVIDENCE-PII-1"
+        ],
+        "open_questions": [
+          "OQ-SPWR6R1-1",
+          "OQ-SPWR6R1-2",
+          "OQ-SPWR6R1-3",
+          "OQ-SPWR6R1-4",
+          "OQ-SPWR6R1-5",
+          "carried P4: R145-07, R145-11, R145-13, R145-15, R145-16, R145-17"
+        ],
+        "declared_deviations": [
+          "DEV-SPWR6R1-1",
+          "DEV-SPWR6R1-2",
+          "DEV-SPWR6R1-3",
+          "DEV-SPWR6R1-4"
+        ],
+        "staging_writes": "UI only, test Host: Event 9d7174d3 task assign self (assign_event_task_v2) + Bırak (unassign_event_task_v1), twice; end state = start; 2 self notifications remain (OQ-SPWR6R1-4); no ticket type created",
+        "pointer_note": "track and global pointers unchanged (D-LEDGER-POINTERS-1); the S-PW node carries its own pointer",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6-r1-20261110/TASK_RECORD_JF027_S_PW_R6_R1.md",
+        "record_sha256": "1A6F383FEFB83A6016A013C4F0517216B45459C62148CFB424F1D125F1E6E46D",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6-r1-20261110/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "REVIEW-145-R1 next",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -158133,6 +158230,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 145 (review-only clean session; 0 sub-agents)",
       "reason": "Independent review 145 of JF027-S-PW-R6 (Web spw-r6 93e4d4af): REPAIR_REQUIRED. P1 0 / P2 2 (R145-01: the ticket-type editor still offers 'Mekan duzenini ac' into the seat-plan editor with seated_ticketing off; R145-02: the seat-plan editor carries no 'Koltuk secimi yakinda' note and, with Biletler and the reserved branch, tells Hosts buyers pick seats in the app) / P3 4 / P4 12; builds, typecheck, tests as recorded (vitest's one failure pre-existing, identical on c416bb8b); new tests fail before, pass after; W-01..W-08 verified on staging at 390 / 1280 under a tr-TR browser, W-09 public verified; signed-in dashboard walk done on the test Host (0 staging writes), 0 calls to the 18 retired task RPCs in the HAR; Lighthouse Event page performance 64 vs 64 (0), a11y 100 / 100 S-PW node -> REPAIR_REQUIRED, pointer S-PW-R6-R1; track and global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215."
+    },
+    {
+      "at": "2026-11-10T12:43:40.000Z",
+      "kind": "JF027_SPW_R6_R1_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-PW-R6-R1 brief 2026-11-10; 0 sub-agents)",
+      "reason": "S-PW-R6-R1 implemented (repairs after REVIEW-145; 214-prime incl. 213 item 2; Web spw-r6 7ea22e0a = 93e4d4af + 5 commits, not pushed; 0 sub-agents): R145-01 yes (one seatedOn(); editor entries gated 9/9, the route stays by URL), R145-02 yes (no seat-picking copy while seated_ticketing is off: editor banner incl. the 390 notice, entry subtitle, Biletler lead, reserved branch, seated-type note), R145-03 yes (Bırak = unassign_event_task_v1 self, optimistic, toast; OQ-SPWR6-7 corrected), R145-04 yes (child-safety head via the OG builder: Pages function + SPA), R145-05 yes (video glyph on Host page cards); P4s 6/12 (R145-08, -09, -10, -12, -14, -18), rest OQ carry; R145-06 = P9-R14 untouched; web 201/200/0 +1 skipped, dashboard node 687/687, vitest 1232/1220/1 pre-existing (STATE-3, same on 93e4d4af)/11 skipped; new tests 13/13 + 5/5, fail on 93e4d4af; screenshots 20 read 20 (signed-in staging walk); HAR retired 0, unassign 1; Lighthouse Event page 63 vs 63; PII scan clean; staging task change reversed; S-PW node -> IMPLEMENTED · awaiting review 145-R1, pointer REVIEW-145-R1; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215."
     }
   ],
   "delegated_decision_policy": {
@@ -293380,6 +293487,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 145 of JF027-S-PW-R6 at Web spw-r6 93e4d4af: REPAIR_REQUIRED; S-PW node pointer S-PW-R6-R1; the execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review145-20261110/TASK_RECORD_JF027_REVIEW_145.md"
+    },
+    {
+      "at": "2026-11-10T12:43:40.000Z",
+      "previous": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4",
+      "current": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "S-PW-R6-R1 (Web spw-r6 7ea22e0a, IMPLEMENTED · awaiting review 145-R1; S-PW node pointer REVIEW-145-R1); the accepted Web head, execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6-r1-20261110/TASK_RECORD_JF027_S_PW_R6_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -312715,5 +312830,6 @@
   "updated_at_before_20261110_review144": "2026-11-10T04:59:00.000Z",
   "updated_at_before_20261110_review143r1": "2026-11-10T08:26:00.000Z",
   "updated_at_before_20261110_spwr6": "2026-11-10T09:18:43.000Z",
-  "updated_at_before_20261110_review145": "2026-11-10T10:29:58.000Z"
+  "updated_at_before_20261110_review145": "2026-11-10T10:29:58.000Z",
+  "updated_at_before_20261110_spwr6r1": "2026-11-10T11:45:30.000Z"
 }

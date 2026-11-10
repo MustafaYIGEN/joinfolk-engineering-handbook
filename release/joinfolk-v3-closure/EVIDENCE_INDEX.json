@@ -87243,6 +87243,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "procedural AI-session independence, not an external audit; staging data only (live join-folk.com reads production); dashboard VIP variants not on real data; 390 overflow not compared with c416bb8b; production never touched; PRODUCTION NOT_APPLIED for migrations 121–215"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R6-R1-20261110",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6-r1-20261110/TASK_RECORD_JF027_S_PW_R6_R1.md",
+      "sha256": "1A6F383FEFB83A6016A013C4F0517216B45459C62148CFB424F1D125F1E6E46D",
+      "observed_at": "2026-11-10T12:43:40.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "web: tsc / npm test / build; dashboard: tsc / tsc -b + vite build --mode spw / test:node / vitest; scripts/r1_dash_walk.mjs + r1_dash_editor.mjs (signed-in staging walk, playwright-core, system Chrome, dashboard vite dev 4191); scripts/r1_public.mjs (web vite dev 4192, the Pages function in node on dist/index.html); lighthouse@13.5.0 x3 head / base; fail-before on 93e4d4a; scripts/pii_scan.mjs; ledger_spwr6r1.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R6-R1 (Web spw-r6 7ea22e0a = 93e4d4af + 5 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R6_R1.md": "1A6F383FEFB83A6016A013C4F0517216B45459C62148CFB424F1D125F1E6E46D",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "the reserved branch of the ticket step proven by an SSR render (no reserved Event used on staging); live join-folk.com untouched; PRODUCTION NOT_APPLIED for migrations 121–215"
     }
   ],
   "source_references": [
@@ -87735,7 +87754,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4",
-  "updated_at": "2026-11-10T11:45:30.000Z",
+  "updated_at": "2026-11-10T12:43:40.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -88210,5 +88229,6 @@
   "execution_checkpoint_before_20261110_review144": "JF027_P9_R13_IMPLEMENTED_REVIEW_144_NEXT_P_df209ff4",
   "updated_at_before_20261110_review143r1": "2026-11-10T08:26:00.000Z",
   "updated_at_before_20261110_spwr6": "2026-11-10T09:18:43.000Z",
-  "updated_at_before_20261110_review145": "2026-11-10T10:29:58.000Z"
+  "updated_at_before_20261110_review145": "2026-11-10T10:29:58.000Z",
+  "updated_at_before_20261110_spwr6r1": "2026-11-10T11:45:30.000Z"
 }
