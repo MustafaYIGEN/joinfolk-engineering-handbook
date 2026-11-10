@@ -87203,6 +87203,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "device sections 1-3 (repairs, cold swipe, the 77 NOT RUN rows, touched-screen regression, reseal 10) not run: the local 214p world volumes absent; iOS not run; PRODUCTION NOT_APPLIED for migrations 121-215"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R6-20261110",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r6-20261110/TASK_RECORD_JF027_S_PW_R6.md",
+      "sha256": "D0CEE4DD7CD85FE1AC00A3F474808F565786F2D4B0DFDF393B47A993EAE1CF66",
+      "observed_at": "2026-11-10T10:29:58.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "web: tsc / npm test / build / legal:gate / app-links --check; dashboard: tsc / vite build --mode spw / test:node / vitest; scripts/public_r6.mjs (playwright-core 1.63, system Chrome, vite dev 5173 on staging anon reads); scripts/edge_heads.mjs; scripts/harness + dash_shots.mjs; lighthouse@13.5.0 x3 head / base; fail-before on c416bb8b; ledger_spwr6.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R6 (Web spw-r6 93e4d4af = c416bb8b + 5 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R6.md": "D0CEE4DD7CD85FE1AC00A3F474808F565786F2D4B0DFDF393B47A993EAE1CF66",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "dashboard screens are harness renders (no signed-in staging session); live join-folk.com reads production; PRODUCTION NOT_APPLIED for migrations 121–215"
     }
   ],
   "source_references": [
@@ -87695,7 +87714,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R13_REVIEW144_REPAIR_REQUIRED_P_df209ff4",
-  "updated_at": "2026-11-10T09:18:43.000Z",
+  "updated_at": "2026-11-10T10:29:58.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -88168,5 +88187,6 @@
   "updated_at_before_20261110_d_20_r1": "2026-11-10T01:53:06.000Z",
   "updated_at_before_20261110_review144": "2026-11-10T04:59:00.000Z",
   "execution_checkpoint_before_20261110_review144": "JF027_P9_R13_IMPLEMENTED_REVIEW_144_NEXT_P_df209ff4",
-  "updated_at_before_20261110_review143r1": "2026-11-10T08:26:00.000Z"
+  "updated_at_before_20261110_review143r1": "2026-11-10T08:26:00.000Z",
+  "updated_at_before_20261110_spwr6": "2026-11-10T09:18:43.000Z"
 }
