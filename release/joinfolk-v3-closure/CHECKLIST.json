@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-11T17:55:00.000Z",
+  "updated_at": "2026-11-11T19:23:54.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35249,6 +35249,13 @@
           "status": "OPEN",
           "reason": "S-PW-R7a-R1 implemented (repairs after REVIEW-146; Web spw-r7a 859aabda = 1822c825 + 8 commits, not pushed; 0 sub-agents): R146-01 path disabled (215'' has no flag-only confirm; Onayla disabled with the reason, current vs would-be seats shown, the page reads only) + counts unchanged yes (R7A1 copy of the flagged migrated layout: 90 seats, hash, flags, updated_at equal before / after every control at 1280 / 768 / 390); R146-02 readiness server-side yes + publish refused yes (\"96 koltuk eslenmemis\", nothing written) + no locked state yes (refused snapshot -> back to draft, re-read); P3s 8/8; P4s 5/8 (R146-12 -> SEATMAP-FIDELITY-2, R146-17 -> S-PW-R7b, R146-18 record); locales 4/4 (420 keys); new tests fail on 1822c825 (19 + web 1); screenshots 52/52 read; dashboard node 683/683, vitest 1116 / 1 pre-existing STATE-3 / 11 skipped; web 205/0/1; retired RPC 0 (18 HARs / 6,343 entries); staging writes outside R7A1-* none; R7A1 layouts draft; S-PW node -> IMPLEMENTED · awaiting review 146-R1, pointer REVIEW-146-R1; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r7a-r1-20261111/TASK_RECORD_JF027_S_PW_R7A_R1.md"
+        },
+        {
+          "at": "2026-11-11T19:23:54.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Focused re-review 146-R1 of JF027-S-PW-R7a after S-PW-R7a-R1 (Web spw-web-b spw-r7a 859aabda): PASS. R146-01 fixed (Onayla disabled with the exact text, 90 -> 120 shown, every control at 1280/768/390, counts / hash / flag / updated_at unchanged on the server, original never written); R146-02 fixed (second-tab block -> publish refused '96 koltuk eslenmemis' + 'Adim 5'e git', no snapshot, layout draft; intercepted snapshot answer -> real publish + revert writes, server draft v3, no stale 'Yayinlandi' banner); P3s 8/8; P4 spot 5/5; locales 4/4; stadium 02:18 by hand; best available adjacent pair; undo/redo 5/5; public regression 11/11 (+ R146-16 4/4, OG 3/3); HAR 0 retired; PII clean. Findings P1 0 / P2 0 / P3 1 / P4 4. S-PW node -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE, pointer S-PW-R7a-ACCEPT; track and global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review146r1-20261111/TASK_RECORD_JF027_REVIEW_146_R1.md"
         }
       ],
       "execution_subgates": [
@@ -55850,9 +55857,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1",
-        "status": "IMPLEMENTED · awaiting review 146-R1",
-        "pointer": "REVIEW-146-R1",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1",
+        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer": "S-PW-R7a-ACCEPT",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -56487,6 +56494,18 @@
           "record_sha256": "BD903E34276C6E9CD6EE09459A24B283B59F65BC01CE625BC479658BD98EAB04",
           "next": "REVIEW-146-R1",
           "see": "spw_r7a_r1_20261111_spwr7a1"
+        },
+        "node_before_20261111_review146r1": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1",
+        "status_before_20261111_review146r1": "IMPLEMENTED · awaiting review 146-R1",
+        "pointer_before_20261111_review146r1": "REVIEW-146-R1",
+        "reviewed_in_review146r1_20261111_review146r1": {
+          "at": "2026-11-11T19:23:54.000Z",
+          "verdict": "PASS",
+          "repair_items": [],
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review146r1-20261111/TASK_RECORD_JF027_REVIEW_146_R1.md",
+          "record_sha256": "AB7B23CF6D16CB81CA02B0F64BE1E6B06F6D27B8707F67D275B9DBA9359736F4",
+          "next": "S-PW-R7a-ACCEPT",
+          "see": "review_146_r1_20261111_review146r1"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -75007,6 +75026,103 @@
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "review": "REVIEW-146-R1 next",
         "deploy": "OPS; the dashboard only with Packet C (D-DASHBOARD-DEPLOY-1)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–215"
+      },
+      "review_146_r1_20261111_review146r1": {
+        "at": "2026-11-11T19:23:54.000Z",
+        "date": "2026-11-11",
+        "packet": "JF027-REVIEW-146-R1 (focused re-review, Web) of JF027-S-PW-R7a after S-PW-R7a-R1",
+        "node": "+review-146-r1",
+        "reviewer": "one clean AI session, 0 sub-agents (wrote none of S-PW-R7a / -R1)",
+        "brief": "C:/dev/jf-briefs/REVIEW-146-R1.md (sha256 11AE767943E9908F8DFB4AF78FD239BEB1E3FA2FB31D82DD9B15944AAB7CF34F)",
+        "bound": {
+          "web": "spw-web-b spw-r7a 859aabda1967f0ac3c35ef3e89dfc85f93ac3c47 = 1822c825 + 8",
+          "staging": "otzfwilsiqrvbpcyahuv (215'')"
+        },
+        "verdict": "PASS",
+        "repair_items": [],
+        "items": {
+          "head": "859aabda verified (8 commits, 0 merges, clean, no upstream, not on a remote)",
+          "tests": "dashboard tsc 0, build --mode spw 0, node 683/683, vitest 1115 / 2 / 11 on an LF clone (STATE-3 pre-existing + an EOL-only byte-hash test; with the worktree bytes 1116 / 1 STATE-3 / 11 as the implementer); web build 0, tsc 0, 204/0/2 (env-only skips); base 1822c825 the same STATE-3",
+          "fails_before": "yes: 3 dashboard files 19 fail on 1822c825 code, 28/28 pass on head; web 0/1 -> 1/1",
+          "scan_venue": "10/10 gated (38 hits = base; entry files unchanged)",
+          "r146_01_counts_unchanged": "yes",
+          "r146_02_refused": "yes",
+          "r146_02_revert": "yes (server draft v3 after real publish + revert writes)",
+          "p3s": "8/8",
+          "p4s_spot": "5/5",
+          "locales": "4/4",
+          "stadium": "02:18",
+          "best_available": "Kategori B · 2 -> Tribun D1 Sira A Koltuk 10-11 (adjacent, front row)",
+          "undo_redo": "5/5 both ways (server, id-free geometry hash)",
+          "regression": "11/11",
+          "har_retired": "0 (6 HARs / 5,889 entries)",
+          "pii": "clean",
+          "staging_writes": "R146R1-* only: Events R146R1-Tiyatro a0e62b68, R146R1-Stadyum 4c3e4c79 (members-only drafts); layouts R146R1-Review-Kopya 8d887220, R146R1-Tiyatro plani 268c7673, R146R1-Stadyum plani 1ca218e1 - all draft at the end; server audit since 18:43Z: nothing else changed"
+        },
+        "findings": [
+          {
+            "id": "R146R1-01",
+            "proposed_rating": "P3",
+            "title": "after a refusal caused by another tab, the stale tab step 5 says 96 unmapped but its canvas lacks the new block (reload needed, no prompt)",
+            "route": "S-PW-R7b"
+          },
+          {
+            "id": "R146R1-02",
+            "proposed_rating": "P4",
+            "title": "closed seats solid grey + X + ring, not hatched",
+            "route": "SEATMAP-FIDELITY-2"
+          },
+          {
+            "id": "R146R1-03",
+            "proposed_rating": "P4",
+            "title": "area-level seat discs overlap row to row on a flat block (one pitch sizes the disc; pre-existing)",
+            "route": "SEATMAP-FIDELITY-2"
+          },
+          {
+            "id": "R146R1-04",
+            "proposed_rating": "P4",
+            "title": "gate arrow faint in dark theme; export arrow stem crosses the gate label",
+            "route": "SEATMAP-FIDELITY-2"
+          },
+          {
+            "id": "R146R1-05",
+            "proposed_rating": "P4",
+            "title": "two quickly drawn gates both named Giris A; checklist prints 4320 without separator",
+            "route": "S-PW-R7b"
+          }
+        ],
+        "totals": {
+          "P1": 0,
+          "P2": 0,
+          "P3": 1,
+          "P4": 4
+        },
+        "open_questions": [
+          "carried: OQ-SPWR7A1-1..5 (Owner ruling: carries)",
+          "carried: F-1..F-5 -> P9-R14"
+        ],
+        "answers_to_record_oqs": [],
+        "deviations": [
+          "R146R1-DEV-1 first gate run on a CRLF checkout (global core.autocrlf) failed one source-regex test; clones re-checked-out LF, gate re-run (crlf_run1/ kept)",
+          "R146R1-DEV-2 a setup eval logged the anon key start in WALK_LOG_setup.txt; redacted in place",
+          "R146R1-DEV-3 the shared walk session was not revoked server-side (local state deleted before a missed sign-out click); a fresh session was signed out through Cikis Yap; no global sign-out",
+          "R146R1-DEV-4 by hand = one driver action at a time after reading the previous screenshot (as REVIEW-146); the reviewer is not a first-time Host (stadium 02:18 uses multi-select paint)",
+          "R146R1-DEV-5 dashboard --mode spw; node edge stand-in for the public site (no wrangler / Cloudflare)"
+        ],
+        "staging_writes": "R146R1-* only: Events R146R1-Tiyatro a0e62b68, R146R1-Stadyum 4c3e4c79 (members-only drafts); layouts R146R1-Review-Kopya 8d887220, R146R1-Tiyatro plani 268c7673, R146R1-Stadyum plani 1ca218e1 - all draft at the end; server audit since 18:43Z: nothing else changed",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review146r1-20261111/TASK_RECORD_JF027_REVIEW_146_R1.md",
+        "record_sha256": "AB7B23CF6D16CB81CA02B0F64BE1E6B06F6D27B8707F67D275B9DBA9359736F4",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review146r1-20261111/FINDINGS_146_R1.md",
+        "findings_sha256": "B1307289056D31587DCEFFAF6308A095EAEB3DE3A58FE05015C87E3D2DE8D3F0",
+        "verdict_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review146r1-20261111/VERDICT_R146R1.json",
+        "verdict_sha256": "9E1E945AB47AFAC6CF53AE1D2E139B890F3181412A97F3B08C093F9D3CE714DC",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review146r1-20261111/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "next": "S-PW-R7a-ACCEPT",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -160139,6 +160255,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-PW-R7a-R1 brief 2026-11-11; 0 sub-agents)",
       "reason": "S-PW-R7a-R1 implemented (repairs after REVIEW-146; Web spw-r7a 859aabda = 1822c825 + 8 commits, not pushed; 0 sub-agents): R146-01 path disabled (215'' has no flag-only confirm; Onayla disabled with the reason, current vs would-be seats shown, the page reads only) + counts unchanged yes (R7A1 copy of the flagged migrated layout: 90 seats, hash, flags, updated_at equal before / after every control at 1280 / 768 / 390); R146-02 readiness server-side yes + publish refused yes (\"96 koltuk eslenmemis\", nothing written) + no locked state yes (refused snapshot -> back to draft, re-read); P3s 8/8; P4s 5/8 (R146-12 -> SEATMAP-FIDELITY-2, R146-17 -> S-PW-R7b, R146-18 record); locales 4/4 (420 keys); new tests fail on 1822c825 (19 + web 1); screenshots 52/52 read; dashboard node 683/683, vitest 1116 / 1 pre-existing STATE-3 / 11 skipped; web 205/0/1; retired RPC 0 (18 HARs / 6,343 entries); staging writes outside R7A1-* none; R7A1 layouts draft; S-PW node -> IMPLEMENTED · awaiting review 146-R1, pointer REVIEW-146-R1; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215."
+    },
+    {
+      "at": "2026-11-11T19:23:54.000Z",
+      "kind": "JF027_SPW_REVIEW146R1_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 146-R1 (review-only clean session; 0 sub-agents)",
+      "reason": "Focused re-review 146-R1 of JF027-S-PW-R7a after S-PW-R7a-R1 (Web spw-web-b spw-r7a 859aabda): PASS. R146-01 fixed (Onayla disabled with the exact text, 90 -> 120 shown, every control at 1280/768/390, counts / hash / flag / updated_at unchanged on the server, original never written); R146-02 fixed (second-tab block -> publish refused '96 koltuk eslenmemis' + 'Adim 5'e git', no snapshot, layout draft; intercepted snapshot answer -> real publish + revert writes, server draft v3, no stale 'Yayinlandi' banner); P3s 8/8; P4 spot 5/5; locales 4/4; stadium 02:18 by hand; best available adjacent pair; undo/redo 5/5; public regression 11/11 (+ R146-16 4/4, OG 3/3); HAR 0 retired; PII clean. Findings P1 0 / P2 0 / P3 1 / P4 4. S-PW node -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE, pointer S-PW-R7a-ACCEPT; track and global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215."
     }
   ],
   "delegated_decision_policy": {
@@ -185005,6 +185131,41 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review146-20261111/TASK_RECORD_JF027_REVIEW_146.md"
+    },
+    {
+      "id": "D-027-SPW-REVIEW146R1",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "at": "2026-11-11T19:23:54.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "S",
+      "findings": [
+        {
+          "id": "R146R1-01",
+          "proposed_rating": "P3",
+          "title": "after a refusal caused by another tab, the stale tab step 5 says 96 unmapped but its canvas lacks the new block (reload needed, no prompt)"
+        },
+        {
+          "id": "R146R1-02",
+          "proposed_rating": "P4",
+          "title": "closed seats solid grey + X + ring, not hatched"
+        },
+        {
+          "id": "R146R1-03",
+          "proposed_rating": "P4",
+          "title": "area-level seat discs overlap row to row on a flat block (one pitch sizes the disc; pre-existing)"
+        },
+        {
+          "id": "R146R1-04",
+          "proposed_rating": "P4",
+          "title": "gate arrow faint in dark theme; export arrow stem crosses the gate label"
+        },
+        {
+          "id": "R146R1-05",
+          "proposed_rating": "P4",
+          "title": "two quickly drawn gates both named Giris A; checklist prints 4320 without separator"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review146r1-20261111/TASK_RECORD_JF027_REVIEW_146_R1.md"
     }
   ],
   "scope_dispositions": [
@@ -295808,6 +295969,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "S-PW-R7a-R1 (Web spw-r7a 859aabda, IMPLEMENTED · awaiting review 146-R1; S-PW node pointer REVIEW-146-R1); the accepted Web head, execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r7a-r1-20261111/TASK_RECORD_JF027_S_PW_R7A_R1.md"
+    },
+    {
+      "at": "2026-11-11T19:23:54.000Z",
+      "previous": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
+      "current": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 146-R1 of JF027-S-PW-R7a (after -R1) at Web spw-web-b spw-r7a 859aabda: PASS; S-PW node pointer S-PW-R7a-ACCEPT; the execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review146r1-20261111/TASK_RECORD_JF027_REVIEW_146_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -315170,5 +315339,6 @@
   "updated_at_before_20261111_ops_215": "2026-11-11T12:56:10.000Z",
   "updated_at_before_20261111_spwr7a": "2026-11-11T13:22:28.000Z",
   "updated_at_before_20261111_review146": "2026-11-11T15:27:31.000Z",
-  "updated_at_before_20261111_spwr7a1": "2026-11-11T16:46:58.000Z"
+  "updated_at_before_20261111_spwr7a1": "2026-11-11T16:46:58.000Z",
+  "updated_at_before_20261111_review146r1": "2026-11-11T17:55:00.000Z"
 }

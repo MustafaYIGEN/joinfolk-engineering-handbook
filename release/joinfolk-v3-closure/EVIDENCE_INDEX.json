@@ -87557,6 +87557,27 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "the refused-snapshot revert proven with the snapshot answer intercepted in the browser (the publish and the revert are real server writes); the staging checks were scripted one action at a time (every screenshot read); F-4 flag-only confirm and the other 215'' gaps remain P9-R14; PRODUCTION NOT_APPLIED for migrations 121–215"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW146R1-20261111",
+      "class": "INDEPENDENT_REVIEW+INTEGRITY+BUILDS_TESTS_HEAD_BASE+FAIL_BEFORE+OWN_VENUE_SCAN+MIGRATION_REVIEW_SAFETY+READINESS_REFUSAL_AND_REVERT+P3_BY_HAND_STAGING_R146R1+LOCALES+STADIUM_TIMING+PUBLIC_REGRESSION+HAR+PII_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review146r1-20261111/TASK_RECORD_JF027_REVIEW_146_R1.md",
+      "sha256": "AB7B23CF6D16CB81CA02B0F64BE1E6B06F6D27B8707F67D275B9DBA9359736F4",
+      "observed_at": "2026-11-11T19:23:54.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/gate.sh (head + base, LF clones); failbefore.sh; venue_scan.py; r146r1_drv.mjs (the by-hand walk, R146R1-* on staging; second tab; snapshot intercept) + snap.py (server re-reads); pdf_check.py; edge_server.mjs + r146r1_public.mjs + og_check.mjs; har_audit.py; write_audit.mjs; pii_scan.mjs; ledger_review146r1.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-146-R1 of JF027-S-PW-R7a after -R1 (Web spw-web-b spw-r7a 859aabda)",
+      "verdict": "PASS",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_146_R1.md": "AB7B23CF6D16CB81CA02B0F64BE1E6B06F6D27B8707F67D275B9DBA9359736F4",
+        "FINDINGS_146_R1.md": "B1307289056D31587DCEFFAF6308A095EAEB3DE3A58FE05015C87E3D2DE8D3F0",
+        "VERDICT_R146R1.json": "9E1E945AB47AFAC6CF53AE1D2E139B890F3181412A97F3B08C093F9D3CE714DC",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "the snapshot refusal reproduced by intercepting the snapshot answer in the browser (Owner ruling); the publish and the revert are real staging writes re-read on the server; Ops rows not in scope; Lighthouse not required; PRODUCTION NOT_APPLIED for migrations 121–215"
     }
   ],
   "source_references": [
@@ -88049,7 +88070,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
-  "updated_at": "2026-11-11T17:55:00.000Z",
+  "updated_at": "2026-11-11T19:23:54.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -88544,5 +88565,6 @@
   "updated_at_before_20261111_ops_215": "2026-11-11T12:07:32.000Z",
   "updated_at_before_20261111_spwr7a": "2026-11-11T13:22:28.000Z",
   "updated_at_before_20261111_review146": "2026-11-11T15:27:31.000Z",
-  "updated_at_before_20261111_spwr7a1": "2026-11-11T16:46:58.000Z"
+  "updated_at_before_20261111_spwr7a1": "2026-11-11T16:46:58.000Z",
+  "updated_at_before_20261111_review146r1": "2026-11-11T17:55:00.000Z"
 }

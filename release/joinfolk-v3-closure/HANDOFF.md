@@ -6660,3 +6660,13 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Proof: new tests fail on 1822c825; dashboard node 683/683, vitest 1116 / 1 pre-existing STATE-3; web 205/0/1; screenshots 52/52 read; 0 retired RPC; staging writes R7A1-* only, layouts back to draft; PII clean.
 - DECISIONS.md: D-R146-RATINGS. Next for S-PW: REVIEW-146-R1 (then S-PW-R7a-ACCEPT; deploy = OPS, the dashboard with Packet C). F-1..F-5 remain P9-R14. Track / global pointers unchanged.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r7a-r1-20261111/TASK_RECORD_JF027_S_PW_R7A_R1.md (SHA-256 BD903E34276C6E9CD6EE09459A24B283B59F65BC01CE625BC479658BD98EAB04). PRODUCTION NOT_APPLIED for migrations 121–215.
+
+# HANDOFF - JF-CLOSE-027 REVIEW-146-R1 PASS (S-PW track, Web; 2026-11-11)
+
+- Focused re-review 146-R1 of S-PW-R7a after S-PW-R7a-R1 at Web spw-web-b spw-r7a 859aabda (1822c825 + 8; 0 sub-agents; signed-in walk by hand on staging, writes on R146R1-* only, all layouts back to draft).
+- R146-01 fixed: Onayla disabled with the exact text, current vs would-be (90 -> 120) shown, every control at 1280 / 768 / 390, counts / hash / flag / updated_at unchanged on the server, original never written.
+- R146-02 fixed: a second-tab block -> publish refused (96 koltuk eslenmemis + Adim 5e git), no snapshot, layout draft; the intercepted snapshot refusal -> real publish + revert writes, server draft v3, no stale banner.
+- P3s 8/8, P4 spot 5/5, locales 4/4, stadium 02:18 by hand, best available adjacent pair, undo/redo 5/5, public regression 11/11 (+ R146-16), HAR 0 retired, PII clean.
+- Findings P1 0 / P2 0 / P3 1 (R146R1-01 stale tab after a refusal needs a reload -> S-PW-R7b) / P4 4.
+- S-PW node -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE, pointer S-PW-R7a-ACCEPT. Track / global pointers, execution checkpoint, accepted heads, G6, task statuses unchanged. No Owner acceptance.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review146r1-20261111/TASK_RECORD_JF027_REVIEW_146_R1.md (SHA-256 AB7B23CF6D16CB81CA02B0F64BE1E6B06F6D27B8707F67D275B9DBA9359736F4). PRODUCTION NOT_APPLIED for migrations 121–215.
