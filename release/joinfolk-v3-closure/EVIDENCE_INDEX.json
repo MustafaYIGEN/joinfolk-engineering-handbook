@@ -87440,6 +87440,25 @@
         "TASK_RECORD_JF027_D20_ACCEPT.md": "6E624271F55D381107E4660B3F8749A0B7B040C13466A3A49F7A0E219C7E1F90"
       },
       "limitations": "records step; acceptance checks read, not rebuilt; PRODUCTION NOT_APPLIED for migrations 121–215"
+    },
+    {
+      "evidence_id": "EV-JF027-BUILD-41-20261111",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-41-20261110/TASK_RECORD_JF027_BUILD_41.md",
+      "sha256": "8C87F9CF604819F43AF170CFC584EDEF30FD672190DC606DB5EA13B34EFDED10",
+      "observed_at": "2026-11-11T11:26:40.000Z",
+      "status": "BUILT",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "build-41-20261110: static gate (tests / tsc / eslint growth / locales / Alert / emoji / permissions), local release APK of 36aa4b6, the full DR1-DR7 runsheet + RC rows on API 31 / 36 (dev_b41.py, coldswipe_ruling_b41.sh, own 214-prime stack), eas build:version:get, eas env:list preview (names only), eas build -p ios --profile staging --auto-submit, eas build -p android --profile staging / staging-aab, eas build:view x3, scripts/verify_b41.sh (download, sha256, aapt badging / permissions / xmltree with the Maps value redacted, AAB manifest strings, Supabase hosts, apksigner / keytool fingerprints vs build 40), scripts/ledger_b41.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-BUILD-41 (Mobile d12 36aa4b6b = a7d962f + bump, RC3; build 41)",
+      "verdict": "BUILT",
+      "files": {
+        "TASK_RECORD_JF027_BUILD_41.md": "8C87F9CF604819F43AF170CFC584EDEF30FD672190DC606DB5EA13B34EFDED10",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "release-engineer self-check; TestFlight group add and the Play closed-test upload are Owner actions; PRODUCTION NOT_APPLIED for migrations 121–215"
     }
   ],
   "source_references": [
@@ -87932,7 +87951,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R13_R2_IMPLEMENTED_REVIEW_144_R2_NEXT_P_98347448",
-  "updated_at": "2026-11-10T18:14:46.000Z",
+  "updated_at": "2026-11-11T11:26:40.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -88420,5 +88439,6 @@
   "execution_checkpoint_before_20261110_review144r1": "JF027_P9_R13_R1_IMPLEMENTED_REVIEW_144_R1_NEXT_P_254460c5",
   "updated_at_before_20261110_p9r13r2": "2026-11-10T16:43:47.000Z",
   "execution_checkpoint_before_20261110_p9r13r2": "JF027_P9_R13_REVIEW144R1_REPAIR_REQUIRED_P_254460c5",
-  "updated_at_before_20261110_d20_accept": "2026-11-10T18:08:42.000Z"
+  "updated_at_before_20261110_d20_accept": "2026-11-10T18:08:42.000Z",
+  "updated_at_before_20261111_build_41": "2026-11-10T18:14:46.000Z"
 }
