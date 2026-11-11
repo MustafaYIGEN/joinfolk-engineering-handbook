@@ -6650,3 +6650,13 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Findings P1 0 / P2 2 (R146-01 migration review Onayla changes seat counts without warning around F-4; R146-02 stale readiness: Satisa hazir while unmapped, silent half-publish) / P3 8 / P4 8.
 - S-PW node -> REPAIR_REQUIRED, pointer S-PW-R7a-R1. Track / global pointers, execution checkpoint, accepted heads, G6, task statuses unchanged. No Owner acceptance.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review146-20261111/TASK_RECORD_JF027_REVIEW_146.md (SHA-256 B2928C75F5B997C84235F99A5A393B6CE9EC6C9450A8E897BD89FD73382BA75F). PRODUCTION NOT_APPLIED for migrations 121–215.
+
+# HANDOFF - JF-CLOSE-027 S-PW-R7a-R1 implemented (S-PW track, Web / dashboard; repairs after REVIEW-146; 2026-11-11)
+
+- Web spw-web-b branch spw-r7a 859aabda = 1822c825 (the S-PW-R7a head) + 8 commits (P2, P3, I18N, WEB, E2E-FIX, E2E-FIX2, E2E-FIX3, DOC; 0 sub-agents; not pushed).
+- R146-01: the migration review writes nothing; 215'' has no flag-only confirm, so Onayla is disabled ("Onay, sunucu guncellemesinden sonra acilir - koltuk sayisi degismez") and each flagged layout shows current vs would-be seats; staging R7A1 copy: 90 seats, hash, flags, updated_at unchanged after every control.
+- R146-02: readiness is the server's (stale after every geometry / map / reserve change, re-read on steps 5 / 6, publish disabled while stale); publish = readiness -> publish -> snapshot, refused with the counts ("96 koltuk eslenmemis") and a refused snapshot puts the layout back to draft (staging proven).
+- P3s 8/8 (autosave parking, paint exit, 4 locales = 420 seatmapV2 keys, row strip, light gate tabs, export legend / title / date, closed seats, outside-canvas refusal); P4s 5/8 (R146-12 -> SEATMAP-FIDELITY-2, R146-17 -> S-PW-R7b, R146-18 record).
+- Proof: new tests fail on 1822c825; dashboard node 683/683, vitest 1116 / 1 pre-existing STATE-3; web 205/0/1; screenshots 52/52 read; 0 retired RPC; staging writes R7A1-* only, layouts back to draft; PII clean.
+- DECISIONS.md: D-R146-RATINGS. Next for S-PW: REVIEW-146-R1 (then S-PW-R7a-ACCEPT; deploy = OPS, the dashboard with Packet C). F-1..F-5 remain P9-R14. Track / global pointers unchanged.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r7a-r1-20261111/TASK_RECORD_JF027_S_PW_R7A_R1.md (SHA-256 BD903E34276C6E9CD6EE09459A24B283B59F65BC01CE625BC479658BD98EAB04). PRODUCTION NOT_APPLIED for migrations 121–215.

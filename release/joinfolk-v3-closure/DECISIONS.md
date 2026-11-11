@@ -9205,3 +9205,9 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
 - Source: C:/dev/jf-briefs/RULINGS-20261111.md (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Web", verbatim:
   > **S-PW-R7a carries**: noindex middleware for preview, OQ-SPWR6R2-1/-2, English date format in TR UI, Analitik cards at 390 px, Host page showcase grid (D-HOST-ALBUM-1), Event card rows (D-PROFILE-SHELL-2) on the public Host page.
 - Applied by S-PW-R7a (Web spw-r7a 1822c825): 6/6 (the preview noindex middleware, OQ-SPWR6R2-1, OQ-SPWR6R2-2, the date format, Analitik at 390 px, the Host page rows + the showcase grid shown only when its read answers). PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-R146-RATINGS (S-PW-R7a-R1 brief, the ratings of REVIEW-146; S-PW track; 2026-11-11; recorded 2026-11-11T17:55:00.000Z by JF027-S-PW-R7a-R1 step 0)
+
+- Source: C:/dev/jf-briefs/S-PW-R7a-R1.md (SHA-256 5D4B9B20F786C4F9D25AE2A86847E5BA8C1BA7ECBA3E97BBEF220F699648E99E), verbatim:
+  > R146-01/-02 P2 fixed here; P3s 1–8 fixed here; P4s within budget else carried; F-1..F-5 remain P9-R14 (F-4 P1, F-2 merge-with-aisle rule).
+- Applied by S-PW-R7a-R1 (Web spw-r7a 859aabda): R146-01 (path: Onayla disabled, no flag-only confirm in 215'') and R146-02 fixed; P3s 8/8; P4s 5/8 (R146-11, -13, -14, -15, -16), carried R146-12 -> SEATMAP-FIDELITY-2, R146-17 -> S-PW-R7b, R146-18 -> record only. PRODUCTION NOT_APPLIED for migrations 121–215.

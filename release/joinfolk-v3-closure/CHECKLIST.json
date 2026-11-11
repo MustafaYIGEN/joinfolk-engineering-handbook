@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-11T16:46:58.000Z",
+  "updated_at": "2026-11-11T17:55:00.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35242,6 +35242,13 @@
           "status": "OPEN",
           "reason": "Independent review 146 of JF027-S-PW-R7a (Web spw-web-b spw-r7a 1822c825): REPAIR_REQUIRED. Renderer own fixtures 31/31, 2,500 seats 60.0 fps, tap after zoom 20/20; wizard 4 families walked by hand (stadium 10:29 to Satışa hazır); undo/redo 10/10; F-4 Onayla unsafe (P2) and stale readiness / silent half-publish (P2). S-PW node -> REPAIR_REQUIRED, pointer S-PW-R7a-R1; track and global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review146-20261111/TASK_RECORD_JF027_REVIEW_146.md"
+        },
+        {
+          "at": "2026-11-11T17:55:00.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "S-PW-R7a-R1 implemented (repairs after REVIEW-146; Web spw-r7a 859aabda = 1822c825 + 8 commits, not pushed; 0 sub-agents): R146-01 path disabled (215'' has no flag-only confirm; Onayla disabled with the reason, current vs would-be seats shown, the page reads only) + counts unchanged yes (R7A1 copy of the flagged migrated layout: 90 seats, hash, flags, updated_at equal before / after every control at 1280 / 768 / 390); R146-02 readiness server-side yes + publish refused yes (\"96 koltuk eslenmemis\", nothing written) + no locked state yes (refused snapshot -> back to draft, re-read); P3s 8/8; P4s 5/8 (R146-12 -> SEATMAP-FIDELITY-2, R146-17 -> S-PW-R7b, R146-18 record); locales 4/4 (420 keys); new tests fail on 1822c825 (19 + web 1); screenshots 52/52 read; dashboard node 683/683, vitest 1116 / 1 pre-existing STATE-3 / 11 skipped; web 205/0/1; retired RPC 0 (18 HARs / 6,343 entries); staging writes outside R7A1-* none; R7A1 layouts draft; S-PW node -> IMPLEMENTED · awaiting review 146-R1, pointer REVIEW-146-R1; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r7a-r1-20261111/TASK_RECORD_JF027_S_PW_R7A_R1.md"
         }
       ],
       "execution_subgates": [
@@ -55843,9 +55850,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146",
-        "status": "REPAIR_REQUIRED",
-        "pointer": "S-PW-R7a-R1",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1",
+        "status": "IMPLEMENTED · awaiting review 146-R1",
+        "pointer": "REVIEW-146-R1",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -56469,6 +56476,17 @@
           "record_sha256": "B2928C75F5B997C84235F99A5A393B6CE9EC6C9450A8E897BD89FD73382BA75F",
           "next": "S-PW-R7a-R1",
           "see": "review_146_20261111_review146"
+        },
+        "node_before_20261111_spwr7a1": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146",
+        "status_before_20261111_spwr7a1": "REPAIR_REQUIRED",
+        "pointer_before_20261111_spwr7a1": "S-PW-R7a-R1",
+        "implemented_in_spwr7a1_20261111_spwr7a1": {
+          "at": "2026-11-11T17:55:00.000Z",
+          "web_head": "859aabda1967f0ac3c35ef3e89dfc85f93ac3c47",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r7a-r1-20261111/TASK_RECORD_JF027_S_PW_R7A_R1.md",
+          "record_sha256": "BD903E34276C6E9CD6EE09459A24B283B59F65BC01CE625BC479658BD98EAB04",
+          "next": "REVIEW-146-R1",
+          "see": "spw_r7a_r1_20261111_spwr7a1"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -74901,6 +74919,94 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review146-20261111/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "next": "S-PW-R7a-R1",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–215"
+      },
+      "spw_r7a_r1_20261111_spwr7a1": {
+        "at": "2026-11-11T17:55:00.000Z",
+        "date": "2026-11-11",
+        "packet": "JF027-S-PW-R7a-R1 (S-PW track, Web / dashboard: repairs after REVIEW-146 - migration Onayla safety, readiness re-check before publish, 8 P3s, P4s)",
+        "node": "+s-pw-r7a-r1",
+        "implementer": "one AI session, 0 sub-agents",
+        "brief": "C:/dev/jf-briefs/S-PW-R7a-R1.md (sha256 5D4B9B20F786C4F9D25AE2A86847E5BA8C1BA7ECBA3E97BBEF220F699648E99E)",
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/spw-web-b",
+          "branch": "spw-r7a",
+          "base": "1822c825545ae84c2348945198b808a2ead963a9",
+          "head": "859aabda1967f0ac3c35ef3e89dfc85f93ac3c47",
+          "commits": [
+            "304cea4258c0cecfb56e6f2ac55c84507e0b9f83 SPWR7A1-P2",
+            "f56ffcd5def5e52da28b530575b65d658e7c901a SPWR7A1-P3",
+            "7e869b96720b9b51dec475f0cc3b886848255f0e SPWR7A1-I18N",
+            "116e3013029c4131fd6570c77cf039c17c596bbd SPWR7A1-WEB",
+            "9a5b98bd1373b59aa46a6c41cb268ae69f037f16 SPWR7A1-E2E-FIX",
+            "95c08599fa57634a9a7ed3017389602c8f575085 SPWR7A1-E2E-FIX2",
+            "126d58047ad636ace683988f3bb03c98b38ac06b SPWR7A1-E2E-FIX3",
+            "859aabda1967f0ac3c35ef3e89dfc85f93ac3c47 SPWR7A1-DOC"
+          ],
+          "pushed": false
+        },
+        "platform": "unchanged (binds 215'' on staging otzfwilsiqrvbpcyahuv)",
+        "mobile": "unchanged",
+        "bridge": {
+          "head": "859aabda",
+          "r146_01_path": "disabled (no flag-only confirm in 215'')",
+          "r146_01_counts_unchanged": "yes",
+          "r146_02_readiness_server_side": "yes",
+          "r146_02_publish_refused": "yes",
+          "r146_02_no_locked_state": "yes",
+          "p3s": "8/8",
+          "p4s": "5/8",
+          "locales": "4/4",
+          "tests_fail_before": "yes (1822c825: 19 dashboard + 1 web)",
+          "screenshots": "52/52",
+          "commits": "8/8"
+        },
+        "proof": {
+          "dashboard": "tsc 0; tsc -b + vite build --mode spw 0; node 683/683 (with a build + JOINFOLK_PLATFORM_RELEASE_ROOT); vitest 1116 pass / 1 pre-existing (STATE-3) / 11 skipped",
+          "web": "tsc 0; build 0; test 205/0/1 skipped",
+          "scan_venue": "10/10 gated (spwr6r2-dash)",
+          "staging": "REVIEW_SAFETY PASS; WIZARD_WALK 22/23 (390 harness tap -> finding -> FIX); PHONE 4/4; RERUN 3/3; FINAL_PASS 7/7; STEP_CHANGE 2/2",
+          "har": "0 retired RPC in 18 sanitized HARs / 6,343 entries",
+          "staging_writes": "R7A1-* only (Event R7A1-Tiyatro draft; layouts R7A1-Tiyatro plani, R7A1-Review-Kopya draft)",
+          "pii_scan": "logs/PII_SCAN.txt",
+          "lighthouse": "not required"
+        },
+        "decisions_recorded": [
+          "D-R146-RATINGS"
+        ],
+        "findings_for_other_tracks": [
+          "F-1..F-5 remain P9-R14 (F-4 P1: a flag-only confirm; F-2 merge-with-aisle rule)"
+        ],
+        "open_questions": [
+          "OQ-SPWR7A1-1",
+          "OQ-SPWR7A1-2",
+          "OQ-SPWR7A1-3",
+          "OQ-SPWR7A1-4",
+          "OQ-SPWR7A1-5",
+          "carried: OQ-SPWR7A-1..9"
+        ],
+        "declared_deviations": [
+          "DEV-SPWR7A1-1",
+          "DEV-SPWR7A1-2",
+          "DEV-SPWR7A1-3",
+          "DEV-SPWR7A1-4",
+          "DEV-SPWR7A1-5"
+        ],
+        "carried": [
+          "R146-12 -> SEATMAP-FIDELITY-2",
+          "R146-17 -> S-PW-R7b",
+          "R146-18 -> record only"
+        ],
+        "pointer_note": "track and global pointers unchanged (D-LEDGER-POINTERS-1); the S-PW node carries its own pointer",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r7a-r1-20261111/TASK_RECORD_JF027_S_PW_R7A_R1.md",
+        "record_sha256": "BD903E34276C6E9CD6EE09459A24B283B59F65BC01CE625BC479658BD98EAB04",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r7a-r1-20261111/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "REVIEW-146-R1 next",
+        "deploy": "OPS; the dashboard only with Packet C (D-DASHBOARD-DEPLOY-1)",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -160023,6 +160129,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 146 (review-only clean session; 0 sub-agents)",
       "reason": "Independent review 146 of JF027-S-PW-R7a (Web spw-web-b spw-r7a 1822c825): REPAIR_REQUIRED. Renderer own fixtures 31/31, 2,500 seats 60.0 fps, tap after zoom 20/20; wizard 4 families walked by hand (stadium 10:29 to Satışa hazır); undo/redo 10/10; F-4 Onayla unsafe (P2) and stale readiness / silent half-publish (P2). S-PW node -> REPAIR_REQUIRED, pointer S-PW-R7a-R1; track and global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215."
+    },
+    {
+      "at": "2026-11-11T17:55:00.000Z",
+      "kind": "JF027_SPW_R7A_R1_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-PW-R7a-R1 brief 2026-11-11; 0 sub-agents)",
+      "reason": "S-PW-R7a-R1 implemented (repairs after REVIEW-146; Web spw-r7a 859aabda = 1822c825 + 8 commits, not pushed; 0 sub-agents): R146-01 path disabled (215'' has no flag-only confirm; Onayla disabled with the reason, current vs would-be seats shown, the page reads only) + counts unchanged yes (R7A1 copy of the flagged migrated layout: 90 seats, hash, flags, updated_at equal before / after every control at 1280 / 768 / 390); R146-02 readiness server-side yes + publish refused yes (\"96 koltuk eslenmemis\", nothing written) + no locked state yes (refused snapshot -> back to draft, re-read); P3s 8/8; P4s 5/8 (R146-12 -> SEATMAP-FIDELITY-2, R146-17 -> S-PW-R7b, R146-18 record); locales 4/4 (420 keys); new tests fail on 1822c825 (19 + web 1); screenshots 52/52 read; dashboard node 683/683, vitest 1116 / 1 pre-existing STATE-3 / 11 skipped; web 205/0/1; retired RPC 0 (18 HARs / 6,343 entries); staging writes outside R7A1-* none; R7A1 layouts draft; S-PW node -> IMPLEMENTED · awaiting review 146-R1, pointer REVIEW-146-R1; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215."
     }
   ],
   "delegated_decision_policy": {
@@ -295684,6 +295800,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 146 of JF027-S-PW-R7a at Web spw-web-b spw-r7a 1822c825: REPAIR_REQUIRED; S-PW node pointer S-PW-R7a-R1; the execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review146-20261111/TASK_RECORD_JF027_REVIEW_146.md"
+    },
+    {
+      "at": "2026-11-11T17:55:00.000Z",
+      "previous": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
+      "current": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "S-PW-R7a-R1 (Web spw-r7a 859aabda, IMPLEMENTED · awaiting review 146-R1; S-PW node pointer REVIEW-146-R1); the accepted Web head, execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r7a-r1-20261111/TASK_RECORD_JF027_S_PW_R7A_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -315045,5 +315169,6 @@
   "updated_at_before_20261111_ops_215_step0": "2026-11-11T12:07:32.000Z",
   "updated_at_before_20261111_ops_215": "2026-11-11T12:56:10.000Z",
   "updated_at_before_20261111_spwr7a": "2026-11-11T13:22:28.000Z",
-  "updated_at_before_20261111_review146": "2026-11-11T15:27:31.000Z"
+  "updated_at_before_20261111_review146": "2026-11-11T15:27:31.000Z",
+  "updated_at_before_20261111_spwr7a1": "2026-11-11T16:46:58.000Z"
 }

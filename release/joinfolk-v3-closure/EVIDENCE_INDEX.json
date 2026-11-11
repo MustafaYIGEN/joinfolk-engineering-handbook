@@ -87538,6 +87538,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "Ops rows BLOCKED-OPS; seated switch off (buyer reads answered for the Event manager); no holds / orders; screenshots 38 captured (14 opened; the others capture states verified through view frames and DOM reads); PRODUCTION NOT_APPLIED for migrations 121–215"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R7A-R1-20261111",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r7a-r1-20261111/TASK_RECORD_JF027_S_PW_R7A_R1.md",
+      "sha256": "BD903E34276C6E9CD6EE09459A24B283B59F65BC01CE625BC479658BD98EAB04",
+      "observed_at": "2026-11-11T17:55:00.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "dashboard: tsc / tsc -b + vite build --mode spw / test:node (JOINFOLK_PLATFORM_RELEASE_ROOT) / vitest; web: tsc / build / npm test; fails-before on a temporary 1822c825 worktree; scripts/r7a1_setup.mjs, r7a1_review_safety.mjs, r7a1_wizard_walk.mjs, r7a1_phone.mjs, r7a1_rerun.mjs, r7a1_final_pass.mjs, r7a1_step_change.mjs (signed-in staging walks, R7A1-* only, playwright-core + system Chrome, dashboard vite dev --mode spw 4293), r7a1_cleanup_audit.mjs; pii_scan.mjs; merge_locales.py; ledger_spwr7a1.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R7a-R1 (Web spw-r7a 859aabda = 1822c825 + 8 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R7A_R1.md": "BD903E34276C6E9CD6EE09459A24B283B59F65BC01CE625BC479658BD98EAB04",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "the refused-snapshot revert proven with the snapshot answer intercepted in the browser (the publish and the revert are real server writes); the staging checks were scripted one action at a time (every screenshot read); F-4 flag-only confirm and the other 215'' gaps remain P9-R14; PRODUCTION NOT_APPLIED for migrations 121–215"
     }
   ],
   "source_references": [
@@ -88030,7 +88049,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
-  "updated_at": "2026-11-11T16:46:58.000Z",
+  "updated_at": "2026-11-11T17:55:00.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -88524,5 +88543,6 @@
   "execution_checkpoint_before_20261111_review144r2": "JF027_P9_R13_R2_IMPLEMENTED_REVIEW_144_R2_NEXT_P_98347448",
   "updated_at_before_20261111_ops_215": "2026-11-11T12:07:32.000Z",
   "updated_at_before_20261111_spwr7a": "2026-11-11T13:22:28.000Z",
-  "updated_at_before_20261111_review146": "2026-11-11T15:27:31.000Z"
+  "updated_at_before_20261111_review146": "2026-11-11T15:27:31.000Z",
+  "updated_at_before_20261111_spwr7a1": "2026-11-11T16:46:58.000Z"
 }
