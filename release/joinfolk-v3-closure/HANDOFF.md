@@ -6642,3 +6642,11 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Findings for P9: F-1 no category-map read, F-2 ring neighbours not mergeable (aisle gap), F-3 one best-available statement timeout, F-4 review confirm regenerates migrated seats, F-5 no layout delete. OQ-SPWR7A-1..9.
 - DECISIONS.md: D-SPW-R7A-CARRIES. Next for S-PW: REVIEW-146 (then S-PW-R7a-ACCEPT; deploy = OPS, the dashboard with Packet C). Track / global pointers unchanged.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r7a-20261111/TASK_RECORD_JF027_S_PW_R7A.md (SHA-256 982A55302661D2CBAEFACD1DCE0D6F9F455EAAC22DDFB3314461DC6FCE10BDD1). PRODUCTION NOT_APPLIED for migrations 121–215.
+
+# HANDOFF - JF-CLOSE-027 REVIEW-146 REPAIR_REQUIRED (S-PW track, Web; 2026-11-11)
+
+- Independent review 146 of S-PW-R7a (seat-map editor v2) at Web spw-web-b spw-r7a 1822c825 (abed4cf + 11; 0 sub-agents; signed-in walk by hand on staging, writes on R146-* only, all layouts back to draft).
+- Verified: integrity, builds / tests (pre-existing fails only), fail-before FIX1-3, own /venue scan 10/10 gated, own renderer fixtures 31/31, 2,500 seats 60 fps, tap after zoom 20/20, wizard 4 families (stadium 10:29 to Satisa hazir), undo/redo 10/10, phone width, best available, carries 6/6, public regression 11/11, HAR 0 retired, Lighthouse login 0 / Event +3, PII clean. Ops rows BLOCKED-OPS.
+- Findings P1 0 / P2 2 (R146-01 migration review Onayla changes seat counts without warning around F-4; R146-02 stale readiness: Satisa hazir while unmapped, silent half-publish) / P3 8 / P4 8.
+- S-PW node -> REPAIR_REQUIRED, pointer S-PW-R7a-R1. Track / global pointers, execution checkpoint, accepted heads, G6, task statuses unchanged. No Owner acceptance.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review146-20261111/TASK_RECORD_JF027_REVIEW_146.md (SHA-256 B2928C75F5B997C84235F99A5A393B6CE9EC6C9450A8E897BD89FD73382BA75F). PRODUCTION NOT_APPLIED for migrations 121–215.

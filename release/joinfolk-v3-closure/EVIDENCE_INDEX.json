@@ -87517,6 +87517,27 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "live Ops rows BLOCKED-OPS (no Ops identity; 0 official layouts on staging); stadium timing scripted, not a human first-time user; the kroki preview files were not on disk (text spec); PRODUCTION NOT_APPLIED for migrations 121–215"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW146-20261111",
+      "class": "INDEPENDENT_REVIEW+INTEGRITY+BUILDS_TESTS_HEAD_BASE+FAIL_BEFORE+OWN_VENUE_SCAN+OWN_RENDERER_FIXTURES+PERF+TAP_AFTER_ZOOM+WIZARD_WALK_BY_HAND_STAGING_R146+MIGRATION_REVIEW_F4+PUBLIC_REGRESSION+HAR+LIGHTHOUSE+PII_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review146-20261111/TASK_RECORD_JF027_REVIEW_146.md",
+      "sha256": "B2928C75F5B997C84235F99A5A393B6CE9EC6C9450A8E897BD89FD73382BA75F",
+      "observed_at": "2026-11-11T16:46:58.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/gate.sh (head + base); failbefore.sh; venue_scan.py; r146-renderer.test.ts + r146_harness_run.mjs (fixtures, perf); r146_drv.mjs (the by-hand walk, R146-* on staging) + tap_targets.py / tap_run.mjs; layout_snap.mjs; review_counts.mjs / seat_diff.mjs / scan_flagged.mjs; edge_server.mjs + r146_public.mjs + og_check.mjs + noindex_probe.mjs; r146_lighthouse.mjs; har_audit.py; write_audit.mjs; pii_scan.mjs; ledger_review146.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-146 of JF027-S-PW-R7a (Web spw-web-b spw-r7a 1822c825)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_146.md": "B2928C75F5B997C84235F99A5A393B6CE9EC6C9450A8E897BD89FD73382BA75F",
+        "FINDINGS_146.md": "719C5D5EDD513E81422FC46304BA04E37AA134AFA6FF3516A8BF6613DF1649DE",
+        "VERDICT_R146.json": "97814A5DD3F5F80159A54C66B98EEDC09AAA0CAE2A09B1C53B1D11F7ACB67F94",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Ops rows BLOCKED-OPS; seated switch off (buyer reads answered for the Event manager); no holds / orders; screenshots 38 captured (14 opened; the others capture states verified through view frames and DOM reads); PRODUCTION NOT_APPLIED for migrations 121–215"
     }
   ],
   "source_references": [
@@ -88009,7 +88030,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
-  "updated_at": "2026-11-11T15:27:31.000Z",
+  "updated_at": "2026-11-11T16:46:58.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -88502,5 +88523,6 @@
   "updated_at_before_20261111_review144r2": "2026-11-11T11:26:40.000Z",
   "execution_checkpoint_before_20261111_review144r2": "JF027_P9_R13_R2_IMPLEMENTED_REVIEW_144_R2_NEXT_P_98347448",
   "updated_at_before_20261111_ops_215": "2026-11-11T12:07:32.000Z",
-  "updated_at_before_20261111_spwr7a": "2026-11-11T13:22:28.000Z"
+  "updated_at_before_20261111_spwr7a": "2026-11-11T13:22:28.000Z",
+  "updated_at_before_20261111_review146": "2026-11-11T15:27:31.000Z"
 }
