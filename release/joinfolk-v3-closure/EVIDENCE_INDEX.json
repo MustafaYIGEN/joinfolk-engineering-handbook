@@ -87498,6 +87498,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "staging only; lock window 84 s (expected 10-20 s) in tester hours on the Owner's instruction; the address sweep, the hold race and the v2 block label on the rehearsal copy (catalogue = staging, 0 diff; DEV-OPS215-3 / -4 / -7); client smoke by the Owner on TestFlight 41 pending; implementer self-check; PRODUCTION NOT_APPLIED for migrations 121–215"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R7A-20261111",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r7a-20261111/TASK_RECORD_JF027_S_PW_R7A.md",
+      "sha256": "982A55302661D2CBAEFACD1DCE0D6F9F455EAAC22DDFB3314461DC6FCE10BDD1",
+      "observed_at": "2026-11-11T15:27:31.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "dashboard: tsc / vite build --mode spw / test:node / vitest; web: tsc / npm test / build; scripts/r7a_setup.mjs, r7a_e2e_stadium.mjs, r7a_e2e_families.mjs, r7a_best_ui.mjs, r7a_e2e_review_phone.mjs (signed-in staging walks, R7A-* only, playwright-core + system Chrome, dashboard vite dev 4193), r7a_lighthouse.mjs (previews 4195 / 4196), r7a_write_audit.mjs, r7a_cleanup.mjs, perf_run.mjs; pii_scan.mjs; ledger_spwr7a.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R7a (Web spw-r7a 1822c825 = abed4cf1 + 11 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R7A.md": "982A55302661D2CBAEFACD1DCE0D6F9F455EAAC22DDFB3314461DC6FCE10BDD1",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "live Ops rows BLOCKED-OPS (no Ops identity; 0 official layouts on staging); stadium timing scripted, not a human first-time user; the kroki preview files were not on disk (text spec); PRODUCTION NOT_APPLIED for migrations 121–215"
     }
   ],
   "source_references": [
@@ -87990,7 +88009,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
-  "updated_at": "2026-11-11T13:22:28.000Z",
+  "updated_at": "2026-11-11T15:27:31.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -88482,5 +88501,6 @@
   "updated_at_before_20261111_build_41": "2026-11-10T18:14:46.000Z",
   "updated_at_before_20261111_review144r2": "2026-11-11T11:26:40.000Z",
   "execution_checkpoint_before_20261111_review144r2": "JF027_P9_R13_R2_IMPLEMENTED_REVIEW_144_R2_NEXT_P_98347448",
-  "updated_at_before_20261111_ops_215": "2026-11-11T12:07:32.000Z"
+  "updated_at_before_20261111_ops_215": "2026-11-11T12:07:32.000Z",
+  "updated_at_before_20261111_spwr7a": "2026-11-11T13:22:28.000Z"
 }

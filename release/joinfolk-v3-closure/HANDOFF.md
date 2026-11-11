@@ -6633,3 +6633,12 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Lock window 84 s (OBS-OPS215-1: budget minutes for #215 in the Packet C production window). G6 proof -> D-G6-MINIMUMS-26 (Platform 98347448, Mobile 36aa4b6, Web abed4cf). Backup A 172d5896 kept in C:/dev/staging-backups (local).
 - Functions 14 = d3f663e2 (unchanged). Next: the Owner's client smoke on TestFlight 41; Ops sets min_client_build 42 only after build 42 is published (D-GATE-1); P9-R14 = 216 (D-P9R14-LIST).
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-215-20261111/OPS_215_STAGING.md (SHA-256 7BECD4AE5629810612ECA67F4FD812E7DA6658FE95222F2412527F5639FA5DD1). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–215.
+
+# HANDOFF - JF-CLOSE-027 S-PW-R7a implemented (S-PW track, Web / dashboard; 2026-11-11)
+
+- Web spw-web-b branch spw-r7a 1822c825 = abed4cf1 (accepted Web head + preview banner) + 11 commits (RENDER, LIB, WIZARD, V1-REMOVE, E2E-FIX1..3, CARRIES-DASH, CARRIES-WEB, DOC, A4; 0 sub-agents; not pushed).
+- The seat-map editor v2 (D-SEATMAP-2 2 / 3 / 4a) bound to P9 215'': one renderer (lib/seatmap-render; 2,500 seats 59.9 fps), the 6-step wizard /host/venue-v2/:layoutId (+ ?event=), the Event seat plan /host/events/:id/venue-v2, the migration review, the Ops library /ops/venue-plans; the v1 editor (pages/area-plan, /venue) removed, the 10 entries gated (10/10).
+- Proof: e2e on staging (R7A-* only) stadium / theatre / club / blank all PASS; stadium empty -> "Satisa hazir" 01:20 (scripted); carries 6/6; Lighthouse delta login 0 / Event +1; 0 retired RPC; no staging write outside R7A-*. Live Ops rows BLOCKED-OPS.
+- Findings for P9: F-1 no category-map read, F-2 ring neighbours not mergeable (aisle gap), F-3 one best-available statement timeout, F-4 review confirm regenerates migrated seats, F-5 no layout delete. OQ-SPWR7A-1..9.
+- DECISIONS.md: D-SPW-R7A-CARRIES. Next for S-PW: REVIEW-146 (then S-PW-R7a-ACCEPT; deploy = OPS, the dashboard with Packet C). Track / global pointers unchanged.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r7a-20261111/TASK_RECORD_JF027_S_PW_R7A.md (SHA-256 982A55302661D2CBAEFACD1DCE0D6F9F455EAAC22DDFB3314461DC6FCE10BDD1). PRODUCTION NOT_APPLIED for migrations 121–215.

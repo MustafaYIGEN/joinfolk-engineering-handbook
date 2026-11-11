@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-11T13:22:28.000Z",
+  "updated_at": "2026-11-11T15:27:31.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35228,6 +35228,13 @@
           "status": "OPEN",
           "reason": "JF027-OPS-215 (0 sub-agents; step 0 D-P9R13-OWNER-ACCEPTANCE written before, snapshot 776b652): migration 215'' (9DD503F7) of p9-r10 98347448 applied to staging otzfwilsiqrvbpcyahuv on the Owner's \"Apply now\" (tester hours): backup A 172d5896…, rehearsal POSTIMAGE_OK (7,897 ms), staging PREIMAGE_OK post-214 / POSTIMAGE_OK first apply, ledger 171, lock window 84,151 ms (expected 10-20 s; OBS-OPS215-1); v1 361 layouts / 3,069 sections / 709,454 seats -> v2 361 layouts / 3,069 areas / 708,714 seats / 149 map rows (740 seats in non-seated sections not carried, 0 dropped; 248 layouts / 1,623 areas to review); backfill 467 personal Events -> attendees, 183 Host / system kept public (rows before 0); 028E state:215 PASS; grants 0 / 60 / 628; 17/17 new tables RLS on; gate off (min_client_build NULL), 19/19 retired RPCs callable as 214'; address sweep 61 functions 0 leaks (rehearsal copy); address_masked yes; limited card yes; hold race yes (rehearsal copy); seated off; VENDOR_INFO 14; smoke 12/12; no Edge change (14/14, dry-run 0). S-DE-E -> DONE (Owner) · staging 215 · 98347448 (functions d3f663e2 = 98347448; geocode google, city mode); AE scope staging line -> #215; G6 proof -> D-G6-MINIMUMS-26; PRODUCTION NOT_APPLIED for migrations 121–215.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-215-20261111/OPS_215_STAGING.md"
+        },
+        {
+          "at": "2026-11-11T15:27:31.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "S-PW-R7a implemented (seat-map editor v2 bound to P9 215, D-SEATMAP-2 sections 2 / 3 / 4a; Web spw-r7a 1822c825 = abed4cf1 + 11 commits, not pushed; 0 sub-agents): renderer 31/31 + 2,500 seats 59.9 fps; wizard steps 1-6 yes; ring / cut / split / merge / table array yes (ring neighbours not mergeable: F-2); categories first + reserve + gates yes; best available yes; export PDF / PNG yes; library Ops + attach + copy-on-write yes in code, live BLOCKED-OPS (no Ops identity, 0 official layouts); v1 removed + scan 10/10; migration review yes (R7A copy); phone width yes; e2e 4 families yes on staging (R7A-* only); stadium timing 01:20 scripted; carries 6/6; screenshots 34/34 read; Lighthouse delta login 0 / Event +1 (5 runs); retired RPC 0; staging writes outside R7A-* none; S-PW node -> IMPLEMENTED · awaiting review 146, pointer REVIEW-146; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r7a-20261111/TASK_RECORD_JF027_S_PW_R7A.md"
         }
       ],
       "execution_subgates": [
@@ -55829,9 +55836,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1",
-        "status": "DEPLOYED · public site ec2d99d live (router 4f7385a1, W 5fb8732f); dashboard held (production at 120)",
-        "pointer": "S-PW-R7a",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a",
+        "status": "IMPLEMENTED · awaiting review 146",
+        "pointer": "REVIEW-146",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -56429,7 +56436,18 @@
         },
         "node_before_20261110_opsweb1": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept",
         "status_before_20261110_opsweb1": "ACCEPTED (Owner) · ec2d99d",
-        "pointer_before_20261110_opsweb1": "OPS-WEB-1"
+        "pointer_before_20261110_opsweb1": "OPS-WEB-1",
+        "node_before_20261111_spwr7a": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1",
+        "status_before_20261111_spwr7a": "DEPLOYED · public site ec2d99d live (router 4f7385a1, W 5fb8732f); dashboard held (production at 120)",
+        "pointer_before_20261111_spwr7a": "S-PW-R7a",
+        "implemented_in_spwr7a_20261111_spwr7a": {
+          "at": "2026-11-11T15:27:31.000Z",
+          "web_head": "1822c825545ae84c2348945198b808a2ead963a9",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r7a-20261111/TASK_RECORD_JF027_S_PW_R7A.md",
+          "record_sha256": "982A55302661D2CBAEFACD1DCE0D6F9F455EAAC22DDFB3314461DC6FCE10BDD1",
+          "next": "REVIEW-146",
+          "see": "spw_r7a_20261111_spwr7a"
+        }
       },
       "p67_merge_20261022_p6_accept": {
         "node": "P67-MERGE +p67-merge +review-101 +p67-r1 +review-104 +p67-r2 +p67-accept",
@@ -74584,6 +74602,105 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-215",
         "jf027_verified": false
+      },
+      "spw_r7a_20261111_spwr7a": {
+        "at": "2026-11-11T15:27:31.000Z",
+        "date": "2026-11-11",
+        "packet": "JF027-S-PW-R7a (S-PW track, Web / dashboard: seat-map editor v2, v1 removed, venue library, migration review, carries)",
+        "node": "+s-pw-r7a",
+        "implementer": "one AI session, 0 sub-agents",
+        "brief": "C:/dev/jf-briefs/S-PW-R7a.md (sha256 4E69A8CEB5279B925CB055D7D1711F55C97F107853A734E079784DD08AE8EC89)",
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/spw-web-b",
+          "branch": "spw-r7a",
+          "base": "abed4cf17be9dfdd953e76768df8688657ad8d6c",
+          "head": "1822c825545ae84c2348945198b808a2ead963a9",
+          "commits": [
+            "3ef193c2afa73922c3fc56be41e765aaf283e9cb SPWR7A-RENDER",
+            "f869facde6f2c11566fec0a3d1306708510e6afa SPWR7A-LIB",
+            "d5e58c2a7f1a3dd3f1d52f995b741deb89bb0a8d SPWR7A-WIZARD",
+            "5a10b347c68b01f955ccf4e90f87c9fec02c7990 SPWR7A-V1-REMOVE",
+            "d5ba194b3cf8295706fa68b9448b9fef8efad87a SPWR7A-E2E-FIX1",
+            "e50e05284dc5e319ab89ed1ac1392966342f74da SPWR7A-E2E-FIX2",
+            "e8cb3b866ec482d4056780c94ba3e46f5c40b5f1 SPWR7A-CARRIES-DASH",
+            "b9cbf900ca2155262c00ef12ac362c5ad1fa025d SPWR7A-CARRIES-WEB",
+            "ec8598e9636b502c47c0af89e23d168793a480bb SPWR7A-E2E-FIX3",
+            "4836bea586b5c8d451e7582a6e926ed865a2e463 SPWR7A-DOC",
+            "1822c825545ae84c2348945198b808a2ead963a9 SPWR7A-A4"
+          ],
+          "pushed": false
+        },
+        "platform": "unchanged (binds 215'' on staging otzfwilsiqrvbpcyahuv)",
+        "mobile": "unchanged",
+        "bridge": {
+          "head": "1822c825",
+          "renderer_tests": "31/31",
+          "fps_2500_seats": 59.9,
+          "wizard_steps": "1 yes, 2 yes, 3 yes, 4 yes, 5 yes, 6 yes",
+          "ring_cut_split_merge_table_array": "yes/yes/yes/yes (ring neighbours AREAS_NOT_ADJACENT: F-2)/yes",
+          "categories_first_reserve_gates": "yes/yes/yes",
+          "best_available_preview": "yes",
+          "export_pdf_png": "yes/yes",
+          "library_ops_attach_copy_on_write": "code yes; live BLOCKED-OPS",
+          "v1_removed_scan": "yes, 10/10",
+          "migration_review": "yes",
+          "phone_width_mode": "yes",
+          "e2e_4_families": "yes",
+          "stadium_timing": "01:20 (scripted)",
+          "carries": "6/6",
+          "screenshots": "34/34",
+          "commits": "11/34"
+        },
+        "proof": {
+          "dashboard": "tsc 0; vite build --mode spw 0; node 671/672 (analytics-r4 env: 12/12 with it); vitest 1088 pass / 1 pre-existing (STATE-3) / 11 skipped",
+          "web": "tsc 0; build 0; test 204/0/1 skipped",
+          "lighthouse": "login 56->56, Event 84->85 (5-run medians; a 3-run pass gave -7 from noise, kept)",
+          "har": "0 retired RPC in 8 sanitized HARs / 3,547 entries",
+          "staging_writes": "R7A-* layouts (13) and Events (5) only; cleanup: layouts draft, Events unpublished drafts",
+          "pii_scan": "logs/PII_SCAN.txt",
+          "eslint": "not configured (n/a)"
+        },
+        "decisions_recorded": [
+          "D-SPW-R7A-CARRIES"
+        ],
+        "findings_for_other_tracks": [
+          "F-1 no category-map read (P9-R14)",
+          "F-2 ring aisle gap blocks merging ring neighbours",
+          "F-3 get_best_available_v1 one statement timeout",
+          "F-4 review confirm via area upsert regenerates migrated seats",
+          "F-5 no layout delete"
+        ],
+        "open_questions": [
+          "OQ-SPWR7A-1",
+          "OQ-SPWR7A-2",
+          "OQ-SPWR7A-3",
+          "OQ-SPWR7A-4",
+          "OQ-SPWR7A-5",
+          "OQ-SPWR7A-6",
+          "OQ-SPWR7A-7",
+          "OQ-SPWR7A-8",
+          "OQ-SPWR7A-9",
+          "carried: OQ-SPWR6R1-*, R145-07/-11/-13/-15/-16/-17"
+        ],
+        "declared_deviations": [
+          "DEV-SPWR7A-1",
+          "DEV-SPWR7A-2",
+          "DEV-SPWR7A-3",
+          "DEV-SPWR7A-4",
+          "DEV-SPWR7A-5",
+          "DEV-SPWR7A-6"
+        ],
+        "pointer_note": "track and global pointers unchanged (D-LEDGER-POINTERS-1); the S-PW node carries its own pointer",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r7a-20261111/TASK_RECORD_JF027_S_PW_R7A.md",
+        "record_sha256": "982A55302661D2CBAEFACD1DCE0D6F9F455EAAC22DDFB3314461DC6FCE10BDD1",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r7a-20261111/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "REVIEW-146 next",
+        "deploy": "OPS; the dashboard only with Packet C (D-DASHBOARD-DEPLOY-1); the preview alias may be deployed by OPS earlier",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–215"
       }
     },
     {
@@ -159682,6 +159799,16 @@
       "change_request": "none",
       "authority": "OWNER (D-P9R13-OWNER-ACCEPTANCE, via the OPS-215 brief; \"Apply now\") + IMPLEMENTER (OPS-215; 0 sub-agents)",
       "reason": "JF027-OPS-215 (0 sub-agents; step 0 D-P9R13-OWNER-ACCEPTANCE written before, snapshot 776b652): migration 215'' (9DD503F7) of p9-r10 98347448 applied to staging otzfwilsiqrvbpcyahuv on the Owner's \"Apply now\" (tester hours): backup A 172d5896…, rehearsal POSTIMAGE_OK (7,897 ms), staging PREIMAGE_OK post-214 / POSTIMAGE_OK first apply, ledger 171, lock window 84,151 ms (expected 10-20 s; OBS-OPS215-1); v1 361 layouts / 3,069 sections / 709,454 seats -> v2 361 layouts / 3,069 areas / 708,714 seats / 149 map rows (740 seats in non-seated sections not carried, 0 dropped; 248 layouts / 1,623 areas to review); backfill 467 personal Events -> attendees, 183 Host / system kept public (rows before 0); 028E state:215 PASS; grants 0 / 60 / 628; 17/17 new tables RLS on; gate off (min_client_build NULL), 19/19 retired RPCs callable as 214'; address sweep 61 functions 0 leaks (rehearsal copy); address_masked yes; limited card yes; hold race yes (rehearsal copy); seated off; VENDOR_INFO 14; smoke 12/12; no Edge change (14/14, dry-run 0). S-DE-E -> DONE (Owner) · staging 215 · 98347448 (functions d3f663e2 = 98347448; geocode google, city mode); AE scope staging line -> #215; G6 proof -> D-G6-MINIMUMS-26; PRODUCTION NOT_APPLIED for migrations 121–215."
+    },
+    {
+      "at": "2026-11-11T15:27:31.000Z",
+      "kind": "JF027_SPW_R7A_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-PW-R7a brief 2026-11-11; 0 sub-agents)",
+      "reason": "S-PW-R7a implemented (seat-map editor v2 bound to P9 215, D-SEATMAP-2 sections 2 / 3 / 4a; Web spw-r7a 1822c825 = abed4cf1 + 11 commits, not pushed; 0 sub-agents): renderer 31/31 + 2,500 seats 59.9 fps; wizard steps 1-6 yes; ring / cut / split / merge / table array yes (ring neighbours not mergeable: F-2); categories first + reserve + gates yes; best available yes; export PDF / PNG yes; library Ops + attach + copy-on-write yes in code, live BLOCKED-OPS (no Ops identity, 0 official layouts); v1 removed + scan 10/10; migration review yes (R7A copy); phone width yes; e2e 4 families yes on staging (R7A-* only); stadium timing 01:20 scripted; carries 6/6; screenshots 34/34 read; Lighthouse delta login 0 / Event +1 (5 runs); retired RPC 0; staging writes outside R7A-* none; S-PW node -> IMPLEMENTED · awaiting review 146, pointer REVIEW-146; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215."
     }
   ],
   "delegated_decision_policy": {
@@ -295227,6 +295354,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 144-R2 of JF027-P9-R13 after P9-R13-R2 at Platform p9-r10 98347448: PASS; P9 node pointer P9-R13-ACCEPT; track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review144r2-20261111/TASK_RECORD_JF027_REVIEW_144_R2.md"
+    },
+    {
+      "at": "2026-11-11T15:27:31.000Z",
+      "previous": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
+      "current": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "S-PW-R7a (Web spw-r7a 1822c825, IMPLEMENTED · awaiting review 146; S-PW node pointer REVIEW-146); the accepted Web head, execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r7a-20261111/TASK_RECORD_JF027_S_PW_R7A.md"
     }
   ],
   "next_checkpoint": {
@@ -314586,5 +314721,6 @@
   "checkpoint_evidence_before_20261111_review144r2": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r13-r2-20261110/TASK_RECORD_JF027_P9_R13_R2.md",
   "updated_at_before_20261111_review144r2": "2026-11-11T11:26:40.000Z",
   "updated_at_before_20261111_ops_215_step0": "2026-11-11T12:07:32.000Z",
-  "updated_at_before_20261111_ops_215": "2026-11-11T12:56:10.000Z"
+  "updated_at_before_20261111_ops_215": "2026-11-11T12:56:10.000Z",
+  "updated_at_before_20261111_spwr7a": "2026-11-11T13:22:28.000Z"
 }
