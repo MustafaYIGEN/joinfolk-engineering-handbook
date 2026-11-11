@@ -87479,6 +87479,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "AI-session procedural independence; local disposable Postgres stacks from the P9-R13 214 staging-shape dump and the OPS-211 Storage-74 dump; the sweep is a dynamic call sweep with generated arguments (a read reachable only with other arguments is covered by the static suite and the address matrix, not proven by the sweep)"
+    },
+    {
+      "evidence_id": "EV-JF027-OPS-215-20261111",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-215-20261111/OPS_215_STAGING.md",
+      "sha256": "7BECD4AE5629810612ECA67F4FD812E7DA6658FE95222F2412527F5639FA5DD1",
+      "observed_at": "2026-11-11T13:22:28.000Z",
+      "status": "DONE",
+      "track": "OPS",
+      "task": "JF-CLOSE-027",
+      "command": "ops-215-20261111/scripts: ledger_step0.py (step 0, --dry-run on a copy first), target_check.sh, pre215.sql, catalog_md5.sql, fingerprint.sql, row_counts.sql, mgmt_read.py (secret names / functions list), fn_changed.py, health_read.py, RELEASE_PREFLIGHT_028E.sql (state:214 / 215), sum028e.py, dump.sh (backup A), rehearsal_restore.sh, apply_mig.sh (apply_022s_migration.sh 215: rehearsal, staging, re-runs), activity_pre_apply.sql, window215*.sql, post215.sql, api_ctx215.sql, ctx2-4.sql, retired_args.sql, api_215.py, suite_215_address_sweep_v1_behavior.sql (rehearsal copy), hold_race_215.sh (rehearsal copy), end215.sql, ledger_ops215.py (--dry-run on a copy first); psql / pg_dump 17.6 (docker supabase/postgres 17.6.1.167)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-215 (staging 215, p9-r10 98347448; step 0 D-P9R13-OWNER-ACCEPTANCE)",
+      "verdict": "DONE",
+      "files": {
+        "OPS_215_STAGING.md": "7BECD4AE5629810612ECA67F4FD812E7DA6658FE95222F2412527F5639FA5DD1",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "staging only; lock window 84 s (expected 10-20 s) in tester hours on the Owner's instruction; the address sweep, the hold race and the v2 block label on the rehearsal copy (catalogue = staging, 0 diff; DEV-OPS215-3 / -4 / -7); client smoke by the Owner on TestFlight 41 pending; implementer self-check; PRODUCTION NOT_APPLIED for migrations 121–215"
     }
   ],
   "source_references": [
@@ -87971,7 +87990,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
-  "updated_at": "2026-11-11T12:07:32.000Z",
+  "updated_at": "2026-11-11T13:22:28.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -88462,5 +88481,6 @@
   "updated_at_before_20261110_d20_accept": "2026-11-10T18:08:42.000Z",
   "updated_at_before_20261111_build_41": "2026-11-10T18:14:46.000Z",
   "updated_at_before_20261111_review144r2": "2026-11-11T11:26:40.000Z",
-  "execution_checkpoint_before_20261111_review144r2": "JF027_P9_R13_R2_IMPLEMENTED_REVIEW_144_R2_NEXT_P_98347448"
+  "execution_checkpoint_before_20261111_review144r2": "JF027_P9_R13_R2_IMPLEMENTED_REVIEW_144_R2_NEXT_P_98347448",
+  "updated_at_before_20261111_ops_215": "2026-11-11T12:07:32.000Z"
 }

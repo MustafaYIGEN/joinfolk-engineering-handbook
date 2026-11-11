@@ -6626,3 +6626,10 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - D-P9R13-OWNER-ACCEPTANCE (2026-11-11 13:09): Platform p9-r10 98347448 (215'' 9DD503F7; review 144-R2 PASS) is the accepted Platform head (supersedes d3f663e2). P9 node pointer -> OPS-215.
 - Recorded in DECISIONS.md: D-R144R2-RATINGS, D-ADDR-LEAK-1 §2 (build-42 timing addendum), D-GATE-1 (timing addendum), D-HANDLE-1, D-REBUY-1 (M-159), D-TABBAR-1 v2, D-TABICONS-1, D-MEMORIES-1 v2, D-HOST-ALBUM-1, D-DASHBOARD-DEPLOY-1, D-MACHINE-IDLE-3, P11-WEB-PERSONAL, D-P9R14-LIST, D-G6-MINIMUMS-26. Already recorded: D-ADDR-LEAK-1 §2 (D-R144R1-RULINGS, 2026-11-10), D-GATE-1 (P9-R13-R1 step 0, 2026-11-10), D-R144R2-RULINGS (review 144-R2, 2026-11-11).
 - Next: OPS-215 steps 1-7 (staging 215'', gate off); G6 proof at step 7. PRODUCTION NOT_APPLIED for migrations 121–215.
+
+# HANDOFF - JF-CLOSE-027 OPS-215: staging at #215 (OPS track, 2026-11-11)
+
+- Migration 215'' (p9-r10 98347448, D-P9R13-OWNER-ACCEPTANCE) applied to staging and verified: ledger 252 / 171 after #44; 028E state:215 PASS (known push 503 FAIL only); PUBLIC 0 / anon 60 / authenticated 628; gate off (min_client_build NULL); seated_ticketing off; 361 v1 layouts / 708,714 seats copied; 467 personal Events attendee-only.
+- Lock window 84 s (OBS-OPS215-1: budget minutes for #215 in the Packet C production window). G6 proof -> D-G6-MINIMUMS-26 (Platform 98347448, Mobile 36aa4b6, Web abed4cf). Backup A 172d5896 kept in C:/dev/staging-backups (local).
+- Functions 14 = d3f663e2 (unchanged). Next: the Owner's client smoke on TestFlight 41; Ops sets min_client_build 42 only after build 42 is published (D-GATE-1); P9-R14 = 216 (D-P9R14-LIST).
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-215-20261111/OPS_215_STAGING.md (SHA-256 7BECD4AE5629810612ECA67F4FD812E7DA6658FE95222F2412527F5639FA5DD1). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–215.
