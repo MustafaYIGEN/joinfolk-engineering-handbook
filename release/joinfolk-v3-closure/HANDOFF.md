@@ -6670,3 +6670,20 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Findings P1 0 / P2 0 / P3 1 (R146R1-01 stale tab after a refusal needs a reload -> S-PW-R7b) / P4 4.
 - S-PW node -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE, pointer S-PW-R7a-ACCEPT. Track / global pointers, execution checkpoint, accepted heads, G6, task statuses unchanged. No Owner acceptance.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review146r1-20261111/TASK_RECORD_JF027_REVIEW_146_R1.md (SHA-256 AB7B23CF6D16CB81CA02B0F64BE1E6B06F6D27B8707F67D275B9DBA9359736F4). PRODUCTION NOT_APPLIED for migrations 121–215.
+
+# HANDOFF - JF-CLOSE-027 S-PW-R7a-ACCEPT recorded (S-PW track, Web; 2026-11-11; by OPS-WEB-2 step 0)
+
+- Owner accepted S-PW-R7a at Web spw-r7a 859aabda (abed4cf + 19) on REVIEW-146-R1 PASS; carried: P9-R14 (F-1..F-5; F-4 P1 flag-only confirm), S-PW-R7b (R146R1-01, implementer OQs), S-PW-R7b / SEATMAP-FIDELITY-2 (P4s).
+- D-CITYWALLS-3 recorded (city-walls search result: one city card, counter chips, venue thumbnails; Mobile).
+- G6 Web line -> spw-r7a 859aabda (D-G6-MINIMUMS-27); Platform / Mobile unchanged; G6 NOT_DONE.
+- S-PW node -> ACCEPTED (Owner) · 859aabda, pointer OPS-WEB-2. Track / global pointers, execution checkpoint, task statuses unchanged. Local tag spw-r7a-accept. PRODUCTION NOT_APPLIED for migrations 121–215.
+
+# HANDOFF - JF-CLOSE-027 OPS-WEB-2 DONE (S-PW track, Web + staging settings; 2026-11-11)
+
+- S-PW-R7a-ACCEPT recorded at step 0 (Web spw-r7a 859aabda; G6 Web line -> 859aabda, D-G6-MINIMUMS-27; D-CITYWALLS-3).
+- Dashboard 859aabda (staging env) on the preview alias https://editor-v2.joinfolk-dashboard-live.pages.dev (deployment f53b715b, noindex); app.join-folk.com unchanged (d591e4e9).
+- preview.join-folk.com refreshed to 859aabda (joinfolk-web-preview cac7d092; rollback 078c5edf); noindex on every route; Host page card rows live.
+- Staging: seated_ticketing_enabled false -> true through ops_set_seated_ticketing_v1 as the new Ops test account (aal2, audited); min_client_build NULL; paid off. Reversal: the same RPC with false.
+- Ops test account ops.test@staging.join-folk.invalid (ops_identities_v1 + plane ops + TOTP; secrets C:/dev/.secrets/web.test-ops.env). The Ops console runs only on ops.join-folk.com / localhost: /ops/venue-plans verified on localhost with the same build.
+- Handover: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-2-20261111/FIDELITY2_SETUP.md (SHA-256 070B19C70625E60A75FE41886DFA901333BBC55971FA0681B90981E3F2DB2767). Next: SEATMAP-FIDELITY-2.
+- S-PW node -> DONE, pointer SEATMAP-FIDELITY-2. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-2-20261111/TASK_RECORD_JF027_OPS_WEB_2.md (SHA-256 201228CC75A18E065A1677B339A7BEDB0A0A67FB215FF5243E042B8C643E4CCB). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–215.

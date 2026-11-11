@@ -87578,6 +87578,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "the snapshot refusal reproduced by intercepting the snapshot answer in the browser (Owner ruling); the publish and the revert are real staging writes re-read on the server; Ops rows not in scope; Lighthouse not required; PRODUCTION NOT_APPLIED for migrations 121–215"
+    },
+    {
+      "evidence_id": "JF027-OPS-WEB-2-20261111",
+      "class": "OWNER_ACCEPTANCE_RECORD+PREVIEW_DEPLOY_STAGING+SMOKE+STAGING_SETTING_CHANGE+OPS_TEST_ACCOUNT+HANDOVER_DOC+PII_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-2-20261111/TASK_RECORD_JF027_OPS_WEB_2.md",
+      "sha256": "201228CC75A18E065A1677B339A7BEDB0A0A67FB215FF5243E042B8C643E4CCB",
+      "observed_at": "2026-11-11T19:53:30.000Z",
+      "status": "DONE",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "ledger_opsweb2_accept.py (dry run first); build_opsweb2.sh; bundle_checks.sh; cf.sh pages deploy (editor-v2 alias; joinfolk-web-preview main); cfapi.sh + cfproj.py; smoke.sh; smoke_signed.mjs; ops_account.py create / seated on; ops_smoke.mjs; stg.py (reads); pii_scan.py; ledger_opsweb2.py (dry run first)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-WEB-2 (Web spw-r7a 859aabda; staging otzfwilsiqrvbpcyahuv)",
+      "files": {
+        "TASK_RECORD_JF027_OPS_WEB_2.md": "201228CC75A18E065A1677B339A7BEDB0A0A67FB215FF5243E042B8C643E4CCB",
+        "FIDELITY2_SETUP.md": "070B19C70625E60A75FE41886DFA901333BBC55971FA0681B90981E3F2DB2767",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Ops console only on ops.join-folk.com / localhost (alias refuses the Ops origin); staging data holds production Storage URLs (OBS-OPSWEB2-1); PRODUCTION NOT_APPLIED for migrations 121–215"
     }
   ],
   "source_references": [
@@ -88070,7 +88089,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
-  "updated_at": "2026-11-11T19:23:54.000Z",
+  "updated_at": "2026-11-11T19:53:30.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -88566,5 +88585,6 @@
   "updated_at_before_20261111_spwr7a": "2026-11-11T13:22:28.000Z",
   "updated_at_before_20261111_review146": "2026-11-11T15:27:31.000Z",
   "updated_at_before_20261111_spwr7a1": "2026-11-11T16:46:58.000Z",
-  "updated_at_before_20261111_review146r1": "2026-11-11T17:55:00.000Z"
+  "updated_at_before_20261111_review146r1": "2026-11-11T17:55:00.000Z",
+  "updated_at_before_20261111_opsweb2": "2026-11-11T19:23:54.000Z"
 }

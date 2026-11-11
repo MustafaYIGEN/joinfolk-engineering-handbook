@@ -9211,3 +9211,19 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
 - Source: C:/dev/jf-briefs/S-PW-R7a-R1.md (SHA-256 5D4B9B20F786C4F9D25AE2A86847E5BA8C1BA7ECBA3E97BBEF220F699648E99E), verbatim:
   > R146-01/-02 P2 fixed here; P3s 1–8 fixed here; P4s within budget else carried; F-1..F-5 remain P9-R14 (F-4 P1, F-2 merge-with-aisle rule).
 - Applied by S-PW-R7a-R1 (Web spw-r7a 859aabda): R146-01 (path: Onayla disabled, no flag-only confirm in 215'') and R146-02 fixed; P3s 8/8; P4s 5/8 (R146-11, -13, -14, -15, -16), carried R146-12 -> SEATMAP-FIDELITY-2, R146-17 -> S-PW-R7b, R146-18 -> record only. PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## S-PW-R7a-ACCEPT (Owner acceptance; S-PW track, Web; 2026-11-11; recorded 2026-11-11T19:35:04.000Z by JF027-OPS-WEB-2 step 0)
+
+- Source: the OPS-WEB-2 brief C:/dev/jf-briefs/OPS-WEB-2.md (SHA-256 05CF10E8E7B926911587324E4105C790AB4C7788F5F7ECEC8A0031BC1FA36F64), "Step 0 — Acceptance", verbatim:
+  > S-PW-R7a accepted at Web `859aabda` (abed4cf + 19) on REVIEW-146-R1 PASS; F-1..F-5 → P9-R14 (F-4 P1, flag-only confirm; F-2 merge-with-aisle; F-5 delete layout; F-1 category-map read; F-3 best-available timeout); R146R1-01 → S-PW-R7b; P4s → S-PW-R7b/SEATMAP-FIDELITY-2; implementer OQs (plural phrases, TR shortcut letters, published areas panel, template names language, flag-only wiring) → S-PW-R7b.
+- Web head: spw-web-b branch spw-r7a 859aabda1967f0ac3c35ef3e89dfc85f93ac3c47; local tag `spw-r7a-accept`. S-PW node -> ACCEPTED (Owner) · 859aabda, pointer OPS-WEB-2. Task statuses, track / global pointers unchanged. PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-CITYWALLS-3 (Owner ruling; D track, Mobile; 2026-11-11; recorded 2026-11-11T19:35:04.000Z by JF027-OPS-WEB-2 step 0)
+
+- Source: the OPS-WEB-2 brief (SHA-256 05CF10E8E7B926911587324E4105C790AB4C7788F5F7ECEC8A0031BC1FA36F64), "Step 0 — Acceptance", addendum (the RULINGS-20261111.md addendum), verbatim:
+  > **D-CITYWALLS-3** — City-walls search result: one city card at the top (avatar, name, "Bulunduğun şehir · duvar açık", counter chips), venues below with their cover/logo thumbnails (initial letter when none); the second pin-row for the city is removed. Counters are soft chips `etkinlik n ›` / `anı n ›` (non-zero = faint orange, zero = grey); `etkinlik ›` opens the city's Event list, `anı ›` and the row-end `›` open the wall. Row 60 dp, chips ≥ 32 dp.
+
+## D-G6-MINIMUMS-27 (Owner decision; G6, Web line; 2026-11-11; recorded 2026-11-11T19:35:04.000Z by JF027-OPS-WEB-2 step 0)
+
+- Source: the OPS-WEB-2 brief (SHA-256 05CF10E8E7B926911587324E4105C790AB4C7788F5F7ECEC8A0031BC1FA36F64), "Step 0 — Acceptance", verbatim: "G6: Web `859aabda`." The brief names no id; D-G6-MINIMUMS-27 is the recorder's (next after D-G6-MINIMUMS-26).
+- Supersedes the Web line of D-G6-MINIMUMS-26 (Web spw-r6 abed4cf): Web -> spw-r7a 859aabda (abed4cf + 19). Platform p9-r10 98347448 and Mobile d12 36aa4b6 (build 41) unchanged. G6 stays NOT_DONE. PRODUCTION NOT_APPLIED for migrations 121–215.

@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-11T19:23:54.000Z",
+  "updated_at": "2026-11-11T19:53:30.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35256,6 +35256,20 @@
           "status": "OPEN",
           "reason": "Focused re-review 146-R1 of JF027-S-PW-R7a after S-PW-R7a-R1 (Web spw-web-b spw-r7a 859aabda): PASS. R146-01 fixed (Onayla disabled with the exact text, 90 -> 120 shown, every control at 1280/768/390, counts / hash / flag / updated_at unchanged on the server, original never written); R146-02 fixed (second-tab block -> publish refused '96 koltuk eslenmemis' + 'Adim 5'e git', no snapshot, layout draft; intercepted snapshot answer -> real publish + revert writes, server draft v3, no stale 'Yayinlandi' banner); P3s 8/8; P4 spot 5/5; locales 4/4; stadium 02:18 by hand; best available adjacent pair; undo/redo 5/5; public regression 11/11 (+ R146-16 4/4, OG 3/3); HAR 0 retired; PII clean. Findings P1 0 / P2 0 / P3 1 / P4 4. S-PW node -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE, pointer S-PW-R7a-ACCEPT; track and global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review146r1-20261111/TASK_RECORD_JF027_REVIEW_146_R1.md"
+        },
+        {
+          "at": "2026-11-11T19:35:04.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Owner acceptance S-PW-R7a-ACCEPT recorded by JF027-OPS-WEB-2 step 0: S-PW-R7a accepted at Web spw-r7a 859aabda (abed4cf + 19) on REVIEW-146-R1 PASS; S-PW node -> ACCEPTED (Owner) · 859aabda, pointer OPS-WEB-2; D-CITYWALLS-3 recorded; G6 Web line -> 859aabda (D-G6-MINIMUMS-27; G6 stays NOT_DONE); track and global pointers, execution checkpoint and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–215.",
+          "evidence": "C:/dev/jf-briefs/OPS-WEB-2.md"
+        },
+        {
+          "at": "2026-11-11T19:53:30.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-OPS-WEB-2: S-PW-R7a accepted at 859aabda (step 0); dashboard 859aabda (staging) on the preview alias editor-v2.joinfolk-dashboard-live.pages.dev (f53b715b; production d591e4e9 untouched); preview.join-folk.com refreshed to 859aabda (cac7d092); staging seated_ticketing on via the Ops RPC; Ops test account with TOTP; FIDELITY2_SETUP.md written. S-PW node -> DONE, pointer SEATMAP-FIDELITY-2; track / global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged by this write; production touched: NO; PRODUCTION NOT_APPLIED for migrations 121–215.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-2-20261111/TASK_RECORD_JF027_OPS_WEB_2.md"
         }
       ],
       "execution_subgates": [
@@ -55857,9 +55871,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1",
-        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
-        "pointer": "S-PW-R7a-ACCEPT",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2",
+        "status": "DONE · OPS-WEB-2: editor-v2 preview alias (staging) live, seated_ticketing on (staging), Ops test account ready; app.join-folk.com unchanged (d591e4e9)",
+        "pointer": "SEATMAP-FIDELITY-2",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -55957,7 +55971,7 @@
         "review": "independent review 100 next",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
-        "owner_acceptance": "ACCEPTED_BY_OWNER (S-PW-R6-ACCEPT, 2026-11-10)",
+        "owner_acceptance": "ACCEPTED_BY_OWNER (S-PW-R7a-ACCEPT, 2026-11-11)",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-202",
         "node_before_20261022_review100": "S-PW +s-pw",
         "status_before_20261022_review100": "IMPLEMENTED · awaiting review 100",
@@ -56023,9 +56037,9 @@
         "status_before_20261024_records_1": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
         "pointer_before_20261024_records_1": "S-PW-ACCEPT",
         "owner_acceptance_before_20261024_records_1": "NOT_RECORDED",
-        "accepted_date": "2026-11-10",
-        "web_accepted_head": "ec2d99da6f5d280f740921d793d6fb578b2b3b26",
-        "web_accepted_head_scope": "S-PW-R6 + R1 + R2 on spw-r6 (c416bb8b + 12); review 145-R2 PASS; the OPS-WEB-1 deploy object",
+        "accepted_date": "2026-11-11",
+        "web_accepted_head": "859aabda1967f0ac3c35ef3e89dfc85f93ac3c47",
+        "web_accepted_head_scope": "S-PW-R7a + R1 on spw-r7a (abed4cf + 19); reviews 146 REPAIR_REQUIRED / 146-R1 PASS; the OPS-WEB-2 deploy object (staging preview)",
         "web_accepted_head_before_note_20261024_records_1": "no web_accepted_head leaf existed on the S-PW node; the D-5 node keeps 5e255284 as written",
         "s-pw-accept": {
           "at": "2026-10-24T08:29:40.000Z",
@@ -56506,7 +56520,106 @@
           "record_sha256": "AB7B23CF6D16CB81CA02B0F64BE1E6B06F6D27B8707F67D275B9DBA9359736F4",
           "next": "S-PW-R7a-ACCEPT",
           "see": "review_146_r1_20261111_review146r1"
-        }
+        },
+        "s-pw-r7a-accept": {
+          "at": "2026-11-11T19:35:04.000Z",
+          "date": "2026-11-11",
+          "packet": "JF027-OPS-WEB-2 step 0 (operator)",
+          "status": "ACCEPTED (Owner) · 859aabda",
+          "decision": "S-PW-R7a-ACCEPT",
+          "text": "S-PW-R7a accepted at Web `859aabda` (abed4cf + 19) on REVIEW-146-R1 PASS; F-1..F-5 → P9-R14 (F-4 P1, flag-only confirm; F-2 merge-with-aisle; F-5 delete layout; F-1 category-map read; F-3 best-available timeout); R146R1-01 → S-PW-R7b; P4s → S-PW-R7b/SEATMAP-FIDELITY-2; implementer OQs (plural phrases, TR shortcut letters, published areas panel, template names language, flag-only wiring) → S-PW-R7b.",
+          "brief": "C:/dev/jf-briefs/OPS-WEB-2.md",
+          "brief_sha256": "05CF10E8E7B926911587324E4105C790AB4C7788F5F7ECEC8A0031BC1FA36F64",
+          "web_head": "859aabda1967f0ac3c35ef3e89dfc85f93ac3c47",
+          "web_head_scope": "spw-web-b branch spw-r7a = abed4cf + 19 (S-PW-R7a 11, S-PW-R7a-R1 8)",
+          "review": "REVIEW-146 REPAIR_REQUIRED -> REVIEW-146-R1 PASS (P1 0 P2 0 P3 1 (R146R1-01 -> S-PW-R7b) P4 4)",
+          "local_tag": "spw-r7a-accept -> 859aabda1967f0ac3c35ef3e89dfc85f93ac3c47",
+          "carried": {
+            "P9-R14": [
+              "F-4 (P1, flag-only confirm)",
+              "F-2 merge-with-aisle",
+              "F-5 delete layout",
+              "F-1 category-map read",
+              "F-3 best-available timeout"
+            ],
+            "S-PW-R7b": [
+              "R146R1-01",
+              "P4s",
+              "implementer OQs: plural phrases, TR shortcut letters, published areas panel, template names language, flag-only wiring"
+            ],
+            "SEATMAP-FIDELITY-2": [
+              "P4s"
+            ]
+          },
+          "also_recorded": "D-CITYWALLS-3; D-G6-MINIMUMS-27 (G6 Web line)",
+          "next": "OPS-WEB-2",
+          "g6": "D-G6-MINIMUMS-27: Web -> 859aabda; Platform / Mobile unchanged",
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–215"
+        },
+        "node_before_20261111_spwr7aaccept": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1",
+        "status_before_20261111_spwr7aaccept": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer_before_20261111_spwr7aaccept": "S-PW-R7a-ACCEPT",
+        "owner_acceptance_before_20261111_spwr7aaccept": "ACCEPTED_BY_OWNER (S-PW-R6-ACCEPT, 2026-11-10)",
+        "accepted_date_before_20261111_spwr7aaccept": "2026-11-10",
+        "web_accepted_head_before_20261111_spwr7aaccept": "ec2d99da6f5d280f740921d793d6fb578b2b3b26",
+        "web_accepted_head_scope_before_20261111_spwr7aaccept": "S-PW-R6 + R1 + R2 on spw-r6 (c416bb8b + 12); review 145-R2 PASS; the OPS-WEB-1 deploy object",
+        "ops-web-2": {
+          "at": "2026-11-11T19:53:30.000Z",
+          "date": "2026-11-11",
+          "packet": "JF027-OPS-WEB-2 (operator; Owner gates: step 2 \"go\", step 3 \"go (Recommended)\")",
+          "status": "DONE · OPS-WEB-2: editor-v2 preview alias (staging) live, seated_ticketing on (staging), Ops test account ready; app.join-folk.com unchanged (d591e4e9)",
+          "brief": "C:/dev/jf-briefs/OPS-WEB-2.md",
+          "brief_sha256": "05CF10E8E7B926911587324E4105C790AB4C7788F5F7ECEC8A0031BC1FA36F64",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-2-20261111/TASK_RECORD_JF027_OPS_WEB_2.md",
+          "record_sha256": "201228CC75A18E065A1677B339A7BEDB0A0A67FB215FF5243E042B8C643E4CCB",
+          "fidelity2_setup": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-2-20261111/FIDELITY2_SETUP.md",
+          "fidelity2_setup_sha256": "070B19C70625E60A75FE41886DFA901333BBC55971FA0681B90981E3F2DB2767",
+          "web_head": "859aabda1967f0ac3c35ef3e89dfc85f93ac3c47",
+          "builds": {
+            "dashboard": "tsc 0; vite build --mode staging (production bundle; DEV-OPSWEB2-1)",
+            "web": "tsc 0; tests 203/0/3; legal gate 21; VITE_ENV=preview",
+            "production_ref_in_bundles": 0,
+            "staging_ref_present": true
+          },
+          "dashboard_alias": {
+            "project": "joinfolk-dashboard-live",
+            "branch": "editor-v2",
+            "deployment": "f53b715b-3aa5-4049-bacc-04536a82679f",
+            "url": "https://editor-v2.joinfolk-dashboard-live.pages.dev",
+            "noindex": "per-deployment _headers + robots Disallow (curl-verified)",
+            "production_branch": "untouched; canonical d591e4e9-10e1-451d-ac49-dc51b9eb3bdf"
+          },
+          "preview_site": {
+            "project": "joinfolk-web-preview",
+            "deployment": "cac7d092-23e7-4397-9072-174060f97b8a",
+            "rollback": "078c5edf-3cb5-49d9-b711-16ee7de47af0",
+            "domain": "preview.join-folk.com resolves (DNS added by the Owner)",
+            "x_robots_tag": "all routes incl. Functions (R7a _middleware.js)"
+          },
+          "smoke": "27/27 (curl 16, signed-in alias 8, preview 3); Ops 5/5 (alias origin-refused by design; /ops/venue-plans on localhost with the same dist)",
+          "staging": {
+            "seated_ticketing_enabled": "false -> true (ops_set_seated_ticketing_v1 as the Ops account, aal2; audit platform.seated_ticketing_set 2026-11-11 19:48:46Z); reversal: same RPC false",
+            "min_client_build": "NULL",
+            "paid_ticketing_enabled": "false",
+            "ops_account": "ops.test@staging.join-folk.invalid 67590ce5-c284-496a-bc99-f44a63131968: ops_identities_v1 active / 15 min, app_metadata plane ops, TOTP verified; secrets C:/dev/.secrets/web.test-ops.env",
+            "v2_attachments": "12, all R7A*/R146* drafts"
+          },
+          "deviations": [
+            "DEV-OPSWEB2-1 dashboard build mode staging",
+            "DEV-OPSWEB2-3 Ops page verified on localhost (origin list)",
+            "DEV-OPSWEB2-4 seated switch via the Ops RPC (Owner-approved)"
+          ],
+          "observations": [
+            "OBS-OPSWEB2-1 staging data holds production Storage URLs (15 profiles, 4 hosts, 309 events): browser <img> GETs of public objects; aborted after the first runs"
+          ],
+          "next": "SEATMAP-FIDELITY-2",
+          "g6": "moved at step 0 (D-G6-MINIMUMS-27); unchanged here",
+          "production_touched": "NO",
+          "production_db": "PRODUCTION NOT_APPLIED for migrations 121–215"
+        },
+        "node_before_20261111_opsweb2": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept",
+        "status_before_20261111_opsweb2": "ACCEPTED (Owner) · 859aabda",
+        "pointer_before_20261111_opsweb2": "OPS-WEB-2"
       },
       "p67_merge_20261022_p6_accept": {
         "node": "P67-MERGE +p67-merge +review-101 +p67-r1 +review-104 +p67-r2 +p67-accept",
@@ -123961,7 +124074,7 @@
         {
           "gate": "G6",
           "migrations": "client minimums; every earlier gate for 121-159",
-          "proof": "Platform: Packet C Platform head >= p9-r10 98347448 (= p9-r10 d3f663e2 (= p9-r10 8d8ab185 (= p9 cc41c43a (p9 branch: 0619e58a (P9 + R1..R4, #45-#206, D-P9-OWNER-ACCEPTANCE) + P9-R5..R5-R2 (migration 207 20270224120000 SHA-256 2D8D7021E2EB32127EEEAA25ABE6F767F149340817BB3A96B98C7065DA722847) + P9-R6 (migration 208 20270225120000 SHA-256 AD5C0B226C2A95D61C09937E4FC4BDC224E3BAE2D8DF2E2ADD73A698477A860E) + P9-R7..R7-R2 (migration 209 20270226120000 SHA-256 FE64931F9FAA8E823F14D23B52C72346EB3B7806AE3B50458091FB8E58F13192, PC-DB before 2.38e; D-P9R7-OWNER-ACCEPTANCE) + P9-R8..R8-R1 (migration 210 20270227120000 SHA-256 00A3C1E7C9A56E03EB0EACBBFB2874F438413113324C6B52849793A59CEE858C at 2.38f, ledger 166 after #44; 028E state:210; the host_follows / host_ratings rows naming no Host and the user-opened walls counted first); reviews 134 / 134-R1 PASS; D-P9R8-OWNER-ACCEPTANCE) + P9-R9..R9-R1 + P9-R10..R10-R1 (migration 211 20270228120000 (211 R2', amended in place: BCF1057C -> ED5C4735 -> F7463165) SHA-256 F7463165844BB3DFC4E436DBFE1F68A2D31497914916CDEED77FA3C78BAB2DBF at 2.38g, ledger 167; migration 212 20270301120000 SHA-256 6EB5DA61170841B74DF73B7D67648B21DA9F712C5A505266227A1EFF6D019DB9 at 2.38h, ledger 168 after #44; 028E state:211 / state:212; D-PREIMAGE-1; staging 212 by OPS-211+212); reviews 136 / 136-R1, 138 / 138-R1 PASS; D-P9R9-OWNER-ACCEPTANCE, D-P9R10-OWNER-ACCEPTANCE with the D-G6-MINIMUMS-21 addendum (Platform line); supersedes p9 0fcbe4d6); ) + P9-R11..R11-R3 (15 commits; migration 213 20270302120000 (213''', amended in place R1 / R2 / R3) SHA-256 95F39458E166E091949869F43EFFAF3DAEA6001D06E87079F522DD8AD95C7E45 at 2.38i, ledger 169 after #44; 028E state:213; D-PREIMAGE-1 section c; staging 213 by OPS-213); reviews 139 / 139-R1 / 139-R2 / 139-R3 PASS 0/0/0/0; D-P9R11-OWNER-ACCEPTANCE with D-G6-MINIMUMS-23; supersedes p9 cc41c43a)) + P9-R12..R12-R1 (7 commits; migration 214 20270303120000 (214', amended in place R1) SHA-256 4B05A5C41FCE3F6418B3F251D1593CBCAA89D4A1940AA737DECC7290D0490F3E at 2.38j, ledger 170 after #44; 028E state:214; staging 214 by OPS-214); review 142 PASS-PENDING-OWNER -> PASS (D-R142-RATINGS); D-P9R12-OWNER-ACCEPTANCE with D-G6-MINIMUMS-25; supersedes p9-r10 8d8ab185)) + P9-R13..R13-R2 (8 commits; migration 215 20270304120000 (215'', amended in place R1 / R2: 9A098896 -> 50A7CD12 -> 9DD503F7) SHA-256 9DD503F7C6A51B69CB9E3838E4027CC316F87EA640EC6C58986E1C3F56697AB8 at 2.38k, ledger 171 after #44; 028E state:215; staging 215 by OPS-215); reviews 144 / 144-R1 REPAIR_REQUIRED, 144-R2 PASS (D-R144R2-RATINGS); D-P9R13-OWNER-ACCEPTANCE with D-G6-MINIMUMS-26; supersedes p9-r10 d3f663e2); integration into final-integrated-platform-v1 is a Packet C step, Web >= abed4cf (spw-r6 abed4cf17be9dfdd953e76768df8688657ad8d6c = ec2d99d + 1, the preview-banner build of OPS-WEB-1 (DEV-OPSWEB1-4; not pushed); D-G6-MINIMUMS-26 (the OPS-215 brief: \"Web `abed4cf`\"); supersedes Web >= c416bb8b (spw-b branch, S-PW-R6a child-safety deploy: deployed commit 808b6ecf via Pages joinfolk-web 0eeb3390, router version 34571ecf (D-ROUTER-PIN-1); D-G6-MINIMUMS-23 (the OPS-213 brief: \"Web `c416bb8b` (child-safety deploy)\"); supersedes spw-b 3e6e15b2 (D-G6-MINIMUMS-22); integration into final-integrated-web-v1 is a Packet C step)), Mobile >= 36aa4b6 (d12 36aa4b6b9e8f9550c77e6ede50407c9b3726ca29 = a7d962f (D-20-ACCEPT) + the version bump, RC3 = build 41 (BUILD-41: iOS / APK / AAB, staging); D-G6-MINIMUMS-26 (the OPS-215 brief: \"Mobile `36aa4b6` (build 41)\"); supersedes Mobile >= c952fca (d12 branch, D-19: 67829c8 + D-19a 19 + D-19b 22 (incl. the merge) + D-19-R0 12 + D-19-R1 8 = 61 commits = c952fcae9214fd52714444962ec447701e7b5a7a (code / final APK commit b7899fc); reviews 140 BLOCKED / 140-R1 PASS-PENDING-OWNER -> PASS (D-R140R1-RATINGS); D-D19-OWNER-ACCEPTANCE with D-G6-MINIMUMS-24, recorded at D-19-ACCEPT (BUILD-40 step 0); RC2 of the launch train (D-RC-1 §2); supersedes 67829c8 (D-18, RC1, which the chain contains); build 40 (iOS / APK / AAB, staging) cut from it; integration into final-integrated-mobile-v1 is a Packet C step)); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
+          "proof": "Platform: Packet C Platform head >= p9-r10 98347448 (= p9-r10 d3f663e2 (= p9-r10 8d8ab185 (= p9 cc41c43a (p9 branch: 0619e58a (P9 + R1..R4, #45-#206, D-P9-OWNER-ACCEPTANCE) + P9-R5..R5-R2 (migration 207 20270224120000 SHA-256 2D8D7021E2EB32127EEEAA25ABE6F767F149340817BB3A96B98C7065DA722847) + P9-R6 (migration 208 20270225120000 SHA-256 AD5C0B226C2A95D61C09937E4FC4BDC224E3BAE2D8DF2E2ADD73A698477A860E) + P9-R7..R7-R2 (migration 209 20270226120000 SHA-256 FE64931F9FAA8E823F14D23B52C72346EB3B7806AE3B50458091FB8E58F13192, PC-DB before 2.38e; D-P9R7-OWNER-ACCEPTANCE) + P9-R8..R8-R1 (migration 210 20270227120000 SHA-256 00A3C1E7C9A56E03EB0EACBBFB2874F438413113324C6B52849793A59CEE858C at 2.38f, ledger 166 after #44; 028E state:210; the host_follows / host_ratings rows naming no Host and the user-opened walls counted first); reviews 134 / 134-R1 PASS; D-P9R8-OWNER-ACCEPTANCE) + P9-R9..R9-R1 + P9-R10..R10-R1 (migration 211 20270228120000 (211 R2', amended in place: BCF1057C -> ED5C4735 -> F7463165) SHA-256 F7463165844BB3DFC4E436DBFE1F68A2D31497914916CDEED77FA3C78BAB2DBF at 2.38g, ledger 167; migration 212 20270301120000 SHA-256 6EB5DA61170841B74DF73B7D67648B21DA9F712C5A505266227A1EFF6D019DB9 at 2.38h, ledger 168 after #44; 028E state:211 / state:212; D-PREIMAGE-1; staging 212 by OPS-211+212); reviews 136 / 136-R1, 138 / 138-R1 PASS; D-P9R9-OWNER-ACCEPTANCE, D-P9R10-OWNER-ACCEPTANCE with the D-G6-MINIMUMS-21 addendum (Platform line); supersedes p9 0fcbe4d6); ) + P9-R11..R11-R3 (15 commits; migration 213 20270302120000 (213''', amended in place R1 / R2 / R3) SHA-256 95F39458E166E091949869F43EFFAF3DAEA6001D06E87079F522DD8AD95C7E45 at 2.38i, ledger 169 after #44; 028E state:213; D-PREIMAGE-1 section c; staging 213 by OPS-213); reviews 139 / 139-R1 / 139-R2 / 139-R3 PASS 0/0/0/0; D-P9R11-OWNER-ACCEPTANCE with D-G6-MINIMUMS-23; supersedes p9 cc41c43a)) + P9-R12..R12-R1 (7 commits; migration 214 20270303120000 (214', amended in place R1) SHA-256 4B05A5C41FCE3F6418B3F251D1593CBCAA89D4A1940AA737DECC7290D0490F3E at 2.38j, ledger 170 after #44; 028E state:214; staging 214 by OPS-214); review 142 PASS-PENDING-OWNER -> PASS (D-R142-RATINGS); D-P9R12-OWNER-ACCEPTANCE with D-G6-MINIMUMS-25; supersedes p9-r10 8d8ab185)) + P9-R13..R13-R2 (8 commits; migration 215 20270304120000 (215'', amended in place R1 / R2: 9A098896 -> 50A7CD12 -> 9DD503F7) SHA-256 9DD503F7C6A51B69CB9E3838E4027CC316F87EA640EC6C58986E1C3F56697AB8 at 2.38k, ledger 171 after #44; 028E state:215; staging 215 by OPS-215); reviews 144 / 144-R1 REPAIR_REQUIRED, 144-R2 PASS (D-R144R2-RATINGS); D-P9R13-OWNER-ACCEPTANCE with D-G6-MINIMUMS-26; supersedes p9-r10 d3f663e2); integration into final-integrated-platform-v1 is a Packet C step, Web >= 859aabda (spw-web-b branch spw-r7a 859aabda1967f0ac3c35ef3e89dfc85f93ac3c47 = abed4cf + 19 (S-PW-R7a 11, S-PW-R7a-R1 8); reviews 146 REPAIR_REQUIRED, 146-R1 PASS (D-R146-RATINGS); S-PW-R7a-ACCEPT with D-G6-MINIMUMS-27 (the OPS-WEB-2 brief: \"G6: Web `859aabda`\"; the id is the recorder's); not pushed; integration into final-integrated-web-v1 is a Packet C step; supersedes Web >= abed4cf (spw-r6 abed4cf17be9dfdd953e76768df8688657ad8d6c = ec2d99d + 1, the preview-banner build of OPS-WEB-1 (DEV-OPSWEB1-4; not pushed); D-G6-MINIMUMS-26 (the OPS-215 brief: \"Web `abed4cf`\"); supersedes Web >= c416bb8b (spw-b branch, S-PW-R6a child-safety deploy: deployed commit 808b6ecf via Pages joinfolk-web 0eeb3390, router version 34571ecf (D-ROUTER-PIN-1); D-G6-MINIMUMS-23 (the OPS-213 brief: \"Web `c416bb8b` (child-safety deploy)\"); supersedes spw-b 3e6e15b2 (D-G6-MINIMUMS-22); integration into final-integrated-web-v1 is a Packet C step))), Mobile >= 36aa4b6 (d12 36aa4b6b9e8f9550c77e6ede50407c9b3726ca29 = a7d962f (D-20-ACCEPT) + the version bump, RC3 = build 41 (BUILD-41: iOS / APK / AAB, staging); D-G6-MINIMUMS-26 (the OPS-215 brief: \"Mobile `36aa4b6` (build 41)\"); supersedes Mobile >= c952fca (d12 branch, D-19: 67829c8 + D-19a 19 + D-19b 22 (incl. the merge) + D-19-R0 12 + D-19-R1 8 = 61 commits = c952fcae9214fd52714444962ec447701e7b5a7a (code / final APK commit b7899fc); reviews 140 BLOCKED / 140-R1 PASS-PENDING-OWNER -> PASS (D-R140R1-RATINGS); D-D19-OWNER-ACCEPTANCE with D-G6-MINIMUMS-24, recorded at D-19-ACCEPT (BUILD-40 step 0); RC2 of the launch train (D-RC-1 §2); supersedes 67829c8 (D-18, RC1, which the chain contains); build 40 (iOS / APK / AAB, staging) cut from it; integration into final-integrated-mobile-v1 is a Packet C step)); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
           "owner_amendment_d3b": "D-D3B-REACCEPTANCE-SCOPE-NOTE: minimums unchanged; F027-WEB-P1 (EventDetailPage.tsx:298) is not part of this reacceptance, routed to a separate Web pass before Ring 3",
           "owner_amendment_ring3": "D-G6-CLIENT-MINIMUMS-2: minimums move from Web ab3ee1c2 / Mobile cf257dc6 to Web 51a05cc0 / Mobile ae43f377 (F027-WEB-P1 fix + Packet A2 included)",
           "status": "NOT_DONE",
@@ -124027,7 +124140,9 @@
           "owner_amendment_ops_214": "D-G6-MINIMUMS-25 (with D-P9R12-OWNER-ACCEPTANCE; supersedes D-G6-MINIMUMS-24): Platform = p9-r10 d3f663e2 (P9-R12-ACCEPT: 214' 4B05A5C4; staging 214 by OPS-214), the Packet C Platform head, superseding 8d8ab185; Mobile = d12 c952fca and Web = spw-b c416bb8b unchanged. G6 stays NOT_DONE.",
           "note_build_41": "BUILD-41 (2026-11-11): RC3 built from the D-20-ACCEPT head a7d962f + bump 36aa4b6 (build 41, iOS / APK / AAB, staging); the brief names no G6 minimum (OQ-B41-2), the Mobile line stays c952fca; no proof change. G6 NOT_DONE.",
           "proof_before_20261111_ops_215": "Platform: Packet C Platform head >= p9-r10 d3f663e2 (= p9-r10 8d8ab185 (= p9 cc41c43a (p9 branch: 0619e58a (P9 + R1..R4, #45-#206, D-P9-OWNER-ACCEPTANCE) + P9-R5..R5-R2 (migration 207 20270224120000 SHA-256 2D8D7021E2EB32127EEEAA25ABE6F767F149340817BB3A96B98C7065DA722847) + P9-R6 (migration 208 20270225120000 SHA-256 AD5C0B226C2A95D61C09937E4FC4BDC224E3BAE2D8DF2E2ADD73A698477A860E) + P9-R7..R7-R2 (migration 209 20270226120000 SHA-256 FE64931F9FAA8E823F14D23B52C72346EB3B7806AE3B50458091FB8E58F13192, PC-DB before 2.38e; D-P9R7-OWNER-ACCEPTANCE) + P9-R8..R8-R1 (migration 210 20270227120000 SHA-256 00A3C1E7C9A56E03EB0EACBBFB2874F438413113324C6B52849793A59CEE858C at 2.38f, ledger 166 after #44; 028E state:210; the host_follows / host_ratings rows naming no Host and the user-opened walls counted first); reviews 134 / 134-R1 PASS; D-P9R8-OWNER-ACCEPTANCE) + P9-R9..R9-R1 + P9-R10..R10-R1 (migration 211 20270228120000 (211 R2', amended in place: BCF1057C -> ED5C4735 -> F7463165) SHA-256 F7463165844BB3DFC4E436DBFE1F68A2D31497914916CDEED77FA3C78BAB2DBF at 2.38g, ledger 167; migration 212 20270301120000 SHA-256 6EB5DA61170841B74DF73B7D67648B21DA9F712C5A505266227A1EFF6D019DB9 at 2.38h, ledger 168 after #44; 028E state:211 / state:212; D-PREIMAGE-1; staging 212 by OPS-211+212); reviews 136 / 136-R1, 138 / 138-R1 PASS; D-P9R9-OWNER-ACCEPTANCE, D-P9R10-OWNER-ACCEPTANCE with the D-G6-MINIMUMS-21 addendum (Platform line); supersedes p9 0fcbe4d6); ) + P9-R11..R11-R3 (15 commits; migration 213 20270302120000 (213''', amended in place R1 / R2 / R3) SHA-256 95F39458E166E091949869F43EFFAF3DAEA6001D06E87079F522DD8AD95C7E45 at 2.38i, ledger 169 after #44; 028E state:213; D-PREIMAGE-1 section c; staging 213 by OPS-213); reviews 139 / 139-R1 / 139-R2 / 139-R3 PASS 0/0/0/0; D-P9R11-OWNER-ACCEPTANCE with D-G6-MINIMUMS-23; supersedes p9 cc41c43a)) + P9-R12..R12-R1 (7 commits; migration 214 20270303120000 (214', amended in place R1) SHA-256 4B05A5C41FCE3F6418B3F251D1593CBCAA89D4A1940AA737DECC7290D0490F3E at 2.38j, ledger 170 after #44; 028E state:214; staging 214 by OPS-214); review 142 PASS-PENDING-OWNER -> PASS (D-R142-RATINGS); D-P9R12-OWNER-ACCEPTANCE with D-G6-MINIMUMS-25; supersedes p9-r10 8d8ab185); integration into final-integrated-platform-v1 is a Packet C step, Web >= c416bb8b (spw-b branch, S-PW-R6a child-safety deploy: deployed commit 808b6ecf via Pages joinfolk-web 0eeb3390, router version 34571ecf (D-ROUTER-PIN-1); D-G6-MINIMUMS-23 (the OPS-213 brief: \"Web `c416bb8b` (child-safety deploy)\"); supersedes spw-b 3e6e15b2 (D-G6-MINIMUMS-22); integration into final-integrated-web-v1 is a Packet C step), Mobile >= c952fca (d12 branch, D-19: 67829c8 + D-19a 19 + D-19b 22 (incl. the merge) + D-19-R0 12 + D-19-R1 8 = 61 commits = c952fcae9214fd52714444962ec447701e7b5a7a (code / final APK commit b7899fc); reviews 140 BLOCKED / 140-R1 PASS-PENDING-OWNER -> PASS (D-R140R1-RATINGS); D-D19-OWNER-ACCEPTANCE with D-G6-MINIMUMS-24, recorded at D-19-ACCEPT (BUILD-40 step 0); RC2 of the launch train (D-RC-1 §2); supersedes 67829c8 (D-18, RC1, which the chain contains); build 40 (iOS / APK / AAB, staging) cut from it; integration into final-integrated-mobile-v1 is a Packet C step); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
-          "owner_amendment_ops_215": "D-G6-MINIMUMS-26 (with D-P9R13-OWNER-ACCEPTANCE; supersedes D-G6-MINIMUMS-25): Platform = p9-r10 98347448 (P9-R13-ACCEPT: 215'' 9DD503F7; staging 215 by OPS-215), the Packet C Platform head, superseding d3f663e2; Mobile = d12 36aa4b6 (build 41), superseding c952fca; Web = spw-r6 abed4cf, superseding c416bb8b. G6 stays NOT_DONE."
+          "owner_amendment_ops_215": "D-G6-MINIMUMS-26 (with D-P9R13-OWNER-ACCEPTANCE; supersedes D-G6-MINIMUMS-25): Platform = p9-r10 98347448 (P9-R13-ACCEPT: 215'' 9DD503F7; staging 215 by OPS-215), the Packet C Platform head, superseding d3f663e2; Mobile = d12 36aa4b6 (build 41), superseding c952fca; Web = spw-r6 abed4cf, superseding c416bb8b. G6 stays NOT_DONE.",
+          "proof_before_20261111_spwr7aaccept": "Platform: Packet C Platform head >= p9-r10 98347448 (= p9-r10 d3f663e2 (= p9-r10 8d8ab185 (= p9 cc41c43a (p9 branch: 0619e58a (P9 + R1..R4, #45-#206, D-P9-OWNER-ACCEPTANCE) + P9-R5..R5-R2 (migration 207 20270224120000 SHA-256 2D8D7021E2EB32127EEEAA25ABE6F767F149340817BB3A96B98C7065DA722847) + P9-R6 (migration 208 20270225120000 SHA-256 AD5C0B226C2A95D61C09937E4FC4BDC224E3BAE2D8DF2E2ADD73A698477A860E) + P9-R7..R7-R2 (migration 209 20270226120000 SHA-256 FE64931F9FAA8E823F14D23B52C72346EB3B7806AE3B50458091FB8E58F13192, PC-DB before 2.38e; D-P9R7-OWNER-ACCEPTANCE) + P9-R8..R8-R1 (migration 210 20270227120000 SHA-256 00A3C1E7C9A56E03EB0EACBBFB2874F438413113324C6B52849793A59CEE858C at 2.38f, ledger 166 after #44; 028E state:210; the host_follows / host_ratings rows naming no Host and the user-opened walls counted first); reviews 134 / 134-R1 PASS; D-P9R8-OWNER-ACCEPTANCE) + P9-R9..R9-R1 + P9-R10..R10-R1 (migration 211 20270228120000 (211 R2', amended in place: BCF1057C -> ED5C4735 -> F7463165) SHA-256 F7463165844BB3DFC4E436DBFE1F68A2D31497914916CDEED77FA3C78BAB2DBF at 2.38g, ledger 167; migration 212 20270301120000 SHA-256 6EB5DA61170841B74DF73B7D67648B21DA9F712C5A505266227A1EFF6D019DB9 at 2.38h, ledger 168 after #44; 028E state:211 / state:212; D-PREIMAGE-1; staging 212 by OPS-211+212); reviews 136 / 136-R1, 138 / 138-R1 PASS; D-P9R9-OWNER-ACCEPTANCE, D-P9R10-OWNER-ACCEPTANCE with the D-G6-MINIMUMS-21 addendum (Platform line); supersedes p9 0fcbe4d6); ) + P9-R11..R11-R3 (15 commits; migration 213 20270302120000 (213''', amended in place R1 / R2 / R3) SHA-256 95F39458E166E091949869F43EFFAF3DAEA6001D06E87079F522DD8AD95C7E45 at 2.38i, ledger 169 after #44; 028E state:213; D-PREIMAGE-1 section c; staging 213 by OPS-213); reviews 139 / 139-R1 / 139-R2 / 139-R3 PASS 0/0/0/0; D-P9R11-OWNER-ACCEPTANCE with D-G6-MINIMUMS-23; supersedes p9 cc41c43a)) + P9-R12..R12-R1 (7 commits; migration 214 20270303120000 (214', amended in place R1) SHA-256 4B05A5C41FCE3F6418B3F251D1593CBCAA89D4A1940AA737DECC7290D0490F3E at 2.38j, ledger 170 after #44; 028E state:214; staging 214 by OPS-214); review 142 PASS-PENDING-OWNER -> PASS (D-R142-RATINGS); D-P9R12-OWNER-ACCEPTANCE with D-G6-MINIMUMS-25; supersedes p9-r10 8d8ab185)) + P9-R13..R13-R2 (8 commits; migration 215 20270304120000 (215'', amended in place R1 / R2: 9A098896 -> 50A7CD12 -> 9DD503F7) SHA-256 9DD503F7C6A51B69CB9E3838E4027CC316F87EA640EC6C58986E1C3F56697AB8 at 2.38k, ledger 171 after #44; 028E state:215; staging 215 by OPS-215); reviews 144 / 144-R1 REPAIR_REQUIRED, 144-R2 PASS (D-R144R2-RATINGS); D-P9R13-OWNER-ACCEPTANCE with D-G6-MINIMUMS-26; supersedes p9-r10 d3f663e2); integration into final-integrated-platform-v1 is a Packet C step, Web >= abed4cf (spw-r6 abed4cf17be9dfdd953e76768df8688657ad8d6c = ec2d99d + 1, the preview-banner build of OPS-WEB-1 (DEV-OPSWEB1-4; not pushed); D-G6-MINIMUMS-26 (the OPS-215 brief: \"Web `abed4cf`\"); supersedes Web >= c416bb8b (spw-b branch, S-PW-R6a child-safety deploy: deployed commit 808b6ecf via Pages joinfolk-web 0eeb3390, router version 34571ecf (D-ROUTER-PIN-1); D-G6-MINIMUMS-23 (the OPS-213 brief: \"Web `c416bb8b` (child-safety deploy)\"); supersedes spw-b 3e6e15b2 (D-G6-MINIMUMS-22); integration into final-integrated-web-v1 is a Packet C step)), Mobile >= 36aa4b6 (d12 36aa4b6b9e8f9550c77e6ede50407c9b3726ca29 = a7d962f (D-20-ACCEPT) + the version bump, RC3 = build 41 (BUILD-41: iOS / APK / AAB, staging); D-G6-MINIMUMS-26 (the OPS-215 brief: \"Mobile `36aa4b6` (build 41)\"); supersedes Mobile >= c952fca (d12 branch, D-19: 67829c8 + D-19a 19 + D-19b 22 (incl. the merge) + D-19-R0 12 + D-19-R1 8 = 61 commits = c952fcae9214fd52714444962ec447701e7b5a7a (code / final APK commit b7899fc); reviews 140 BLOCKED / 140-R1 PASS-PENDING-OWNER -> PASS (D-R140R1-RATINGS); D-D19-OWNER-ACCEPTANCE with D-G6-MINIMUMS-24, recorded at D-19-ACCEPT (BUILD-40 step 0); RC2 of the launch train (D-RC-1 §2); supersedes 67829c8 (D-18, RC1, which the chain contains); build 40 (iOS / APK / AAB, staging) cut from it; integration into final-integrated-mobile-v1 is a Packet C step)); every gate recorded for migrations 121-159 remains (incl. the 157 event-cancel fan-out worker schedule)",
+          "owner_amendment_spw_r7a_accept": "D-G6-MINIMUMS-27 (Web line; with S-PW-R7a-ACCEPT; supersedes the Web line of D-G6-MINIMUMS-26): Web = spw-r7a 859aabda (abed4cf + 19, REVIEW-146-R1 PASS), superseding spw-r6 abed4cf; Platform p9-r10 98347448 and Mobile d12 36aa4b6 (build 41) unchanged (D-G6-MINIMUMS-26). G6 stays NOT_DONE. The brief names no id (\"G6: Web `859aabda`\"); the id is the recorder's."
         },
         {
           "gate": "G7",
@@ -160265,6 +160380,26 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 146-R1 (review-only clean session; 0 sub-agents)",
       "reason": "Focused re-review 146-R1 of JF027-S-PW-R7a after S-PW-R7a-R1 (Web spw-web-b spw-r7a 859aabda): PASS. R146-01 fixed (Onayla disabled with the exact text, 90 -> 120 shown, every control at 1280/768/390, counts / hash / flag / updated_at unchanged on the server, original never written); R146-02 fixed (second-tab block -> publish refused '96 koltuk eslenmemis' + 'Adim 5'e git', no snapshot, layout draft; intercepted snapshot answer -> real publish + revert writes, server draft v3, no stale 'Yayinlandi' banner); P3s 8/8; P4 spot 5/5; locales 4/4; stadium 02:18 by hand; best available adjacent pair; undo/redo 5/5; public regression 11/11 (+ R146-16 4/4, OG 3/3); HAR 0 retired; PII clean. Findings P1 0 / P2 0 / P3 1 / P4 4. S-PW node -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE, pointer S-PW-R7a-ACCEPT; track and global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215."
+    },
+    {
+      "at": "2026-11-11T19:35:04.000Z",
+      "kind": "JF027_SPW_R7A_ACCEPT_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "Owner (brief OPS-WEB-2 step 0, recorded by the operator session)",
+      "reason": "Owner acceptance S-PW-R7a-ACCEPT recorded by JF027-OPS-WEB-2 step 0: S-PW-R7a accepted at Web spw-r7a 859aabda (abed4cf + 19) on REVIEW-146-R1 PASS; S-PW node -> ACCEPTED (Owner) · 859aabda, pointer OPS-WEB-2; D-CITYWALLS-3 recorded; G6 Web line -> 859aabda (D-G6-MINIMUMS-27; G6 stays NOT_DONE); track and global pointers, execution checkpoint and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–215."
+    },
+    {
+      "at": "2026-11-11T19:53:30.000Z",
+      "kind": "JF027_OPS_WEB_2_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF027-OPS-WEB-2 operator session (Owner gates in chat)",
+      "reason": "JF027-OPS-WEB-2: S-PW-R7a accepted at 859aabda (step 0); dashboard 859aabda (staging) on the preview alias editor-v2.joinfolk-dashboard-live.pages.dev (f53b715b; production d591e4e9 untouched); preview.join-folk.com refreshed to 859aabda (cac7d092); staging seated_ticketing on via the Ops RPC; Ops test account with TOTP; FIDELITY2_SETUP.md written. S-PW node -> DONE, pointer SEATMAP-FIDELITY-2; track / global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged by this write; production touched: NO; PRODUCTION NOT_APPLIED for migrations 121–215."
     }
   ],
   "delegated_decision_policy": {
@@ -185166,6 +185301,38 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review146r1-20261111/TASK_RECORD_JF027_REVIEW_146_R1.md"
+    },
+    {
+      "id": "D-027-SPW-R7A-ACCEPT",
+      "status": "OWNER_ACCEPTED",
+      "at": "2026-11-11T19:35:04.000Z",
+      "track": "S",
+      "note": "Owner acceptance S-PW-R7a-ACCEPT (text in DECISIONS.md)",
+      "evidence": "C:/dev/jf-briefs/OPS-WEB-2.md"
+    },
+    {
+      "id": "D-CITYWALLS-3",
+      "status": "OWNER_RULING",
+      "at": "2026-11-11T19:35:04.000Z",
+      "track": "D (Mobile)",
+      "note": "city-walls search result layout (text in DECISIONS.md)",
+      "evidence": "C:/dev/jf-briefs/OPS-WEB-2.md"
+    },
+    {
+      "id": "D-G6-MINIMUMS-27",
+      "status": "OWNER_ACCEPTED",
+      "at": "2026-11-11T19:35:04.000Z",
+      "track": "G6",
+      "note": "G6 Web line -> spw-r7a 859aabda (with S-PW-R7a-ACCEPT); Platform / Mobile unchanged",
+      "evidence": "C:/dev/jf-briefs/OPS-WEB-2.md"
+    },
+    {
+      "id": "D-027-OPS-WEB-2",
+      "status": "DONE",
+      "at": "2026-11-11T19:53:30.000Z",
+      "track": "S",
+      "note": "ops note, not an Owner decision; Owner gate answers recorded in the record",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-2-20261111/TASK_RECORD_JF027_OPS_WEB_2.md"
     }
   ],
   "scope_dispositions": [
@@ -295977,6 +296144,22 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 146-R1 of JF027-S-PW-R7a (after -R1) at Web spw-web-b spw-r7a 859aabda: PASS; S-PW node pointer S-PW-R7a-ACCEPT; the execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review146r1-20261111/TASK_RECORD_JF027_REVIEW_146_R1.md"
+    },
+    {
+      "at": "2026-11-11T19:35:04.000Z",
+      "previous": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
+      "current": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
+      "kind": "OWNER_ACCEPTANCE_RECORDED",
+      "detail": "S-PW-R7a-ACCEPT at Web spw-r7a 859aabda; S-PW node pointer OPS-WEB-2; G6 Web line -> 859aabda; the execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/jf-briefs/OPS-WEB-2.md"
+    },
+    {
+      "at": "2026-11-11T19:53:30.000Z",
+      "previous": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
+      "current": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
+      "kind": "OPS_RECORDED",
+      "detail": "OPS-WEB-2 editor-v2 alias (staging) + preview refresh + staging seated_ticketing on + Ops test account; S-PW node pointer SEATMAP-FIDELITY-2; checkpoint and pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-2-20261111/TASK_RECORD_JF027_OPS_WEB_2.md"
     }
   ],
   "next_checkpoint": {
@@ -315340,5 +315523,7 @@
   "updated_at_before_20261111_spwr7a": "2026-11-11T13:22:28.000Z",
   "updated_at_before_20261111_review146": "2026-11-11T15:27:31.000Z",
   "updated_at_before_20261111_spwr7a1": "2026-11-11T16:46:58.000Z",
-  "updated_at_before_20261111_review146r1": "2026-11-11T17:55:00.000Z"
+  "updated_at_before_20261111_review146r1": "2026-11-11T17:55:00.000Z",
+  "updated_at_before_20261111_spwr7aaccept": "2026-11-11T19:23:54.000Z",
+  "updated_at_before_20261111_opsweb2": "2026-11-11T19:35:04.000Z"
 }
