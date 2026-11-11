@@ -9113,3 +9113,82 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
 - Findings: R144R2-01 (proposed P4): suite_215_address_sweep_v1 prints its SWEEP_HIT evidence lines with '| t |' columns, so generic row counters read them as suite rows (R2 deviation 9; this review's battery parser listed 16 of them as 'pass->missing' on 215' -> 215''); a note for BATTERY-HYGIENE-1 or the next 215 touch, no behaviour change
 - Open questions: none
 - P9 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE (node +review-144-r2); P9 node pointer -> P9-R13-ACCEPT; track and global pointers unchanged; JF-CLOSE-015 unchanged. No Owner acceptance; task status, accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-215.
+
+## D-P9R13-OWNER-ACCEPTANCE (Owner decision; P9 track; 2026-11-11 13:09; recorded 2026-11-11T12:56:10.000Z by JF027-OPS-215 step 0)
+
+- Source: the OPS-215 brief (C:/dev/jf-briefs/OPS-215.md, SHA-256 453F63E14897C3CE36AFDF1A2AECC358008613E8DAA0911A15937F59CE1B871B), step 0, verbatim:
+  > Append P9 node `P9-R13-ACCEPT`: head **`98347448`** = `d3f663e2` + 8 (list the commits of R13, R1, R2); 215″ sha `9DD503F7C6A51B69CB9E3838E4027CC316F87EA640EC6C58986E1C3F56697AB8` ; reviews 144 REPAIR_REQUIRED → 144-R1 REPAIR_REQUIRED → **144-R2 PASS** (snapshot 6074254; record/evidence shas from `BRIDGE_R144R2.txt`). Rulings recorded (verbatim from DECISIONS/RULINGS if not already present): **D-R144R2-RATINGS** (R144R2-01 P4 → BATTERY-HYGIENE-1), **D-ADDR-LEAK-1 §2** (interim: direct `events` table `location_*` read by builds 40/41 accepted until D-21 moves clients to RPC reads and **216** revokes the columns after build 42 is on the stores), **D-GATE-1** timing (gate set to 42 by Ops only after build 42 is published; shims removed in 216), **D-HANDLE-1**, **D-REBUY-1 (M-159)**, **D-TABBAR-1 v2**, **D-TABICONS-1** (Keşfet K3, Mesajlar M3 soft), **D-MEMORIES-1 v2** (surprise-ending voting), **D-HOST-ALBUM-1**, **D-DASHBOARD-DEPLOY-1** (dashboard to production only with Packet C), **D-MACHINE-IDLE-3**, **P11-WEB-PERSONAL** (post-launch note). **D-P9R14-LIST** (216 — server, after build 42 only for the revocations; the rest may ship earlier as 216a if needed): feed performance (OBS-B41-31: `get_home_feed_events_v*` with many followed-organizer Events > 8 s → index/limit fix, P2 first), relic catalogue table + `get_relic_catalog_v1` + award-on-act + backfill + `get_profile_prestige_v4` (D-RELICS-1), persona on posts (D-PERSONA-POST-1), Event `slug` + `/e/<slug>` read, profile state read (private/deleted/unknown), `get_my_host_followers_v1` reads `host_follows` (R137-R1-12), Host-list vs Event-read parity (R145-06), geocoder district + centroid backfill, photo voting rules (10/user, 3/photo, Host window, hidden-until-close) + per-photo public consent + Host showcase read (D-HOST-ALBUM-1), `max_tickets_per_user` (D-REBUY-1), seated v2 `section_key`, the 9 stub-vs-215 shapes are **not** server items (client). **D-G6-MINIMUMS-26**: Platform `98347448`, Mobile `36aa4b6` (build 41), Web `abed4cf`. Pointer → OPS-215. Dry-run, live, snapshot, no push.
+- P9-R13 + R1 + R2 accepted at Platform p9-r10 `98347448f90c8919a0f84a2f38d03e292150695c` (= d3f663e2 + 8 commits: e93689cf, e33cabea, df209ff4, 190b42e2, 6fa6bff7, 254460c5, 92cab517, 98347448; migration 215'' `20270304120000_p9_r13_seatmap_v2.sql` SHA-256 `9DD503F7C6A51B69CB9E3838E4027CC316F87EA640EC6C58986E1C3F56697AB8`; 207–214 frozen) = the Packet C Platform head (supersedes d3f663e2).
+- Reviews: 144 REPAIR_REQUIRED -> 144-R1 REPAIR_REQUIRED -> **144-R2 PASS** (D-027-P9-REVIEW144R2; snapshot 6074254; TASK_RECORD_JF027_REVIEW_144_R2.md 1E2A2FB17990E767646E6802153B4D8B5E29EFEB25DE61A3C72EC51A2ABB22D7, FINDINGS_144_R2.md 684D8316963E55854EB2F3864BB25C2EE1E39B0A35E8E2ECAB7708C0CB993E42, SHA256_EVIDENCE.txt 8264F9B4016076E918EC01A6A031AD87E4AB559B6B99E93B9BF545DD8105FB39, BRIDGE_R144R2.txt 6E000A7C958C66F37610BBC6B720D4E9F02BC2B3A2BC851E5D78125D457EEE45).
+- P9 node -> ACCEPTED (Owner) · 98347448 · Packet C Platform head (node +p9-r13-accept), pointer -> OPS-215, platform_accepted_head -> 98347448 (the P9-R13-R2 key: status accepted, pointer OPS-215). G6 proof at OPS-215 step 7. PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-R144R2-RATINGS (Owner rating; P9 track; 2026-11-11 13:09; recorded 2026-11-11T12:56:10.000Z by JF027-OPS-215 step 0)
+
+- Source: the OPS-215 brief (C:/dev/jf-briefs/OPS-215.md, SHA-256 453F63E14897C3CE36AFDF1A2AECC358008613E8DAA0911A15937F59CE1B871B), step 0, verbatim: "**D-R144R2-RATINGS** (R144R2-01 P4 → BATTERY-HYGIENE-1)".
+- Review 144-R2 proposed R144R2-01 P4 (VERDICT_R144R2.json); the Owner rates it P4, carried to BATTERY-HYGIENE-1 (no behaviour change). PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-ADDR-LEAK-1 §2 — build-42 timing (Owner ruling addendum; P9 track; 2026-11-11 13:09; recorded 2026-11-11T12:56:10.000Z by JF027-OPS-215 step 0)
+
+- Source: the OPS-215 brief (C:/dev/jf-briefs/OPS-215.md, SHA-256 453F63E14897C3CE36AFDF1A2AECC358008613E8DAA0911A15937F59CE1B871B), step 0, verbatim: "**D-ADDR-LEAK-1 §2** (interim: direct `events` table `location_*` read by builds 40/41 accepted until D-21 moves clients to RPC reads and **216** revokes the columns after build 42 is on the stores)".
+- §2 itself was recorded by JF027-REVIEW-144-R1 (D-R144R1-RULINGS); this addendum names the order: D-21 (RPC reads) first, 216 revokes the `events` location columns after build 42 is on the stores. PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-GATE-1 — timing (Owner ruling addendum; P9 track; 2026-11-11 13:09; recorded 2026-11-11T12:56:10.000Z by JF027-OPS-215 step 0)
+
+- Source: the OPS-215 brief (C:/dev/jf-briefs/OPS-215.md, SHA-256 453F63E14897C3CE36AFDF1A2AECC358008613E8DAA0911A15937F59CE1B871B), step 0, verbatim: "**D-GATE-1** timing (gate set to 42 by Ops only after build 42 is published; shims removed in 216)"; and the brief header, verbatim: "Builds 40 and 41 (≤ 214′ clients) are live on staging for testers: 215″ is additive for them **because the gate is off** (`platform_settings_v1.min_client_build` = NULL → the 19 retired RPCs keep their 214′ behaviour; D-GATE-1)."
+- D-GATE-1 itself was recorded by JF027-P9-R13-R1 step 0. `platform_settings_v1.min_client_build` stays NULL until Ops sets 42 after build 42 is published; the 19 shims are removed in 216. PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-HANDLE-1 (Owner decision; 2026-11-11 13:09; recorded 2026-11-11T12:56:10.000Z by JF027-OPS-215 step 0)
+
+- Source: the OPS-215 brief (C:/dev/jf-briefs/OPS-215.md, SHA-256 453F63E14897C3CE36AFDF1A2AECC358008613E8DAA0911A15937F59CE1B871B), step 0, verbatim: "**D-HANDLE-1**".
+- No other ruling text exists in a brief read by this session (searched C:/dev/jf-briefs, the JF-CLOSE-027 evidence and the ledger); recorded as the brief names it. PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-REBUY-1 (M-159) (Owner decision; 2026-11-11 13:09; recorded 2026-11-11T12:56:10.000Z by JF027-OPS-215 step 0)
+
+- Source: the OPS-215 brief (C:/dev/jf-briefs/OPS-215.md, SHA-256 453F63E14897C3CE36AFDF1A2AECC358008613E8DAA0911A15937F59CE1B871B), step 0, verbatim: "**D-REBUY-1 (M-159)**".
+- No other ruling text exists in a brief read by this session (searched C:/dev/jf-briefs, the JF-CLOSE-027 evidence and the ledger); recorded as the brief names it. Its server part is in D-P9R14-LIST (216). PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-TABBAR-1 v2 (Owner decision; 2026-11-11 13:09; recorded 2026-11-11T12:56:10.000Z by JF027-OPS-215 step 0)
+
+- Source: the OPS-215 brief (C:/dev/jf-briefs/OPS-215.md, SHA-256 453F63E14897C3CE36AFDF1A2AECC358008613E8DAA0911A15937F59CE1B871B), step 0, verbatim: "**D-TABBAR-1 v2**".
+- No other ruling text exists in a brief read by this session (searched C:/dev/jf-briefs, the JF-CLOSE-027 evidence and the ledger); recorded as the brief names it. PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-TABICONS-1 (Owner decision; 2026-11-11 13:09; recorded 2026-11-11T12:56:10.000Z by JF027-OPS-215 step 0)
+
+- Source: the OPS-215 brief (C:/dev/jf-briefs/OPS-215.md, SHA-256 453F63E14897C3CE36AFDF1A2AECC358008613E8DAA0911A15937F59CE1B871B), step 0, verbatim: "**D-TABICONS-1** (Keşfet K3, Mesajlar M3 soft)".
+- No other ruling text exists in a brief read by this session (searched C:/dev/jf-briefs, the JF-CLOSE-027 evidence and the ledger); recorded as the brief names it. PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-MEMORIES-1 v2 (Owner decision; 2026-11-11 13:09; recorded 2026-11-11T12:56:10.000Z by JF027-OPS-215 step 0)
+
+- Source: the OPS-215 brief (C:/dev/jf-briefs/OPS-215.md, SHA-256 453F63E14897C3CE36AFDF1A2AECC358008613E8DAA0911A15937F59CE1B871B), step 0, verbatim: "**D-MEMORIES-1 v2** (surprise-ending voting)".
+- No other ruling text exists in a brief read by this session (searched C:/dev/jf-briefs, the JF-CLOSE-027 evidence and the ledger); recorded as the brief names it. PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-HOST-ALBUM-1 (Owner decision; 2026-11-11 13:09; recorded 2026-11-11T12:56:10.000Z by JF027-OPS-215 step 0)
+
+- Source: the OPS-215 brief (C:/dev/jf-briefs/OPS-215.md, SHA-256 453F63E14897C3CE36AFDF1A2AECC358008613E8DAA0911A15937F59CE1B871B), step 0, verbatim: "**D-HOST-ALBUM-1**".
+- No other ruling text exists in a brief read by this session (searched C:/dev/jf-briefs, the JF-CLOSE-027 evidence and the ledger); recorded as the brief names it. Its server part is in D-P9R14-LIST (216). PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-DASHBOARD-DEPLOY-1 (Owner decision; 2026-11-11 13:09; recorded 2026-11-11T12:56:10.000Z by JF027-OPS-215 step 0)
+
+- Source: the OPS-215 brief (C:/dev/jf-briefs/OPS-215.md, SHA-256 453F63E14897C3CE36AFDF1A2AECC358008613E8DAA0911A15937F59CE1B871B), step 0, verbatim: "**D-DASHBOARD-DEPLOY-1** (dashboard to production only with Packet C)".
+- No other ruling text exists in a brief read by this session (searched C:/dev/jf-briefs, the JF-CLOSE-027 evidence and the ledger); recorded as the brief names it. PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-MACHINE-IDLE-3 (Owner decision; all tracks; 2026-11-11 13:09; recorded 2026-11-11T12:56:10.000Z by JF027-OPS-215 step 0)
+
+- Source: the OPS-215 brief (C:/dev/jf-briefs/OPS-215.md, SHA-256 453F63E14897C3CE36AFDF1A2AECC358008613E8DAA0911A15937F59CE1B871B), step 0, verbatim: "**D-MACHINE-IDLE-3**"; and the brief header, verbatim: "**D-MACHINE-IDLE-3**: no emulator session runs alongside."
+- Extends D-MACHINE-IDLE-2 (emulator packet and Docker chain proof never run concurrently). PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## P11-WEB-PERSONAL (Owner post-launch note; Web; 2026-11-11 13:09; recorded 2026-11-11T12:56:10.000Z by JF027-OPS-215 step 0)
+
+- Source: the OPS-215 brief (C:/dev/jf-briefs/OPS-215.md, SHA-256 453F63E14897C3CE36AFDF1A2AECC358008613E8DAA0911A15937F59CE1B871B), step 0, verbatim: "**P11-WEB-PERSONAL** (post-launch note)".
+- No other ruling text exists in a brief read by this session (searched C:/dev/jf-briefs, the JF-CLOSE-027 evidence and the ledger); recorded as the brief names it. Also listed in POST_LAUNCH.md. PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-P9R14-LIST (Owner decision; P9 track; 2026-11-11 13:09; recorded 2026-11-11T12:56:10.000Z by JF027-OPS-215 step 0)
+
+- Source: the OPS-215 brief (C:/dev/jf-briefs/OPS-215.md, SHA-256 453F63E14897C3CE36AFDF1A2AECC358008613E8DAA0911A15937F59CE1B871B), step 0, verbatim:
+  > **D-P9R14-LIST** (216 — server, after build 42 only for the revocations; the rest may ship earlier as 216a if needed): feed performance (OBS-B41-31: `get_home_feed_events_v*` with many followed-organizer Events > 8 s → index/limit fix, P2 first), relic catalogue table + `get_relic_catalog_v1` + award-on-act + backfill + `get_profile_prestige_v4` (D-RELICS-1), persona on posts (D-PERSONA-POST-1), Event `slug` + `/e/<slug>` read, profile state read (private/deleted/unknown), `get_my_host_followers_v1` reads `host_follows` (R137-R1-12), Host-list vs Event-read parity (R145-06), geocoder district + centroid backfill, photo voting rules (10/user, 3/photo, Host window, hidden-until-close) + per-photo public consent + Host showcase read (D-HOST-ALBUM-1), `max_tickets_per_user` (D-REBUY-1), seated v2 `section_key`, the 9 stub-vs-215 shapes are **not** server items (client).
+- P9-R14 = migration 216 (the revocations after build 42 only; the rest may ship earlier as 216a). PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-G6-MINIMUMS-26 (Owner decision; G6; 2026-11-11 13:09; text recorded 2026-11-11T12:56:10.000Z by JF027-OPS-215 step 0; the G6 gate proof is changed at step 7)
+
+- Source: the OPS-215 brief (C:/dev/jf-briefs/OPS-215.md, SHA-256 453F63E14897C3CE36AFDF1A2AECC358008613E8DAA0911A15937F59CE1B871B), step 0, verbatim: "**D-G6-MINIMUMS-26**: Platform `98347448`, Mobile `36aa4b6` (build 41), Web `abed4cf`."
+- Supersedes D-G6-MINIMUMS-25 (Platform d3f663e2, Mobile c952fca, Web c416bb8b): Platform -> p9-r10 98347448; Mobile -> 36aa4b6 (build 41); Web -> abed4cf. G6 stays NOT_DONE. PRODUCTION NOT_APPLIED for migrations 121–215.

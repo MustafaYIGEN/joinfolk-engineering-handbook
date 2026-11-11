@@ -65,3 +65,5 @@ Items ruled out of the launch scope by the Owner; one line each.
 - R117-8 — carried as Step 0 states: MN8 (D-13 battery 147/148, see MN8-ROW-1) and the iOS evidence class (Expo resolved config; simulator prompts = device run 3 row 72, see DR3-ROW72-IOS-PROMPTS-1) (review 117 R117-8 P4; recorded 2026-10-29, RECORDS-4).
 - R118-10b — below a route family an unknown path is a soft 404 (`/privacy/app/extra` -> 200 + app shell, then the app's 404 page); the router rule at PC-WEB-1 makes it HTTP 404 (review 118 R118-10(b) P4, carried to PC-WEB-1; recorded 2026-10-29, RECORDS-4).
 - R118-12 — the Event preview notice "Bu özel önizlemede satın alma, … kapalıdır" mentions purchase while paid ticketing is off (copy nit; carried at S-PW-R3-R1 with a reason and no named target, R120-4; target to be named by the Owner) (review 118 R118-12 P4; recorded 2026-10-29, RECORDS-4).
+
+- P11-WEB-PERSONAL — **P11-WEB-PERSONAL** (post-launch note); named by the OPS-215 brief step 0 (D-P9R13-OWNER-ACCEPTANCE, 2026-11-11 13:09; no further text in a brief read; recorded 2026-11-11, JF027-OPS-215 step 0).
