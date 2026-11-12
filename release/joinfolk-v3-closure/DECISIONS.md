@@ -9437,3 +9437,9 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
 
 - Source: the Owner's brief `C:\dev\jf-briefs\D-21-R0.md` (SHA-256 D52FC83D2743E677DE2DAA62DAB07593C960A2D3C53A17AA03442428E0D83F06), step 0, verbatim:
   > Record the Owner rulings: OQ-D21-3 → P9-R14 confirms names
+
+## D-DASH-1 (Owner, 2026-11-11 23:45; S-PW-R8 brief addendum to RULINGS-20261111; S-PW track; recorded 2026-11-12T08:10:06.000Z by JF027-S-PW-R8)
+
+- Source: C:/dev/jf-briefs/S-PW-R8.md (SHA-256 DB6604A0FC6E75276B75DC475174FC3671935A8E8DA0690485C7221F9342CE92), verbatim:
+  > **D-DASH-1 (Owner, 2026-11-11 23:45)** — The DASH-IA-1 §4 map is approved. Decisions: Görevlerim on web is Host-only; Kişi başı bilet sınırı prefilled 4, no blocking step (server treats empty as 4 after P9-R14; until then send 4); migration review moves to Ops; Zaman dilimleri hidden; spelling **"Yayınla"** everywhere; share link = public site `/e/<id>` now, slug with 216a; the 16 glossary names are binding in all 4 locales; semi_pro gets the same map with **Mekânlar** in the left menu and a **Rezervasyonlar** tab replacing Biletler & Plan when the Event is in reservation mode.
+- Applied by S-PW-R8 (Web spw-r8 f57b7244): the DASH-IA-1 §4 map; Görevlerim Host-only; Kişi başı bilet sınırı prefilled 4 (sent as 4); the migration review at /ops/venue-plans/migration; Zaman dilimleri hidden; "Yayınla"; share link https://join-folk.com/e/<id> (slug with 216a); the 16 glossary names in tr / en / de / es; semi_pro Mekânlar + Rezervasyonlar tab. PRODUCTION NOT_APPLIED for migrations 121–215.
