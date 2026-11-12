@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-12T08:10:06.000Z",
+  "updated_at": "2026-11-12T08:51:13.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35298,6 +35298,13 @@
           "status": "OPEN",
           "reason": "S-PW-R8 implemented (Host dashboard to the DASH-IA-1 map under D-DASH-1; Web spw-r8 f57b7244 = 859aabda + 10 commits, not pushed; 0 sub-agents): stages A-G yes (shell / menu, one Event page with 6 tabs, Biletler & Plan with the embedded editor v2 and one ticket editor, Ekip & Görevler + Katılımcılar, Paylaş / İçerik / Albüm, semi_pro Mekânlar, deletions 13/14 + 1 partial, 23 legacy redirects, literal test, contract §18); walks T1 2, T2 4, T3 3, T4 11 (in shell; 390 N/A), T5 6, T6 3+1, T7 4, T8 2+1 at 1280 dark / light and 390 dark; literal scan 0 in tr / en / de / es; readiness single source yes (the 215'' publish read still reads v1: F-R8-1 -> P9-R14); semi_pro walks 0/3 (no semi_pro test account; unit-covered); new tests 61, failing on 859aabda; dashboard node 684/684, vitest 1156 / 1 pre-existing / 11 skipped; web 205/205; seated scan green; HAR retired 0; Lighthouse Event delta -4; screenshots 38/38; staging writes R8-* only, layouts back to draft; S-PW node -> IMPLEMENTED · awaiting review 148, pointer REVIEW-148; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r8-20261112/TASK_RECORD_JF027_S_PW_R8.md"
+        },
+        {
+          "at": "2026-11-12T08:51:13.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-REVIEW-147: independent review of D-21 + D-21-R0, Mobile d12-mobile d21 3c86beff (a7d962f + 12 commits; 0 sub-agents; own 215 double-prime stack Platform 98347448 = 9DD503F7, own world w147, own APK = implementer JS bundle). Proof: suite 1668/1668 (fresh clone, frozen install; run 1 spawn failures declared); fails-before 9/9 stage rows on c977f6b, 11/11 device rows on 55a9cfa, 27/27 D-21 rows on a7d962f; static tsc 0+0, export v4 1 / v3 0, ESLint growth 0 (148 files), locales 4/4, Alert.alert 0, emoji 0, hex 2 (P4), permissions 37, lockfile unchanged; implementer manifests 1137/1137 + 610 (bridge self-reference P4); DECISIONS append-only, CRLF 41; grep audit retired 19 RPCs 0 live callers; x-client-build on the app client (runtime value R147-01); message requests = 215'' names; relic recomputation removed; direct location reads Host/owner screens in code, reachable by deep link (R147-02 P1); rpc names vs 215'': 6 missing = STUB-216a; device 78 rows (API 36 42 PASS / 10 FAIL / 1 NOT RUN, API 31 22 PASS / 2 FAIL, both 1 PASS); not-run rows listed in the record section 5; perf API 31 gfxinfo: 2,500-seat area ~57.8 fps (median 17 ms), plan ~57.9 fps; tap accuracy after a real pinch 20/20. Findings P1 1 (R147-02) / P2 8 / P3 11 / P4 7. Verdict REPAIR_REQUIRED -> D-21-R1; 10 declared deviations; not-run rows owed to the re-review. Every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-215.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review147-20261112/TASK_RECORD_JF027_REVIEW_147.md"
         }
       ],
       "execution_subgates": [
@@ -75512,6 +75519,63 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–215"
+      },
+      "review_147_20261112_review_147": {
+        "at": "2026-11-12T08:51:13.000Z",
+        "date": "2026-11-12",
+        "packet": "JF027-REVIEW-147 (REVIEW track, independent, Mobile; D-21 + D-21-R0)",
+        "node": "REVIEW +review-147",
+        "status": "REVIEWED · REPAIR_REQUIRED (REVIEW-147: P1 1 · P2 8 · P3 11 · P4 7; P1 R147-02 address leak to a non-attendee via deep-linked Host screens) · next D-21-R1",
+        "pointer": "D-21-R1",
+        "reviewer": "one AI reviewer, 0 sub-agents, not the author of D-21 / D-21-R0",
+        "brief": "C:/dev/jf-briefs/REVIEW-147.md (sha256 EBE530BB42EC2E5F2685109A7813EFD35223BBF8D8A17F0CC330CB2CF579A1D1)",
+        "rulings": "D-UNATTENDED-1; D-MACHINE-IDLE-3; D-WORLD-1; D-EVIDENCE-PII-1/-2; brief Owner rulings (server216a off = build-42 shape; OBS-D21R0-2/-4 P2 unless not reproduced in 20; D-ADDR-LEAK-1 section 3 interim, any non-Host direct read = P1)",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d21",
+          "base": "a7d962f (the D-20-ACCEPT head)",
+          "head": "3c86beff6640717a7288d034742c9018c4c0a769",
+          "commits": [
+            "D21-STAGE-A 7faf00a3bab203c9644c2f7b840446f2307f412d",
+            "D21-STAGE-B a8206b0edc7f2641908ff39f99655df0c52866b6",
+            "D21-STAGE-C c698ebc737407d0c6d2fa45a0d4a082c42ea6518",
+            "D21-STAGE-D 33f4129d56676407e3febf8f3e0bb9b5d947754e",
+            "D21-STAGE-EF a9aa0ffdecd8defb6f3864bcece9808e3fd0938d",
+            "D21-DEVICE-FIX c977f6b630c14c4aea1481b02fd9fd29c6d73735",
+            "D21R0-STAGES-DEF 55a9cfae465c88134a70869432d00e063ad43187",
+            "D21R0-DEVICE-FIX-1 688a8e49e9f31cc4adf2a2110c13eab2d29d388b",
+            "D21R0-DEVICE-FIX-2 e1eed53b9ebbc2c4f53579fdc0c2e2749a55b955",
+            "D21R0-DEVICE-FIX-3 5337da3889ba48186c28fde0cbed29741a0acda3",
+            "D21R0-DEVICE-FIX-4 7ff674658ec9746cdb25232a4afc616bcb2d117e",
+            "D21R0-STATIC 3c86beff6640717a7288d034742c9018c4c0a769"
+          ],
+          "pushed": false,
+          "history_rewrite": "none"
+        },
+        "platform": "none changed (own r147-* stack: Platform 98347448, chain #45..#215 171/0/0, world w147 + plants logs/PLANTS_R147.txt; staging / production never targeted)",
+        "proof": {
+          "suite": "1668/1668 (fresh clone, frozen install; run 1 spawn failures declared)",
+          "fails_before": "9/9 stage rows on c977f6b, 11/11 device rows on 55a9cfa, 27/27 D-21 rows on a7d962f",
+          "static": "tsc 0+0, export v4 1 / v3 0, ESLint growth 0 (148 files), locales 4/4, Alert.alert 0, emoji 0, hex 2 (P4), permissions 37, lockfile unchanged; implementer manifests 1137/1137 + 610 (bridge self-reference P4); DECISIONS append-only, CRLF 41",
+          "grep_audit": "retired 19 RPCs 0 live callers; x-client-build on the app client (runtime value R147-01); message requests = 215'' names; relic recomputation removed; direct location reads Host/owner screens in code, reachable by deep link (R147-02 P1); rpc names vs 215'': 6 missing = STUB-216a",
+          "device_rows": "78 rows (API 36 42 PASS / 10 FAIL / 1 NOT RUN, API 31 22 PASS / 2 FAIL, both 1 PASS); not-run rows listed in the record section 5",
+          "perf": "API 31 gfxinfo: 2,500-seat area ~57.8 fps (median 17 ms), plan ~57.9 fps; tap accuracy after a real pinch 20/20",
+          "findings": "P1 1 (R147-02) / P2 8 / P3 11 / P4 7"
+        },
+        "dependencies_added": "none",
+        "open_questions": [],
+        "declared_deviations": 10,
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review147-20261112/TASK_RECORD_JF027_REVIEW_147.md",
+        "record_sha256": "4607B76EAB732106F20DEE3040C3BDE6B9893F116921594F8E68D6E25AC81DE9",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review147-20261112/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "REVIEW-147 REPAIR_REQUIRED -> D-21-R1 -> REVIEW-147-R1 -> D-21-ACCEPT -> BUILD-42",
+        "findings": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review147-20261112/FINDINGS_147.md",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-215"
       }
     },
     {
@@ -160712,6 +160776,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-PW-R8 brief 2026-11-12; 0 sub-agents)",
       "reason": "S-PW-R8 implemented (Host dashboard to the DASH-IA-1 map under D-DASH-1; Web spw-r8 f57b7244 = 859aabda + 10 commits, not pushed; 0 sub-agents): stages A-G yes (shell / menu, one Event page with 6 tabs, Biletler & Plan with the embedded editor v2 and one ticket editor, Ekip & Görevler + Katılımcılar, Paylaş / İçerik / Albüm, semi_pro Mekânlar, deletions 13/14 + 1 partial, 23 legacy redirects, literal test, contract §18); walks T1 2, T2 4, T3 3, T4 11 (in shell; 390 N/A), T5 6, T6 3+1, T7 4, T8 2+1 at 1280 dark / light and 390 dark; literal scan 0 in tr / en / de / es; readiness single source yes (the 215'' publish read still reads v1: F-R8-1 -> P9-R14); semi_pro walks 0/3 (no semi_pro test account; unit-covered); new tests 61, failing on 859aabda; dashboard node 684/684, vitest 1156 / 1 pre-existing / 11 skipped; web 205/205; seated scan green; HAR retired 0; Lighthouse Event delta -4; screenshots 38/38; staging writes R8-* only, layouts back to draft; S-PW node -> IMPLEMENTED · awaiting review 148, pointer REVIEW-148; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215."
+    },
+    {
+      "at": "2026-11-12T08:51:13.000Z",
+      "kind": "JF027_REVIEW_147_REPAIR_REQUIRED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "INDEPENDENT REVIEWER (REVIEW-147 brief; 0 sub-agents)",
+      "reason": "JF027-REVIEW-147: independent review of D-21 + D-21-R0, Mobile d12-mobile d21 3c86beff (a7d962f + 12 commits; 0 sub-agents; own 215 double-prime stack Platform 98347448 = 9DD503F7, own world w147, own APK = implementer JS bundle). Proof: suite 1668/1668 (fresh clone, frozen install; run 1 spawn failures declared); fails-before 9/9 stage rows on c977f6b, 11/11 device rows on 55a9cfa, 27/27 D-21 rows on a7d962f; static tsc 0+0, export v4 1 / v3 0, ESLint growth 0 (148 files), locales 4/4, Alert.alert 0, emoji 0, hex 2 (P4), permissions 37, lockfile unchanged; implementer manifests 1137/1137 + 610 (bridge self-reference P4); DECISIONS append-only, CRLF 41; grep audit retired 19 RPCs 0 live callers; x-client-build on the app client (runtime value R147-01); message requests = 215'' names; relic recomputation removed; direct location reads Host/owner screens in code, reachable by deep link (R147-02 P1); rpc names vs 215'': 6 missing = STUB-216a; device 78 rows (API 36 42 PASS / 10 FAIL / 1 NOT RUN, API 31 22 PASS / 2 FAIL, both 1 PASS); not-run rows listed in the record section 5; perf API 31 gfxinfo: 2,500-seat area ~57.8 fps (median 17 ms), plan ~57.9 fps; tap accuracy after a real pinch 20/20. Findings P1 1 (R147-02) / P2 8 / P3 11 / P4 7. Verdict REPAIR_REQUIRED -> D-21-R1; 10 declared deviations; not-run rows owed to the re-review. Every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-215."
     }
   ],
   "delegated_decision_policy": {
@@ -296496,6 +296570,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "S-PW-R8 (Web spw-r8 f57b7244, IMPLEMENTED · awaiting review 148; S-PW node pointer REVIEW-148); the accepted Web head, execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r8-20261112/TASK_RECORD_JF027_S_PW_R8.md"
+    },
+    {
+      "at": "2026-11-12T08:51:13.000Z",
+      "previous": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
+      "current": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
+      "kind": "REVIEW_RECORDED",
+      "detail": "REVIEW-147 recorded (d12-mobile d21 3c86beff; REVIEWED · REPAIR_REQUIRED (REVIEW-147: P1 1 · P2 8 · P3 11 · P4 7; P1 R147-02 address leak to a non-attendee via deep-linked Host screens) · next D-21-R1; node pointer D-21-R1); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review147-20261112/TASK_RECORD_JF027_REVIEW_147.md"
     }
   ],
   "next_checkpoint": {
@@ -315865,5 +315947,6 @@
   "updated_at_before_20261112_d_21": "2026-11-11T19:53:30.000Z",
   "updated_at_before_20261112_d_21_r0_step0": "2026-11-12T00:13:31.000Z",
   "updated_at_before_20261112_d_21_r0": "2026-11-12T00:19:20.000Z",
-  "updated_at_before_20261112_spwr8": "2026-11-12T05:09:29.000Z"
+  "updated_at_before_20261112_spwr8": "2026-11-12T05:09:29.000Z",
+  "updated_at_before_20261112_review_147": "2026-11-12T08:10:06.000Z"
 }
