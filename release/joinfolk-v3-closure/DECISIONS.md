@@ -9444,6 +9444,16 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
   > **D-DASH-1 (Owner, 2026-11-11 23:45)** — The DASH-IA-1 §4 map is approved. Decisions: Görevlerim on web is Host-only; Kişi başı bilet sınırı prefilled 4, no blocking step (server treats empty as 4 after P9-R14; until then send 4); migration review moves to Ops; Zaman dilimleri hidden; spelling **"Yayınla"** everywhere; share link = public site `/e/<id>` now, slug with 216a; the 16 glossary names are binding in all 4 locales; semi_pro gets the same map with **Mekânlar** in the left menu and a **Rezervasyonlar** tab replacing Biletler & Plan when the Event is in reservation mode.
 - Applied by S-PW-R8 (Web spw-r8 f57b7244): the DASH-IA-1 §4 map; Görevlerim Host-only; Kişi başı bilet sınırı prefilled 4 (sent as 4); the migration review at /ops/venue-plans/migration; Zaman dilimleri hidden; "Yayınla"; share link https://join-folk.com/e/<id> (slug with 216a); the 16 glossary names in tr / en / de / es; semi_pro Mekânlar + Rezervasyonlar tab. PRODUCTION NOT_APPLIED for migrations 121–215.
 
+## D-R147-RATINGS (2026-11-12) (Owner ruling; D track, Mobile; recorded 2026-11-12T09:02:45Z by JF027-D-21-R1 step 0)
+
+- Source: the Owner's brief `C:\dev\jf-briefs\D-21-R1.md` (SHA-256 139A3136DEAD0F7C590CCB9552E9422770245E21805D6B07451ECAAEEFB78508), step 0, verbatim:
+  > Record at step 0: **D-R147-RATINGS** - the brief names the ruling without a text of its own; its content as the brief applies it: REVIEW-147's ratings stand as rated (`FINDINGS_147.md` sha256 118E3661...: P1 R147-02 "fix first, prove on device"; "P2s (8)" R147-04/-05/-06/-07/-08/-11/-14/-19; "P3s (11)" R147-01/-03/-09/-10/-12/-13/-15/-16/-17/-18/-20; the P4 notes route as written; OBS-D21R0-2 / OBS-D21R0-4 stay P2 carried from D-21-R0 until reproduced or disproved). Recorded as OQ-D21R1-1 "proceeded with" (D-UNATTENDED-1).
+
+## D-COMMENTS-1 (2026-11-12) (Owner ruling; D track, Mobile (+ P9 where an RPC is missing); recorded 2026-11-12T09:02:45Z by JF027-D-21-R1 step 0)
+
+- Source: the Owner's brief `C:\dev\jf-briefs\D-21-R1.md` (SHA-256 139A3136DEAD0F7C590CCB9552E9422770245E21805D6B07451ECAAEEFB78508), step 0, verbatim:
+  > **D-COMMENTS-1**: the comment icon on an Event card (feed, Host profile rows) opens **Event comments**, never media comments; published public Event → any signed-in user may comment (Host block respected); members-only/invite-only → eligible users only; memory-wall photos → attendees (public-consented showcase photos → anyone); refusals show the reason ("Yorumlar katılımcılara açık"), icon greyed. If an Event-comments RPC does not exist in 215″, show the reason and record OQ for P9-R14 (do not fake).
+
 ## D-R148-RATINGS (Owner, 2026-11-12 11:20; S-PW-R8-R1 brief; S-PW track; recorded 2026-11-12T11:21:00Z by JF027-S-PW-R8-R1)
 
 - Source: C:/dev/jf-briefs/S-PW-R8-R1.md (SHA-256 5274F8630B248857F0E69D6A529ADD137EC128F6364CA99DE8150ECDC439D2EB), verbatim:

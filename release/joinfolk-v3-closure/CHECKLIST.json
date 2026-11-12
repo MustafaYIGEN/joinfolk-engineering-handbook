@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-12T11:37:40.000Z",
+  "updated_at": "2026-11-12T14:02:49.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35319,6 +35319,13 @@
           "status": "OPEN",
           "reason": "S-PW-R8-R1 implemented (repairs after REVIEW-148; Web spw-r8 7282d853 = f57b7244 + 6 commits, not pushed; 0 sub-agents): P2 4/4 (R148-01 one home for description and cover: the basics form has none, İçerik owns them incl. the cover video; R148-02 78 tr / de / es values -> Giriş / Einlass / Acceso and the literal test extended (L3: any translated check-in fails); R148-03 one participant count: Katılımcı = Onaylı incl. checked in, Lunapark Genel 1 = Katılımcılar 1 / 1 = Giriş 1; R148-04 readiness never stale: a readiness bus wired on 69 write paths, after Taslağa al + a duplicated block the header shows 3/4 in 298 ms, after a task add 4/6 in 154 ms, no reload), each with a test failing on f57b7244; P3 7/7 (R148-05..11), none carried; D-PUBLISH-TASKS-1 client side (the tasks item names the mandatory rule with counts; optional tasks only warn); the pre-existing EOL vitest failure gone (+ spwr6-dash); literal scan 0 in tr / en / de / es with the extended rule; walks T2 4 / T4 11 / T6 3+1 / T8 2+1 at 1280 dark, T2 / T6 / T8 at 390 dark and 1280 light; readiness agreement publish -> draft -> publish yes; HAR retired 0, non-Host location reads 0; Lighthouse Event +1; dashboard node 686/686, vitest 1175 / 0 / 11; web 205/205; screenshots 42/42; R8R1-* only, layouts draft; PII clean; DECISIONS.md D-R148-RATINGS + D-PUBLISH-TASKS-1; S-PW node -> IMPLEMENTED · awaiting review 148-R1, pointer REVIEW-148-R1; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r8-r1-20261112/TASK_RECORD_JF027_S_PW_R8_R1.md"
+        },
+        {
+          "at": "2026-11-12T14:02:49.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-21-R1: repairs after REVIEW-147 (P1 R147-02, 8 P2, 11 P3, D-COMMENTS-1, R147-01) + the owed proofs REVIEW-147 did not run, d12-mobile d21 a5477bb7 (3c86bef + 3 commits, 0 sub-agents, not pushed; own local stack Platform 98347448 = 215 9DD503F7). Proof (counted once): unit 14 D21R1-* rows (components/d0/d21r1.test.mjs: P1 guard x3, P2 x7, P3 x1, D-COMMENTS-1 x1, device fixes x2); fails-before 11 / 12 stage rows fail on 3c86bef (GREP-3 is a standing invariant); DEVICE-13 + COMMENTS-12 fail on 31ef0f4; DEVICE-14 fails on 3c6a8ae; device rows 42 rows (logs/DEVICE_ROWS_D21R1.txt) on 31ef0f4 / 3c6a8ae / the final a5477bb, API 36 + 31: P1 deep-link matrix 50 / 50 as expected (5 personas x 5 links x 2 APIs; 0 gateway bodies with the street to a stranger / attendee on any management link; staff manage + tasks without place columns); P2 8 / 8 on device; P3 11 / 11 (unit + device where producible); D-COMMENTS-1 device PASS (reason line + greyed icon); 4 defects found and fixed (a6 strip stale error, a7 feed blank frame, dc1 icon not greyed, OBS-D21R1-TIMER chip over seats) + OBS-D21R0-2 reproduced and fixed (preload deferred); cold swipe API 31 20 / 20 switched, API 36 20 attempts / 8 reached / 8 switched / 0 FAIL; persona switch 20 / 20 drawn, 0 blank; tap accuracy 40 / 40 after the timer fix; D-20 reseal 10 / 10; D-19 spot check 10 / 10; dark / light 7 / 7; owed proofs run per row (2 PARTIAL, 1 declared NOT RUN); suite 1682 / 1682 (fresh clone of a5477bb, frozen install); ESLint per-file growth 0 (vs 3c86bef, 69 files; vs a7d962f, 181 files); locales 4/4 (6161 keys each, +16); emoji 0 in the R1 added lines (Alert.alert 0, TODO(21x) 0, hex 0); permissions 37; release APK res/S5.ttf = node_modules MaterialIcons.ttf (ef149f08...), unzip -t clean, versionCode 24; theme tokens only; dark / light captures of the new surfaces. Items: P1 R147-02 route guard (16 routes + Create + readOwnDraftPlace, fail closed) + R147-03; P2 R147-04/-05/-06/-07/-08/-11/-14/-19; P3 R147-01/-03/-09/-10/-12/-13/-15/-16/-17/-18/-20; D-COMMENTS-1 (reason + greyed icon; wider public rule -> P9-R14 OQ); x-client-build platform-own number (android.versionCode = ios.buildNumber = 24); OBS-D21R1-TIMER fixed; OBS-D21R0-2 fixed; OBS-D21R0-4 not reproduced (20 / 20). stack d21-* removed (docker rm -f -v, network + volume d21-files removed), emulators stopped (GPU: config.ini hw.gpu.enabled=yes / hw.gpu.mode=angle_indirect -> rejected by emulator 37.2.13 -> auto, launch flag -feature -Vulkan, Owner instruction, kept), intermediate APKs 31ef0f4 / 3c6a8ae + build trees + clones deleted, final C:/jfb/apk_d21_a5477bb.apk (d95e3eaf...) kept. 9 declared deviations, OQ-D21R1-1..6. New node D +d-21-r1, IMPLEMENTED · D-21-R1 (repairs after REVIEW-147): P1 R147-02 route guard proven on device (matrix 50/50, 0 leaked bodies), P2 8/8, P3 11/11, D-COMMENTS-1 (P9-R14 OQ for the public rule), owed proofs run on API 36 + 31 · awaiting REVIEW-147-R1, pointer REVIEW-147-R1; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-215.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d21-r1-20261112/TASK_RECORD_JF027_D21_R1.md"
         }
       ],
       "execution_subgates": [
@@ -75968,6 +75975,63 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–215"
+      },
+      "d_21_r1_20261112_d_21_r1": {
+        "at": "2026-11-12T14:02:49.000Z",
+        "date": "2026-11-12",
+        "packet": "JF027-D-21-R1 (D track, implementer, Mobile; repairs after REVIEW-147)",
+        "node": "D +d-21-r1",
+        "status": "IMPLEMENTED · D-21-R1 (repairs after REVIEW-147): P1 R147-02 route guard proven on device (matrix 50/50, 0 leaked bodies), P2 8/8, P3 11/11, D-COMMENTS-1 (P9-R14 OQ for the public rule), owed proofs run on API 36 + 31 · awaiting REVIEW-147-R1",
+        "pointer": "REVIEW-147-R1",
+        "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-21-R1.md (sha256 139A3136DEAD0F7C590CCB9552E9422770245E21805D6B07451ECAAEEFB78508)",
+        "rulings": "D-UNATTENDED-1; D-21 / D-21-R0 binding; step 0 (D-R147-RATINGS, D-COMMENTS-1 recorded in DECISIONS.md); D-MACHINE-IDLE-3; D-WORLD-1; D-PROOF-TIER-1; Owner GPU instruction (OBS-D21R1-GPU: -feature -Vulkan)",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d21",
+          "base": "3c86bef (the D-21-R0 head reviewed by REVIEW-147)",
+          "head": "a5477bb7420d0d1c148eb5355c4672fd29fc1bbe",
+          "commits": [
+            "D21R1-REPAIRS 31ef0f411a7edda146a6955076c2f82588dc6cfe",
+            "D21R1-DEVICE-FIX-1 3c6a8ae03f20ddc5b6e5adf70870a5ac75437451",
+            "D21R1-DEVICE-FIX-2 a5477bb7420d0d1c148eb5355c4672fd29fc1bbe"
+          ],
+          "pushed": false,
+          "history_rewrite": "none"
+        },
+        "platform": "none changed (own d21-* stack rebuilt: Platform 98347448, chain #45..#215 171/0/0, world w221 + plants logs/PLANTS_D21R1.txt; staging never targeted)",
+        "proof": {
+          "unit": "14 D21R1-* rows (components/d0/d21r1.test.mjs: P1 guard x3, P2 x7, P3 x1, D-COMMENTS-1 x1, device fixes x2)",
+          "fails_before": "11 / 12 stage rows fail on 3c86bef (GREP-3 is a standing invariant); DEVICE-13 + COMMENTS-12 fail on 31ef0f4; DEVICE-14 fails on 3c6a8ae",
+          "device_rows": "42 rows (logs/DEVICE_ROWS_D21R1.txt) on 31ef0f4 / 3c6a8ae / the final a5477bb, API 36 + 31: P1 deep-link matrix 50 / 50 as expected (5 personas x 5 links x 2 APIs; 0 gateway bodies with the street to a stranger / attendee on any management link; staff manage + tasks without place columns); P2 8 / 8 on device; P3 11 / 11 (unit + device where producible); D-COMMENTS-1 device PASS (reason line + greyed icon); 4 defects found and fixed (a6 strip stale error, a7 feed blank frame, dc1 icon not greyed, OBS-D21R1-TIMER chip over seats) + OBS-D21R0-2 reproduced and fixed (preload deferred); cold swipe API 31 20 / 20 switched, API 36 20 attempts / 8 reached / 8 switched / 0 FAIL; persona switch 20 / 20 drawn, 0 blank; tap accuracy 40 / 40 after the timer fix; D-20 reseal 10 / 10; D-19 spot check 10 / 10; dark / light 7 / 7; owed proofs run per row (2 PARTIAL, 1 declared NOT RUN)",
+          "suite": "1682 / 1682 (fresh clone of a5477bb, frozen install)",
+          "eslint": "per-file growth 0 (vs 3c86bef, 69 files; vs a7d962f, 181 files)",
+          "locales": "4/4 (6161 keys each, +16)",
+          "emoji_grep": "0 in the R1 added lines (Alert.alert 0, TODO(21x) 0, hex 0); permissions 37; release APK res/S5.ttf = node_modules MaterialIcons.ttf (ef149f08...), unzip -t clean, versionCode 24",
+          "theme": "tokens only; dark / light captures of the new surfaces",
+          "items": "P1 R147-02 route guard (16 routes + Create + readOwnDraftPlace, fail closed) + R147-03; P2 R147-04/-05/-06/-07/-08/-11/-14/-19; P3 R147-01/-03/-09/-10/-12/-13/-15/-16/-17/-18/-20; D-COMMENTS-1 (reason + greyed icon; wider public rule -> P9-R14 OQ); x-client-build platform-own number (android.versionCode = ios.buildNumber = 24); OBS-D21R1-TIMER fixed; OBS-D21R0-2 fixed; OBS-D21R0-4 not reproduced (20 / 20)",
+          "cleanup": "stack d21-* removed (docker rm -f -v, network + volume d21-files removed), emulators stopped (GPU: config.ini hw.gpu.enabled=yes / hw.gpu.mode=angle_indirect -> rejected by emulator 37.2.13 -> auto, launch flag -feature -Vulkan, Owner instruction, kept), intermediate APKs 31ef0f4 / 3c6a8ae + build trees + clones deleted, final C:/jfb/apk_d21_a5477bb.apk (d95e3eaf...) kept"
+        },
+        "dependencies_added": "none",
+        "open_questions": [
+          "OQ-D21R0-1",
+          "OQ-D21R0-2",
+          "OQ-D21R0-3",
+          "OQ-D21R0-4",
+          "OQ-D21R0-5",
+          "OQ-D21R0-6"
+        ],
+        "declared_deviations": 9,
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d21-r1-20261112/TASK_RECORD_JF027_D21_R1.md",
+        "record_sha256": "FE285AB198ADA0A4B0ACBC89BBA20F5071B6FBC1DC18F4593FB5B62FE3BB3A87",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d21-r1-20261112/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "D-21 + D-21-R0 + D-21-R1 -> REVIEW-147-R1 -> D-21-ACCEPT -> BUILD-42",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-215"
       }
     },
     {
@@ -161198,6 +161262,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-PW-R8-R1 brief 2026-11-12; 0 sub-agents)",
       "reason": "S-PW-R8-R1 implemented (repairs after REVIEW-148; Web spw-r8 7282d853 = f57b7244 + 6 commits, not pushed; 0 sub-agents): P2 4/4 (R148-01 one home for description and cover: the basics form has none, İçerik owns them incl. the cover video; R148-02 78 tr / de / es values -> Giriş / Einlass / Acceso and the literal test extended (L3: any translated check-in fails); R148-03 one participant count: Katılımcı = Onaylı incl. checked in, Lunapark Genel 1 = Katılımcılar 1 / 1 = Giriş 1; R148-04 readiness never stale: a readiness bus wired on 69 write paths, after Taslağa al + a duplicated block the header shows 3/4 in 298 ms, after a task add 4/6 in 154 ms, no reload), each with a test failing on f57b7244; P3 7/7 (R148-05..11), none carried; D-PUBLISH-TASKS-1 client side (the tasks item names the mandatory rule with counts; optional tasks only warn); the pre-existing EOL vitest failure gone (+ spwr6-dash); literal scan 0 in tr / en / de / es with the extended rule; walks T2 4 / T4 11 / T6 3+1 / T8 2+1 at 1280 dark, T2 / T6 / T8 at 390 dark and 1280 light; readiness agreement publish -> draft -> publish yes; HAR retired 0, non-Host location reads 0; Lighthouse Event +1; dashboard node 686/686, vitest 1175 / 0 / 11; web 205/205; screenshots 42/42; R8R1-* only, layouts draft; PII clean; DECISIONS.md D-R148-RATINGS + D-PUBLISH-TASKS-1; S-PW node -> IMPLEMENTED · awaiting review 148-R1, pointer REVIEW-148-R1; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215."
+    },
+    {
+      "at": "2026-11-12T14:02:49.000Z",
+      "kind": "JF027_D21R1_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-21-R1 brief; 0 sub-agents)",
+      "reason": "JF027-D-21-R1: repairs after REVIEW-147 (P1 R147-02, 8 P2, 11 P3, D-COMMENTS-1, R147-01) + the owed proofs REVIEW-147 did not run, d12-mobile d21 a5477bb7 (3c86bef + 3 commits, 0 sub-agents, not pushed; own local stack Platform 98347448 = 215 9DD503F7). Proof (counted once): unit 14 D21R1-* rows (components/d0/d21r1.test.mjs: P1 guard x3, P2 x7, P3 x1, D-COMMENTS-1 x1, device fixes x2); fails-before 11 / 12 stage rows fail on 3c86bef (GREP-3 is a standing invariant); DEVICE-13 + COMMENTS-12 fail on 31ef0f4; DEVICE-14 fails on 3c6a8ae; device rows 42 rows (logs/DEVICE_ROWS_D21R1.txt) on 31ef0f4 / 3c6a8ae / the final a5477bb, API 36 + 31: P1 deep-link matrix 50 / 50 as expected (5 personas x 5 links x 2 APIs; 0 gateway bodies with the street to a stranger / attendee on any management link; staff manage + tasks without place columns); P2 8 / 8 on device; P3 11 / 11 (unit + device where producible); D-COMMENTS-1 device PASS (reason line + greyed icon); 4 defects found and fixed (a6 strip stale error, a7 feed blank frame, dc1 icon not greyed, OBS-D21R1-TIMER chip over seats) + OBS-D21R0-2 reproduced and fixed (preload deferred); cold swipe API 31 20 / 20 switched, API 36 20 attempts / 8 reached / 8 switched / 0 FAIL; persona switch 20 / 20 drawn, 0 blank; tap accuracy 40 / 40 after the timer fix; D-20 reseal 10 / 10; D-19 spot check 10 / 10; dark / light 7 / 7; owed proofs run per row (2 PARTIAL, 1 declared NOT RUN); suite 1682 / 1682 (fresh clone of a5477bb, frozen install); ESLint per-file growth 0 (vs 3c86bef, 69 files; vs a7d962f, 181 files); locales 4/4 (6161 keys each, +16); emoji 0 in the R1 added lines (Alert.alert 0, TODO(21x) 0, hex 0); permissions 37; release APK res/S5.ttf = node_modules MaterialIcons.ttf (ef149f08...), unzip -t clean, versionCode 24; theme tokens only; dark / light captures of the new surfaces. Items: P1 R147-02 route guard (16 routes + Create + readOwnDraftPlace, fail closed) + R147-03; P2 R147-04/-05/-06/-07/-08/-11/-14/-19; P3 R147-01/-03/-09/-10/-12/-13/-15/-16/-17/-18/-20; D-COMMENTS-1 (reason + greyed icon; wider public rule -> P9-R14 OQ); x-client-build platform-own number (android.versionCode = ios.buildNumber = 24); OBS-D21R1-TIMER fixed; OBS-D21R0-2 fixed; OBS-D21R0-4 not reproduced (20 / 20). stack d21-* removed (docker rm -f -v, network + volume d21-files removed), emulators stopped (GPU: config.ini hw.gpu.enabled=yes / hw.gpu.mode=angle_indirect -> rejected by emulator 37.2.13 -> auto, launch flag -feature -Vulkan, Owner instruction, kept), intermediate APKs 31ef0f4 / 3c6a8ae + build trees + clones deleted, final C:/jfb/apk_d21_a5477bb.apk (d95e3eaf...) kept. 9 declared deviations, OQ-D21R1-1..6. New node D +d-21-r1, IMPLEMENTED · D-21-R1 (repairs after REVIEW-147): P1 R147-02 route guard proven on device (matrix 50/50, 0 leaked bodies), P2 8/8, P3 11/11, D-COMMENTS-1 (P9-R14 OQ for the public rule), owed proofs run on API 36 + 31 · awaiting REVIEW-147-R1, pointer REVIEW-147-R1; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-215."
     }
   ],
   "delegated_decision_policy": {
@@ -297116,6 +297190,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "S-PW-R8-R1 (Web spw-r8 7282d853, IMPLEMENTED · awaiting review 148-R1; S-PW node pointer REVIEW-148-R1); the accepted Web head, execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r8-r1-20261112/TASK_RECORD_JF027_S_PW_R8_R1.md"
+    },
+    {
+      "at": "2026-11-12T14:02:49.000Z",
+      "previous": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
+      "current": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-21-R1 implemented (d12-mobile d21 a5477bb7; IMPLEMENTED · D-21-R1 (repairs after REVIEW-147): P1 R147-02 route guard proven on device (matrix 50/50, 0 leaked bodies), P2 8/8, P3 11/11, D-COMMENTS-1 (P9-R14 OQ for the public rule), owed proofs run on API 36 + 31 · awaiting REVIEW-147-R1; node pointer REVIEW-147-R1); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d21-r1-20261112/TASK_RECORD_JF027_D21_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -316488,5 +316570,6 @@
   "updated_at_before_20261112_spwr8": "2026-11-12T05:09:29.000Z",
   "updated_at_before_20261112_review_147": "2026-11-12T08:10:06.000Z",
   "updated_at_before_20261112_review148": "2026-11-12T08:51:13.000Z",
-  "updated_at_before_20261112_spwr8r1": "2026-11-12T09:39:15.000Z"
+  "updated_at_before_20261112_spwr8r1": "2026-11-12T09:39:15.000Z",
+  "updated_at_before_20261112_d_21_r1": "2026-11-12T11:37:40.000Z"
 }
