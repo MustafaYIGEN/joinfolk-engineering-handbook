@@ -6727,3 +6727,13 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Device rows: 78 rows (API 36 42 PASS / 10 FAIL / 1 NOT RUN, API 31 22 PASS / 2 FAIL, both 1 PASS); not-run rows listed in the record section 5; perf API 31 gfxinfo: 2,500-seat area ~57.8 fps (median 17 ms), plan ~57.9 fps; tap accuracy after a real pinch 20/20.
 - Findings: P1 1 (R147-02) / P2 8 / P3 11 / P4 7. Next: D-21-R1 (repair), then REVIEW-147-R1 (incl. the not-run rows of the record section 5).
 - New node REVIEW +review-147 REVIEWED · REPAIR_REQUIRED (REVIEW-147: P1 1 · P2 8 · P3 11 · P4 7; P1 R147-02 address leak to a non-attendee via deep-linked Host screens) · next D-21-R1, pointer D-21-R1; every other node and the track pointers unchanged. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review147-20261112/TASK_RECORD_JF027_REVIEW_147.md (SHA-256 4607B76EAB732106F20DEE3040C3BDE6B9893F116921594F8E68D6E25AC81DE9). PRODUCTION NOT_APPLIED for migrations 121-215.
+
+# HANDOFF - JF-CLOSE-027 REVIEW-148 REPAIR_REQUIRED (S-PW track, Web; 2026-11-12)
+
+- Independent review 148 of S-PW-R8 at Web spw-web spw-r8 f57b7244 (859aabda + 10; 0 sub-agents; the 8 DASH-IA task walks by hand in Chrome on staging, writes on R148-* only, all drafts / layouts draft).
+- Gates: tsc / build 0, node 684/684, vitest one pre-existing EOL failure only (confirmed on 859aabda), web 204/0; 61 new tests fail before (7/7 files) and pass; literal scan 0 in tr / en / de / es; seatedOn 3 entries green; deletions 13/14 + 1 accepted partial; redirects 23/23.
+- Walks (clicks, 1280 dark): T1 2 / T2 4 / T3 3 / T4 10 in the shell, 0 native dialogs / T5 7 / T6 3+1 / T7 3+1+1 / T8 3+1; 390 T1 2, T3 3, T5 7 (one-row tabs, no h-scroll); light parity. F-R8-1 shown as one blocker; one ticket editor.
+- Regression: stadium 04:19 in the shell, best available adjacent, undo/redo round trip; public 34/34 + OG 3/3; Lighthouse Event +2; HAR 0 retired, 0 non-Host location reads; PII clean.
+- Findings P1 0 / P2 4 (R148-01 description in two places; R148-02 Check-in vocabulary; R148-03 Genel Katilimci count vs list; R148-04 stale readiness after editor draft / edits / tasks) / P3 7 / P4 9; semi_pro BLOCKED-SEMIPRO.
+- S-PW node -> REPAIR_REQUIRED, pointer S-PW-R8-R1. Track / global pointers, execution checkpoint, accepted heads, G6, task statuses unchanged. No Owner acceptance.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review148-20261112/TASK_RECORD_JF027_REVIEW_148.md (SHA-256 2E32CA6338F488F8BDE9433290A82AA13C58D9B5D7D08D3920CFD84CD55432B4). PRODUCTION NOT_APPLIED for migrations 121–215.

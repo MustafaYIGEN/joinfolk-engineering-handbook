@@ -87674,6 +87674,27 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "device rows on the reviewer APK (d95e9dfc) against an own 215 double-prime stack, API 36 + API 31; rows of the record section 5 not run (owed to the re-review); iOS not run; PRODUCTION NOT_APPLIED for migrations 121-215"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW148-20261112",
+      "class": "INDEPENDENT_REVIEW+INTEGRITY+BUILDS_TESTS_HEAD_BASE+FAIL_BEFORE+LITERAL_SCAN_4_LOCALES+SEATED_GATE+ROUTER_DELETIONS_REDIRECTS+TASK_WALKS_BY_HAND_R148+READINESS_AGREEMENT+OPS_ROUTE+STADIUM_TIMING+PUBLIC_REGRESSION+LIGHTHOUSE+HAR+PII_SCAN+WRITE_AUDIT",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review148-20261112/TASK_RECORD_JF027_REVIEW_148.md",
+      "sha256": "2E32CA6338F488F8BDE9433290A82AA13C58D9B5D7D08D3920CFD84CD55432B4",
+      "observed_at": "2026-11-12T09:39:15.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/gate.sh (head + base, LF clones); failbefore.sh; integrity.py; r148_auth.mjs + __r148_frame.html (the by-hand walks in Claude in Chrome, R148-* on staging); r148_lang_scan.js; r148_netaudit.mjs; r148_ops.mjs; edge_server.mjs + r148_public.mjs + og_check.mjs; r148_lighthouse.mjs; r148_cleanup_audit.mjs; pii_scan.mjs; ledger_review148.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-148 of JF027-S-PW-R8 (Web spw-web spw-r8 f57b7244)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_148.md": "2E32CA6338F488F8BDE9433290A82AA13C58D9B5D7D08D3920CFD84CD55432B4",
+        "FINDINGS_148.md": "A69B92249563EF6D42FF6CCDF2820EF3676A97D230C557B377DD7BA321FCB5B3",
+        "VERDICT_R148.json": "F1D1FA34325A6F3AAE36D6743404FFCC8A4CE339372280330D70FAABF8619226",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "walks by hand via Claude in Chrome real pointer events; semi_pro not walkable (no account); Ops-in-Host-menu source-only (Ops account has no Host); PRODUCTION NOT_APPLIED for migrations 121–215"
     }
   ],
   "source_references": [
@@ -88166,7 +88187,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
-  "updated_at": "2026-11-12T08:51:13.000Z",
+  "updated_at": "2026-11-12T09:39:15.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -88667,5 +88688,6 @@
   "updated_at_before_20261112_d_21": "2026-11-11T19:53:30.000Z",
   "updated_at_before_20261112_d_21_r0": "2026-11-12T00:13:31.000Z",
   "updated_at_before_20261112_spwr8": "2026-11-12T05:09:29.000Z",
-  "updated_at_before_20261112_review_147": "2026-11-12T08:10:06.000Z"
+  "updated_at_before_20261112_review_147": "2026-11-12T08:10:06.000Z",
+  "updated_at_before_20261112_review148": "2026-11-12T08:51:13.000Z"
 }
