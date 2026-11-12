@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-12T14:02:49.000Z",
+  "updated_at": "2026-11-12T14:28:18.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35326,6 +35326,13 @@
           "status": "OPEN",
           "reason": "JF027-D-21-R1: repairs after REVIEW-147 (P1 R147-02, 8 P2, 11 P3, D-COMMENTS-1, R147-01) + the owed proofs REVIEW-147 did not run, d12-mobile d21 a5477bb7 (3c86bef + 3 commits, 0 sub-agents, not pushed; own local stack Platform 98347448 = 215 9DD503F7). Proof (counted once): unit 14 D21R1-* rows (components/d0/d21r1.test.mjs: P1 guard x3, P2 x7, P3 x1, D-COMMENTS-1 x1, device fixes x2); fails-before 11 / 12 stage rows fail on 3c86bef (GREP-3 is a standing invariant); DEVICE-13 + COMMENTS-12 fail on 31ef0f4; DEVICE-14 fails on 3c6a8ae; device rows 42 rows (logs/DEVICE_ROWS_D21R1.txt) on 31ef0f4 / 3c6a8ae / the final a5477bb, API 36 + 31: P1 deep-link matrix 50 / 50 as expected (5 personas x 5 links x 2 APIs; 0 gateway bodies with the street to a stranger / attendee on any management link; staff manage + tasks without place columns); P2 8 / 8 on device; P3 11 / 11 (unit + device where producible); D-COMMENTS-1 device PASS (reason line + greyed icon); 4 defects found and fixed (a6 strip stale error, a7 feed blank frame, dc1 icon not greyed, OBS-D21R1-TIMER chip over seats) + OBS-D21R0-2 reproduced and fixed (preload deferred); cold swipe API 31 20 / 20 switched, API 36 20 attempts / 8 reached / 8 switched / 0 FAIL; persona switch 20 / 20 drawn, 0 blank; tap accuracy 40 / 40 after the timer fix; D-20 reseal 10 / 10; D-19 spot check 10 / 10; dark / light 7 / 7; owed proofs run per row (2 PARTIAL, 1 declared NOT RUN); suite 1682 / 1682 (fresh clone of a5477bb, frozen install); ESLint per-file growth 0 (vs 3c86bef, 69 files; vs a7d962f, 181 files); locales 4/4 (6161 keys each, +16); emoji 0 in the R1 added lines (Alert.alert 0, TODO(21x) 0, hex 0); permissions 37; release APK res/S5.ttf = node_modules MaterialIcons.ttf (ef149f08...), unzip -t clean, versionCode 24; theme tokens only; dark / light captures of the new surfaces. Items: P1 R147-02 route guard (16 routes + Create + readOwnDraftPlace, fail closed) + R147-03; P2 R147-04/-05/-06/-07/-08/-11/-14/-19; P3 R147-01/-03/-09/-10/-12/-13/-15/-16/-17/-18/-20; D-COMMENTS-1 (reason + greyed icon; wider public rule -> P9-R14 OQ); x-client-build platform-own number (android.versionCode = ios.buildNumber = 24); OBS-D21R1-TIMER fixed; OBS-D21R0-2 fixed; OBS-D21R0-4 not reproduced (20 / 20). stack d21-* removed (docker rm -f -v, network + volume d21-files removed), emulators stopped (GPU: config.ini hw.gpu.enabled=yes / hw.gpu.mode=angle_indirect -> rejected by emulator 37.2.13 -> auto, launch flag -feature -Vulkan, Owner instruction, kept), intermediate APKs 31ef0f4 / 3c6a8ae + build trees + clones deleted, final C:/jfb/apk_d21_a5477bb.apk (d95e3eaf...) kept. 9 declared deviations, OQ-D21R1-1..6. New node D +d-21-r1, IMPLEMENTED · D-21-R1 (repairs after REVIEW-147): P1 R147-02 route guard proven on device (matrix 50/50, 0 leaked bodies), P2 8/8, P3 11/11, D-COMMENTS-1 (P9-R14 OQ for the public rule), owed proofs run on API 36 + 31 · awaiting REVIEW-147-R1, pointer REVIEW-147-R1; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-215.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d21-r1-20261112/TASK_RECORD_JF027_D21_R1.md"
+        },
+        {
+          "at": "2026-11-12T14:28:18.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "S-PW-R8-R2 implemented (two small repairs before REVIEW-148-R1, D-R8R1-RATINGS; Web spw-r8 0a9caacf = 7282d853 + 3 commits, not pushed; 0 sub-agents): OQ-SPWR8R1-1 DE verb forms -> Einlass (34 DE values: Einlass gewähren / Einlass erfolgt / Einlass zurücknehmen / Einlassquote, + the r8 badge found on the walk), literal rule L3 extended to eincheck / checkin stems + ES chequear (fails on 7282d85: 31 DE hits), TR / ES re-scan 0; OQ-SPWR8R1-2 (P2) Geçerli bilet oranı counts a checked-in ticket as valid: one selector validTicketShare on the attendee read (valid = every active ticket incl. checked in; invalid = cancelled / refunded / revoked only), fixture 2/3, Lunapark 0 / 1 -> 1 / 1 (TR + DE), the donut segment relabelled; 6 neighbouring tiles checked (Genel Bilet includes pending: OQ-SPWR8R2-1); new tests 6, all failing on 7282d85; dashboard node 687/687, vitest 1180 / 0 / 11, tsc / build 0; web 205/205; literal scan 0 per language (extended rule); HAR unchanged, retired 0; no staging write; PII clean; signed out; servers stopped; S-PW node IMPLEMENTED · awaiting review 148-R1, pointer REVIEW-148-R1 (unchanged); track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r8-r2-20261112/TASK_RECORD_JF027_S_PW_R8_R2.md"
         }
       ],
       "execution_subgates": [
@@ -55927,7 +55934,7 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2",
         "status": "IMPLEMENTED · awaiting review 148-R1",
         "pointer": "REVIEW-148-R1",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
@@ -56714,6 +56721,15 @@
           "record_sha256": "E145ACD7E1F674F004F17B159BEAC6A3B6FABFC78660F901134760B4F73D3272",
           "next": "REVIEW-148-R1",
           "see": "spw_r8_r1_20261112_spwr8r1"
+        },
+        "node_before_20261112_spwr8r2": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1",
+        "implemented_in_spwr8r2_20261112_spwr8r2": {
+          "at": "2026-11-12T14:28:18.000Z",
+          "web_head": "0a9caacfc6bde9ce13d9e65350a251716052acfe",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r8-r2-20261112/TASK_RECORD_JF027_S_PW_R8_R2.md",
+          "record_sha256": "D2BC0050888FF01FFE0FC1DC9FD66461341875A3005D595B5AC24ACCBB89390C",
+          "next": "REVIEW-148-R1",
+          "see": "spw_r8_r2_20261112_spwr8r2"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -76032,6 +76048,86 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-215"
+      },
+      "spw_r8_r2_20261112_spwr8r2": {
+        "at": "2026-11-12T14:28:18.000Z",
+        "date": "2026-11-12",
+        "packet": "JF027-S-PW-R8-R2 (S-PW track, Web / dashboard: DE einchecken -> Einlass; Geçerli bilet oranı; D-R8R1-RATINGS)",
+        "node": "+s-pw-r8-r2",
+        "implementer": "one AI session, 0 sub-agents",
+        "brief": "C:/dev/jf-briefs/S-PW-R8-R2.md (sha256 25E3897CA549E8B1B43D761CD5F6F5E8C6691BFA6AA439B716036CBB6FFB7354)",
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/spw-web",
+          "branch": "spw-r8",
+          "base": "7282d85361e27b6fe002619fd1e254af97567fad",
+          "head": "0a9caacfc6bde9ce13d9e65350a251716052acfe",
+          "commits": [
+            "65723753501fb2408546ab33b04fc74e4918335b SPWR8R2-DE",
+            "404a44abf973849a595e03fe0864155c132875d1 SPWR8R2-RATIO",
+            "0a9caacfc6bde9ce13d9e65350a251716052acfe SPWR8R2-WALK"
+          ],
+          "pushed": false
+        },
+        "platform": "unchanged (binds 215'' on staging otzfwilsiqrvbpcyahuv)",
+        "mobile": "unchanged",
+        "web_app": "unchanged (0 files)",
+        "machine_gate": "D-MACHINE-IDLE-4: first start refused while 2 emulators + D-21-R1 ran; restarted by the Owner after they were down; step 0 2026-11-12T14:06:39Z",
+        "bridge": {
+          "head": "0a9caacf (+3)",
+          "de_values_rewritten": "34 (+1 walk: r8.status.checkedIn) = 35",
+          "l3_extended": "yes",
+          "ratio_fix": "yes",
+          "fixture_2_of_3": "yes",
+          "lunapark": "1 / 1 (TR + DE; 7282d85: 0 / 1)",
+          "tiles_checked": 6,
+          "tests": "new 6 (host-literals L5, spwr8r2-repairs 5); node 687/687; vitest 1180 / 0 / 11; web 205/205",
+          "scan_0_per_language": {
+            "tr": 0,
+            "en": 0,
+            "de": 0,
+            "es": 0,
+            "extended_l3_dom": 0
+          },
+          "commits": "3/3"
+        },
+        "proof": {
+          "dashboard": "tsc -p 0; tsc -b 0; vite build --mode spw 0; node 687/687 (JOINFOLK_PLATFORM_RELEASE_ROOT); vitest 1180 pass / 0 fail / 11 skipped",
+          "web": "tsc 0; build 0; npm test 205 pass / 0 fail",
+          "fail_before": "L3 extended 31 DE hits on 7282d85; spwr8r2-repairs 4/4 fail on 7282d85; render probe 0 / 1 on 7282d85, 1 / 1 on the fix",
+          "lunapark": "scripts/r8r2_lunapark.mjs (read-only, 1280 dark, TR + DE; dashboard vite dev --mode spw 4494)",
+          "screenshots": "6/6 read",
+          "har": "sanitized; retired task RPCs 0; REST writes 0; location_* reads 6 all /host; no RPC kind the base code does not call",
+          "staging_writes": "none (no R8R2-* object needed; 0 Events / layouts of the test Host changed since step 0)",
+          "pii_scan": "logs/PII_SCAN.txt CLEAN (+ attendee needle)",
+          "end_state": "servers stopped (0 listeners), signed out (global), raw HARs / state deleted"
+        },
+        "decisions_recorded": [
+          "D-R8R1-RATINGS"
+        ],
+        "not_done": "REVIEW-148 P4s R148-13/15/16/17/18/20 (not in this brief, no scope creep); TR / ES checklist leftovers of OQ-SPWR8R1-1 (OQ-SPWR8R2-2)",
+        "open_questions": [
+          "OQ-SPWR8R2-1",
+          "OQ-SPWR8R2-2",
+          "carried: OQ-SPWR8-1..4, OQ-SPWR7A-1..9"
+        ],
+        "declared_deviations": [
+          "DEV-SPWR8R2-1",
+          "DEV-SPWR8R2-2",
+          "DEV-SPWR8R2-3",
+          "DEV-SPWR8R2-4",
+          "DEV-SPWR8R2-5"
+        ],
+        "pointer_note": "track and global pointers unchanged (D-LEDGER-POINTERS-1); the S-PW node carries its own pointer",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r8-r2-20261112/TASK_RECORD_JF027_S_PW_R8_R2.md",
+        "record_sha256": "D2BC0050888FF01FFE0FC1DC9FD66461341875A3005D595B5AC24ACCBB89390C",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r8-r2-20261112/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "REVIEW-148-R1 next (reviews 0a9caac; then S-PW-R8-ACCEPT)",
+        "deploy": "OPS; the production dashboard only with Packet C (D-DASHBOARD-DEPLOY-1)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–215"
       }
     },
     {
@@ -161272,6 +161368,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-21-R1 brief; 0 sub-agents)",
       "reason": "JF027-D-21-R1: repairs after REVIEW-147 (P1 R147-02, 8 P2, 11 P3, D-COMMENTS-1, R147-01) + the owed proofs REVIEW-147 did not run, d12-mobile d21 a5477bb7 (3c86bef + 3 commits, 0 sub-agents, not pushed; own local stack Platform 98347448 = 215 9DD503F7). Proof (counted once): unit 14 D21R1-* rows (components/d0/d21r1.test.mjs: P1 guard x3, P2 x7, P3 x1, D-COMMENTS-1 x1, device fixes x2); fails-before 11 / 12 stage rows fail on 3c86bef (GREP-3 is a standing invariant); DEVICE-13 + COMMENTS-12 fail on 31ef0f4; DEVICE-14 fails on 3c6a8ae; device rows 42 rows (logs/DEVICE_ROWS_D21R1.txt) on 31ef0f4 / 3c6a8ae / the final a5477bb, API 36 + 31: P1 deep-link matrix 50 / 50 as expected (5 personas x 5 links x 2 APIs; 0 gateway bodies with the street to a stranger / attendee on any management link; staff manage + tasks without place columns); P2 8 / 8 on device; P3 11 / 11 (unit + device where producible); D-COMMENTS-1 device PASS (reason line + greyed icon); 4 defects found and fixed (a6 strip stale error, a7 feed blank frame, dc1 icon not greyed, OBS-D21R1-TIMER chip over seats) + OBS-D21R0-2 reproduced and fixed (preload deferred); cold swipe API 31 20 / 20 switched, API 36 20 attempts / 8 reached / 8 switched / 0 FAIL; persona switch 20 / 20 drawn, 0 blank; tap accuracy 40 / 40 after the timer fix; D-20 reseal 10 / 10; D-19 spot check 10 / 10; dark / light 7 / 7; owed proofs run per row (2 PARTIAL, 1 declared NOT RUN); suite 1682 / 1682 (fresh clone of a5477bb, frozen install); ESLint per-file growth 0 (vs 3c86bef, 69 files; vs a7d962f, 181 files); locales 4/4 (6161 keys each, +16); emoji 0 in the R1 added lines (Alert.alert 0, TODO(21x) 0, hex 0); permissions 37; release APK res/S5.ttf = node_modules MaterialIcons.ttf (ef149f08...), unzip -t clean, versionCode 24; theme tokens only; dark / light captures of the new surfaces. Items: P1 R147-02 route guard (16 routes + Create + readOwnDraftPlace, fail closed) + R147-03; P2 R147-04/-05/-06/-07/-08/-11/-14/-19; P3 R147-01/-03/-09/-10/-12/-13/-15/-16/-17/-18/-20; D-COMMENTS-1 (reason + greyed icon; wider public rule -> P9-R14 OQ); x-client-build platform-own number (android.versionCode = ios.buildNumber = 24); OBS-D21R1-TIMER fixed; OBS-D21R0-2 fixed; OBS-D21R0-4 not reproduced (20 / 20). stack d21-* removed (docker rm -f -v, network + volume d21-files removed), emulators stopped (GPU: config.ini hw.gpu.enabled=yes / hw.gpu.mode=angle_indirect -> rejected by emulator 37.2.13 -> auto, launch flag -feature -Vulkan, Owner instruction, kept), intermediate APKs 31ef0f4 / 3c6a8ae + build trees + clones deleted, final C:/jfb/apk_d21_a5477bb.apk (d95e3eaf...) kept. 9 declared deviations, OQ-D21R1-1..6. New node D +d-21-r1, IMPLEMENTED · D-21-R1 (repairs after REVIEW-147): P1 R147-02 route guard proven on device (matrix 50/50, 0 leaked bodies), P2 8/8, P3 11/11, D-COMMENTS-1 (P9-R14 OQ for the public rule), owed proofs run on API 36 + 31 · awaiting REVIEW-147-R1, pointer REVIEW-147-R1; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-215."
+    },
+    {
+      "at": "2026-11-12T14:28:18.000Z",
+      "kind": "JF027_SPW_R8_R2_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-PW-R8-R2 brief 2026-11-12; 0 sub-agents)",
+      "reason": "S-PW-R8-R2 implemented (two small repairs before REVIEW-148-R1, D-R8R1-RATINGS; Web spw-r8 0a9caacf = 7282d853 + 3 commits, not pushed; 0 sub-agents): OQ-SPWR8R1-1 DE verb forms -> Einlass (34 DE values: Einlass gewähren / Einlass erfolgt / Einlass zurücknehmen / Einlassquote, + the r8 badge found on the walk), literal rule L3 extended to eincheck / checkin stems + ES chequear (fails on 7282d85: 31 DE hits), TR / ES re-scan 0; OQ-SPWR8R1-2 (P2) Geçerli bilet oranı counts a checked-in ticket as valid: one selector validTicketShare on the attendee read (valid = every active ticket incl. checked in; invalid = cancelled / refunded / revoked only), fixture 2/3, Lunapark 0 / 1 -> 1 / 1 (TR + DE), the donut segment relabelled; 6 neighbouring tiles checked (Genel Bilet includes pending: OQ-SPWR8R2-1); new tests 6, all failing on 7282d85; dashboard node 687/687, vitest 1180 / 0 / 11, tsc / build 0; web 205/205; literal scan 0 per language (extended rule); HAR unchanged, retired 0; no staging write; PII clean; signed out; servers stopped; S-PW node IMPLEMENTED · awaiting review 148-R1, pointer REVIEW-148-R1 (unchanged); track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215."
     }
   ],
   "delegated_decision_policy": {
@@ -297198,6 +297304,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "D-21-R1 implemented (d12-mobile d21 a5477bb7; IMPLEMENTED · D-21-R1 (repairs after REVIEW-147): P1 R147-02 route guard proven on device (matrix 50/50, 0 leaked bodies), P2 8/8, P3 11/11, D-COMMENTS-1 (P9-R14 OQ for the public rule), owed proofs run on API 36 + 31 · awaiting REVIEW-147-R1; node pointer REVIEW-147-R1); execution checkpoint, track pointers and every other node unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d21-r1-20261112/TASK_RECORD_JF027_D21_R1.md"
+    },
+    {
+      "at": "2026-11-12T14:28:18.000Z",
+      "previous": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
+      "current": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "S-PW-R8-R2 (Web spw-r8 0a9caacf, IMPLEMENTED · awaiting review 148-R1; S-PW node pointer REVIEW-148-R1); the accepted Web head, execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r8-r2-20261112/TASK_RECORD_JF027_S_PW_R8_R2.md"
     }
   ],
   "next_checkpoint": {
@@ -316571,5 +316685,6 @@
   "updated_at_before_20261112_review_147": "2026-11-12T08:10:06.000Z",
   "updated_at_before_20261112_review148": "2026-11-12T08:51:13.000Z",
   "updated_at_before_20261112_spwr8r1": "2026-11-12T09:39:15.000Z",
-  "updated_at_before_20261112_d_21_r1": "2026-11-12T11:37:40.000Z"
+  "updated_at_before_20261112_d_21_r1": "2026-11-12T11:37:40.000Z",
+  "updated_at_before_20261112_spwr8r2": "2026-11-12T14:02:49.000Z"
 }
