@@ -9417,3 +9417,23 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
 
 - Source: the Owner's message in the JF027-D-21 implementer session (2026-11-11), verbatim:
   > Add Stage A9 = D-AUTH-DEGRADED-1 from Owner: never render tabs without a loaded user; on session-refresh failure show a blocking "Bağlantı kurulamadı" screen with Tekrar dene / Çıkış yap; sign-out clears local tokens immediately, server call in background. P1.
+
+## D-ADDR-LEAK-1 — §3 (2026-11-12) (Owner ruling; P9 + D tracks; recorded 2026-11-12T00:19:20.000Z by JF027-D-21-R0 step 0)
+
+- Source: the Owner's brief `C:\dev\jf-briefs\D-21-R0.md` (SHA-256 D52FC83D2743E677DE2DAA62DAB07593C960A2D3C53A17AA03442428E0D83F06), step 0, verbatim:
+  > Record the Owner rulings: **D-ADDR-LEAK-1 §3** (Host/team screens may read their own Event's `location_*` directly until P9-R14 ships `get_my_event_v1`; non-Host screens never)
+
+## D-AUTH-DEGRADED-1 — §2 (2026-11-12) (Owner ruling; D track, Mobile; recorded 2026-11-12T00:19:20.000Z by JF027-D-21-R0 step 0)
+
+- Source: the Owner's brief `C:\dev\jf-briefs\D-21-R0.md` (SHA-256 D52FC83D2743E677DE2DAA62DAB07593C960A2D3C53A17AA03442428E0D83F06), step 0, verbatim:
+  > Record the Owner rulings: **D-AUTH-DEGRADED-1 §2** (the blocking screen offers "Biletlerim (çevrimdışı)" → cached ticket wallet)
+
+## OBS-D21-1 → P9-R14 (2026-11-12) (Owner ruling; P9 track; recorded 2026-11-12T00:19:20.000Z by JF027-D-21-R0 step 0)
+
+- Source: the Owner's brief `C:\dev\jf-briefs\D-21-R0.md` (SHA-256 D52FC83D2743E677DE2DAA62DAB07593C960A2D3C53A17AA03442428E0D83F06), step 0, verbatim:
+  > Record the Owner rulings: OBS-D21-1 → P9-R14 (P2)
+
+## OQ-D21-3 → P9-R14 (2026-11-12) (Owner ruling; P9 + D tracks; recorded 2026-11-12T00:19:20.000Z by JF027-D-21-R0 step 0)
+
+- Source: the Owner's brief `C:\dev\jf-briefs\D-21-R0.md` (SHA-256 D52FC83D2743E677DE2DAA62DAB07593C960A2D3C53A17AA03442428E0D83F06), step 0, verbatim:
+  > Record the Owner rulings: OQ-D21-3 → P9-R14 confirms names
