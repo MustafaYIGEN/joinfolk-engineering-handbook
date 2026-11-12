@@ -9227,3 +9227,193 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
 
 - Source: the OPS-WEB-2 brief (SHA-256 05CF10E8E7B926911587324E4105C790AB4C7788F5F7ECEC8A0031BC1FA36F64), "Step 0 — Acceptance", verbatim: "G6: Web `859aabda`." The brief names no id; D-G6-MINIMUMS-27 is the recorder's (next after D-G6-MINIMUMS-26).
 - Supersedes the Web line of D-G6-MINIMUMS-26 (Web spw-r6 abed4cf): Web -> spw-r7a 859aabda (abed4cf + 19). Platform p9-r10 98347448 and Mobile d12 36aa4b6 (build 41) unchanged. G6 stays NOT_DONE. PRODUCTION NOT_APPLIED for migrations 121–215.
+
+## D-MACHINE-IDLE-2 — §text (2026-11-11) (Owner ruling text appended; all tracks; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Process", verbatim:
+  > **D-MACHINE-IDLE-2** — An emulator packet (device chain, APK build) and a Docker counted proof (migration chain/battery) never run concurrently on the Owner's machine. Web-only sessions (vite/Pages) may run alongside either.
+
+## D-MACHINE-IDLE-3 — §text (2026-11-11) (Owner ruling text appended; all tracks; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Process", verbatim:
+  > **D-MACHINE-IDLE-3** — Since the 2026-11-11 Windows updates the Android emulator boots only while WSL is shut down; emulator packets start the emulators **before** Docker, then start Docker. Record the order in the task record.
+
+## D-WORLD-1 — §text (2026-11-11) (Owner ruling text appended; all tracks; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Process", verbatim:
+  > **D-WORLD-1** — A review never depends on an implementer's test data or stack. It builds its own stack from the migration chain + standard seed and plants its own fixtures. A rebuilt world is the correct test object.
+
+## D-EVIDENCE-PII-1 — §text (2026-11-11) (Owner ruling text appended; all tracks; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Process", verbatim:
+  > **D-EVIDENCE-PII-1** — Before every evidence capture the account e-mail, name and avatar initials are blanked; anon keys are redacted from HARs; a PII scan runs before the manifest.
+
+## D-EVIDENCE-PII-2 — §text (2026-11-11) (Owner ruling text appended; all tracks; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Process", verbatim:
+  > **D-EVIDENCE-PII-2** — Faces of minors in evidence screenshots are blurred before the manifest; no unblurred copy is kept.
+
+## D-PROOF two-sitting (2026-11-10) (Owner ruling; all tracks; 2026-11-07 … 2026-11-11; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Process", verbatim:
+  > **D-PROOF two-sitting (2026-11-10)** — A counted proof interrupted by a host memory stop may be completed in a second sitting on the same container state if the killed logs are kept and the record states exactly which parts ran when.
+
+## D-DASHBOARD-DEPLOY-1 — §text (2026-11-11) (Owner ruling text appended; all tracks; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Process", verbatim:
+  > **D-DASHBOARD-DEPLOY-1** — The dashboard is deployed to production (app.join-folk.com) only with Packet C, after migrations 121–21x are applied to production; until then `d591e4e9` stays live. The public site may deploy independently via the router (D-ROUTER-PIN-1).
+
+## OPS-WEB-PREVIEW-1 (Owner ruling; all tracks; 2026-11-07 … 2026-11-11; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Process", verbatim:
+  > **OPS-WEB-PREVIEW-1** — `preview.join-folk.com` is a separate Pages project built from the web head with the **staging** env; robots disallow + noindex; banner "Önizleme · test verisi".
+
+## D-GATE-1 — §text (2026-11-11) (Owner ruling text appended; P9 track; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Platform", verbatim:
+  > **D-GATE-1** — `platform_settings_v1.min_client_build` (NULL = gate off, default). While NULL the 18 retired task RPCs + `prepare_v1` keep their 214′ behaviour and a missing `x-client-build` header is not an error. Set to N (Ops/service role only, audited) → header < N or missing → `UPGRADE_REQUIRED`, ≥ N → `RETIRED`. **Timing**: Ops sets 42 only after build 42 is published on both stores; shims are removed in 216 after that.
+
+## D-ADDR-LEAK-1 — §text (2026-11-11) (Owner ruling text appended; P9 track; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Platform", verbatim:
+  > **D-ADDR-LEAK-1** — Events with `address_visibility = attendees`: every read reachable by a non-attendee returns no street/house number, district + city (city only when no district), coordinates = district centroid or none, `address_masked = true`. Attendees, Host, team, Ops see the full address. A permanent sweep suite enumerates every client-callable function exposing location columns and asserts 0 leaks.
+
+## D-ADDR-LEAK-1 §2 — §text (2026-11-11) (Owner ruling text appended; P9 track; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Platform", verbatim:
+  > **D-ADDR-LEAK-1 §2** — Interim: builds 40/41 read `events.location_*` directly; accepted until D-21 moves clients to RPC reads and **216** revokes those columns from `authenticated` after build 42 is on the stores.
+
+## D-ADDR-BACKFILL-1 — §text (2026-11-11) (Owner ruling text appended; P9 track; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Platform", verbatim:
+  > **D-ADDR-BACKFILL-1** — Pre-215 personal (non-Host) Events are backfilled to `attendees`; Host/system Events stay `public`.
+
+## D-HOST-PRIVACY-1 §2 (Owner ruling; P9 track; 2026-11-07 … 2026-11-11; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Platform", verbatim:
+  > **D-HOST-PRIVACY-1 §2** — Private Host limited card: name, avatar, username/slug, follower count, follow state. Hidden: rating, Events, members, description.
+
+## D-HANDLE-1 — §text (2026-11-11) (Owner ruling text appended; P9 track; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Platform", verbatim:
+  > **D-HANDLE-1** — One handle field (`user_profiles.username`, lowercase `[a-z0-9_]`), shown and searched identically by app, web and share links; Host cards show the Host slug, never a personal username.
+
+## D-PERSONA-POST-1 — §text (2026-11-11) (Owner ruling text appended; P9 track; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Platform", verbatim:
+  > **D-PERSONA-POST-1** — Every post/memory stores the persona it was created under (`author_persona user|host`, `author_host_id`); feed, profile grids, share cards and notifications read only that field; the viewer's current persona never changes attribution. Backfill: Host-shell creations → host, else personal.
+
+## D-REBUY-1 (M-159) — §text (2026-11-11) (Owner ruling text appended; P9 track; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Platform", verbatim:
+  > **D-REBUY-1 (M-159)** — A ticket holder sees "Biletimi göster" (primary) and "Bilet al" (secondary, for a friend/gift) while the Event sells, capacity remains and the per-user limit (`max_tickets_per_user`, Host-set; default 4, free RSVP default 1) is not reached; at the limit the button is disabled with "Kişi başı en fazla N bilet".
+
+## D-PEOPLE-3 (Owner ruling; P9 track; 2026-11-07 … 2026-11-11; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Platform", verbatim:
+  > **D-PEOPLE-3** — People/organizer suggestions never return empty: the server widens in tiers (mutual friends/shared Events → district → city → nearest cities by distance → popular), returns ≥ 3 friends + ≥ 3 organizers with a `reason_code` per row; excludes blocked, existing friends/follows, private Hosts, and anyone dismissed in the last 7 days. The Mesajlar hero card layout stays as in build 41 (no new filter chips).
+
+## D-P9R14-LIST (216) (Owner ruling; P9 track; 2026-11-07 … 2026-11-11; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Platform", verbatim:
+  > **D-P9R14-LIST (216)** — (1) feed performance: `get_home_feed_events_v*` > 8 s with many followed-organizer Events → fix first (P2); (2) relic catalogue table + `get_relic_catalog_v1`, award-on-act + backfill, `get_profile_prestige_v4` (tiers Mahalle·Semt·Şehir·Sahne·Efsane, caps, `tier_floor`), legacy checklist → Topluluk conversion — per `D-RELICS-1-DESIGN.md`; (3) D-PERSONA-POST-1; (4) Event `slug` + `/e/<slug>` read; (5) profile state read (private/deleted/unknown distinct); (6) `get_my_host_followers_v1` reads `host_follows` (R137-R1-12); (7) Host-list vs Event-read parity (R145-06); (8) geocoder district + centroid on create/update + one-off backfill; (9) photo voting rules: 10 votes/user/Event, ≤ 3 per photo, Host opens/closes, hidden-until-close ("sürpriz") default, close → push; (10) per-photo `public_in_host_album` consent (default on) + Host showcase (≤ 12, Host-ordered) read; (11) `max_tickets_per_user`; (12) seated v2 `section_key`; (13) `get_event_plan_v2` availability subtracts block holds (OBS-OPS215-2); (14) task templates per Event type (D-TASKS-5) + `sort_order`; (15) `get_people_suggestions_v2` (D-PEOPLE-3); (16) `legendary_host` as a Host-page badge. Revocations (location columns, shims) only after build 42 is on the stores (216 proper); the rest may ship as 216a earlier.
+
+## D-HELPERS-ACCESS-1 — §text (2026-11-11) (Owner ruling text appended; D track, Mobile; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Mobile (D-21, build 42)", verbatim:
+  > **D-HELPERS-ACCESS-1** — Helpers chosen in create step 3 become invitees on publish (same path as the Helpers page).
+
+## D-TASK-NOTICE-1 — §text (2026-11-11) (Owner ruling text appended; D track, Mobile; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Mobile (D-21, build 42)", verbatim:
+  > **D-TASK-NOTICE-1** — A task notification opens the Event's tasks page with the task highlighted; "Görevlerim" only from its tab. One notification per assigned list; "Yeniden aç" on completed tasks.
+
+## D-TABBAR-1 v2 — §text (2026-11-11) (Owner ruling text appended; D track, Mobile; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Mobile (D-21, build 42)", verbatim:
+  > **D-TABBAR-1 v2** — Active tab: frosted-glass pill with faint JoinFolk-orange fill (12 % light / 16 % dark), thin 20 % orange border, no outer shadow; active icon scales 1.0 → 1.12 and turns **white in dark theme, soft dark grey in light theme** (orange only in the pill fill); inactive icons grey; pill follows the swipe progress and settles with a ~250 ms spring.
+
+## D-TABICONS-1 — §text (2026-11-11) (Owner ruling text appended; D track, Mobile; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Mobile (D-21, build 42)", verbatim:
+  > **D-TABICONS-1** — Home icon unchanged. Keşfet = pin + sparkle (sparkle glints when active, the only orange). Mesajlar = paper plane, soft lines (2 dp rounded corners, gentle wing curve, no sharp tip); active 1.12× + 1 dp up-right nudge; badge top-right. 24 dp, 1.75 px strokes, light/dark.
+
+## D-MEMORIES-1 v2 — §text (2026-11-11) (Owner ruling text appended; D track, Mobile; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Mobile (D-21, build 42)", verbatim:
+  > **D-MEMORIES-1 v2** — Event "Anılar" has four states: before (one-line teaser + attendee avatars, rule "1 fotoğraf · 10 oy"), during (memory time open: full-width "Fotoğrafını ekle", live strip, "n/m paylaştı"), after (memory wall mosaic, voting open: per-photo vote counts if not surprise mode, vote bar "3 oy verdin · 7 kaldı", up to 3 votes per photo, 10 total, "En beğenilen" live, Host closing time, leaderboard line), retrospective (album card: date · venue · counts · winner badge · relics earned · "Albümü aç / paylaş" · "tekrar düzenlenirse haber ver"). Surprise mode (counts hidden until close) is the default. Thumbnails never show the QR/mascot overlay (full screen/share only). Section copy is one state-dependent line.
+
+## D-HOST-ALBUM-1 — §text (2026-11-11) (Owner ruling text appended; D track, Mobile; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Mobile (D-21, build 42)", verbatim:
+  > **D-HOST-ALBUM-1** — Upload toggle "Host albümünde herkese açık gösterilebilir" (default on). After the Event the Host may "vitrine al": only consented photos appear in the Host's public **Öne çıkanlar** grid (≤ 12, Host-ordered); vote details never. Withdrawing consent removes the photo immediately. Personal Events have no showcase.
+
+## D-PROFILE-SHELL-2 (Owner ruling; D track, Mobile; 2026-11-07 … 2026-11-11; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Mobile (D-21, build 42)", verbatim:
+  > **D-PROFILE-SHELL-2** — Personal profile (own and visited): tabs **Fotoğraflar** (grid, default) · **Etkinlikler** (card rows: attended + hosted); counters **Katıldı · Düzenledi · Kademe**; relic strip + "n relic ›" opens the same relic hero page (read-only when visiting: no Vitrin edit, no how-to sheet, locked cards without progress); no user rating. Host profile: tabs **Öne çıkanlar** (grid, default) · **Etkinlikler** (card rows); counters **Etkinlik · Takipçi · Üyeler** + star rating in the header; no Mekânlar, no Anılar, no relics (the `legendary_host` badge only). Event card row = poster · status (Canlı/Yayında/Bitti) · title · date/district · 3–4 attendee avatars · last comment; tap → Event detail in its lifecycle presentation.
+
+## D-TASKS-5 (editor) (Owner ruling; D track, Mobile; 2026-11-07 … 2026-11-11; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Mobile (D-21, build 42)", verbatim:
+  > **D-TASKS-5 (editor)** — One page "Görevler · <Event>" with a progress bar (no intermediate "Görevler ve atamalar" page). Row = checkbox · title · assignee avatar chip (grey "+" when unassigned) → bottom sheet with team members ("Ben" first, search). Subtasks expand under the row ("+ alt görev" inside; "1/3" on the parent). Add field pinned at the top. Template-mandatory tasks carry a lock (not deletable, assignable); pro Events warn on publish while mandatory tasks are open. Long-press reorder; swipe-left delete; completed struck through at the bottom with show/hide. One server read on open, optimistic updates. "Görevlerim" (Host shell) = per-Event summary cards: poster, progress "6/10 · %60", checklist of who took/finished what, ready Events green.
+
+## M-158 (Owner ruling; D track, Mobile; 2026-11-07 … 2026-11-11; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Mobile (D-21, build 42)", verbatim:
+  > **M-158** — Profile grid "Fotoğraf kullanılamıyor" placeholders: retry + original fallback; OPS checks staging storage/worker for deleted shared media.
+
+## M-160 (Owner ruling; D track, Mobile; 2026-11-07 … 2026-11-11; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Mobile (D-21, build 42)", verbatim:
+  > **M-160** — A foreign city wall shows the same skeleton as the own city: photo-drop disabled with "Barcelona'ya gittiğinde bir hatıra bırakmayı unutma — duvarda sen de yer al"; public photos visible.
+
+## M-161 (Owner ruling; D track, Mobile; 2026-11-07 … 2026-11-11; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Mobile (D-21, build 42)", verbatim:
+  > **M-161** — Single viewer: a photo never opens a second time from the post page; pinch-zoom works in post/feed mode and springs back smoothly (fix the snap-back jump).
+
+## M-164 (Owner ruling; D track, Mobile; 2026-11-07 … 2026-11-11; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Mobile (D-21, build 42)", verbatim:
+  > **M-164** — Host card shows the Host slug, not a personal username (D-HANDLE-1).
+
+## M-165/M-166 (Owner ruling; D track, Mobile; 2026-11-07 … 2026-11-11; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Mobile (D-21, build 42)", verbatim:
+  > **M-165/M-166** — see D-PROFILE-SHELL-2.
+
+## M-167 (Owner ruling; D track, Mobile; 2026-11-07 … 2026-11-11; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Mobile (D-21, build 42)", verbatim:
+  > **M-167** — "Şehir seç" pill moves to the **end** of the Keşfet filter row. **M-168** — selecting "İlgi alanlarım" never hides the city-wall entry. **M-169** — city-list counters ("etkinlik 0 · anı 9") render as tappable chips (M-147).
+
+## M-170 (Owner ruling; D track, Mobile; 2026-11-07 … 2026-11-11; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Mobile (D-21, build 42)", verbatim:
+  > **M-170** — Cold start is deterministic: cache first, skeleton ≤ 1.5 s, then content or an explicit error + "Tekrar dene"; never blank rows (Keşfet, city list, feed, messages).
+
+## M-171 (Owner ruling; D track, Mobile; 2026-11-07 … 2026-11-11; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Mobile (D-21, build 42)", verbatim:
+  > **M-171** — Task notifications per D-TASK-NOTICE-1.
+
+## BUILD-41 carries to D-21 (Owner ruling; D track, Mobile; 2026-11-07 … 2026-11-11; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Mobile (D-21, build 42)", verbatim:
+  > **BUILD-41 carries to D-21**: OBS-B41-13 (staff access-denied under assigned task, P2), OBS-B41-23 (cold Discover permission window drops first swipe), OBS-B41-36 (own photo delete only in grid long-press, Turkish in EN), OBS-B41-14..22, OQ-B41-6, R143R1-1..5, OQ-D20R1-9/-10/-11, the 9 message-request stub shapes → §215 shapes, `x-client-build` header + removal of the 6 remaining retired RPC calls, private-Host card §2 shape, `address_masked` rendering, Event reads via `get_public_event_v2` only (no direct `events` table reads).
+
+## S-PW-R7a carries (Owner ruling; S-PW track, Web; 2026-11-07 … 2026-11-11; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Web", verbatim:
+  > **S-PW-R7a carries**: noindex middleware for preview, OQ-SPWR6R2-1/-2, English date format in TR UI, Analitik cards at 390 px, Host page showcase grid (D-HOST-ALBUM-1), Event card rows (D-PROFILE-SHELL-2) on the public Host page.
+
+## P11-WEB-PERSONAL — §text (2026-11-11) (Owner ruling text appended; S-PW track, Web; recorded 2026-11-11T21:01:52.000Z by JF027-D-21 step 0)
+
+- Source: `C:\dev\jf-briefs\RULINGS-20261111.md` (SHA-256 101717494AC8521912D31ADFDAA595F1378D9043F78BE2E6A896E1E5DDD41C25), section "Web", verbatim:
+  > **P11-WEB-PERSONAL** — Post-launch: a signed-in personal web shell (memories, tickets, messages in the browser). Not in the launch scope; at launch personal = mobile, Host = mobile + dashboard, public = web.
+
+## D-AUTH-DEGRADED-1 (Owner ruling, P1; D track, Mobile; 2026-11-11; recorded 2026-11-11T21:31:20.000Z by JF027-D-21 (mid-session Owner message))
+
+- Source: the Owner's message in the JF027-D-21 implementer session (2026-11-11), verbatim:
+  > Add Stage A9 = D-AUTH-DEGRADED-1 from Owner: never render tabs without a loaded user; on session-refresh failure show a blocking "Bağlantı kurulamadı" screen with Tekrar dene / Çıkış yap; sign-out clears local tokens immediately, server call in background. P1.

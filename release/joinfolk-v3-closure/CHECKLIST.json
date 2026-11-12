@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-11T19:53:30.000Z",
+  "updated_at": "2026-11-12T00:13:31.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35270,6 +35270,13 @@
           "status": "OPEN",
           "reason": "JF027-OPS-WEB-2: S-PW-R7a accepted at 859aabda (step 0); dashboard 859aabda (staging) on the preview alias editor-v2.joinfolk-dashboard-live.pages.dev (f53b715b; production d591e4e9 untouched); preview.join-folk.com refreshed to 859aabda (cac7d092); staging seated_ticketing on via the Ops RPC; Ops test account with TOTP; FIDELITY2_SETUP.md written. S-PW node -> DONE, pointer SEATMAP-FIDELITY-2; track / global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged by this write; production touched: NO; PRODUCTION NOT_APPLIED for migrations 121–215.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-2-20261111/TASK_RECORD_JF027_OPS_WEB_2.md"
+        },
+        {
+          "at": "2026-11-12T00:13:31.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-21: the build-42 packet (Stage A bindings to 215 incl. D-AUTH-DEGRADED-1; Stage B seat picker v2; Stage C profile shell v2 + relics; D / E / F partial, declared) d12-mobile d21 c977f6b6 (a7d962f + 6 commits, 0 sub-agents, not pushed; own local stack Platform 98347448 = 215 9DD503F7). Proof (counted once): unit 27 D21-* rows (components/d0/d21.test.mjs); fails-before 27 / 27 fail on a7d962f; device rows 21 rows on the stage APKs + the final c977f6b, API 36 + 31: PASS 13, FAIL-FIXED 4, PARTIAL 1, PARTIAL-FIXED 1 (then PASS), NOT-RUN 1, NOTE 1; perf API 31 plan 63 fps, 2,500 seats 61 fps; suite 1648 / 1648 (fresh clone, frozen install); ESLint per-file growth 0 (vs a7d962f and c952fca); locales 4/4 (6054 keys each); emoji 0 (Alert.alert 0; hex 8 = the contract palette); theme tokens only; dark theme screenshots NOT captured. Items: Stage A A1-A9 done (A9 = D-AUTH-DEGRADED-1); Stage B B1-B5 done (seat picker e2e + race + perf on device; scanner advisory server-proven, banner visual not captured); Stage C done (own profile + relic page on device); Stage D / E / F partial (list in the record); STUB-216a adapters behind server216a. stack d21-* removed (docker rm -v, network + volume removed), emulators stopped, intermediate APKs deleted, final C:/jfb/apk_d21_c977f6b.apk (1ddb30de...) kept. 6 declared deviations, OQ-D21-1..3. New node D +d-21, IMPLEMENTED (PARTIAL scope, declared) · D-21 build-42 packet: Stage A (A1-A9 incl. D-AUTH-DEGRADED-1), B (seat picker v2), C (profile shell v2 + relics) done; D / E / F partial · awaiting REVIEW-147, pointer REVIEW-147; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-215.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d21-20261111/TASK_RECORD_JF027_D21.md"
         }
       ],
       "execution_subgates": [
@@ -75240,6 +75247,63 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–215"
+      },
+      "d_21_20261112_d_21": {
+        "at": "2026-11-12T00:13:31.000Z",
+        "date": "2026-11-12",
+        "packet": "JF027-D-21 (D track, implementer, Mobile build-42 packet; PARTIAL scope declared)",
+        "node": "D +d-21",
+        "status": "IMPLEMENTED (PARTIAL scope, declared) · D-21 build-42 packet: Stage A (A1-A9 incl. D-AUTH-DEGRADED-1), B (seat picker v2), C (profile shell v2 + relics) done; D / E / F partial · awaiting REVIEW-147",
+        "pointer": "REVIEW-147",
+        "implementer": "one AI implementer, 0 sub-agents (D-SUBAGENT-LIMIT)",
+        "brief": "C:/dev/jf-briefs/D-21.md (sha256 D0BB19DAF7B0A795BE49F2021F252B56F966E5D78A43A2A240187BE2953F8AC3)",
+        "rulings": "D-UNATTENDED-1; RULINGS-20261111 (all recorded at step 0); D-AUTH-DEGRADED-1 (Owner, mid-session, P1); D-MACHINE-IDLE-3; D-WORLD-1; D-PROOF-TIER-1",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d21",
+          "base": "a7d962f (the D-20-ACCEPT head)",
+          "head": "c977f6b630c14c4aea1481b02fd9fd29c6d73735",
+          "commits": [
+            "D21-STAGE-A 7faf00a3bab203c9644c2f7b840446f2307f412d",
+            "D21-STAGE-B a8206b0edc7f2641908ff39f99655df0c52866b6",
+            "D21-STAGE-C c698ebc737407d0c6d2fa45a0d4a082c42ea6518",
+            "D21-STAGE-D 33f4129d56676407e3febf8f3e0bb9b5d947754e",
+            "D21-STAGE-EF a9aa0ffdecd8defb6f3864bcece9808e3fd0938d",
+            "D21-DEVICE-FIX c977f6b630c14c4aea1481b02fd9fd29c6d73735"
+          ],
+          "pushed": false,
+          "history_rewrite": "none"
+        },
+        "platform": "none changed (own d21-* stack: Platform 98347448, chain #45..#215 171/0/0, world w221 + plants logs/PLANTS_D21.txt; STUB-216a client adapters behind server216a; staging never targeted)",
+        "proof": {
+          "unit": "27 D21-* rows (components/d0/d21.test.mjs)",
+          "fails_before": "27 / 27 fail on a7d962f",
+          "device_rows": "21 rows on the stage APKs + the final c977f6b, API 36 + 31: PASS 13, FAIL-FIXED 4, PARTIAL 1, PARTIAL-FIXED 1 (then PASS), NOT-RUN 1, NOTE 1; perf API 31 plan 63 fps, 2,500 seats 61 fps",
+          "suite": "1648 / 1648 (fresh clone, frozen install)",
+          "eslint": "per-file growth 0 (vs a7d962f and c952fca)",
+          "locales": "4/4 (6054 keys each)",
+          "emoji_grep": "0 (Alert.alert 0; hex 8 = the contract palette)",
+          "theme": "tokens only; dark theme screenshots NOT captured",
+          "items": "Stage A A1-A9 done (A9 = D-AUTH-DEGRADED-1); Stage B B1-B5 done (seat picker e2e + race + perf on device; scanner advisory server-proven, banner visual not captured); Stage C done (own profile + relic page on device); Stage D / E / F partial (list in the record); STUB-216a adapters behind server216a",
+          "cleanup": "stack d21-* removed (docker rm -v, network + volume removed), emulators stopped, intermediate APKs deleted, final C:/jfb/apk_d21_c977f6b.apk (1ddb30de...) kept"
+        },
+        "dependencies_added": "none",
+        "open_questions": [
+          "OQ-D21-1",
+          "OQ-D21-2",
+          "OQ-D21-3"
+        ],
+        "declared_deviations": 6,
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d21-20261111/TASK_RECORD_JF027_D21.md",
+        "record_sha256": "D1CCDBBB5CE2419A4B98AAA4B9EFB5648E0D35683C4C6790511CF5B4E9A8E673",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d21-20261111/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "D-21 -> REVIEW-147 -> D-21-ACCEPT -> BUILD-42",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-215"
       }
     },
     {
@@ -160400,6 +160464,16 @@
       "change_request": "none",
       "authority": "JF027-OPS-WEB-2 operator session (Owner gates in chat)",
       "reason": "JF027-OPS-WEB-2: S-PW-R7a accepted at 859aabda (step 0); dashboard 859aabda (staging) on the preview alias editor-v2.joinfolk-dashboard-live.pages.dev (f53b715b; production d591e4e9 untouched); preview.join-folk.com refreshed to 859aabda (cac7d092); staging seated_ticketing on via the Ops RPC; Ops test account with TOTP; FIDELITY2_SETUP.md written. S-PW node -> DONE, pointer SEATMAP-FIDELITY-2; track / global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged by this write; production touched: NO; PRODUCTION NOT_APPLIED for migrations 121–215."
+    },
+    {
+      "at": "2026-11-12T00:13:31.000Z",
+      "kind": "JF027_D21_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-21 brief + RULINGS-20261111 + D-AUTH-DEGRADED-1; 0 sub-agents)",
+      "reason": "JF027-D-21: the build-42 packet (Stage A bindings to 215 incl. D-AUTH-DEGRADED-1; Stage B seat picker v2; Stage C profile shell v2 + relics; D / E / F partial, declared) d12-mobile d21 c977f6b6 (a7d962f + 6 commits, 0 sub-agents, not pushed; own local stack Platform 98347448 = 215 9DD503F7). Proof (counted once): unit 27 D21-* rows (components/d0/d21.test.mjs); fails-before 27 / 27 fail on a7d962f; device rows 21 rows on the stage APKs + the final c977f6b, API 36 + 31: PASS 13, FAIL-FIXED 4, PARTIAL 1, PARTIAL-FIXED 1 (then PASS), NOT-RUN 1, NOTE 1; perf API 31 plan 63 fps, 2,500 seats 61 fps; suite 1648 / 1648 (fresh clone, frozen install); ESLint per-file growth 0 (vs a7d962f and c952fca); locales 4/4 (6054 keys each); emoji 0 (Alert.alert 0; hex 8 = the contract palette); theme tokens only; dark theme screenshots NOT captured. Items: Stage A A1-A9 done (A9 = D-AUTH-DEGRADED-1); Stage B B1-B5 done (seat picker e2e + race + perf on device; scanner advisory server-proven, banner visual not captured); Stage C done (own profile + relic page on device); Stage D / E / F partial (list in the record); STUB-216a adapters behind server216a. stack d21-* removed (docker rm -v, network + volume removed), emulators stopped, intermediate APKs deleted, final C:/jfb/apk_d21_c977f6b.apk (1ddb30de...) kept. 6 declared deviations, OQ-D21-1..3. New node D +d-21, IMPLEMENTED (PARTIAL scope, declared) · D-21 build-42 packet: Stage A (A1-A9 incl. D-AUTH-DEGRADED-1), B (seat picker v2), C (profile shell v2 + relics) done; D / E / F partial · awaiting REVIEW-147, pointer REVIEW-147; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-215."
     }
   ],
   "delegated_decision_policy": {
@@ -296160,6 +296234,14 @@
       "kind": "OPS_RECORDED",
       "detail": "OPS-WEB-2 editor-v2 alias (staging) + preview refresh + staging seated_ticketing on + Ops test account; S-PW node pointer SEATMAP-FIDELITY-2; checkpoint and pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-2-20261111/TASK_RECORD_JF027_OPS_WEB_2.md"
+    },
+    {
+      "at": "2026-11-12T00:13:31.000Z",
+      "previous": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
+      "current": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-20-R1 implemented (d12-mobile d12 c977f6b6; IMPLEMENTED (PARTIAL scope, declared) · D-21 build-42 packet: Stage A (A1-A9 incl. D-AUTH-DEGRADED-1), B (seat picker v2), C (profile shell v2 + relics) done; D / E / F partial · awaiting REVIEW-147; node pointer REVIEW-147); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d21-20261111/TASK_RECORD_JF027_D21.md"
     }
   ],
   "next_checkpoint": {
@@ -315525,5 +315607,6 @@
   "updated_at_before_20261111_spwr7a1": "2026-11-11T16:46:58.000Z",
   "updated_at_before_20261111_review146r1": "2026-11-11T17:55:00.000Z",
   "updated_at_before_20261111_spwr7aaccept": "2026-11-11T19:23:54.000Z",
-  "updated_at_before_20261111_opsweb2": "2026-11-11T19:35:04.000Z"
+  "updated_at_before_20261111_opsweb2": "2026-11-11T19:35:04.000Z",
+  "updated_at_before_20261112_d_21": "2026-11-11T19:53:30.000Z"
 }
