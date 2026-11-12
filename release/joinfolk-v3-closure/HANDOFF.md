@@ -6786,3 +6786,17 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Findings P1 0 / P2 0 / P3 2 (R148R1-01 390 row action behind the table scroller; R148R1-02 editor paint lost on a ring undo/redo) / P4 3; REVIEW-148 P4s carried; semi_pro BLOCKED-SEMIPRO.
 - S-PW node -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE, pointer S-PW-R8-ACCEPT. Track / global pointers, execution checkpoint, accepted heads, G6, task statuses unchanged. No Owner acceptance.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review148-r1-20261112/TASK_RECORD_JF027_REVIEW_148_R1.md (SHA-256 5B93CF77130BF81AB583E0F0B7DDAD7303C59D993C0E4A05C506AFD48AD0A7D9). PRODUCTION NOT_APPLIED for migrations 121–215.
+
+# HANDOFF - JF-CLOSE-027 S-PW-R8-ACCEPT recorded (S-PW track, Web; 2026-11-12; by OPS-WEB-3 step 0)
+
+- Owner accepted S-PW-R8 at Web spw-r8 0a9caacf (859aabda + 19: S-PW-R8 10, R8-R1 6, R8-R2 3) on REVIEW-148-R1 PASS (P1 0 / P2 0 / P3 2 / P4 3).
+- Carried: S-PW-R9 (R148R1-01 390 px "Giriş yap" reach, OQ-SPWR8R2-1, OQ-SPWR8R2-2, R148R1-05 delete addType, R148R1-04 LF byte-hash test, REVIEW-148 P4s); S-PW-R7b (R148R1-02 undo/redo wipes ticket paint); semi_pro walks after P9-R14; production dashboard deploy with Packet C.
+- S-PW node -> ACCEPTED (Owner) · 0a9caac, pointer OPS-WEB-3. G6, track / global pointers, execution checkpoint, task statuses unchanged. PRODUCTION NOT_APPLIED for migrations 121–215.
+
+# HANDOFF - JF-CLOSE-027 OPS-WEB-3 DONE (S-PW track, Web; 2026-11-12)
+
+- S-PW-R8-ACCEPT recorded at step 0 (Web spw-r8 0a9caac; DECISIONS.md + C:/dev/jf-briefs/RULINGS-20261112.md); G6 unchanged.
+- Dashboard 0a9caac (staging env) on the preview alias https://editor-v2.joinfolk-dashboard-live.pages.dev (deployment ee84c11f, noindex; served bundle index-12b57dfa.js = built); app.join-folk.com unchanged (d591e4e9 before = after).
+- Smoke: Host 12/12 (Etkinlikler, 5-item menu, 6 Event tabs, Paylaş https://join-folk.com/e/<id>); Ops: /ops/venue-plans/migration on localhost with the same dist (the alias refuses the Ops origin by design); the dashboard Ops item is not observable with the Ops test account (no Host context) -> DEV-OPSWEB3-1. Lighthouse once 81 / 100 / 100.
+- Next: the Owner walk C:/dev/jf-briefs/OWNER-WALK-DASH-1.md (SHA-256 97D77C3F33923EC622F846449FDFDDC95B13A6FC2087B74CACED314BE88A876A).
+- S-PW node -> DONE, pointer OWNER-WALK-DASH-1. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-3-20261112/TASK_RECORD_JF027_OPS_WEB_3.md (SHA-256 9FBC00C298034E02DBD0D7BA4C48B714D46869DFB62E6B88301642C8D2F0189A). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–215.

@@ -87793,6 +87793,24 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "walks in the fixed-width harness (not a 1280 window); 2/3 ticket state by fixture only; QR download not taken; semi_pro BLOCKED-SEMIPRO; Lighthouse local preview builds; PRODUCTION NOT_APPLIED for migrations 121–215"
+    },
+    {
+      "evidence_id": "JF027-OPS-WEB-3-20261112",
+      "class": "OWNER_ACCEPTANCE_RECORD+PREVIEW_DEPLOY_STAGING+SMOKE+LIGHTHOUSE+PII_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-3-20261112/TASK_RECORD_JF027_OPS_WEB_3.md",
+      "sha256": "9FBC00C298034E02DBD0D7BA4C48B714D46869DFB62E6B88301642C8D2F0189A",
+      "observed_at": "2026-11-12T17:32:37.000Z",
+      "status": "DONE",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "ledger_opsweb3_accept.py (dry run first); build_opsweb3.sh; bundle_checks.sh; cf.sh pages deploy (editor-v2 alias); cfapi.sh + cfproj.py; smoke_curl.sh; smoke_signed.mjs host / ops; vitest spwr8-shell; lighthouse_once.mjs; pii_scan.py; ledger_opsweb3.py (dry run first)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-WEB-3 (Web spw-r8 0a9caac; staging otzfwilsiqrvbpcyahuv; alias editor-v2)",
+      "files": {
+        "TASK_RECORD_JF027_OPS_WEB_3.md": "9FBC00C298034E02DBD0D7BA4C48B714D46869DFB62E6B88301642C8D2F0189A",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Ops console only on ops.join-folk.com / localhost (alias refuses the Ops origin); dashboard Ops menu item not observable with the Ops test account (DEV-OPSWEB3-1); staging data holds production Storage URLs (OBS-OPSWEB2-1); PRODUCTION NOT_APPLIED for migrations 121–215"
     }
   ],
   "source_references": [
@@ -88285,7 +88303,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
-  "updated_at": "2026-11-12T17:06:45.000Z",
+  "updated_at": "2026-11-12T17:32:37.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -88792,5 +88810,6 @@
   "updated_at_before_20261112_d_21_r1": "2026-11-12T11:37:40.000Z",
   "updated_at_before_20261112_spwr8r2": "2026-11-12T14:02:49.000Z",
   "updated_at_before_20261112_review_147_r1": "2026-11-12T14:28:18.000Z",
-  "updated_at_before_20261112_review148r1": "2026-11-12T15:51:41.000Z"
+  "updated_at_before_20261112_review148r1": "2026-11-12T15:51:41.000Z",
+  "updated_at_before_20261112_opsweb3": "2026-11-12T17:06:45.000Z"
 }
