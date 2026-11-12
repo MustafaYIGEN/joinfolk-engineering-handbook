@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-12T09:39:15.000Z",
+  "updated_at": "2026-11-12T11:37:40.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35312,6 +35312,13 @@
           "status": "OPEN",
           "reason": "Independent review 148 of JF027-S-PW-R8 (Web spw-web spw-r8 f57b7244): REPAIR_REQUIRED. P1 0 / P2 4 / P3 7 / P4 9: R148-01 description editable in two places, R148-02 'Check-in' vocabulary left (glossary 20), R148-03 Genel Katılımcı vs Katılımcılar count, R148-04 stale readiness after editor draft / edits / tasks; walks by hand T1 2 · T2 4 · T3 3 · T4 10 · T5 7 · T6 3+1 · T7 3+1+1 · T8 3+1 (all within target); literal scan 0 x4; redirects 23/23; dialogs 0; F-R8-1 one blocker; Lighthouse +2; semi_pro BLOCKED-SEMIPRO S-PW node -> REPAIR_REQUIRED, pointer S-PW-R8-R1; track and global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review148-20261112/TASK_RECORD_JF027_REVIEW_148.md"
+        },
+        {
+          "at": "2026-11-12T11:37:40.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "S-PW-R8-R1 implemented (repairs after REVIEW-148; Web spw-r8 7282d853 = f57b7244 + 6 commits, not pushed; 0 sub-agents): P2 4/4 (R148-01 one home for description and cover: the basics form has none, İçerik owns them incl. the cover video; R148-02 78 tr / de / es values -> Giriş / Einlass / Acceso and the literal test extended (L3: any translated check-in fails); R148-03 one participant count: Katılımcı = Onaylı incl. checked in, Lunapark Genel 1 = Katılımcılar 1 / 1 = Giriş 1; R148-04 readiness never stale: a readiness bus wired on 69 write paths, after Taslağa al + a duplicated block the header shows 3/4 in 298 ms, after a task add 4/6 in 154 ms, no reload), each with a test failing on f57b7244; P3 7/7 (R148-05..11), none carried; D-PUBLISH-TASKS-1 client side (the tasks item names the mandatory rule with counts; optional tasks only warn); the pre-existing EOL vitest failure gone (+ spwr6-dash); literal scan 0 in tr / en / de / es with the extended rule; walks T2 4 / T4 11 / T6 3+1 / T8 2+1 at 1280 dark, T2 / T6 / T8 at 390 dark and 1280 light; readiness agreement publish -> draft -> publish yes; HAR retired 0, non-Host location reads 0; Lighthouse Event +1; dashboard node 686/686, vitest 1175 / 0 / 11; web 205/205; screenshots 42/42; R8R1-* only, layouts draft; PII clean; DECISIONS.md D-R148-RATINGS + D-PUBLISH-TASKS-1; S-PW node -> IMPLEMENTED · awaiting review 148-R1, pointer REVIEW-148-R1; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r8-r1-20261112/TASK_RECORD_JF027_S_PW_R8_R1.md"
         }
       ],
       "execution_subgates": [
@@ -55913,9 +55920,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148",
-        "status": "REPAIR_REQUIRED",
-        "pointer": "S-PW-R8-R1",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1",
+        "status": "IMPLEMENTED · awaiting review 148-R1",
+        "pointer": "REVIEW-148-R1",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -56689,6 +56696,17 @@
           "record_sha256": "2E32CA6338F488F8BDE9433290A82AA13C58D9B5D7D08D3920CFD84CD55432B4",
           "next": "S-PW-R8-R1",
           "see": "review_148_20261112_review148"
+        },
+        "node_before_20261112_spwr8r1": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148",
+        "status_before_20261112_spwr8r1": "REPAIR_REQUIRED",
+        "pointer_before_20261112_spwr8r1": "S-PW-R8-R1",
+        "implemented_in_spwr8r1_20261112_spwr8r1": {
+          "at": "2026-11-12T11:37:40.000Z",
+          "web_head": "7282d85361e27b6fe002619fd1e254af97567fad",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r8-r1-20261112/TASK_RECORD_JF027_S_PW_R8_R1.md",
+          "record_sha256": "E145ACD7E1F674F004F17B159BEAC6A3B6FABFC78660F901134760B4F73D3272",
+          "next": "REVIEW-148-R1",
+          "see": "spw_r8_r1_20261112_spwr8r1"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -75835,6 +75853,117 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review148-20261112/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "next": "S-PW-R8-R1",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–215"
+      },
+      "spw_r8_r1_20261112_spwr8r1": {
+        "at": "2026-11-12T11:37:40.000Z",
+        "date": "2026-11-12",
+        "packet": "JF027-S-PW-R8-R1 (S-PW track, Web / dashboard: repairs after REVIEW-148; D-R148-RATINGS, D-PUBLISH-TASKS-1)",
+        "node": "+s-pw-r8-r1",
+        "implementer": "one AI session, 0 sub-agents",
+        "brief": "C:/dev/jf-briefs/S-PW-R8-R1.md (sha256 5274F8630B248857F0E69D6A529ADD137EC128F6364CA99DE8150ECDC439D2EB)",
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/spw-web",
+          "branch": "spw-r8",
+          "base": "f57b7244d59d2938c41e665e63d108b8229243d0",
+          "head": "7282d85361e27b6fe002619fd1e254af97567fad",
+          "commits": [
+            "8fa86654da2b7377aa00210ddff5b5e20fe287b2 SPWR8R1-I18N",
+            "b2b3b8d50f75c1595db1af219220c28a726653ad SPWR8R1-CONTENT",
+            "e9d0aff8f56d6b4dc51d7359214626575d62abc7 SPWR8R1-READINESS",
+            "6d39f9f975057de02f8006268a3437a3c5f449aa SPWR8R1-P3",
+            "15d1ed990b4862db4a839d62b43347e5000fccb6 SPWR8R1-EOL",
+            "7282d85361e27b6fe002619fd1e254af97567fad SPWR8R1-COPY"
+          ],
+          "pushed": false
+        },
+        "platform": "unchanged (binds 215'' on staging otzfwilsiqrvbpcyahuv)",
+        "mobile": "unchanged",
+        "web_app": "unchanged (0 files)",
+        "bridge": {
+          "head": "7282d853 (+6)",
+          "p2": {
+            "R148-01": "fixed; test spwr8r1-repairs R148-01 + probe P2-01 fail on f57b7244",
+            "R148-02": "fixed (78 values); test host-literals L3 (extended rule) fails on f57b7244",
+            "R148-03": "fixed (lib/participantCounts.ts); test spwr8r1-repairs R148-03 + probe P2-03 fail on f57b7244",
+            "R148-04": "fixed (lib/readinessBus.ts, 69 write paths); test spwr8r1-readiness + probe P2-04 fail on f57b7244"
+          },
+          "p3": "7/7 (R148-05..11), carried 0",
+          "eol_vitest_failure": "gone (spwr7a-r1; + spwr6-dash, the same family)",
+          "literal_scan_0_extended_rule": {
+            "tr": "yes",
+            "en": "yes",
+            "de": "yes",
+            "es": "yes"
+          },
+          "readiness_refetch": {
+            "wired_write_paths": 69,
+            "stale_after_taslaga_al": "no",
+            "latency_ms": {
+              "draft_plus_duplicated_block_header": 298,
+              "task_add_header": 154,
+              "refetch_answered_max": 589
+            }
+          },
+          "one_count_source": "yes",
+          "walks_1280_dark": {
+            "T2": "4 (4)",
+            "T4": "11 (13)",
+            "T6": "3+1 (4)",
+            "T8": "2+1 (3+1)"
+          },
+          "390_dark": "T6 3+1 (counts agree), T2 4, T8 2+1",
+          "light": "T2 4, T6 3+1, T8 2+1, task add 2/3 in 160 ms",
+          "har": "retired task RPCs 0; non-Host location_* reads 0 (33 events reads with location_*, all /host)",
+          "lighthouse_event_delta": 1,
+          "tests": "new 20 (spwr8r1-readiness 7, spwr8r1-repairs 11, host-literals L3 + L4); node 686/686; vitest 1175 / 0 / 11; web 205/205",
+          "commits": "6/8"
+        },
+        "proof": {
+          "dashboard": "tsc -b 0; vite build --mode spw 0; node 686/686 (JOINFOLK_PLATFORM_RELEASE_ROOT); vitest 1175 pass / 0 fail / 11 skipped",
+          "web": "tsc 0; build 0; npm test 205 pass / 0 fail",
+          "fail_before": "probe 4/4 fail on f57b7244, 4/4 pass on 7282d85; the 2 new suites cannot import on f57b7244; L3 fails there",
+          "walks": "scripts/r8r1_walks.mjs at 1280 dark (full), 390 dark, 1280 light (playwright-core + system Chrome, dashboard vite dev --mode spw 4394)",
+          "readiness_agreement": "publish -> Taslağa al -> duplicated block -> paint -> publish -> task add: header = Genel = Biletler & Plan = editor at every step, no reload",
+          "lighthouse": "Event median 82 -> 83 (delta +1, bar >= -3); login 56 -> 56",
+          "staging_writes": "R8R1-* only (5 draft Events; 3 layouts back to draft)",
+          "pii_scan": "logs/PII_SCAN.txt CLEAN",
+          "screenshots": "42/42 read"
+        },
+        "decisions_recorded": [
+          "D-R148-RATINGS",
+          "D-PUBLISH-TASKS-1"
+        ],
+        "p4_recorded": "R148-12 -> D-PUBLISH-TASKS-1 (client done, server P9-R14); R148-13/15/16/17/18/20 -> S-PW-R8-R2; R148-14/19 -> S-PW-R7b",
+        "findings_for_other_tracks": [
+          "P9-R14: D-PUBLISH-TASKS-1 server side (task required flag; publish blocked only by open mandatory tasks)",
+          "F-R8-1..3 unchanged"
+        ],
+        "open_questions": [
+          "OQ-SPWR8R1-1",
+          "OQ-SPWR8R1-2",
+          "carried: OQ-SPWR8-1..4, OQ-SPWR7A-1..9"
+        ],
+        "declared_deviations": [
+          "DEV-SPWR8R1-1",
+          "DEV-SPWR8R1-2",
+          "DEV-SPWR8R1-3",
+          "DEV-SPWR8R1-4",
+          "DEV-SPWR8R1-5",
+          "DEV-SPWR8R1-6",
+          "DEV-SPWR8R1-7",
+          "DEV-SPWR8R1-8"
+        ],
+        "pointer_note": "track and global pointers unchanged (D-LEDGER-POINTERS-1); the S-PW node carries its own pointer",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r8-r1-20261112/TASK_RECORD_JF027_S_PW_R8_R1.md",
+        "record_sha256": "E145ACD7E1F674F004F17B159BEAC6A3B6FABFC78660F901134760B4F73D3272",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r8-r1-20261112/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "REVIEW-148-R1 next (then S-PW-R8-ACCEPT; the Owner walk on the preview alias after OPS-WEB-3)",
+        "deploy": "OPS; the production dashboard only with Packet C (D-DASHBOARD-DEPLOY-1)",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -161059,6 +161188,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 148 (review-only clean session; 0 sub-agents)",
       "reason": "Independent review 148 of JF027-S-PW-R8 (Web spw-web spw-r8 f57b7244): REPAIR_REQUIRED. P1 0 / P2 4 / P3 7 / P4 9: R148-01 description editable in two places, R148-02 'Check-in' vocabulary left (glossary 20), R148-03 Genel Katılımcı vs Katılımcılar count, R148-04 stale readiness after editor draft / edits / tasks; walks by hand T1 2 · T2 4 · T3 3 · T4 10 · T5 7 · T6 3+1 · T7 3+1+1 · T8 3+1 (all within target); literal scan 0 x4; redirects 23/23; dialogs 0; F-R8-1 one blocker; Lighthouse +2; semi_pro BLOCKED-SEMIPRO S-PW node -> REPAIR_REQUIRED, pointer S-PW-R8-R1; track and global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215."
+    },
+    {
+      "at": "2026-11-12T11:37:40.000Z",
+      "kind": "JF027_SPW_R8_R1_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-PW-R8-R1 brief 2026-11-12; 0 sub-agents)",
+      "reason": "S-PW-R8-R1 implemented (repairs after REVIEW-148; Web spw-r8 7282d853 = f57b7244 + 6 commits, not pushed; 0 sub-agents): P2 4/4 (R148-01 one home for description and cover: the basics form has none, İçerik owns them incl. the cover video; R148-02 78 tr / de / es values -> Giriş / Einlass / Acceso and the literal test extended (L3: any translated check-in fails); R148-03 one participant count: Katılımcı = Onaylı incl. checked in, Lunapark Genel 1 = Katılımcılar 1 / 1 = Giriş 1; R148-04 readiness never stale: a readiness bus wired on 69 write paths, after Taslağa al + a duplicated block the header shows 3/4 in 298 ms, after a task add 4/6 in 154 ms, no reload), each with a test failing on f57b7244; P3 7/7 (R148-05..11), none carried; D-PUBLISH-TASKS-1 client side (the tasks item names the mandatory rule with counts; optional tasks only warn); the pre-existing EOL vitest failure gone (+ spwr6-dash); literal scan 0 in tr / en / de / es with the extended rule; walks T2 4 / T4 11 / T6 3+1 / T8 2+1 at 1280 dark, T2 / T6 / T8 at 390 dark and 1280 light; readiness agreement publish -> draft -> publish yes; HAR retired 0, non-Host location reads 0; Lighthouse Event +1; dashboard node 686/686, vitest 1175 / 0 / 11; web 205/205; screenshots 42/42; R8R1-* only, layouts draft; PII clean; DECISIONS.md D-R148-RATINGS + D-PUBLISH-TASKS-1; S-PW node -> IMPLEMENTED · awaiting review 148-R1, pointer REVIEW-148-R1; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–215."
     }
   ],
   "delegated_decision_policy": {
@@ -296969,6 +297108,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 148 of JF027-S-PW-R8 at Web spw-web spw-r8 f57b7244: REPAIR_REQUIRED; S-PW node pointer S-PW-R8-R1; the execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review148-20261112/TASK_RECORD_JF027_REVIEW_148.md"
+    },
+    {
+      "at": "2026-11-12T11:37:40.000Z",
+      "previous": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
+      "current": "JF027_P9_R13_REVIEW144R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_98347448",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "S-PW-R8-R1 (Web spw-r8 7282d853, IMPLEMENTED · awaiting review 148-R1; S-PW node pointer REVIEW-148-R1); the accepted Web head, execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r8-r1-20261112/TASK_RECORD_JF027_S_PW_R8_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -316340,5 +316487,6 @@
   "updated_at_before_20261112_d_21_r0": "2026-11-12T00:19:20.000Z",
   "updated_at_before_20261112_spwr8": "2026-11-12T05:09:29.000Z",
   "updated_at_before_20261112_review_147": "2026-11-12T08:10:06.000Z",
-  "updated_at_before_20261112_review148": "2026-11-12T08:51:13.000Z"
+  "updated_at_before_20261112_review148": "2026-11-12T08:51:13.000Z",
+  "updated_at_before_20261112_spwr8r1": "2026-11-12T09:39:15.000Z"
 }

@@ -6737,3 +6737,12 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Findings P1 0 / P2 4 (R148-01 description in two places; R148-02 Check-in vocabulary; R148-03 Genel Katilimci count vs list; R148-04 stale readiness after editor draft / edits / tasks) / P3 7 / P4 9; semi_pro BLOCKED-SEMIPRO.
 - S-PW node -> REPAIR_REQUIRED, pointer S-PW-R8-R1. Track / global pointers, execution checkpoint, accepted heads, G6, task statuses unchanged. No Owner acceptance.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review148-20261112/TASK_RECORD_JF027_REVIEW_148.md (SHA-256 2E32CA6338F488F8BDE9433290A82AA13C58D9B5D7D08D3920CFD84CD55432B4). PRODUCTION NOT_APPLIED for migrations 121–215.
+
+# HANDOFF - JF-CLOSE-027 S-PW-R8-R1 implemented (S-PW track, Web / dashboard; repairs after REVIEW-148; 2026-11-12)
+
+- Web spw-web branch spw-r8 7282d853 = f57b7244 (S-PW-R8) + 6 commits (I18N, CONTENT, READINESS, P3, EOL, COPY; 0 sub-agents; not pushed).
+- P2 4/4: description + cover only on İçerik (cover video moved there); Check-in -> Giriş / Einlass / Acceso in 78 values + literal test L3; one participant count (Katılımcı = Onaylı incl. checked in); readiness never stale (readiness bus on 69 write paths; Taslağa al + duplicated block -> header 3/4 in 298 ms, task add -> 4/6 in 154 ms). P3 7/7. D-PUBLISH-TASKS-1 client side. EOL vitest failure gone.
+- Proof: fail-before probe 4/4 on f57b7244; node 686/686, vitest 1175 / 0 / 11; web 205/205; literal scan 0 x4 (extended rule); walks T2 4 / T4 11 / T6 3+1 / T8 2+1 (1280 dark; 390 dark + light); HAR retired 0, non-Host location 0; Lighthouse Event +1; screenshots 42/42; R8R1-* only, layouts draft; PII clean.
+- Open: OQ-SPWR8R1-1 (DE einchecken verb forms), OQ-SPWR8R1-2 (analytics valid-ticket rate); D-PUBLISH-TASKS-1 server side -> P9-R14; P4s -> S-PW-R8-R2 / S-PW-R7b.
+- DECISIONS.md: D-R148-RATINGS, D-PUBLISH-TASKS-1. Next for S-PW: REVIEW-148-R1 (then S-PW-R8-ACCEPT). Track / global pointers unchanged.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r8-r1-20261112/TASK_RECORD_JF027_S_PW_R8_R1.md (SHA-256 E145ACD7E1F674F004F17B159BEAC6A3B6FABFC78660F901134760B4F73D3272). PRODUCTION NOT_APPLIED for migrations 121–215.
