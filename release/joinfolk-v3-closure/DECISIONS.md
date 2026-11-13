@@ -9512,3 +9512,21 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
   > **D-PHOTO-VIS-1 (Owner, 2026-11-13 10:50)** — OQ-P9R14-1 strict reading confirmed: memory photos → attendees only; Host's own photos and consented showcase photos → public; a non-attendee sees no attendee photo in any feed (friend/follow feeds included) until it is on the showcase; what cannot be seen cannot be reported. Event team (staff, helpers, task assignees) counts as attendees.
 
 - Confirms OQ-P9R14-1 (the strict reading implemented in migration 216 at Platform 79e5ab30, `_media_read_access_v2` / `create_media_comment_v2`). PRODUCTION NOT_APPLIED for migrations 121–216.
+
+## D-R147R1b-RATINGS (Owner, 2026-11-13 00:45; D track, Mobile) (recorded 2026-11-13T14:26:56Z by JF027-D-21-R2 step 0)
+
+- Source: the Owner's brief `C:\dev\jf-briefs\D-21-R2.md` (SHA-256 44864EA7334C38D8EFF8000189DF7E9D88BD2D33A6F9CEDEECAEEE955D6B33D1), rulings section "Rulings (Owner, 2026-11-13 00:45)", verbatim (RULINGS-20261112.md does not carry these ids; per the brief copied from the brief):
+  > R147R1b-05/-07/-08/-11/-12/-13 P2 confirmed → this packet (client parts); server parts → P9-R14 (listed there). API 31 perf rows NOT_MEASURABLE → DEVICE-CHECK-1 (real phone), not this packet.
+- Applied: REVIEW-147-R1b ratings stand: the six P2 rows go to D-21-R2 (client parts) and P9-R14 (server parts); the seven P3 rows are applied by D-21-R2 (R147R1b-09 resolved by D-EVENT-MANAGER-1 below); API 31 perf rows -> DEVICE-CHECK-1. PRODUCTION NOT_APPLIED for migrations 121-215.
+
+## D-EVENT-MANAGER-1 (Owner, 2026-11-13 00:45; client half; D track, Mobile) (recorded 2026-11-13T14:26:56Z by JF027-D-21-R2 step 0)
+
+- Source: the Owner's brief `C:\dev\jf-briefs\D-21-R2.md` (SHA-256 44864EA7334C38D8EFF8000189DF7E9D88BD2D33A6F9CEDEECAEEE955D6B33D1), rulings section "Rulings (Owner, 2026-11-13 00:45)", verbatim (RULINGS-20261112.md does not carry these ids; per the brief copied from the brief):
+  > OQ-R147R1b-YON: **Yönetici may not unpublish** — "Taslağa al", Yayınla, İptal, Sil are hidden for Yönetici (Host only); server refuses in 216.
+- Applied: Server half recorded in D-P9R14-SCOPE (2026-11-13, P9-R14 step 0). Client: Yayinla / Taslaga al / Iptal / Sil and the add-Yonetici action hidden for an Event-level Yonetici (D-21-R2). PRODUCTION NOT_APPLIED for migrations 121-215.
+
+## D-VOTING-AFTER-END-1 (Owner, 2026-11-13 00:45; client half; D track, Mobile) (recorded 2026-11-13T14:26:56Z by JF027-D-21-R2 step 0)
+
+- Source: the Owner's brief `C:\dev\jf-briefs\D-21-R2.md` (SHA-256 44864EA7334C38D8EFF8000189DF7E9D88BD2D33A6F9CEDEECAEEE955D6B33D1), rulings section "Rulings (Owner, 2026-11-13 00:45)", verbatim (RULINGS-20261112.md does not carry these ids; per the brief copied from the brief):
+  > D-VOTING-AFTER-END-1: voting open/close happens after the Event ends; until 216 the client shows the server's `EVENT_ENDED` as a specific reason ("Sunucu güncellemesi bekleniyor" is **not** acceptable text — use "Oylama şu an kapatılamıyor" + code) and never a generic toast.
+- Applied: Server half recorded in D-P9R14-SCOPE (migration 216). Client until 216: EVENT_ENDED on voting open / close -> "Oylama su an kapatilamiyor" + the code, panel stays usable (D-21-R2). PRODUCTION NOT_APPLIED for migrations 121-215.
