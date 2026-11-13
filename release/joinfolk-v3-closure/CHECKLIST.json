@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-13T18:55:56.000Z",
+  "updated_at": "2026-11-13T20:20:02.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35389,6 +35389,13 @@
           "status": "OPEN",
           "reason": "JF027-D-21-R2: repairs after REVIEW-147-R1b (6 P2, the Yönetici limits D-EVENT-MANAGER-1, 7 P3; D-VOTING-AFTER-END-1 client half), d12-mobile d21 824b8f47 (a5477bb + 4 commits, 0 sub-agents, not pushed; own local stack Platform 98347448 = 215 9DD503F7). Proof (counted once): unit 8 D21R2-* rows (components/d0/d21r2.test.mjs: P2-05/-07/-08/-11/-12/-13, YON, P3); fails-before 8 / 8 fail on a5477bb; P2-13 (the active-card step) fails on 61f69de; device rows 29 rows (logs/DEVICE_ROWS_D21R2.txt) on 4a5dd4e / 61f69de / the final 824b8f4, API 36 (host GPU, -feature -Vulkan) + API 31 (SwiftShader): P2 6/6 per API, Yönetici limits per API, P3 6 producible per API, dark 7 surfaces per API, reseal 10/10 x2, spot 5/5 x2; cold swipe final: API 36 14 reached / 0 lost, API 31 16 reached / 1 lost (OQ-D21R2-8); suite 1690 / 1690 (fresh clone of 824b8f4, frozen install); ESLint per-file growth 0 (vs a5477bb, 42 files; vs a7d962f, 197 files); locales 4/4 (6196 keys each, +35; 7 TR strings rephrased: TR case-suffix grep 0); emoji 0 in the R2 added lines (Alert.alert 0, TODO(21x) 0, hex 0); final APK permissions 37, unzip -t clean, versionCode 24, res/S5.ttf = MaterialIcons.ttf; theme tokens only; dark / light captures of every changed surface on both APIs. Items: P2 R147R1b-05 (Tara for Giriş kontrolü in the personal persona + the Owner note's slim Event-page line) / -07 (participants-only photos withheld from non-attendees) / -08 (Host-shell Görevlerim, Host-wide summary) / -11 (voting close after the end: named EVENT_ENDED reason) / -12 (helpers via Create) / -13 (no timed preload fallback; no preload or result step while a finger is down); Yönetici limits (D-EVENT-MANAGER-1); P3 R147-16 / -17, TR suffixes, wrong-gate locale, plan limit copy, city-empty Filtreyi kaldır (R147R1b-09 resolved by D-EVENT-MANAGER-1). stack d21-* removed (docker rm -f -v, network d21-net + volume d21-files removed), gateway stopped, emulators stopped, intermediate APKs + build trees + work clones deleted, final APK C:/jfb/apk_d21_824b8f4.apk kept; secrets only in the session scratchpad (D-STACK-SECRETS-1). 9 declared deviations, OQ-D21R2-1..8. New node D +d-21-r2, IMPLEMENTED · D-21-R2 (repairs after REVIEW-147-R1b): P2 6/6, Yönetici limits (D-EVENT-MANAGER-1), P3 7/7, cold swipe 3 / 9 / 15 s per API, device rows API 36 + 31 · awaiting REVIEW-147-R2, pointer REVIEW-147-R2; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-215.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d21-r2-20261113/TASK_RECORD_JF027_D21_R2.md"
+        },
+        {
+          "at": "2026-11-13T20:20:02.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 149 of JF027-P9-R14 + P9-R14-R1 (Platform p9-r10 063d2d46, migrations 216 11D1C81A / 216a 64C77895 / 216b 72EB9698): REPAIR_REQUIRED. P1 0 / P2 4 (R149-04 = 24 rows) / P3 3 / P4 8; chain from scratch #218 174/0/0 and 215'' -> 216 -> 216a -> 216b byte-identical (inventory 6,130 lines, 0 diff); idempotent; grants 0 table / 7 anon reads; photo leaks 0 (136 calls; 35 on 215''); shims write-widening 0; replay 11/11 + own 13; feed p95 2,528.9 -> 829.3 ms; locks < 60 s (216 ~20 s hosted) P9 -> REPAIR_REQUIRED; P9 node pointer -> P9-R14-R2; track and global pointers unchanged; JF-CLOSE-015 unchanged; task status unchanged; no Owner acceptance; accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-216b.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review149-20261113/TASK_RECORD_JF027_REVIEW_149.md"
         }
       ],
       "execution_subgates": [
@@ -60129,9 +60136,9 @@
         "pointer_rule_20261028_records_3": "node pointer -> STORE-READY (the next packet on the D-13 head); track pointers unchanged (D-LEDGER-POINTERS-1: acceptances move the node pointer only)"
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1",
-        "status": "IMPLEMENTED · awaiting review 149",
-        "pointer": "REVIEW-149",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "P9-R14-R2",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -61339,6 +61346,28 @@
           "next": "REVIEW-149",
           "see": "p9_r14_r1_implemented_20261113_p9r14r1",
           "note": "migration 216b 72EB9698 (applied nowhere); review 149 binds 063d2d46; platform_accepted_head unchanged (98347448)"
+        },
+        "node_before_20261113_review149": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1",
+        "status_before_20261113_review149": "IMPLEMENTED · awaiting review 149",
+        "pointer_before_20261113_review149": "REVIEW-149",
+        "reviewed_in_review149_20261113_review149": {
+          "at": "2026-11-13T20:20:02.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R149-01",
+            "R149-02",
+            "R149-03",
+            "R149-04"
+          ],
+          "p3": [
+            "R149-05",
+            "R149-06",
+            "R149-07"
+          ],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review149-20261113/TASK_RECORD_JF027_REVIEW_149.md",
+          "report_sha256": "9EE3E8090BA8A477B68861082D4FD134EAE6BDDE049FB0C68F93A26154078D68",
+          "next": "P9-R14-R2",
+          "see": "p9_independent_review149_20261113_review149"
         }
       },
       "s_de_d_20261024_records_1": {
@@ -76576,8 +76605,8 @@
         "date": "2026-11-13",
         "packet": "JF027-P9-R14 (P9 track; implementer; migrations 216 (main) + 216a (re-runnable data), stages A - H)",
         "node": "+p9-r14",
-        "status": "IMPLEMENTED · awaiting review 149",
-        "pointer": "REVIEW-149",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "P9-R14-R2",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r14-20261113/logs/P9-R14.md (sha256 303589EEE106BFDED7FFBE6E1208127A278584E65C9748F0BC06264574C6C876)",
         "input": "P9-R14.md; P9_SERVER_CONTRACTS.md 210 - 215''; RULINGS-20261111 / -20261112; D-SEATMAP-2-DESIGN; D-RELICS-1-DESIGN; DASH_IA_FINDINGS section 3; FINDINGS_146R1 (F-1..F-5); FINDINGS_148 (F-R8-1, P4); d21-r1-20261112 (OQ-D21R1-4 / -5, STUB-216a); FINDINGS_147R1b (R147R1b-07 / -11 / -12); ops-215 (OBS-OPS215-2)",
@@ -76667,15 +76696,17 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged (platform_accepted_head 98347448)",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121–216"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–216",
+        "status_before_20261113_review149": "IMPLEMENTED · awaiting review 149",
+        "pointer_before_20261113_review149": "REVIEW-149"
       },
       "p9_r14_r1_implemented_20261113_p9r14r1": {
         "at": "2026-11-13T14:20:28.000Z",
         "date": "2026-11-13",
         "packet": "JF027-P9-R14-R1 (P9 track; implementer; migration 216b: build-41 compatibility shims, D-GATE-2; D-PHOTO-VIS-1 recorded)",
         "node": "+p9-r14-r1",
-        "status": "IMPLEMENTED · awaiting review 149",
-        "pointer": "REVIEW-149",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "P9-R14-R2",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r14-r1-20261113/logs/P9-R14-R1.md (sha256 ED3E1654213680F688437F767502020C3A6BC177C271B1E1460B43BA37EB3225)",
         "input": "P9-R14-R1.md; the P9-R14 record / bridge (the 19 dropped, the 7); P9_SERVER_CONTRACTS.md section 216; build 41 = Mobile 36aa4b6 (build-41-20261110 record); the dashboard 0a9caac (read-only)",
@@ -76745,7 +76776,9 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged (platform_accepted_head 98347448)",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121–216b"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–216b",
+        "status_before_20261113_review149": "IMPLEMENTED · awaiting review 149",
+        "pointer_before_20261113_review149": "REVIEW-149"
       },
       "d_21_r2_20261113_d_21_r2": {
         "at": "2026-11-13T18:55:56.000Z",
@@ -76806,6 +76839,175 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-215"
+      },
+      "p9_independent_review149_20261113_review149": {
+        "at": "2026-11-13T20:20:02.000Z",
+        "date": "2026-11-13",
+        "node": "+review-149",
+        "packet": "JF027-REVIEW-149 (REVIEW track, Platform; independent review of JF027-P9-R14 (migrations 216 + 216a) and JF027-P9-R14-R1 (migration 216b, the build-41 shims of D-GATE-2))",
+        "review": "independent review at Platform p9-r10 063d2d46 (98347448 + 11, no merges, clean, on no remote); own stacks r149-db (127.0.0.1:59949) / r149-perf (127.0.0.1:59950); files from git archive 063d2d46 / 98347448 / 79e5ab30 and Mobile 36aa4b6, the dashboard 0a9caac built bundle (the worktree read-only); integrity (shas, manifests, ledger chain, snapshots, DECISIONS append-only, contracts docs vs the catalogue diff); chain from scratch V4 #45..#218 --reapply; own 215'' (V4 #45..#215) -> runbook 216 / 216a / 216b with re-run / REAPPLY / second runs and prerequisite refusals; inventory byte compare; grants diff 215'' -> 216b; staging-shaped lock timing (OPS-215 Backup A restored locally); own feed seed (5k / 500) timing + EXPLAIN; own behaviour sections B / C / D / E / F / G / R1 on 216b and 215'' (fails-before); the implementer replay on own worlds + an own replay; the changed-suite battery (15 suites) and a seeded sample of 40 re-marked rows; the test-account seed twice; contracts on head and base",
+        "brief": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review149-20261113/logs/REVIEW-149.md (copy of C:/Users/yigen/Downloads/REVIEW-149.md; sha256 FDAF53C03051D52FA36B7793246922BFB6E034942D2F9F01A507E24D76C5626F)",
+        "records_reviewed": [
+          "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r14-20261113/TASK_RECORD_JF027_P9_R14.md (sha256 C1FA6078CCA523493207526AE8F1EF5F1E07684FCB9CCF5AF04C7C988053F0DA)",
+          "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r14-r1-20261113/TASK_RECORD_JF027_P9_R14_R1.md (sha256 FD0A89646368EB91FE5BBC2BF89635FB693382235047B28DCE48731FDFB844BE)"
+        ],
+        "record_evidence_sha256": [
+          "4E4CBE972560A4B795B254D2923F405D8913D0C2C56704FCBB224F2B77AC2963 (p9-r14-20261113, 3,391 / 3,391 verified)",
+          "7E5D120820BCE217B644F62008103A7EF51327811DC6FC974EE32BC694E01F96 (p9-r14-r1-20261113, 2,717 / 2,717 verified)"
+        ],
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review149-20261113/TASK_RECORD_JF027_REVIEW_149.md",
+        "report_sha256": "9EE3E8090BA8A477B68861082D4FD134EAE6BDDE049FB0C68F93A26154078D68",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review149-20261113/FINDINGS_149.md",
+        "findings_sha256": "FAE9978B8B84B90CFA9426386D79A0C4B510AE7B25FC829149A993358A14C11A",
+        "verdict_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review149-20261113/VERDICT_R149.json",
+        "verdict_sha256": "F2F4D753EF179C0636AC55E81F8044006115CFD35C002FC38C575A261A65AFBF",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review149-20261113",
+        "reviewer": "clean AI session, not the author of P9-R14 or P9-R14-R1; 0 sub-agents; procedural AI-session independence, not an external professional audit",
+        "bound": "Platform p9-r10 063d2d46 (98347448 + 11); 216 11D1C81A, 216a 64C77895, 216b 72EB9698",
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R149-01",
+          "R149-02",
+          "R149-03",
+          "R149-04"
+        ],
+        "items": {
+          "0_integrity": "PASS",
+          "1_chain_idempotency_locks": "PASS (R149-06 P3, R149-08 flag)",
+          "2A_feed": "PASS with R149-07 P3",
+          "2B_seatmap": "FAIL R149-03",
+          "2C_relics": "PASS",
+          "2D_memories": "PASS (R149-02 in G)",
+          "2E_tasks_team_roles": "FAIL R149-01",
+          "2F_people_profile_host": "PASS (R149-05 P3)",
+          "2G_comments_gate": "FAIL R149-02",
+          "2R1_shims": "PASS",
+          "2_changed_suites": "FAIL R149-04",
+          "2_seed_script": "PASS (R149-12 P4)"
+        },
+        "findings": [
+          {
+            "id": "R149-01",
+            "proposed_rating": "P2",
+            "area": "E",
+            "title": "Event-level Yonetici publishes through publish_event_with_groups_and_snapshot_v3 (unchanged by 216, executable by authenticated): D-EVENT-MANAGER-1 ROLE_LIMIT missing on this path"
+          },
+          {
+            "id": "R149-02",
+            "proposed_rating": "P2",
+            "area": "D/G",
+            "title": "Event team can see but not comment on an attendee memory photo (_can_access_media_v1 refuses NOT_AUTHORIZED after 216's team-aware check): D-PHOTO-VIS-1 + D-COMMENTS-1"
+          },
+          {
+            "id": "R149-03",
+            "proposed_rating": "P2",
+            "area": "B",
+            "title": "the Event's seat_selection_mode 'disabled' (216's set_event_seat_selection_mode_v1) is ignored by v2 plan / hold / order: seats picked and ordered; only the platform switch refuses"
+          },
+          {
+            "id": "R149-04",
+            "proposed_rating": "P2",
+            "area": "changed suites",
+            "title": "24 of the 108 rows re-marked SUPERSEDED_216 assert nothing on 216 (declared dependent / r215 dependent THEN true); sample 40: 24 asserting, 16 nothing"
+          },
+          {
+            "id": "R149-05",
+            "proposed_rating": "P3",
+            "area": "F",
+            "title": "slug suffix 6 hex + ON CONFLICT DO NOTHING: a colliding Event gets no slug silently and a later 216a run fails its post-image (staging 650/650 unique)"
+          },
+          {
+            "id": "R149-06",
+            "proposed_rating": "P3",
+            "area": "chain",
+            "title": "216 REAPPLY after 216b refuses with the generic PREIMAGE_DRIFT message, not an explicit 216b message (OQ-P9R14R1-1 acceptance condition)"
+          },
+          {
+            "id": "R149-07",
+            "proposed_rating": "P3",
+            "area": "A",
+            "title": "feed p95 829.3 ms after 216 on the reviewer's 5k world (2,528.9 before; rows identical): P9-R14 target <= 800 ms missed by 3.7 %"
+          },
+          {
+            "id": "R149-08",
+            "proposed_rating": "P4",
+            "area": "locks",
+            "title": "lock budget flag: 216 commit window 1.97 s local = ~20 s hosted (x10.3 from 215's 8.17 s vs 84.15 s), slowest statement 1.29 s = ~13 s hosted (> 10 s flag, < 60 s)"
+          },
+          {
+            "id": "R149-09",
+            "proposed_rating": "P4",
+            "area": "R1",
+            "title": "own replay: shape differences only title null (accepted), assignment_consent_generation null -> 0 (unread), participant state empty (unreachable in build 41)"
+          },
+          {
+            "id": "R149-10",
+            "proposed_rating": "P4",
+            "area": "D",
+            "title": "the Event team cannot vote (not ruled)"
+          },
+          {
+            "id": "R149-11",
+            "proposed_rating": "P4",
+            "area": "F",
+            "title": "public Host Events never store a district (fill writes event_address_visibility_v1 rows only)"
+          },
+          {
+            "id": "R149-12",
+            "proposed_rating": "P4",
+            "area": "seed",
+            "title": "seed script header says published Event, creates a draft"
+          },
+          {
+            "id": "R149-13",
+            "proposed_rating": "P4",
+            "area": "ledger",
+            "title": "DECISIONS.md recorded times precede the rulings' times (D-P9R14-SCOPE, D-GATE-2, D-PHOTO-VIS-1)"
+          },
+          {
+            "id": "R149-14",
+            "proposed_rating": "P4",
+            "area": "process",
+            "title": "brief not at C:/dev/jf-briefs/REVIEW-149.md (executed the Downloads copy, FDAF53C0); prestige values are in D-RELICS-1-DESIGN section 3, not 4"
+          },
+          {
+            "id": "R149-15",
+            "proposed_rating": "P4",
+            "area": "E",
+            "title": "Yonetici content edits go through set_event_content_v1 (a direct events UPDATE is 0 rows by RLS)"
+          }
+        ],
+        "totals": {
+          "P1": 0,
+          "P2": 4,
+          "P2_rows_in_R149_04": 24,
+          "P3": 3,
+          "P4": 8
+        },
+        "open_questions": [],
+        "answers_to_record_oqs": {
+          "OQ-P9R14R1-1": "refusal holds, message not explicit (R149-06)",
+          "OQ-P9R14R1-2": "self-claim writes only the caller's row (R1 effects)",
+          "OQ-P9R14R1-3": "v1 queue approve / reject: same actors as 215''",
+          "OQ-P9R14-4": "location column grants unchanged; new / changed client readers of them: the feed core (rows identical) and get_my_tickets_v3; get_my_event_v1 full row to team only"
+        },
+        "deviations_of_this_review": [
+          "brief read from C:/Users/yigen/Downloads/REVIEW-149.md (absent at C:/dev/jf-briefs)",
+          "restore208.sh copied from review 144-R2 (declared, body unchanged)",
+          "the implementer's replay suite run on the reviewer's worlds as a second replay (the brief asks for both)",
+          "fixture rows planted with triggers off where the act itself is not under test"
+        ],
+        "stacks": "r149-db / r149-perf, local disposable Postgres, removed with docker rm -f -v (0 containers, 0 volumes left); no hosted project touched (production and staging never targets); D-MACHINE-IDLE-4: no emulator ran; the runtime password in no evidence file, deleted",
+        "item_states": {
+          "P9": "REPAIR_REQUIRED"
+        },
+        "track_pointers": "unchanged (AE, S, D, global)",
+        "jf_close_015": "unchanged",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-216b",
+        "jf027_verified": false
       }
     },
     {
@@ -156319,7 +156521,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P9_R14_R1_IMPLEMENTED_REVIEW_149_NEXT_P_063d2d46",
+  "execution_checkpoint": "JF027_P9_R14_REVIEW149_REPAIR_REQUIRED_P_063d2d46",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -162136,6 +162338,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-21-R2 brief; 1 read-only search sub-agent)",
       "reason": "JF027-D-21-R2: repairs after REVIEW-147-R1b (6 P2, the Yönetici limits D-EVENT-MANAGER-1, 7 P3; D-VOTING-AFTER-END-1 client half), d12-mobile d21 824b8f47 (a5477bb + 4 commits, 0 sub-agents, not pushed; own local stack Platform 98347448 = 215 9DD503F7). Proof (counted once): unit 8 D21R2-* rows (components/d0/d21r2.test.mjs: P2-05/-07/-08/-11/-12/-13, YON, P3); fails-before 8 / 8 fail on a5477bb; P2-13 (the active-card step) fails on 61f69de; device rows 29 rows (logs/DEVICE_ROWS_D21R2.txt) on 4a5dd4e / 61f69de / the final 824b8f4, API 36 (host GPU, -feature -Vulkan) + API 31 (SwiftShader): P2 6/6 per API, Yönetici limits per API, P3 6 producible per API, dark 7 surfaces per API, reseal 10/10 x2, spot 5/5 x2; cold swipe final: API 36 14 reached / 0 lost, API 31 16 reached / 1 lost (OQ-D21R2-8); suite 1690 / 1690 (fresh clone of 824b8f4, frozen install); ESLint per-file growth 0 (vs a5477bb, 42 files; vs a7d962f, 197 files); locales 4/4 (6196 keys each, +35; 7 TR strings rephrased: TR case-suffix grep 0); emoji 0 in the R2 added lines (Alert.alert 0, TODO(21x) 0, hex 0); final APK permissions 37, unzip -t clean, versionCode 24, res/S5.ttf = MaterialIcons.ttf; theme tokens only; dark / light captures of every changed surface on both APIs. Items: P2 R147R1b-05 (Tara for Giriş kontrolü in the personal persona + the Owner note's slim Event-page line) / -07 (participants-only photos withheld from non-attendees) / -08 (Host-shell Görevlerim, Host-wide summary) / -11 (voting close after the end: named EVENT_ENDED reason) / -12 (helpers via Create) / -13 (no timed preload fallback; no preload or result step while a finger is down); Yönetici limits (D-EVENT-MANAGER-1); P3 R147-16 / -17, TR suffixes, wrong-gate locale, plan limit copy, city-empty Filtreyi kaldır (R147R1b-09 resolved by D-EVENT-MANAGER-1). stack d21-* removed (docker rm -f -v, network d21-net + volume d21-files removed), gateway stopped, emulators stopped, intermediate APKs + build trees + work clones deleted, final APK C:/jfb/apk_d21_824b8f4.apk kept; secrets only in the session scratchpad (D-STACK-SECRETS-1). 9 declared deviations, OQ-D21R2-1..8. New node D +d-21-r2, IMPLEMENTED · D-21-R2 (repairs after REVIEW-147-R1b): P2 6/6, Yönetici limits (D-EVENT-MANAGER-1), P3 7/7, cold swipe 3 / 9 / 15 s per API, device rows API 36 + 31 · awaiting REVIEW-147-R2, pointer REVIEW-147-R2; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-215."
+    },
+    {
+      "at": "2026-11-13T20:20:02.000Z",
+      "kind": "JF027_P9_REVIEW149_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 149 (review-only clean session; 0 sub-agents)",
+      "reason": "Record the review-149 verdict REPAIR_REQUIRED on JF027-P9-R14 + P9-R14-R1 (Platform p9-r10 063d2d46) and the brief Owner rulings D-R149-RULINGS (DECISIONS.md); the P9 node only, track / global pointers kept; JF-CLOSE-015 untouched; records only, no task status change, no Owner acceptance, no accepted head change, no G6 change; PRODUCTION NOT_APPLIED for migrations 121-216b."
     }
   ],
   "delegated_decision_policy": {
@@ -187230,6 +187442,91 @@
       "track": "S",
       "note": "ops note, not an Owner decision",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-3-20261112/TASK_RECORD_JF027_OPS_WEB_3.md"
+    },
+    {
+      "id": "D-027-P9-REVIEW149",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-11-13T20:20:02.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "P9",
+      "findings": [
+        {
+          "id": "R149-01",
+          "proposed_rating": "P2",
+          "title": "Event-level Yonetici publishes through publish_event_with_groups_and_snapshot_v3 (unchanged by 216, executable by authenticated): D-EVENT-MANAGER-1 ROLE_LIMIT missing on this path"
+        },
+        {
+          "id": "R149-02",
+          "proposed_rating": "P2",
+          "title": "Event team can see but not comment on an attendee memory photo (_can_access_media_v1 refuses NOT_AUTHORIZED after 216's team-aware check): D-PHOTO-VIS-1 + D-COMMENTS-1"
+        },
+        {
+          "id": "R149-03",
+          "proposed_rating": "P2",
+          "title": "the Event's seat_selection_mode 'disabled' (216's set_event_seat_selection_mode_v1) is ignored by v2 plan / hold / order: seats picked and ordered; only the platform switch refuses"
+        },
+        {
+          "id": "R149-04",
+          "proposed_rating": "P2",
+          "title": "24 of the 108 rows re-marked SUPERSEDED_216 assert nothing on 216 (declared dependent / r215 dependent THEN true); sample 40: 24 asserting, 16 nothing"
+        },
+        {
+          "id": "R149-05",
+          "proposed_rating": "P3",
+          "title": "slug suffix 6 hex + ON CONFLICT DO NOTHING: a colliding Event gets no slug silently and a later 216a run fails its post-image (staging 650/650 unique)"
+        },
+        {
+          "id": "R149-06",
+          "proposed_rating": "P3",
+          "title": "216 REAPPLY after 216b refuses with the generic PREIMAGE_DRIFT message, not an explicit 216b message (OQ-P9R14R1-1 acceptance condition)"
+        },
+        {
+          "id": "R149-07",
+          "proposed_rating": "P3",
+          "title": "feed p95 829.3 ms after 216 on the reviewer's 5k world (2,528.9 before; rows identical): P9-R14 target <= 800 ms missed by 3.7 %"
+        },
+        {
+          "id": "R149-08",
+          "proposed_rating": "P4",
+          "title": "lock budget flag: 216 commit window 1.97 s local = ~20 s hosted (x10.3 from 215's 8.17 s vs 84.15 s), slowest statement 1.29 s = ~13 s hosted (> 10 s flag, < 60 s)"
+        },
+        {
+          "id": "R149-09",
+          "proposed_rating": "P4",
+          "title": "own replay: shape differences only title null (accepted), assignment_consent_generation null -> 0 (unread), participant state empty (unreachable in build 41)"
+        },
+        {
+          "id": "R149-10",
+          "proposed_rating": "P4",
+          "title": "the Event team cannot vote (not ruled)"
+        },
+        {
+          "id": "R149-11",
+          "proposed_rating": "P4",
+          "title": "public Host Events never store a district (fill writes event_address_visibility_v1 rows only)"
+        },
+        {
+          "id": "R149-12",
+          "proposed_rating": "P4",
+          "title": "seed script header says published Event, creates a draft"
+        },
+        {
+          "id": "R149-13",
+          "proposed_rating": "P4",
+          "title": "DECISIONS.md recorded times precede the rulings' times (D-P9R14-SCOPE, D-GATE-2, D-PHOTO-VIS-1)"
+        },
+        {
+          "id": "R149-14",
+          "proposed_rating": "P4",
+          "title": "brief not at C:/dev/jf-briefs/REVIEW-149.md (executed the Downloads copy, FDAF53C0); prestige values are in D-RELICS-1-DESIGN section 3, not 4"
+        },
+        {
+          "id": "R149-15",
+          "proposed_rating": "P4",
+          "title": "Yonetici content edits go through set_event_content_v1 (a direct events UPDATE is 0 rows by RLS)"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review149-20261113/TASK_RECORD_JF027_REVIEW_149.md"
     }
   ],
   "scope_dispositions": [
@@ -187325,7 +187622,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r14-r1-20261113/TASK_RECORD_JF027_P9_R14_R1.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review149-20261113/TASK_RECORD_JF027_REVIEW_149.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -298185,6 +298482,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "D-21-R2 implemented (d12-mobile d21 824b8f47; IMPLEMENTED · D-21-R2 (repairs after REVIEW-147-R1b): P2 6/6, Yönetici limits (D-EVENT-MANAGER-1), P3 7/7, cold swipe 3 / 9 / 15 s per API, device rows API 36 + 31 · awaiting REVIEW-147-R2; node pointer REVIEW-147-R2); execution checkpoint, track pointers and every other node unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d21-r2-20261113/TASK_RECORD_JF027_D21_R2.md"
+    },
+    {
+      "at": "2026-11-13T20:20:02.000Z",
+      "previous": "JF027_P9_R14_R1_IMPLEMENTED_REVIEW_149_NEXT_P_063d2d46",
+      "current": "JF027_P9_R14_REVIEW149_REPAIR_REQUIRED_P_063d2d46",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 149 of JF027-P9-R14 + P9-R14-R1 at Platform p9-r10 063d2d46: REPAIR_REQUIRED; P9 node pointer P9-R14-R2; track / global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review149-20261113/TASK_RECORD_JF027_REVIEW_149.md"
     }
   ],
   "next_checkpoint": {
@@ -317571,5 +317876,8 @@
   "execution_checkpoint_before_20261113_p9r14r1": "JF027_P9_R14_IMPLEMENTED_REVIEW_149_NEXT_P_79e5ab30",
   "checkpoint_evidence_before_20261113_p9r14r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r14-20261113/TASK_RECORD_JF027_P9_R14.md",
   "updated_at_before_20261113_p9r14r1": "2026-11-13T09:37:12.000Z",
-  "updated_at_before_20261113_d_21_r2": "2026-11-13T14:20:28.000Z"
+  "updated_at_before_20261113_d_21_r2": "2026-11-13T14:20:28.000Z",
+  "execution_checkpoint_before_20261113_review149": "JF027_P9_R14_R1_IMPLEMENTED_REVIEW_149_NEXT_P_063d2d46",
+  "checkpoint_evidence_before_20261113_review149": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r14-r1-20261113/TASK_RECORD_JF027_P9_R14_R1.md",
+  "updated_at_before_20261113_review149": "2026-11-13T18:55:56.000Z"
 }
