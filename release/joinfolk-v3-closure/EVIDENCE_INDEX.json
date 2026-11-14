@@ -88049,6 +88049,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "one test Host (one organizer account): the two-account / foreign-Event task plant is unit-proven, live with real data only (OQ-SPWR9A-1); Üyeler add refused for non-members (OQ-SPWR9A-2); a seated type saved empty not written live (OQ-SPWR9A-5); Lighthouse bimodal on both heads (OQ-SPWR9A-4); semi_pro not walked; PRODUCTION NOT_APPLIED for migrations 121–216e"
+    },
+    {
+      "evidence_id": "EV-JF027-OPS-216-20261114",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-216-20261114/TASK_RECORD_JF027_OPS_216.md",
+      "sha256": "80880F4BE050D9522EA45D3F4C0FEE931CEFA317F09D725AB0BE565C57EBD177",
+      "observed_at": "2026-11-14T19:13:21.000Z",
+      "status": "DONE",
+      "track": "OPS",
+      "task": "JF-CLOSE-027",
+      "command": "ops-216-20261114/scripts: ledger_step0.py (step 0, --dry-run on a copy first), target_check.sh, pre216.sql, pcdb.sql, catalog_md5.sql, fingerprint.sql, backups_read.py, health_read.py, mgmt_read.py, dump.sh (backup A), rehearsal_restore.sh, apply_mig.sh (apply_022s_migration.sh 216 .. 216e: dry run, staging), suites.sh, lock_sampler.sh, activity_pre_apply.sql, seed_accounts.py + tools/jf027-test-accounts/seed_test_accounts_216.sql (x2), seed_state.sql, replay_staging.sql (port of the build-41 replay), row_counts.sql, api_216.py, ctx_*.sql, errors_window.sql, ledger_ops216.py (--dry-run on a copy first); psql / pg_dump 17.6 (docker supabase/postgres 17.6.1.167); Claude in Chrome (alias read, sign-out)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-216 (staging 216e, p9-r10 e2cc9e60; step 0 P9-R14-ACCEPT)",
+      "verdict": "DONE",
+      "files": {
+        "TASK_RECORD_JF027_OPS_216.md": "80880F4BE050D9522EA45D3F4C0FEE931CEFA317F09D725AB0BE565C57EBD177",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "staging only; the Ops dashboard login (password + TOTP) left to the Owner; the mobile build-41 smoke is the Owner's; error watch from the database (log API 403); implementer self-check; PRODUCTION NOT_APPLIED for migrations 121–216e"
     }
   ],
   "source_references": [
@@ -88541,7 +88560,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R14_REVIEW149R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_e2cc9e60",
-  "updated_at": "2026-11-14T15:20:20.000Z",
+  "updated_at": "2026-11-14T19:13:21.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89069,5 +89088,6 @@
   "updated_at_before_20261114_review_147_r2": "2026-11-14T10:19:15.000Z",
   "updated_at_before_20261114_review149r2": "2026-11-14T13:39:57.000Z",
   "execution_checkpoint_before_20261114_review149r2": "JF027_P9_R14_R4_IMPLEMENTED_REVIEW_149_R2_NEXT_P_e2cc9e60",
-  "updated_at_before_20261114_spwr9a": "2026-11-14T14:37:48.000Z"
+  "updated_at_before_20261114_spwr9a": "2026-11-14T14:37:48.000Z",
+  "updated_at_before_20261114_ops_216": "2026-11-14T15:20:20.000Z"
 }

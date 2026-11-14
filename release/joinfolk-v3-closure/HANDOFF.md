@@ -6936,3 +6936,10 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - P9-R14-ACCEPT (2026-11-14 19:30): Platform p9-r10 e2cc9e60 (216 .. 216e; review 149-R2 PASS) is the accepted Platform head (supersedes 98347448). P9 node pointer -> OPS-216.
 - Carried: 217 (shim removal after build 42 on both stores, D-GATE-2; _event_draft_reader_v1 rename; location-column revocation; R149R2-04; team-voting rule stays); P9-R15 P1 R149R2-05; P9-R15-1..4 per DASH-IA-2 §3.
 - Next: OPS-216 steps 1-6 (dry run, backup, staging 216 .. 216e, test accounts, post-checks). PRODUCTION NOT_APPLIED for migrations 121–216e.
+
+# HANDOFF - JF-CLOSE-027 OPS-216: staging at #216e (OPS track, 2026-11-14)
+
+- 216 .. 216e (p9-r10 e2cc9e60, P9-R14-ACCEPT) applied to staging once each and verified: ledger 258 / 177 after #44; gate off; grants 0 / 67 / 654; total lock windows 19.9 s.
+- Test accounts: C:/dev/.secrets/web.test-semipro.env (new; names TEST_SEMIPRO_EMAIL / TEST_SEMIPRO_PASSWORD); the Ops account has the Host test-ops-host. Backup A e89f4246 kept in C:/dev/staging-backups (local).
+- Owner: open build 41 once (D-GATE-2 expectation: no error) and sign in to the alias as Ops to see the Ops item / migration page (left: password + TOTP). Next: build 42, then 217 (shim removal, D-GATE-2).
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-216-20261114/TASK_RECORD_JF027_OPS_216.md (SHA-256 80880F4BE050D9522EA45D3F4C0FEE931CEFA317F09D725AB0BE565C57EBD177). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–216e.
