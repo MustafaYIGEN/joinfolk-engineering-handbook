@@ -9570,3 +9570,17 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
   > **D-R149R1-RATINGS** — R149R1-01 P2 confirmed; R149R1-02 P3 confirmed; R149R1-03..08 P4 recorded (R149R1-08 idle adb daemon: Owner stops it).
 
 - R149R1-01 (P2) and R149R1-02 (P3) are repaired in migration 216d (`20270305160000_p9_r14_fix2.sql`, requires 216c) plus tests; 216 / 216a / 216b / 216c stay byte-identical. R149R1-03..08 (P4): recorded in the task record; R149R1-08 (the idle adb daemon) is the Owner's to stop. PRODUCTION NOT_APPLIED for migrations 121–216d.
+
+## D-SESSION-ROLE-1 (Owner ruling, process; 2026-11-14 09:30; recorded 2026-11-14T08:28:38.000Z by JF027-P9-R14-R4 step 0)
+
+- Source: C:/dev/jf-briefs/P9-R14-R4.md (SHA-256 D2FEAD705FEE21790B6B13899EBBCF947E36413FA6AE7085F5561373BE9C6BA4; copy in the task evidence JF-CLOSE-027/p9-r14-r4-20261114/logs/), verbatim:
+  > **D-SESSION-ROLE-1 (Owner, 2026-11-14 09:30)** — One session, one role. A session that ran a review never runs an implementer or OPS brief, and the reverse; a brief given to the wrong session is refused with a one-line note. P9-R14-R3 ran in the REVIEW-149-R1 session: recorded as a process deviation; its work stands only if REVIEW-149-R2 (fresh session) passes it.
+
+- JF027-P9-R14-R4 runs in a fresh implementer session (it ran no review). P9-R14-R3 (same session as REVIEW-149-R1) is a recorded process deviation; its work stands only if REVIEW-149-R2 (a fresh session) passes it.
+
+## D-TEAM-EVENT-READ-1 (Owner ruling, P9 track; 2026-11-14 09:30; recorded 2026-11-14T08:28:38.000Z by JF027-P9-R14-R4 step 0)
+
+- Source: C:/dev/jf-briefs/P9-R14-R4.md (SHA-256 D2FEAD705FEE21790B6B13899EBBCF947E36413FA6AE7085F5561373BE9C6BA4; copy in the task evidence JF-CLOSE-027/p9-r14-r4-20261114/logs/), verbatim:
+  > **D-TEAM-EVENT-READ-1 (Owner, 2026-11-14 09:30)** — For every user for whom `is_event_team(event_id, user_id)` is true, Event reads (list card, Görevlerim card, Event page/`get_event*`, public page by id/slug, protected fields incl. full address) answer **as for an attendee**, regardless of audience/share groups or visibility. Audience rules apply only to users who are neither attendee nor team. D-LIFE-3 is amended accordingly.
+
+- Implemented in migration 216e (`20270305170000_p9_r14_fix3.sql`, requires 216d) plus tests; 216 / 216a / 216b / 216c / 216d stay byte-identical. D-LIFE-3 amended: the Event team (is_event_team) and attendees receive the attendee projection; the audience projection applies to everyone else. PRODUCTION NOT_APPLIED for migrations 121–216e.
