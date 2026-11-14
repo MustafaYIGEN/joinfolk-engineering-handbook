@@ -88030,6 +88030,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "procedural AI-session independence (one session, 0 sub-agents), not an external audit; local disposable stacks only; hosted lock seconds extrapolated by REVIEW-149's x10.3 ratio (local 215 = 8.46 s here)"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R9A-20261114",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9a-20261114/TASK_RECORD_JF027_S_PW_R9A.md",
+      "sha256": "19E0DB94F095E67421E4FAA093C4921ECF1BFB2BA8AC97D499592DBCB40CCA4E",
+      "observed_at": "2026-11-14T15:20:20.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "dashboard: tsc -p / tsc -b / vite build --mode spw + --mode staging / node --test (JOINFOLK_PLATFORM_RELEASE_ROOT) / vitest; web: tsc / vite build; fail-before in a temporary worktree at 0a9caac; scripts/r9a_signin.mjs, r9a_ids.mjs, r9a_walks.mjs, r9a_walks_b.mjs, r9a_walk_390.mjs, r9a_walk_members_fix.mjs, r9a_reshoot_*.mjs, r9a_lighthouse*.mjs, r9a_signout.mjs (staging, R9A-* writes only; playwright-core + system Chrome; dashboard vite --mode staging :4594); pii_scan.mjs; merge_r9.py / locale_values.py; decisions_r9a.py; ledger_spwr9a.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R9a (Web spw-r9 9b0c4ff0 = 0a9caacf + 13 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R9A.md": "19E0DB94F095E67421E4FAA093C4921ECF1BFB2BA8AC97D499592DBCB40CCA4E",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "one test Host (one organizer account): the two-account / foreign-Event task plant is unit-proven, live with real data only (OQ-SPWR9A-1); Üyeler add refused for non-members (OQ-SPWR9A-2); a seated type saved empty not written live (OQ-SPWR9A-5); Lighthouse bimodal on both heads (OQ-SPWR9A-4); semi_pro not walked; PRODUCTION NOT_APPLIED for migrations 121–216e"
     }
   ],
   "source_references": [
@@ -88522,7 +88541,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R14_REVIEW149R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_e2cc9e60",
-  "updated_at": "2026-11-14T14:37:48.000Z",
+  "updated_at": "2026-11-14T15:20:20.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89049,5 +89068,6 @@
   "execution_checkpoint_before_20261114_p9r14r4": "JF027_P9_R14_R3_IMPLEMENTED_REVIEW_149_R2_NEXT_P_7f7675da",
   "updated_at_before_20261114_review_147_r2": "2026-11-14T10:19:15.000Z",
   "updated_at_before_20261114_review149r2": "2026-11-14T13:39:57.000Z",
-  "execution_checkpoint_before_20261114_review149r2": "JF027_P9_R14_R4_IMPLEMENTED_REVIEW_149_R2_NEXT_P_e2cc9e60"
+  "execution_checkpoint_before_20261114_review149r2": "JF027_P9_R14_R4_IMPLEMENTED_REVIEW_149_R2_NEXT_P_e2cc9e60",
+  "updated_at_before_20261114_spwr9a": "2026-11-14T14:37:48.000Z"
 }

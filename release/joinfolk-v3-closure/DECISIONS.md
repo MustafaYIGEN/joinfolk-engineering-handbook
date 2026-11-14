@@ -9591,6 +9591,78 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
   > inherit everything 147-R1 and 147-R1b passed and D-21-R2 did not touch (list the inherited rows by id); API 31 cold-swipe loss under software rendering where the touch never reached the app = rig, not a finding (OQ-D21R2-8 → DEVICE-CHECK-1); the 216-dependent behaviours (server photo filtering, voting close success, helper role on the server, ROLE_LIMIT, task-summary single read) are verified **as honest degrade on 215″** only; the staff-line 24 dp alignment P4 stays P4 (fix in BUILD-42 prep); commit-1 message figures wrong but corrected in the record = P4.
 - Applied: inherited rows listed in TASK_RECORD_JF027_REVIEW_147_R2.md section 0; verdict REPAIR_REQUIRED -> D-21-R3 (R147R2-01, R147R2-02); OQ-R147R2-1 asks whether R147R2-01 (feed / visited profile) is 216-dependent under this ruling.
 
+## D-TEAM-SEARCH-1 (Owner ruling, S-PW track; 2026-11-14 11:15; recorded 2026-11-14T13:42:36.000Z by JF027-S-PW-R9a step 0)
+
+- Source: C:/dev/jf-briefs/RULINGS-20261113.md (SHA-256 8758AEA00CF4536D92D0823D504BF8DBCA41F51D17E62A199D242BAD6F8B06D3), verbatim:
+  > **D-TEAM-SEARCH-1 (2026-11-14 11:15)** — Yönetici · Giriş kontrolü · Görevli may be any JoinFolk user. Exact `@handle` always resolves (one row); name search only within Host-wide team + the Event's attendees + the caller's friends + the Host's followers. Never a global fuzzy user search. Joining the Event team is an invitation the person accepts from the notification (pending chip until then). Task assignment to someone who is already team or attendee needs no acceptance.
+- Applied by S-PW-R9a (Web spw-r9, brief C:/dev/jf-briefs/S-PW-R9a.md SHA-256 D30321844F237A18C8E22E03365A85DC14CCEA6AA057B733F745B8F67F0464D8): the client half on 215″ only; server halves stay with P9-R15 / OPS-216 (R9b). PRODUCTION NOT_APPLIED for migrations 121–216e.
+
+## D-DASH-1 amendment (Owner ruling, S-PW track; 2026-11-14 11:15; recorded 2026-11-14T13:42:36.000Z by JF027-S-PW-R9a step 0)
+
+- Source: C:/dev/jf-briefs/RULINGS-20261113.md (SHA-256 8758AEA00CF4536D92D0823D504BF8DBCA41F51D17E62A199D242BAD6F8B06D3), verbatim:
+  > **D-DASH-1 amendment (2026-11-14 11:15)** — "Hesap değiştir" lists organizer accounts + Kişisel alan only. Staff accesses (Giriş kontrolü · Görevli · Event-level Yönetici on someone else's Event) live in Kişisel alan › Çalışma erişimlerim, each opening only that Event's management (scanner → scan page; manager/staff → that Event's page). `/staff` stops being a second home.
+- Applied by S-PW-R9a (Web spw-r9, brief C:/dev/jf-briefs/S-PW-R9a.md SHA-256 D30321844F237A18C8E22E03365A85DC14CCEA6AA057B733F745B8F67F0464D8): the client half on 215″ only; server halves stay with P9-R15 / OPS-216 (R9b). PRODUCTION NOT_APPLIED for migrations 121–216e.
+
+## D-TASKS-6 (Owner ruling, S-PW track; 2026-11-14 11:15; recorded 2026-11-14T13:42:36.000Z by JF027-S-PW-R9a step 0)
+
+- Source: C:/dev/jf-briefs/RULINGS-20261113.md (SHA-256 8758AEA00CF4536D92D0823D504BF8DBCA41F51D17E62A199D242BAD6F8B06D3), verbatim:
+  > **D-TASKS-6 (2026-11-14 11:15)** — Host Görevlerim has two sections: *Bana atananlar* (tasks on this organizer's Events assigned to me) and *Atadıklarım* (tasks I assigned: who took it, status, finished when/by whom). Task-completion notifications land in *Atadıklarım* with the task highlighted. Kişisel alan › *Bana atananlar* = strict split: only tasks on Events **not** owned by any organizer account I manage. Every task list is scoped by the Event's owner (`event.host_id`).
+- Applied by S-PW-R9a (Web spw-r9, brief C:/dev/jf-briefs/S-PW-R9a.md SHA-256 D30321844F237A18C8E22E03365A85DC14CCEA6AA057B733F745B8F67F0464D8): the client half on 215″ only; server halves stay with P9-R15 / OPS-216 (R9b). PRODUCTION NOT_APPLIED for migrations 121–216e.
+
+## D-DRAFT-DELETE-1 (Owner ruling, S-PW track; 2026-11-14 11:30; recorded 2026-11-14T13:42:36.000Z by JF027-S-PW-R9a step 0)
+
+- Source: C:/dev/jf-briefs/RULINGS-20261113.md (SHA-256 8758AEA00CF4536D92D0823D504BF8DBCA41F51D17E62A199D242BAD6F8B06D3), verbatim:
+  > **D-DRAFT-DELETE-1 (2026-11-14 11:30)** — A draft's destructive action is **Sil** (trash, restorable 30 days), not Arşivle; Arşivle exists only after the Event ends. Lifecycle actions live in a "⋯" menu at the header end, never as a red top-level button.
+- Applied by S-PW-R9a (Web spw-r9, brief C:/dev/jf-briefs/S-PW-R9a.md SHA-256 D30321844F237A18C8E22E03365A85DC14CCEA6AA057B733F745B8F67F0464D8): the client half on 215″ only; server halves stay with P9-R15 / OPS-216 (R9b). PRODUCTION NOT_APPLIED for migrations 121–216e.
+
+## D-CAPACITY-1 (Owner ruling, S-PW track; 2026-11-13 21:55; recorded 2026-11-14T13:42:36.000Z by JF027-S-PW-R9a step 0)
+
+- Source: C:/dev/jf-briefs/RULINGS-20261113.md (SHA-256 8758AEA00CF4536D92D0823D504BF8DBCA41F51D17E62A199D242BAD6F8B06D3), verbatim:
+  > **D-CAPACITY-1 (2026-11-13 21:55)** — Event capacity = total admissions (tickets), not seats. With a seat plan the capacity is derived from the plan (sellable seats + GA area capacities) and shown read-only; without a plan it is a free integer or empty = unlimited. The 1–500 cap is removed (server CHECK change → P9-R15; client constant follows).
+- Applied by S-PW-R9a (Web spw-r9, brief C:/dev/jf-briefs/S-PW-R9a.md SHA-256 D30321844F237A18C8E22E03365A85DC14CCEA6AA057B733F745B8F67F0464D8): the client half on 215″ only; server halves stay with P9-R15 / OPS-216 (R9b). PRODUCTION NOT_APPLIED for migrations 121–216e.
+
+## D-SEATED-CAPACITY-1 (Owner ruling, S-PW track; 2026-11-13 21:55; recorded 2026-11-14T13:42:36.000Z by JF027-S-PW-R9a step 0)
+
+- Source: C:/dev/jf-briefs/RULINGS-20261113.md (SHA-256 8758AEA00CF4536D92D0823D504BF8DBCA41F51D17E62A199D242BAD6F8B06D3), verbatim:
+  > **D-SEATED-CAPACITY-1 (2026-11-13 21:55)** — When seat selection is on, a ticket type's capacity is **not entered by hand**: it equals the number of seats painted with it in step 5 (read-only, shown), plus GA area capacities painted to it. Event capacity = plan. The "Kapasite toplamı" mismatch warning disappears; the only remaining note is "X bilet türüne koltuk atanmadı". Server half (drop `EVENT_CAPACITY_BELOW_PLAN` for seated Events; derive capacity) → P9-R15.
+- Applied by S-PW-R9a (Web spw-r9, brief C:/dev/jf-briefs/S-PW-R9a.md SHA-256 D30321844F237A18C8E22E03365A85DC14CCEA6AA057B733F745B8F67F0464D8): the client half on 215″ only; server halves stay with P9-R15 / OPS-216 (R9b). PRODUCTION NOT_APPLIED for migrations 121–216e.
+
+## D-COVER-1 (Owner ruling, S-PW track; 2026-11-13 21:55; recorded 2026-11-14T13:42:36.000Z by JF027-S-PW-R9a step 0)
+
+- Source: C:/dev/jf-briefs/RULINGS-20261113.md (SHA-256 8758AEA00CF4536D92D0823D504BF8DBCA41F51D17E62A199D242BAD6F8B06D3), verbatim:
+  > **D-COVER-1 (2026-11-13 21:55)** — Cover image is always explicitly chosen; when a cover video is uploaded, a frame from it is offered as the **default** cover, replaceable. Feed cards play the video muted when present, else show the cover; the Event detail hero shows the cover with a play control for the video. Mobile Create: the auto frame counts as chosen; a "değiştir" affordance is required.
+- Applied by S-PW-R9a (Web spw-r9, brief C:/dev/jf-briefs/S-PW-R9a.md SHA-256 D30321844F237A18C8E22E03365A85DC14CCEA6AA057B733F745B8F67F0464D8): the client half on 215″ only; server halves stay with P9-R15 / OPS-216 (R9b). PRODUCTION NOT_APPLIED for migrations 121–216e.
+
+## D-TICKET-TYPE-DELETE-1 (Owner ruling, S-PW track; 2026-11-14 10:10; recorded 2026-11-14T13:42:36.000Z by JF027-S-PW-R9a step 0)
+
+- Source: C:/dev/jf-briefs/RULINGS-20261113.md (SHA-256 8758AEA00CF4536D92D0823D504BF8DBCA41F51D17E62A199D242BAD6F8B06D3), verbatim:
+  > **D-TICKET-TYPE-DELETE-1 (2026-11-14 10:10)** — A ticket type with 0 sold can be deleted (in-page confirm); with any allocation history it can only be closed (`PRODUCT_HAS_ALLOCATIONS` → "Satılmış bileti olan tür silinemez — satışı kapat").
+- Applied by S-PW-R9a (Web spw-r9, brief C:/dev/jf-briefs/S-PW-R9a.md SHA-256 D30321844F237A18C8E22E03365A85DC14CCEA6AA057B733F745B8F67F0464D8): the client half on 215″ only; server halves stay with P9-R15 / OPS-216 (R9b). PRODUCTION NOT_APPLIED for migrations 121–216e.
+
+## D-PREVIEW-1 (Owner ruling, S-PW track; 2026-11-14 11:15; recorded 2026-11-14T13:42:36.000Z by JF027-S-PW-R9a step 0)
+
+- Source: C:/dev/jf-briefs/RULINGS-20261113.md (SHA-256 8758AEA00CF4536D92D0823D504BF8DBCA41F51D17E62A199D242BAD6F8B06D3), verbatim:
+  > **D-PREVIEW-1 (2026-11-14 11:15)** — Önizle renders the public Event page itself (preview site, in-dashboard iframe + "Yeni sekmede aç"). Draft: a short-lived signed preview token on the public reads is acceptable (P9-R15-3); until then the draft shows "Önizleme yayınladıktan sonra" with today's card.
+- Applied by S-PW-R9a (Web spw-r9, brief C:/dev/jf-briefs/S-PW-R9a.md SHA-256 D30321844F237A18C8E22E03365A85DC14CCEA6AA057B733F745B8F67F0464D8): the client half on 215″ only; server halves stay with P9-R15 / OPS-216 (R9b). PRODUCTION NOT_APPLIED for migrations 121–216e.
+
+## D-ORIGINS-1 (Owner ruling, S-PW track; 2026-11-14 11:15; recorded 2026-11-14T13:42:36.000Z by JF027-S-PW-R9a step 0)
+
+- Source: C:/dev/jf-briefs/RULINGS-20261113.md (SHA-256 8758AEA00CF4536D92D0823D504BF8DBCA41F51D17E62A199D242BAD6F8B06D3), verbatim:
+  > **D-ORIGINS-1 (2026-11-14 11:15)** — Public base URL and share origin are environment-driven, declared once (`lib/origins.ts`); a staging build must carry `preview.join-folk.com`; a build without both values is refused at build time; a guard test fails on any other `join-folk.com` literal (mail addresses excepted).
+- Applied by S-PW-R9a (Web spw-r9, brief C:/dev/jf-briefs/S-PW-R9a.md SHA-256 D30321844F237A18C8E22E03365A85DC14CCEA6AA057B733F745B8F67F0464D8): the client half on 215″ only; server halves stay with P9-R15 / OPS-216 (R9b). PRODUCTION NOT_APPLIED for migrations 121–216e.
+
+## D-MEMBERS-WEB-1 (Owner ruling, S-PW track; 2026-11-14 11:15; recorded 2026-11-14T13:42:36.000Z by JF027-S-PW-R9a step 0)
+
+- Source: C:/dev/jf-briefs/RULINGS-20261113.md (SHA-256 8758AEA00CF4536D92D0823D504BF8DBCA41F51D17E62A199D242BAD6F8B06D3), verbatim:
+  > **D-MEMBERS-WEB-1 (2026-11-14 11:15)** — Web Üyeler gains create/rename/delete group and add member by exact `@handle` or from followers, remove member (the 214 writers; allow-listed).
+- Applied by S-PW-R9a (Web spw-r9, brief C:/dev/jf-briefs/S-PW-R9a.md SHA-256 D30321844F237A18C8E22E03365A85DC14CCEA6AA057B733F745B8F67F0464D8): the client half on 215″ only; server halves stay with P9-R15 / OPS-216 (R9b). PRODUCTION NOT_APPLIED for migrations 121–216e.
+
+## Editor usability (Owner ruling, S-PW track; 2026-11-13 21:55 / 2026-11-14 11:15; recorded 2026-11-14T13:42:36.000Z by JF027-S-PW-R9a step 0)
+
+- Source: C:/dev/jf-briefs/RULINGS-20261113.md (SHA-256 8758AEA00CF4536D92D0823D504BF8DBCA41F51D17E62A199D242BAD6F8B06D3), verbatim:
+  > **Editor usability (2026-11-13 21:55 / 2026-11-14 11:15)** — tool rail shows icon + word (letters as kbd hints); step 3 pre-selects the first seating block; polygon self-intersection refusal at the pointer with a 2 s toast, no sticky banner.
+- Applied by S-PW-R9a (Web spw-r9, brief C:/dev/jf-briefs/S-PW-R9a.md SHA-256 D30321844F237A18C8E22E03365A85DC14CCEA6AA057B733F745B8F67F0464D8): the client half on 215″ only; server halves stay with P9-R15 / OPS-216 (R9b). PRODUCTION NOT_APPLIED for migrations 121–216e.
+
 ## D-R149R2-SCOPE (Owner rulings for review 149-R2; P9 track; 2026-11-14; recorded 2026-11-14T14:37:48.000Z by JF027-REVIEW-149-R2)
 
 - Source: C:/dev/jf-briefs/REVIEW-149-R2.md (SHA-256 66F98B150E41CD9604011C8A119EB5AA9958A562E05DB3A5B876F5575B727194; copy in the task evidence JF-CLOSE-027/review149-r2-20261114/logs/), header, verbatim:
