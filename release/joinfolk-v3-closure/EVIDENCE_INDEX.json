@@ -87950,6 +87950,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "procedural AI-session independence (one session, 0 sub-agents), not an external audit; local disposable stacks only; hosted lock seconds extrapolated by REVIEW-149's x10.3 ratio (local 215 = 8.18 s, as REVIEW-149's 8.17 s)"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R14-R3-20261114",
+      "class": "TASK_RECORD+V4_CHAINS+SNAPSHOT_APPLY+STAGING_DUMP_REHEARSAL+028E+BEHAVIOUR+LEAK_SWEEP+FUNCTION_TESTS+CONTRACTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r14-r3-20261114/TASK_RECORD_JF027_P9_R14_R3.md",
+      "sha256": "509667055158AED316BDE293227CA262A55A3C3C3B8A1924BA61A029F7B68D49",
+      "observed_at": "2026-11-14T08:23:03.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "p9-r14-r3-20261114/scripts: step0_decisions_r14r3.py, dev_215.sh, probe/, gen216d/ (mk_216d.py, gen.sh, src216c/, hand/), register_216d.py, lockset.sh, lock_timing.py, lock_stmt_r14r3.py, suite216d/ (mk_suite.py, header.sql, sections.sql), widen_r14r3.py (+ _split), hand_widen_r14r3.py, doc216d_section.md, compare_battery.py, battery_r14r3.sh (battery_list_r14r3.txt), photoleak/ (REVIEW-149-R1 section D), inv_r14r3.sql, restore208.sh, plant_drift.sql, proof_chain.sh, proof_main.sh, proof_lock.sh, ledger_p9r14r3.py (--dry-run first), mk_ledger_inputs_r14r3.py, manifest_r14r3.py",
+      "exit_code": 0,
+      "scope": "JF027-P9-R14-R3 (Platform p9-r10 7f7675da = 97af3fb2 + 2 commits; migration 216d and its behaviour suite; runbook mode 216d|220 and 216c LATER; the 216d contract test; the earlier contract tests admit 216d; docs/P9_SERVER_CONTRACTS.md section 216d)",
+      "verdict": "IMPLEMENTED_AWAITING_REVIEW_149_R2",
+      "files": {
+        "TASK_RECORD_JF027_P9_R14_R3.md (final, all sections)": "509667055158AED316BDE293227CA262A55A3C3C3B8A1924BA61A029F7B68D49",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_P9_R14_R3.txt": "the bridge, kept in the evidence folder"
+      },
+      "limitations": "implementer self-check by the session that also ran review 149-R1 (role switch; review 149-R2 must be another session); local disposable containers only (p9r14r3-db 127.0.0.1:59661, p9r14r3-chain 127.0.0.1:59662, fresh for the proof); the battery a declared list of 74 suites; no Edge Function changed; no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–216d"
     }
   ],
   "source_references": [
@@ -88441,8 +88461,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R14_REVIEW149R1_REPAIR_REQUIRED_P_97af3fb2",
-  "updated_at": "2026-11-14T02:35:24.000Z",
+  "execution_checkpoint": "JF027_P9_R14_R3_IMPLEMENTED_REVIEW_149_R2_NEXT_P_7f7675da",
+  "updated_at": "2026-11-14T08:23:03.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -88962,5 +88982,7 @@
   "updated_at_before_20261114_p9r14r2": "2026-11-13T20:20:02.000Z",
   "execution_checkpoint_before_20261114_p9r14r2": "JF027_P9_R14_REVIEW149_REPAIR_REQUIRED_P_063d2d46",
   "updated_at_before_20261114_review149r1": "2026-11-13T23:39:35.000Z",
-  "execution_checkpoint_before_20261114_review149r1": "JF027_P9_R14_R2_IMPLEMENTED_REVIEW_149_R1_NEXT_P_97af3fb2"
+  "execution_checkpoint_before_20261114_review149r1": "JF027_P9_R14_R2_IMPLEMENTED_REVIEW_149_R1_NEXT_P_97af3fb2",
+  "updated_at_before_20261114_p9r14r3": "2026-11-14T02:35:24.000Z",
+  "execution_checkpoint_before_20261114_p9r14r3": "JF027_P9_R14_REVIEW149R1_REPAIR_REQUIRED_P_97af3fb2"
 }
