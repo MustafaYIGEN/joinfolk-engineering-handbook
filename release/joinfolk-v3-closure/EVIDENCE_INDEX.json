@@ -87930,6 +87930,26 @@
         "BRIDGE_P9_R14_R2.txt": "the bridge, kept in the evidence folder"
       },
       "limitations": "implementer self-check; review 149-R1 follows; local disposable container only (p9r14r2-db 127.0.0.1:59642, re-created fresh for the proof); the battery a declared list of 56 suites; no Edge Function changed; no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–216c"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-REVIEW149R1-20261114",
+      "class": "INDEPENDENT_REVIEW+INTEGRITY+GRANTS_DIFF+CHAIN_FROM_SCRATCH_219_REAPPLY+OWN_215PP_RUNBOOK_216_TO_216C+IDEMPOTENCY+REFUSALS+INVENTORY_BYTE_COMPARE+STAGING_SHAPE_LOCK_TIMING+BEHAVIOUR_FAILS_BEFORE+SUITE_BATTERY+ROW_SAMPLE+FEED_TIMING+REGRESSION+CONTRACTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review149-r1-20261114/TASK_RECORD_JF027_REVIEW_149_R1.md",
+      "sha256": "9F8DE1803AD293073A0ED7FFD7DA30407F83726A5184E1F1A00EED3F7E5DB5E2",
+      "observed_at": "2026-11-14T02:35:24.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review149-r1-20261114/scripts (h/lib.sh, chain_full_r149r1.sh, chain_215_r149r1.sh, worlds_r1.sh, inv_r1.sql, runsec.sh, r1_fixture.sql, r1_01_inventory.sql, r1_01 / r1_02 / r1_02b / r1_02c / r1_03 / r1_05 / r1_10 / r1_reg_c / r1_reg_d.sql, battery_r1.sh, superseded_parse_r1.py, r149_04_r1.py, feed_r1.sh, feed/*.sql, feed_members_r1.sql, feed_compare_r1.py, lock_r1.sh, lock_replay_r1.sh, lock_stmt_r1.py, restore208.sh, seed_r1.sh, contracts_r149r1.sh, ledger_review149r1.py)",
+      "exit_code": 0,
+      "scope": "JF027-P9-R14 (+ R1 + R2) at Platform p9-r10 97af3fb2; own disposable stacks (removed with their volumes); the p9-r10 worktree read-only",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_149R1.md": "28BA4F5D951F15BC250175EFE494D7A99F7E440C3950CCDBC2B8DE7A2D88EB5E",
+        "VERDICT_R149R1.json": "1045FE8243BD62DF0FDE89969101923556A8D88953F808FE2F52DDA08F3247CD",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "procedural AI-session independence (one session, 0 sub-agents), not an external audit; local disposable stacks only; hosted lock seconds extrapolated by REVIEW-149's x10.3 ratio (local 215 = 8.18 s, as REVIEW-149's 8.17 s)"
     }
   ],
   "source_references": [
@@ -88421,8 +88441,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R14_R2_IMPLEMENTED_REVIEW_149_R1_NEXT_P_97af3fb2",
-  "updated_at": "2026-11-13T23:39:35.000Z",
+  "execution_checkpoint": "JF027_P9_R14_REVIEW149R1_REPAIR_REQUIRED_P_97af3fb2",
+  "updated_at": "2026-11-14T02:35:24.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -88940,5 +88960,7 @@
   "updated_at_before_20261113_review149": "2026-11-13T18:55:56.000Z",
   "execution_checkpoint_before_20261113_review149": "JF027_P9_R14_R1_IMPLEMENTED_REVIEW_149_NEXT_P_063d2d46",
   "updated_at_before_20261114_p9r14r2": "2026-11-13T20:20:02.000Z",
-  "execution_checkpoint_before_20261114_p9r14r2": "JF027_P9_R14_REVIEW149_REPAIR_REQUIRED_P_063d2d46"
+  "execution_checkpoint_before_20261114_p9r14r2": "JF027_P9_R14_REVIEW149_REPAIR_REQUIRED_P_063d2d46",
+  "updated_at_before_20261114_review149r1": "2026-11-13T23:39:35.000Z",
+  "execution_checkpoint_before_20261114_review149r1": "JF027_P9_R14_R2_IMPLEMENTED_REVIEW_149_R1_NEXT_P_97af3fb2"
 }
