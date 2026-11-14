@@ -6930,3 +6930,9 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Proof: new tests 61 (fail / unloadable on 0a9caac); node 687/687, vitest 1241 / 0 / 11; literal scan 0 x4; HAR retired 0 / search_users_v2 0 / location 0; Lighthouse interleaved Δ +28 (bimodal on both heads); walks 1280 dark + 390 dark + light, 26 screenshots; staging writes R9A-* only; PII clean; signed out; servers stopped. Commits 13/18. Allow-list +7 writes.
 - Open: OQ-SPWR9A-1 (no second organizer test account), -2 (Üyeler add needs a Host member), -COVER, -3 (production origin rule), -4 (Lighthouse bimodal), -5 (seated NULL capacity not written live). Next for S-PW: REVIEW-150 (reviews 9b0c4ff0), then S-PW-R9a-ACCEPT, OPS-WEB-4 alias. Track / global pointers unchanged.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9a-20261114/TASK_RECORD_JF027_S_PW_R9A.md (SHA-256 19E0DB94F095E67421E4FAA093C4921ECF1BFB2BA8AC97D499592DBCB40CCA4E). PRODUCTION NOT_APPLIED for migrations 121–216e.
+
+# HANDOFF - JF-CLOSE-027 OPS-216 step 0: P9-R14-ACCEPT recorded (OPS track, 2026-11-14)
+
+- P9-R14-ACCEPT (2026-11-14 19:30): Platform p9-r10 e2cc9e60 (216 .. 216e; review 149-R2 PASS) is the accepted Platform head (supersedes 98347448). P9 node pointer -> OPS-216.
+- Carried: 217 (shim removal after build 42 on both stores, D-GATE-2; _event_draft_reader_v1 rename; location-column revocation; R149R2-04; team-voting rule stays); P9-R15 P1 R149R2-05; P9-R15-1..4 per DASH-IA-2 §3.
+- Next: OPS-216 steps 1-6 (dry run, backup, staging 216 .. 216e, test accounts, post-checks). PRODUCTION NOT_APPLIED for migrations 121–216e.
