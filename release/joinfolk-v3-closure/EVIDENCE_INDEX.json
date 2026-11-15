@@ -88305,6 +88305,24 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "procedural AI-session independence, not an external audit; local disposable Postgres only; hosted lock seconds estimated from OPS-216's ratios; board p95 measured beside the battery (upper bound)"
+    },
+    {
+      "evidence_id": "JF027-OPS-WEB-5-20261116",
+      "class": "OWNER_ACCEPTANCE_RECORD+PREVIEW_DEPLOY_STAGING+SMOKE+LIGHTHOUSE+PII_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-5-20261116/TASK_RECORD_JF027_OPS_WEB_5.md",
+      "sha256": "9A70838445D0D42DAA10FB28AB693BF69D2A4B686595167E292F68B8F750677D",
+      "observed_at": "2026-11-15T22:51:21.000Z",
+      "status": "DONE",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "write_rulings_20261116.py; port_accept_from_opsweb4.py -> ledger_opsweb5_accept.py (dry run first); build_opsweb5.sh (no-origins refusal rc 1, then the build); bundle_checks.sh; cf_state.sh before/after; cf.sh pages deploy (editor-v2 alias + functions); smoke_curl.sh (+ tile rows); cfapi.sh zones (rate-limit check); smoke_signed.mjs semipro / host / public; gutter390.mjs; lighthouse_once.mjs; pii_scan.py; ledger_opsweb5.py (dry run first)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-WEB-5 (Web spw-r9 2e9fade; staging otzfwilsiqrvbpcyahuv; alias editor-v2 with /map-tile; origins preview.join-folk.com)",
+      "files": {
+        "TASK_RECORD_JF027_OPS_WEB_5.md": "9A70838445D0D42DAA10FB28AB693BF69D2A4B686595167E292F68B8F750677D",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "public preview site (joinfolk-web-preview) serves 859aabda - the public organizer page rows not met there (open); tile proxy accepts any caller (staging-only); no rate-limit rule possible for the pages.dev alias host; staging data holds production Storage URLs (OBS-OPSWEB2-1); PRODUCTION NOT_APPLIED for migrations 121–216e"
     }
   ],
   "source_references": [
@@ -88797,7 +88815,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R15_REVIEW151_REPAIR_REQUIRED_P_344f38a6",
-  "updated_at": "2026-11-15T22:29:49.000Z",
+  "updated_at": "2026-11-15T22:51:21.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89340,5 +89358,6 @@
   "execution_checkpoint_before_20261115_p9r15": "JF027_P9_R14_REVIEW149R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_e2cc9e60",
   "updated_at_before_20261116_review152": "2026-11-15T21:24:37.000Z",
   "updated_at_before_20261116_review151": "2026-11-15T22:22:23.000Z",
-  "execution_checkpoint_before_20261116_review151": "JF027_P9_R15_IMPLEMENTED_REVIEW_151_NEXT_P_344f38a6"
+  "execution_checkpoint_before_20261116_review151": "JF027_P9_R15_IMPLEMENTED_REVIEW_151_NEXT_P_344f38a6",
+  "updated_at_before_20261116_opsweb5": "2026-11-15T22:29:49.000Z"
 }
