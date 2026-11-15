@@ -88244,6 +88244,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "content limits = the 216e server limits until raised (R9b-b); ticket limit mirrored to the events column; the map tile function not deployed; avatars from another Supabase project on staging (OPS-STAGING-HYGIENE-1); venue thumbnails not walkable; R9B-Map left cancelled (a test ticket); PRODUCTION NOT_APPLIED for migrations 121–216e"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R15-20261115",
+      "class": "TASK_RECORD+V4_CHAINS+SNAPSHOT_APPLY+STAGING_DUMP_REHEARSAL+BEHAVIOUR+TAKEDOWN_MATRIX+LEAK_SWEEP+PERF_5K+CONTRACTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r15-20261115/TASK_RECORD_JF027_P9_R15.md",
+      "sha256": "DC2509F00DBE495D257EC96A929ECFAE1C311970A89CAE943599CBE3BBF7182A",
+      "observed_at": "2026-11-15T21:24:37.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "p9-r15-20261115/scripts: step0_decisions_r15.py, dev_216e.sh, dev_apply217.sh, q.sh, gen217/ (mk_217.py, gen.sh, dump.sh, sigs.txt, src216e/, hand/), register_217.py, lockset.sh, lock_stmt_r15.py, lock_timing.py, suite217/ (mk_suite.py, header.sql, sections.sql), runsuite.sh, widen_r15.py, hand_widen_r15.py, edit_217_rows.py, doc217_section.md, pin_docs_r15.py, battery_r15.sh (battery_list_r15.txt + halves, battery_list_edit217.txt), compare_battery.py, seed_feed_5k.sql, seed_tasks_5k.sql, boards_timing.sql, photoleak/, inv_r15.sql, restore208.sh, plant_drift_r15.sql, proof_chain_r15.sh, proof_main_r15.sh, proof_perf_r15.sh, proof_lock_r15.sh, hygiene_r15.sh, cr_check.py, ledger_p9r15.py (--dry-run first), mk_ledger_inputs_r15.py, manifest_r15.py",
+      "exit_code": 0,
+      "scope": "JF027-P9-R15 (Platform p9-r10 344f38a6 = e2cc9e60 + 5 commits; migration 217 and its behaviour suite; runbook mode m217|222 and 216e LATER; the 217 contract test; the earlier contract tests admit 217; the earlier suite rows 217 changes as ruled, version-aware; docs/P9_SERVER_CONTRACTS.md section 217 and the 216d text correction)",
+      "verdict": "IMPLEMENTED_AWAITING_REVIEW_151",
+      "files": {
+        "TASK_RECORD_JF027_P9_R15.md (final, all sections)": "DC2509F00DBE495D257EC96A929ECFAE1C311970A89CAE943599CBE3BBF7182A",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_P9_R15.txt": "the bridge, kept in the evidence folder"
+      },
+      "limitations": "implementer self-check by a fresh implementer session (D-SESSION-ROLE-1; review 151 is another session); local disposable containers only (p9r15-db 127.0.0.1:59681, p9r15-chain 127.0.0.1:59682, fresh for the proof); the battery a declared list of 76 suites; no Edge Function changed; no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–217"
     }
   ],
   "source_references": [
@@ -88735,8 +88755,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R14_REVIEW149R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_e2cc9e60",
-  "updated_at": "2026-11-15T20:46:53.000Z",
+  "execution_checkpoint": "JF027_P9_R15_IMPLEMENTED_REVIEW_151_NEXT_P_344f38a6",
+  "updated_at": "2026-11-15T21:24:37.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89274,5 +89294,7 @@
   "updated_at_before_20261115_review150r1": "2026-11-15T14:13:33.000Z",
   "updated_at_before_20261115_opsweb4": "2026-11-15T15:18:05.000Z",
   "updated_at_before_20261115_review_147_r4": "2026-11-15T15:48:21.000Z",
-  "updated_at_before_20261115_spwr9ba": "2026-11-15T19:12:08.000Z"
+  "updated_at_before_20261115_spwr9ba": "2026-11-15T19:12:08.000Z",
+  "updated_at_before_20261115_p9r15": "2026-11-15T20:46:53.000Z",
+  "execution_checkpoint_before_20261115_p9r15": "JF027_P9_R14_REVIEW149R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_e2cc9e60"
 }
