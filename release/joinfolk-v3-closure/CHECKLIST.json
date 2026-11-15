@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-15T22:51:21.000Z",
+  "updated_at": "2026-11-15T23:09:22.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35564,6 +35564,13 @@
           "status": "OPEN",
           "reason": "JF027-OPS-WEB-5: S-PW-R9b-a-ACCEPT recorded (step 0, Web 2e9fade); dashboard 2e9fade built in staging mode with the preview origins (a build without them refused rc 1) and deployed with the /map-tile function on the preview alias editor-v2.joinfolk-dashboard-live.pages.dev (9a19ca05; served bundle = built index-f96d551d.js; rollback a48ba19f; production d591e4e9 untouched); tile proxy served (accepts any caller: staging-only acceptance; rate-limit rule not possible for the pages.dev host); smoke semi_pro 8/8, Host 17/18 + 390 re-measure PASS, one OPSW5 draft created and binned; the public organizer page rows not met on preview.join-folk.com (stale 859aabda build, open); Lighthouse once 81/100/100. S-PW node -> DONE, pointer OWNER-WALK-DASH-3; track / global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged by this write; production touched: NO; PRODUCTION NOT_APPLIED for migrations 121–216e.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-5-20261116/TASK_RECORD_JF027_OPS_WEB_5.md"
+        },
+        {
+          "at": "2026-11-15T23:09:22.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-OPS-WEB-5 addendum (Owner decision OPS-WEB-5-PUBLIC-PREVIEW, chat 2026-11-16): web/ 2e9fade built with the staging env and the preview banner and deployed to joinfolk-web-preview (3b7e4642; served bundle = built on preview.join-folk.com; rollback cac7d092); the two public organizer rows and the REVIEW-145 rows 11/11 pass at 390 + 1280; production ids before = after (join-folk.com e7b07cf9, router 4f7385a1, joinfolk-web 36813b57, app.join-folk.com d591e4e9); S-PW node status updated, pointer OWNER-WALK-DASH-3 unchanged; pointers, checkpoint, task statuses, accepted heads and G6 unchanged; production touched: NO; PRODUCTION NOT_APPLIED for migrations 121–216e.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-5-20261116/addendum/TASK_RECORD_JF027_OPS_WEB_5_ADDENDUM.md"
         }
       ],
       "execution_subgates": [
@@ -56166,7 +56173,7 @@
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
         "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5",
-        "status": "DONE · OPS-WEB-5: editor-v2 preview alias (staging, origins preview.join-folk.com, /map-tile function) = 2e9fade (9a19ca05); app.join-folk.com unchanged (d591e4e9); public preview site still 859aabda (open); next: Owner walk 3 OWNER-WALK-DASH-3",
+        "status": "DONE · OPS-WEB-5 + addendum: editor-v2 preview alias (staging, origins preview.join-folk.com, /map-tile function) = 2e9fade (9a19ca05); public preview site preview.join-folk.com = 2e9fade (3b7e4642); join-folk.com / router / app.join-folk.com unchanged; next: Owner walk 3 OWNER-WALK-DASH-3",
         "pointer": "OWNER-WALK-DASH-3",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
@@ -57332,7 +57339,40 @@
         },
         "node_before_20261116_opsweb5": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept",
         "status_before_20261116_opsweb5": "ACCEPTED (Owner) · 2e9fade",
-        "pointer_before_20261116_opsweb5": "OPS-WEB-5"
+        "pointer_before_20261116_opsweb5": "OPS-WEB-5",
+        "ops-web-5-addendum": {
+          "at": "2026-11-15T23:09:22.000Z",
+          "date": "2026-11-15",
+          "packet": "JF027-OPS-WEB-5 addendum (operator; Owner decision in chat)",
+          "status": "DONE",
+          "decision": "OPS-WEB-5-PUBLIC-PREVIEW",
+          "owner_text": "Owner decision: deploy the public site (web/) at 2e9fade to the Pages project joinfolk-web-preview (preview.join-folk.com) with the staging env and the preview banner, exactly as OPS-WEB-1/2 did; production (join-folk.com, router pin) untouched; verify the served commit, re-run the two public organizer rows and the preview 11/11 checks; record as OPS-WEB-5 addendum (production deployment ids before = after)",
+          "rulings_file": "C:/dev/jf-briefs/RULINGS-20261116.md",
+          "rulings_file_sha256": "4C90BC359A7AC3538BF2C52BB8CB18CB6DF2EFDBF3B3959F40BACF7CCAA518DC",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-5-20261116/addendum/TASK_RECORD_JF027_OPS_WEB_5_ADDENDUM.md",
+          "record_sha256": "6759F37C0B6C1681704C81A5AD8D5342509EC6DC7B4EC179EDCCAA394497B70B",
+          "web_head": "2e9fade013fd3e77b9a011890b9f0e64d9b102af",
+          "build": "web npm ci / typecheck 0; tests 207/0/3 skipped; build:publish LEGAL GATE PASSED 21; VITE_ENV=preview (banner); staging ref 3, production ref 0; dist edits as OPS-WEB-1/2; main bundle index-BVdyhWo2.js e47e59fd09a9c88772cc66a35438622322505148329ac7784c13a1939cf72fa6",
+          "preview_deploy": {
+            "project": "joinfolk-web-preview",
+            "branch": "main",
+            "deployment": "3b7e4642-54ab-47ed-8d8e-75b3190eb08b",
+            "rollback": "cac7d092-23e7-4397-9072-174060f97b8a (859aabda)",
+            "served_bundle_equals_built": "yes on 3b7e4642.joinfolk-web-preview.pages.dev, joinfolk-web-preview.pages.dev, preview.join-folk.com"
+          },
+          "production_ids_before_equal_after": {
+            "joinfolk-web-live (join-folk.com)": "e7b07cf9-c488-48bc-8878-bca57c451c94",
+            "router joinfolk-public-router-v1": "4f7385a1-e252-4852-a928-3b54b02bcd44",
+            "joinfolk-web (router origin)": "36813b57-b6a9-47db-a7d4-75502678c237",
+            "joinfolk-dashboard-live (app.join-folk.com)": "d591e4e9-10e1-451d-ac49-dc51b9eb3bdf",
+            "joinfolk-dashboard": "097cef92-646b-46ea-9f71-0c838f49fa9d"
+          },
+          "checks": "curl 15/15 (3 hosts x 5 paths, noindex); the two public organizer rows PASS at 390 + 1280 (no Yayinda; Gecmis etkinlikler a visible section); REVIEW-145 rows 11/11 at both widths (W-01a by its definition head = base: /u/<test account> 200 ready on 2e9fade and 859aabda alike; the port's literal W-01a row failed: staging data changed, my port slip); total 34/34 by definition (32/34 literal); production-host requests aborted 26; writes 0",
+          "closes": "OPS-WEB-5 open item 1 (public preview site stale 859aabda)",
+          "production_touched": "NO",
+          "production_db": "PRODUCTION NOT_APPLIED for migrations 121–216e"
+        },
+        "status_before_20261116_opsweb5add": "DONE · OPS-WEB-5: editor-v2 preview alias (staging, origins preview.join-folk.com, /map-tile function) = 2e9fade (9a19ca05); app.join-folk.com unchanged (d591e4e9); public preview site still 859aabda (open); next: Owner walk 3 OWNER-WALK-DASH-3"
       },
       "p67_merge_20261022_p6_accept": {
         "node": "P67-MERGE +p67-merge +review-101 +p67-r1 +review-104 +p67-r2 +p67-accept",
@@ -164924,6 +164964,16 @@
       "change_request": "none",
       "authority": "JF027-OPS-WEB-5 operator session",
       "reason": "JF027-OPS-WEB-5: S-PW-R9b-a-ACCEPT recorded (step 0, Web 2e9fade); dashboard 2e9fade built in staging mode with the preview origins (a build without them refused rc 1) and deployed with the /map-tile function on the preview alias editor-v2.joinfolk-dashboard-live.pages.dev (9a19ca05; served bundle = built index-f96d551d.js; rollback a48ba19f; production d591e4e9 untouched); tile proxy served (accepts any caller: staging-only acceptance; rate-limit rule not possible for the pages.dev host); smoke semi_pro 8/8, Host 17/18 + 390 re-measure PASS, one OPSW5 draft created and binned; the public organizer page rows not met on preview.join-folk.com (stale 859aabda build, open); Lighthouse once 81/100/100. S-PW node -> DONE, pointer OWNER-WALK-DASH-3; track / global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged by this write; production touched: NO; PRODUCTION NOT_APPLIED for migrations 121–216e."
+    },
+    {
+      "at": "2026-11-15T23:09:22.000Z",
+      "kind": "JF027_OPS_WEB_5_ADDENDUM_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "Owner decision in chat, executed by the JF027-OPS-WEB-5 operator session",
+      "reason": "JF027-OPS-WEB-5 addendum (Owner decision OPS-WEB-5-PUBLIC-PREVIEW, chat 2026-11-16): web/ 2e9fade built with the staging env and the preview banner and deployed to joinfolk-web-preview (3b7e4642; served bundle = built on preview.join-folk.com; rollback cac7d092); the two public organizer rows and the REVIEW-145 rows 11/11 pass at 390 + 1280; production ids before = after (join-folk.com e7b07cf9, router 4f7385a1, joinfolk-web 36813b57, app.join-folk.com d591e4e9); S-PW node status updated, pointer OWNER-WALK-DASH-3 unchanged; pointers, checkpoint, task statuses, accepted heads and G6 unchanged; production touched: NO; PRODUCTION NOT_APPLIED for migrations 121–216e."
     }
   ],
   "delegated_decision_policy": {
@@ -190465,6 +190515,14 @@
       "track": "S",
       "note": "ops note, not an Owner decision",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-5-20261116/TASK_RECORD_JF027_OPS_WEB_5.md"
+    },
+    {
+      "id": "D-027-OPS-WEB-5-ADDENDUM",
+      "status": "DONE",
+      "at": "2026-11-15T23:09:22.000Z",
+      "track": "S",
+      "note": "Owner decision OPS-WEB-5-PUBLIC-PREVIEW executed (text in DECISIONS.md and RULINGS-20261116.md)",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-5-20261116/addendum/TASK_RECORD_JF027_OPS_WEB_5_ADDENDUM.md"
     }
   ],
   "scope_dispositions": [
@@ -301604,6 +301662,14 @@
       "kind": "OPS_RECORDED",
       "detail": "OPS-WEB-5 editor-v2 alias (staging, origins preview, /map-tile) -> 2e9fade; S-PW node pointer OWNER-WALK-DASH-3; checkpoint and pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-5-20261116/TASK_RECORD_JF027_OPS_WEB_5.md"
+    },
+    {
+      "at": "2026-11-15T23:09:22.000Z",
+      "previous": "JF027_P9_R15_REVIEW151_REPAIR_REQUIRED_P_344f38a6",
+      "current": "JF027_P9_R15_REVIEW151_REPAIR_REQUIRED_P_344f38a6",
+      "kind": "OPS_RECORDED",
+      "detail": "OPS-WEB-5 addendum: preview.join-folk.com -> 2e9fade (3b7e4642); production ids before = after; checkpoint and pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-5-20261116/addendum/TASK_RECORD_JF027_OPS_WEB_5_ADDENDUM.md"
     }
   ],
   "next_checkpoint": {
@@ -321032,5 +321098,6 @@
   "checkpoint_evidence_before_20261116_review151": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r15-20261115/TASK_RECORD_JF027_P9_R15.md",
   "updated_at_before_20261116_review151": "2026-11-15T22:22:23.000Z",
   "updated_at_before_20261116_spwr9baaccept": "2026-11-15T22:29:49.000Z",
-  "updated_at_before_20261116_opsweb5": "2026-11-15T22:35:55.000Z"
+  "updated_at_before_20261116_opsweb5": "2026-11-15T22:35:55.000Z",
+  "updated_at_before_20261116_opsweb5add": "2026-11-15T22:51:21.000Z"
 }

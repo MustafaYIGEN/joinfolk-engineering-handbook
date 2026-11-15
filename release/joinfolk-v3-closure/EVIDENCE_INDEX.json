@@ -88323,6 +88323,24 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "public preview site (joinfolk-web-preview) serves 859aabda - the public organizer page rows not met there (open); tile proxy accepts any caller (staging-only); no rate-limit rule possible for the pages.dev alias host; staging data holds production Storage URLs (OBS-OPSWEB2-1); PRODUCTION NOT_APPLIED for migrations 121–216e"
+    },
+    {
+      "evidence_id": "JF027-OPS-WEB-5-ADDENDUM-20261116",
+      "class": "OWNER_DECISION_RECORD+PREVIEW_DEPLOY_STAGING+SMOKE+PII_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-5-20261116/addendum/TASK_RECORD_JF027_OPS_WEB_5_ADDENDUM.md",
+      "sha256": "6759F37C0B6C1681704C81A5AD8D5342509EC6DC7B4EC179EDCCAA394497B70B",
+      "observed_at": "2026-11-15T23:09:22.000Z",
+      "status": "DONE",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "prod_state.sh before/after; build_web_preview.sh; cf.sh pages deploy (joinfolk-web-preview, main); smoke_curl_preview.sh; preview_public.mjs; w01a_parity.mjs; redact_handle.py; pii_scan.py; ledger_opsweb5_addendum.py (dry run first)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-WEB-5 addendum (Web web/ 2e9fade; staging otzfwilsiqrvbpcyahuv; joinfolk-web-preview / preview.join-folk.com)",
+      "files": {
+        "TASK_RECORD_JF027_OPS_WEB_5_ADDENDUM.md": "6759F37C0B6C1681704C81A5AD8D5342509EC6DC7B4EC179EDCCAA394497B70B",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "W-01a judged by its definition (head = base) because staging data changed since REVIEW-152; staging data holds production Storage URLs (OBS-OPSWEB2-1); PRODUCTION NOT_APPLIED for migrations 121–216e"
     }
   ],
   "source_references": [
@@ -88815,7 +88833,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R15_REVIEW151_REPAIR_REQUIRED_P_344f38a6",
-  "updated_at": "2026-11-15T22:51:21.000Z",
+  "updated_at": "2026-11-15T23:09:22.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89359,5 +89377,6 @@
   "updated_at_before_20261116_review152": "2026-11-15T21:24:37.000Z",
   "updated_at_before_20261116_review151": "2026-11-15T22:22:23.000Z",
   "execution_checkpoint_before_20261116_review151": "JF027_P9_R15_IMPLEMENTED_REVIEW_151_NEXT_P_344f38a6",
-  "updated_at_before_20261116_opsweb5": "2026-11-15T22:29:49.000Z"
+  "updated_at_before_20261116_opsweb5": "2026-11-15T22:29:49.000Z",
+  "updated_at_before_20261116_opsweb5add": "2026-11-15T22:51:21.000Z"
 }
