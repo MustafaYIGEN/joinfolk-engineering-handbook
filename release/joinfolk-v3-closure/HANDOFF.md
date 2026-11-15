@@ -7003,3 +7003,17 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Findings P1 0 / P2 0 / P3 1 (R150R1-01 cover video with a < 400 px frame shows the permission copy, pre-existing) / P4 5 (incl. R150R1-06 Lighthouse not reproducible here: sets -2/-3/-4/-9, pooled -2.5, A/A control -3).
 - S-PW node -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE, pointer S-PW-R9a-ACCEPT (Owner issues S-PW-R9a-ACCEPT -> OPS-WEB-4 staging-mode alias from 64285ee -> Owner walk 2). Track / global pointers, execution checkpoint, accepted heads, G6, task statuses unchanged. No Owner acceptance.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review150-r1-20261115/TASK_RECORD_JF027_REVIEW_150_R1.md (SHA-256 F76777D8B5076C25F88F73669C5ED9FEC79A84BC79BBCFF97CD31081DCC00BBA). PRODUCTION NOT_APPLIED for migrations 121–216e.
+
+# HANDOFF - JF-CLOSE-027 S-PW-R9a-ACCEPT recorded (S-PW track, Web; 2026-11-15; by OPS-WEB-4 step 0)
+
+- Owner accepted S-PW-R9a at Web spw-r9 64285ee (0a9caac + 18: S-PW-R9a 13, R9a-R1 5) on REVIEW-150-R1 PASS (P1 0 / P2 0 / P3 1 / P4 5).
+- Carried to S-PW-R9b (after P9-R15): RD-1..RD-4, TS-1 followers, TS-2 invitation UI, PV-1 draft token, GT-1 Atadıklarım (superseded by D-TASKS-7 task boards), CF-1 cap, BP-2 server half, F-1 map read for draft paint state, R150-04/-05 leftovers, REVIEW-148 P4s R148-13/-17/-18. D-AUTH-SIGNOUT-1 recorded (dashboard sign-out is global).
+- S-PW node -> ACCEPTED (Owner) · 64285ee, pointer OPS-WEB-4 (then Owner walk 2). G6, track / global pointers, execution checkpoint, task statuses unchanged. PRODUCTION NOT_APPLIED for migrations 121–216e.
+
+# HANDOFF - JF-CLOSE-027 OPS-WEB-4 DONE (S-PW track, Web; 2026-11-15)
+
+- S-PW-R9a-ACCEPT recorded at step 0 (Web spw-r9 64285ee; DECISIONS.md + C:/dev/jf-briefs/RULINGS-20261115.md; D-AUTH-SIGNOUT-1 recorded); G6 unchanged.
+- Dashboard 64285ee built in staging mode with the preview origins (a build without them refused rc 1) on the preview alias https://editor-v2.joinfolk-dashboard-live.pages.dev (deployment a48ba19f, rollback ee84c11f, noindex; served bundle index-5eabfcf3.js = built); app.join-folk.com unchanged (d591e4e9 before = after).
+- Smoke: semi_pro 8/8 (Etkinlikler + Mekânlar); Host: switcher organizer + Kişisel alan only, /workspace three blocks, Görevlerim scoped, Paylaş https://preview.join-folk.com/e/<id>, Önizle = preview iframe, one OPSW4 draft with the address search -> ⋯ › Sil -> bin; global sign-out proven (old tokens refused). Lighthouse once 80 / 100 / 100.
+- Next: Owner walk 2 C:/dev/jf-briefs/OWNER-WALK-DASH-2.md (SHA-256 6FE00A67700B999BB585CF06EAD7E5FDDA2377CD6D827BF070E7456F862E0C2A).
+- S-PW node -> DONE, pointer OWNER-WALK-DASH-2. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-4-20261115/TASK_RECORD_JF027_OPS_WEB_4.md (SHA-256 B7E9C42215C461879A0CBFAAFAE9710D155084E3E13D224519C5C9125686DB21). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–216e.
