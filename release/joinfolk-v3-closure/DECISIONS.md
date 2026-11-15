@@ -9731,3 +9731,9 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
 
 - Source: the same brief line as D-R147R3-RATINGS above (verbatim there).
 - Applied: test fixtures carry only the flags their scenario states; no helper copies flags (e.g. `ticketSales: true`) into every Event; each task record lists each fixture's flags (first: TASK_RECORD_JF027_D21_R4.md).
+
+## D-R150R1-SCOPE (Owner, 2026-11-15; REVIEW-150-R1 brief; S-PW track; recorded 2026-11-15T15:18:05.000Z by JF027-REVIEW-150-R1)
+
+- Source: C:/dev/jf-briefs/REVIEW-150-R1.md (SHA-256 01A6FDAF2B309F0B47EB018A4091A52ABF787A52D20110EBC70AE0E041997A65), verbatim:
+  > Owner rulings (record as **D-R150R1-SCOPE**): inherit everything REVIEW-150 passed that R1's 5 commits do not touch (list); **D-AUTH-SIGNOUT-1**: dashboard "Çıkış yap" = global sign-out (supersedes JF-AUTH-LOCK-001 for the dashboard) — accepted; the cover-dimensions fix outside the brief = accepted (declared); draft paint state read from browser storage until the F-1 map read is wired = R9b, not a finding; same-title/same-everything test drafts not distinguishable = test-data, not a finding; the two newly listed RPCs the guard found must be ones that exist on 216e and were already called before R9a (verify; a genuinely new write path = P2).
+- Applied by REVIEW-150-R1: REVIEW-150 rows not touched by R1 inherited (listed in the record) and spot-checked once each; D-AUTH-SIGNOUT-1 global sign-out verified with two sessions; the cover-dimensions fix (WALK-1) verified (width / height stored, Web publish 200); draft paint state from browser storage and identical same-title test drafts not rated; the two newly listed RPCs (get_public_platform_flags_v1, update_host_public_profile_v1) exist on 216e and were called since 2026-10-28, before R9a: no new write path. Verdict PASS. PRODUCTION NOT_APPLIED for migrations 121–216e.
