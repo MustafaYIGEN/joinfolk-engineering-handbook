@@ -9720,3 +9720,14 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
 - Source: the same brief and sentence, verbatim:
   > **D-SEATED-CAPACITY-1 §client amended**: until P9-R15 derives capacity server-side, the client sends a derived integer, never NULL.
 - Supersedes the "saved empty" client half of D-SEATED-CAPACITY-1 (2026-11-13) until P9-R15 derives the capacity server-side: a seated ticket type is saved with the derived integer (seats painted with the type + GA area capacities painted to it; nothing painted yet = the plan's sellable total), never NULL. PRODUCTION NOT_APPLIED for migrations 121–216e.
+
+## D-R147R3-RATINGS (Owner, 2026-11-15; D track, Mobile) (recorded 2026-11-15T11:34:27Z by JF027-D-21-R4 step 0)
+
+- Source: the Owner brief `C:\dev\jf-briefs\D-21-R4.md` (SHA-256 31F99AD2285EE024E23EF48A76DBCB9B88C8946008EBDB00A57B6FDB36D05F51), header line "Record at step 0", verbatim (both rulings are in this one line):
+  > Record at step 0: **D-R147R3-RATINGS** (R147R3-01/-02 P2 → this packet; OQ-R147R3-1 → the line is always shown to a non-attendee/non-team viewer when the Event has a memory wall, P3 → this packet; P4s recorded) and **D-FIXTURE-1**: test fixtures carry only the flags the scenario states; a helper that copies flags (e.g. `ticketSales: true`) into every Event is forbidden; the record lists each fixture's flags.
+- Applied: R147R3-01 (the gallery / voting module gate reads the one team definition; the scanner|manager list removed) and R147R3-02 (Event comments through 216's Event-comment RPCs) as P2 -> D-21-R4; OQ-R147R3-1 answered: the line "Bu anılar katılımcılara açık" is always shown to a non-attendee / non-team viewer when the Event has a memory wall (P3 -> D-21-R4); the P4 notes R147R3-N1..N6 recorded. PRODUCTION NOT_APPLIED for migrations 121-216e.
+
+## D-FIXTURE-1 (Owner, 2026-11-15; every track that plants fixtures) (recorded 2026-11-15T11:34:27Z by JF027-D-21-R4 step 0)
+
+- Source: the same brief line as D-R147R3-RATINGS above (verbatim there).
+- Applied: test fixtures carry only the flags their scenario states; no helper copies flags (e.g. `ticketSales: true`) into every Event; each task record lists each fixture's flags (first: TASK_RECORD_JF027_D21_R4.md).

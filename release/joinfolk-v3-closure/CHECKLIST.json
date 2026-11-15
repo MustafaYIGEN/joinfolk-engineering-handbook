@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-15T11:25:44.000Z",
+  "updated_at": "2026-11-15T14:13:33.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35487,6 +35487,13 @@
           "status": "OPEN",
           "reason": "S-PW-R9a-R1 implemented (repairs after REVIEW-150; Web spw-r9 64285ee7 = 9b0c4ff0 + 5 commits, not pushed; 0 sub-agents; staging 216e): R150-01 search_users_v2 called nowhere (2 call sites removed: StaffPage's picker -> PersonSearch, the latent api search; out of the allow-list; guard over all of src/ for the name and any RPC outside the allow-list -> +2 constant-named reads/writes listed, 229 names); R150-02 Üyeler 'Host üyelerinden ekle' / '@kullanıcıadı (Host üyesi olmalı)' / the invite sentence x4; R150-03 a seated ticket type is saved with the derived capacity (painted seats + GA places; nothing painted = the plan's sellable total incl. unmapped seats), never NULL, re-saved by the editor after each paint, 39 refusal codes keyed; sign-out global; R150-04 (semi_pro venue snapshot skipped) and R150-05 (place on same-title cards) done; walk fix WALK-1 (a Web cover stores its dimensions: Web publish no longer refused). New suite 15 (14/15 fail on 9b0c4ff); node 687/687, vitest 1253 / 0 / 11, tsc / builds 0; literal scan 0 x4; walks: StaffPage search 0 stranger rows, Üyeler copy, seated Event first type 4320 -> paint 240 -> 4320 -> published -> 1 seat best-available + hold as another account, second session revoked, semi_pro create clean; HAR search_users_v2 0; Lighthouse interleaved Δ -1; staging writes R9A1-* only, Events binned; PII clean; signed out (global); servers stopped; S-PW node IMPLEMENTED · awaiting review 150-R1, pointer REVIEW-150-R1; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–216e.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9a-r1-20261115/TASK_RECORD_JF027_S_PW_R9A_R1.md"
+        },
+        {
+          "at": "2026-11-15T14:13:33.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-21-R4: repairs after REVIEW-147-R3 (R147R3-01, R147R3-02, OQ-R147R3-1; D-FIXTURE-1 fixtures), d12-mobile d21 62f5529a (117594f + 1 commits, 0 sub-agents, not pushed; own local stack Platform e2cc9e60 = 216e C92C4394). Proof (counted once): unit components/d0/d21r4.test.mjs 5 rows (R147R3-01 social-Event team visibility, grep guard 0 hard-coded scanner|manager lists in gating code, door from can_scan / checkin_scan, R147R3-02 216 Event-comment RPCs, OQ-R147R3-1 line); 7 declared legacy test edits; fails-before d21r4 rows of 62f5529 on 117594f 5/5 fail (the grep guard lists 7 hits); device rows APK apk_d21_62f5529 (bd73a669) on an own 216e stack, API 36 + API 31: photo / Anilar matrix 77/77 cells per API (social Host Event SOC + invite-only personal Event PER x attendee, Gorevli, task assignee, helper outside the audience, Host, stranger); door 4/4 per API; stranger's public Event comment sent + re-listed, HOST_BLOCKED reason, HAR 216 names (memory-wall 0); reseal 10 + spot 5 per API; dark 5 per API; suite 1702/1702 (fresh clone, frozen install); ESLint per-file growth 0 (vs 117594f 27 files, vs a7d962f 220 files); tsc 0 + 0; export 0 (publish v4 1 / v3 0); locales 4/4 (6202 keys each, +0); emoji added lines 117594f..62f5529: emoji 0, Alert.alert 0, TODO(21x) 0, hex 0; theme 5 changed surfaces dark per API; light = the row captures. Items: R147R3-01 (0 hard-coded role lists in gating code; Anilar / voting visibility from the one team answer; Tara from the server), R147R3-02 (list / create / delete_event_comment_v1), OQ-R147R3-1 (the line for every viewer outside the memory audience); fixtures per D-FIXTURE-1 listed with their flags. stack removed (docker rm -v; 0 d21 containers / volumes), gateway down, emulators stopped; C:/dev/jf-d21r4/{plat,fb,d21} and C:/jfb/d21_62f5529 kept for the Owner. 5 declared deviations, OQ-D21R4-1..6. New node D +d-21-r4, IMPLEMENTED · D-21-R4 (repairs after REVIEW-147-R3): R147R3-01 one team answer for Anılar / voting (0 hard-coded role lists in gating code; Tara from the server), R147R3-02 Event comments via 216 list / create / delete_event_comment_v1, OQ-R147R3-1 line; matrix 77/77 per API on an own 216e stack · awaiting REVIEW-147-R4, pointer REVIEW-147-R4; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-216e.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d21-r4-20261115/TASK_RECORD_JF027_D21_R4.md"
         }
       ],
       "execution_subgates": [
@@ -78307,6 +78314,61 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–216e"
+      },
+      "d_21_r4_20261115_d_21_r4": {
+        "at": "2026-11-15T14:13:33.000Z",
+        "date": "2026-11-15",
+        "packet": "JF027-D-21-R4 (D track, implementer, Mobile; repairs after REVIEW-147-R3; first mobile packet on the 216e stack)",
+        "node": "D +d-21-r4",
+        "status": "IMPLEMENTED · D-21-R4 (repairs after REVIEW-147-R3): R147R3-01 one team answer for Anılar / voting (0 hard-coded role lists in gating code; Tara from the server), R147R3-02 Event comments via 216 list / create / delete_event_comment_v1, OQ-R147R3-1 line; matrix 77/77 per API on an own 216e stack · awaiting REVIEW-147-R4",
+        "pointer": "REVIEW-147-R4",
+        "implementer": "one AI implementer, 0 sub-agents",
+        "brief": "C:/dev/jf-briefs/D-21-R4.md (sha256 31F99AD2285EE024E23EF48A76DBCB9B88C8946008EBDB00A57B6FDB36D05F51)",
+        "rulings": "D-UNATTENDED-1; D-21 .. D-21-R3 binding; step 0 (D-R147R3-RATINGS and D-FIXTURE-1 recorded in DECISIONS.md); P9-R14-ACCEPT (216e stack); D-MACHINE-IDLE-3 / -4; D-WORLD-1; D-STACK-SECRETS-1; D-DEVICE-GPU-1 / -2",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d21",
+          "base": "117594f (the D-21-R3 head reviewed by REVIEW-147-R3)",
+          "head": "62f5529a40f34e5687a2fe2eccc3be4e2ef8153b",
+          "commits": [
+            "D21R4-REPAIRS 62f5529a40f34e5687a2fe2eccc3be4e2ef8153b"
+          ],
+          "pushed": false,
+          "history_rewrite": "none"
+        },
+        "platform": "none changed (own d21-* stack: Platform e2cc9e60 216e pin EQUAL, chain #45..#221 177/0/0, world w221 + P9-R14 test-accounts seed (idempotent) + plants logs/PLANTS_D21R4.txt with the flags of each fixture (D-FIXTURE-1); secrets generated at runtime outside the evidence; staging never targeted)",
+        "proof": {
+          "unit": "components/d0/d21r4.test.mjs 5 rows (R147R3-01 social-Event team visibility, grep guard 0 hard-coded scanner|manager lists in gating code, door from can_scan / checkin_scan, R147R3-02 216 Event-comment RPCs, OQ-R147R3-1 line); 7 declared legacy test edits",
+          "fails_before": "d21r4 rows of 62f5529 on 117594f 5/5 fail (the grep guard lists 7 hits)",
+          "device_rows": "APK apk_d21_62f5529 (bd73a669) on an own 216e stack, API 36 + API 31: photo / Anilar matrix 77/77 cells per API (social Host Event SOC + invite-only personal Event PER x attendee, Gorevli, task assignee, helper outside the audience, Host, stranger); door 4/4 per API; stranger's public Event comment sent + re-listed, HOST_BLOCKED reason, HAR 216 names (memory-wall 0); reseal 10 + spot 5 per API; dark 5 per API",
+          "suite": "1702/1702 (fresh clone, frozen install)",
+          "eslint": "per-file growth 0 (vs 117594f 27 files, vs a7d962f 220 files); tsc 0 + 0; export 0 (publish v4 1 / v3 0)",
+          "locales": "4/4 (6202 keys each, +0)",
+          "emoji_grep": "added lines 117594f..62f5529: emoji 0, Alert.alert 0, TODO(21x) 0, hex 0",
+          "theme": "5 changed surfaces dark per API; light = the row captures",
+          "items": "R147R3-01 (0 hard-coded role lists in gating code; Anilar / voting visibility from the one team answer; Tara from the server), R147R3-02 (list / create / delete_event_comment_v1), OQ-R147R3-1 (the line for every viewer outside the memory audience); fixtures per D-FIXTURE-1 listed with their flags",
+          "cleanup": "stack removed (docker rm -v; 0 d21 containers / volumes), gateway down, emulators stopped; C:/dev/jf-d21r4/{plat,fb,d21} and C:/jfb/d21_62f5529 kept for the Owner"
+        },
+        "dependencies_added": "none",
+        "open_questions": [
+          "OQ-D21R4-1",
+          "OQ-D21R4-2",
+          "OQ-D21R4-3",
+          "OQ-D21R4-4",
+          "OQ-D21R4-5",
+          "OQ-D21R4-6"
+        ],
+        "declared_deviations": 5,
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d21-r4-20261115/TASK_RECORD_JF027_D21_R4.md",
+        "record_sha256": "D4C08CCDCB1A332C143063F88D4032D995D6AED6BEF6F0B5AE84E11EE95E8710",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d21-r4-20261115/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "D-21 .. D-21-R4 -> REVIEW-147-R4 -> D-21-ACCEPT -> BUILD-42",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-216e"
       }
     },
     {
@@ -163777,6 +163839,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-PW-R9a-R1 brief 2026-11-15; 0 sub-agents)",
       "reason": "S-PW-R9a-R1 implemented (repairs after REVIEW-150; Web spw-r9 64285ee7 = 9b0c4ff0 + 5 commits, not pushed; 0 sub-agents; staging 216e): R150-01 search_users_v2 called nowhere (2 call sites removed: StaffPage's picker -> PersonSearch, the latent api search; out of the allow-list; guard over all of src/ for the name and any RPC outside the allow-list -> +2 constant-named reads/writes listed, 229 names); R150-02 Üyeler 'Host üyelerinden ekle' / '@kullanıcıadı (Host üyesi olmalı)' / the invite sentence x4; R150-03 a seated ticket type is saved with the derived capacity (painted seats + GA places; nothing painted = the plan's sellable total incl. unmapped seats), never NULL, re-saved by the editor after each paint, 39 refusal codes keyed; sign-out global; R150-04 (semi_pro venue snapshot skipped) and R150-05 (place on same-title cards) done; walk fix WALK-1 (a Web cover stores its dimensions: Web publish no longer refused). New suite 15 (14/15 fail on 9b0c4ff); node 687/687, vitest 1253 / 0 / 11, tsc / builds 0; literal scan 0 x4; walks: StaffPage search 0 stranger rows, Üyeler copy, seated Event first type 4320 -> paint 240 -> 4320 -> published -> 1 seat best-available + hold as another account, second session revoked, semi_pro create clean; HAR search_users_v2 0; Lighthouse interleaved Δ -1; staging writes R9A1-* only, Events binned; PII clean; signed out (global); servers stopped; S-PW node IMPLEMENTED · awaiting review 150-R1, pointer REVIEW-150-R1; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–216e."
+    },
+    {
+      "at": "2026-11-15T14:13:33.000Z",
+      "kind": "JF027_D21R4_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-21-R4 brief; 0 sub-agents)",
+      "reason": "JF027-D-21-R4: repairs after REVIEW-147-R3 (R147R3-01, R147R3-02, OQ-R147R3-1; D-FIXTURE-1 fixtures), d12-mobile d21 62f5529a (117594f + 1 commits, 0 sub-agents, not pushed; own local stack Platform e2cc9e60 = 216e C92C4394). Proof (counted once): unit components/d0/d21r4.test.mjs 5 rows (R147R3-01 social-Event team visibility, grep guard 0 hard-coded scanner|manager lists in gating code, door from can_scan / checkin_scan, R147R3-02 216 Event-comment RPCs, OQ-R147R3-1 line); 7 declared legacy test edits; fails-before d21r4 rows of 62f5529 on 117594f 5/5 fail (the grep guard lists 7 hits); device rows APK apk_d21_62f5529 (bd73a669) on an own 216e stack, API 36 + API 31: photo / Anilar matrix 77/77 cells per API (social Host Event SOC + invite-only personal Event PER x attendee, Gorevli, task assignee, helper outside the audience, Host, stranger); door 4/4 per API; stranger's public Event comment sent + re-listed, HOST_BLOCKED reason, HAR 216 names (memory-wall 0); reseal 10 + spot 5 per API; dark 5 per API; suite 1702/1702 (fresh clone, frozen install); ESLint per-file growth 0 (vs 117594f 27 files, vs a7d962f 220 files); tsc 0 + 0; export 0 (publish v4 1 / v3 0); locales 4/4 (6202 keys each, +0); emoji added lines 117594f..62f5529: emoji 0, Alert.alert 0, TODO(21x) 0, hex 0; theme 5 changed surfaces dark per API; light = the row captures. Items: R147R3-01 (0 hard-coded role lists in gating code; Anilar / voting visibility from the one team answer; Tara from the server), R147R3-02 (list / create / delete_event_comment_v1), OQ-R147R3-1 (the line for every viewer outside the memory audience); fixtures per D-FIXTURE-1 listed with their flags. stack removed (docker rm -v; 0 d21 containers / volumes), gateway down, emulators stopped; C:/dev/jf-d21r4/{plat,fb,d21} and C:/jfb/d21_62f5529 kept for the Owner. 5 declared deviations, OQ-D21R4-1..6. New node D +d-21-r4, IMPLEMENTED · D-21-R4 (repairs after REVIEW-147-R3): R147R3-01 one team answer for Anılar / voting (0 hard-coded role lists in gating code; Tara from the server), R147R3-02 Event comments via 216 list / create / delete_event_comment_v1, OQ-R147R3-1 line; matrix 77/77 per API on an own 216e stack · awaiting REVIEW-147-R4, pointer REVIEW-147-R4; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-216e."
     }
   ],
   "delegated_decision_policy": {
@@ -300167,6 +300239,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "S-PW-R9a-R1 (Web spw-r9 64285ee7, IMPLEMENTED · awaiting review 150-R1; S-PW node pointer REVIEW-150-R1); the accepted Web head, execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9a-r1-20261115/TASK_RECORD_JF027_S_PW_R9A_R1.md"
+    },
+    {
+      "at": "2026-11-15T14:13:33.000Z",
+      "previous": "JF027_P9_R14_REVIEW149R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_e2cc9e60",
+      "current": "JF027_P9_R14_REVIEW149R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_e2cc9e60",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-21-R4 implemented (d12-mobile d21 62f5529a; IMPLEMENTED · D-21-R4 (repairs after REVIEW-147-R3): R147R3-01 one team answer for Anılar / voting (0 hard-coded role lists in gating code; Tara from the server), R147R3-02 Event comments via 216 list / create / delete_event_comment_v1, OQ-R147R3-1 line; matrix 77/77 per API on an own 216e stack · awaiting REVIEW-147-R4; node pointer REVIEW-147-R4); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d21-r4-20261115/TASK_RECORD_JF027_D21_R4.md"
     }
   ],
   "next_checkpoint": {
@@ -319580,5 +319660,6 @@
   "updated_at_before_20261114_d_21_r3": "2026-11-14T19:13:21.000Z",
   "updated_at_before_20261115_review150": "2026-11-14T23:25:14.000Z",
   "updated_at_before_20261115_review_147_r3": "2026-11-15T01:07:14.000Z",
-  "updated_at_before_20261115_spwr9ar1": "2026-11-15T10:18:35.000Z"
+  "updated_at_before_20261115_spwr9ar1": "2026-11-15T10:18:35.000Z",
+  "updated_at_before_20261115_d_21_r4": "2026-11-15T11:25:44.000Z"
 }
