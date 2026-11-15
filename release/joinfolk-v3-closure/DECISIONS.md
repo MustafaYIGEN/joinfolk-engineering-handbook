@@ -9765,3 +9765,9 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
   > Owner addition: R147R4-N1 (Host-blocked user must not comment on the Host's own photo) and R147R4-N2 (votes read leaks attendee photo id + count to strangers) are in scope, stage E
 
 - Implemented in migration 217 (P9-R15 stages A-F) plus tests; 216 / 216a / 216b / 216c / 216d / 216e stay byte-identical; 217 removes no 216b shim and revokes no location column (218, D-GATE-2). PRODUCTION NOT_APPLIED for migrations 121–217.
+
+## D-R152-SCOPE (Owner, 2026-11-16; REVIEW-152 brief; S-PW track; recorded 2026-11-15T22:22:23.000Z by JF027-REVIEW-152)
+
+- Source: C:/dev/jf-briefs/REVIEW-152.md (SHA-256 DB1C2C90D3C46967BDD403D65C77BF358DC15EA06863FCAA98433D6B70D4FE58), verbatim:
+  > Owner rulings for this review (record as **D-R152-SCOPE**): content limits enforced at the server's 2000/500/200 until 217 lands = accepted (verify the counters show the enforced limit, not the ruled one); **map tiles**: the same-origin `/map-tile` proxy is accepted for staging only — verify no third-party host is contacted by the browser (HAR), note that production needs a licensed provider (Google Maps Platform static) via OPS; dual write of the ticket limit (old column + 216 RPC) accepted until 218; the Mesajlar screenshot not retaken = P4; R9B-Map cancelled instead of binned = fine.
+- Applied by REVIEW-152: counters verified at the enforced 2000 / 500 / 200 (title 80); the browser contacted no third-party tile host (tiles only from the page origin /map-tile; production provider via OPS noted); the ticket-limit dual write (set_event_ticket_limit_v1 + events column) not rated; the Mesajlar screenshot rated P4 (R152-09); R9B-Map cancelled not rated. Verdict PASS. PRODUCTION NOT_APPLIED for migrations 121–216e.

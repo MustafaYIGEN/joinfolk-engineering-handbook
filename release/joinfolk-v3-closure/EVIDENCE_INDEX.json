@@ -88264,6 +88264,27 @@
         "BRIDGE_P9_R15.txt": "the bridge, kept in the evidence folder"
       },
       "limitations": "implementer self-check by a fresh implementer session (D-SESSION-ROLE-1; review 151 is another session); local disposable containers only (p9r15-db 127.0.0.1:59681, p9r15-chain 127.0.0.1:59682, fresh for the proof); the battery a declared list of 76 suites; no Edge Function changed; no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–217"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW152-20261116",
+      "class": "INDEPENDENT_REVIEW+INTEGRITY+BUILDS_TESTS+STAGING_BUILD_REFUSAL+FAIL_BEFORE+GUARD_SCOPE+ALLOW_LIST_DIFF+LIVE_RPC_EXISTENCE+LITERAL_SCAN_4_LOCALES+HAR+THIRD_PARTY_HOSTS+ADDRESS_MAP+AUTOSAVE_LEAVE_GUARD+CONTENT_LIMITS+TICKET_LIMIT_216E+SEAT_MODE_LOCK+ROLE_LIMIT+PEOPLE_SEARCH+LAYOUT_GAPS+390+LIGHT+PUBLIC_SITE+CARRIED_P4S+T2_T4_T6+LIGHTHOUSE_INTERLEAVED+PII_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review152-20261116/TASK_RECORD_JF027_REVIEW_152.md",
+      "sha256": "98F9A3F5CCE4FCEDFD4FA57E0A0EE724ACE07472C313330FE34DC64438617A6E",
+      "observed_at": "2026-11-15T22:22:23.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/gate.sh (head LF clone); fails-before on a 64285ee LF clone; r152_auth.mjs + __r152_frame.html (by-hand walks in Claude in Chrome, R152-* on staging 216e, Host + semi_pro); r152_buyer.mjs (216e limit / orders); r152_lang_scan.js (literal scan + network audit); r152_public.mjs + edge_server.mjs (public regression); r152_lighthouse_interleaved.mjs (dash + public); pii_scan.mjs; ledger_review152.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-152 of JF027-S-PW-R9b-a (Web spw-web spw-r9 2e9fade0)",
+      "verdict": "PASS",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_152.md": "98F9A3F5CCE4FCEDFD4FA57E0A0EE724ACE07472C313330FE34DC64438617A6E",
+        "FINDINGS_152.md": "29DEDA2060DC678684833F1C8FDFFB7ACB48BA50C21BA7C05063ACD8D443AC46",
+        "VERDICT_R152.json": "28F7CBB5EC5D02F2649F719E7966B1ACA587C4434CB628AC8BE1245321490D99",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "walks by hand in Claude in Chrome in a fixed-width frame; HAR in parts (DEV-R152-6); StaffPage picker not re-walked (same PersonSearch component, guarded by the R150-01 suite); a venue with a poster not walkable; PRODUCTION NOT_APPLIED for migrations 121–216e"
     }
   ],
   "source_references": [
@@ -88756,7 +88777,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R15_IMPLEMENTED_REVIEW_151_NEXT_P_344f38a6",
-  "updated_at": "2026-11-15T21:24:37.000Z",
+  "updated_at": "2026-11-15T22:22:23.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89296,5 +89317,6 @@
   "updated_at_before_20261115_review_147_r4": "2026-11-15T15:48:21.000Z",
   "updated_at_before_20261115_spwr9ba": "2026-11-15T19:12:08.000Z",
   "updated_at_before_20261115_p9r15": "2026-11-15T20:46:53.000Z",
-  "execution_checkpoint_before_20261115_p9r15": "JF027_P9_R14_REVIEW149R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_e2cc9e60"
+  "execution_checkpoint_before_20261115_p9r15": "JF027_P9_R14_REVIEW149R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_e2cc9e60",
+  "updated_at_before_20261116_review152": "2026-11-15T21:24:37.000Z"
 }
