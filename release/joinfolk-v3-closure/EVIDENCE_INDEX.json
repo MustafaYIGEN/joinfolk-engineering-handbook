@@ -88205,6 +88205,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "Ops console only on ops.join-folk.com / localhost (alias refuses the Ops origin; not re-walked, note only); staging data holds production Storage URLs (OBS-OPSWEB2-1); PRODUCTION NOT_APPLIED for migrations 121–216e"
+    },
+    {
+      "evidence_id": "EV-JF027-REVIEW-147-R4-20261115",
+      "class": "INDEPENDENT_REVIEW_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review147-r4-20261115/TASK_RECORD_JF027_REVIEW_147_R4.md",
+      "sha256": "9EF70D95EBC863A871D55BC47F0C9A60B1371D7E308C35B73121076042EDA7A7",
+      "observed_at": "2026-11-15T19:12:08.000Z",
+      "status": "REVIEWED_PASS",
+      "track": "REVIEW",
+      "task": "JF-CLOSE-027",
+      "command": "review147-r4-20261115/scripts: port of the D-21-R4 rig (logs/RIG_PORT_R147R4.txt), build_r147r4_apk.sh, repro_run_r147r4.sh, repro_proof_r147r4.py, apk_compare_r147r4.py, static_r147r4.sh, greps_r147r4.py, stack/* + world/* (ported), world/plants_r147r4.py + new_event_r147r4.sql + plant_owner1_r147r4.py, rows_r147r4.sh, rows2_r147r4.sh, gw_stranger_r147r4.py, reseal_spot_r147r4.sh, persona_switch_d21r1.sh, coldswipe_d21r2.sh, pinch_r147.py + tapacc_r147.py, dark_r147r4.sh, align216_r147r4.sh, redact_codes_r147r4.py, pii_scrub_d21r4.py (ported), ledger_r147r4.py",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-147-R4 (Mobile d12-mobile d21 62f5529a = 117594f + 1 commit)",
+      "verdict": "PASS",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_147_R4.md": "9EF70D95EBC863A871D55BC47F0C9A60B1371D7E308C35B73121076042EDA7A7",
+        "FINDINGS_147R4.md": "CDBC5FFC115A11275465D99D4E52429970FC55D2DD9A757076E2325D5B4FD6D9",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "device rows on the reviewer APK (cccebf44; bundle = the implementer bundle except the anon key) against an own 216e stack; API 31 on SwiftShader (cold-swipe / persona rig losses excluded); the matrix Event-comment cell from the server per viewer (device Event-comment rows on Moda Sahili); helpers via Create published on API 36 only; fixture SQL where no client path exists (PLANTS_R147R4.txt)"
     }
   ],
   "source_references": [
@@ -88697,7 +88717,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R14_REVIEW149R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_e2cc9e60",
-  "updated_at": "2026-11-15T15:48:21.000Z",
+  "updated_at": "2026-11-15T19:12:08.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89233,5 +89253,6 @@
   "updated_at_before_20261115_spwr9ar1": "2026-11-15T10:18:35.000Z",
   "updated_at_before_20261115_d_21_r4": "2026-11-15T11:25:44.000Z",
   "updated_at_before_20261115_review150r1": "2026-11-15T14:13:33.000Z",
-  "updated_at_before_20261115_opsweb4": "2026-11-15T15:18:05.000Z"
+  "updated_at_before_20261115_opsweb4": "2026-11-15T15:18:05.000Z",
+  "updated_at_before_20261115_review_147_r4": "2026-11-15T15:48:21.000Z"
 }

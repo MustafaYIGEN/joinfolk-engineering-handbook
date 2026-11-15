@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-15T15:48:21.000Z",
+  "updated_at": "2026-11-15T19:12:08.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35515,6 +35515,13 @@
           "status": "OPEN",
           "reason": "JF027-OPS-WEB-4: S-PW-R9a-ACCEPT recorded (step 0, Web 64285ee); dashboard 64285ee built in staging mode with the preview origins (a build without them refused rc 1) on the preview alias editor-v2.joinfolk-dashboard-live.pages.dev (a48ba19f; served bundle = built index-5eabfcf3.js; rollback ee84c11f; production d591e4e9 untouched); smoke semi_pro 8/8, Host 17/18 + 9/9 (the one FAIL a script timing, re-run PASS), one OPSW4 draft created and binned; Lighthouse once 80/100/100. S-PW node -> DONE, pointer OWNER-WALK-DASH-2; track / global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged by this write; production touched: NO; PRODUCTION NOT_APPLIED for migrations 121–216e.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-4-20261115/TASK_RECORD_JF027_OPS_WEB_4.md"
+        },
+        {
+          "at": "2026-11-15T19:12:08.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-REVIEW-147-R4: independent re-review of D-21 after D-21-R4, Mobile d12-mobile d21 62f5529a (117594f + 1 commit; 0 sub-agents; own 216e stack Platform e2cc9e60 = C92C4394, own world w1475, own APK C:/jfb/review147r4_62f5529.apk cccebf44 (own anon key; reproduction proof PASS: own bundle reproduced 0 bytes off, token-swapped JS = implementer bundle 0069f2b2 except the 40 Hermes stamp bytes; implementer APK bd73a669)). Proof: suite 1702/1702 (fresh clone of 62f5529, 129 files); fails-before d21r4.test.mjs 5/5 fail on 117594f (incl. the grep guard), 5/5 pass on the head; the 7 edited legacy tests read one by one: 7/7 still assert behaviour; static tsc 0+0; export 0 (publish v4 1 / v3 0); ESLint per-file growth 0 (27 files); locales 4/4 (6202, +0); Alert.alert 0, hex 0, emoji 0 in added lines; greps own grep over app lib components screens hooks: .in(\"role\" 0; scanner/manager literals classified, gating code for the Event team / Anilar / voting / Tara 0; memory-wall comment RPCs from Event-comment surfaces 0; create/list/delete_event_comment_v1 present; client feed photo filter 0; device matrix 88/88 cells per API (SOC4 social public Host Event + PER4 invite-only personal; own fixtures, D-FIXTURE-1 flags read back); stranger: Host photo + line, 0 attendee media URLs on the wire; NOG4 (memory wall off) no card / no line; Tara: scanner line + card, Gorevli neither, Host-wide staff with scan line; Event comments: stranger posts + listed + deleted, no heart, HOST_BLOCKED, HAR 216 names only / memory-wall 0; inherited: seat limit 4/4, composer codes, staff line, nudge, voting close -> winner, helpers via Create, Yonetici limits, re-sign, pinch 20/20, cold swipe 10 + 11 (rig excluded), persona x10, reseal 10 + spot 10, dark/light 5/5 - all pass both APIs; 216a areas calm with the flag off. Findings P1 0 / P2 0 / P3 0 / P4 7 (N1 Host-blocked user may comment on the Host's own photo - P9; N2 votes read names an attendee photo id - P9-R15; N3 gallery key absent = memory wall on; N4 staff card legacy live->scan role rule agrees with the server; N5 unmounted memory-wall comment components; N6 seat picker qty 2 with 1 left; N7 winner badge while voting open - inherited rule). Verdict PASS -> D-21-ACCEPT (Owner); 8 declared deviations; OBS-R147R4-GPU-1 (API 36 AVD hung once, restarted per D-DEVICE-GPU-2; API 31 0). D-R147R4-SCOPE appended to DECISIONS.md. Every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-216e.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review147-r4-20261115/TASK_RECORD_JF027_REVIEW_147_R4.md"
         }
       ],
       "execution_subgates": [
@@ -78615,6 +78622,55 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–216e"
+      },
+      "review_147_r4_20261115_review_147_r4": {
+        "at": "2026-11-15T19:12:08.000Z",
+        "date": "2026-11-15",
+        "packet": "JF027-REVIEW-147-R4 (REVIEW track, independent, Mobile; re-review of D-21 after D-21-R4 on the 216e stack; the D-21-ACCEPT gate)",
+        "node": "REVIEW +review-147-r4",
+        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE · PASS (REVIEW-147-R4: P1 0 · P2 0 · P3 0 · P4 7; R147R3-01 the Event team sees Anilar / the voting on a social Event and Tara is the server answer, R147R3-02 Event comments through the 216 Event-comment RPCs, OQ-R147R3-1 the stranger line - fixed and proven on both APIs with own fixtures (D-FIXTURE-1); inherited spot checks and the 216a flag-off areas pass)",
+        "pointer": "D-21-ACCEPT",
+        "reviewer": "one AI reviewer, 0 sub-agents, not the author of D-21 .. D-21-R4 (D-SESSION-ROLE-1)",
+        "brief": "C:/dev/jf-briefs/REVIEW-147-R4.md (sha256 17FD5DA36B57BA81F92E6CCAB2ED52D0E9D534AC2A3AE27799C1E6D058F28128)",
+        "rulings": "D-UNATTENDED-1; D-SESSION-ROLE-1; D-MACHINE-IDLE-3; D-DEVICE-GPU-2; D-WORLD-1; D-EVIDENCE-PII-1/-2; D-STACK-SECRETS-1; D-FIXTURE-1; D-R147R4-SCOPE (brief; appended to DECISIONS.md by this write); P9-R14-ACCEPT (216e stack); D-PHOTO-VIS-1; D-COMMENTS-1; D-R147R3-RATINGS",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d21",
+          "base": "117594f (the head REVIEW-147-R3 reviewed)",
+          "head": "62f5529a40f34e5687a2fe2eccc3be4e2ef8153b",
+          "commits": [
+            "D21R4-REPAIRS 62f5529a40f34e5687a2fe2eccc3be4e2ef8153b"
+          ],
+          "pushed": false,
+          "history_rewrite": "none"
+        },
+        "platform": "none changed (own r147r4-* stack: Platform e2cc9e60, 216e pin C92C4394 EQUAL, chain #45..#221 177/0/0, world w1475 + P9-R14 test-accounts seed (idempotent) + plants logs/PLANTS_R147R4.txt; removed with volumes; staging / production never targeted)",
+        "proof": {
+          "own_apk": "C:/jfb/review147r4_62f5529.apk cccebf44 (own anon key; reproduction proof PASS: own bundle reproduced 0 bytes off, token-swapped JS = implementer bundle 0069f2b2 except the 40 Hermes stamp bytes; implementer APK bd73a669)",
+          "suite": "1702/1702 (fresh clone of 62f5529, 129 files)",
+          "fails_before": "d21r4.test.mjs 5/5 fail on 117594f (incl. the grep guard), 5/5 pass on the head; the 7 edited legacy tests read one by one: 7/7 still assert behaviour",
+          "static": "tsc 0+0; export 0 (publish v4 1 / v3 0); ESLint per-file growth 0 (27 files); locales 4/4 (6202, +0); Alert.alert 0, hex 0, emoji 0 in added lines",
+          "grep_audit": "own grep over app lib components screens hooks: .in(\"role\" 0; scanner/manager literals classified, gating code for the Event team / Anilar / voting / Tara 0; memory-wall comment RPCs from Event-comment surfaces 0; create/list/delete_event_comment_v1 present; client feed photo filter 0",
+          "device_rows": "matrix 88/88 cells per API (SOC4 social public Host Event + PER4 invite-only personal; own fixtures, D-FIXTURE-1 flags read back); stranger: Host photo + line, 0 attendee media URLs on the wire; NOG4 (memory wall off) no card / no line; Tara: scanner line + card, Gorevli neither, Host-wide staff with scan line; Event comments: stranger posts + listed + deleted, no heart, HOST_BLOCKED, HAR 216 names only / memory-wall 0; inherited: seat limit 4/4, composer codes, staff line, nudge, voting close -> winner, helpers via Create, Yonetici limits, re-sign, pinch 20/20, cold swipe 10 + 11 (rig excluded), persona x10, reseal 10 + spot 10, dark/light 5/5 - all pass both APIs; 216a areas calm with the flag off",
+          "findings": "P1 0 / P2 0 / P3 0 / P4 7 (N1 Host-blocked user may comment on the Host's own photo - P9; N2 votes read names an attendee photo id - P9-R15; N3 gallery key absent = memory wall on; N4 staff card legacy live->scan role rule agrees with the server; N5 unmounted memory-wall comment components; N6 seat picker qty 2 with 1 left; N7 winner badge while voting open - inherited rule)"
+        },
+        "dependencies_added": "none",
+        "open_questions": [
+          "OQ-R147R4-1",
+          "OQ-R147R4-2"
+        ],
+        "declared_deviations": 8,
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review147-r4-20261115/TASK_RECORD_JF027_REVIEW_147_R4.md",
+        "record_sha256": "9EF70D95EBC863A871D55BC47F0C9A60B1371D7E308C35B73121076042EDA7A7",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review147-r4-20261115/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "D-21 .. D-21-R4 -> REVIEW-147-R4 PASS -> D-21-ACCEPT (Owner) -> D-22 -> BUILD-42 (after Packet C)",
+        "findings": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review147-r4-20261115/FINDINGS_147R4.md",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED (the Owner issues D-21-ACCEPT)",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-216e"
       }
     },
     {
@@ -164125,6 +164181,16 @@
       "change_request": "none",
       "authority": "JF027-OPS-WEB-4 operator session",
       "reason": "JF027-OPS-WEB-4: S-PW-R9a-ACCEPT recorded (step 0, Web 64285ee); dashboard 64285ee built in staging mode with the preview origins (a build without them refused rc 1) on the preview alias editor-v2.joinfolk-dashboard-live.pages.dev (a48ba19f; served bundle = built index-5eabfcf3.js; rollback ee84c11f; production d591e4e9 untouched); smoke semi_pro 8/8, Host 17/18 + 9/9 (the one FAIL a script timing, re-run PASS), one OPSW4 draft created and binned; Lighthouse once 80/100/100. S-PW node -> DONE, pointer OWNER-WALK-DASH-2; track / global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged by this write; production touched: NO; PRODUCTION NOT_APPLIED for migrations 121–216e."
+    },
+    {
+      "at": "2026-11-15T19:12:08.000Z",
+      "kind": "JF027_REVIEW_147_R4_PASS",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "INDEPENDENT REVIEWER (REVIEW-147-R4 brief; 0 sub-agents)",
+      "reason": "JF027-REVIEW-147-R4: independent re-review of D-21 after D-21-R4, Mobile d12-mobile d21 62f5529a (117594f + 1 commit; 0 sub-agents; own 216e stack Platform e2cc9e60 = C92C4394, own world w1475, own APK C:/jfb/review147r4_62f5529.apk cccebf44 (own anon key; reproduction proof PASS: own bundle reproduced 0 bytes off, token-swapped JS = implementer bundle 0069f2b2 except the 40 Hermes stamp bytes; implementer APK bd73a669)). Proof: suite 1702/1702 (fresh clone of 62f5529, 129 files); fails-before d21r4.test.mjs 5/5 fail on 117594f (incl. the grep guard), 5/5 pass on the head; the 7 edited legacy tests read one by one: 7/7 still assert behaviour; static tsc 0+0; export 0 (publish v4 1 / v3 0); ESLint per-file growth 0 (27 files); locales 4/4 (6202, +0); Alert.alert 0, hex 0, emoji 0 in added lines; greps own grep over app lib components screens hooks: .in(\"role\" 0; scanner/manager literals classified, gating code for the Event team / Anilar / voting / Tara 0; memory-wall comment RPCs from Event-comment surfaces 0; create/list/delete_event_comment_v1 present; client feed photo filter 0; device matrix 88/88 cells per API (SOC4 social public Host Event + PER4 invite-only personal; own fixtures, D-FIXTURE-1 flags read back); stranger: Host photo + line, 0 attendee media URLs on the wire; NOG4 (memory wall off) no card / no line; Tara: scanner line + card, Gorevli neither, Host-wide staff with scan line; Event comments: stranger posts + listed + deleted, no heart, HOST_BLOCKED, HAR 216 names only / memory-wall 0; inherited: seat limit 4/4, composer codes, staff line, nudge, voting close -> winner, helpers via Create, Yonetici limits, re-sign, pinch 20/20, cold swipe 10 + 11 (rig excluded), persona x10, reseal 10 + spot 10, dark/light 5/5 - all pass both APIs; 216a areas calm with the flag off. Findings P1 0 / P2 0 / P3 0 / P4 7 (N1 Host-blocked user may comment on the Host's own photo - P9; N2 votes read names an attendee photo id - P9-R15; N3 gallery key absent = memory wall on; N4 staff card legacy live->scan role rule agrees with the server; N5 unmounted memory-wall comment components; N6 seat picker qty 2 with 1 left; N7 winner badge while voting open - inherited rule). Verdict PASS -> D-21-ACCEPT (Owner); 8 declared deviations; OBS-R147R4-GPU-1 (API 36 AVD hung once, restarted per D-DEVICE-GPU-2; API 31 0). D-R147R4-SCOPE appended to DECISIONS.md. Every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-216e."
     }
   ],
   "delegated_decision_policy": {
@@ -300603,6 +300669,14 @@
       "kind": "OPS_RECORDED",
       "detail": "OPS-WEB-4 editor-v2 alias (staging, origins preview) -> 64285ee; S-PW node pointer OWNER-WALK-DASH-2; checkpoint and pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-4-20261115/TASK_RECORD_JF027_OPS_WEB_4.md"
+    },
+    {
+      "at": "2026-11-15T19:12:08.000Z",
+      "previous": "JF027_P9_R14_REVIEW149R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_e2cc9e60",
+      "current": "JF027_P9_R14_REVIEW149R2_PASS_AWAITING_OWNER_ACCEPTANCE_P_e2cc9e60",
+      "kind": "REVIEW_RECORDED",
+      "detail": "REVIEW-147-R4 recorded (d12-mobile d21 62f5529a; VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE · PASS (REVIEW-147-R4: P1 0 · P2 0 · P3 0 · P4 7; R147R3-01 the Event team sees Anilar / the voting on a social Event and Tara is the server answer, R147R3-02 Event comments through the 216 Event-comment RPCs, OQ-R147R3-1 the stranger line - fixed and proven on both APIs with own fixtures (D-FIXTURE-1); inherited spot checks and the 216a flag-off areas pass); node pointer D-21-ACCEPT); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review147-r4-20261115/TASK_RECORD_JF027_REVIEW_147_R4.md"
     }
   ],
   "next_checkpoint": {
@@ -320020,5 +320094,6 @@
   "updated_at_before_20261115_d_21_r4": "2026-11-15T11:25:44.000Z",
   "updated_at_before_20261115_review150r1": "2026-11-15T14:13:33.000Z",
   "updated_at_before_20261115_spwr9aaccept": "2026-11-15T15:18:05.000Z",
-  "updated_at_before_20261115_opsweb4": "2026-11-15T15:34:41.000Z"
+  "updated_at_before_20261115_opsweb4": "2026-11-15T15:34:41.000Z",
+  "updated_at_before_20261115_review_147_r4": "2026-11-15T15:48:21.000Z"
 }
