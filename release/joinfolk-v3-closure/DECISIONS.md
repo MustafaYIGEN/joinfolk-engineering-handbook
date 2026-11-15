@@ -9708,3 +9708,15 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
 - Source: the Owner brief C:\dev\jf-briefs\REVIEW-147-R3.md (SHA-256 0319D15409B5BB255C351013A110974803214981E6CA8F3818926198D7D921C0), line "Owner rulings for this review (record as D-R147R3-SCOPE)":
   > inherit everything 147-R1/-R1b/-R2 passed that R3's two commits do not touch (list by id); the two P9 findings D-21-R3 raised (`get_event_public_state_v1` refuses a helper outside the audience; contract text on Host-photo comments) are **P9-R15 items**, not client findings — verify the client degrades honestly; `joinfolk://flags?geo=` must be **compiled out of store builds** (verify the guard in the release config: a release build ignores the link) — if it is reachable in a release build, P2; basket counter = owned + basket (ruled); stranger's strip = single line (ruled); COMMENTS_ATTENDEES_ONLY unreachable on 216e for the composer is accepted (unit test only).
 - Applied: inherited rows listed in TASK_RECORD_JF027_REVIEW_147_R3.md section 0; P9-R15 items degrade honestly; geo flag ignored by a production-environment build (not P2; OQ-R147R3-2 on "compiled out"); stranger single line not drawn (R147R3-03 P3, OQ-R147R3-1); verdict REPAIR_REQUIRED -> D-21-R4 (R147R3-01, R147R3-02).
+
+## D-R150-RATINGS (Owner, 2026-11-15; S-PW track) (recorded 2026-11-15T10:29:41Z by JF027-S-PW-R9a-R1 step 0)
+
+- Source: the Owner brief C:/dev/jf-briefs/S-PW-R9a-R1.md (SHA-256 AF1BD3D9F37C53387942B6DFC3E34ABBE78F60CEE9E3E4F3BDD26DDB345FD95B), "Record at step 0", verbatim:
+  > **D-R150-RATINGS** — R150-01/-02/-03 P2 confirmed → this packet; R150-04/-05 P3 → this packet if ≤ 1 commit each, else carry; P4s recorded
+- Applied by S-PW-R9a-R1 (Web spw-r9 from 9b0c4ff): R150-01 / -02 / -03 repaired; R150-04 / -05 in this packet if one commit each, else carried (the task record says which); P4s R150-06..09 recorded. PRODUCTION NOT_APPLIED for migrations 121–216e.
+
+## D-SEATED-CAPACITY-1 §client amendment (Owner, 2026-11-15; S-PW track) (recorded 2026-11-15T10:29:41Z by JF027-S-PW-R9a-R1 step 0)
+
+- Source: the same brief and sentence, verbatim:
+  > **D-SEATED-CAPACITY-1 §client amended**: until P9-R15 derives capacity server-side, the client sends a derived integer, never NULL.
+- Supersedes the "saved empty" client half of D-SEATED-CAPACITY-1 (2026-11-13) until P9-R15 derives the capacity server-side: a seated ticket type is saved with the derived integer (seats painted with the type + GA area capacities painted to it; nothing painted yet = the plan's sellable total), never NULL. PRODUCTION NOT_APPLIED for migrations 121–216e.
