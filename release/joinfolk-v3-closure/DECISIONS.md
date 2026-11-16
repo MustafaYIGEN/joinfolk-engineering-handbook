@@ -9960,6 +9960,25 @@ PRODUCTION NOT_APPLIED for migrations 121–217b.
   > - **D-SEMIPRO-OFFVENUE-1** — "Etkinlik mekân dışında" stays at launch; no change.
 - Folded into the running S-PW-R9b-b (Web spw-r9; commit budget 20 -> 24): stage A ticket-type form + sidebar polish; stage B idempotent create, copy, cover rows, e-mail hint, personal-area profile card, location cap + nouns, foreign-Event redirect; stage C blocks clamp + venue / business links. PRODUCTION NOT_APPLIED for migrations 121–217b.
 
+## D-R16-SCOPE (Owner brief P9-R16, 2026-11-16; P9 track; recorded 2026-11-16T15:35:36.000Z by JF027-P9-R16 step 0)
+
+- Source: C:/dev/jf-briefs/P9-R16.md (SHA-256 557B2B1501F8C06B2EA78434B788F57419B5CB6444028046330C6FCCB1AB61E5; copy in the task evidence JF-CLOSE-027/p9-r16-20261116/logs/), verbatim:
+  > # JF027-P9-R16 — Migration **217c "public reads + launch fixes"**: content blocks, Host follower count, personal public extras, row avatars/last comment, sitemap listing, DSA fields, address-mask leak check on identity rows, poster field; OBS-D22-SRV-1..4 (personal-Event staff = team, Görevli board shows open tasks, Host-Event task notice carries host id, gifted ticket leaves the giver's limit)
+  >
+  > Record at step 0: **D-R16-SCOPE** (this list; anything else → 218).
+  >
+  > 1. **`get_public_event_v2` / `get_event_share`**: add `content_blocks` (ordered, title+body, max 10 today) and `poster`/cover fields if absent (C051/C007 move to the RPC). No new column exposure beyond what the Event page already shows.
+  > 2. **Host public card**: `follower_count` (published Hosts only; 0 → client hides per D-PUBLIC-PAGES-1), DSA organizer fields (name/contact as already stored for the DSA block; nothing new collected), on `get_host_public_*` read used by `/organizers/<slug>`.
+  > 3. **Personal public extras** (`/u/<handle>`, public profiles only; private → the limited card): counters Katıldı · Düzenledi · Kademe, relic showcase (vitrin, read-only), consented showcase photos (D-PHOTO-VIS-1: `album_consent` + showcase only), attended public Events as Host-public rows. One RPC `get_public_person_surface_v1(handle)`; anon allowed; rate-limit note.
+  > 4. **Public rows**: ≤ 4 attendee avatars (consented/public avatars only) + last comment (public thread, D-COMMENTS-1) on the public Event row read; **D-ADDR-LEAK-1**: `get_public_identity_surface_v1` and every public row read return **`address_masked`/city only** when the Event's address is masked — audit every public read for `location_name`/`address_text` and fix in this file; test: masked Event → raw address never appears in any anon read (grep the JSON).
+  > 5. **Sitemap listing**: `list_public_hosts_for_sitemap_v1()` (slug, updated_at) and `list_public_events_for_sitemap_v1()` (id, updated_at) — published + public only, paged, anon.
+  > 6. Staff/team of a **personal** Event counts as team for `get_my_task_boards_v1` and board visibility (D-TASKS-7, D-TEAM-EVENT-READ-1).
+  > 7. Görevli sees **Açık** tasks on the board (take allowed per D-TEAM-SEARCH-1); Yönetici unchanged.
+  > 8. Host-Event task-completed notice carries `host_id` (and Event id) in the payload; mobile workaround can be removed in d23a.
+  > 9. A gifted ticket leaves the giver's per-person limit and counts for the recipient (D-GIFT-1); limit check re-tested: giver with 4 → gifts 1 → may buy 1 more; recipient at limit → gift refused `LIMIT_REACHED`.
+
+- Scope = items 1-9 above (migration 217c `…_p9_r16_public_reads.sql`, requires 217b; 216 … 217b stay byte-identical); anything else → 218. PRODUCTION NOT_APPLIED for migrations 121–217c.
+
 ## D-R154-SCOPE (Owner, 2026-11-16; REVIEW-154 brief; S-PW track; recorded 2026-11-16T15:58:01.000Z by JF027-REVIEW-154)
 
 - Source: C:/dev/jf-briefs/REVIEW-154.md (SHA-256 504FF9B61082D510B3D4038AAED4226FC2D28CAD490305412BA388979BF8C2A1), verbatim:
@@ -9977,6 +9996,23 @@ PRODUCTION NOT_APPLIED for migrations 121–217b.
 - Source: the OPS-WEB-6 brief C:/dev/jf-briefs/OPS-WEB-6.md (SHA-256 6655B323E54B8D14A6A7C421A86419C36EF75AB492E48408E035598CAB33599C), section 0, verbatim (also in C:/dev/jf-briefs/RULINGS-20261116.md):
   > R154-01 P3: server accepts a zero-capacity inactive ticket type on a seated Event before a plan exists → **217c** (P9-R16 item 10); client copy "Önce oturma planını kur" + "Planı aç" → R9b-c. R154-02 P3 → R9b-c (noun group A). R154-03 P3: auto-switch into another account only when the user is Host/Yönetici there; a Üye keeps the card → R9b-c. R154-04 P4: Keşfet card = venue cover (consistent with OQ-3 ruling); Medya copy → R9b-c. R154-05 P4 → P9-R16 item 7. R154-06..10 P4 → R9b-c list. The "R154-S1 planı" layout on staging → OPS-STAGING-HYGIENE-1.
 - The SURFACE-MAP-1 rulings file C:/dev/jf-briefs/RULINGS-20261116-SURFACE.md was appended verbatim to C:/dev/jf-briefs/RULINGS-20261116.md by the same step (it was not there yet). PRODUCTION NOT_APPLIED for migrations 121–217b.
+
+## D-R16-SCOPE-2 (Owner addendum P9-R16-ADDENDUM-1, 2026-11-16; P9 track; recorded 2026-11-16T16:50:25.000Z by JF027-P9-R16 before its commit 5)
+
+- Source: C:/dev/jf-briefs/P9-R16-ADDENDUM-1.md (SHA-256 BA719E854BE1AD10AA154118A762EFDB82913F84A31A8A757546530BBE2ED668; copy in the task evidence JF-CLOSE-027/p9-r16-20261116/logs/), verbatim:
+  > # JF027-P9-R16 — ADDENDUM-1 (217c additions from REVIEW-154, NOTIF-1 and SURFACE-MAP-1 §(m)) — fold into the running packet
+  >
+  > Same rules, same single migration file 217c. Commit budget **6 → 9**. Record **D-R16-SCOPE-2** at the next commit. Items 10–16 join items 1–9; each gets one fails-before assertion.
+  >
+  > 10. **Seated ticket type before a plan (R154-01)**: on a seated Event with no layout yet, creating/updating a ticket type with no capacity is accepted as inactive, derived capacity 0 (no `PRODUCT_CAPACITY_REQUIRED`); once seats are painted the sync trigger (217b) fills it; activation still requires painted seats > 0. Non-seated Events unchanged.
+  > 11. **Notification categories, one source** (D-NOTIF-SETTINGS-1): add `category` to `notification_type_policy_v1` (or the equivalent policy table) with the Owner's mapping — `event_updates` (event_cancelled, host_event_published), `invites_tasks` (event_invite_personal, event_helper_added, event_team_invite, host_member_invite, host_member_invite_accepted, host_membership_invite, host_transfer, task_package_assigned, task_assigned, task_claimed, task_completed, event_task_claimed, event_task_completed), `tickets_gifts` (ticket_gifted, reservation_received, reservation_canceled, reservation_approved, reservation_rejected, reservation_checked_in), `social` (friend_request, friend_request_accepted, user_follow, dm_message, message_request, media_liked, media_comment, media_comment_reply, media_comment_like, event_liked), `reminders` (event_go_live_reminder, reminder, review_prompt), `memory_wall` (event_memories_opened, event_memory_time, memory_comment, memory_comment_reply, memory_comment_like, event_voting_closed, city_wall_created, wall_poster_decided, relic_earned), `announcements` (new type `joinfolk_announcement`, Ops-emitted), **account = unsilenceable** (content_moderated, professional_application_decided, host_reassigned). `evaluate_push_eligibility_v2` reads the category from the table and the 7 new keys on `user_notification_settings_v1` (`push_event_updates`, `push_invites_tasks`, `push_tickets_gifts`, `push_social`, `push_reminders`, `push_memory_wall`, `push_announcements`; migrate old keys: lifecycle→event_updates, reservations→tickets_gifts, social→social; marketing/private_preview dropped; `push_reminders` reused). The edge function must read the same table — change `_shared/push-delivery.ts` to query the category (or receive it from `claim_…_v2`) and delete `categoryForType`; prove parity with a test that walks every type through both gates.
+  > 12. **Pushable types**: `task_assigned`, `event_team_invite`, `host_member_invite`, `host_membership_invite`, `task_completed`, `event_go_live_reminder`, `friend_request_accepted`, `message_request` leave `in_app_only_type` (push + list); the other in-app-only types stay list-only (record the final two lists).
+  > 13. **Taxonomy cleanup**: remove the 10 emitter-less type names (event_invite, event_update, event_updated, event_published_host, group_invite, club_invite, event_reminder (server), reservation_new, vote_cast, photo_published) from CASE lists and policy rows.
+  > 14. **Grants**: explicit `GRANT EXECUTE … TO authenticated` for `get_my_notifications_v2(text,integer,integer)` and the unread-counts RPC (name it), idempotent; test: a world built from migrations only → the call succeeds as a user.
+  > 15. **Delivery traceability**: `notification_push_deliveries_v1` stores the Expo ticket id(s) per delivery; `record_notification_push_delivery_result_v1` accepts them; a new `reconcile_push_receipts_v1` step (callable from the existing reconcile cron) fetches receipts and marks `DeviceNotRegistered` tokens dead. Edge change in `push-dispatch` + `_shared` (same packet; deployed by OPS later).
+  > 16. **Payload**: Host-Event notices carry `host_id` + `event_id` (already item 8) — also for `task_package_assigned` and `event_task_*`; the notification `link` for friend_request stays `/social/friends`.
+
+- Scope = D-R16-SCOPE items 1-9 + items 10-16 above, in the same migration 217c (not applied anywhere; regenerated in place) and the push Edge sources; commit budget 9. PRODUCTION NOT_APPLIED for migrations 121–217c.
 
 ## D-R9BC-SCOPE (Owner brief, 2026-11-16; S-PW track, Web) (recorded 2026-11-16T17:11:32.000Z by JF027-S-PW-R9b-c step 0)
 

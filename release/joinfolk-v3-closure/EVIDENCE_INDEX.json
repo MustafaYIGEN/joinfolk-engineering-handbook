@@ -88555,6 +88555,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "no album-consent read (action only); foreign-account Yonetici opens the Event-scoped page (R10b); per-Event ratings from the last 100 Host reviews; mobile LCP > 2.5 s on slow 4G; personal mobile Lighthouse bimodal; sitemap listing TODO(217c); the after-measurement host is a branch preview alias; PRODUCTION NOT_APPLIED for migrations 121–217b"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R16-20261116",
+      "class": "TASK_RECORD+V4_CHAINS+SNAPSHOT_APPLY+STAGING_DUMP_REHEARSAL+BEHAVIOUR+PRIVACY_MATRIX+ADDRESS_LEAK_SWEEP+TAKEDOWN_MATRIX+LEAK_SWEEP+BATTERY+CONTRACTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r16-20261116/TASK_RECORD_JF027_P9_R16.md",
+      "sha256": "24151AF347C397B78D3AA59C45B1A4808AC3B0274E8462B71C23880146491923",
+      "observed_at": "2026-11-16T18:51:16.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "p9-r16-20261116/scripts: step0_decisions_r16.py, dev_217b.sh, dev_apply217c.sh, dev_stg_r16.sh, q.sh, gen217c/ (mk_217c.py, gen.sh, dump.sh, sigs.txt, src217b/, hand/, allow_rows.tsv), register_217c.py, lockset.sh, lock_stmt_r15.py, suite217c/ (mk_suite.py, header.sql, sections.sql), runsuite.sh, widen_r16.py, hand_widen_r16.py, edit_217c_rows.py, doc217c_section.md, pin_docs_r16.py, battery_r16.sh (battery_list_r16*.txt), compare_battery.py, photoleak/, inv_r15.sql, restore208.sh, plant_drift_r16.sql, boards_timing.sql, leak_catalogue.sql, proof_chain_r16.sh, proof_main_r16.sh, proof_lock_r16.sh, hygiene_r16.sh, cr_check.py, port_ledger_r16.py, ledger_p9r16.py (--dry-run first), mk_ledger_inputs_r16.py, manifest_r16.py",
+      "exit_code": 0,
+      "scope": "JF027-P9-R16 (Platform p9-r10 cd76a94d = 1501940b + 9 commits; migration 217c and its behaviour suite; runbook mode m217c|225 and 217 / 217a / 217b LATER; the 217c contract test; the earlier contract tests admit 217c; the earlier suite rows 217c changes as ruled, version-aware; docs/P9_SERVER_CONTRACTS.md section 217c with the read shapes, the privacy rules and the sitemap paging)",
+      "verdict": "IMPLEMENTED_AWAITING_REVIEW_155",
+      "files": {
+        "TASK_RECORD_JF027_P9_R16.md (final, all sections)": "24151AF347C397B78D3AA59C45B1A4808AC3B0274E8462B71C23880146491923",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_P9_R16.txt": "the bridge, kept in the evidence folder"
+      },
+      "limitations": "implementer self-check by a fresh implementer session (D-SESSION-ROLE-1; review 155 is another session); local disposable containers only (p9r16-db 127.0.0.1:59695, p9r16-chain 127.0.0.1:59696, fresh for the proof; p9r16-stg 127.0.0.1:59697 dev only); the battery a declared list of 79 suites; no client changed (the web / mobile binds are R9b-c / d23a); no Edge Function changed; no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–217c"
     }
   ],
   "source_references": [
@@ -89046,8 +89066,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R15_REVIEW151R2_REPAIR_REQUIRED_P_1501940b",
-  "updated_at": "2026-11-16T18:43:10.000Z",
+  "execution_checkpoint": "JF027_P9_R16_IMPLEMENTED_REVIEW_155_NEXT_P_cd76a94d",
+  "updated_at": "2026-11-16T18:51:16.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89607,5 +89627,7 @@
   "updated_at_before_20261116_d_22": "2026-11-16T11:18:25.000Z",
   "updated_at_before_20261116_review154": "2026-11-16T14:16:37.000Z",
   "updated_at_before_20261116_opsweb6": "2026-11-16T15:58:01.000Z",
-  "updated_at_before_20261116_spwr9bc": "2026-11-16T16:50:50.000Z"
+  "updated_at_before_20261116_spwr9bc": "2026-11-16T16:50:50.000Z",
+  "updated_at_before_20261116_p9r16": "2026-11-16T18:43:10.000Z",
+  "execution_checkpoint_before_20261116_p9r16": "JF027_P9_R15_REVIEW151R2_REPAIR_REQUIRED_P_1501940b"
 }
