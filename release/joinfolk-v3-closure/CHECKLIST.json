@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-16T11:18:25.000Z",
+  "updated_at": "2026-11-16T14:16:37.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35627,6 +35627,13 @@
           "status": "OPEN",
           "reason": "S-PW-R9b-b implemented (D-R9BB-SCOPE / D-PUBLIC-PAGES-1 / D-WEB-PROFILE-1 launch slice + ADDENDUM-1; Web spw-r9 86b72f85 = 2e9fade0 + 14 commits of 24, not pushed; 3 code-only subagents (D-SUBAGENT-LIMIT-2); staging 217b): task boards, Event-team / membership invitations with the invitee inbox, the draft Onizle through the preview token (dashboard + public read), limits 5000/2000/300, _name_fold_v1 names + LABEL_TAKEN, seated capacities from the server only, R152-01/-03/-04/-11, Biletlerim (read-only + QR), the map proxy Origin/Referer + 60/min/IP and the Google static path, public business / personal pages; ADDENDUM-1: idempotent create, ticket-type form, Tarih ve saat, compact cover rows, e-mail hint, Kisisel alan card + order, Mekan nouns + 3-location cap, not-owned Event move, public blocks clamp, venue back-link. Tests: dashboard node 687/687, vitest 1338/0/11; web 222/0; 6 new suites fail on 2e9fade. Walks after the D-MACHINE-IDLE-4 gate (10:47Z): preview token anon with / without / tampered, invitations accepted -> team row, board actions + notice deep link, PRODUCT_NAME_TAKEN, R152-11 copy, proxy 403/200/429/503 (wrangler + curl), idempotent create = 1 Event, seated zero-capacity type accepted (no 218 code), public pages 16 views; Lighthouse 85->85 / 85->84 / 88->88 (all delta >= -3; organizer 84 < 85 absolute); HAR search_users_v2 0, retired 0, third-party tile hosts 0; ticket-limit dual write kept (217b still requires the column) -> 218; R9BB-* cleaned (R9BB-Board cancelled: a test ticket); PII clean; signed out (global); servers stopped; S-PW node IMPLEMENTED · awaiting review 154, pointer REVIEW-154; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217b.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9b-b-20261116/TASK_RECORD_JF027_S_PW_R9B_B.md"
+        },
+        {
+          "at": "2026-11-16T14:16:37.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-22: stages A-G (D-LAYOUT-1, D-SEATMAP-VISUAL-1, D-GIFT-1, D-TASKS-7, D-VENUE-ADDRESS-1 / D-CONTENT-1 / D-COVER-1, server216a on; D-FIXTURE-1 fixtures), d12-mobile d22 ea6dd8f0 (62f5529 + 10 commits of <= 22, not pushed; 3 code-only sub-agents (D-SUBAGENT-LIMIT-2, Owner, today only; disjoint file sets: 1 layout A, 2 gift C, 3 task boards D; no emulator / Docker / ledger / DECISIONS / commit) + one AI implementer who integrated, ran the suite and every device row; own local stack Platform p9-r10 1501940b = 217b 87A6C654). Proof (counted once): unit 40 new rows: components/d0/d22-seat 7, d22-gift 6, d22-tasks 10, d22-layout 7, d22-create 10; 21 declared legacy test edits (listed in the record section 6); fails-before the 40 D-22 rows on a git archive of 62f5529: 40/40 fail (22 new D-22 modules absent, 16 assertions, 2 files absent); device rows final APK apk_d22_fd24ad0 (f0a2f9c2) on an own 217b stack (Platform 1501940b), API 36 + API 31: grid 10 screens x 2 APIs 20/20 (16.0 dp edge, 3 gaps each, ruler overlays); seat picker e2e (plan -> legend -> area -> select 2 -> hold bar -> basket -> checkout -> ticket -> Plan uzerinde goster) + 61/61 fps on the 2,500-seat area, 20/20 taps after pinch; gift e2e Deniz -> Ece (notice, ticket, giver QR invalid); task boards personal / Host + notice deep link; 216a six areas 6/6 real data; dark 18 screens per API; D-20 reseal 10 + D-19 spot 10 per API; persona x10 10/10 per API; cold swipe API 36 9/10, API 31 6/6 at 9-15 s (3 s cold-start window 2 FAIL + 2 not-reached, known since D-21-R2); 48 rows in DEVICE_ROWS_D22.txt, every FAIL -> fixed row re-run PASS; suite 1742/1742; ESLint per-file growth 0 vs 62f5529 (130 files); jf/no-literal-spacing active (level 2, ratchet baseline); tsc 0 + 0; locales 4/4 (6238 keys each, 0 missing / 0 extra); emoji added lines 62f5529..ea6dd8f: emoji 0, Alert.alert 0, TODO(21x) 0, hex 0 new (5 hex lines are re-tokenised existing lines, each on the removed side), untranslated JSX literal 0; theme 18 changed screens dark per API; light = the row and grid captures. Items: A layout grid D-LAYOUT-1 (tokens, lint rule, sweep, profile Event rows); B seat-map buyer view D-SEATMAP-VISUAL-1; C gift D-GIFT-1 (gift_ticket_v2, no Kimin icin step); D task boards D-TASKS-7 (get_my_task_boards_v1, one read per load); E create + content (D-VENUE-ADDRESS-1, D-CONTENT-1 4 lines, D-COVER-1 frame, autosave); F server216a on (album panel, CostsCard, relic, people hero, memories strip, task editor); G tests, locales, cleanup (N5 retired in place); 3 code-only sub-agents (D-SUBAGENT-LIMIT-2) listed in the record. stack removed (docker rm -v; 0 d22 containers / volumes, network removed), gateway down, emulators stopped; C:/dev/jf-d22/plat and C:/jfb/d21_d22_* build dirs kept for the Owner. Final APK C:/jfb/apk_d22_fd24ad0.apk (sha256 f0a2f9c2be5c00cb2964c437fe563492ffd4bbb394c4812accb6481f7aa69a8f). 3 declared deviations, OQ-D22-1..7 (+ OQ-D22GIFT-1..3; OBS-D22-SRV-1..4 for P9). New node D +d-22, IMPLEMENTED · D-22 (layout grid D-LAYOUT-1, seat-map buyer view D-SEATMAP-VISUAL-1, gift D-GIFT-1, task boards D-TASKS-7, create + content, server216a on with the six 216a areas on real data); grid 20/20, seat e2e + 61 fps, gift e2e, boards, 216a 6/6 on an own 217b stack · awaiting REVIEW-153, pointer REVIEW-153; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217b.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d22-20261116/TASK_RECORD_JF027_D22.md"
         }
       ],
       "execution_subgates": [
@@ -80209,6 +80216,82 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–217b"
+      },
+      "d_22_20261116_d_22": {
+        "at": "2026-11-16T14:16:37.000Z",
+        "date": "2026-11-16",
+        "packet": "JF027-D-22 (D track, implementer, Mobile; layout grid, seat-map buyer view, gift, task boards, create + content, server216a on; first mobile packet on the 217b stack)",
+        "node": "D +d-22",
+        "status": "IMPLEMENTED · D-22 (layout grid D-LAYOUT-1, seat-map buyer view D-SEATMAP-VISUAL-1, gift D-GIFT-1, task boards D-TASKS-7, create + content, server216a on with the six 216a areas on real data); grid 20/20, seat e2e + 61 fps, gift e2e, boards, 216a 6/6 on an own 217b stack · awaiting REVIEW-153",
+        "pointer": "REVIEW-153",
+        "implementer": "3 code-only sub-agents (D-SUBAGENT-LIMIT-2, Owner, today only; disjoint file sets: 1 layout A, 2 gift C, 3 task boards D; no emulator / Docker / ledger / DECISIONS / commit) + one AI implementer who integrated, ran the suite and every device row",
+        "brief": "C:/dev/jf-briefs/D-22.md (sha256 9FF21C67EB8CD7DB3A5E89CA6E65FD397149BF18E874EBE9176B3A9336831FE4)",
+        "rulings": "D-UNATTENDED-1; D-21-ACCEPT (62f5529); step 0 (D-SEATMAP-VISUAL-1, D-GIFT-1, D-LAYOUT-1, D-TASKS-7, D-VENUE-ADDRESS-1, D-CONTENT-1, D-COVER-1 mobile half, D-22-STACK, D-SUBAGENT-LIMIT-2 recorded in DECISIONS.md); P9-R15-ACCEPT (217b stack 1501940b); D-WORLD-1; D-STACK-SECRETS-1; D-FIXTURE-1; D-DEVICE-GPU-2",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d22",
+          "base": "62f5529 (the D-21-ACCEPT head)",
+          "head": "ea6dd8f09896dacc7b5f303de3f0bc1d8b31ddc4",
+          "commits": [
+            "D22-B-SEATMAP b54ccf53d25a153923828e24f3b4ad3b5fe5abab",
+            "D22-CDEF-1 1184fbc323460db86b095407304000a2daa0540a",
+            "D22-A-LAYOUT 2e06c69dbfd81617c5ac495e8ee936cfdc4da751",
+            "D22-E-CONTENT b4e52d399baabc42949353b3c42ac17a170a3b8c",
+            "D22-DEVICE-FIX-1 caa53052638161d0b598fd86c1a855b4b2911b3e",
+            "D22-DEVICE-FIX-2 47af2cbc8ca5a88cd65fde4884a9d70059bb4f5c",
+            "D22-G-CLEANUP d19754ccb9bcd02058b75cd9e20fdb015dcdf53b",
+            "D22-DEVICE-FIX-3 9e2775a63520478c764ee6c61c7f992dcf924063",
+            "D22-DEVICE-FIX-3b fd24ad02ef79bd9ddbf9ceea560aea72e18fcd8e",
+            "D22-G-LINT ea6dd8f09896dacc7b5f303de3f0bc1d8b31ddc4"
+          ],
+          "budget": "10 of 22",
+          "pushed": false,
+          "history_rewrite": "none",
+          "final_apk": "C:/jfb/apk_d22_fd24ad0.apk (sha256 f0a2f9c2be5c00cb2964c437fe563492ffd4bbb394c4812accb6481f7aa69a8f)"
+        },
+        "platform": "none changed (own d22-* stack: Platform 1501940b 217b pin EQUAL (manifest #224 87A6C654, 224 files LF-equal), chain #45..#224 180/0/0, world w224 + test-accounts seed + plants logs/PLANTS_D22.txt with the flags of each fixture (D-FIXTURE-1); secrets generated at runtime outside the evidence (grep 0); staging never targeted)",
+        "proof": {
+          "unit": "40 new rows: components/d0/d22-seat 7, d22-gift 6, d22-tasks 10, d22-layout 7, d22-create 10; 21 declared legacy test edits (listed in the record section 6)",
+          "fails_before": "the 40 D-22 rows on a git archive of 62f5529: 40/40 fail (22 new D-22 modules absent, 16 assertions, 2 files absent)",
+          "device_rows": "final APK apk_d22_fd24ad0 (f0a2f9c2) on an own 217b stack (Platform 1501940b), API 36 + API 31: grid 10 screens x 2 APIs 20/20 (16.0 dp edge, 3 gaps each, ruler overlays); seat picker e2e (plan -> legend -> area -> select 2 -> hold bar -> basket -> checkout -> ticket -> Plan uzerinde goster) + 61/61 fps on the 2,500-seat area, 20/20 taps after pinch; gift e2e Deniz -> Ece (notice, ticket, giver QR invalid); task boards personal / Host + notice deep link; 216a six areas 6/6 real data; dark 18 screens per API; D-20 reseal 10 + D-19 spot 10 per API; persona x10 10/10 per API; cold swipe API 36 9/10, API 31 6/6 at 9-15 s (3 s cold-start window 2 FAIL + 2 not-reached, known since D-21-R2); 48 rows in DEVICE_ROWS_D22.txt, every FAIL -> fixed row re-run PASS",
+          "suite": "1742/1742",
+          "eslint": "per-file growth 0 vs 62f5529 (130 files); jf/no-literal-spacing active (level 2, ratchet baseline); tsc 0 + 0",
+          "locales": "4/4 (6238 keys each, 0 missing / 0 extra)",
+          "emoji_grep": "added lines 62f5529..ea6dd8f: emoji 0, Alert.alert 0, TODO(21x) 0, hex 0 new (5 hex lines are re-tokenised existing lines, each on the removed side), untranslated JSX literal 0",
+          "theme": "18 changed screens dark per API; light = the row and grid captures",
+          "items": "A layout grid D-LAYOUT-1 (tokens, lint rule, sweep, profile Event rows); B seat-map buyer view D-SEATMAP-VISUAL-1; C gift D-GIFT-1 (gift_ticket_v2, no Kimin icin step); D task boards D-TASKS-7 (get_my_task_boards_v1, one read per load); E create + content (D-VENUE-ADDRESS-1, D-CONTENT-1 4 lines, D-COVER-1 frame, autosave); F server216a on (album panel, CostsCard, relic, people hero, memories strip, task editor); G tests, locales, cleanup (N5 retired in place); 3 code-only sub-agents (D-SUBAGENT-LIMIT-2) listed in the record",
+          "cleanup": "stack removed (docker rm -v; 0 d22 containers / volumes, network removed), gateway down, emulators stopped; C:/dev/jf-d22/plat and C:/jfb/d21_d22_* build dirs kept for the Owner"
+        },
+        "dependencies_added": "none",
+        "open_questions": [
+          "OQ-D22-1",
+          "OQ-D22-2",
+          "OQ-D22-3",
+          "OQ-D22-4",
+          "OQ-D22-5",
+          "OQ-D22-6",
+          "OQ-D22-7",
+          "OQ-D22GIFT-1",
+          "OQ-D22GIFT-2",
+          "OQ-D22GIFT-3"
+        ],
+        "observations_for_p9": [
+          "OBS-D22-SRV-1",
+          "OBS-D22-SRV-2",
+          "OBS-D22-SRV-3",
+          "OBS-D22-SRV-4"
+        ],
+        "declared_deviations": 3,
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d22-20261116/TASK_RECORD_JF027_D22.md",
+        "record_sha256": "DA652B4CB450FBA72040E05EB31017C3B1F960BB6877296F3F9FE5E2ACBEA9E9",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d22-20261116/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "D-22 -> REVIEW-153",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-217b"
       }
     },
     {
@@ -165879,6 +165962,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-PW-R9b-b brief + ADDENDUM-1 2026-11-16; 3 code-only subagents)",
       "reason": "S-PW-R9b-b implemented (D-R9BB-SCOPE / D-PUBLIC-PAGES-1 / D-WEB-PROFILE-1 launch slice + ADDENDUM-1; Web spw-r9 86b72f85 = 2e9fade0 + 14 commits of 24, not pushed; 3 code-only subagents (D-SUBAGENT-LIMIT-2); staging 217b): task boards, Event-team / membership invitations with the invitee inbox, the draft Onizle through the preview token (dashboard + public read), limits 5000/2000/300, _name_fold_v1 names + LABEL_TAKEN, seated capacities from the server only, R152-01/-03/-04/-11, Biletlerim (read-only + QR), the map proxy Origin/Referer + 60/min/IP and the Google static path, public business / personal pages; ADDENDUM-1: idempotent create, ticket-type form, Tarih ve saat, compact cover rows, e-mail hint, Kisisel alan card + order, Mekan nouns + 3-location cap, not-owned Event move, public blocks clamp, venue back-link. Tests: dashboard node 687/687, vitest 1338/0/11; web 222/0; 6 new suites fail on 2e9fade. Walks after the D-MACHINE-IDLE-4 gate (10:47Z): preview token anon with / without / tampered, invitations accepted -> team row, board actions + notice deep link, PRODUCT_NAME_TAKEN, R152-11 copy, proxy 403/200/429/503 (wrangler + curl), idempotent create = 1 Event, seated zero-capacity type accepted (no 218 code), public pages 16 views; Lighthouse 85->85 / 85->84 / 88->88 (all delta >= -3; organizer 84 < 85 absolute); HAR search_users_v2 0, retired 0, third-party tile hosts 0; ticket-limit dual write kept (217b still requires the column) -> 218; R9BB-* cleaned (R9BB-Board cancelled: a test ticket); PII clean; signed out (global); servers stopped; S-PW node IMPLEMENTED · awaiting review 154, pointer REVIEW-154; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217b."
+    },
+    {
+      "at": "2026-11-16T14:16:37.000Z",
+      "kind": "JF027_D22_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-22 brief; D-SUBAGENT-LIMIT-2: 3 code-only sub-agents)",
+      "reason": "JF027-D-22: stages A-G (D-LAYOUT-1, D-SEATMAP-VISUAL-1, D-GIFT-1, D-TASKS-7, D-VENUE-ADDRESS-1 / D-CONTENT-1 / D-COVER-1, server216a on; D-FIXTURE-1 fixtures), d12-mobile d22 ea6dd8f0 (62f5529 + 10 commits of <= 22, not pushed; 3 code-only sub-agents (D-SUBAGENT-LIMIT-2, Owner, today only; disjoint file sets: 1 layout A, 2 gift C, 3 task boards D; no emulator / Docker / ledger / DECISIONS / commit) + one AI implementer who integrated, ran the suite and every device row; own local stack Platform p9-r10 1501940b = 217b 87A6C654). Proof (counted once): unit 40 new rows: components/d0/d22-seat 7, d22-gift 6, d22-tasks 10, d22-layout 7, d22-create 10; 21 declared legacy test edits (listed in the record section 6); fails-before the 40 D-22 rows on a git archive of 62f5529: 40/40 fail (22 new D-22 modules absent, 16 assertions, 2 files absent); device rows final APK apk_d22_fd24ad0 (f0a2f9c2) on an own 217b stack (Platform 1501940b), API 36 + API 31: grid 10 screens x 2 APIs 20/20 (16.0 dp edge, 3 gaps each, ruler overlays); seat picker e2e (plan -> legend -> area -> select 2 -> hold bar -> basket -> checkout -> ticket -> Plan uzerinde goster) + 61/61 fps on the 2,500-seat area, 20/20 taps after pinch; gift e2e Deniz -> Ece (notice, ticket, giver QR invalid); task boards personal / Host + notice deep link; 216a six areas 6/6 real data; dark 18 screens per API; D-20 reseal 10 + D-19 spot 10 per API; persona x10 10/10 per API; cold swipe API 36 9/10, API 31 6/6 at 9-15 s (3 s cold-start window 2 FAIL + 2 not-reached, known since D-21-R2); 48 rows in DEVICE_ROWS_D22.txt, every FAIL -> fixed row re-run PASS; suite 1742/1742; ESLint per-file growth 0 vs 62f5529 (130 files); jf/no-literal-spacing active (level 2, ratchet baseline); tsc 0 + 0; locales 4/4 (6238 keys each, 0 missing / 0 extra); emoji added lines 62f5529..ea6dd8f: emoji 0, Alert.alert 0, TODO(21x) 0, hex 0 new (5 hex lines are re-tokenised existing lines, each on the removed side), untranslated JSX literal 0; theme 18 changed screens dark per API; light = the row and grid captures. Items: A layout grid D-LAYOUT-1 (tokens, lint rule, sweep, profile Event rows); B seat-map buyer view D-SEATMAP-VISUAL-1; C gift D-GIFT-1 (gift_ticket_v2, no Kimin icin step); D task boards D-TASKS-7 (get_my_task_boards_v1, one read per load); E create + content (D-VENUE-ADDRESS-1, D-CONTENT-1 4 lines, D-COVER-1 frame, autosave); F server216a on (album panel, CostsCard, relic, people hero, memories strip, task editor); G tests, locales, cleanup (N5 retired in place); 3 code-only sub-agents (D-SUBAGENT-LIMIT-2) listed in the record. stack removed (docker rm -v; 0 d22 containers / volumes, network removed), gateway down, emulators stopped; C:/dev/jf-d22/plat and C:/jfb/d21_d22_* build dirs kept for the Owner. Final APK C:/jfb/apk_d22_fd24ad0.apk (sha256 f0a2f9c2be5c00cb2964c437fe563492ffd4bbb394c4812accb6481f7aa69a8f). 3 declared deviations, OQ-D22-1..7 (+ OQ-D22GIFT-1..3; OBS-D22-SRV-1..4 for P9). New node D +d-22, IMPLEMENTED · D-22 (layout grid D-LAYOUT-1, seat-map buyer view D-SEATMAP-VISUAL-1, gift D-GIFT-1, task boards D-TASKS-7, create + content, server216a on with the six 216a areas on real data); grid 20/20, seat e2e + 61 fps, gift e2e, boards, 216a 6/6 on an own 217b stack · awaiting REVIEW-153, pointer REVIEW-153; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217b."
     }
   ],
   "delegated_decision_policy": {
@@ -302703,6 +302796,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "S-PW-R9b-b (Web spw-r9 86b72f85, IMPLEMENTED · awaiting review 154; S-PW node pointer REVIEW-154); the accepted Web head, execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9b-b-20261116/TASK_RECORD_JF027_S_PW_R9B_B.md"
+    },
+    {
+      "at": "2026-11-16T14:16:37.000Z",
+      "previous": "JF027_P9_R15_REVIEW151R2_REPAIR_REQUIRED_P_1501940b",
+      "current": "JF027_P9_R15_REVIEW151R2_REPAIR_REQUIRED_P_1501940b",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-22 implemented (d12-mobile d22 ea6dd8f0; IMPLEMENTED · D-22 (layout grid D-LAYOUT-1, seat-map buyer view D-SEATMAP-VISUAL-1, gift D-GIFT-1, task boards D-TASKS-7, create + content, server216a on with the six 216a areas on real data); grid 20/20, seat e2e + 61 fps, gift e2e, boards, 216a 6/6 on an own 217b stack · awaiting REVIEW-153; node pointer REVIEW-153); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d22-20261116/TASK_RECORD_JF027_D22.md"
     }
   ],
   "next_checkpoint": {
@@ -322149,5 +322250,6 @@
   "updated_at_before_20261116_ops_217_step0": "2026-11-16T05:24:26.000Z",
   "updated_at_before_20261116_ops_217": "2026-11-16T06:43:08.000Z",
   "updated_at_before_20261116_d21_accept": "2026-11-16T07:28:03.000Z",
-  "updated_at_before_20261116_spwr9bb": "2026-11-16T07:46:02.000Z"
+  "updated_at_before_20261116_spwr9bb": "2026-11-16T07:46:02.000Z",
+  "updated_at_before_20261116_d_22": "2026-11-16T11:18:25.000Z"
 }
