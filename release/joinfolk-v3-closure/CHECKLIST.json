@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-16T20:16:52.000Z",
+  "updated_at": "2026-11-16T20:50:05.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35683,6 +35683,20 @@
           "status": "OPEN",
           "reason": "Independent review 155 of JF027-P9-R16 + ADDENDUM-1 (Platform p9-r10 cd76a94d, migration 217c 39FDC817; 1 .. 217b unchanged): PASS. P1 0 / P2 0 / P3 2 / P4 7 - 217c's reads 1-5, the fixes 6-9 and ADDENDUM-1 items 10-16 verified by own tests with fails-before on 1501940b on the own 215pp world, the from-scratch chain and the staging shape: the anon sweep 72 functions x 7,634 calls per role 0 leaks (217b: 2, get_public_identity_surface_v2 organizer + user); the category matrix 540 cells SQL and Edge 0 mismatches; receipts incl. the restore case; locks only the three notification tables (~2.4-3.1 s hosted); battery 79 suites 0 regressed. Two ruled mappings missing (P3 by D-R16-RATINGS): the Gorevli board shows open + own tasks only (R155-01); gift_received / event_published_members list-only (R155-02; gift_received has no emitter, the D-GIFT-1 recipient notice ticket_gifted pushes) P9 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE; P9 node pointer -> P9-R16-ACCEPT; track and global pointers unchanged; JF-CLOSE-015 unchanged; task status unchanged. PRODUCTION NOT_APPLIED for migrations 121-217c.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review155-20261116/TASK_RECORD_JF027_REVIEW_155.md"
+        },
+        {
+          "at": "2026-11-16T20:26:15.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Owner acceptance S-PW-R9b-c-ACCEPT (2026-11-16 21:20) recorded by JF027-OPS-WEB-7 step 0: S-PW-R9b-c accepted at Web spw-r9 65ca0de (86b72f8 + 16) on REVIEW-156 PASS (P1 0 P2 0 P3 2 P4 4); R10a-1 and reviews start from 65ca0de; D-R156-RATINGS: R156-01 / -02 / -03 / -05 / -06 -> R10a-1, R156-04 -> R10b, OQ-R156-1 (claimed task refuses deletion) -> 218, OQ-2 -> OPS-WEB-7, OQ-3 Ops overview TR -> R10a-1, OQ-4 noted; evening rulings D-EDITOR-UX-2 / D-VENUE-LIBRARY-1 / D-PHOTO-VIEWER-1 / D-PUSH-PERMISSION-1 / D-R16-RATINGS recorded verbatim; S-PW node -> ACCEPTED (Owner) · 65ca0de, pointer OPS-WEB-7; G6, track and global pointers, execution checkpoint and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–217c.",
+          "evidence": "C:/dev/jf-briefs/OPS-WEB-7.md"
+        },
+        {
+          "at": "2026-11-16T20:50:05.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-OPS-WEB-7: S-PW-R9b-c-ACCEPT + D-R156-RATINGS + five evening rulings recorded (step 0, Web 65ca0de); dashboard and public site built at 65ca0de (staging, origins; a build without them refused rc 1; VITE_SERVER_216A on) and deployed: alias editor-v2 af7ca67d (rollback aebfcf7b), preview.join-folk.com 4661c218 (rollback 34e34f7c); r9bc branch deployments 0f43923b / 7f3dc883 deleted; production-mode artefacts dashboard-prod / web-prod-65ca0de.zip kept for Packet C (not deployed); production ids unchanged; /map-tile 403 / 200 / 429 at #61; post-checks recorded (R156-01 open as routed); Lighthouse recorded. S-PW node -> DONE, pointer S-PW-R10a-1; track / global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged by this write; production touched: NO; PRODUCTION NOT_APPLIED for migrations 121–217c.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-7-20261116/TASK_RECORD_JF027_OPS_WEB_7.md"
         }
       ],
       "execution_subgates": [
@@ -56284,9 +56298,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156",
-        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
-        "pointer": "S-PW-R9b-c-ACCEPT",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7",
+        "status": "DONE · OPS-WEB-7: editor-v2 alias (af7ca67d) + preview.join-folk.com (4661c218) = 65ca0de (staging, VITE_SERVER_216A on, map functions, robots); r9bc branch deployments deleted; production-mode artefacts kept for Packet C (not deployed); app.join-folk.com unchanged (d591e4e9); next: S-PW-R10a-1",
+        "pointer": "S-PW-R10a-1",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -56384,7 +56398,7 @@
         "review": "independent review 100 next",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
-        "owner_acceptance": "ACCEPTED_BY_OWNER (S-PW-R9b-b-ACCEPT, 2026-11-16 17:30)",
+        "owner_acceptance": "ACCEPTED_BY_OWNER (S-PW-R9b-c-ACCEPT, 2026-11-16 21:20)",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-202",
         "node_before_20261022_review100": "S-PW +s-pw",
         "status_before_20261022_review100": "IMPLEMENTED · awaiting review 100",
@@ -56451,8 +56465,8 @@
         "pointer_before_20261024_records_1": "S-PW-ACCEPT",
         "owner_acceptance_before_20261024_records_1": "NOT_RECORDED",
         "accepted_date": "2026-11-16",
-        "web_accepted_head": "86b72f85ef29317c0b941fd1088ba1431d7fb439",
-        "web_accepted_head_scope": "S-PW-R9a + R9a-R1 + R9b-a + R9b-b (+ ADDENDUM-1) on spw-r9 (2e9fade + 14 = 0a9caac + 45); review 154 PASS; the OPS-WEB-6 deploy object (staging alias editor-v2 + preview.join-folk.com, map functions)",
+        "web_accepted_head": "65ca0de97b67714abb93c4489d2722c1d3d24b7a",
+        "web_accepted_head_scope": "S-PW-R9a + R9a-R1 + R9b-a + R9b-b (+ ADDENDUM-1) + R9b-c on spw-r9 (86b72f8 + 16 = 0a9caac + 61); review 156 PASS; the OPS-WEB-7 deploy object (staging alias editor-v2 + preview.join-folk.com, map functions, robots)",
         "web_accepted_head_before_note_20261024_records_1": "no web_accepted_head leaf existed on the S-PW node; the D-5 node keeps 5e255284 as written",
         "s-pw-accept": {
           "at": "2026-10-24T08:29:40.000Z",
@@ -57615,7 +57629,112 @@
           "record_sha256": "3DA18819DFE061D6E8EEE7DA39FC8686FE0F96B3E1DF889EF5D9FDD92D6B93E1",
           "next": "S-PW-R9b-c-ACCEPT",
           "see": "review_156_20261116_review156"
-        }
+        },
+        "s-pw-r9b-c-accept": {
+          "at": "2026-11-16T20:26:15.000Z",
+          "date": "2026-11-16",
+          "owner_ruling_at": "2026-11-16 21:20",
+          "packet": "JF027-OPS-WEB-7 step 0 (operator)",
+          "status": "ACCEPTED (Owner) · 65ca0de",
+          "decision": "S-PW-R9b-c-ACCEPT",
+          "text": "REVIEW-156 PASS (P1 0 · P2 0 · P3 2 · P4 4); Web accepted head **`86b72f8` → `65ca0de`** (spw-r9 = 86b72f8 + 16). R10a-1 and reviews start from `65ca0de`.",
+          "ratings_decision": "D-R156-RATINGS",
+          "ratings_text": "R156-01 P3 (`/e/<uuid>` 200 with its own canonical; must 301 to the slug) → **R10a-1**; R156-02 P3 (tap targets < 44: Event header back 18 px, module/seat-plan switches 26 px, language control) → **R10a-1** (D-CONTROLS-1); R156-03 P4 (\"Planı aç\" after the seated refusal first opens the leave dialog — save-or-discard then navigate) → R10a-1; R156-04 P4 (two \"İşletme\" sentences for a location) → R10b; R156-05 P4 (personal page mobile −7: three extra scripts before the profile call; defer them / inline critical) → R10a-1; R156-06 P4 (duplicate preconnect tags) → R10a-1. OQ-R156-1: a task with a claimant **refuses deletion** (`TASK_CLAIMED`; unassign first) → **218**; OQ-2 → this packet (branch cleanup); OQ-3 Ops overview tiles TR → **R10a-1** (small, same web packet; OPS-UX-1 keeps the rest); OQ-4 noted only.",
+          "ratings_routing": {
+            "R156-01 (P3)": "/e/<uuid> 200 with its own canonical; must 301 to the slug -> R10a-1",
+            "R156-02 (P3)": "tap targets < 44 (Event header back 18 px, module / seat-plan switches 26 px, language control) -> R10a-1 (D-CONTROLS-1)",
+            "R156-03 (P4)": "\"Planı aç\" after the seated refusal first opens the leave dialog (save-or-discard then navigate) -> R10a-1",
+            "R156-04 (P4)": "two \"İşletme\" sentences for a location -> R10b",
+            "R156-05 (P4)": "personal page mobile -7 (three extra scripts before the profile call; defer them / inline critical) -> R10a-1",
+            "R156-06 (P4)": "duplicate preconnect tags -> R10a-1",
+            "OQ-R156-1": "a task with a claimant refuses deletion (TASK_CLAIMED; unassign first) -> 218",
+            "OQ-R156-2": "OPS-WEB-7 (branch cleanup)",
+            "OQ-R156-3": "Ops overview tiles TR -> R10a-1 (OPS-UX-1 keeps the rest)",
+            "OQ-R156-4": "noted only"
+          },
+          "evening_rulings_recorded": [
+            "D-EDITOR-UX-2",
+            "D-VENUE-LIBRARY-1",
+            "D-PHOTO-VIEWER-1",
+            "D-PUSH-PERMISSION-1",
+            "D-R16-RATINGS"
+          ],
+          "evening_rulings_file": "C:/dev/jf-briefs/RULINGS-20261116-EVENING.md",
+          "evening_rulings_file_sha256": "E9EBA8C09AC5BD8A606EFBF60DA84A8CB26E49E22C1D24E83356B12550B2BC6B",
+          "brief": "C:/dev/jf-briefs/OPS-WEB-7.md",
+          "brief_sha256": "95C4462A572B05F0AC3642BAA013FBD55DABC9A589D0165E8A3E99963CBD0CAC",
+          "rulings_file": "C:/dev/jf-briefs/RULINGS-20261116.md",
+          "rulings_file_sha256": "DAECFC87A44EBBEF097DCE83696139DB6491A2F0652B02B80F9AF54A9F3E0CB2",
+          "web_head": "65ca0de97b67714abb93c4489d2722c1d3d24b7a",
+          "web_head_scope": "spw-web branch spw-r9 = 86b72f8 + 16 (S-PW-R9b-c), 0 merges",
+          "review": "REVIEW-156 PASS (P1 0 P2 0 P3 2 P4 4)",
+          "next_from_this_head": [
+            "reviews",
+            "S-PW-R10a-1"
+          ],
+          "next": "OPS-WEB-7 (editor-v2 alias + preview.join-folk.com -> 65ca0de, staging mode, VITE_SERVER_216A on, map functions, robots; branch deployments cleaned; production-mode build artefact for Packet C)",
+          "g6": "unchanged (the brief names no G6 change)",
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–217c"
+        },
+        "node_before_20261116_spwr9bcaccept": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156",
+        "status_before_20261116_spwr9bcaccept": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer_before_20261116_spwr9bcaccept": "S-PW-R9b-c-ACCEPT",
+        "owner_acceptance_before_20261116_spwr9bcaccept": "ACCEPTED_BY_OWNER (S-PW-R9b-b-ACCEPT, 2026-11-16 17:30)",
+        "web_accepted_head_before_20261116_spwr9bcaccept": "86b72f85ef29317c0b941fd1088ba1431d7fb439",
+        "web_accepted_head_scope_before_20261116_spwr9bcaccept": "S-PW-R9a + R9a-R1 + R9b-a + R9b-b (+ ADDENDUM-1) on spw-r9 (2e9fade + 14 = 0a9caac + 45); review 154 PASS; the OPS-WEB-6 deploy object (staging alias editor-v2 + preview.join-folk.com, map functions)",
+        "ops-web-7": {
+          "at": "2026-11-16T20:50:05.000Z",
+          "date": "2026-11-16",
+          "packet": "JF027-OPS-WEB-7 (operator; D-UNATTENDED-1)",
+          "status": "DONE · OPS-WEB-7: editor-v2 alias (af7ca67d) + preview.join-folk.com (4661c218) = 65ca0de (staging, VITE_SERVER_216A on, map functions, robots); r9bc branch deployments deleted; production-mode artefacts kept for Packet C (not deployed); app.join-folk.com unchanged (d591e4e9); next: S-PW-R10a-1",
+          "brief": "C:/dev/jf-briefs/OPS-WEB-7.md",
+          "brief_sha256": "95C4462A572B05F0AC3642BAA013FBD55DABC9A589D0165E8A3E99963CBD0CAC",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-7-20261116/TASK_RECORD_JF027_OPS_WEB_7.md",
+          "record_sha256": "3DD074A5CDC287076042683C2B2B9F3190A98AD60CAFE31D8EE314DA0606E80D",
+          "web_head": "65ca0de97b67714abb93c4489d2722c1d3d24b7a",
+          "clone": "C:/dev/jf-ops-web-7 at 65ca0de (tree 52472dc7 = the R9b-c PROOF tree; previous accepted head + 16, 0 merges; remote removed; kept)",
+          "build": {
+            "dashboard_staging": "npm ci 0; typecheck 0; build without origins refused rc 1 (D-ORIGINS-1); staging build 0 (VITE_PUBLIC_WEB_URL / VITE_EVENT_SHARE_ORIGIN = preview.join-folk.com; alias origin constant); VITE_MAPS_PROVIDER unset; VITE_SERVER_216A unset = ON in the bundle",
+            "dashboard_main_bundle": "assets/index-450d01a2.js sha256 b24fb2f5a81e36320f9f30272ef9b0974995fc6e93a8c1868ad5a5b866e50c6e",
+            "web_staging": "npm ci 0; typecheck 0; tests 243 = 239 / 1 fail (web/.env.preview not in the tree: OBS-OPSWEB7-1) / 3 skipped; build:publish 0 (VITE_ENV=preview, VITE_PUBLIC_SITE_ORIGIN preview, VITE_DASHBOARD_URL alias); robots per host (functions/robots.txt.js)",
+            "web_main_bundle": "assets/index-CU90jS9Y.js sha256 eb67e9651e8b48b6a505e790d53ff06088d3ccebea6da2df618b2a4c3b4d4c91",
+            "production_artefacts_not_deployed": {
+              "dashboard-prod-65ca0de.zip": "11c376174f011abcada554b2967794858461903fc52ecb095883b2ff3c0e9c40",
+              "web-prod-65ca0de.zip": "6cd0c6bf4c82fac871274ceda6a2201fb08d512444e86e5fb1446a9b22a3c331",
+              "note": "production origins (join-folk.com / app.join-folk.com), production pair, VITE_SERVER_216A on; dist + functions + traced src; assetlinks fingerprint still <RELEASE_SHA256>"
+            }
+          },
+          "deploy": {
+            "alias": "joinfolk-dashboard-live editor-v2 af7ca67d-a74d-4dce-b1c5-a9f494c90b1e (65ca0de, Functions); rollback aebfcf7b-6a7a-4943-b9e1-39db07ab75af",
+            "preview": "joinfolk-web-preview main 4661c218-ba35-4327-9ba6-0a1a42b68a24 (65ca0de) = preview.join-folk.com; rollback 34e34f7c-30ea-4eb3-a1af-8f308f9898cd",
+            "branch_deployments_deleted": [
+              "joinfolk-web-preview r9bc 0f43923b-c852-42eb-a5e6-7f19f64e6cf5",
+              "joinfolk-web-preview r9bc 7f3dc883-40a9-4637-ad4d-14e9cf19d066 (alias r9bc)",
+              "r156: none left (REVIEW-156 deleted 7aab0df0)"
+            ],
+            "production_before_equals_after": "app.join-folk.com d591e4e9, join-folk.com e7b07cf9, router 4f7385a1, joinfolk-web 36813b57, joinfolk-dashboard 097cef92"
+          },
+          "post_checks": {
+            "served": "alias + preview (3 hosts) serve the built bundles (sha equal)",
+            "map_tile": "no Referer / foreign / look-alike 403, alias Referer 200 png, burst 60 x 200 then 429 at #61 (Retry-After 53)",
+            "host": "album block live (no sunucu guncellemesiyle), One cikanlara ekle 3/3 enabled, Paylas /e/<slug>, task delete control on the task row, Mekanlar nouns 0 Mekan (semi_pro, DEV-OPSWEB7-2), Ops login page TR notice (form only on the Ops origin); followers pool not shown read-only (no member group); 0 writes; per-session sign-out",
+            "public": "10/11: /e/<slug> 200 + slug canonical + preload, author block, unknown slug 404, organizer, venue (Mekan eyebrow, type label), /u noindex, robots Disallow + noindex + sitemap 404 on 3 preview hosts, /v 404, /organizer-terms noindex; FAIL /e/<uuid> 200 own canonical = R156-01 (R10a-1)",
+            "lighthouse": "1 run each: desktop organizer 97, personal 100, Event 100, venue 100; mobile 80 / 94 / 83 / 98 (a11y + BP 100; record only)"
+          },
+          "open": [
+            "R10a-1: R156-01 / -02 / -03 / -05 / -06, OQ-R156-3, OBS-OPSWEB7-1",
+            "Packet C: production artefacts (216a / 217c first; assetlinks fingerprint; Cloudflare /map-tile rule)",
+            "OBS-OPSWEB7-2 -> OPS-STAGING-HYGIENE-1"
+          ],
+          "staging_writes": "none",
+          "next": "S-PW-R10a-1 (no brief file yet)",
+          "g6": "unchanged",
+          "production_touched": "NO",
+          "production_db": "PRODUCTION NOT_APPLIED for migrations 121–217c"
+        },
+        "node_before_20261116_opsweb7": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept",
+        "status_before_20261116_opsweb7": "ACCEPTED (Owner) · 65ca0de",
+        "pointer_before_20261116_opsweb7": "OPS-WEB-7"
       },
       "p67_merge_20261022_p6_accept": {
         "node": "P67-MERGE +p67-merge +review-101 +p67-r1 +review-104 +p67-r2 +p67-accept",
@@ -166848,6 +166967,26 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 155 (review-only fresh session; 0 sub-agents)",
       "reason": "Record the review-155 verdict PASS on JF027-P9-R16 + ADDENDUM-1 (Platform p9-r10 cd76a94d) and the brief Owner rulings D-R155-SCOPE / D-R16-RATINGS (DECISIONS.md); the P9 node only, track / global pointers kept; JF-CLOSE-015 untouched; records only, no task status change"
+    },
+    {
+      "at": "2026-11-16T20:26:15.000Z",
+      "kind": "JF027_SPW_R9BC_ACCEPT_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "Owner (brief OPS-WEB-7 section 0, recorded by the operator session)",
+      "reason": "Owner acceptance S-PW-R9b-c-ACCEPT (2026-11-16 21:20) recorded by JF027-OPS-WEB-7 step 0: S-PW-R9b-c accepted at Web spw-r9 65ca0de (86b72f8 + 16) on REVIEW-156 PASS (P1 0 P2 0 P3 2 P4 4); R10a-1 and reviews start from 65ca0de; D-R156-RATINGS: R156-01 / -02 / -03 / -05 / -06 -> R10a-1, R156-04 -> R10b, OQ-R156-1 (claimed task refuses deletion) -> 218, OQ-2 -> OPS-WEB-7, OQ-3 Ops overview TR -> R10a-1, OQ-4 noted; evening rulings D-EDITOR-UX-2 / D-VENUE-LIBRARY-1 / D-PHOTO-VIEWER-1 / D-PUSH-PERMISSION-1 / D-R16-RATINGS recorded verbatim; S-PW node -> ACCEPTED (Owner) · 65ca0de, pointer OPS-WEB-7; G6, track and global pointers, execution checkpoint and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–217c."
+    },
+    {
+      "at": "2026-11-16T20:50:05.000Z",
+      "kind": "JF027_OPS_WEB_7_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF027-OPS-WEB-7 operator session",
+      "reason": "JF027-OPS-WEB-7: S-PW-R9b-c-ACCEPT + D-R156-RATINGS + five evening rulings recorded (step 0, Web 65ca0de); dashboard and public site built at 65ca0de (staging, origins; a build without them refused rc 1; VITE_SERVER_216A on) and deployed: alias editor-v2 af7ca67d (rollback aebfcf7b), preview.join-folk.com 4661c218 (rollback 34e34f7c); r9bc branch deployments 0f43923b / 7f3dc883 deleted; production-mode artefacts dashboard-prod / web-prod-65ca0de.zip kept for Packet C (not deployed); production ids unchanged; /map-tile 403 / 200 / 429 at #61; post-checks recorded (R156-01 open as routed); Lighthouse recorded. S-PW node -> DONE, pointer S-PW-R10a-1; track / global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged by this write; production touched: NO; PRODUCTION NOT_APPLIED for migrations 121–217c."
     }
   ],
   "delegated_decision_policy": {
@@ -192665,6 +192804,50 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review155-20261116/TASK_RECORD_JF027_REVIEW_155.md"
+    },
+    {
+      "id": "D-027-SPW-R9BC-ACCEPT",
+      "status": "OWNER_ACCEPTED",
+      "at": "2026-11-16T20:26:15.000Z",
+      "track": "S",
+      "note": "Owner acceptance S-PW-R9b-c-ACCEPT (text in DECISIONS.md and RULINGS-20261116.md)",
+      "evidence": "C:/dev/jf-briefs/OPS-WEB-7.md"
+    },
+    {
+      "id": "D-027-R156-RATINGS",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-11-16T20:26:15.000Z",
+      "track": "S",
+      "note": "Owner ratings / routing of the REVIEW-156 findings D-R156-RATINGS (text in DECISIONS.md and RULINGS-20261116.md)",
+      "routing": {
+        "R156-01 (P3)": "/e/<uuid> 200 with its own canonical; must 301 to the slug -> R10a-1",
+        "R156-02 (P3)": "tap targets < 44 (Event header back 18 px, module / seat-plan switches 26 px, language control) -> R10a-1 (D-CONTROLS-1)",
+        "R156-03 (P4)": "\"Planı aç\" after the seated refusal first opens the leave dialog (save-or-discard then navigate) -> R10a-1",
+        "R156-04 (P4)": "two \"İşletme\" sentences for a location -> R10b",
+        "R156-05 (P4)": "personal page mobile -7 (three extra scripts before the profile call; defer them / inline critical) -> R10a-1",
+        "R156-06 (P4)": "duplicate preconnect tags -> R10a-1",
+        "OQ-R156-1": "a task with a claimant refuses deletion (TASK_CLAIMED; unassign first) -> 218",
+        "OQ-R156-2": "OPS-WEB-7 (branch cleanup)",
+        "OQ-R156-3": "Ops overview tiles TR -> R10a-1 (OPS-UX-1 keeps the rest)",
+        "OQ-R156-4": "noted only"
+      },
+      "evidence": "C:/dev/jf-briefs/OPS-WEB-7.md"
+    },
+    {
+      "id": "D-027-RULINGS-20261116-EVENING",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-11-16T20:26:15.000Z",
+      "track": "S",
+      "note": "Owner evening rulings D-EDITOR-UX-2, D-VENUE-LIBRARY-1, D-PHOTO-VIEWER-1, D-PUSH-PERMISSION-1, D-R16-RATINGS recorded verbatim (DECISIONS.md and RULINGS-20261116.md) from C:/dev/jf-briefs/RULINGS-20261116-EVENING.md (SHA-256 E9EBA8C09AC5BD8A606EFBF60DA84A8CB26E49E22C1D24E83356B12550B2BC6B)",
+      "evidence": "C:/dev/jf-briefs/RULINGS-20261116-EVENING.md"
+    },
+    {
+      "id": "D-027-OPS-WEB-7",
+      "status": "DONE",
+      "at": "2026-11-16T20:50:05.000Z",
+      "track": "S",
+      "note": "ops note (OPS-WEB-7; D-UNATTENDED-1, no Owner question)",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-7-20261116/TASK_RECORD_JF027_OPS_WEB_7.md"
     }
   ],
   "scope_dispositions": [
@@ -303924,6 +304107,22 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 155 of JF027-P9-R16 (+ ADDENDUM-1) at Platform p9-r10 cd76a94d: PASS; P9 node pointer P9-R16-ACCEPT; track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review155-20261116/TASK_RECORD_JF027_REVIEW_155.md"
+    },
+    {
+      "at": "2026-11-16T20:26:15.000Z",
+      "previous": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
+      "current": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
+      "kind": "OWNER_ACCEPTANCE_RECORDED",
+      "detail": "S-PW-R9b-c-ACCEPT at Web spw-r9 65ca0de9 + D-R156-RATINGS + five evening rulings; S-PW node pointer OPS-WEB-7; G6, the execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/jf-briefs/OPS-WEB-7.md"
+    },
+    {
+      "at": "2026-11-16T20:50:05.000Z",
+      "previous": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
+      "current": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
+      "kind": "OPS_RECORDED",
+      "detail": "OPS-WEB-7 alias + preview -> 65ca0de; r9bc deployments deleted; production artefacts kept; S-PW node pointer S-PW-R10a-1; checkpoint and pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-7-20261116/TASK_RECORD_JF027_OPS_WEB_7.md"
     }
   ],
   "next_checkpoint": {
@@ -323382,5 +323581,7 @@
   "updated_at_before_20261116_review156": "2026-11-16T18:51:16.000Z",
   "execution_checkpoint_before_20261116_review155": "JF027_P9_R16_IMPLEMENTED_REVIEW_155_NEXT_P_cd76a94d",
   "checkpoint_evidence_before_20261116_review155": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r16-20261116/TASK_RECORD_JF027_P9_R16.md",
-  "updated_at_before_20261116_review155": "2026-11-16T20:02:52.000Z"
+  "updated_at_before_20261116_review155": "2026-11-16T20:02:52.000Z",
+  "updated_at_before_20261116_spwr9bcaccept": "2026-11-16T20:16:52.000Z",
+  "updated_at_before_20261116_opsweb7": "2026-11-16T20:30:52.000Z"
 }

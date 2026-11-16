@@ -88616,6 +88616,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "procedural AI-session independence, not an external audit; local disposable Postgres only; hosted lock seconds estimated from OPS-217's ratio; the staging shape is OPS-217's backup A run through m217 .. m217b locally (not the live staging); the Edge exercised by unit tests and the reviewer's parity test with a mock database (no deployed function, no Expo call); the Web / Mobile clients not read"
+    },
+    {
+      "evidence_id": "JF027-OPS-WEB-7-20261116",
+      "class": "OWNER_ACCEPTANCE_RECORD+PREVIEW_DEPLOY_STAGING+BRANCH_CLEANUP+PRODUCTION_BUILD_ARTEFACT+POSTCHECKS+LIGHTHOUSE+PII_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-7-20261116/TASK_RECORD_JF027_OPS_WEB_7.md",
+      "sha256": "3DD074A5CDC287076042683C2B2B9F3190A98AD60CAFE31D8EE314DA0606E80D",
+      "observed_at": "2026-11-16T20:50:05.000Z",
+      "status": "DONE",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "append_rulings_20261116.py; ledger_opsweb7_accept.py (dry run first); build_opsweb7.sh; bundle_checks.sh + make_artefacts.py; state.sh before/after; cf.sh pages deploy x2; cfapi.sh DELETE x2 (r9bc); smoke_curl.sh; postchecks.mjs host / tasks / semi / public; semi_ids.mjs; lighthouse_public.mjs; pii_scan.py; ledger_opsweb7.py (dry run first)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-WEB-7 (Web spw-r9 65ca0de; staging otzfwilsiqrvbpcyahuv; alias editor-v2 + preview.join-folk.com; artefacts for Packet C)",
+      "files": {
+        "TASK_RECORD_JF027_OPS_WEB_7.md": "3DD074A5CDC287076042683C2B2B9F3190A98AD60CAFE31D8EE314DA0606E80D",
+        "artefacts/dashboard-prod-65ca0de.zip": "11c376174f011abcada554b2967794858461903fc52ecb095883b2ff3c0e9c40",
+        "artefacts/web-prod-65ca0de.zip": "6cd0c6bf4c82fac871274ceda6a2201fb08d512444e86e5fb1446a9b22a3c331",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "/e/<uuid> not 301 (R156-01 -> R10a-1); followers pool not shown read-only (no member group); 1 web test needs the ignored web/.env.preview (OBS-OPSWEB7-1); semi_pro used read-only (DEV-OPSWEB7-2); Lighthouse fetched 5 production-Storage images (staging rows, OBS-OPSWEB7-2); PRODUCTION NOT_APPLIED for migrations 121–217c"
     }
   ],
   "source_references": [
@@ -89108,7 +89128,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
-  "updated_at": "2026-11-16T20:16:52.000Z",
+  "updated_at": "2026-11-16T20:50:05.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89673,5 +89693,6 @@
   "execution_checkpoint_before_20261116_p9r16": "JF027_P9_R15_REVIEW151R2_REPAIR_REQUIRED_P_1501940b",
   "updated_at_before_20261116_review156": "2026-11-16T18:51:16.000Z",
   "updated_at_before_20261116_review155": "2026-11-16T20:02:52.000Z",
-  "execution_checkpoint_before_20261116_review155": "JF027_P9_R16_IMPLEMENTED_REVIEW_155_NEXT_P_cd76a94d"
+  "execution_checkpoint_before_20261116_review155": "JF027_P9_R16_IMPLEMENTED_REVIEW_155_NEXT_P_cd76a94d",
+  "updated_at_before_20261116_opsweb7": "2026-11-16T20:16:52.000Z"
 }
