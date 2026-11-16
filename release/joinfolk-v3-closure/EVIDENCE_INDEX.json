@@ -88518,6 +88518,24 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "APK / mobile not run (field-list comparison against profiles_preview.png and the 62f5529 source); the Google Maps static path tested only without a key (503); screenshots spot-read, all passed through the redaction; PRODUCTION NOT_APPLIED for migrations 121–217b"
+    },
+    {
+      "evidence_id": "JF027-OPS-WEB-6-20261116",
+      "class": "OWNER_ACCEPTANCE_RECORD+PREVIEW_DEPLOY_STAGING+POSTCHECKS+LIGHTHOUSE+PII_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-6-20261116/TASK_RECORD_JF027_OPS_WEB_6.md",
+      "sha256": "22B630275DA374AAF02FBC8041AC21F7336547052A6652AC670339A317B17801",
+      "observed_at": "2026-11-16T16:50:50.000Z",
+      "status": "DONE",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "append_rulings_20261116.py; ledger_opsweb6_accept.py (dry run first); build_opsweb6.sh; bundle_checks.sh; state.sh before/after; cf.sh pages deploy x2; smoke_curl.sh; postchecks.mjs host / semipro / public; lighthouse_public.mjs; cfapi.sh read-only zone checks; pii_scan.py; ledger_opsweb6.py (dry run first)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-WEB-6 (Web spw-r9 86b72f8; staging otzfwilsiqrvbpcyahuv; alias editor-v2 + preview.join-folk.com)",
+      "files": {
+        "TASK_RECORD_JF027_OPS_WEB_6.md": "22B630275DA374AAF02FBC8041AC21F7336547052A6652AC670339A317B17801",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Cloudflare rule not applied (Owner: defer); Mekan ekle cap copy not reachable read-only (semi_pro < 3 locations); robots.txt absent at this head; staging data holds production Storage URLs; PRODUCTION NOT_APPLIED for migrations 121–217b"
     }
   ],
   "source_references": [
@@ -89010,7 +89028,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R15_REVIEW151R2_REPAIR_REQUIRED_P_1501940b",
-  "updated_at": "2026-11-16T15:58:01.000Z",
+  "updated_at": "2026-11-16T16:50:50.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89568,5 +89586,6 @@
   "updated_at_before_20261116_d21_accept": "2026-11-16T07:28:03.000Z",
   "updated_at_before_20261116_spwr9bb": "2026-11-16T07:46:02.000Z",
   "updated_at_before_20261116_d_22": "2026-11-16T11:18:25.000Z",
-  "updated_at_before_20261116_review154": "2026-11-16T14:16:37.000Z"
+  "updated_at_before_20261116_review154": "2026-11-16T14:16:37.000Z",
+  "updated_at_before_20261116_opsweb6": "2026-11-16T15:58:01.000Z"
 }

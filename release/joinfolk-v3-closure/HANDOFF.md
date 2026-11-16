@@ -7173,3 +7173,18 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - P1 0 · P2 0 · P3 3 (R154-01 seated Event without a plan: PRODUCT_CAPACITY_REQUIRED shown as a capacity error for a hidden field, not recorded as the 218 item; R154-02 'İşletme Oluştur' and other old nouns left on Yeni mekân; R154-03 the foreign-Event move enters a Üye (audience) membership's management Etkinlikler) · P4 7 (R154-04 gallery source mis-recorded; R154-05 Görevli board scope; R154-06 dead derivation module; R154-07 03434e5 tsc claim; R154-08 WebM duration copy; R154-09 production public Storage; R154-10 English aria-label)
 - S-PW node -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE, pointer S-PW-R9b-b-ACCEPT. Track / global pointers, execution checkpoint, accepted heads, G6, task statuses unchanged. No Owner acceptance.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review154-20261116/TASK_RECORD_JF027_REVIEW_154.md (SHA-256 8633C1DEC8D836728DB7FEDE787954BFB92A8E16AF2F3153A209273C09EFBDC2). PRODUCTION NOT_APPLIED for migrations 121–217b.
+
+# HANDOFF - JF-CLOSE-027 S-PW-R9b-b-ACCEPT + D-R154-RATINGS recorded (S-PW track, Web; 2026-11-16; by OPS-WEB-6 step 0)
+
+- Owner accepted S-PW-R9b-b (+ ADDENDUM-1) at Web spw-r9 86b72f8 (2e9fade + 14) on REVIEW-154 PASS (P1 0 / P2 0 / P3 3 / P4 7). Reviews and R9b-c start from 86b72f8.
+- D-R154-RATINGS: R154-01 server half -> 217c (P9-R16 item 10), client copy "Önce oturma planını kur" + "Planı aç" -> R9b-c; R154-02 -> R9b-c (noun group A); R154-03 -> R9b-c (auto-switch only into an account where the user is Host / Yönetici; a Üye keeps the card); R154-04 Keşfet card = venue cover, Medya copy -> R9b-c; R154-05 -> P9-R16 item 7; R154-06..10 -> R9b-c list; staging layout "R154-S1 planı" -> OPS-STAGING-HYGIENE-1.
+- RULINGS-20261116.md: both texts appended + the SURFACE-MAP-1 rulings file appended verbatim.
+- S-PW node -> ACCEPTED (Owner) · 86b72f8, pointer OPS-WEB-6. G6, track / global pointers, execution checkpoint, task statuses unchanged. PRODUCTION NOT_APPLIED for migrations 121–217b.
+
+# HANDOFF - JF-CLOSE-027 OPS-WEB-6 DONE (S-PW track, Web; 2026-11-16)
+
+- Step 0: S-PW-R9b-b-ACCEPT + D-R154-RATINGS recorded (Web 86b72f8); SURFACE-MAP-1 rulings appended verbatim to C:/dev/jf-briefs/RULINGS-20261116.md.
+- Built at 86b72f8 (dashboard staging with the preview origins; a build without them refused rc 1; SERVER_216A still compile-time false; web/ preview build, tests 220/0/3) and deployed: alias https://editor-v2.joinfolk-dashboard-live.pages.dev aebfcf7b (rollback 9a19ca05), preview.join-folk.com 34e34f7c (rollback 3b7e4642). Production ids before = after (d591e4e9, e7b07cf9, router 4f7385a1).
+- Post-checks: served bundles = built; /map-tile 403 without / with a foreign Referer, 200 from the alias, 429 at request 61; Host 9/10 (login title, Kisisel alan order, boards), semi_pro 6/7 (cap copy not reachable read-only: < 3 locations), public 5/5 (draft without token 404); Lighthouse desktop, 1 run: perf 49 / 74 / 70, a11y + BP 100.
+- Cloudflare /map-tile rate-limit rule NOT APPLIED (Owner: defer; token lacks zone-ruleset permission; Free plan 10 s / 10 s only) -> Packet C. robots.txt absent at this head -> R9b-c.
+- S-PW node -> DONE, pointer S-PW-R9b-c. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-6-20261116/TASK_RECORD_JF027_OPS_WEB_6.md (SHA-256 22B630275DA374AAF02FBC8041AC21F7336547052A6652AC670339A317B17801). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–217b.

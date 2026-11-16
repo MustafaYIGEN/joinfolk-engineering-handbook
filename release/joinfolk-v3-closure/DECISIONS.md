@@ -9965,3 +9965,15 @@ PRODUCTION NOT_APPLIED for migrations 121–217b.
 - Source: C:/dev/jf-briefs/REVIEW-154.md (SHA-256 504FF9B61082D510B3D4038AAED4226FC2D28CAD490305412BA388979BF8C2A1), verbatim:
   > Owner rulings to record as **D-R154-SCOPE**: Lighthouse organizer page 84 is accepted under the Δ rule (P4 note); the implementer's browser-faked 3-venue list and the unscripted "paint 10 seats" step are **your** rows; Host-album upload on the web is P11 (not a finding); the three missing public reads are 217c (not a finding — but the pages must degrade cleanly without them); R9BB-Board left cancelled is hygiene, not a finding.
 - Applied by REVIEW-154: the implementer organizer Lighthouse 84 not rated (this review: 94 -> 96, +2); the 3-venue list driven by a route-mocked list_host_venues_v1 and "paint 10 seats" walked in the editor (10 -> "(plandan) 10" -> 0) by this review; no web Host-album upload rated (P11); the 217c reads not rated -- the pages degrade cleanly (no empty headers, no errors, no zero counters, no sitemap entity pages); R9BB-Board cancelled not rated. Verdict PASS. PRODUCTION NOT_APPLIED for migrations 121–217b.
+
+## S-PW-R9b-b-ACCEPT (Owner, 2026-11-16 17:30; Owner acceptance; S-PW track, Web; recorded 2026-11-16T16:32:51.000Z by JF027-OPS-WEB-6 step 0)
+
+- Source: the OPS-WEB-6 brief C:/dev/jf-briefs/OPS-WEB-6.md (SHA-256 6655B323E54B8D14A6A7C421A86419C36EF75AB492E48408E035598CAB33599C), section 0 "Record", verbatim (also in C:/dev/jf-briefs/RULINGS-20261116.md):
+  > REVIEW-154 PASS (P1 0 · P2 0 · P3 3 · P4 7); Web accepted head **`2e9fade` → `86b72f8`** (spw-r9 = 2e9fade + 14). Reviews and R9b-c start from `86b72f8`.
+- Web head: spw-web branch spw-r9 86b72f85ef29317c0b941fd1088ba1431d7fb439 (supersedes the S-PW-R9b-a accepted head 2e9fade). S-PW node -> ACCEPTED (Owner) · 86b72f8, pointer OPS-WEB-6. G6, task statuses, track / global pointers unchanged. PRODUCTION NOT_APPLIED for migrations 121–217b.
+
+## D-R154-RATINGS (Owner, 2026-11-16; ratings / routing of the REVIEW-154 findings; S-PW track; recorded 2026-11-16T16:32:51.000Z by JF027-OPS-WEB-6 step 0)
+
+- Source: the OPS-WEB-6 brief C:/dev/jf-briefs/OPS-WEB-6.md (SHA-256 6655B323E54B8D14A6A7C421A86419C36EF75AB492E48408E035598CAB33599C), section 0, verbatim (also in C:/dev/jf-briefs/RULINGS-20261116.md):
+  > R154-01 P3: server accepts a zero-capacity inactive ticket type on a seated Event before a plan exists → **217c** (P9-R16 item 10); client copy "Önce oturma planını kur" + "Planı aç" → R9b-c. R154-02 P3 → R9b-c (noun group A). R154-03 P3: auto-switch into another account only when the user is Host/Yönetici there; a Üye keeps the card → R9b-c. R154-04 P4: Keşfet card = venue cover (consistent with OQ-3 ruling); Medya copy → R9b-c. R154-05 P4 → P9-R16 item 7. R154-06..10 P4 → R9b-c list. The "R154-S1 planı" layout on staging → OPS-STAGING-HYGIENE-1.
+- The SURFACE-MAP-1 rulings file C:/dev/jf-briefs/RULINGS-20261116-SURFACE.md was appended verbatim to C:/dev/jf-briefs/RULINGS-20261116.md by the same step (it was not there yet). PRODUCTION NOT_APPLIED for migrations 121–217b.
