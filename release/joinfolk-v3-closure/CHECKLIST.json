@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-16T20:50:05.000Z",
+  "updated_at": "2026-11-16T21:37:41.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35692,11 +35692,25 @@
           "evidence": "C:/dev/jf-briefs/OPS-WEB-7.md"
         },
         {
+          "at": "2026-11-16T20:30:52.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-OPS-217c step 0 (0 sub-agents): P9-R16-ACCEPT recorded (Owner 2026-11-16 21:25): REVIEW-155 PASS (P1 0 / P2 0 / P3 2 / P4 7); Platform p9-r10 accepted head 1501940b -> cd76a94d (= 1501940b + 9 commits); migration 217c 39FDC817 (LF). R155-01 (Gorevli reads only open + own; ruling: whole board) and R155-02 (gift_received, event_published_members policy rows not pushable) -> 218 (no R1). Reviews, d23a and the Packet C train build from cd76a94d. P9 node -> ACCEPTED (Owner) · cd76a94d · Packet C Platform head, pointer OPS-217c, platform_accepted_head -> cd76a94d (the P9-R16 key likewise). G6, task statuses and every track / global pointer unchanged. PRODUCTION NOT_APPLIED for migrations 121–217c.",
+          "evidence": "C:/dev/jf-briefs/OPS-217c.md"
+        },
+        {
           "at": "2026-11-16T20:50:05.000Z",
           "from": "OPEN",
           "status": "OPEN",
           "reason": "JF027-OPS-WEB-7: S-PW-R9b-c-ACCEPT + D-R156-RATINGS + five evening rulings recorded (step 0, Web 65ca0de); dashboard and public site built at 65ca0de (staging, origins; a build without them refused rc 1; VITE_SERVER_216A on) and deployed: alias editor-v2 af7ca67d (rollback aebfcf7b), preview.join-folk.com 4661c218 (rollback 34e34f7c); r9bc branch deployments 0f43923b / 7f3dc883 deleted; production-mode artefacts dashboard-prod / web-prod-65ca0de.zip kept for Packet C (not deployed); production ids unchanged; /map-tile 403 / 200 / 429 at #61; post-checks recorded (R156-01 open as routed); Lighthouse recorded. S-PW node -> DONE, pointer S-PW-R10a-1; track / global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged by this write; production touched: NO; PRODUCTION NOT_APPLIED for migrations 121–217c.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-7-20261116/TASK_RECORD_JF027_OPS_WEB_7.md"
+        },
+        {
+          "at": "2026-11-16T21:37:41.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-OPS-217c (0 sub-agents; step 0 P9-R16-ACCEPT written before): migration 217c of p9-r10 cd76a94d applied to staging otzfwilsiqrvbpcyahuv: backup A 2321b7a4…; dry run: local copy of the fresh staging dump (0 restore errors, 261 / 180): 217c attempt 1, commit window 618 ms, ACCESS EXCLUSIVE on the three notification tables only (0 auth / storage / events / tickets / orders); re-run \"already recorded\", REAPPLY changed 0; keys carried 1 of 41; suites 217c 87/87, build-41 replay 11/11, address sweep 9/9; anon leak check 2 (217b) -> 0 (217c); staging, apply_022s_migration.sh m217c once (HOSTED=0, role postgres, session pooler), 20:46:20.8Z - 20:46:28.6Z, attempt 1, 0 clean aborts / 0 deadlocks, wall 5,353 ms, commit window 4,010 ms; 0 client sessions waited on a lock; PREIMAGE_OK post-217b / POSTIMAGE_OK 34 functions; settings keys carried over 1 of 41; ledger 262 / 181 after #44; inventory diff vs the dry-run end 0; min_client_build NULL; grants 0 / 72 / 673 (list / counts explicit); push-dispatch v10 -> v11 from cd76a94d (5/5 files = cd76a94d; verify_jwt false); secret names 24 unchanged; reconcile job 9 calls the 217c receipt step (no cron change); NOTIF-1 re-test (iPhone build 41, staging, main allowlisted): (a) friend_request sent on the next cron slot with 2 Expo ticket ids, lock screen, receipt reconciled (iOS ok, android DeviceNotRegistered -> token inactive); (b) push_social off set on the phone -> settings_disabled, in-app row shown; (c) push_tickets_gifts off (mirrored from the old key) -> arrived; (d) BLOCKED at accept (no active Host Event with main on the team; build 41 cannot accept a team invitation; the event_team_invite itself pushed); push tap -> last screen, deterministic -> d23a; 0 deliveries to other accounts. S-DE-E -> DONE (Owner) · staging 217c · cd76a94d (functions d3f663e2 + push-dispatch v11 = cd76a94d; push allowlist; geocode google, city mode); AE scope staging line -> #217c; PRODUCTION NOT_APPLIED for migrations 121–217c.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-217c-20261116/TASK_RECORD_JF027_OPS_217c.md"
         }
       ],
       "execution_subgates": [
@@ -60974,9 +60988,9 @@
         "pointer_rule_20261028_records_3": "node pointer -> STORE-READY (the next packet on the D-13 head); track pointers unchanged (D-LEDGER-POINTERS-1: acceptances move the node pointer only)"
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2 +review-151-r2 +p9-r15-accept +p9-r16 +review-155",
-        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
-        "pointer": "P9-R16-ACCEPT",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2 +review-151-r2 +p9-r15-accept +p9-r16 +review-155 +p9-r16-accept",
+        "status": "ACCEPTED (Owner) · cd76a94d · Packet C Platform head",
+        "pointer": "OPS-217c",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -61160,9 +61174,9 @@
         "node_before_20261027_records_2b": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114",
         "status_before_20261027_records_2b": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
         "pointer_before_20261027_records_2b": "P9-ACCEPT",
-        "owner_acceptance": "ACCEPTED_BY_OWNER (P9-R15-ACCEPT, 2026-11-16 07:40)",
+        "owner_acceptance": "ACCEPTED_BY_OWNER (P9-R16-ACCEPT, 2026-11-16 21:25)",
         "accepted_date": "2026-11-16",
-        "platform_accepted_head": "1501940b74e0c443b33f31679c55c6fbfb7663be",
+        "platform_accepted_head": "cd76a94d4a0b8fc45a04f1a8816d4883c19a2da9",
         "platform_accepted_head_scope": "the Packet C Platform head: #45-#206 (#45-#204 of the accepted P8 head c14254f6 + migration 205 SHA-256 306756696D510E38C34A341EDA2EDB712B98B4D2E34B6F3CA8BB88879C1836AA + migration 206 SHA-256 5366FFD862B69083889251FFA69DF117AA180CD0B7828A4F0C3FEA50498C6D6B, both never applied anywhere) and PACKET_C_RUNBOOK.md (3.5 jobs created disabled incl. event_video_abandon_sweep_15m; 028E state:206 133 / 0 / 2 / 1)",
         "platform_accepted_head_before_note_20261027_records_2b": "no platform_accepted_head leaf existed on the P9 node; the P8-LIVE node keeps c14254f6 as written (superseded as Packet C head by this one)",
         "p9-accept": {
@@ -62511,6 +62525,52 @@
           "report_sha256": "5F00B962F54E95A609E3F6DEC1DC12B5216AFE8BA48BA4F48081D652D2EFE657",
           "next": "P9-R16-ACCEPT",
           "see": "p9_independent_review155_20261116_review155"
+        },
+        "node_before_20261116_ops_217c_step0": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2 +review-151-r2 +p9-r15-accept +p9-r16 +review-155",
+        "status_before_20261116_ops_217c_step0": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer_before_20261116_ops_217c_step0": "P9-R16-ACCEPT",
+        "owner_acceptance_before_20261116_ops_217c_step0": "ACCEPTED_BY_OWNER (P9-R15-ACCEPT, 2026-11-16 07:40)",
+        "platform_accepted_head_before_20261116_ops_217c_step0": "1501940b74e0c443b33f31679c55c6fbfb7663be",
+        "p9-r16-accept": {
+          "at": "2026-11-16T20:30:52.000Z",
+          "date": "2026-11-16",
+          "owner_time": "2026-11-16 21:25 (as the OPS-217c brief states)",
+          "packet": "JF027-OPS-217c step 0 (Owner acceptance to the ledger; OPS track session)",
+          "status": "ACCEPTED (Owner) · cd76a94d · Packet C Platform head",
+          "decision": "P9-R16-ACCEPT",
+          "brief": "C:/dev/jf-briefs/OPS-217c.md",
+          "brief_sha256": "5748C8FCFEA1E9038C5797303C19B03F15F16183B766BDFC6C3ABDD35CF3A65B",
+          "brief_section0_verbatim": "DECISIONS.md + `RULINGS-20261116.md` append + ledger: **P9-R16-ACCEPT (Owner, 2026-11-16 21:25)** — REVIEW-155 PASS (P1 0 · P2 0 · P3 2 · P4 7); Platform accepted head **`1501940b` → `cd76a94d`** (p9-r10 = 1501940b + 9; migration 217c). R155-01 (Görevli reads only open + own; ruling: whole board) and R155-02 (`gift_received`, `event_published_members` policy rows not pushable) → **218** (no R1). Reviews, d23a and the Packet C train build from `cd76a94d`. Ledger P9 `+p9-r16-accept` ACCEPTED at `cd76a94d`, pointer OPS-217c.",
+          "rulings_file": "C:/dev/jf-briefs/RULINGS-20261116.md (appended)",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-217c-20261116",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-217c-20261116/TASK_RECORD_JF027_OPS_217c.md (written at step 7)",
+          "platform_head": "cd76a94d4a0b8fc45a04f1a8816d4883c19a2da9",
+          "platform_head_before": "1501940b74e0c443b33f31679c55c6fbfb7663be",
+          "migrations": {
+            "217c": "20270305210000_p9_r16_public_reads.sql SHA-256 39FDC817891D4BA12A2181CE5421FAB0FA20A9F22F7A73D582E67532AD69FD1F (LF); 216 .. 217b byte-identical to 1501940b"
+          },
+          "chain": "1501940b + 9 commits (git log 1501940b..cd76a94d --oneline), 0 merges",
+          "commits_since_1501940b": [
+            "5e693fd3 P9R16-1",
+            "eeda41b2 P9R16-2",
+            "8236b5cb P9R16-3",
+            "86178587 P9R16-4",
+            "eb7e6b29 P9R16-5",
+            "3ca0db4e P9R16-6",
+            "e5942d3a P9R16-7",
+            "85a2c682 P9R16-8",
+            "cd76a94d P9R16-9"
+          ],
+          "review": "REVIEW-155 PASS (P1 0 / P2 0 / P3 2 / P4 7); record 5F00B962F54E95A609E3F6DEC1DC12B5216AFE8BA48BA4F48081D652D2EFE657, findings 6D69CED8DC460ADD055CFAFEF0D9BDC7BC30F57E8424BD02BABADC597685A8D2, evidence 4090FA533B932E93BBF7DDA9CCD762F07C5D07F011B079D6C802B3FBA3615CBB, bridge 6940B8AC24FF74FE0303AB8EA10B64349D307295C6F8B88AD60228CDA100C740, verdict 6E5E2CB5FBB06098B0FFA02C1CBC03212A926D42BF7C454A42F5995D4C53ECE2",
+          "reviews_from_now": "reviews, d23a and the Packet C train build from cd76a94d (217c world)",
+          "carried_218": [
+            "R155-01: the Gorevli reads the whole board (Benim · Acik · Ustlenilen · Tamamlanan), takes only open tasks",
+            "R155-02: gift_received (tickets_gifts) and event_published_members (event_updates) policy rows pushable"
+          ],
+          "pass_is_not_closure": "implementer and reviewer PASS were not closure; P9-R16-ACCEPT is",
+          "pointer": "OPS-217c",
+          "pushed": false,
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–217c"
         }
       },
       "s_de_d_20261024_records_1": {
@@ -64001,8 +64061,8 @@
         "accepted_in_20261027_records_2b": "ACCEPTED (Owner) with P9 + R1..R4 and addenda at Platform p9 0619e58a (D-P9-OWNER-ACCEPTANCE); see p9_platform_20261024_records_1/p9-accept; this entry's status leaf is history (left as written)"
       },
       "s_de_e_20261027_records_2b": {
-        "node": "S-DE-E +done +ops-207 +ops-208 +ops-semipro +ops-209 +ops-210 +ops-211 +ops-211-212 +ops-functions-1 +ops-web-public-1 +ops-213 +ops-214 +ops-215 +ops-216 +ops-217",
-        "status": "DONE (Owner) · staging 217b · 1501940b (functions d3f663e2 = 1501940b; geocode google, city mode)",
+        "node": "S-DE-E +done +ops-207 +ops-208 +ops-semipro +ops-209 +ops-210 +ops-211 +ops-211-212 +ops-functions-1 +ops-web-public-1 +ops-213 +ops-214 +ops-215 +ops-216 +ops-217 +ops-217c",
+        "status": "DONE (Owner) · staging 217c · cd76a94d (functions d3f663e2 + push-dispatch v11 = cd76a94d; push allowlist; geocode google, city mode)",
         "pointer": "STORE-READY",
         "at": "2026-10-27T13:42:46.000Z",
         "date": "2026-10-27",
@@ -64720,6 +64780,54 @@
           "pointers": "P9 node OPS-217 (step 0; unchanged here); others unchanged",
           "production_touched": "NO",
           "production": "PRODUCTION NOT_APPLIED for migrations 121–217b"
+        },
+        "node_before_20261116_ops_217c": "S-DE-E +done +ops-207 +ops-208 +ops-semipro +ops-209 +ops-210 +ops-211 +ops-211-212 +ops-functions-1 +ops-web-public-1 +ops-213 +ops-214 +ops-215 +ops-216 +ops-217",
+        "status_before_20261116_ops_217c": "DONE (Owner) · staging 217b · 1501940b (functions d3f663e2 = 1501940b; geocode google, city mode)",
+        "ops_217c": {
+          "at": "2026-11-16T21:37:41.000Z",
+          "date": "2026-11-16",
+          "outcome": "DONE (217c applied to staging and verified; push-dispatch v11 from cd76a94d; NOTIF-1 re-test a-c PASS, d BLOCKED at accept; staging 217c; gate off)",
+          "packet": "JF027-OPS-217c (OPS, staging + P9-R16-ACCEPT): apply 217c (head cd76a94d) to staging; deploy push-dispatch from the same head; settings-key check; NOTIF-1 re-test; post-checks",
+          "brief": "C:/dev/jf-briefs/OPS-217c.md (sha256 5748C8FCFEA1E9038C5797303C19B03F15F16183B766BDFC6C3ABDD35CF3A65B)",
+          "implementer": "one AI session, 0 sub-agents; staging-only credentials by name",
+          "owner_confirmed": "the live apply, the Edge deploy and the phone test (in session)",
+          "platform_source": "LF archive of p9-r10 cd76a94d4a0b8fc45a04f1a8816d4883c19a2da9 (C:/dev/jf-ops217c-runner/platform-cd76a94d; 217c 39FDC817, 0 CR; runbook mode m217c)",
+          "step0": "P9-R16-ACCEPT written first (ledger_step0.py, dry run on a copy): P9 +p9-r16-accept, pointer OPS-217c, platform_accepted_head cd76a94d; DECISIONS.md P9-R16-ACCEPT verbatim; RULINGS-20261116.md appended",
+          "backup_a": "C:/dev/staging-backups/staging-pre-217c-20261116T203339Z.dump (pg_dump -Fc 17.6, 73,200,820 bytes, 6,387 TOC entries, 20:33:39Z) sha256 2321b7a473dbf43154fd1baffb7a75f66189720f6fc672025b29f20ddd97debd; local only; the rollback image",
+          "dry_run": "local copy of the fresh staging dump (0 restore errors, 261 / 180): 217c attempt 1, commit window 618 ms, ACCESS EXCLUSIVE on the three notification tables only (0 auth / storage / events / tickets / orders); re-run \"already recorded\", REAPPLY changed 0; keys carried 1 of 41; suites 217c 87/87, build-41 replay 11/11, address sweep 9/9; anon leak check 2 (217b) -> 0 (217c)",
+          "apply": "staging, apply_022s_migration.sh m217c once (HOSTED=0, role postgres, session pooler), 20:46:20.8Z - 20:46:28.6Z, attempt 1, 0 clean aborts / 0 deadlocks, wall 5,353 ms, commit window 4,010 ms; 0 client sessions waited on a lock; PREIMAGE_OK post-217b / POSTIMAGE_OK 34 functions; settings keys carried over 1 of 41; ledger 262 / 181 after #44",
+          "edge": "push-dispatch v10 -> v11 from cd76a94d (5/5 files = cd76a94d; verify_jwt false); secret names 24 unchanged; reconcile job 9 calls the 217c receipt step (no cron change)",
+          "notif": "NOTIF-1 re-test (iPhone build 41, staging, main allowlisted): (a) friend_request sent on the next cron slot with 2 Expo ticket ids, lock screen, receipt reconciled (iOS ok, android DeviceNotRegistered -> token inactive); (b) push_social off set on the phone -> settings_disabled, in-app row shown; (c) push_tickets_gifts off (mirrored from the old key) -> arrived; (d) BLOCKED at accept (no active Host Event with main on the team; build 41 cannot accept a team invitation; the event_team_invite itself pushed); push tap -> last screen, deterministic -> d23a; 0 deliveries to other accounts",
+          "post": "registry 217 - 217c (262 / 181); inventory staging = dry-run end, 0 lines differ; min_client_build NULL; PUBLIC 0 / anon 72 / authenticated 673; get_my_notifications_v2 / counts explicit authenticated grants; keys on staging carried 1 of 41; preview /e info block rendered, organizer follower count and /u counters / Vitrin NOT rendered by the preview client though the server answers them (OBS-OPS217C-5, R10a-1); sitemap 404 (R10a-1); anon leak probe: the two 217b reads carry address_masked (0 masked test Events on staging; masking proven on the copy); Gorevli board not measured (no fixture); feed v5 x20 p95 236 / 194 ms; 30-min error watch: no new error class, 0 push 503; test accounts signed out globally",
+          "staging_end": "head 20270305210000 (#217c), 262 / 181; gate off; functions 14 (push-dispatch v11); cron 13 active; free on; paid off; seated on; push allowlist (main); ACTIVE_HEALTHY",
+          "deviations": [
+            "DEV-OPS217C-1",
+            "DEV-OPS217C-2",
+            "DEV-OPS217C-3",
+            "DEV-OPS217C-4",
+            "DEV-OPS217C-5",
+            "DEV-OPS217C-6",
+            "DEV-OPS217C-7",
+            "DEV-OPS217C-8"
+          ],
+          "observations": [
+            "OBS-OPS217C-1",
+            "OBS-OPS217C-2",
+            "OBS-OPS217C-3",
+            "OBS-OPS217C-4",
+            "OBS-OPS217C-5",
+            "OBS-OPS217C-6"
+          ],
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-217c-20261116/TASK_RECORD_JF027_OPS_217c.md",
+          "record_sha256": "95547234520E04C4129A4543B4BEF13A64E4C65FDB8F5BB7D393EFE2C0E464BB",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-217c-20261116/SHA256_EVIDENCE.txt",
+          "evidence_sha256": "written after this ledger write (hash in the bridge)",
+          "evidence_id": "EV-JF027-OPS-217C-20261116",
+          "g6": "unchanged (the brief names no G6 change)",
+          "accepted_heads": "Platform cd76a94d (P9-R16-ACCEPT, step 0); others unchanged",
+          "pointers": "P9 node OPS-217c (step 0; unchanged here); others unchanged",
+          "production_touched": "NO",
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–217c"
         }
       },
       "store_ready_20261027_records_2b": {
@@ -80865,8 +80973,8 @@
         "date": "2026-11-16",
         "packet": "JF027-P9-R16 + ADDENDUM-1 (P9 track; implementer, fresh session; migration 217c: public reads + launch fixes, D-R16-SCOPE / D-R16-SCOPE-2)",
         "node": "+p9-r16",
-        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
-        "pointer": "P9-R16-ACCEPT",
+        "status": "ACCEPTED (Owner) · cd76a94d (P9-R16-ACCEPT)",
+        "pointer": "OPS-217c",
         "implementer": "one AI session (fresh; it ran no review: D-SESSION-ROLE-1), 1 code-only sub-agent (D-SUBAGENT-LIMIT-2: the push Edge sources + tests, disjoint files; no Docker / git / ledger)",
         "brief": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r16-20261116/logs/P9-R16.md (sha256 557B2B1501F8C06B2EA78434B788F57419B5CB6444028046330C6FCCB1AB61E5)",
         "step0": "D-R16-SCOPE (the brief title line, the \"Record at step 0\" sentence and items 1-9 verbatim): DECISIONS.md 70B01DE2 -> D6ACCF21 (dry run on a copy first)",
@@ -80991,7 +81099,9 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–217c",
         "status_before_20261116_review155": "IMPLEMENTED · awaiting review 155",
-        "pointer_before_20261116_review155": "REVIEW-155"
+        "pointer_before_20261116_review155": "REVIEW-155",
+        "status_before_20261116_ops_217c_step0": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer_before_20261116_ops_217c_step0": "P9-R16-ACCEPT"
       },
       "review_156_20261116_review156": {
         "at": "2026-11-16T20:02:52.000Z",
@@ -81216,7 +81326,15 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-217c",
-        "jf027_verified": false
+        "jf027_verified": false,
+        "owner_ruling_20261116_ops_217c_step0": {
+          "at": "2026-11-16T20:30:52.000Z",
+          "decision": "P9-R16-ACCEPT",
+          "owner_time": "2026-11-16 21:25",
+          "ruling": "REVIEW-155 PASS accepted (P1 0 · P2 0 · P3 2 · P4 7); R155-01 (Gorevli reads only open + own; ruling: whole board) and R155-02 (gift_received, event_published_members policy rows not pushable) -> 218 (no R1) - answers OQ-R155-2; R155-02 stays P3 (OQ-R155-1)",
+          "verdict_leaf": "the review verdict PASS stays as the reviewer wrote it; the Owner routing is this key",
+          "recorded_by": "JF027-OPS-217c step 0"
+        }
       }
     },
     {
@@ -166979,6 +167097,16 @@
       "reason": "Owner acceptance S-PW-R9b-c-ACCEPT (2026-11-16 21:20) recorded by JF027-OPS-WEB-7 step 0: S-PW-R9b-c accepted at Web spw-r9 65ca0de (86b72f8 + 16) on REVIEW-156 PASS (P1 0 P2 0 P3 2 P4 4); R10a-1 and reviews start from 65ca0de; D-R156-RATINGS: R156-01 / -02 / -03 / -05 / -06 -> R10a-1, R156-04 -> R10b, OQ-R156-1 (claimed task refuses deletion) -> 218, OQ-2 -> OPS-WEB-7, OQ-3 Ops overview TR -> R10a-1, OQ-4 noted; evening rulings D-EDITOR-UX-2 / D-VENUE-LIBRARY-1 / D-PHOTO-VIEWER-1 / D-PUSH-PERMISSION-1 / D-R16-RATINGS recorded verbatim; S-PW node -> ACCEPTED (Owner) · 65ca0de, pointer OPS-WEB-7; G6, track and global pointers, execution checkpoint and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–217c."
     },
     {
+      "at": "2026-11-16T20:30:52.000Z",
+      "kind": "JF027_P9_R16_OWNER_ACCEPTANCE",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER (P9-R16-ACCEPT, via the OPS-217c brief) + OPERATOR (OPS-217c step 0; 0 sub-agents)",
+      "reason": "JF027-OPS-217c step 0 (0 sub-agents): P9-R16-ACCEPT recorded (Owner 2026-11-16 21:25): REVIEW-155 PASS (P1 0 / P2 0 / P3 2 / P4 7); Platform p9-r10 accepted head 1501940b -> cd76a94d (= 1501940b + 9 commits); migration 217c 39FDC817 (LF). R155-01 (Gorevli reads only open + own; ruling: whole board) and R155-02 (gift_received, event_published_members policy rows not pushable) -> 218 (no R1). Reviews, d23a and the Packet C train build from cd76a94d. P9 node -> ACCEPTED (Owner) · cd76a94d · Packet C Platform head, pointer OPS-217c, platform_accepted_head -> cd76a94d (the P9-R16 key likewise). G6, task statuses and every track / global pointer unchanged. PRODUCTION NOT_APPLIED for migrations 121–217c."
+    },
+    {
       "at": "2026-11-16T20:50:05.000Z",
       "kind": "JF027_OPS_WEB_7_RECORDED",
       "from_version": "0.4.0",
@@ -166987,6 +167115,16 @@
       "change_request": "none",
       "authority": "JF027-OPS-WEB-7 operator session",
       "reason": "JF027-OPS-WEB-7: S-PW-R9b-c-ACCEPT + D-R156-RATINGS + five evening rulings recorded (step 0, Web 65ca0de); dashboard and public site built at 65ca0de (staging, origins; a build without them refused rc 1; VITE_SERVER_216A on) and deployed: alias editor-v2 af7ca67d (rollback aebfcf7b), preview.join-folk.com 4661c218 (rollback 34e34f7c); r9bc branch deployments 0f43923b / 7f3dc883 deleted; production-mode artefacts dashboard-prod / web-prod-65ca0de.zip kept for Packet C (not deployed); production ids unchanged; /map-tile 403 / 200 / 429 at #61; post-checks recorded (R156-01 open as routed); Lighthouse recorded. S-PW node -> DONE, pointer S-PW-R10a-1; track / global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged by this write; production touched: NO; PRODUCTION NOT_APPLIED for migrations 121–217c."
+    },
+    {
+      "at": "2026-11-16T21:37:41.000Z",
+      "kind": "JF027_OPS_217C_DONE",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER (P9-R16-ACCEPT, via the OPS-217c brief) + OPERATOR (OPS-217c; 0 sub-agents)",
+      "reason": "JF027-OPS-217c (0 sub-agents; step 0 P9-R16-ACCEPT written before): migration 217c of p9-r10 cd76a94d applied to staging otzfwilsiqrvbpcyahuv: backup A 2321b7a4…; dry run: local copy of the fresh staging dump (0 restore errors, 261 / 180): 217c attempt 1, commit window 618 ms, ACCESS EXCLUSIVE on the three notification tables only (0 auth / storage / events / tickets / orders); re-run \"already recorded\", REAPPLY changed 0; keys carried 1 of 41; suites 217c 87/87, build-41 replay 11/11, address sweep 9/9; anon leak check 2 (217b) -> 0 (217c); staging, apply_022s_migration.sh m217c once (HOSTED=0, role postgres, session pooler), 20:46:20.8Z - 20:46:28.6Z, attempt 1, 0 clean aborts / 0 deadlocks, wall 5,353 ms, commit window 4,010 ms; 0 client sessions waited on a lock; PREIMAGE_OK post-217b / POSTIMAGE_OK 34 functions; settings keys carried over 1 of 41; ledger 262 / 181 after #44; inventory diff vs the dry-run end 0; min_client_build NULL; grants 0 / 72 / 673 (list / counts explicit); push-dispatch v10 -> v11 from cd76a94d (5/5 files = cd76a94d; verify_jwt false); secret names 24 unchanged; reconcile job 9 calls the 217c receipt step (no cron change); NOTIF-1 re-test (iPhone build 41, staging, main allowlisted): (a) friend_request sent on the next cron slot with 2 Expo ticket ids, lock screen, receipt reconciled (iOS ok, android DeviceNotRegistered -> token inactive); (b) push_social off set on the phone -> settings_disabled, in-app row shown; (c) push_tickets_gifts off (mirrored from the old key) -> arrived; (d) BLOCKED at accept (no active Host Event with main on the team; build 41 cannot accept a team invitation; the event_team_invite itself pushed); push tap -> last screen, deterministic -> d23a; 0 deliveries to other accounts. S-DE-E -> DONE (Owner) · staging 217c · cd76a94d (functions d3f663e2 + push-dispatch v11 = cd76a94d; push allowlist; geocode google, city mode); AE scope staging line -> #217c; PRODUCTION NOT_APPLIED for migrations 121–217c."
     }
   ],
   "delegated_decision_policy": {
@@ -307379,7 +307517,7 @@
       "AE": {
         "task_id": "JF-CLOSE-027",
         "check_id": "STORE-READY",
-        "scope": "STORE-READY: Mobile store-readiness pass (D-STORE-READY-2 §B STORE-READY row; after D-13, before build 35; verified with paid_ticketing off, D-ENTITY-1 §3). Staging is at #217b (OPS-217: migrations 217 / 217a / 217b of p9-r10 1501940b, 2026-11-16: the P9-R15 pre-launch server items, the seated checkout on the painted capacity with the stored numbers backfilled (36 Events / 75 types / 56 changed), the removal releases; the one-off task release of the four pre-217a pairs; gate still off; the 9 build-41 shims stay until 218; 216e via OPS-216, 2026-11-14: the P9-R14 server items, the 9 build-41 task shims (D-GATE-2; removed in 217), the Event-team reads (D-TEAM-EVENT-READ-1); gate still off; test accounts semi_pro (Host test-semipro, one venue, one reservation-mode draft Event) and the Ops Host (test-ops-host); seated_ticketing on since OPS-WEB-2 (2026-11-11, audited); 215'' via OPS-215, 2026-11-11: the seat-map v2 core beside v1 (361 v1 layouts / 708,714 seats copied), the minimum-client gate off (min_client_build NULL: the 19 retired RPCs answer as 214'), the attendee-only address (467 personal Events backfilled), Host privacy, message requests; seated_ticketing off; 214 via OPS-214; the review prompt sweep review_prompt_sweep_10m active, every 10 min; geocode_address_v1 of d3f663e2 (city search, PC-GEOCODE-214) deployed with GEOCODE_PROVIDER=google) with 14 functions (S-DE-E DONE; OPS-FUNCTIONS-1, 2026-11-03: geocode_address_v1 new, event-video-stream-webhook and transactional-email from p9 cc41c43a, the other 11 from p9 0619e58a; geocode_address_v1 answered 502 PROVIDER_UNAVAILABLE on its one post-check call, OQ-OPSF-2): sweep + go-live jobs active, mark_ended_events_v1 unscheduled (Packet C decides), the video re-check sweep jf-event-video-recheck every minute (PC-VIDEO-RECHECK done), Host reviews / ratings / followers keyed by hosts.id, wall relics on for the 45 system walls, host-media bucket public-read, effective_status in the six reads, build-37 phones lose open_city_wall_v1 / activate_city_wall_v1 until build 38, free ticketing on, paid ticketing off, push delivery closed (mode unset, D-SDE-E-2). In parallel D-13 -> review 115 -> D-13-ACCEPT; then S-PW-R3 -> review; build 35 + device run 3 -> S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–217b.",
+        "scope": "STORE-READY: Mobile store-readiness pass (D-STORE-READY-2 §B STORE-READY row; after D-13, before build 35; verified with paid_ticketing off, D-ENTITY-1 §3). Staging is at #217c (OPS-217c: migration 217c of p9-r10 cd76a94d, 2026-11-16: the public reads, the notification categories / seven keys, the push ticket ids + receipts; push-dispatch v11 from the same head; push allowlist (main only); gate still off; 217b via OPS-217, 2026-11-16: the P9-R15 pre-launch server items, the seated checkout on the painted capacity with the stored numbers backfilled (36 Events / 75 types / 56 changed), the removal releases; the one-off task release of the four pre-217a pairs; gate still off; the 9 build-41 shims stay until 218; 216e via OPS-216, 2026-11-14: the P9-R14 server items, the 9 build-41 task shims (D-GATE-2; removed in 217), the Event-team reads (D-TEAM-EVENT-READ-1); gate still off; test accounts semi_pro (Host test-semipro, one venue, one reservation-mode draft Event) and the Ops Host (test-ops-host); seated_ticketing on since OPS-WEB-2 (2026-11-11, audited); 215'' via OPS-215, 2026-11-11: the seat-map v2 core beside v1 (361 v1 layouts / 708,714 seats copied), the minimum-client gate off (min_client_build NULL: the 19 retired RPCs answer as 214'), the attendee-only address (467 personal Events backfilled), Host privacy, message requests; seated_ticketing off; 214 via OPS-214; the review prompt sweep review_prompt_sweep_10m active, every 10 min; geocode_address_v1 of d3f663e2 (city search, PC-GEOCODE-214) deployed with GEOCODE_PROVIDER=google) with 14 functions (S-DE-E DONE; OPS-FUNCTIONS-1, 2026-11-03: geocode_address_v1 new, event-video-stream-webhook and transactional-email from p9 cc41c43a, the other 11 from p9 0619e58a; geocode_address_v1 answered 502 PROVIDER_UNAVAILABLE on its one post-check call, OQ-OPSF-2): sweep + go-live jobs active, mark_ended_events_v1 unscheduled (Packet C decides), the video re-check sweep jf-event-video-recheck every minute (PC-VIDEO-RECHECK done), Host reviews / ratings / followers keyed by hosts.id, wall relics on for the 45 system walls, host-media bucket public-read, effective_status in the six reads, build-37 phones lose open_city_wall_v1 / activate_city_wall_v1 until build 38, free ticketing on, paid ticketing off, push delivery closed (mode unset, D-SDE-E-2). In parallel D-13 -> review 115 -> D-13-ACCEPT; then S-PW-R3 -> review; build 35 + device run 3 -> S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–217c.",
         "decision_dependencies": [
           "D-027S-OQ-ALL",
           "D-027S-F031-FIRST",
@@ -309677,7 +309815,8 @@
         "scope_before_20261107_ops_214": "STORE-READY: Mobile store-readiness pass (D-STORE-READY-2 §B STORE-READY row; after D-13, before build 35; verified with paid_ticketing off, D-ENTITY-1 §3). Staging is at #213 (OPS-213: migration 213''' of p9-r10 8d8ab185, 2026-11-05; 211 / 212 via OPS-211+212; the review prompt sweep review_prompt_sweep_10m active, every 10 min; geocode_address_v1 of 8d8ab185 deployed with GEOCODE_PROVIDER=google, PC-GEOCODE done) with 14 functions (S-DE-E DONE; OPS-FUNCTIONS-1, 2026-11-03: geocode_address_v1 new, event-video-stream-webhook and transactional-email from p9 cc41c43a, the other 11 from p9 0619e58a; geocode_address_v1 answered 502 PROVIDER_UNAVAILABLE on its one post-check call, OQ-OPSF-2): sweep + go-live jobs active, mark_ended_events_v1 unscheduled (Packet C decides), the video re-check sweep jf-event-video-recheck every minute (PC-VIDEO-RECHECK done), Host reviews / ratings / followers keyed by hosts.id, wall relics on for the 45 system walls, host-media bucket public-read, effective_status in the six reads, build-37 phones lose open_city_wall_v1 / activate_city_wall_v1 until build 38, free ticketing on, paid ticketing off, push delivery closed (mode unset, D-SDE-E-2). In parallel D-13 -> review 115 -> D-13-ACCEPT; then S-PW-R3 -> review; build 35 + device run 3 -> S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–213.",
         "scope_before_20261111_ops_215": "STORE-READY: Mobile store-readiness pass (D-STORE-READY-2 §B STORE-READY row; after D-13, before build 35; verified with paid_ticketing off, D-ENTITY-1 §3). Staging is at #214 (OPS-214: migration 214' of p9-r10 d3f663e2, 2026-11-07: the legacy tasks migrated into the one engine (89 tasks), seated_ticketing off, hosts.slug set, activate_city_wall_v2; 213 via OPS-213; the review prompt sweep review_prompt_sweep_10m active, every 10 min; geocode_address_v1 of d3f663e2 (city search, PC-GEOCODE-214) deployed with GEOCODE_PROVIDER=google) with 14 functions (S-DE-E DONE; OPS-FUNCTIONS-1, 2026-11-03: geocode_address_v1 new, event-video-stream-webhook and transactional-email from p9 cc41c43a, the other 11 from p9 0619e58a; geocode_address_v1 answered 502 PROVIDER_UNAVAILABLE on its one post-check call, OQ-OPSF-2): sweep + go-live jobs active, mark_ended_events_v1 unscheduled (Packet C decides), the video re-check sweep jf-event-video-recheck every minute (PC-VIDEO-RECHECK done), Host reviews / ratings / followers keyed by hosts.id, wall relics on for the 45 system walls, host-media bucket public-read, effective_status in the six reads, build-37 phones lose open_city_wall_v1 / activate_city_wall_v1 until build 38, free ticketing on, paid ticketing off, push delivery closed (mode unset, D-SDE-E-2). In parallel D-13 -> review 115 -> D-13-ACCEPT; then S-PW-R3 -> review; build 35 + device run 3 -> S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–214.",
         "scope_before_20261114_ops_216": "STORE-READY: Mobile store-readiness pass (D-STORE-READY-2 §B STORE-READY row; after D-13, before build 35; verified with paid_ticketing off, D-ENTITY-1 §3). Staging is at #215 (OPS-215: migration 215'' of p9-r10 98347448, 2026-11-11: the seat-map v2 core beside v1 (361 v1 layouts / 708,714 seats copied), the minimum-client gate off (min_client_build NULL: the 19 retired RPCs answer as 214'), the attendee-only address (467 personal Events backfilled), Host privacy, message requests; seated_ticketing off; 214 via OPS-214; the review prompt sweep review_prompt_sweep_10m active, every 10 min; geocode_address_v1 of d3f663e2 (city search, PC-GEOCODE-214) deployed with GEOCODE_PROVIDER=google) with 14 functions (S-DE-E DONE; OPS-FUNCTIONS-1, 2026-11-03: geocode_address_v1 new, event-video-stream-webhook and transactional-email from p9 cc41c43a, the other 11 from p9 0619e58a; geocode_address_v1 answered 502 PROVIDER_UNAVAILABLE on its one post-check call, OQ-OPSF-2): sweep + go-live jobs active, mark_ended_events_v1 unscheduled (Packet C decides), the video re-check sweep jf-event-video-recheck every minute (PC-VIDEO-RECHECK done), Host reviews / ratings / followers keyed by hosts.id, wall relics on for the 45 system walls, host-media bucket public-read, effective_status in the six reads, build-37 phones lose open_city_wall_v1 / activate_city_wall_v1 until build 38, free ticketing on, paid ticketing off, push delivery closed (mode unset, D-SDE-E-2). In parallel D-13 -> review 115 -> D-13-ACCEPT; then S-PW-R3 -> review; build 35 + device run 3 -> S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–215.",
-        "scope_before_20261116_ops_217": "STORE-READY: Mobile store-readiness pass (D-STORE-READY-2 §B STORE-READY row; after D-13, before build 35; verified with paid_ticketing off, D-ENTITY-1 §3). Staging is at #216e (OPS-216: migrations 216 / 216a / 216b / 216c / 216d / 216e of p9-r10 e2cc9e60, 2026-11-14: the P9-R14 server items, the 9 build-41 task shims (D-GATE-2; removed in 217), the Event-team reads (D-TEAM-EVENT-READ-1); gate still off; test accounts semi_pro (Host test-semipro, one venue, one reservation-mode draft Event) and the Ops Host (test-ops-host); seated_ticketing on since OPS-WEB-2 (2026-11-11, audited); 215'' via OPS-215, 2026-11-11: the seat-map v2 core beside v1 (361 v1 layouts / 708,714 seats copied), the minimum-client gate off (min_client_build NULL: the 19 retired RPCs answer as 214'), the attendee-only address (467 personal Events backfilled), Host privacy, message requests; seated_ticketing off; 214 via OPS-214; the review prompt sweep review_prompt_sweep_10m active, every 10 min; geocode_address_v1 of d3f663e2 (city search, PC-GEOCODE-214) deployed with GEOCODE_PROVIDER=google) with 14 functions (S-DE-E DONE; OPS-FUNCTIONS-1, 2026-11-03: geocode_address_v1 new, event-video-stream-webhook and transactional-email from p9 cc41c43a, the other 11 from p9 0619e58a; geocode_address_v1 answered 502 PROVIDER_UNAVAILABLE on its one post-check call, OQ-OPSF-2): sweep + go-live jobs active, mark_ended_events_v1 unscheduled (Packet C decides), the video re-check sweep jf-event-video-recheck every minute (PC-VIDEO-RECHECK done), Host reviews / ratings / followers keyed by hosts.id, wall relics on for the 45 system walls, host-media bucket public-read, effective_status in the six reads, build-37 phones lose open_city_wall_v1 / activate_city_wall_v1 until build 38, free ticketing on, paid ticketing off, push delivery closed (mode unset, D-SDE-E-2). In parallel D-13 -> review 115 -> D-13-ACCEPT; then S-PW-R3 -> review; build 35 + device run 3 -> S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–216e."
+        "scope_before_20261116_ops_217": "STORE-READY: Mobile store-readiness pass (D-STORE-READY-2 §B STORE-READY row; after D-13, before build 35; verified with paid_ticketing off, D-ENTITY-1 §3). Staging is at #216e (OPS-216: migrations 216 / 216a / 216b / 216c / 216d / 216e of p9-r10 e2cc9e60, 2026-11-14: the P9-R14 server items, the 9 build-41 task shims (D-GATE-2; removed in 217), the Event-team reads (D-TEAM-EVENT-READ-1); gate still off; test accounts semi_pro (Host test-semipro, one venue, one reservation-mode draft Event) and the Ops Host (test-ops-host); seated_ticketing on since OPS-WEB-2 (2026-11-11, audited); 215'' via OPS-215, 2026-11-11: the seat-map v2 core beside v1 (361 v1 layouts / 708,714 seats copied), the minimum-client gate off (min_client_build NULL: the 19 retired RPCs answer as 214'), the attendee-only address (467 personal Events backfilled), Host privacy, message requests; seated_ticketing off; 214 via OPS-214; the review prompt sweep review_prompt_sweep_10m active, every 10 min; geocode_address_v1 of d3f663e2 (city search, PC-GEOCODE-214) deployed with GEOCODE_PROVIDER=google) with 14 functions (S-DE-E DONE; OPS-FUNCTIONS-1, 2026-11-03: geocode_address_v1 new, event-video-stream-webhook and transactional-email from p9 cc41c43a, the other 11 from p9 0619e58a; geocode_address_v1 answered 502 PROVIDER_UNAVAILABLE on its one post-check call, OQ-OPSF-2): sweep + go-live jobs active, mark_ended_events_v1 unscheduled (Packet C decides), the video re-check sweep jf-event-video-recheck every minute (PC-VIDEO-RECHECK done), Host reviews / ratings / followers keyed by hosts.id, wall relics on for the 45 system walls, host-media bucket public-read, effective_status in the six reads, build-37 phones lose open_city_wall_v1 / activate_city_wall_v1 until build 38, free ticketing on, paid ticketing off, push delivery closed (mode unset, D-SDE-E-2). In parallel D-13 -> review 115 -> D-13-ACCEPT; then S-PW-R3 -> review; build 35 + device run 3 -> S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–216e.",
+        "scope_before_20261116_ops_217c": "STORE-READY: Mobile store-readiness pass (D-STORE-READY-2 §B STORE-READY row; after D-13, before build 35; verified with paid_ticketing off, D-ENTITY-1 §3). Staging is at #217b (OPS-217: migrations 217 / 217a / 217b of p9-r10 1501940b, 2026-11-16: the P9-R15 pre-launch server items, the seated checkout on the painted capacity with the stored numbers backfilled (36 Events / 75 types / 56 changed), the removal releases; the one-off task release of the four pre-217a pairs; gate still off; the 9 build-41 shims stay until 218; 216e via OPS-216, 2026-11-14: the P9-R14 server items, the 9 build-41 task shims (D-GATE-2; removed in 217), the Event-team reads (D-TEAM-EVENT-READ-1); gate still off; test accounts semi_pro (Host test-semipro, one venue, one reservation-mode draft Event) and the Ops Host (test-ops-host); seated_ticketing on since OPS-WEB-2 (2026-11-11, audited); 215'' via OPS-215, 2026-11-11: the seat-map v2 core beside v1 (361 v1 layouts / 708,714 seats copied), the minimum-client gate off (min_client_build NULL: the 19 retired RPCs answer as 214'), the attendee-only address (467 personal Events backfilled), Host privacy, message requests; seated_ticketing off; 214 via OPS-214; the review prompt sweep review_prompt_sweep_10m active, every 10 min; geocode_address_v1 of d3f663e2 (city search, PC-GEOCODE-214) deployed with GEOCODE_PROVIDER=google) with 14 functions (S-DE-E DONE; OPS-FUNCTIONS-1, 2026-11-03: geocode_address_v1 new, event-video-stream-webhook and transactional-email from p9 cc41c43a, the other 11 from p9 0619e58a; geocode_address_v1 answered 502 PROVIDER_UNAVAILABLE on its one post-check call, OQ-OPSF-2): sweep + go-live jobs active, mark_ended_events_v1 unscheduled (Packet C decides), the video re-check sweep jf-event-video-recheck every minute (PC-VIDEO-RECHECK done), Host reviews / ratings / followers keyed by hosts.id, wall relics on for the 45 system walls, host-media bucket public-read, effective_status in the six reads, build-37 phones lose open_city_wall_v1 / activate_city_wall_v1 until build 38, free ticketing on, paid ticketing off, push delivery closed (mode unset, D-SDE-E-2). In parallel D-13 -> review 115 -> D-13-ACCEPT; then S-PW-R3 -> review; build 35 + device run 3 -> S-OPS-2 -> Packet C. PRODUCTION NOT_APPLIED for migrations 121–217b."
       },
       "S": {
         "task_id": "JF-CLOSE-027",
@@ -323583,5 +323722,7 @@
   "checkpoint_evidence_before_20261116_review155": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r16-20261116/TASK_RECORD_JF027_P9_R16.md",
   "updated_at_before_20261116_review155": "2026-11-16T20:02:52.000Z",
   "updated_at_before_20261116_spwr9bcaccept": "2026-11-16T20:16:52.000Z",
-  "updated_at_before_20261116_opsweb7": "2026-11-16T20:30:52.000Z"
+  "updated_at_before_20261116_ops_217c_step0": "2026-11-16T20:26:15.000Z",
+  "updated_at_before_20261116_opsweb7": "2026-11-16T20:30:52.000Z",
+  "updated_at_before_20261116_ops_217c": "2026-11-16T20:50:05.000Z"
 }

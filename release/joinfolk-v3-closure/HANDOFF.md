@@ -7242,3 +7242,16 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Branch cleanup: joinfolk-web-preview r9bc 0f43923b + 7f3dc883 deleted (no r156 left). Production-mode artefacts for Packet C (not deployed): dashboard-prod-65ca0de.zip 11c37617, web-prod-65ca0de.zip 6cd0c6bf.
 - Post-checks: served bundles = built; /map-tile 403 / 200 / 429 at #61; album live, One cikanlara ekle enabled, Paylas /e/<slug>, task delete control, Mekan nouns, Ops login TR notice; public /e/<slug> 200 + canonical, author block, venue, robots Disallow + noindex, /v 404, /organizer-terms noindex; /e/<uuid> still 200 (R156-01 -> R10a-1); Lighthouse desktop 97/100/100/100, mobile 80/94/83/98.
 - S-PW node -> DONE, pointer S-PW-R10a-1. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-7-20261116/TASK_RECORD_JF027_OPS_WEB_7.md (SHA-256 3DD074A5CDC287076042683C2B2B9F3190A98AD60CAFE31D8EE314DA0606E80D). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–217c.
+
+# HANDOFF - JF-CLOSE-027 OPS-217c step 0: P9-R16-ACCEPT recorded (OPS track, 2026-11-16)
+
+- P9-R16-ACCEPT (2026-11-16 21:25): REVIEW-155 PASS (P1 0 / P2 0 / P3 2 / P4 7); Platform p9-r10 cd76a94d (217c 39FDC817) is the accepted Platform head (supersedes 1501940b). P9 node pointer -> OPS-217c. Reviews, d23a and the Packet C train build from cd76a94d.
+- Carried to 218 (no R1): R155-01 (the Gorevli reads the whole board; takes only open tasks), R155-02 (gift_received / event_published_members pushable).
+- Next: OPS-217c steps 1-7 (dry run, backup, staging 217c, the push-dispatch Edge deploy, the NOTIF-1 re-test, post-checks). PRODUCTION NOT_APPLIED for migrations 121–217c.
+
+# HANDOFF - JF-CLOSE-027 OPS-217c: staging at #217c, push-dispatch v11 (OPS track, 2026-11-16)
+
+- 217c (p9-r10 cd76a94d, P9-R16-ACCEPT) applied to staging once and verified: 262 / 181 after #44; gate off; grants 0 / 72 / 673; commit window 4.0 s; keys carried 1 of 41. push-dispatch v11 = cd76a94d; receipts reconciled by the existing cron job 9.
+- NOTIF-1 re-test: a / b / c PASS on the iPhone; d BLOCKED at accept (build 41 has no team-invite accept; the task notice needs a d21+ client and an active Host Event with the account on the team). Push tap -> last screen: deterministic, d23a.
+- For R10a-1 (web): the preview does not render the person counters / Vitrin or the organizer follower count that 217c answers; sitemap still 404. Packet C: deploy send-test-push and transactional-email with push-dispatch (shared push-delivery.ts).
+- Backup A 2321b7a4 kept in C:/dev/staging-backups (local). Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-217c-20261116/TASK_RECORD_JF027_OPS_217c.md (SHA-256 95547234520E04C4129A4543B4BEF13A64E4C65FDB8F5BB7D393EFE2C0E464BB). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–217c.
