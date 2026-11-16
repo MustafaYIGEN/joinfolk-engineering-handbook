@@ -9791,6 +9791,23 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
   > REVIEW-152 PASS (P1 0 · P2 0 · P3 3 · P4 7). Web accepted head **`64285ee` → `2e9fade`** (spw-r9 = `0a9caac` + 31). Carried to **S-PW-R9b-b** (after P9-R15-ACCEPT/OPS-217): R152-01 (team form remembers an unseen person — first item), R152-03 (analytics block grid), R152-11 (unpublish refusal copy), tile proxy referer/rate limit + licensed provider (Google Maps Platform static; key via OPS), content limits to 5000/2000/300 once 217 is on staging, ticket-limit dual write until 218, D-TASKS-7 board, 217 invitation UI, draft preview token, `PRODUCT_NAME_TAKEN`/`LABEL_TAKEN` codes, Görevlerim scope copy. Staging alias may serve the tile proxy (noindex, low volume) until R9b-b.
 - Web head: spw-web branch spw-r9 2e9fade013fd3e77b9a011890b9f0e64d9b102af (supersedes the S-PW-R9a accepted head 64285ee). S-PW node -> ACCEPTED (Owner) · 2e9fade, pointer OPS-WEB-5 (then Owner walk 3). The staging alias may serve the tile proxy (noindex, low volume) until R9b-b. G6, task statuses, track / global pointers unchanged. PRODUCTION NOT_APPLIED for migrations 121–216e.
 
+## D-R151-RATINGS (Owner, 2026-11-15 23:35; P9 track; recorded 2026-11-15T22:40:47.000Z by JF027-P9-R15-R1 step 0)
+
+- Source: C:/dev/jf-briefs/P9-R15-R1.md (SHA-256 D9B0A5A8DC995D333FE3750C78DC83F55ACEE9943AA8FDEFBC76CC2236DCE8C8; copy in the task evidence JF-CLOSE-027/p9-r15-r1-20261116/logs/), verbatim:
+  > **D-R151-RATINGS (Owner, 2026-11-15 23:35)** — R151-01/-02/-03 P2 → this packet; R151-04/-05/-06 P3 → this packet; P4s: Turkish İ/ı folding → this packet; Ops re-publish RPC → this packet; "old stored capacity labelled from the plan" → derive on read for seated Events (no backfill needed) → this packet; task assignment to a non-team attendee refused = intended. **Ruling R151-06**: on a **public** Event the Host's own photos accept comments from **any signed-in user** (Host block respected); follower-only is wrong; members-only/invite-only Events keep their audience rule. **Ruling R151-03**: `is_event_team` counts task assignees only while the assignment is **active** (open task, or completed task of a member not removed); removal of any team member (Event-level or Host-wide) unassigns their open tasks and ends their team status at once; completed tasks keep the name for display only.
+
+- Implemented in migration 217a (P9-R15-R1, `…_p9_r15_fix.sql`, requires 217; 216 … 217 stay byte-identical). PRODUCTION NOT_APPLIED for migrations 121–217a.
+
+## D-P9R15-SCOPE — the content-limits addition (Owner addition to P9-R15, missing from the D-P9R15-SCOPE record above; recorded 2026-11-15T22:40:47.000Z by JF027-P9-R15-R1 step 0)
+
+- Source 1: C:/dev/jf-briefs/REVIEW-151.md (SHA-256 D166B0ED057C07BD957BE961EB76D3EB10BE42805D77155D2439E80EA524B27D; copy in logs/), the D-R151-SCOPE text, verbatim:
+  > **content limits** (description 5000 / info-block 2000 / rules 300) — if 217 does not raise them, that is a P2 (the Owner's addition).
+
+- Source 2: C:/dev/jf-briefs/P9-R15-R1.md, fix 2, verbatim:
+  > 2. **R151-02** — CHECKs + validators: description 5000, info-block text 2000, rules 300; codes unchanged; test 4999/1999/299 accepted, 5001/2001/301 refused.
+
+- So D-P9R15-SCOPE reads: the content limits are description 5000 / info-block text 2000 / rules 300 characters (title 80 unchanged; codes unchanged). Implemented in 217a (R151-02).
+
 ## OPS-WEB-5-PUBLIC-PREVIEW (Owner, 2026-11-16, chat; S-PW track, Web; recorded 2026-11-15T23:09:22.000Z by the JF027-OPS-WEB-5 addendum)
 
 - Source: the Owner's message in the OPS-WEB-5 session, verbatim (also in C:/dev/jf-briefs/RULINGS-20261116.md):
