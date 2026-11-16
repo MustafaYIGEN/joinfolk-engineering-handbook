@@ -88575,6 +88575,27 @@
         "BRIDGE_P9_R16.txt": "the bridge, kept in the evidence folder"
       },
       "limitations": "implementer self-check by a fresh implementer session (D-SESSION-ROLE-1; review 155 is another session); local disposable containers only (p9r16-db 127.0.0.1:59695, p9r16-chain 127.0.0.1:59696, fresh for the proof; p9r16-stg 127.0.0.1:59697 dev only); the battery a declared list of 79 suites; no client changed (the web / mobile binds are R9b-c / d23a); no Edge Function changed; no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–217c"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW156-20261116",
+      "class": "INDEPENDENT_REVIEW+INTEGRITY+PROOF_TREE_DIFF+BUILDS_TESTS+PRODUCTION_MODE_LOCAL_BUILD+BUNDLE_GREP+LITERAL_RULE+FAIL_BEFORE_BEHAVIOURAL+HOST_WALKS+SEMIPRO_WALKS+OPS_LOCALHOST+PUBLIC_PAGES_64+ROBOTS_PER_HOST+BRANCH_DEPLOY_R156+LIGHTHOUSE_INTERLEAVED_X5+HAR+PRODUCTION_HOSTS_BLOCKED+PII_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review156-20261116/TASK_RECORD_JF027_REVIEW_156.md",
+      "sha256": "3DA18819DFE061D6E8EEE7DA39FC8686FE0F96B3E1DF889EF5D9FDD92D6B93E1",
+      "observed_at": "2026-11-16T20:02:52.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/gate.sh (head + base LF clones; dashboard builds spw / staging / production-mode local / VITE_SERVER_216A=0); review156-failsbefore.test.tsx / review156-failsbefore-web.test.mjs on both clones; r156_fb_public / r156_fb_dash / r156_fb_srcset (browser + node, base vs head); r156_wa_host / wa_leave / wa_layout, r156_wb_semi, r156_wc_ops, r156_wd_public / wd_venue_mock (Playwright, headless Chrome, R156-* on staging 217b); r156_robots.sh (local production-mode wrangler); branch deployment r156 of joinfolk-web-preview + r156_lighthouse.mjs (live, interleaved x5); r156_har_summary.mjs; r156_pii_scan.mjs; r156_cleanup.mjs; r156_signout_global.mjs; ledger_review156.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-156 of JF027-S-PW-R9b-c (Web spw-web spw-r9 65ca0de9)",
+      "verdict": "PASS",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_156.md": "3DA18819DFE061D6E8EEE7DA39FC8686FE0F96B3E1DF889EF5D9FDD92D6B93E1",
+        "FINDINGS_156.md": "64CA2E32545C85627CD1A2C29BBC05600AD39BFF6853D56F0993EC15B3490F73",
+        "VERDICT_R156.json": "F342388165ABA21CECB03B49F22CFDA8FCF9A931B2CF2C9B5AFCB4E3C687DB47",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "mobile / APK not run; the venue offering / clamp rows used a route-extended staging answer (the semi_pro venue has no offerings); the Event-level Yonetici foreign-account page is R10b; screenshots spot-read (personal / members / workspace / public); PRODUCTION NOT_APPLIED for migrations 121–217b"
     }
   ],
   "source_references": [
@@ -89067,7 +89088,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R16_IMPLEMENTED_REVIEW_155_NEXT_P_cd76a94d",
-  "updated_at": "2026-11-16T18:51:16.000Z",
+  "updated_at": "2026-11-16T20:02:52.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89629,5 +89650,6 @@
   "updated_at_before_20261116_opsweb6": "2026-11-16T15:58:01.000Z",
   "updated_at_before_20261116_spwr9bc": "2026-11-16T16:50:50.000Z",
   "updated_at_before_20261116_p9r16": "2026-11-16T18:43:10.000Z",
-  "execution_checkpoint_before_20261116_p9r16": "JF027_P9_R15_REVIEW151R2_REPAIR_REQUIRED_P_1501940b"
+  "execution_checkpoint_before_20261116_p9r16": "JF027_P9_R15_REVIEW151R2_REPAIR_REQUIRED_P_1501940b",
+  "updated_at_before_20261116_review156": "2026-11-16T18:51:16.000Z"
 }
