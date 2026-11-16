@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-16T00:03:03.000Z",
+  "updated_at": "2026-11-16T03:05:08.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35578,6 +35578,13 @@
           "status": "OPEN",
           "reason": "JF027-P9-R15-R1 (P9 track, implementer, fresh session: migration 217a - the repairs after review 151, D-R151-RATINGS: R151-01 the direct team grant only for an attendee / team member, else an invitation; R151-02 content limits 5000 / 2000 / 300; R151-03 / -04 a removed member is not team, both removal levels unassign; R151-05 LABEL_TAKEN on every layout writer; R151-06 Host-photo comments of a public Event for any signed-in user; R151-07 Turkish folding; R151-08 derived capacities on read; R151-09 ops_republish_event_v1; D-R151-RATINGS and the content-limits addition recorded) at Platform p9-r10 951f9349 (344f38a6 + 5 commits of 6, 0 sub-agents, no live key used); 217a 1BF1DA42 (applied nowhere); 207 - 217 frozen; chain V4 #45..#223 --reapply 179 / 0 stops / 0 warnings / 179 reapplied, r217a = c217a (fp a468aa52, inventory 6257 lines 923cac82); 215'' -> 216 .. 216e -> 217 -> 217a first apply 1076 ms, re-run recorded, REAPPLY x2 unchanged; 217 / 216e .. 216 REAPPLY after 217a nothing to do, 216a REAPPLY unchanged; refusals PREREQUISITE_MISSING (217a on 216e) / PREIMAGE_DRIFT (planted); staging shape (OPS-216 pre-216 backup) 217a 1021 ms + REAPPLY x2 unchanged, no data change; 217a suite 35/35 (fails-before 13 of 19 on 217), 217 48/48, 216e 18/18, 216d 60/60, 216c 29/29, 216 70/70, 215 112/112, sweep 9/9, build-41 replay 11/11 on s217a and c217a; takedown 72/72 and re-publish restores 72/72; battery 77 suites x 4 states 0 rows regressed; photo leaks 0; grants: ops_republish_event_v1 only (authenticated 667 -> 668); lock: existing relations SHARE ROW EXCLUSIVE only, commit window 753-821 ms local (~4.5 s hosted), 40 statements 0.55 s; contracts 1583 / 1591 (3 pre-existing failures); 16 declared deviations; P9 node +p9-r15-r1 IMPLEMENTED · awaiting review 151-R1, node pointer REVIEW-151-R1 (binds 951f9349); track, global, S and D pointers, G6, accepted heads (platform_accepted_head e2cc9e60) and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–217a.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r15-r1-20261116/TASK_RECORD_JF027_P9_R15_R1.md"
+        },
+        {
+          "at": "2026-11-16T03:05:08.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 151-R1 of JF027-P9-R15 after P9-R15-R1 (Platform p9-r10 951f9349, migrations 217 00F264A8 + 217a 1BF1DA42; 216 .. 217 unchanged): REPAIR_REQUIRED. P1 0 / P2 1 / P3 1 / P4 5 - the seated checkout still enforces the stored type capacity, not the derived one (R151R1-01, D-R151R1-SCOPE P2); the owner transfer with former_owner_leaves does not release the former owner (R151R1-02) P9 -> REPAIR_REQUIRED; P9 node pointer -> P9-R15-R2; track and global pointers unchanged; JF-CLOSE-015 unchanged; task status unchanged. PRODUCTION NOT_APPLIED for migrations 121-217a.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r1-20261116/TASK_RECORD_JF027_REVIEW_151_R1.md"
         }
       ],
       "execution_subgates": [
@@ -60619,9 +60626,9 @@
         "pointer_rule_20261028_records_3": "node pointer -> STORE-READY (the next packet on the D-13 head); track pointers unchanged (D-LEDGER-POINTERS-1: acceptances move the node pointer only)"
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1",
-        "status": "IMPLEMENTED · awaiting review 151-R1",
-        "pointer": "REVIEW-151-R1",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "P9-R15-R2",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -62025,6 +62032,23 @@
           "next": "REVIEW-151-R1",
           "see": "p9_r15_r1_implemented_20261116_p9r15r1",
           "note": "migration 217a 1BF1DA42 (applied nowhere); review 151-R1 binds 951f9349; platform_accepted_head unchanged (e2cc9e60)"
+        },
+        "node_before_20261116_review151r1": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1",
+        "status_before_20261116_review151r1": "IMPLEMENTED · awaiting review 151-R1",
+        "pointer_before_20261116_review151r1": "REVIEW-151-R1",
+        "reviewed_in_review151r1_20261116_review151r1": {
+          "at": "2026-11-16T03:05:08.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R151R1-01"
+          ],
+          "p3": [
+            "R151R1-02"
+          ],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r1-20261116/TASK_RECORD_JF027_REVIEW_151_R1.md",
+          "report_sha256": "7C4FCD484F27B5C50075D77EA8DEA409C63BBA35DDCA104105C625901B0CDF16",
+          "next": "P9-R15-R2",
+          "see": "p9_independent_review151r1_20261116_review151r1"
         }
       },
       "s_de_d_20261024_records_1": {
@@ -79409,8 +79433,8 @@
         "date": "2026-11-16",
         "packet": "JF027-P9-R15-R1 (P9 track; implementer, fresh session; migration 217a: the repairs after review 151, D-R151-RATINGS)",
         "node": "+p9-r15-r1",
-        "status": "IMPLEMENTED · awaiting review 151-R1",
-        "pointer": "REVIEW-151-R1",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "P9-R15-R2",
         "implementer": "one AI session (fresh; it ran no review: D-SESSION-ROLE-1), 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r15-r1-20261116/logs/P9-R15-R1.md (sha256 D9B0A5A8DC995D333FE3750C78DC83F55ACEE9943AA8FDEFBC76CC2236DCE8C8)",
         "step0": "D-R151-RATINGS (the brief paragraph \"D-R151-RATINGS (Owner, 2026-11-15 23:35)\" verbatim) and the content-limits addition missing from D-P9R15-SCOPE (REVIEW-151 brief D-R151-SCOPE text + the R1 brief fix 2, verbatim): DECISIONS.md 80F7B206 -> 425C2B21",
@@ -79512,7 +79536,122 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged (platform_accepted_head e2cc9e60)",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121–217a"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–217a",
+        "status_before_20261116_review151r1": "IMPLEMENTED · awaiting review 151-R1",
+        "pointer_before_20261116_review151r1": "REVIEW-151-R1"
+      },
+      "p9_independent_review151r1_20261116_review151r1": {
+        "at": "2026-11-16T03:05:08.000Z",
+        "date": "2026-11-16",
+        "node": "+review-151-r1",
+        "packet": "JF027-REVIEW-151-R1 (REVIEW track, Platform; independent re-review of JF027-P9-R15 after P9-R15-R1: migrations 217 + 217a; the P9-R15-ACCEPT gate)",
+        "review": "independent re-review at Platform p9-r10 951f9349 (344f38a6 + 5, no merges, clean, on no remote); a fresh session (D-SESSION-ROLE-1); own stacks r151r1-db (127.0.0.1:59161) / r151r1-perf (127.0.0.1:59162); files from git archive 951f9349 / 344f38a6 (deleted at the end); integrity (shas, manifest 2,630, ledger, snapshot ad9b146, DECISIONS append-only, grants / policies / triggers diff 217 -> 217a, contracts section 217a, contract tests); chain from scratch V4 #45..#223 --reapply; own 215pp -> runbook 216 .. 216e -> 217 -> 217a with re-run / REAPPLY x2 / refusals / own planted drifts / R149-06 x6; inventory byte compare; staging-shaped lock timing of 217a (OPS-216 backup) and a writer window; own behaviour sections with fails-before on 217 (R151-01 9 cells + ROLE_LIMIT + repeat + accept, R151-02 limits, R151-03 / -04 every removal path incl. owner transfer, R151-05 / -07 every layout writer + the fold, R151-06, R151-08 reads + the seated checkout 101st / 241st, R151-09 takedown -> re-publish 72 / 72 + audit + history); battery 77 suites 217 -> 217a; the 12 edited rows; regressions (photo leaks, invitations 13 / 13, token 9 / 9, boards p95, pg_cron)",
+        "brief": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r1-20261116/logs/REVIEW-151-R1.md (copy of C:/dev/jf-briefs/REVIEW-151.md; sha256 AB5731C2D1E95926B4EF9D34ADC836911C1D931AFD35A0D3B6D7DE9F8B40D103)",
+        "records_reviewed": [
+          "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r15-r1-20261116/TASK_RECORD_JF027_P9_R15_R1.md (sha256 56AC4B67C6A6AABCD7308D43902F3C173B4E705D4630DBEA78FC83FCA272CDB8)"
+        ],
+        "record_evidence_sha256": [
+          "EA66F79EB66C3EF9E61E321930D04F711CE6E9172CE0C7BCA2C713473018DECB (p9-r15-r1-20261116, 2,630 / 2,630 verified)"
+        ],
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r1-20261116/TASK_RECORD_JF027_REVIEW_151_R1.md",
+        "report_sha256": "7C4FCD484F27B5C50075D77EA8DEA409C63BBA35DDCA104105C625901B0CDF16",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r1-20261116/FINDINGS_151R1.md",
+        "findings_sha256": "A7EF5F1C4FBF6B49277A88F39F04CABA776B986C0AE740DCF6CDA8AD05240CF1",
+        "verdict_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r1-20261116/VERDICT_R151R1.json",
+        "verdict_sha256": "61F3851CA37CB39BFDCCB6E5A2F3BF650049ECF5BC25CCD5144CC7AF44FAD9AF",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r1-20261116",
+        "reviewer": "fresh AI session (D-SESSION-ROLE-1), not the author of P9-R15 / P9-R15-R1 and not the session of REVIEW-151 or any earlier P9 / REVIEW packet; 0 sub-agents; procedural AI-session independence, not an external professional audit",
+        "bound": "Platform p9-r10 951f9349ce03c2778c593bf9941af48b56d45b3a (344f38a6 + 5); migration 217 20270305180000_p9_r15_prelaunch.sql 00F264A8CFB58D44545FCB5F407B4AAFAE2773159C5FFDEF470E46F5F7FBF0A7 + 217a 20270305190000_p9_r15_fix.sql 1BF1DA42E3D1E85276B9D5D2576F0D4A03D63F024331C7A8ACF0DEB0FA7C29FF; 216 .. 217 byte-identical",
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R151R1-01"
+        ],
+        "items": {
+          "integrity": "PASS",
+          "grants_policies_triggers": "PASS (ops_republish_event_v1 only; 2 triggers read; 0 policy / table grant change)",
+          "contracts_217a": "PASS (checkout silent: R151R1-01)",
+          "chain_idempotency": "PASS",
+          "locks": "PASS (SHARE ROW EXCLUSIVE only on existing relations; ~0.9 s local, ~4.5 s hosted)",
+          "R151-01": "PASS 15/15",
+          "R151-02": "PASS 11/11",
+          "R151-03_04": "PASS except owner transfer (R151R1-02)",
+          "R151-05_07": "PASS 13/13 (edges R151R1-03)",
+          "R151-06": "PASS 11/11",
+          "R151-08_reads": "PASS",
+          "checkout_derived": "FAIL (R151R1-01)",
+          "R151-09": "PASS 72/72 restored, audit + history rows",
+          "edited_rows": "PASS 12 rows / 6 suites",
+          "regression": "PASS (battery 77: 0 regressed; replay 11/11; photo leaks 0; boards p95 169.6 ms; invitations 13/13; token 9/9)"
+        },
+        "findings": [
+          {
+            "id": "R151R1-01",
+            "proposed_rating": "P2",
+            "title": "seated checkout enforces the stored type capacity: stored 100 / painted 240 - the reads say 240 (140 remaining at 100 committed) but create_order_from_hold_v1 refuses the 101st unit SOLD_OUT; with stored 240 the same purchase is paid (D-R151R1-SCOPE: P2, D-SEATED-CAPACITY-1 server half); staging shape 26 of 28 seated Events stale (none on sale now)"
+          },
+          {
+            "id": "R151R1-02",
+            "proposed_rating": "P3",
+            "title": "owner transfer with former_owner_leaves: no host_members row of the former owner changes, the release trigger does not fire - the former owner's open task stays assigned and is_event_team stays true (R151-04 path; staging 0 rows)"
+          },
+          {
+            "id": "R151R1-03",
+            "proposed_rating": "P4",
+            "title": "copy writer numbering edges: a suffix colliding with an existing 'X (2)' refuses the whole copy LABEL_TAKEN; a 60-character legacy pair fails with a raw 23514 CHECK violation (staging 0 layouts)"
+          },
+          {
+            "id": "R151R1-04",
+            "proposed_rating": "P4",
+            "title": "expiry-only Host membership lapse keeps the open tasks and team status (D-R151R1-SCOPE: 218); staging 1 lapsed membership, 0 with an open task"
+          },
+          {
+            "id": "R151R1-05",
+            "proposed_rating": "P4",
+            "title": "OPS-217 one-off: on the staging shape 4 Event/user pairs are team only through task assignments - 1 former team member with 2 done tasks (personal friends-only archived Event) and 3 pairs with open tasks still assigned (archived Events: 2 personal friends-only, 1 Host public); the one-off should cover all four"
+          },
+          {
+            "id": "R151R1-06",
+            "proposed_rating": "P4",
+            "title": "process / records: folder name; REVIEW-151 harness rows that used set_event_access_v2 adapted; the comment notice not asserted (fixture users not live recipients); the edited rows key on ops_republish_event_v1; the battery restarted once before any count; commit 3 message 1,582 vs 1,583"
+          }
+        ],
+        "totals": {
+          "P1": 0,
+          "P2": 1,
+          "P3": 1,
+          "P4": 5
+        },
+        "open_questions": [
+          "OQ-R151R1-1 (R151R1-01): fix the checkout to read the derived capacity, or a one-off backfill stored = derived for the 26 staging seated Events plus a writer invariant? (the ruling says the checkout must enforce the derived number)",
+          "OQ-R151R1-2 (R151R1-05): OPS-217's one-off - release + unassign for all four task-only team pairs, or only the done-task one the brief names?"
+        ],
+        "answers_to_record_oqs": {
+          "OQ-P9R15R1-1": "D-R151R1-SCOPE: accepted for build 41 (ok true, changed false; clients get INVITATION_SENT); verified 9 cells + repeat + accept",
+          "OQ-P9R15R1-2": "D-R151R1-SCOPE: 218 (P4); confirmed (R151R1-04)",
+          "OQ-P9R15R1-3": "D-R151R1-SCOPE: the checkout must enforce the derived capacity; tested - it enforces the stored number (R151R1-01, P2)",
+          "OQ-P9R15R1-4": "D-R151R1-SCOPE: intended (the re-publish does not reverse refunds); recorded",
+          "OQ-P9R15R1-5": "D-R151R1-SCOPE: OPS-217 one-off; staging shape: the done-task member (2 rows) + 3 open-task pairs (R151R1-05)",
+          "OQ-P9R15R1-6": "verified: the copy numbers a legacy pair; two edges noted (R151R1-03); 74 staging layouts with a pair, 0 hit an edge"
+        },
+        "deviations_of_this_review": [
+          "work folder C:/dev/jf-Review-151-R1.md (the brief: C:/dev/jf-review-151-r1); empty at the start",
+          "harness adapted from REVIEW-151 (lib.sh, runner, inventory, restore208, lock, battery, boards perf, fixture with a new prefix 151b0000; declared in each file)",
+          "the fixture writes E7's Gorevli row directly and the re-run token section writes E2's Gorevli row directly (set_event_access_v2 now invites a non-team target, R151-01)",
+          "test-side corrections before the counted runs (column names, merge adjacency, member-row CHECK, transfer row fields, the v2 snapshot call); none touched 217 / 217a",
+          "the battery was started twice by mistake; both stopped and their clones dropped before any count; one clean run counted",
+          "the lock run used OPS-216's pre-216 backup (the newest staging shape) and OPS-216's hosted 216 window for the ratio; a writer window (events + layout_areas) instead of REVIEW-151's reader window (217a takes no ACCESS EXCLUSIVE on an existing relation)"
+        ],
+        "stacks": "r151r1-db / r151r1-perf, local disposable Postgres, removed with docker rm -f -v (0 containers, 0 volumes left); no hosted project touched (production and staging never targets); D-MACHINE-IDLE-4: no emulator / qemu / adb device; the runtime password in no evidence file, deleted",
+        "item_states": {
+          "P9": "REPAIR_REQUIRED"
+        },
+        "track_pointers": "unchanged (AE, S, D, global)",
+        "jf_close_015": "unchanged",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-217a",
+        "jf027_verified": false
       }
     },
     {
@@ -159026,7 +159165,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P9_R15_R1_IMPLEMENTED_REVIEW_151_R1_NEXT_P_951f9349",
+  "execution_checkpoint": "JF027_P9_R15_REVIEW151R1_REPAIR_REQUIRED_P_951f9349",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -165113,6 +165252,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (P9-R15-R1 brief; D-R151-RATINGS and the D-P9R15-SCOPE content-limits addition (step 0); D-UNATTENDED-1; 0 sub-agents)",
       "reason": "JF027-P9-R15-R1 (P9 track, implementer, fresh session: migration 217a - the repairs after review 151, D-R151-RATINGS: R151-01 the direct team grant only for an attendee / team member, else an invitation; R151-02 content limits 5000 / 2000 / 300; R151-03 / -04 a removed member is not team, both removal levels unassign; R151-05 LABEL_TAKEN on every layout writer; R151-06 Host-photo comments of a public Event for any signed-in user; R151-07 Turkish folding; R151-08 derived capacities on read; R151-09 ops_republish_event_v1; D-R151-RATINGS and the content-limits addition recorded) at Platform p9-r10 951f9349 (344f38a6 + 5 commits of 6, 0 sub-agents, no live key used); 217a 1BF1DA42 (applied nowhere); 207 - 217 frozen; chain V4 #45..#223 --reapply 179 / 0 stops / 0 warnings / 179 reapplied, r217a = c217a (fp a468aa52, inventory 6257 lines 923cac82); 215'' -> 216 .. 216e -> 217 -> 217a first apply 1076 ms, re-run recorded, REAPPLY x2 unchanged; 217 / 216e .. 216 REAPPLY after 217a nothing to do, 216a REAPPLY unchanged; refusals PREREQUISITE_MISSING (217a on 216e) / PREIMAGE_DRIFT (planted); staging shape (OPS-216 pre-216 backup) 217a 1021 ms + REAPPLY x2 unchanged, no data change; 217a suite 35/35 (fails-before 13 of 19 on 217), 217 48/48, 216e 18/18, 216d 60/60, 216c 29/29, 216 70/70, 215 112/112, sweep 9/9, build-41 replay 11/11 on s217a and c217a; takedown 72/72 and re-publish restores 72/72; battery 77 suites x 4 states 0 rows regressed; photo leaks 0; grants: ops_republish_event_v1 only (authenticated 667 -> 668); lock: existing relations SHARE ROW EXCLUSIVE only, commit window 753-821 ms local (~4.5 s hosted), 40 statements 0.55 s; contracts 1583 / 1591 (3 pre-existing failures); 16 declared deviations; P9 node +p9-r15-r1 IMPLEMENTED · awaiting review 151-R1, node pointer REVIEW-151-R1 (binds 951f9349); track, global, S and D pointers, G6, accepted heads (platform_accepted_head e2cc9e60) and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–217a."
+    },
+    {
+      "at": "2026-11-16T03:05:08.000Z",
+      "kind": "JF027_P9_REVIEW151R1_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 151-R1 (review-only fresh session; 0 sub-agents)",
+      "reason": "Record the review-151-R1 verdict REPAIR_REQUIRED on JF027-P9-R15 + R1 (Platform p9-r10 951f9349) and the brief Owner rulings D-R151R1-SCOPE (DECISIONS.md); the P9 node only, track / global pointers kept; JF-CLOSE-015 untouched; records only, no task status change"
     }
   ],
   "delegated_decision_policy": {
@@ -190662,6 +190811,46 @@
       "track": "S",
       "note": "Owner decision OPS-WEB-5-PUBLIC-PREVIEW executed (text in DECISIONS.md and RULINGS-20261116.md)",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-5-20261116/addendum/TASK_RECORD_JF027_OPS_WEB_5_ADDENDUM.md"
+    },
+    {
+      "id": "D-027-P9-REVIEW151R1",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-11-16T03:05:08.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "P9",
+      "findings": [
+        {
+          "id": "R151R1-01",
+          "proposed_rating": "P2",
+          "title": "seated checkout enforces the stored type capacity: stored 100 / painted 240 - the reads say 240 (140 remaining at 100 committed) but create_order_from_hold_v1 refuses the 101st unit SOLD_OUT; with stored 240 the same purchase is paid (D-R151R1-SCOPE: P2, D-SEATED-CAPACITY-1 server half); staging shape 26 of 28 seated Events stale (none on sale now)"
+        },
+        {
+          "id": "R151R1-02",
+          "proposed_rating": "P3",
+          "title": "owner transfer with former_owner_leaves: no host_members row of the former owner changes, the release trigger does not fire - the former owner's open task stays assigned and is_event_team stays true (R151-04 path; staging 0 rows)"
+        },
+        {
+          "id": "R151R1-03",
+          "proposed_rating": "P4",
+          "title": "copy writer numbering edges: a suffix colliding with an existing 'X (2)' refuses the whole copy LABEL_TAKEN; a 60-character legacy pair fails with a raw 23514 CHECK violation (staging 0 layouts)"
+        },
+        {
+          "id": "R151R1-04",
+          "proposed_rating": "P4",
+          "title": "expiry-only Host membership lapse keeps the open tasks and team status (D-R151R1-SCOPE: 218); staging 1 lapsed membership, 0 with an open task"
+        },
+        {
+          "id": "R151R1-05",
+          "proposed_rating": "P4",
+          "title": "OPS-217 one-off: on the staging shape 4 Event/user pairs are team only through task assignments - 1 former team member with 2 done tasks (personal friends-only archived Event) and 3 pairs with open tasks still assigned (archived Events: 2 personal friends-only, 1 Host public); the one-off should cover all four"
+        },
+        {
+          "id": "R151R1-06",
+          "proposed_rating": "P4",
+          "title": "process / records: folder name; REVIEW-151 harness rows that used set_event_access_v2 adapted; the comment notice not asserted (fixture users not live recipients); the edited rows key on ops_republish_event_v1; the battery restarted once before any count; commit 3 message 1,582 vs 1,583"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r1-20261116/TASK_RECORD_JF027_REVIEW_151_R1.md"
     }
   ],
   "scope_dispositions": [
@@ -190757,7 +190946,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r15-r1-20261116/TASK_RECORD_JF027_P9_R15_R1.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r1-20261116/TASK_RECORD_JF027_REVIEW_151_R1.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -301817,6 +302006,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "P9-R15-R1 wrote migration 217a 1BF1DA42 at Platform p9-r10 951f9349 (IMPLEMENTED · awaiting review 151-R1); P9 node pointer REVIEW-151-R1 (binds 951f9349); track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r15-r1-20261116/TASK_RECORD_JF027_P9_R15_R1.md"
+    },
+    {
+      "at": "2026-11-16T03:05:08.000Z",
+      "previous": "JF027_P9_R15_R1_IMPLEMENTED_REVIEW_151_R1_NEXT_P_951f9349",
+      "current": "JF027_P9_R15_REVIEW151R1_REPAIR_REQUIRED_P_951f9349",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 151-R1 of JF027-P9-R15 (+ R1) at Platform p9-r10 951f9349: REPAIR_REQUIRED; P9 node pointer P9-R15-R2; track / global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r1-20261116/TASK_RECORD_JF027_REVIEW_151_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -321249,5 +321446,8 @@
   "updated_at_before_20261116_opsweb5add": "2026-11-15T22:51:21.000Z",
   "execution_checkpoint_before_20261116_p9r15r1": "JF027_P9_R15_REVIEW151_REPAIR_REQUIRED_P_344f38a6",
   "checkpoint_evidence_before_20261116_p9r15r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-20261116/TASK_RECORD_JF027_REVIEW_151.md",
-  "updated_at_before_20261116_p9r15r1": "2026-11-15T23:09:22.000Z"
+  "updated_at_before_20261116_p9r15r1": "2026-11-15T23:09:22.000Z",
+  "execution_checkpoint_before_20261116_review151r1": "JF027_P9_R15_R1_IMPLEMENTED_REVIEW_151_R1_NEXT_P_951f9349",
+  "checkpoint_evidence_before_20261116_review151r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r15-r1-20261116/TASK_RECORD_JF027_P9_R15_R1.md",
+  "updated_at_before_20261116_review151r1": "2026-11-16T00:03:03.000Z"
 }
