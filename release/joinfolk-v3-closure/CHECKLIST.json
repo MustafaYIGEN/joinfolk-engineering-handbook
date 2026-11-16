@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-16T05:24:26.000Z",
+  "updated_at": "2026-11-16T06:43:08.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35599,6 +35599,13 @@
           "status": "OPEN",
           "reason": "Independent review 151-R2 of JF027-P9-R15 after P9-R15-R2 (Platform p9-r10 1501940b, migrations 217 00F264A8 + 217a 1BF1DA42 + 217b 87A6C654; 216 .. 217a unchanged): REPAIR_REQUIRED. P1 0 / P2 1 / P3 0 / P4 5 - R151R1-01 / -02 / -03 repaired and verified (the seated checkout sells the plan's number on every buyer path, the stored number follows, the backfill 51 rows on the staging shape and 0 on a re-apply; the owner transfer releases the former owner on every path; the copy numbering edges); one single-source gap left on the public availability: a seated type whose plan is 0 (no painted seat) is answered to the buyer as unlimited / available while every other path answers 0 and the checkout refuses (R151R2-01, 217a's buyer read, unchanged by 217b) P9 -> REPAIR_REQUIRED; P9 node pointer -> P9-R15-R3; track and global pointers unchanged; JF-CLOSE-015 unchanged; task status unchanged. PRODUCTION NOT_APPLIED for migrations 121-217b.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r2-20261116/TASK_RECORD_JF027_REVIEW_151_R2.md"
+        },
+        {
+          "at": "2026-11-16T06:43:08.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-OPS-217 step 0 (0 sub-agents): P9-R15-ACCEPT recorded (Owner 2026-11-16 07:40): REVIEW-151-R2 with OQ-R151R2-1 ruled P3 (checkout refuses; the buyer read of an unpainted seated type -> 218) -> verdict PASS (P1 0 / P2 0 / P3 1 / P4 5); Platform p9-r10 accepted head e2cc9e60 -> 1501940b (= 98347448 + 32 commits, e2cc9e60 + 14); migrations 217 00F264A8, 217a 1BF1DA42, 217b 87A6C654. Carried to 218 (after build 42 on both stores): 216b shim removal, location-column revocation, _event_draft_reader_v1 rename, expiry-only membership lapse releasing tasks, unpainted-type buyer read, repaint-with-unmapped-held-seat note, task-release backfill for future pre-217a cases. P9 node -> ACCEPTED (Owner) · 1501940b · Packet C Platform head, pointer OPS-217, platform_accepted_head -> 1501940b (the P9-R15-R2 key likewise). G6, task statuses and every track / global pointer unchanged. PRODUCTION NOT_APPLIED for migrations 121–217b.",
+          "evidence": "C:/dev/jf-briefs/OPS-217.md"
         }
       ],
       "execution_subgates": [
@@ -60640,9 +60647,9 @@
         "pointer_rule_20261028_records_3": "node pointer -> STORE-READY (the next packet on the D-13 head); track pointers unchanged (D-LEDGER-POINTERS-1: acceptances move the node pointer only)"
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2 +review-151-r2",
-        "status": "REPAIR_REQUIRED",
-        "pointer": "P9-R15-R3",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2 +review-151-r2 +p9-r15-accept",
+        "status": "ACCEPTED (Owner) · 1501940b · Packet C Platform head",
+        "pointer": "OPS-217",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -60826,9 +60833,9 @@
         "node_before_20261027_records_2b": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114",
         "status_before_20261027_records_2b": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
         "pointer_before_20261027_records_2b": "P9-ACCEPT",
-        "owner_acceptance": "ACCEPTED_BY_OWNER (P9-R14-ACCEPT, 2026-11-14 19:30)",
-        "accepted_date": "2026-11-14",
-        "platform_accepted_head": "e2cc9e6002defdee5cfae24c8b3363b36d02c6e7",
+        "owner_acceptance": "ACCEPTED_BY_OWNER (P9-R15-ACCEPT, 2026-11-16 07:40)",
+        "accepted_date": "2026-11-16",
+        "platform_accepted_head": "1501940b74e0c443b33f31679c55c6fbfb7663be",
         "platform_accepted_head_scope": "the Packet C Platform head: #45-#206 (#45-#204 of the accepted P8 head c14254f6 + migration 205 SHA-256 306756696D510E38C34A341EDA2EDB712B98B4D2E34B6F3CA8BB88879C1836AA + migration 206 SHA-256 5366FFD862B69083889251FFA69DF117AA180CD0B7828A4F0C3FEA50498C6D6B, both never applied anywhere) and PACKET_C_RUNBOOK.md (3.5 jobs created disabled incl. event_video_abandon_sweep_15m; 028E state:206 133 / 0 / 2 / 1)",
         "platform_accepted_head_before_note_20261027_records_2b": "no platform_accepted_head leaf existed on the P9 node; the P8-LIVE node keeps c14254f6 as written (superseded as Packet C head by this one)",
         "p9-accept": {
@@ -62090,6 +62097,65 @@
           "report_sha256": "EED71C79CF2518D5A76AC2CA74C014FBA6B74D19BE19ED5FB4EC4960294D08D2",
           "next": "P9-R15-R3",
           "see": "p9_independent_review151r2_20261116_review151r2"
+        },
+        "node_before_20261116_ops_217_step0": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2 +review-151-r2",
+        "status_before_20261116_ops_217_step0": "REPAIR_REQUIRED",
+        "pointer_before_20261116_ops_217_step0": "P9-R15-R3",
+        "owner_acceptance_before_20261116_ops_217_step0": "ACCEPTED_BY_OWNER (P9-R14-ACCEPT, 2026-11-14 19:30)",
+        "accepted_date_before_20261116_ops_217_step0": "2026-11-14",
+        "platform_accepted_head_before_20261116_ops_217_step0": "e2cc9e6002defdee5cfae24c8b3363b36d02c6e7",
+        "p9-r15-accept": {
+          "at": "2026-11-16T06:43:08.000Z",
+          "date": "2026-11-16",
+          "owner_time": "2026-11-16 07:40 (as the OPS-217 brief states)",
+          "packet": "JF027-OPS-217 step 0 (Owner acceptance to the ledger; OPS track session)",
+          "status": "ACCEPTED (Owner) · 1501940b · Packet C Platform head",
+          "decision": "P9-R15-ACCEPT",
+          "brief": "C:/dev/jf-briefs/OPS-217.md",
+          "brief_sha256": "B61DB3B7F3157CCBEF17E8A0772647E7854A92381EBCF740C76F0DAB65C557F8",
+          "brief_section0_verbatim": "**P9-R15-ACCEPT (Owner, 2026-11-16 07:40)** — REVIEW-151-R2: OQ-R151R2-1 ruled **P3** (checkout refuses; the buyer read shows an unpainted seated type as available — fix in 218: `_event_buyer_products_v1` and `get_event_seat_availability_v5` return 0/unavailable), verdict therefore PASS (P1 0 · P2 0 · P3 1 · P4 5). Platform accepted head **`e2cc9e60` → `1501940b`** (p9-r10 = `98347448` + 34; migrations 217 · 217a · 217b). Reviews and D-22 build their stacks from `1501940b`. Carried to **218** (after build 42 on both stores): 216b shim removal, location-column revocation, `_event_draft_reader_v1` rename, expiry-only membership lapse releasing tasks, unpainted-type buyer read, repaint-with-unmapped-held-seat note, task-release backfill for any future pre-217a cases. Ledger: P9 `+p9-r15-accept` ACCEPTED at `1501940b`, pointer OPS-217.",
+          "rulings_file": "C:/dev/jf-briefs/RULINGS-20261116.md (appended)",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-217-20261116",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-217-20261116/TASK_RECORD_JF027_OPS_217.md (written at step 5)",
+          "platform_head": "1501940b74e0c443b33f31679c55c6fbfb7663be",
+          "platform_head_before": "e2cc9e6002defdee5cfae24c8b3363b36d02c6e7",
+          "migrations": {
+            "217": "20270305180000_p9_r15_prelaunch.sql SHA-256 00F264A8… (LF)",
+            "217a": "20270305190000_p9_r15_fix.sql SHA-256 1BF1DA42… (LF)",
+            "217b": "20270305200000_p9_r15_fix2.sql SHA-256 87A6C654… (LF)"
+          },
+          "chain": "98347448 + 32 commits (git log 98347448..1501940b --oneline; the brief says \"+ 34\", DEV-OPS217-1) = e2cc9e60 + 14",
+          "commits_since_e2cc9e60": [
+            "5c2cb9c9 P9R15-1",
+            "922faa3d P9R15-2",
+            "11a079e7 P9R15-3",
+            "8cf4ce40 P9R15-4",
+            "344f38a6 P9R15-5",
+            "a5f6d731 P9R15R1-1",
+            "cdf96547 P9R15R1-2",
+            "fa22e2f5 P9R15R1-3",
+            "57b76f46 P9R15R1-4",
+            "951f9349 P9R15R1-5",
+            "89c6509b P9R15R2-1",
+            "0a438e51 P9R15R2-2",
+            "aeeab42b P9R15R2-3",
+            "1501940b P9R15R2-4"
+          ],
+          "review": "REVIEW-151-R2 REPAIR_REQUIRED (P1 0 / P2 1 / P3 0 / P4 5) -> Owner ruling OQ-R151R2-1 = P3 -> PASS (P1 0 / P2 0 / P3 1 / P4 5); record EED71C79CF2518D5A76AC2CA74C014FBA6B74D19BE19ED5FB4EC4960294D08D2, findings 9CB9403C7C29E7B9DD5E7A142887EF499B8469222ED3AB0D637103DE7FDF3664, evidence 13774B311567C8B52F2CEAE01AB6F37346C4BE1675065D3AF650AFBDDE97E0AB, bridge CE72475980A2FACBD1C154681D56FAB0F06562ABE5C6E316DA9BFA8C9E76BF0E, verdict 871032166959CE3A1F106565C292CA377EFC1E66324E4640305651447E2FF84E",
+          "reviews_from_now": "reviews and D-22 build their stacks from 1501940b (217b world)",
+          "carried_218": [
+            "216b shim removal (after build 42 on both stores)",
+            "location-column revocation",
+            "_event_draft_reader_v1 rename",
+            "expiry-only membership lapse releasing tasks",
+            "unpainted-type buyer read (_event_buyer_products_v1, get_event_seat_availability_v5 -> 0 / unavailable)",
+            "repaint-with-unmapped-held-seat note",
+            "task-release backfill for any future pre-217a cases"
+          ],
+          "pass_is_not_closure": "implementer and reviewer PASS were not closure; P9-R15-ACCEPT is",
+          "pointer": "OPS-217",
+          "pushed": false,
+          "production": "PRODUCTION NOT_APPLIED for migrations 121–217b"
         }
       },
       "s_de_d_20261024_records_1": {
@@ -79699,8 +79765,8 @@
         "date": "2026-11-16",
         "packet": "JF027-P9-R15-R2 (P9 track; implementer, fresh session; migration 217b: the repairs after review 151-R1, D-R151R1-RATINGS)",
         "node": "+p9-r15-r2",
-        "status": "REPAIR_REQUIRED",
-        "pointer": "P9-R15-R3",
+        "status": "ACCEPTED (Owner) · 1501940b (P9-R15-ACCEPT)",
+        "pointer": "OPS-217",
         "implementer": "one AI session (fresh; it ran no review: D-SESSION-ROLE-1), 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r15-r2-20261116/logs/P9-R15-R2.md (sha256 77AAE90CC939EDD6C86E97DA06B3F359EB65E40EE2FF0953C96037E813A29FA0)",
         "step0": "D-R151R1-RATINGS (the brief paragraph \"D-R151R1-RATINGS (Owner, 2026-11-16 04:15)\" verbatim): DECISIONS.md 92E0DA81 -> 273493E3",
@@ -79772,7 +79838,9 @@
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–217b",
         "status_before_20261116_review151r2": "IMPLEMENTED · awaiting review 151-R2",
-        "pointer_before_20261116_review151r2": "REVIEW-151-R2"
+        "pointer_before_20261116_review151r2": "REVIEW-151-R2",
+        "status_before_20261116_ops_217_step0": "REPAIR_REQUIRED",
+        "pointer_before_20261116_ops_217_step0": "P9-R15-R3"
       },
       "p9_independent_review151r2_20261116_review151r2": {
         "at": "2026-11-16T05:24:26.000Z",
@@ -79879,7 +79947,16 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-217b",
-        "jf027_verified": false
+        "jf027_verified": false,
+        "owner_ruling_20261116_ops_217_step0": {
+          "at": "2026-11-16T06:43:08.000Z",
+          "decision": "P9-R15-ACCEPT",
+          "owner_time": "2026-11-16 07:40",
+          "ruling": "OQ-R151R2-1 ruled P3 (checkout refuses; the buyer read shows an unpainted seated type as available - fix in 218: _event_buyer_products_v1 and get_event_seat_availability_v5 return 0 / unavailable)",
+          "verdict_after_ruling": "PASS (P1 0 · P2 0 · P3 1 · P4 5)",
+          "verdict_leaf": "the review verdict REPAIR_REQUIRED stays as the reviewer wrote it; the Owner ruling is this key",
+          "recorded_by": "JF027-OPS-217 step 0"
+        }
       }
     },
     {
@@ -165510,6 +165587,16 @@
       "change_request": "none",
       "authority": "JF-CLOSE-027 independent review 151-R2 (review-only fresh session; 0 sub-agents)",
       "reason": "Record the review-151-R2 verdict REPAIR_REQUIRED on JF027-P9-R15 + R1 + R2 (Platform p9-r10 1501940b) and the brief Owner rulings D-R151R2-SCOPE (DECISIONS.md); the P9 node only, track / global pointers kept; JF-CLOSE-015 untouched; records only, no task status change"
+    },
+    {
+      "at": "2026-11-16T06:43:08.000Z",
+      "kind": "JF027_P9_R15_OWNER_ACCEPTANCE",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER (P9-R15-ACCEPT, via the OPS-217 brief) + IMPLEMENTER (OPS-217 step 0; 0 sub-agents)",
+      "reason": "JF027-OPS-217 step 0 (0 sub-agents): P9-R15-ACCEPT recorded (Owner 2026-11-16 07:40): REVIEW-151-R2 with OQ-R151R2-1 ruled P3 (checkout refuses; the buyer read of an unpainted seated type -> 218) -> verdict PASS (P1 0 / P2 0 / P3 1 / P4 5); Platform p9-r10 accepted head e2cc9e60 -> 1501940b (= 98347448 + 32 commits, e2cc9e60 + 14); migrations 217 00F264A8, 217a 1BF1DA42, 217b 87A6C654. Carried to 218 (after build 42 on both stores): 216b shim removal, location-column revocation, _event_draft_reader_v1 rename, expiry-only membership lapse releasing tasks, unpainted-type buyer read, repaint-with-unmapped-held-seat note, task-release backfill for future pre-217a cases. P9 node -> ACCEPTED (Owner) · 1501940b · Packet C Platform head, pointer OPS-217, platform_accepted_head -> 1501940b (the P9-R15-R2 key likewise). G6, task statuses and every track / global pointer unchanged. PRODUCTION NOT_APPLIED for migrations 121–217b."
     }
   ],
   "delegated_decision_policy": {
@@ -321759,5 +321846,6 @@
   "updated_at_before_20261116_p9r15r2": "2026-11-16T03:05:08.000Z",
   "execution_checkpoint_before_20261116_review151r2": "JF027_P9_R15_R2_IMPLEMENTED_REVIEW_151_R2_NEXT_P_1501940b",
   "checkpoint_evidence_before_20261116_review151r2": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r15-r2-20261116/TASK_RECORD_JF027_P9_R15_R2.md",
-  "updated_at_before_20261116_review151r2": "2026-11-16T04:28:07.000Z"
+  "updated_at_before_20261116_review151r2": "2026-11-16T04:28:07.000Z",
+  "updated_at_before_20261116_ops_217_step0": "2026-11-16T05:24:26.000Z"
 }
