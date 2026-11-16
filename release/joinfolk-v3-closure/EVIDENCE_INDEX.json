@@ -88459,6 +88459,25 @@
         "OWNER_CHAT_D22.txt": "F28661637F82B0589BDD4F90A4DCA60C463F2F9CD22A63F877E3834FBD7984B0"
       },
       "limitations": "records session; acceptance checks read, not rebuilt; PRODUCTION NOT_APPLIED for migrations 121–217b"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R9B-B-20261116",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9b-b-20261116/TASK_RECORD_JF027_S_PW_R9B_B.md",
+      "sha256": "301B8868683A80D19F8468BAA6BCAAA564B207E48FE60B48779083A912D5CACD",
+      "observed_at": "2026-11-16T11:18:25.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "dashboard: tsc -p / tsc -b / vite build --mode spw + --mode staging / node --test (JOINFOLK_PLATFORM_RELEASE_ROOT) / vitest; web: tsc / vite build / npm test; fail-before in temporary worktrees at 2e9fade; scripts/r9bb_walk_a..g.mjs, r9bb_walk_e.sh, probe_*.mjs, r9bb_lighthouse_interleaved.mjs, r9bb_har_summary.mjs, r9bb_sanitize_hars.mjs, r9bb_cleanup.mjs, r9bb_signout.mjs (staging, R9BB-* writes only; playwright-core + system Chrome; wrangler pages dev local); pii_scan_r9bb.mjs; merge_r9.py + keys_r9_bb_*.json; rename_values_add1.py; decisions_r9b_b.py, decisions_r9b_b_add1.py; ledger_spwr9b_b.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R9b-b + ADDENDUM-1 (Web spw-r9 86b72f85 = 2e9fade0 + 14 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R9B_B.md": "301B8868683A80D19F8468BAA6BCAAA564B207E48FE60B48779083A912D5CACD",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "anon person counters / vitrin / photos and public info blocks need server reads (218 / P9); no sitemap organizer entries; Lighthouse organizer 84; map proxy rate per isolate, Google key + flag via OPS, functions not deployed; ticket-limit dual write until 218; web gallery upload absent; R9BB-Board left cancelled (a test ticket); PRODUCTION NOT_APPLIED for migrations 121–217b"
     }
   ],
   "source_references": [
@@ -88951,7 +88970,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R15_REVIEW151R2_REPAIR_REQUIRED_P_1501940b",
-  "updated_at": "2026-11-16T07:46:02.000Z",
+  "updated_at": "2026-11-16T11:18:25.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89506,5 +89525,6 @@
   "updated_at_before_20261116_review151r2": "2026-11-16T04:28:07.000Z",
   "execution_checkpoint_before_20261116_review151r2": "JF027_P9_R15_R2_IMPLEMENTED_REVIEW_151_R2_NEXT_P_1501940b",
   "updated_at_before_20261116_ops_217": "2026-11-16T05:24:26.000Z",
-  "updated_at_before_20261116_d21_accept": "2026-11-16T07:28:03.000Z"
+  "updated_at_before_20261116_d21_accept": "2026-11-16T07:28:03.000Z",
+  "updated_at_before_20261116_spwr9bb": "2026-11-16T07:46:02.000Z"
 }
