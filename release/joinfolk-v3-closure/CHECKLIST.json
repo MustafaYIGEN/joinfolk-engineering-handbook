@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-16T07:28:03.000Z",
+  "updated_at": "2026-11-16T07:46:02.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35613,6 +35613,13 @@
           "status": "OPEN",
           "reason": "JF027-OPS-217 (0 sub-agents; step 0 P9-R15-ACCEPT written before, snapshot efb3424): migrations 217 / 217a / 217b of p9-r10 1501940b applied to staging otzfwilsiqrvbpcyahuv: backup A 473a6740…; dry run: local copy of the fresh staging dump (0 restore errors, 258 / 177): 217 / 217a / 217b attempt 1, commit windows 605 / 514 / 2,144 ms, backfill 36 / 75 / 56 / 0; 217b re-run \"already recorded\", REAPPLY changed 0; suites 217 48/48, 217a 35/35, 217b 20/20, build-41 replay 11/11, address sweep 9/9; the one-off fix 4 pairs / 4 unassigned / 4 releases, re-run 0; staging, apply_022s_migration.sh m217 / m217a / m217b once each in order (HOSTED=0, role postgres, session pooler), attempt 1, 0 clean aborts / 0 deadlocks, commit windows 217 5,866 ms / 217a 2,635 / 217b 4,303 ms (total 12,804 ms; window 06:56:42.9Z - 06:57:06.8Z); 0 client sessions waited on a lock (44 samples); PREIMAGE_OK / POSTIMAGE_OK each; backfill seated events 36, types 75, changed 56, left below committed 0; ledger 261 / 180 after #44; then the one-off task-release fix: 4 pairs, 4 open-task assignee rows removed, 10 done-task rows kept, 4 release rows, 0 still team; re-run nothing to do; inventory diff vs the dry-run end 0; min_client_build NULL; grants 0 / 69 / 668; replay 11/11 on staging; ticket types capacity_source plan; stranger team add ok / changed false / INVITATION_SENT; feed p95; no Edge change (14/14). S-DE-E -> DONE (Owner) · staging 217b · 1501940b (functions d3f663e2 = 1501940b; geocode google, city mode); AE scope staging line -> #217b; PRODUCTION NOT_APPLIED for migrations 121–217b.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-217-20261116/TASK_RECORD_JF027_OPS_217.md"
+        },
+        {
+          "at": "2026-11-16T07:46:02.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-21-ACCEPT recorded (D-22 step 0; Owner 2026-11-15 20:20, C:/dev/jf-briefs/D-21-ACCEPT.txt sha256 0867B1AF304FB50712451C4F28ECED9223FE84D3E088F9B946371215F98BC293): D-21 (D-21, R0, R1, R2, R3, R4) ACCEPTED (Owner) at Mobile d21 62f5529a = a7d962f + 22 (the acceptance text says + 20: OQ-D22-1); REVIEW-147-R4 PASS. New node D +d-21-accept, pointer D-22; REVIEW-147-R4 node pointer D-21-ACCEPT -> D-22 (correction row); mobile accepted head a7d962f -> 62f5529; G6, track / global pointers unchanged. 9 decisions recorded (D-22 rulings). PRODUCTION NOT_APPLIED for migrations 121–217b.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d22-20261116/d-21-accept/TASK_RECORD_JF027_D21_ACCEPT.md"
         }
       ],
       "execution_subgates": [
@@ -79071,7 +79078,7 @@
         "packet": "JF027-REVIEW-147-R4 (REVIEW track, independent, Mobile; re-review of D-21 after D-21-R4 on the 216e stack; the D-21-ACCEPT gate)",
         "node": "REVIEW +review-147-r4",
         "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE · PASS (REVIEW-147-R4: P1 0 · P2 0 · P3 0 · P4 7; R147R3-01 the Event team sees Anilar / the voting on a social Event and Tara is the server answer, R147R3-02 Event comments through the 216 Event-comment RPCs, OQ-R147R3-1 the stranger line - fixed and proven on both APIs with own fixtures (D-FIXTURE-1); inherited spot checks and the 216a flag-off areas pass)",
-        "pointer": "D-21-ACCEPT",
+        "pointer": "D-22",
         "reviewer": "one AI reviewer, 0 sub-agents, not the author of D-21 .. D-21-R4 (D-SESSION-ROLE-1)",
         "brief": "C:/dev/jf-briefs/REVIEW-147-R4.md (sha256 17FD5DA36B57BA81F92E6CCAB2ED52D0E9D534AC2A3AE27799C1E6D058F28128)",
         "rulings": "D-UNATTENDED-1; D-SESSION-ROLE-1; D-MACHINE-IDLE-3; D-DEVICE-GPU-2; D-WORLD-1; D-EVIDENCE-PII-1/-2; D-STACK-SECRETS-1; D-FIXTURE-1; D-R147R4-SCOPE (brief; appended to DECISIONS.md by this write); P9-R14-ACCEPT (216e stack); D-PHOTO-VIS-1; D-COMMENTS-1; D-R147R3-RATINGS",
@@ -79111,8 +79118,20 @@
         "findings": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review147-r4-20261115/FINDINGS_147R4.md",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
-        "owner_acceptance": "NOT_RECORDED (the Owner issues D-21-ACCEPT)",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121-216e"
+        "owner_acceptance": "ACCEPTED_BY_OWNER (D-21-ACCEPT 2026-11-15 20:20, recorded by JF027-D-22 step 0)",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-216e",
+        "pointer_before_20261116_d21_accept": "D-21-ACCEPT",
+        "owner_acceptance_before_20261116_d21_accept": "NOT_RECORDED (the Owner issues D-21-ACCEPT)",
+        "pointer_correction_20261116_d21_accept": {
+          "at": "2026-11-16T07:46:02.000Z",
+          "kind": "APPEND_ONLY_CORRECTION",
+          "field": "pointer",
+          "from": "D-21-ACCEPT",
+          "to": "D-22",
+          "reason": "D-21-ACCEPT recorded (new node d_21_accept_20261116_d21_accept); the next mobile packet is D-22",
+          "new_node": "d_21_accept_20261116_d21_accept",
+          "authority": "OWNER (D-21-ACCEPT.txt)"
+        }
       },
       "spw_r9b_a_20261115_spwr9ba": {
         "at": "2026-11-15T20:46:53.000Z",
@@ -80009,6 +80028,44 @@
           "verdict_leaf": "the review verdict REPAIR_REQUIRED stays as the reviewer wrote it; the Owner ruling is this key",
           "recorded_by": "JF027-OPS-217 step 0"
         }
+      },
+      "d_21_accept_20261116_d21_accept": {
+        "at": "2026-11-16T07:46:02.000Z",
+        "date": "2026-11-16",
+        "packet": "JF027-D-21-ACCEPT (D track; recorded by JF027-D-22 step 0; Owner acceptance 2026-11-15 20:20)",
+        "node": "D +d-21-accept",
+        "status": "ACCEPTED (Owner) · 62f5529 · REVIEW-147-R4 PASS (P1 0 · P2 0 · P3 0 · P4 7) · next D-22",
+        "pointer": "D-22",
+        "mobile_accepted_head": "62f5529a40f34e5687a2fe2eccc3be4e2ef8153b",
+        "mobile_accepted_head_before": "a7d962f508c89d3a15d2676a58402d4956783b95 (D-20-ACCEPT)",
+        "scope": "a7d962f + 22 commits (D-21 6, D-21-R0 6, D-21-R1 3, D-21-R2 4, D-21-R3 2, D-21-R4 1) = d21 62f5529a40f34e5687a2fe2eccc3be4e2ef8153b; the acceptance text says + 20 (OQ-D22-1: head as named, count recorded)",
+        "reviews": "REVIEW-147 .. REVIEW-147-R4; REVIEW-147-R4 PASS (P1 0 · P2 0 · P3 0 · P4 7), node review_147_r4_20261115_review_147_r4",
+        "carried": "P9-R15: R147R4-N1 (a Host-blocked user must not comment on the Host's own photo), R147R4-N2 (the votes read must not expose an attendee photo's id / vote count to a stranger); D-22: R147R4-N6 (seat picker quantity starts at the remaining allowance, not 2), R147R4-N5 (remove unused memory-wall comment code); rule: R147R4-N3 (an Event with no gallery setting counts as memory wall on)",
+        "decisions": [
+          "D-D21-OWNER-ACCEPTANCE",
+          "D-SEATMAP-VISUAL-1",
+          "D-GIFT-1 (mobile, D-22)",
+          "D-LAYOUT-1 (mobile)",
+          "D-TASKS-7 (mobile)",
+          "D-VENUE-ADDRESS-1",
+          "D-CONTENT-1 (Devamını oku, D-22)",
+          "D-COVER-1 (mobile half)",
+          "D-22-STACK",
+          "D-SUBAGENT-LIMIT-2"
+        ],
+        "already_recorded": [
+          "D-COVER-1 (S-PW-R9a step 0; mobile-half note appended)",
+          "P9-R15-ACCEPT (OPS-217 step 0; the D-22 stack 1501940b)"
+        ],
+        "g6": "unchanged (D-21-ACCEPT names no G6 minimum)",
+        "head_node": "review_147_r4_20261115_review_147_r4 (pointer D-21-ACCEPT -> D-22 by an append-only correction row)",
+        "implementer": "the D-22 implementer session, 0 sub-agents for this step",
+        "source": "C:/dev/jf-briefs/D-21-ACCEPT.txt (sha256 0867B1AF304FB50712451C4F28ECED9223FE84D3E088F9B946371215F98BC293)",
+        "brief": "C:/dev/jf-briefs/D-22.md (sha256 9FF21C67EB8CD7DB3A5E89CA6E65FD397149BF18E874EBE9176B3A9336831FE4)",
+        "track_pointers": "asserted unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d22-20261116/d-21-accept/TASK_RECORD_JF027_D21_ACCEPT.md",
+        "record_sha256": "0704C3A304DBABA966F7F2FC4DA51D655F0336573B55A78674DC942CB2036604",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–217b"
       }
     },
     {
@@ -165659,6 +165716,16 @@
       "change_request": "none",
       "authority": "OWNER (P9-R15-ACCEPT, via the OPS-217 brief) + IMPLEMENTER (OPS-217; 0 sub-agents)",
       "reason": "JF027-OPS-217 (0 sub-agents; step 0 P9-R15-ACCEPT written before, snapshot efb3424): migrations 217 / 217a / 217b of p9-r10 1501940b applied to staging otzfwilsiqrvbpcyahuv: backup A 473a6740…; dry run: local copy of the fresh staging dump (0 restore errors, 258 / 177): 217 / 217a / 217b attempt 1, commit windows 605 / 514 / 2,144 ms, backfill 36 / 75 / 56 / 0; 217b re-run \"already recorded\", REAPPLY changed 0; suites 217 48/48, 217a 35/35, 217b 20/20, build-41 replay 11/11, address sweep 9/9; the one-off fix 4 pairs / 4 unassigned / 4 releases, re-run 0; staging, apply_022s_migration.sh m217 / m217a / m217b once each in order (HOSTED=0, role postgres, session pooler), attempt 1, 0 clean aborts / 0 deadlocks, commit windows 217 5,866 ms / 217a 2,635 / 217b 4,303 ms (total 12,804 ms; window 06:56:42.9Z - 06:57:06.8Z); 0 client sessions waited on a lock (44 samples); PREIMAGE_OK / POSTIMAGE_OK each; backfill seated events 36, types 75, changed 56, left below committed 0; ledger 261 / 180 after #44; then the one-off task-release fix: 4 pairs, 4 open-task assignee rows removed, 10 done-task rows kept, 4 release rows, 0 still team; re-run nothing to do; inventory diff vs the dry-run end 0; min_client_build NULL; grants 0 / 69 / 668; replay 11/11 on staging; ticket types capacity_source plan; stranger team add ok / changed false / INVITATION_SENT; feed p95; no Edge change (14/14). S-DE-E -> DONE (Owner) · staging 217b · 1501940b (functions d3f663e2 = 1501940b; geocode google, city mode); AE scope staging line -> #217b; PRODUCTION NOT_APPLIED for migrations 121–217b."
+    },
+    {
+      "at": "2026-11-16T07:46:02.000Z",
+      "kind": "JF027_D21_OWNER_ACCEPTANCE",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER (D-21-ACCEPT.txt; recorded by D-22 step 0)",
+      "reason": "JF027-D-21-ACCEPT recorded (D-22 step 0; Owner 2026-11-15 20:20, C:/dev/jf-briefs/D-21-ACCEPT.txt sha256 0867B1AF304FB50712451C4F28ECED9223FE84D3E088F9B946371215F98BC293): D-21 (D-21, R0, R1, R2, R3, R4) ACCEPTED (Owner) at Mobile d21 62f5529a = a7d962f + 22 (the acceptance text says + 20: OQ-D22-1); REVIEW-147-R4 PASS. New node D +d-21-accept, pointer D-22; REVIEW-147-R4 node pointer D-21-ACCEPT -> D-22 (correction row); mobile accepted head a7d962f -> 62f5529; G6, track / global pointers unchanged. 9 decisions recorded (D-22 rulings). PRODUCTION NOT_APPLIED for migrations 121–217b."
     }
   ],
   "delegated_decision_policy": {
@@ -302467,6 +302534,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 151-R2 of JF027-P9-R15 (+ R1 + R2) at Platform p9-r10 1501940b: REPAIR_REQUIRED; P9 node pointer P9-R15-R3; track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r2-20261116/TASK_RECORD_JF027_REVIEW_151_R2.md"
+    },
+    {
+      "at": "2026-11-16T07:46:02.000Z",
+      "previous": "JF027_P9_R15_REVIEW151R2_REPAIR_REQUIRED_P_1501940b",
+      "current": "JF027_P9_R15_REVIEW151R2_REPAIR_REQUIRED_P_1501940b",
+      "kind": "OWNER_ACCEPTANCE_RECORDED",
+      "detail": "D-21-ACCEPT recorded: new node D +d-21-accept (ACCEPTED (Owner) · 62f5529 · REVIEW-147-R4 PASS (P1 0 · P2 0 · P3 0 · P4 7) · next D-22), pointer D-22; REVIEW-147-R4 node pointer D-21-ACCEPT -> D-22 (correction row); execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d22-20261116/d-21-accept/TASK_RECORD_JF027_D21_ACCEPT.md"
     }
   ],
   "next_checkpoint": {
@@ -321911,5 +321986,6 @@
   "checkpoint_evidence_before_20261116_review151r2": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r15-r2-20261116/TASK_RECORD_JF027_P9_R15_R2.md",
   "updated_at_before_20261116_review151r2": "2026-11-16T04:28:07.000Z",
   "updated_at_before_20261116_ops_217_step0": "2026-11-16T05:24:26.000Z",
-  "updated_at_before_20261116_ops_217": "2026-11-16T06:43:08.000Z"
+  "updated_at_before_20261116_ops_217": "2026-11-16T06:43:08.000Z",
+  "updated_at_before_20261116_d21_accept": "2026-11-16T07:28:03.000Z"
 }

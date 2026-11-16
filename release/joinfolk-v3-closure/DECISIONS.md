@@ -9861,3 +9861,64 @@ Effects: S-PW node s_pw_20261022_s_pw "ACCEPTED (Owner) · d1d4224 · Packet C W
 - Live: staging, apply_022s_migration.sh m217 / m217a / m217b once each in order (HOSTED=0, role postgres, session pooler), attempt 1, 0 clean aborts / 0 deadlocks, commit windows 217 5,866 ms / 217a 2,635 / 217b 4,303 ms (total 12,804 ms; window 06:56:42.9Z - 06:57:06.8Z); 0 client sessions waited on a lock (44 samples); PREIMAGE_OK / POSTIMAGE_OK each; backfill seated events 36, types 75, changed 56, left below committed 0; ledger 261 / 180 after #44; then the one-off task-release fix: 4 pairs, 4 open-task assignee rows removed, 10 done-task rows kept, 4 release rows, 0 still team; re-run nothing to do. Inventory diff vs the dry-run end 0; min_client_build NULL; grants 0 / 69 / 668.
 - Post: build-41 replay 11/11 on staging; ticket types capacity_source plan; stranger team add ok / changed false / INVITATION_SENT; feed v5 p95 212 ms; no Edge change (14/14). The alias / semi_pro / Ops dashboard views are left to the Owner (no session open).
 - S-DE-E node +ops-217 (staging 217b); AE scope staging line -> #217b. Deviations DEV-OPS217-1, DEV-OPS217-2, DEV-OPS217-3, DEV-OPS217-4, DEV-OPS217-5, DEV-OPS217-6; observations OBS-OPS217-1, OBS-OPS217-2, OBS-OPS217-3. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-217-20261116/TASK_RECORD_JF027_OPS_217.md (SHA-256 8DBCABD065C2B67C921E5B745D1F3FFCCA20B5BB8CEA0FF03908B3CAA699CF6F). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–217b.
+
+## D-D21-OWNER-ACCEPTANCE (Owner decision, 2026-11-15 20:20; D track; recorded 2026-11-16T07:46:02.000Z by JF027-D-22 step 0)
+
+- Source: `C:/dev/jf-briefs/D-21-ACCEPT.txt` (SHA-256 0867B1AF304FB50712451C4F28ECED9223FE84D3E088F9B946371215F98BC293), verbatim:
+  > D-21-ACCEPT (Owner, 2026-11-15 20:20) — REVIEW-147-R4 PASS (P1 0 · P2 0 · P3 0 · P4 7). Mobile accepted head a7d962f → 62f5529 (branch d21 = a7d962f + 20: D-21, D-21-R0, D-21-R1, D-21-R2, D-21-R3, D-21-R4). Reviews and builds from now on use 62f5529 as the Mobile baseline; the next mobile packet is D-22 (new branch d22 from 62f5529). Carried to P9-R15: R147R4-N1 (a Host-blocked user must not comment on the Host's own photo), R147R4-N2 (the votes read must not expose an attendee photo's id/vote count to a stranger). Carried to D-22: R147R4-N6 (seat picker quantity starts at the remaining allowance, not 2), R147R4-N5 (remove unused memory-wall comment code); R147R4-N3 recorded as rule: an Event with no gallery setting counts as memory wall on. Ledger D: +d-21-accept ACCEPTED at 62f5529, pointer D-22.
+- Effect: new node D +d-21-accept -> ACCEPTED (Owner) · 62f5529 · REVIEW-147-R4 PASS (P1 0 · P2 0 · P3 0 · P4 7) · next D-22, pointer D-22; review_147_r4_20261115_review_147_r4 pointer D-21-ACCEPT -> D-22 (correction row). git: a7d962f..62f5529 = 22 commits (the text says + 20; OQ-D22-1 proceeded with: head 62f5529 as named, count recorded). Record C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d22-20261116/d-21-accept/TASK_RECORD_JF027_D21_ACCEPT.md (SHA-256 0704C3A304DBABA966F7F2FC4DA51D655F0336573B55A78674DC942CB2036604).
+
+## D-SEATMAP-VISUAL-1 (Owner ruling, 2026-11-16; D track; recorded 2026-11-16T07:46:02.000Z by JF027-D-22 step 0)
+
+- Source: the D-22 brief `C:/dev/jf-briefs/D-22.md` (SHA-256 9FF21C67EB8CD7DB3A5E89CA6E65FD397149BF18E874EBE9176B3A9336831FE4), verbatim:
+  > **D-SEATMAP-VISUAL-1 (Owner, 2026-11-16)** — Buyer view rules:
+  > 1. **Plan overview** fills the width (16 dp gutters), stage/field drawn as a labelled shape, areas as filled blocks with the **ticket-type colour band on the stage-facing edge** (as the editor), area name centred ≥ 13 sp, entrances as small tabs; unavailable (sold-out) areas hatched; tap target = the whole block.
+  > 2. **Legend** under the plan: colour · ticket type · price/“Ücretsiz” · "n boş"; tapping a legend row highlights its areas.
+  > 3. **Area view**: seats ≥ 44 dp touch targets at default zoom, row labels left **and** right, seat numbers visible from zoom ≥ 1.5×; states: free (type colour), **selected (filled + white check, scale 1.15)**, held by others (grey), sold (outlined grey), restricted view (striped), accessible (icon); pinch anchored, bounds clamped.
+  > 4. **Hold bar** pinned under the header: "Koltuklar tutuluyor · 09:42" with a thin progress line; never "Ayrıldı".
+  > 5. **Basket sheet**: lines "Parter Sol · Sıra G · Koltuk 7", counter **"3/4"** (owned + basket), total, one primary "Biletleri al · ücretsiz"; no "Kimin için" step (D-GIFT-1).
+  > 6. **Ticket**: area · row · seat · entrance + "Plan üzerinde göster" opens the plan with that seat pulsing.
+  > 7. Dark/light tokens; no hex in new lines; all strings keyed ×4.
+
+## D-GIFT-1 (mobile, D-22) (Owner ruling; D track; recorded 2026-11-16T07:46:02.000Z by JF027-D-22 step 0)
+
+- Rules: D-GIFT-1 v2 (OWNER_WALK_MOBILE_2 M-50). Mobile application in D-22 from the D-22 brief `C:/dev/jf-briefs/D-22.md` (SHA-256 9FF21C67EB8CD7DB3A5E89CA6E65FD397149BF18E874EBE9176B3A9336831FE4), stage C, verbatim:
+  > **C — Gift flow (D-GIFT-1) (3 commits)**: remove "Kimin için"; Biletlerim → ticket ⋯ → **Hediye et** → friend list / `@handle` → recipient limit check → transfer (server RPC if present in 216e/217; if absent, implement the screen behind a flag and record OQ — no fake transfer); recipient notification "Tebrikler — <ad> sana <Event> için bir bilet hediye etti. Biletlerin arasında." → opens the ticket; giver's QR invalid; Host "Hediye edilebilir" setting respected.
+
+## D-LAYOUT-1 (mobile) (Owner ruling; D track; recorded 2026-11-16T07:46:02.000Z by JF027-D-22 step 0)
+
+- The web half is in the S-PW-R9b-a brief. Mobile half from the D-22 brief `C:/dev/jf-briefs/D-22.md` (SHA-256 9FF21C67EB8CD7DB3A5E89CA6E65FD397149BF18E874EBE9176B3A9336831FE4), stage A, verbatim (no other written text; OQ-D22-2):
+  > **A — Layout grid (D-LAYOUT-1) (3 commits)**: tokens `space.gutter 16 · cardInset 12 · rowGap 8 · blockGap 12 · sectionGap 16/20`; lint rule blocks new literal paddings/margins; apply to Keşfet, Event page, profile (own/visited/Host), city walls, posts/comments, Görevlerim, Etkinliklerim, Biletlerim, settings; profile Event rows become full-width rows (no card-in-card); **no "Bitti/Yayında" badges** on rows — past rows muted, Host profile chips Yaklaşan · Canlı · Geçmiş, personal profile sections Yaklaşan / Geçmiş; feed "Video oynatılamadı" band removed from UI (log only); "⋯" at 16 dp from the edge.
+
+## D-TASKS-7 (mobile) (Owner ruling; D track; recorded 2026-11-16T07:46:02.000Z by JF027-D-22 step 0)
+
+- The server half is in D-P9R15-SCOPE (get_my_task_boards_v1, migration 217, accepted at 1501940b). Mobile half from the D-22 brief `C:/dev/jf-briefs/D-22.md` (SHA-256 9FF21C67EB8CD7DB3A5E89CA6E65FD397149BF18E874EBE9176B3A9336831FE4), stage D, verbatim:
+  > **D — Task boards (D-TASKS-7) (4 commits)**: Görevlerim = Event cards (poster · title · date · ring n/m · avatars · "sana n") → expand: Benim · Açık · Üstlenilen · Tamamlanan with inline Tamamladım / Üstlen / Ata (Host); personal persona = Events where I am team; Host persona = own Events (+ chip "Sadece bana atananlar"); completion notification opens the card expanded with the row highlighted; data: `get_my_task_boards_v1` if 217 is on the stack, else composed from today's reads with one request per visible card (record which).
+
+## D-VENUE-ADDRESS-1 (Owner ruling; D track; recorded 2026-11-16T07:46:02.000Z by JF027-D-22 step 0)
+
+- Source: the D-22 brief `C:/dev/jf-briefs/D-22.md` (SHA-256 9FF21C67EB8CD7DB3A5E89CA6E65FD397149BF18E874EBE9176B3A9336831FE4), stage E, verbatim (the first item; no other written text; OQ-D22-2):
+  > **E — Create + content (2 commits)**: venue-linked Event → address from the venue, read-only (D-VENUE-ADDRESS-1); description/info blocks "Devamını oku" at 4 lines; cover video → frame offered as default cover with "değiştir" (D-COVER-1); autosave of the Create draft on leave.
+
+## D-CONTENT-1 (Devamını oku, D-22) (Owner ruling; D track; recorded 2026-11-16T07:46:02.000Z by JF027-D-22 step 0)
+
+- D-CONTENT-1 (OWNER_WALK_MOBILE_2 M-45) content editor stands; D-22 adds the "Devamını oku" at 4 lines for the description / info blocks: the D-22 brief `C:/dev/jf-briefs/D-22.md` (SHA-256 9FF21C67EB8CD7DB3A5E89CA6E65FD397149BF18E874EBE9176B3A9336831FE4), stage E (quoted under D-VENUE-ADDRESS-1 above).
+
+## D-COVER-1 — mobile half (application note; recorded 2026-11-16T07:46:02.000Z by JF027-D-22 step 0)
+
+- D-COVER-1 is recorded above (S-PW-R9a step 0). The mobile half (cover video -> frame offered as the default cover with "değiştir") is D-22 stage E (quoted under D-VENUE-ADDRESS-1 above).
+
+## D-22-STACK (Owner decision, chat 2026-11-16; D track; recorded 2026-11-16T07:46:02.000Z by JF027-D-22 step 0)
+
+- Source: the Owner chat of the D-22 session, `C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d22-20261116/OWNER_CHAT_D22.txt` (SHA-256 F28661637F82B0589BDD4F90A4DCA60C463F2F9CD22A63F877E3834FBD7984B0), messages [1] and [2], verbatim:
+  > Machine gate: wait until the ledger has node +review-151-r2 (any verdict) AND no Docker container and no emulator is running (two clean 5-min checks). Accepted Mobile head 62f5529; record D-21-ACCEPT from C:\dev\jf-briefs\D-21-ACCEPT.txt at step 0. Stack: if +review-151-r2 is PASS use Platform p9-r10 HEAD (217b) and say so; otherwise use e2cc9e60. Then read C:\dev\jf-briefs\D-22.md in full and execute it exactly.
+  >
+  > Owner update: REVIEW-151-R2 is ruled PASS (OQ-R151R2-1 = P3; P9-R15-ACCEPT at 1501940b) — use stack 1501940b (p9-r10 HEAD, 217b), not e2cc9e60. Also OPS-217 (a Docker packet) has just started: keep waiting until it has finished (no Docker containers, two clean 5-min checks with your fixed poll), then start.
+- Effect: D-22 builds its own stack from Platform p9-r10 **1501940b** (217 · 217a · 217b; P9-R15-ACCEPT recorded by OPS-217 step 0), not e2cc9e60. Machine gate opened 2026-11-16T07:33:59Z (OPS-217 containers seen 06:53Z-07:28Z, then two clean 5-min checks).
+
+## D-SUBAGENT-LIMIT-2 (Owner decision, chat 2026-11-16, today only; D track; recorded 2026-11-16T07:46:02.000Z by JF027-D-22 step 0)
+
+- Source: the Owner chat of the D-22 session, `C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d22-20261116/OWNER_CHAT_D22.txt` (SHA-256 F28661637F82B0589BDD4F90A4DCA60C463F2F9CD22A63F877E3834FBD7984B0), message [3], verbatim:
+  > Owner update D-SUBAGENT-LIMIT-2 (today only): you may use up to 3 subagents for code-only work in disjoint file sets — e.g. (1) layout tokens + lint rule + screen padding sweep, (2) gift flow screens + tests, (3) task-board component + tests. No subagent touches the emulators, Docker, the ledger, DECISIONS.md or commits. You integrate, run the suite, do every device row yourself, and list each subagent's task and files in the record.
+
+PRODUCTION NOT_APPLIED for migrations 121–217b.
