@@ -7137,3 +7137,10 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - P9-R15-ACCEPT (2026-11-16 07:40): OQ-R151R2-1 ruled P3 -> REVIEW-151-R2 PASS; Platform p9-r10 1501940b (217 · 217a · 217b) is the accepted Platform head (supersedes e2cc9e60). P9 node pointer -> OPS-217. Reviews and D-22 build their stacks from 1501940b.
 - Carried to 218 (after build 42 on both stores): 216b shim removal, location-column revocation, _event_draft_reader_v1 rename, expiry-only membership lapse releasing tasks, unpainted-type buyer read, repaint-with-unmapped-held-seat note, task-release backfill for future pre-217a cases.
 - Next: OPS-217 steps 1-5 (dry run, backup, staging 217 · 217a · 217b + the one-off task-release fix, post-checks). PRODUCTION NOT_APPLIED for migrations 121–217b.
+
+# HANDOFF - JF-CLOSE-027 OPS-217: staging at #217b (OPS track, 2026-11-16)
+
+- 217 / 217a / 217b (p9-r10 1501940b, P9-R15-ACCEPT) applied to staging once each and verified: ledger 261 / 180 after #44; gate off; grants 0 / 69 / 668; total lock windows 12.8 s; backfill 36 / 75 / 56 / 0; the four pre-217a task-only pairs released (4 open tasks unassigned, 4 release rows).
+- Backup A 473a6740 kept in C:/dev/staging-backups (local).
+- Owner: sign in to the alias as the test Host (a seated Event: "(plandan)" numbers; team "+ Ekle" of a stranger: client copy for "ok, changed: false" in R9b-b), as semi_pro (Mekanlar) and as Ops on localhost (ops_republish_event_v1 reachable; do not call). Next: 218 after build 42 on both stores.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-217-20261116/TASK_RECORD_JF027_OPS_217.md (SHA-256 8DBCABD065C2B67C921E5B745D1F3FFCCA20B5BB8CEA0FF03908B3CAA699CF6F). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–217b.

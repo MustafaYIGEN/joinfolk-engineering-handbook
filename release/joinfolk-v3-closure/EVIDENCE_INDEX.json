@@ -88421,6 +88421,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "procedural AI-session independence, not an external audit; local disposable Postgres only; hosted lock seconds estimated from OPS-216's ratio; staging counts from OPS-216's pre-216 backup (not the live staging); the Web / Mobile client repositories not read (events.capacity client reads, R151R2-04); the event-level sold-out state with an unpainted type (callers of _event_buyer_products_v1) inferred from the code, not run"
+    },
+    {
+      "evidence_id": "EV-JF027-OPS-217-20261116",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-217-20261116/TASK_RECORD_JF027_OPS_217.md",
+      "sha256": "8DBCABD065C2B67C921E5B745D1F3FFCCA20B5BB8CEA0FF03908B3CAA699CF6F",
+      "observed_at": "2026-11-16T07:28:03.000Z",
+      "status": "DONE",
+      "track": "OPS",
+      "task": "JF-CLOSE-027",
+      "command": "ops-217-20261116/scripts: idle_check.ps1, ledger_step0.py (step 0, --dry-run on a copy first), target_check.sh, pre217.sql, pcdb.sql, catalog_md5.sql, fingerprint.sql, compute.sql, backups_read.py, health_read.py, mgmt_read.py, dump.sh (backup A), rehearsal_restore.sh, apply_mig.sh (apply_022s_migration.sh m217 .. m217b: dry run, staging), capacity_counts.sql, task_release_fix.sql (x2 on the copy, x2 on staging), suites.sh, live_apply.sh, lock_sampler.sh, activity_pre_apply.sql, replay_staging.sql, row_counts.sql, api_217.py, avail_217.py, team_add_probe.sql, ctx_seated217.sql, sig217.sql, errors_window.sql, ledger_ops217.py (--dry-run on a copy first); psql / pg_dump 17.6 (docker supabase/postgres 17.6.1.167); Claude in Chrome (alias login page seen, preview page read)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-217 (staging 217b, p9-r10 1501940b; step 0 P9-R15-ACCEPT)",
+      "verdict": "DONE",
+      "files": {
+        "TASK_RECORD_JF027_OPS_217.md": "8DBCABD065C2B67C921E5B745D1F3FFCCA20B5BB8CEA0FF03908B3CAA699CF6F",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "staging only; the alias / semi_pro / Ops dashboard views left to the Owner (no session, no password typed); server answers verified instead; error watch from the database (log API 403); implementer self-check; PRODUCTION NOT_APPLIED for migrations 121–217b"
     }
   ],
   "source_references": [
@@ -88913,7 +88932,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R15_REVIEW151R2_REPAIR_REQUIRED_P_1501940b",
-  "updated_at": "2026-11-16T05:24:26.000Z",
+  "updated_at": "2026-11-16T07:28:03.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89466,5 +89485,6 @@
   "updated_at_before_20261116_p9r15r2": "2026-11-16T03:05:08.000Z",
   "execution_checkpoint_before_20261116_p9r15r2": "JF027_P9_R15_REVIEW151R1_REPAIR_REQUIRED_P_951f9349",
   "updated_at_before_20261116_review151r2": "2026-11-16T04:28:07.000Z",
-  "execution_checkpoint_before_20261116_review151r2": "JF027_P9_R15_R2_IMPLEMENTED_REVIEW_151_R2_NEXT_P_1501940b"
+  "execution_checkpoint_before_20261116_review151r2": "JF027_P9_R15_R2_IMPLEMENTED_REVIEW_151_R2_NEXT_P_1501940b",
+  "updated_at_before_20261116_ops_217": "2026-11-16T05:24:26.000Z"
 }
