@@ -88536,6 +88536,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "Cloudflare rule not applied (Owner: defer); Mekan ekle cap copy not reachable read-only (semi_pro < 3 locations); robots.txt absent at this head; staging data holds production Storage URLs; PRODUCTION NOT_APPLIED for migrations 121–217b"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R9B-C-20261116",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9b-c-20261116/TASK_RECORD_JF027_S_PW_R9B_C.md",
+      "sha256": "3271CDFA1BAEA65F477C7F91D6EB26D4430125D2665DF369C0AC7A341A365BAD",
+      "observed_at": "2026-11-16T18:43:10.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "dashboard: tsc -p / tsc -b / vite build spw + staging + production / node --test (JOINFOLK_PLATFORM_RELEASE_ROOT) / vitest; web: tsc / build / npm test; fails-before on a git archive of 86b72f8; scripts/r9bc_setup.mjs, r9bc_walk_a/b/c.mjs, probe_proapp.mjs, r9bc_lighthouse_live.mjs, r9bc_lighthouse_diag.mjs, r9bc_sanitize_hars.mjs, r9bc_har_summary.mjs, scrub_handle_hars.py, r9bc_cleanup.mjs, r9bc_signout.mjs (staging, R9BC-* writes only; playwright-core + system Chrome; wrangler pages dev local); cf.sh pages deploy --branch r9bc (joinfolk-web-preview); pii_scan_r9bc.mjs; merge_r9.py + keys_r9_bc_*.json + locale_lock.py; n_rename_values.py; commit_r9bc.py; surface_rows_r9bc.py; decisions_r9b_c.py; ledger_spwr9b_c.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R9b-c (Web spw-r9 65ca0de9 = 86b72f85 + 16 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R9B_C.md": "3271CDFA1BAEA65F477C7F91D6EB26D4430125D2665DF369C0AC7A341A365BAD",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "no album-consent read (action only); foreign-account Yonetici opens the Event-scoped page (R10b); per-Event ratings from the last 100 Host reviews; mobile LCP > 2.5 s on slow 4G; personal mobile Lighthouse bimodal; sitemap listing TODO(217c); the after-measurement host is a branch preview alias; PRODUCTION NOT_APPLIED for migrations 121–217b"
     }
   ],
   "source_references": [
@@ -89028,7 +89047,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R15_REVIEW151R2_REPAIR_REQUIRED_P_1501940b",
-  "updated_at": "2026-11-16T16:50:50.000Z",
+  "updated_at": "2026-11-16T18:43:10.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89587,5 +89606,6 @@
   "updated_at_before_20261116_spwr9bb": "2026-11-16T07:46:02.000Z",
   "updated_at_before_20261116_d_22": "2026-11-16T11:18:25.000Z",
   "updated_at_before_20261116_review154": "2026-11-16T14:16:37.000Z",
-  "updated_at_before_20261116_opsweb6": "2026-11-16T15:58:01.000Z"
+  "updated_at_before_20261116_opsweb6": "2026-11-16T15:58:01.000Z",
+  "updated_at_before_20261116_spwr9bc": "2026-11-16T16:50:50.000Z"
 }

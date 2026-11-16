@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-16T16:50:50.000Z",
+  "updated_at": "2026-11-16T18:43:10.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35655,6 +35655,13 @@
           "status": "OPEN",
           "reason": "JF027-OPS-WEB-6: S-PW-R9b-b-ACCEPT + D-R154-RATINGS recorded (step 0, Web 86b72f8; SURFACE-MAP-1 rulings appended to RULINGS-20261116.md); dashboard and public site built at 86b72f8 (staging, origins; a build without them refused rc 1) and deployed: alias editor-v2 aebfcf7b (rollback 9a19ca05), preview.join-folk.com 34e34f7c (rollback 3b7e4642); production ids unchanged; /map-tile 403 / 200 / 429 at #61; Host 9/10, semi_pro 6/7 (cap copy not reachable read-only), public 5/5; Lighthouse recorded; Cloudflare rule not applied (Owner: defer). S-PW node -> DONE, pointer S-PW-R9b-c; track / global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged by this write; production touched: NO; PRODUCTION NOT_APPLIED for migrations 121–217b.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-6-20261116/TASK_RECORD_JF027_OPS_WEB_6.md"
+        },
+        {
+          "at": "2026-11-16T18:43:10.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "S-PW-R9b-c implemented (D-R9BC-SCOPE; Web spw-r9 65ca0de9 = 86b72f85 + 16 commits of 16, not pushed; 3 code-only subagents (D-SUBAGENT-LIMIT-2); staging 217b): A VITE_SERVER_216A env (default on; spw / staging / production compile it on), album voting close / winner / showcase / consent, Nasil gecti ratings + voting, /e/<slug> share link, task delete, Uyeler followers pool, no capacity cap, D-DASH-1 amendment routes (/staff never a home; the foreign-account Yonetici -> R10b D124), R154-03, /dashboard/venues/* redirect + KPI -> reservations; B 149 keys / 384 values nouns x4 + literal rule + English literals, LeaveGuard x5 + ticket tab, R154-01 / -06 / -08 / -10, D086, BusinessPage cap, gutters 16 / controls 44; C /e/<slug>, author block, render-endpoint images + preload, robots / sitemap per host, venue page, origins module, banner x4; walk repairs x3; PROOF fixes (?v=&t= image URLs, footer CLS). Tests: node 699/699, vitest 1377/0/11, web 242/0; new suites fail on 86b72f8. Walks A Host / B semi_pro / C public 64 views; robots local production serve + live branch alias; Lighthouse live interleaved x3 before preview.join-folk.com / after branch alias r9bc (joinfolk-web-preview, not production): desktop 95->95 / 100->100 / 97->99, mobile 50->87 / 91->84 (bimodal) / 75->84; HAR search_users_v2 0, retired 0, third-party tiles 0; R9BC-* cleaned, showcase restored; PII clean; signed out (global); servers stopped; S-PW node IMPLEMENTED · awaiting review 156, pointer REVIEW-156; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217b.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9b-c-20261116/TASK_RECORD_JF027_S_PW_R9B_C.md"
         }
       ],
       "execution_subgates": [
@@ -56256,9 +56263,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6",
-        "status": "DONE · OPS-WEB-6: editor-v2 alias (aebfcf7b) + preview.join-folk.com (34e34f7c) = 86b72f8 (staging, map functions); app.join-folk.com unchanged (d591e4e9); Cloudflare /map-tile rule NOT APPLIED (Owner: defer to Packet C); next: S-PW-R9b-c",
-        "pointer": "S-PW-R9b-c",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c",
+        "status": "IMPLEMENTED · awaiting review 156",
+        "pointer": "REVIEW-156",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -57564,7 +57571,18 @@
         },
         "node_before_20261116_opsweb6": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept",
         "status_before_20261116_opsweb6": "ACCEPTED (Owner) · 86b72f8",
-        "pointer_before_20261116_opsweb6": "OPS-WEB-6"
+        "pointer_before_20261116_opsweb6": "OPS-WEB-6",
+        "node_before_20261116_spwr9bc": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6",
+        "status_before_20261116_spwr9bc": "DONE · OPS-WEB-6: editor-v2 alias (aebfcf7b) + preview.join-folk.com (34e34f7c) = 86b72f8 (staging, map functions); app.join-folk.com unchanged (d591e4e9); Cloudflare /map-tile rule NOT APPLIED (Owner: defer to Packet C); next: S-PW-R9b-c",
+        "pointer_before_20261116_spwr9bc": "S-PW-R9b-c",
+        "implemented_in_spwr9b_c_20261116_spwr9bc": {
+          "at": "2026-11-16T18:43:10.000Z",
+          "web_head": "65ca0de97b67714abb93c4489d2722c1d3d24b7a",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9b-c-20261116/TASK_RECORD_JF027_S_PW_R9B_C.md",
+          "record_sha256": "3271CDFA1BAEA65F477C7F91D6EB26D4430125D2665DF369C0AC7A341A365BAD",
+          "next": "REVIEW-156",
+          "see": "spw_r9b_c_20261116_spwr9bc"
+        }
       },
       "p67_merge_20261022_p6_accept": {
         "node": "P67-MERGE +p67-merge +review-101 +p67-r1 +review-104 +p67-r2 +p67-accept",
@@ -80541,6 +80559,122 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review154-20261116/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "next": "S-PW-R9b-b-ACCEPT",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–217b"
+      },
+      "spw_r9b_c_20261116_spwr9bc": {
+        "at": "2026-11-16T18:43:10.000Z",
+        "date": "2026-11-16",
+        "packet": "JF027-S-PW-R9b-c (S-PW track, Web / dashboard + public site: 216a wiring, copy + guards, public-site performance / robots / author block / venue page)",
+        "node": "+s-pw-r9b-c",
+        "implementer": "one AI session + 3 code-only subagents (D-SUBAGENT-LIMIT-2)",
+        "subagents": [
+          {
+            "id": "n",
+            "task": "stage B copy: D-VENUES-IA-1 nouns x4 locales (R154-02 / -04), Gorevli / Giris kontrolu, Urun, Kisisel alan h1, capacity copy, English literals (Ops applications page, stair label, document title, GoTrue label), the venue-noun literal rule",
+            "files": "dashboard locales (values via scripts/n_rename_values.py), i18n/host-literals.*, locale-loanword-allowlist.json, i18n/document-language.ts + index.ts, index.html, OpsProfessionalApplicationsPage.tsx, SeatmapWizardPage.tsx (one label); keys_r9_bc_n.json (46)",
+            "tests": "spwr9bc-copy.test.mjs 10 + .tsx 4; host-literals L6 / L7"
+          },
+          {
+            "id": "g",
+            "task": "stage B guards: LeaveGuard x5 + the ticket tab switch, R154-01 / -06 / -08 / -10, D086, BusinessPage cap, gutters, controls 44",
+            "files": "dashboard settings / profile / contact / addresses / professional-application pages, HostProfileForm, TicketsPlanTab / ticketTypeForm, paintedCapacity (deleted), CoverVideoSection, MediaCarousel, HostReservationsPage, business/*, board.css / index.css, Button / Input / Select, Sidebar, EventHeader; keys_r9_bc_g.json (5)",
+            "tests": "spwr9bc-guards 16, spwr9bc-layout 6"
+          },
+          {
+            "id": "w",
+            "task": "stage C public site: /e/<slug>, responsive images + preload, robots / sitemap, author block, venue page, Organizator eyebrow, origins module, banner i18n, TR default locale, dead code, /organizer-terms, sitemap TODO(217c)",
+            "files": "web/src + web/functions + web/public (commits C1-C5)",
+            "tests": "spwr9bc-public 20 (+1 at PROOF)"
+          }
+        ],
+        "brief": "C:/dev/jf-briefs/S-PW-R9b-c.md (sha256 49C2BACBD1EC2B5D4CF60EA7BC1FBE891F0914399B34C68B8344998BAA8ED88D)",
+        "inputs": {
+          "rulings": "RULINGS-20261116.md + RULINGS-20261116-SURFACE.md",
+          "findings": "review154-20261116/FINDINGS_154.md",
+          "surface_map": "SURFACE_MAP_1.md / .csv",
+          "dash_ia_3": "DASH_IA_3_FINDINGS.md section 7 + OQ-6, STRINGS_TO_CHANGE.txt",
+          "ops_web_6": "ops-web-6-20261116 (Lighthouse / robots)"
+        },
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/spw-web",
+          "branch": "spw-r9 (from 86b72f8)",
+          "base": "86b72f85ef29317c0b941fd1088ba1431d7fb439",
+          "head": "65ca0de97b67714abb93c4489d2722c1d3d24b7a",
+          "commits": [
+            "4188866d4092b7ff9a5dba727bc6a026d05a7223 SPWR9BC-ENV-ALBUM: Stage A1 (OQ-SM1-2, D046 / D05",
+            "8dff2cc40faf343502501a7800eaaff107c0a8b5 SPWR9BC-SLUG-TASKS: Stage A2 (D070 / D123, D067):",
+            "a9ad5ff12ddec10836c5a536d2dd44f29107975e SPWR9BC-PEOPLE-ROUTES: Stage A3: D-MEMBERS-WEB-1",
+            "c7698024c1ccea542bf82690b817baef64ea30db SPWR9BC-LINKS: Stage A4 (DASH-IA-3 OQ-6, D005): /",
+            "c79940333e9074d06826c372e53d63f98c1921d0 SPWR9BC-NOUNS: Stage B1 (D-VENUES-IA-1 / D-LOCATI",
+            "bba672508508063d38108dc4d453f2a89f346749 SPWR9BC-LITERALS: Stage B2 (D114, D058, SURFACE (",
+            "a9eb15284a1bec88d6d93d05a3189ec37a5634df SPWR9BC-GUARDS: Stage B3 (subagent g): LeaveGuard",
+            "4ac26d61407c3d69655c943b38cfd590339f395e SPWR9BC-LAYOUT: Stage B4 (D-LAYOUT-1 / D-CONTROLS",
+            "0803bc74ce3cbe0f0dde5c7d0bad298e8247f932 SPWR9BC-WEB-ORIGINS: Stage C1 (D-ORIGINS-1 on web",
+            "5efae8b867d5800f93e8995629c1187f28da6bd6 SPWR9BC-WEB-ROBOTS: Stage C2 (W043, D-ORG-TERMS-H",
+            "585cc53dbd24da88b0a4960ae42a796ecab2e318 SPWR9BC-WEB-PERF: Stage C3 (D-LIGHTHOUSE-2; subag",
+            "e75fdd860716ec1f752690ac2bde404067e6e950 SPWR9BC-WEB-EVENT: Stage C4 (D070 / D123, D-WEB-P",
+            "f83b2bbb0d0f44a440ea2912b6e2da8415f54f21 SPWR9BC-WEB-VENUE: Stage C5 (W027 / W029 / W018,",
+            "0f82ace96db04aa4d8d37ed0926f26c6d6637d96 SPWR9BC-TESTS: Stage D1: the dashboard's new beha",
+            "54f20966df57bae4635575c8deb3bb918055ee88 SPWR9BC-WALK-REPAIRS: three defects the staging w",
+            "65ca0de97b67714abb93c4489d2722c1d3d24b7a SPWR9BC-PROOF: contract section 22 (docs/JF027-S-"
+          ],
+          "pushed": false
+        },
+        "platform": "unchanged (binds 217b on staging)",
+        "mobile": "unchanged",
+        "web_app": "changed (stage C)",
+        "machine_gate": "D-MACHINE-IDLE-4: REVIEW-153 not started; emulator / adb 0 / 0 at step 0, the walks and Lighthouse (logs/WAIT_LOG.txt)",
+        "surface_contract": "SURFACE_ROWS_R9BC.csv (43 rows: DONE 25, ROUGH 15, DEAD 2, STUB 1) + SURFACE_MAP_1_R9BC.csv (register copy); the register in C:/dev/jf-briefs not edited",
+        "bridge": {
+          "head": "65ca0de9 (+16)",
+          "stages": "A wiring (4) / B copy + guards + layout (4) / C public site (5) / D tests + walk repairs + contract + proof (3)",
+          "subagents": "3 (n copy, g guards / layout, w public site)",
+          "tests": "node 699/699; vitest 1377/0/11; web 242/0 (+1 skip); fails-before: guards 16/16, layout 6/6, copy.mjs 10/10 per case; wiring / copy.tsx / web public at import",
+          "nouns": "149 keys / 384 values (tr 128 · en 72 · de 112 · es 72) + 4 r9 values; new keys 46 (n) + 5 (g) + 34 (integrator)",
+          "lighthouse": "live, before preview.join-folk.com (86b72f8) / after branch alias r9bc (PROOF tree 52472dc), median of 3: desktop organizer 95->95 (LCP 1306->954), personal 100->100, Event 97->99 (LCP 1237->928); mobile organizer 50->87 (LCP 5217->3973), personal 91->84 (x5 91->85, bimodal), Event 75->84 (LCP 6233->4440)",
+          "robots": "production hosts Allow + Sitemap; preview / pages.dev / localhost Disallow + noindex (local production-mode serve + live alias)",
+          "har": "search_users_v2 0, retired 0, third-party tile hosts 0; production Storage 136 (R154-09 data)",
+          "commits": "16/16"
+        },
+        "proof": {
+          "dashboard": "tsc -p 0; tsc -b 0; vite build --mode spw 0; staging 0; production 0; node 699/699; vitest 1377 / 0 / 11",
+          "web": "tsc 0; build 0; tests 242 / 0 (+1 skip)",
+          "walks": "scripts/r9bc_walk_a.mjs, r9bc_walk_b.mjs, r9bc_walk_c.mjs, probe_proapp.mjs, r9bc_setup.mjs, r9bc_lighthouse_live.mjs, r9bc_lighthouse_diag.mjs, r9bc_har_summary.mjs, r9bc_cleanup.mjs, r9bc_signout.mjs, pii_scan_r9bc.mjs",
+          "staging_writes": "R9BC-* only: R9BC-Wire (binned), R9BC-Grup (deleted), semi_pro Yonetici access (removed); the Host showcase 0 -> 1 -> 0 (restored)",
+          "deploy": "joinfolk-web-preview branch r9bc only (0f43923b, 7f3dc883); preview.join-folk.com production branch and every production project unchanged",
+          "pii_scan": "logs/pii_scan.txt CLEAN",
+          "end_state": "servers stopped, both accounts signed out (global), raw HARs / state / exports deleted"
+        },
+        "allow_list_diff": "+ get_event_memory_summary_v1, get_host_showcase_v1, get_host_reviews_v1 (reads); set_event_voting_v1, set_host_showcase_v1, set_media_album_consent_v1, delete_event_task_v1 (writes) (248 -> 255)",
+        "decisions_recorded": [
+          "D-R9BC-SCOPE"
+        ],
+        "open_questions": [
+          "OQ-SPWR9BC-1 (no album-consent read; 218)",
+          "OQ-SPWR9BC-2 (foreign-account Yonetici Event page; R10b D124)",
+          "OQ-SPWR9BC-3 (per-Event rating read; 218)",
+          "OQ-SPWR9BC-4 (mobile LCP on slow 4G; R154-09 data)",
+          "carried: OQ-SPWR9BB-1..6, OQ-R154-1..3"
+        ],
+        "declared_deviations": [
+          "DEV-R9BC-1",
+          "DEV-R9BC-2",
+          "DEV-R9BC-3",
+          "DEV-R9BC-4",
+          "DEV-R9BC-5",
+          "DEV-R9BC-6",
+          "DEV-R9BC-7",
+          "DEV-R9BC-8"
+        ],
+        "pointer_note": "track and global pointers unchanged (D-LEDGER-POINTERS-1); the S-PW node carries its own pointer",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9b-c-20261116/TASK_RECORD_JF027_S_PW_R9B_C.md",
+        "record_sha256": "3271CDFA1BAEA65F477C7F91D6EB26D4430125D2665DF369C0AC7A341A365BAD",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9b-c-20261116/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "REVIEW-156 next (reviews 65ca0de9)",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -166255,6 +166389,16 @@
       "change_request": "none",
       "authority": "JF027-OPS-WEB-6 operator session",
       "reason": "JF027-OPS-WEB-6: S-PW-R9b-b-ACCEPT + D-R154-RATINGS recorded (step 0, Web 86b72f8; SURFACE-MAP-1 rulings appended to RULINGS-20261116.md); dashboard and public site built at 86b72f8 (staging, origins; a build without them refused rc 1) and deployed: alias editor-v2 aebfcf7b (rollback 9a19ca05), preview.join-folk.com 34e34f7c (rollback 3b7e4642); production ids unchanged; /map-tile 403 / 200 / 429 at #61; Host 9/10, semi_pro 6/7 (cap copy not reachable read-only), public 5/5; Lighthouse recorded; Cloudflare rule not applied (Owner: defer). S-PW node -> DONE, pointer S-PW-R9b-c; track / global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged by this write; production touched: NO; PRODUCTION NOT_APPLIED for migrations 121–217b."
+    },
+    {
+      "at": "2026-11-16T18:43:10.000Z",
+      "kind": "JF027_SPW_R9B_C_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-PW-R9b-c brief 2026-11-16; 3 code-only subagents)",
+      "reason": "S-PW-R9b-c implemented (D-R9BC-SCOPE; Web spw-r9 65ca0de9 = 86b72f85 + 16 commits of 16, not pushed; 3 code-only subagents (D-SUBAGENT-LIMIT-2); staging 217b): A VITE_SERVER_216A env (default on; spw / staging / production compile it on), album voting close / winner / showcase / consent, Nasil gecti ratings + voting, /e/<slug> share link, task delete, Uyeler followers pool, no capacity cap, D-DASH-1 amendment routes (/staff never a home; the foreign-account Yonetici -> R10b D124), R154-03, /dashboard/venues/* redirect + KPI -> reservations; B 149 keys / 384 values nouns x4 + literal rule + English literals, LeaveGuard x5 + ticket tab, R154-01 / -06 / -08 / -10, D086, BusinessPage cap, gutters 16 / controls 44; C /e/<slug>, author block, render-endpoint images + preload, robots / sitemap per host, venue page, origins module, banner x4; walk repairs x3; PROOF fixes (?v=&t= image URLs, footer CLS). Tests: node 699/699, vitest 1377/0/11, web 242/0; new suites fail on 86b72f8. Walks A Host / B semi_pro / C public 64 views; robots local production serve + live branch alias; Lighthouse live interleaved x3 before preview.join-folk.com / after branch alias r9bc (joinfolk-web-preview, not production): desktop 95->95 / 100->100 / 97->99, mobile 50->87 / 91->84 (bimodal) / 75->84; HAR search_users_v2 0, retired 0, third-party tiles 0; R9BC-* cleaned, showcase restored; PII clean; signed out (global); servers stopped; S-PW node IMPLEMENTED · awaiting review 156, pointer REVIEW-156; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217b."
     }
   ],
   "delegated_decision_policy": {
@@ -303204,6 +303348,14 @@
       "kind": "OPS_RECORDED",
       "detail": "OPS-WEB-6 alias + preview -> 86b72f8; S-PW node pointer S-PW-R9b-c; checkpoint and pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-6-20261116/TASK_RECORD_JF027_OPS_WEB_6.md"
+    },
+    {
+      "at": "2026-11-16T18:43:10.000Z",
+      "previous": "JF027_P9_R15_REVIEW151R2_REPAIR_REQUIRED_P_1501940b",
+      "current": "JF027_P9_R15_REVIEW151R2_REPAIR_REQUIRED_P_1501940b",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "S-PW-R9b-c (Web spw-r9 65ca0de9, IMPLEMENTED · awaiting review 156; S-PW node pointer REVIEW-156); the accepted Web head, execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9b-c-20261116/TASK_RECORD_JF027_S_PW_R9B_C.md"
     }
   ],
   "next_checkpoint": {
@@ -322654,5 +322806,6 @@
   "updated_at_before_20261116_d_22": "2026-11-16T11:18:25.000Z",
   "updated_at_before_20261116_review154": "2026-11-16T14:16:37.000Z",
   "updated_at_before_20261116_spwr9bbaccept": "2026-11-16T15:58:01.000Z",
-  "updated_at_before_20261116_opsweb6": "2026-11-16T16:32:51.000Z"
+  "updated_at_before_20261116_opsweb6": "2026-11-16T16:32:51.000Z",
+  "updated_at_before_20261116_spwr9bc": "2026-11-16T16:50:50.000Z"
 }
