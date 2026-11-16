@@ -9959,3 +9959,9 @@ PRODUCTION NOT_APPLIED for migrations 121–217b.
   > - **D-PUBLIC-PAGES-1 addendum** — each venue's public page links back to its business page ("← <business name>") and the business page's Mekânlar cards link to the venue pages.
   > - **D-SEMIPRO-OFFVENUE-1** — "Etkinlik mekân dışında" stays at launch; no change.
 - Folded into the running S-PW-R9b-b (Web spw-r9; commit budget 20 -> 24): stage A ticket-type form + sidebar polish; stage B idempotent create, copy, cover rows, e-mail hint, personal-area profile card, location cap + nouns, foreign-Event redirect; stage C blocks clamp + venue / business links. PRODUCTION NOT_APPLIED for migrations 121–217b.
+
+## D-R154-SCOPE (Owner, 2026-11-16; REVIEW-154 brief; S-PW track; recorded 2026-11-16T15:58:01.000Z by JF027-REVIEW-154)
+
+- Source: C:/dev/jf-briefs/REVIEW-154.md (SHA-256 504FF9B61082D510B3D4038AAED4226FC2D28CAD490305412BA388979BF8C2A1), verbatim:
+  > Owner rulings to record as **D-R154-SCOPE**: Lighthouse organizer page 84 is accepted under the Δ rule (P4 note); the implementer's browser-faked 3-venue list and the unscripted "paint 10 seats" step are **your** rows; Host-album upload on the web is P11 (not a finding); the three missing public reads are 217c (not a finding — but the pages must degrade cleanly without them); R9BB-Board left cancelled is hygiene, not a finding.
+- Applied by REVIEW-154: the implementer organizer Lighthouse 84 not rated (this review: 94 -> 96, +2); the 3-venue list driven by a route-mocked list_host_venues_v1 and "paint 10 seats" walked in the editor (10 -> "(plandan) 10" -> 0) by this review; no web Host-album upload rated (P11); the 217c reads not rated -- the pages degrade cleanly (no empty headers, no errors, no zero counters, no sitemap entity pages); R9BB-Board cancelled not rated. Verdict PASS. PRODUCTION NOT_APPLIED for migrations 121–217b.

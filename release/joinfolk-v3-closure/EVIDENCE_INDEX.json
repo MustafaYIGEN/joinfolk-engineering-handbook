@@ -88497,6 +88497,27 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; 3 declared deviations in the record (APK named for fd24ad0 = head minus a test-only commit; two 216a rows and the seat / gift e2e on earlier candidates whose surface code is unchanged; API 36 cold swipe from the first run); device rows in DEVICE_ROWS_D22.txt against an own 217b stack, API 36 (host GPU -feature -Vulkan) + API 31 (SwiftShader; fps NOT_MEASURABLE); iOS not run; PRODUCTION NOT_APPLIED for migrations 121-217b"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW154-20261116",
+      "class": "INDEPENDENT_REVIEW+INTEGRITY+BUILDS_TESTS+STAGING_BUILD_REFUSAL+FAIL_BEFORE_BEHAVIOURAL+ALLOW_LIST_DIFF+IDEMPOTENT_CREATE+TICKET_TYPE_FORM+SEATED_PAINT_10+BOARDS+INVITATIONS+PREVIEW_TOKEN_EXPIRY+CONTENT_BLOCKS+KISISEL_ALAN+LAYOUT_10+LOCATION_CAP+FOREIGN_EVENT+MAP_PROXY+PUBLIC_PAGES_16X+GALLERY_PARITY+DASH_IA3_WALK+LIGHTHOUSE_INTERLEAVED+HAR+THIRD_PARTY_HOSTS+PII_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review154-20261116/TASK_RECORD_JF027_REVIEW_154.md",
+      "sha256": "8633C1DEC8D836728DB7FEDE787954BFB92A8E16AF2F3153A209273C09EFBDC2",
+      "observed_at": "2026-11-16T15:58:01.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/gate.sh (head + base LF clones); review154-failsbefore.test.tsx / review154-failsbefore-web.test.mjs on both clones; r154_w1..w13 walk scripts (Playwright, headless Chrome, R154-* on staging 217b; Host, semi_pro, seed users 9 / 5); r154_proxy.sh + r154_web_edge.sh (local wrangler); r154_lighthouse_interleaved.mjs; r154_har_summary.mjs; r154_pii_scan.mjs; r154_cleanup.mjs; r154_signout_global.mjs; ledger_review154.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-154 of JF027-S-PW-R9b-b + ADDENDUM-1 (Web spw-web spw-r9 86b72f85)",
+      "verdict": "PASS",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_154.md": "8633C1DEC8D836728DB7FEDE787954BFB92A8E16AF2F3153A209273C09EFBDC2",
+        "FINDINGS_154.md": "26FE7B1DAFE54EF0C99710D9E7CC6722FBCD2558A838EC33ED6207CE0AE1D93D",
+        "VERDICT_R154.json": "6361DD9522E86796AFD47BE133ABF27C595D1008A21E330C1388A4FB02B59721",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "APK / mobile not run (field-list comparison against profiles_preview.png and the 62f5529 source); the Google Maps static path tested only without a key (503); screenshots spot-read, all passed through the redaction; PRODUCTION NOT_APPLIED for migrations 121–217b"
     }
   ],
   "source_references": [
@@ -88989,7 +89010,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R15_REVIEW151R2_REPAIR_REQUIRED_P_1501940b",
-  "updated_at": "2026-11-16T14:16:37.000Z",
+  "updated_at": "2026-11-16T15:58:01.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89546,5 +89567,6 @@
   "updated_at_before_20261116_ops_217": "2026-11-16T05:24:26.000Z",
   "updated_at_before_20261116_d21_accept": "2026-11-16T07:28:03.000Z",
   "updated_at_before_20261116_spwr9bb": "2026-11-16T07:46:02.000Z",
-  "updated_at_before_20261116_d_22": "2026-11-16T11:18:25.000Z"
+  "updated_at_before_20261116_d_22": "2026-11-16T11:18:25.000Z",
+  "updated_at_before_20261116_review154": "2026-11-16T14:16:37.000Z"
 }

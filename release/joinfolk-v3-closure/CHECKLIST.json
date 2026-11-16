@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-16T14:16:37.000Z",
+  "updated_at": "2026-11-16T15:58:01.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35634,6 +35634,13 @@
           "status": "OPEN",
           "reason": "JF027-D-22: stages A-G (D-LAYOUT-1, D-SEATMAP-VISUAL-1, D-GIFT-1, D-TASKS-7, D-VENUE-ADDRESS-1 / D-CONTENT-1 / D-COVER-1, server216a on; D-FIXTURE-1 fixtures), d12-mobile d22 ea6dd8f0 (62f5529 + 10 commits of <= 22, not pushed; 3 code-only sub-agents (D-SUBAGENT-LIMIT-2, Owner, today only; disjoint file sets: 1 layout A, 2 gift C, 3 task boards D; no emulator / Docker / ledger / DECISIONS / commit) + one AI implementer who integrated, ran the suite and every device row; own local stack Platform p9-r10 1501940b = 217b 87A6C654). Proof (counted once): unit 40 new rows: components/d0/d22-seat 7, d22-gift 6, d22-tasks 10, d22-layout 7, d22-create 10; 21 declared legacy test edits (listed in the record section 6); fails-before the 40 D-22 rows on a git archive of 62f5529: 40/40 fail (22 new D-22 modules absent, 16 assertions, 2 files absent); device rows final APK apk_d22_fd24ad0 (f0a2f9c2) on an own 217b stack (Platform 1501940b), API 36 + API 31: grid 10 screens x 2 APIs 20/20 (16.0 dp edge, 3 gaps each, ruler overlays); seat picker e2e (plan -> legend -> area -> select 2 -> hold bar -> basket -> checkout -> ticket -> Plan uzerinde goster) + 61/61 fps on the 2,500-seat area, 20/20 taps after pinch; gift e2e Deniz -> Ece (notice, ticket, giver QR invalid); task boards personal / Host + notice deep link; 216a six areas 6/6 real data; dark 18 screens per API; D-20 reseal 10 + D-19 spot 10 per API; persona x10 10/10 per API; cold swipe API 36 9/10, API 31 6/6 at 9-15 s (3 s cold-start window 2 FAIL + 2 not-reached, known since D-21-R2); 48 rows in DEVICE_ROWS_D22.txt, every FAIL -> fixed row re-run PASS; suite 1742/1742; ESLint per-file growth 0 vs 62f5529 (130 files); jf/no-literal-spacing active (level 2, ratchet baseline); tsc 0 + 0; locales 4/4 (6238 keys each, 0 missing / 0 extra); emoji added lines 62f5529..ea6dd8f: emoji 0, Alert.alert 0, TODO(21x) 0, hex 0 new (5 hex lines are re-tokenised existing lines, each on the removed side), untranslated JSX literal 0; theme 18 changed screens dark per API; light = the row and grid captures. Items: A layout grid D-LAYOUT-1 (tokens, lint rule, sweep, profile Event rows); B seat-map buyer view D-SEATMAP-VISUAL-1; C gift D-GIFT-1 (gift_ticket_v2, no Kimin icin step); D task boards D-TASKS-7 (get_my_task_boards_v1, one read per load); E create + content (D-VENUE-ADDRESS-1, D-CONTENT-1 4 lines, D-COVER-1 frame, autosave); F server216a on (album panel, CostsCard, relic, people hero, memories strip, task editor); G tests, locales, cleanup (N5 retired in place); 3 code-only sub-agents (D-SUBAGENT-LIMIT-2) listed in the record. stack removed (docker rm -v; 0 d22 containers / volumes, network removed), gateway down, emulators stopped; C:/dev/jf-d22/plat and C:/jfb/d21_d22_* build dirs kept for the Owner. Final APK C:/jfb/apk_d22_fd24ad0.apk (sha256 f0a2f9c2be5c00cb2964c437fe563492ffd4bbb394c4812accb6481f7aa69a8f). 3 declared deviations, OQ-D22-1..7 (+ OQ-D22GIFT-1..3; OBS-D22-SRV-1..4 for P9). New node D +d-22, IMPLEMENTED · D-22 (layout grid D-LAYOUT-1, seat-map buyer view D-SEATMAP-VISUAL-1, gift D-GIFT-1, task boards D-TASKS-7, create + content, server216a on with the six 216a areas on real data); grid 20/20, seat e2e + 61 fps, gift e2e, boards, 216a 6/6 on an own 217b stack · awaiting REVIEW-153, pointer REVIEW-153; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217b.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d22-20261116/TASK_RECORD_JF027_D22.md"
+        },
+        {
+          "at": "2026-11-16T15:58:01.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 154 of JF027-S-PW-R9b-b + ADDENDUM-1 (Web spw-web spw-r9 86b72f85, staging 217b): PASS. P1 0 · P2 0 · P3 3 (R154-01 seated Event without a plan: PRODUCT_CAPACITY_REQUIRED shown as a capacity error for a hidden field, not recorded as the 218 item; R154-02 'İşletme Oluştur' and other old nouns left on Yeni mekân; R154-03 the foreign-Event move enters a Üye (audience) membership's management Etkinlikler) · P4 7 (R154-04 gallery source mis-recorded; R154-05 Görevli board scope; R154-06 dead derivation module; R154-07 03434e5 tsc claim; R154-08 WebM duration copy; R154-09 production public Storage; R154-10 English aria-label) S-PW node -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE, pointer S-PW-R9b-b-ACCEPT; track and global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217b.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review154-20261116/TASK_RECORD_JF027_REVIEW_154.md"
         }
       ],
       "execution_subgates": [
@@ -56235,9 +56242,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b",
-        "status": "IMPLEMENTED · awaiting review 154",
-        "pointer": "REVIEW-154",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154",
+        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE",
+        "pointer": "S-PW-R9b-b-ACCEPT",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -57446,6 +57453,18 @@
           "record_sha256": "301B8868683A80D19F8468BAA6BCAAA564B207E48FE60B48779083A912D5CACD",
           "next": "REVIEW-154",
           "see": "spw_r9b_b_20261116_spwr9bb"
+        },
+        "node_before_20261116_review154": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b",
+        "status_before_20261116_review154": "IMPLEMENTED · awaiting review 154",
+        "pointer_before_20261116_review154": "REVIEW-154",
+        "reviewed_in_review154_20261116_review154": {
+          "at": "2026-11-16T15:58:01.000Z",
+          "verdict": "PASS",
+          "repair_items": [],
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review154-20261116/TASK_RECORD_JF027_REVIEW_154.md",
+          "record_sha256": "8633C1DEC8D836728DB7FEDE787954BFB92A8E16AF2F3153A209273C09EFBDC2",
+          "next": "S-PW-R9b-b-ACCEPT",
+          "see": "review_154_20261116_review154"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -80292,6 +80311,141 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-217b"
+      },
+      "review_154_20261116_review154": {
+        "at": "2026-11-16T15:58:01.000Z",
+        "date": "2026-11-16",
+        "packet": "JF027-REVIEW-154 (independent review, Web) of JF027-S-PW-R9b-b + ADDENDUM-1, against staging 217b",
+        "node": "+review-154",
+        "decisions_recorded": [
+          "D-R154-SCOPE"
+        ],
+        "reviewer": "one clean AI session, 0 sub-agents (wrote none of S-PW-R9b-b)",
+        "brief": "C:/dev/jf-briefs/REVIEW-154.md (sha256 504FF9B61082D510B3D4038AAED4226FC2D28CAD490305412BA388979BF8C2A1)",
+        "bound": "staging otzfwilsiqrvbpcyahuv on 217b; Host + semi_pro + a plain personal account (staging seed user 9) + seed user 5 read-only; writes on R154-* only; 0 sub-agents; production never",
+        "verdict": "PASS",
+        "repair_items": [],
+        "items": {
+          "integrity": "ledger +s-pw-r9b-b web_head 86b72f8 = spw-r9 HEAD = 2e9fade + 14, 0 merges, no upstream, on no remote; tree = 2 declared items; manifest 305/305; snapshot 7b30547 release/ only, not pushed; DECISIONS.md +29/-0 incl. the nine ADDENDUM-1 rulings; 3 subagents, disjoint files, no commits by subagents",
+          "tests": "dashboard tsc 0, tsc -b + build spw 0, build staging 0, staging without origins refused rc 1, node 687/687, vitest 1338/0/11; web build 0, tsc 0, 223 = 221 pass / 0 fail / 2 env skips",
+          "fails_before": "implementer 6 suites fail on 2e9fade at load only; reviewer 6 behavioural assertions fail on 2e9fade and pass at head: idempotent create, ticket-type error surface (browser), block clamp, location cap (browser), preview-token refusal (edge function), TR-aware name fold",
+          "allow_list": "+14 (12 x 217 + 2 ADD-1) = 248, 0 removed",
+          "idempotent_create": "answer dropped -> 1 POST, 1 Event, /host/events/<id>; second save PATCH + save_event_definition_v1; insert 138 ms, geocode 633 ms",
+          "ticket_form": "Ad / Aktif visible, rest under Ek secenekler; sale end = Event start; client + server PRODUCT_NAME_TAKEN inline; seated with plan: inactive 0 / plan 'Koltuk atanmadi'; paint 10 -> 10 (plandan); unpaint -> 0; seated without plan -> R154-01",
+          "boards": "Host 0/2 -> 1/2 (Ata team-only, Ustlen, Tamamladim); plain 'Sana 1' -> 1/1; notice Ac -> ?event&task highlighted + focused; non-team no card; get_my_tasks_v1 0",
+          "invitations": "Davet gonderildi + pending; e-mail hint, 0 RPC; revoke -> re-invite; accept (RPC as invitee) -> row; Uyeler + Kisi -> invite_host_member_v1 pending -> accept -> member",
+          "preview_token": "iframe real page; anon token banner + noindex, no canonical; tampered / none not found; expired at 31.7 min not found (21 min still valid); fresh valid",
+          "content": "rows compact, cover + video set / removed; 5000/2000/300 counters; Tarih ve saat; 5 blocks saved, public none (217c) without empty header",
+          "kisisel_alan": "order card -> board -> Biletlerim -> work; counters = app reads x3 accounts; switcher 'Kisisel alan'; legacy routes -> /workspace; Biletlerim Gecerli 3 / Giris yapildi 1 / Etkinlik bitti 41 / Gecersiz 5, QR drawn",
+          "layout": "10 screens: sidebar inset 16; gaps 8/12/16; 390 overflow 0",
+          "cap": "real 1 opens; mocked 3 refused with support@ address on list + create page; 0 creates",
+          "foreign_event": "card 1.1 s, move 3.0 s to the owning account's Etkinlikler (published Event); draft fallback card",
+          "proxy": "403 x4 / 200 x2 / 404 / 60 x 200 + 429 (Retry-After 51) / other IP 200 / static 403, 503 no key, 404",
+          "public_pages": "4 pages x 16 views + private 4 + no-token 4: 200 / 404 as due, overflow 0, 0 Yayinda, 0 zero counters, past muted, venue <-> business links, CTA, OG/meta, 0 alerts, 0 empty headers",
+          "parity": "web gallery = public.venue_media kind gallery, bucket venue-media; Kesfet card = public.venues.poster_image_path, bucket venue-posters (web Galeri Kapagi); R154-G1 uploaded, read back via get_public_venue_surface_v2, removed",
+          "dash_ia3_9": "places tabs recorded; no cover/gallery venue; /dashboard/venues/<id> 'Sayfa bulunamadi'; KPI tiles -> /host/places",
+          "lighthouse": "Event 83 -> 83 (0), organizer 94 -> 96 (+2), personal 97 -> 99 (+2)",
+          "har": "106 files, 16150 entries, 1506 RPC / 79 distinct; search_users_v2 0, retired 0, get_my_tasks_v1 0, third-party tile hosts 0, preview tokens 0",
+          "staging_writes": "R154-D1 (draft: type R154-GENEL GIRIS, cover + video set and removed, content + 5 blocks, 2 tasks, plain on the team via invitation then removed, tasks assigned / taken / completed) -> binned; R154-S1 (seated draft, plan 'R154-S1 plani', type R154-T1, 10 seats painted then unpainted) -> binned; R154-S2 (seated draft, no plan, type refused) -> binned; R154-Grup created -> deleted; semi_pro Host membership invited / accepted -> removed; R154-G1 gallery image on the semi_pro venue -> removed; preview tokens (expire in 30 min). Left: the layout 'R154-S1 plani' (no Web delete path), storage objects of the removed cover / video / gallery image"
+        },
+        "findings": [
+          {
+            "id": "R154-01",
+            "proposed_rating": "P3",
+            "title": "Seated Event with the seat plan on but no plan attached: a new type is refused PRODUCT_CAPACITY_REQUIRED (217b) and the form says 'Kapasite 1 ya da daha buyuk ...' for a capacity field the seated form hides; the implementer recorded 'no 218 code'",
+            "route": "218 server item + next S-PW (key the code on a seated Event) + record correction"
+          },
+          {
+            "id": "R154-02",
+            "proposed_rating": "P3",
+            "title": "D-LOCATIONS-BILLING-1 nouns partly applied: /host/venues/new title 'Yeni mekan' but the submit 'Isletme Olustur', field 'Isletme Adi', subtitle and back link keep Isletme",
+            "route": "next S-PW packet"
+          },
+          {
+            "id": "R154-03",
+            "proposed_rating": "P3",
+            "title": "EventOwnerGuard auto-move treats a member (audience) Host context as another account of mine and opens that organizer's management Etkinlikler after 2 s (only staff excluded)",
+            "route": "next S-PW packet + OQ-R154-2"
+          },
+          {
+            "id": "R154-04",
+            "proposed_rating": "P4",
+            "title": "Record: the web does have a venue gallery upload (venue_media gallery, bucket venue-media); Kesfet reads venues.poster_image_path (venue-posters, = Galeri Kapagi); not event_media",
+            "route": "record correction + OQ-R154-1"
+          },
+          {
+            "id": "R154-05",
+            "proposed_rating": "P4",
+            "title": "get_my_task_boards_v1 gives a non-manager team member only its own tasks (1 of 2); the web renders the answer",
+            "route": "OQ-R154-3 (P9 / Owner)"
+          },
+          {
+            "id": "R154-06",
+            "proposed_rating": "P4",
+            "title": "R9a-R1 derivation module kept (tests only), dead paintedCapacity invalidate key, stale comments; bundle clean",
+            "route": "next S-PW packet"
+          },
+          {
+            "id": "R154-07",
+            "proposed_rating": "P4",
+            "title": "Commit 03434e5 message claims tsc -p 0; rc 2 at that commit (disclosed DEV-SPWR9BB-8)",
+            "route": "record"
+          },
+          {
+            "id": "R154-08",
+            "proposed_rating": "P4",
+            "title": "A WebM without a duration header is refused with the 60-seconds copy (VIDEO_DURATION_INVALID -> tooLong); pre-existing",
+            "route": "next S-PW packet"
+          },
+          {
+            "id": "R154-09",
+            "proposed_rating": "P4",
+            "title": "Carried R152-06: production project public Storage fetched for old staging posters (390)",
+            "route": "OPS staging hygiene"
+          },
+          {
+            "id": "R154-10",
+            "proposed_rating": "P4",
+            "title": "MediaCarousel thumbnail aria-label 'View image n' in English; pre-existing",
+            "route": "next S-PW packet"
+          }
+        ],
+        "totals": {
+          "P1": 0,
+          "P2": 0,
+          "P3": 3,
+          "P4": 7
+        },
+        "open_questions": [
+          "OQ-R154-1 (Owner) gallery -> Kesfet source",
+          "OQ-R154-2 (Owner) member contexts in the dashboard switcher",
+          "OQ-R154-3 (P9 / Owner) D-TASKS-7 board scope for a non-manager team member",
+          "OQ-R154-4 (OPS-WEB-6) proxy rate-limit rule + GOOGLE_MAPS_STATIC_KEY"
+        ],
+        "deviations": [
+          "DEV-R154-1 the plain personal account is a staging seed user (no web.test-personal.env): user+9 (team / invitee), user+5 (non-team), password STAGING_USER_PASSWORD from staging.env, never printed",
+          "DEV-R154-2 walks by Playwright (headless Chrome, HAR per context) instead of Claude in Chrome; every capture redacted before saving",
+          "DEV-R154-3 two fails-before rows (ticket-type error surface, location cap) proven in the browser against a 2e9fade dev server (no DOM test library in the clones; installing one was refused)",
+          "DEV-R154-4 synthetic media (generated PNG, ffmpeg testsrc MP4); the personal video in C:/dev/video-test not used",
+          "DEV-R154-5 some walk JSON files merged from reruns (noted inside them)",
+          "DEV-R154-6 R152-11 refusal forced by route interception on a published test-Host Event (nothing written)",
+          "DEV-R154-7 Lighthouse 13.5.0 of another session read only (as DEV-R152-9)",
+          "DEV-R154-8 the foreign-Event row used a published test-Host Event read only (a member cannot read the Host's draft R154-D1; that case recorded too)"
+        ],
+        "staging_writes": "R154-D1 (draft: type R154-GENEL GIRIS, cover + video set and removed, content + 5 blocks, 2 tasks, plain on the team via invitation then removed, tasks assigned / taken / completed) -> binned; R154-S1 (seated draft, plan 'R154-S1 plani', type R154-T1, 10 seats painted then unpainted) -> binned; R154-S2 (seated draft, no plan, type refused) -> binned; R154-Grup created -> deleted; semi_pro Host membership invited / accepted -> removed; R154-G1 gallery image on the semi_pro venue -> removed; preview tokens (expire in 30 min). Left: the layout 'R154-S1 plani' (no Web delete path), storage objects of the removed cover / video / gallery image",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review154-20261116/TASK_RECORD_JF027_REVIEW_154.md",
+        "record_sha256": "8633C1DEC8D836728DB7FEDE787954BFB92A8E16AF2F3153A209273C09EFBDC2",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review154-20261116/FINDINGS_154.md",
+        "findings_sha256": "26FE7B1DAFE54EF0C99710D9E7CC6722FBCD2558A838EC33ED6207CE0AE1D93D",
+        "verdict_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review154-20261116/VERDICT_R154.json",
+        "verdict_sha256": "6361DD9522E86796AFD47BE133ABF27C595D1008A21E330C1388A4FB02B59721",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review154-20261116/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "next": "S-PW-R9b-b-ACCEPT",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–217b"
       }
     },
     {
@@ -165972,6 +166126,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-22 brief; D-SUBAGENT-LIMIT-2: 3 code-only sub-agents)",
       "reason": "JF027-D-22: stages A-G (D-LAYOUT-1, D-SEATMAP-VISUAL-1, D-GIFT-1, D-TASKS-7, D-VENUE-ADDRESS-1 / D-CONTENT-1 / D-COVER-1, server216a on; D-FIXTURE-1 fixtures), d12-mobile d22 ea6dd8f0 (62f5529 + 10 commits of <= 22, not pushed; 3 code-only sub-agents (D-SUBAGENT-LIMIT-2, Owner, today only; disjoint file sets: 1 layout A, 2 gift C, 3 task boards D; no emulator / Docker / ledger / DECISIONS / commit) + one AI implementer who integrated, ran the suite and every device row; own local stack Platform p9-r10 1501940b = 217b 87A6C654). Proof (counted once): unit 40 new rows: components/d0/d22-seat 7, d22-gift 6, d22-tasks 10, d22-layout 7, d22-create 10; 21 declared legacy test edits (listed in the record section 6); fails-before the 40 D-22 rows on a git archive of 62f5529: 40/40 fail (22 new D-22 modules absent, 16 assertions, 2 files absent); device rows final APK apk_d22_fd24ad0 (f0a2f9c2) on an own 217b stack (Platform 1501940b), API 36 + API 31: grid 10 screens x 2 APIs 20/20 (16.0 dp edge, 3 gaps each, ruler overlays); seat picker e2e (plan -> legend -> area -> select 2 -> hold bar -> basket -> checkout -> ticket -> Plan uzerinde goster) + 61/61 fps on the 2,500-seat area, 20/20 taps after pinch; gift e2e Deniz -> Ece (notice, ticket, giver QR invalid); task boards personal / Host + notice deep link; 216a six areas 6/6 real data; dark 18 screens per API; D-20 reseal 10 + D-19 spot 10 per API; persona x10 10/10 per API; cold swipe API 36 9/10, API 31 6/6 at 9-15 s (3 s cold-start window 2 FAIL + 2 not-reached, known since D-21-R2); 48 rows in DEVICE_ROWS_D22.txt, every FAIL -> fixed row re-run PASS; suite 1742/1742; ESLint per-file growth 0 vs 62f5529 (130 files); jf/no-literal-spacing active (level 2, ratchet baseline); tsc 0 + 0; locales 4/4 (6238 keys each, 0 missing / 0 extra); emoji added lines 62f5529..ea6dd8f: emoji 0, Alert.alert 0, TODO(21x) 0, hex 0 new (5 hex lines are re-tokenised existing lines, each on the removed side), untranslated JSX literal 0; theme 18 changed screens dark per API; light = the row and grid captures. Items: A layout grid D-LAYOUT-1 (tokens, lint rule, sweep, profile Event rows); B seat-map buyer view D-SEATMAP-VISUAL-1; C gift D-GIFT-1 (gift_ticket_v2, no Kimin icin step); D task boards D-TASKS-7 (get_my_task_boards_v1, one read per load); E create + content (D-VENUE-ADDRESS-1, D-CONTENT-1 4 lines, D-COVER-1 frame, autosave); F server216a on (album panel, CostsCard, relic, people hero, memories strip, task editor); G tests, locales, cleanup (N5 retired in place); 3 code-only sub-agents (D-SUBAGENT-LIMIT-2) listed in the record. stack removed (docker rm -v; 0 d22 containers / volumes, network removed), gateway down, emulators stopped; C:/dev/jf-d22/plat and C:/jfb/d21_d22_* build dirs kept for the Owner. Final APK C:/jfb/apk_d22_fd24ad0.apk (sha256 f0a2f9c2be5c00cb2964c437fe563492ffd4bbb394c4812accb6481f7aa69a8f). 3 declared deviations, OQ-D22-1..7 (+ OQ-D22GIFT-1..3; OBS-D22-SRV-1..4 for P9). New node D +d-22, IMPLEMENTED · D-22 (layout grid D-LAYOUT-1, seat-map buyer view D-SEATMAP-VISUAL-1, gift D-GIFT-1, task boards D-TASKS-7, create + content, server216a on with the six 216a areas on real data); grid 20/20, seat e2e + 61 fps, gift e2e, boards, 216a 6/6 on an own 217b stack · awaiting REVIEW-153, pointer REVIEW-153; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217b."
+    },
+    {
+      "at": "2026-11-16T15:58:01.000Z",
+      "kind": "JF027_SPW_REVIEW154_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 154 (review-only clean session; 0 sub-agents)",
+      "reason": "Independent review 154 of JF027-S-PW-R9b-b + ADDENDUM-1 (Web spw-web spw-r9 86b72f85, staging 217b): PASS. P1 0 · P2 0 · P3 3 (R154-01 seated Event without a plan: PRODUCT_CAPACITY_REQUIRED shown as a capacity error for a hidden field, not recorded as the 218 item; R154-02 'İşletme Oluştur' and other old nouns left on Yeni mekân; R154-03 the foreign-Event move enters a Üye (audience) membership's management Etkinlikler) · P4 7 (R154-04 gallery source mis-recorded; R154-05 Görevli board scope; R154-06 dead derivation module; R154-07 03434e5 tsc claim; R154-08 WebM duration copy; R154-09 production public Storage; R154-10 English aria-label) S-PW node -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE, pointer S-PW-R9b-b-ACCEPT; track and global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217b."
     }
   ],
   "delegated_decision_policy": {
@@ -191601,6 +191765,66 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r2-20261116/TASK_RECORD_JF027_REVIEW_151_R2.md"
+    },
+    {
+      "id": "D-027-SPW-REVIEW154",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "at": "2026-11-16T15:58:01.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "S",
+      "findings": [
+        {
+          "id": "R154-01",
+          "proposed_rating": "P3",
+          "title": "Seated Event with the seat plan on but no plan attached: a new type is refused PRODUCT_CAPACITY_REQUIRED (217b) and the form says 'Kapasite 1 ya da daha buyuk ...' for a capacity field the seated form hides; the implementer recorded 'no 218 code'"
+        },
+        {
+          "id": "R154-02",
+          "proposed_rating": "P3",
+          "title": "D-LOCATIONS-BILLING-1 nouns partly applied: /host/venues/new title 'Yeni mekan' but the submit 'Isletme Olustur', field 'Isletme Adi', subtitle and back link keep Isletme"
+        },
+        {
+          "id": "R154-03",
+          "proposed_rating": "P3",
+          "title": "EventOwnerGuard auto-move treats a member (audience) Host context as another account of mine and opens that organizer's management Etkinlikler after 2 s (only staff excluded)"
+        },
+        {
+          "id": "R154-04",
+          "proposed_rating": "P4",
+          "title": "Record: the web does have a venue gallery upload (venue_media gallery, bucket venue-media); Kesfet reads venues.poster_image_path (venue-posters, = Galeri Kapagi); not event_media"
+        },
+        {
+          "id": "R154-05",
+          "proposed_rating": "P4",
+          "title": "get_my_task_boards_v1 gives a non-manager team member only its own tasks (1 of 2); the web renders the answer"
+        },
+        {
+          "id": "R154-06",
+          "proposed_rating": "P4",
+          "title": "R9a-R1 derivation module kept (tests only), dead paintedCapacity invalidate key, stale comments; bundle clean"
+        },
+        {
+          "id": "R154-07",
+          "proposed_rating": "P4",
+          "title": "Commit 03434e5 message claims tsc -p 0; rc 2 at that commit (disclosed DEV-SPWR9BB-8)"
+        },
+        {
+          "id": "R154-08",
+          "proposed_rating": "P4",
+          "title": "A WebM without a duration header is refused with the 60-seconds copy (VIDEO_DURATION_INVALID -> tooLong); pre-existing"
+        },
+        {
+          "id": "R154-09",
+          "proposed_rating": "P4",
+          "title": "Carried R152-06: production project public Storage fetched for old staging posters (390)"
+        },
+        {
+          "id": "R154-10",
+          "proposed_rating": "P4",
+          "title": "MediaCarousel thumbnail aria-label 'View image n' in English; pre-existing"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review154-20261116/TASK_RECORD_JF027_REVIEW_154.md"
     }
   ],
   "scope_dispositions": [
@@ -302804,6 +303028,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "D-22 implemented (d12-mobile d22 ea6dd8f0; IMPLEMENTED · D-22 (layout grid D-LAYOUT-1, seat-map buyer view D-SEATMAP-VISUAL-1, gift D-GIFT-1, task boards D-TASKS-7, create + content, server216a on with the six 216a areas on real data); grid 20/20, seat e2e + 61 fps, gift e2e, boards, 216a 6/6 on an own 217b stack · awaiting REVIEW-153; node pointer REVIEW-153); execution checkpoint, track pointers and every other node unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d22-20261116/TASK_RECORD_JF027_D22.md"
+    },
+    {
+      "at": "2026-11-16T15:58:01.000Z",
+      "previous": "JF027_P9_R15_REVIEW151R2_REPAIR_REQUIRED_P_1501940b",
+      "current": "JF027_P9_R15_REVIEW151R2_REPAIR_REQUIRED_P_1501940b",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 154 of JF027-S-PW-R9b-b + ADDENDUM-1 at Web spw-web spw-r9 86b72f85: PASS; S-PW node pointer S-PW-R9b-b-ACCEPT; the execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review154-20261116/TASK_RECORD_JF027_REVIEW_154.md"
     }
   ],
   "next_checkpoint": {
@@ -322251,5 +322483,6 @@
   "updated_at_before_20261116_ops_217": "2026-11-16T06:43:08.000Z",
   "updated_at_before_20261116_d21_accept": "2026-11-16T07:28:03.000Z",
   "updated_at_before_20261116_spwr9bb": "2026-11-16T07:46:02.000Z",
-  "updated_at_before_20261116_d_22": "2026-11-16T11:18:25.000Z"
+  "updated_at_before_20261116_d_22": "2026-11-16T11:18:25.000Z",
+  "updated_at_before_20261116_review154": "2026-11-16T14:16:37.000Z"
 }
