@@ -88401,6 +88401,26 @@
         "BRIDGE_P9_R15_R2.txt": "the bridge, kept in the evidence folder"
       },
       "limitations": "implementer self-check by a fresh implementer session (D-SESSION-ROLE-1; review 151-R2 is another session); local disposable containers only (p9r15r2-db 127.0.0.1:59693, p9r15r2-chain 127.0.0.1:59694, fresh for the proof); the battery a declared list of 78 suites; no Edge Function changed; no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–217b"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-REVIEW151R2-20261116",
+      "class": "INDEPENDENT_REVIEW+INTEGRITY+GRANTS_POLICIES_TRIGGERS_DIFF+STATIC_CAPACITY_READERS+CHAIN_FROM_SCRATCH_224_REAPPLY+OWN_215PP_RUNBOOK_216_TO_217B+IDEMPOTENCY+REFUSALS+PLANTED_DRIFTS+INVENTORY_BYTE_COMPARE+BACKFILL+STAGING_SHAPE_LOCK_TIMING+WRITER_WINDOW+BEHAVIOUR_FAILS_BEFORE+SINGLE_SOURCE_MATRIX+OWNER_TRANSFER_PATHS+COPY_EDGES+SUITE_BATTERY_78+REGRESSION+CONTRACTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r2-20261116/TASK_RECORD_JF027_REVIEW_151_R2.md",
+      "sha256": "EED71C79CF2518D5A76AC2CA74C014FBA6B74D19BE19ED5FB4EC4960294D08D2",
+      "observed_at": "2026-11-16T05:24:26.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r2-20261116/scripts (h/lib.sh, from151r1/* (REVIEW-151-R1 originals, incl. its from151/ and photoleak/), chain_full_r151r2.sh, chain_215_r151r2.sh, worlds_r151r2.sh, plant_drift_r151r2.sql, bf_plant_r151r2.sql, inv_r151r2.sql, grants_diff_r151r2.py, runsec_r151r2.sh, r1r2_fixture.sql, s_single / s_mixed / s_unpaint / s_transfer / s_copy.sql, audit_capacity_readers.sql, regress_r151r2.sh, boards_perf_r151r2.sh, battery_r151r2.sh, battery_list_78.txt, cmp_battery_r151r2.py, contracts_r151r2.sh, lock_r151r2.sh, lock_stmt_r151r2.py, stg_counts_r151r2.sql, restore208.sh, verify_manifest_r151r2.py, mk_ledger_r151r2.py, ledger_review151r2.py, manifest_r151r2.py)",
+      "exit_code": 0,
+      "scope": "JF027-P9-R15 at Platform p9-r10 1501940b; own disposable stacks (removed with their volumes); the p9-r10 worktree read-only",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_151R2.md": "9CB9403C7C29E7B9DD5E7A142887EF499B8469222ED3AB0D637103DE7FDF3664",
+        "VERDICT_R151R2.json": "871032166959CE3A1F106565C292CA377EFC1E66324E4640305651447E2FF84E",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "procedural AI-session independence, not an external audit; local disposable Postgres only; hosted lock seconds estimated from OPS-216's ratio; staging counts from OPS-216's pre-216 backup (not the live staging); the Web / Mobile client repositories not read (events.capacity client reads, R151R2-04); the event-level sold-out state with an unpainted type (callers of _event_buyer_products_v1) inferred from the code, not run"
     }
   ],
   "source_references": [
@@ -88892,8 +88912,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R15_R2_IMPLEMENTED_REVIEW_151_R2_NEXT_P_1501940b",
-  "updated_at": "2026-11-16T04:28:07.000Z",
+  "execution_checkpoint": "JF027_P9_R15_REVIEW151R2_REPAIR_REQUIRED_P_1501940b",
+  "updated_at": "2026-11-16T05:24:26.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89444,5 +89464,7 @@
   "updated_at_before_20261116_review151r1": "2026-11-16T00:03:03.000Z",
   "execution_checkpoint_before_20261116_review151r1": "JF027_P9_R15_R1_IMPLEMENTED_REVIEW_151_R1_NEXT_P_951f9349",
   "updated_at_before_20261116_p9r15r2": "2026-11-16T03:05:08.000Z",
-  "execution_checkpoint_before_20261116_p9r15r2": "JF027_P9_R15_REVIEW151R1_REPAIR_REQUIRED_P_951f9349"
+  "execution_checkpoint_before_20261116_p9r15r2": "JF027_P9_R15_REVIEW151R1_REPAIR_REQUIRED_P_951f9349",
+  "updated_at_before_20261116_review151r2": "2026-11-16T04:28:07.000Z",
+  "execution_checkpoint_before_20261116_review151r2": "JF027_P9_R15_R2_IMPLEMENTED_REVIEW_151_R2_NEXT_P_1501940b"
 }

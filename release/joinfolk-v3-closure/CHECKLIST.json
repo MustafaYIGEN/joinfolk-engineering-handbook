@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-16T04:28:07.000Z",
+  "updated_at": "2026-11-16T05:24:26.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35592,6 +35592,13 @@
           "status": "OPEN",
           "reason": "JF027-P9-R15-R2 (P9 track, implementer, fresh session: migration 217b - the repairs after review 151-R1, D-R151R1-RATINGS: R151R1-01 single source - a seated Event's checkout enforces the derived (painted) capacity on every path (_seated_capacity_v1), the stored number synced by triggers and a one-off backfill; R151R1-02 an owner transfer that leaves the former owner outside the team releases them (every writer); the copy numbering edges; D-R151R1-RATINGS recorded) at Platform p9-r10 1501940b (951f9349 + 4 commits of 4, 0 sub-agents, no live key used); 217b 87A6C654 (applied nowhere); 207 - 217a frozen; chain V4 #45..#224 --reapply 180 / 0 stops / 0 warnings / 180 reapplied, r217b = c217b (6276 lines dc147868, fp 2faf09d8); 217b first 1199 ms, re-run recorded, REAPPLY x2 unchanged, 217a / 217 / 216e .. 216 REAPPLY nothing to do, refusals PREREQUISITE_MISSING / PREIMAGE_DRIFT; staging shape backfill 30 seated Events / 63 types / 51 changed / 0 left, REAPPLY 0 changed; 217b suite 20/20 (fails-before 4/19 on 217a), 217a 35/35, 217 48/48, 216e 18/18, 216d 60/60, 216c 29/29, 216 70/70, 215 112/112, sweep 9/9, build-41 replay 11/11; photo leaks 0; battery 78 suites 0 rows regressed (2622 passing on c217b); takedown 72/72; grants unchanged (anon 69 / authenticated 668); locks SHARE ROW EXCLUSIVE + event_ticket_products_v1 ROW EXCLUSIVE, 1.73-1.81 s local (~9.5 s hosted); contracts 1598 / 1590 pass (3 pre-existing); 16 declared deviations; P9 node +p9-r15-r2 IMPLEMENTED · awaiting review 151-R2, node pointer REVIEW-151-R2 (binds 1501940b); track, global, S and D pointers, G6, accepted heads (platform_accepted_head e2cc9e60) and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–217b.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r15-r2-20261116/TASK_RECORD_JF027_P9_R15_R2.md"
+        },
+        {
+          "at": "2026-11-16T05:24:26.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 151-R2 of JF027-P9-R15 after P9-R15-R2 (Platform p9-r10 1501940b, migrations 217 00F264A8 + 217a 1BF1DA42 + 217b 87A6C654; 216 .. 217a unchanged): REPAIR_REQUIRED. P1 0 / P2 1 / P3 0 / P4 5 - R151R1-01 / -02 / -03 repaired and verified (the seated checkout sells the plan's number on every buyer path, the stored number follows, the backfill 51 rows on the staging shape and 0 on a re-apply; the owner transfer releases the former owner on every path; the copy numbering edges); one single-source gap left on the public availability: a seated type whose plan is 0 (no painted seat) is answered to the buyer as unlimited / available while every other path answers 0 and the checkout refuses (R151R2-01, 217a's buyer read, unchanged by 217b) P9 -> REPAIR_REQUIRED; P9 node pointer -> P9-R15-R3; track and global pointers unchanged; JF-CLOSE-015 unchanged; task status unchanged. PRODUCTION NOT_APPLIED for migrations 121-217b.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r2-20261116/TASK_RECORD_JF027_REVIEW_151_R2.md"
         }
       ],
       "execution_subgates": [
@@ -60633,9 +60640,9 @@
         "pointer_rule_20261028_records_3": "node pointer -> STORE-READY (the next packet on the D-13 head); track pointers unchanged (D-LEDGER-POINTERS-1: acceptances move the node pointer only)"
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2",
-        "status": "IMPLEMENTED · awaiting review 151-R2",
-        "pointer": "REVIEW-151-R2",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2 +review-151-r2",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "P9-R15-R3",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -62068,6 +62075,21 @@
           "next": "REVIEW-151-R2",
           "see": "p9_r15_r2_implemented_20261116_p9r15r2",
           "note": "migration 217b 87A6C654 (applied nowhere); review 151-R2 binds 1501940b; platform_accepted_head unchanged (e2cc9e60)"
+        },
+        "node_before_20261116_review151r2": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2",
+        "status_before_20261116_review151r2": "IMPLEMENTED · awaiting review 151-R2",
+        "pointer_before_20261116_review151r2": "REVIEW-151-R2",
+        "reviewed_in_review151r2_20261116_review151r2": {
+          "at": "2026-11-16T05:24:26.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R151R2-01"
+          ],
+          "p3": [],
+          "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r2-20261116/TASK_RECORD_JF027_REVIEW_151_R2.md",
+          "report_sha256": "EED71C79CF2518D5A76AC2CA74C014FBA6B74D19BE19ED5FB4EC4960294D08D2",
+          "next": "P9-R15-R3",
+          "see": "p9_independent_review151r2_20261116_review151r2"
         }
       },
       "s_de_d_20261024_records_1": {
@@ -79677,8 +79699,8 @@
         "date": "2026-11-16",
         "packet": "JF027-P9-R15-R2 (P9 track; implementer, fresh session; migration 217b: the repairs after review 151-R1, D-R151R1-RATINGS)",
         "node": "+p9-r15-r2",
-        "status": "IMPLEMENTED · awaiting review 151-R2",
-        "pointer": "REVIEW-151-R2",
+        "status": "REPAIR_REQUIRED",
+        "pointer": "P9-R15-R3",
         "implementer": "one AI session (fresh; it ran no review: D-SESSION-ROLE-1), 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r15-r2-20261116/logs/P9-R15-R2.md (sha256 77AAE90CC939EDD6C86E97DA06B3F359EB65E40EE2FF0953C96037E813A29FA0)",
         "step0": "D-R151R1-RATINGS (the brief paragraph \"D-R151R1-RATINGS (Owner, 2026-11-16 04:15)\" verbatim): DECISIONS.md 92E0DA81 -> 273493E3",
@@ -79748,7 +79770,116 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged (platform_accepted_head e2cc9e60)",
         "owner_acceptance": "NOT_RECORDED",
-        "production": "PRODUCTION NOT_APPLIED for migrations 121–217b"
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–217b",
+        "status_before_20261116_review151r2": "IMPLEMENTED · awaiting review 151-R2",
+        "pointer_before_20261116_review151r2": "REVIEW-151-R2"
+      },
+      "p9_independent_review151r2_20261116_review151r2": {
+        "at": "2026-11-16T05:24:26.000Z",
+        "date": "2026-11-16",
+        "node": "+review-151-r2",
+        "packet": "JF027-REVIEW-151-R2 (REVIEW track, Platform; independent re-review of JF027-P9-R15 after P9-R15-R2: migrations 217 + 217a + 217b; the P9-R15-ACCEPT gate)",
+        "review": "independent re-review at Platform p9-r10 1501940b (951f9349 + 4, the commit of the node +p9-r15-r2, the branch HEAD; no merges, clean, on no remote); a fresh session (D-SESSION-ROLE-1); own stacks r151r2-db (127.0.0.1:59171) / r151r2-perf (127.0.0.1:59172); files from git archive 1501940b / 951f9349 (deleted at the end); integrity (shas, manifest 2,501, ledger, snapshot 5ea59d0, DECISIONS append-only, grants / policies / triggers diff 217a -> 217b, contracts section 217b, contract tests, a static audit of every stored-capacity reader); chain from scratch V4 #45..#224 --reapply; own 215pp -> runbook 216 .. 216e -> 217 -> 217a -> 217b with re-run / REAPPLY x2 / refusals / own planted drifts / R149-06 x7; inventory byte compare; own backfill world; staging-shaped lock timing and backfill of 217b (OPS-216 backup) and a writer window; own behaviour sections with fails-before on 217a (the single-source matrix stored 100 / painted 240 on every path, a repaint, an unpaint, the zero edge on the writer path, a mixed Event, every owner-transfer path with and without former_owner_leaves, the copy numbering edges); battery 78 suites 217a -> 217b; REVIEW-151-R1 sections R151-01 .. -09; regressions (photo leaks, invitations, token, boards p95, pg_cron)",
+        "brief": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r2-20261116/logs/REVIEW-151-R2.md (copy of C:/dev/jf-briefs/REVIEW-151-R2.md; sha256 E6B18E3E807A6162F4632E071E7DD9E32B2AAA52B2BD98B7815F70242FE44F45)",
+        "records_reviewed": [
+          "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r15-r2-20261116/TASK_RECORD_JF027_P9_R15_R2.md (sha256 78F3A9CD912C13D40B296199A20F94730E8A354B4758511CDF022FB37C00D056)"
+        ],
+        "record_evidence_sha256": [
+          "38E8A75A8ECE7A20216238C5867CB2002407EAD544000FBE4EC03AB33024462C (p9-r15-r2-20261116, 2,501 / 2,501 verified)"
+        ],
+        "report": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r2-20261116/TASK_RECORD_JF027_REVIEW_151_R2.md",
+        "report_sha256": "EED71C79CF2518D5A76AC2CA74C014FBA6B74D19BE19ED5FB4EC4960294D08D2",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r2-20261116/FINDINGS_151R2.md",
+        "findings_sha256": "9CB9403C7C29E7B9DD5E7A142887EF499B8469222ED3AB0D637103DE7FDF3664",
+        "verdict_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r2-20261116/VERDICT_R151R2.json",
+        "verdict_sha256": "871032166959CE3A1F106565C292CA377EFC1E66324E4640305651447E2FF84E",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r2-20261116",
+        "reviewer": "fresh AI session (D-SESSION-ROLE-1), not the author of P9-R15 / P9-R15-R1 / P9-R15-R2 and not the session of REVIEW-151 / REVIEW-151-R1 or any earlier P9 / REVIEW packet; 0 sub-agents; procedural AI-session independence, not an external professional audit",
+        "bound": "Platform p9-r10 1501940b74e0c443b33f31679c55c6fbfb7663be (951f9349 + 4, the commit of the ledger node +p9-r15-r2, the branch HEAD); migrations 217 20270305180000_p9_r15_prelaunch.sql 00F264A8CFB58D44545FCB5F407B4AAFAE2773159C5FFDEF470E46F5F7FBF0A7 + 217a 20270305190000_p9_r15_fix.sql 1BF1DA42E3D1E85276B9D5D2576F0D4A03D63F024331C7A8ACF0DEB0FA7C29FF + 217b 20270305200000_p9_r15_fix2.sql 87A6C654D2B1E2F8B1FD8B3BD8AA629E30F36568DD36D1B8377E402411F170B2; 216 .. 217a byte-identical",
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R151R2-01"
+        ],
+        "items": {
+          "integrity": "PASS (head 1501940b = 951f9349 + 4, 0 merges, clean, on no remote; manifest 2,501 / 2,501; ledger +p9-r15-r2 -> REVIEW-151-R2; snapshot 5ea59d0 release/ only, not pushed; DECISIONS.md +7 / -0 (D-R151R1-RATINGS); 217b 87A6C654 LF; the earlier eight unchanged)",
+          "grants_policies_triggers": "PASS (7 replaced, ACL / security / config identical; 6 new helpers without an API role; 12 triggers added; 0 table, 0 column, 0 policy, 0 constraint change; anon 69 / authenticated 668; the same on the staging shape)",
+          "contracts_217b": "PASS (the checkout rule with its paths and example, the sync, the backfill and its notice, the owner change, the copy numbering, what stays out, the grants); contract tests 1,598 / 1,590 pass / 5 skipped / 3 pre-existing failures",
+          "chain_idempotency": "PASS (from scratch V4 #45..#224 --reapply 180 / 0 stops / 0 warnings; own 215pp -> 216 .. 216e -> 217 -> 217a -> 217b; byte-identical 6,276 lines dc147868; 217b re-run recorded, REAPPLY x2 unchanged, backfill 0; refusals PREREQUISITE_MISSING and own planted drifts (claim_ticket_v1 body, a 217b trigger name) PREIMAGE_DRIFT; R149-06 x7 nothing to do)",
+          "backfill": "PASS (own world: 1 seated Event, 4 types, 2 changed, 1 left below committed; re-apply 0; staging shape 30 / 63 / 51 / 0, re-apply 0 x3, stored <> derived 51 -> 0, only the stored capacities + updated_at changed)",
+          "locks": "PASS (SHARE ROW EXCLUSIVE on 6 existing relations + ROW EXCLUSIVE on event_ticket_products_v1 = the m217b prelude; ~1.8 - 2.2 s local, ~9 - 11 s hosted; writers wait <= 1.86 s; 0 statements > 10 s)",
+          "single_source": "PASS 22 / 22 (12 fail on 217a) except the zero edge: R151R2-01 (U5 / U6 / U10)",
+          "mixed": "PASS 6 / 6 (3 fail on 217a)",
+          "owner_transfer": "PASS 11 / 11 (5 fail on 217a): 4 flag paths released, 3 no-flag paths + Ops reassign unchanged, a direct write released",
+          "copy_edges": "PASS 7 / 7 (6 fail on 217a)",
+          "regression": "PASS (battery 78 suites: 0 rows regressed 217a -> 217b, 2,512 passing on r217b, the 2 failing rows pre-existing R149R2-08; 217b suite 20 / 20 (15 fail on 217a); 217a 35 / 35, 217 48 / 48, 216e 18 / 18, 216d 60 / 60, 216c 29 / 29, 216 70 / 70, 215 112 / 112, sweep 9 / 9, build-41 replay 11 / 11; pg_cron 108 / 108; takedown 72 / 72 + re-publish (R151-09 85 / 85 on 3 worlds); invitations 13 / 13 (+ B9d, R151R2-06); token 9 / 9; photo leaks 173 / 173; boards p95 139.6 ms; R151-01 .. -09 every row on r217b and the scratch chain)"
+        },
+        "findings": [
+          {
+            "id": "R151R2-01",
+            "proposed_rating": "P2",
+            "title": "single source, the zero edge: a seated type with no painted seat (repainted away through set_layout_category_map_v1, every seat mapped, snapshot re-taken; or never painted) - the ticket-type list 0 (plan), the readiness 0, the stored number 0, the product check and the gift claim SOLD_OUT, best-available TICKET_TYPE_NOT_SEATED, but the buyer availability _event_buyer_products_v1 answers capacity NULL / remaining NULL (= unlimited) and get_event_seat_availability_v5 'available' (217a's NULLIF(..., 0) treats the plan's 0 as no capacity); fails on 217a too; staging shape 1 such type on 1 Event, not on sale. P2 under D-R151R1-RATINGS (public availability is a named path that must answer the derived capacity); P3 if the Owner reads D-R151R2-SCOPE's sentence as stored numbers only - then the verdict is PASS"
+          },
+          {
+            "id": "R151R2-02",
+            "proposed_rating": "P4",
+            "title": "a repaint that leaves seats unmapped on a published seated Event without sales: the snapshot refuses SEATMAP_UNMAPPED_SEATS, the old snapshot stays - best-available offers the old-paint seat, the hold succeeds, create_order_from_hold_v1 refuses SOLD_OUT (the live plan): no oversell, a refusal at checkout during an unfinished edit"
+          },
+          {
+            "id": "R151R2-03",
+            "proposed_rating": "P4",
+            "title": "two service-role bodies still compare the stored type capacity: purchase_event_ticket_v2 and transfer_gift_ticket_v1_legacy_v4 (via transfer_gift_ticket_v1); no caller in the Platform tree, no client role; after the sync / backfill the stored number agrees except a type left below its committed units"
+          },
+          {
+            "id": "R151R2-04",
+            "proposed_rating": "P4",
+            "title": "events.capacity is not synced on seated Events (OQ-P9R15R2-4): staging shape 30 of 30 seated Events differ from the plan total before and after 217b (none on sale); no server enforcement or read path of a seated sale reads it (the only enforcing reader is the personal-Event participants guard, <= 30, not a type capacity); client reads of the column (the events table) in the Web / Mobile repositories not audited here"
+          },
+          {
+            "id": "R151R2-05",
+            "proposed_rating": "P4",
+            "title": "OQ-P9R15R2-1 for OPS-217: the backfill syncs the Events seated at apply time (the staging shape's platform switch is on: 30 Events); on a target whose platform seated switch is off the backfill syncs 0 and the stored numbers wait for the next paint (the checkout still follows the plan once the switch is on) - OPS-217 records the switch state before the apply"
+          },
+          {
+            "id": "R151R2-06",
+            "proposed_rating": "P4",
+            "title": "process / records: the session started in C:/dev/jf-Review-151-R2.md (empty, unused; the brief's folder C:/dev/jf-review-151-r2 created and used); dev runs of the own sections before the counted run (out/sections/, test-side corrections only); one void hash line in out/lock/ALL.txt (annotated); the REVIEW-151 invitations file answers 14 / 15 - its B9d row is REVIEW-151's pre-R151-01 expectation (an invitation since 217a, accepted by D-R151R1-SCOPE), as in REVIEW-151-R1's run"
+          }
+        ],
+        "totals": {
+          "P1": 0,
+          "P2": 1,
+          "P3": 0,
+          "P4": 5
+        },
+        "open_questions": [
+          "OQ-R151R2-1 (R151R2-01): rate the zero edge P2 (D-R151R1-RATINGS names the public availability) or P3 (D-R151R2-SCOPE's sentence names stored capacities)? P2 -> P9-R15-R3 (the buyer read answers the plan's 0: capacity 0, remaining 0, sold_out); P3 -> PASS and the fix carried to 218",
+          "OQ-R151R2-2 (R151R2-04): sync events.capacity to the plan total in OPS-217's one-off (30 staging seated Events) or leave it to the next map save / publish snapshot (218)?"
+        ],
+        "answers_to_record_oqs": {
+          "OQ-P9R15R2-1": "the platform switch flip is not covered; enforcement follows the plan at once (verified: the helper reads _event_seated_v1); stored numbers stale until the next paint - R151R2-05 (P4, an OPS-217 check)",
+          "OQ-P9R15R2-2": "a type whose plan falls below both its stored number and its committed units keeps the stored number: verified on the own backfill world (Z: plan 10, stored 30, committed 20 -> left, counted 'left below committed 1'); the checkout enforces the plan (S9 / M rows); staging shape 0 such types",
+          "OQ-P9R15R2-3": "verified: 217b first 1,776 - 2,193 ms on the staging shape (216 2,225 ms here vs 10,880 ms hosted, x4.9) -> about 8.7 - 10.7 s hosted; 0 statements > 10 s; a concurrent writer waits up to 1.86 s locally; readers not blocked (SHARE ROW EXCLUSIVE); within the 60 s bound",
+          "OQ-P9R15R2-4": "audited: no server path of a seated sale enforces or answers events.capacity; 30 / 30 staging seated Events differ from the plan total - R151R2-04 (P4)"
+        },
+        "deviations_of_this_review": [
+          "the session started in C:/dev/jf-Review-151-R2.md (empty, unused); the brief's folder C:/dev/jf-review-151-r2 created and used for the source copies",
+          "harness adapted from REVIEW-151-R1 (lib.sh, chain / worlds / lock / battery / boards / contracts runners, inventory, grants diff, restore208, the fixture with a new prefix 151c0000; declared in each file); REVIEW-151-R1's sections, REVIEW-151's invitations section and REVIEW-151-R1's token section re-run unchanged from scripts/from151r1/",
+          "dev runs of the own sections before the counted run (out/sections/; test-side corrections: the service-role runner with a sub, the transfer's Ops review step, a value carried through a rolled-back subtransaction, the per-person limit 4, an off-by-one in a planted count, the direct paint writes where the writers refuse a frozen map); the counted run is out/sections_counted/; none touched 217 / 217a / 217b",
+          "the frozen-map paint changes (S9 area capacity, S10 a map row) written directly as the superuser with the triggers on (the writers refuse LAYOUT_PUBLISHED / SEATMAP_FROZEN after sales, recorded); the unpainted type tested on the writer path in section U",
+          "the gift claim, accept_host_transfer_v1, execute_host_transfer_v1 and get_event_ticket_product_v1 are service-role functions: called as service_role with the user's sub (the edge-function shape)",
+          "one hash line of the lock log void (ORDER BY a constant; annotated, superseded by per-table hashes)"
+        ],
+        "stacks": "r151r2-db / r151r2-perf, local disposable Postgres, removed with docker rm -f -v (0 containers, 0 volumes left); no hosted project touched (production and staging never targets); D-MACHINE-IDLE-4: no emulator / qemu / adb device; the runtime password in no evidence file, deleted",
+        "item_states": {
+          "P9": "REPAIR_REQUIRED"
+        },
+        "track_pointers": "unchanged (AE, S, D, global)",
+        "jf_close_015": "unchanged",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-217b",
+        "jf027_verified": false
       }
     },
     {
@@ -159262,7 +159393,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P9_R15_R2_IMPLEMENTED_REVIEW_151_R2_NEXT_P_1501940b",
+  "execution_checkpoint": "JF027_P9_R15_REVIEW151R2_REPAIR_REQUIRED_P_1501940b",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -165369,6 +165500,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (P9-R15-R2 brief; D-R151R1-RATINGS (step 0); D-UNATTENDED-1; 0 sub-agents)",
       "reason": "JF027-P9-R15-R2 (P9 track, implementer, fresh session: migration 217b - the repairs after review 151-R1, D-R151R1-RATINGS: R151R1-01 single source - a seated Event's checkout enforces the derived (painted) capacity on every path (_seated_capacity_v1), the stored number synced by triggers and a one-off backfill; R151R1-02 an owner transfer that leaves the former owner outside the team releases them (every writer); the copy numbering edges; D-R151R1-RATINGS recorded) at Platform p9-r10 1501940b (951f9349 + 4 commits of 4, 0 sub-agents, no live key used); 217b 87A6C654 (applied nowhere); 207 - 217a frozen; chain V4 #45..#224 --reapply 180 / 0 stops / 0 warnings / 180 reapplied, r217b = c217b (6276 lines dc147868, fp 2faf09d8); 217b first 1199 ms, re-run recorded, REAPPLY x2 unchanged, 217a / 217 / 216e .. 216 REAPPLY nothing to do, refusals PREREQUISITE_MISSING / PREIMAGE_DRIFT; staging shape backfill 30 seated Events / 63 types / 51 changed / 0 left, REAPPLY 0 changed; 217b suite 20/20 (fails-before 4/19 on 217a), 217a 35/35, 217 48/48, 216e 18/18, 216d 60/60, 216c 29/29, 216 70/70, 215 112/112, sweep 9/9, build-41 replay 11/11; photo leaks 0; battery 78 suites 0 rows regressed (2622 passing on c217b); takedown 72/72; grants unchanged (anon 69 / authenticated 668); locks SHARE ROW EXCLUSIVE + event_ticket_products_v1 ROW EXCLUSIVE, 1.73-1.81 s local (~9.5 s hosted); contracts 1598 / 1590 pass (3 pre-existing); 16 declared deviations; P9 node +p9-r15-r2 IMPLEMENTED · awaiting review 151-R2, node pointer REVIEW-151-R2 (binds 1501940b); track, global, S and D pointers, G6, accepted heads (platform_accepted_head e2cc9e60) and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–217b."
+    },
+    {
+      "at": "2026-11-16T05:24:26.000Z",
+      "kind": "JF027_P9_REVIEW151R2_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 151-R2 (review-only fresh session; 0 sub-agents)",
+      "reason": "Record the review-151-R2 verdict REPAIR_REQUIRED on JF027-P9-R15 + R1 + R2 (Platform p9-r10 1501940b) and the brief Owner rulings D-R151R2-SCOPE (DECISIONS.md); the P9 node only, track / global pointers kept; JF-CLOSE-015 untouched; records only, no task status change"
     }
   ],
   "delegated_decision_policy": {
@@ -190958,6 +191099,46 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r1-20261116/TASK_RECORD_JF027_REVIEW_151_R1.md"
+    },
+    {
+      "id": "D-027-P9-REVIEW151R2",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-11-16T05:24:26.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "P9",
+      "findings": [
+        {
+          "id": "R151R2-01",
+          "proposed_rating": "P2",
+          "title": "single source, the zero edge: a seated type with no painted seat (repainted away through set_layout_category_map_v1, every seat mapped, snapshot re-taken; or never painted) - the ticket-type list 0 (plan), the readiness 0, the stored number 0, the product check and the gift claim SOLD_OUT, best-available TICKET_TYPE_NOT_SEATED, but the buyer availability _event_buyer_products_v1 answers capacity NULL / remaining NULL (= unlimited) and get_event_seat_availability_v5 'available' (217a's NULLIF(..., 0) treats the plan's 0 as no capacity); fails on 217a too; staging shape 1 such type on 1 Event, not on sale. P2 under D-R151R1-RATINGS (public availability is a named path that must answer the derived capacity); P3 if the Owner reads D-R151R2-SCOPE's sentence as stored numbers only - then the verdict is PASS"
+        },
+        {
+          "id": "R151R2-02",
+          "proposed_rating": "P4",
+          "title": "a repaint that leaves seats unmapped on a published seated Event without sales: the snapshot refuses SEATMAP_UNMAPPED_SEATS, the old snapshot stays - best-available offers the old-paint seat, the hold succeeds, create_order_from_hold_v1 refuses SOLD_OUT (the live plan): no oversell, a refusal at checkout during an unfinished edit"
+        },
+        {
+          "id": "R151R2-03",
+          "proposed_rating": "P4",
+          "title": "two service-role bodies still compare the stored type capacity: purchase_event_ticket_v2 and transfer_gift_ticket_v1_legacy_v4 (via transfer_gift_ticket_v1); no caller in the Platform tree, no client role; after the sync / backfill the stored number agrees except a type left below its committed units"
+        },
+        {
+          "id": "R151R2-04",
+          "proposed_rating": "P4",
+          "title": "events.capacity is not synced on seated Events (OQ-P9R15R2-4): staging shape 30 of 30 seated Events differ from the plan total before and after 217b (none on sale); no server enforcement or read path of a seated sale reads it (the only enforcing reader is the personal-Event participants guard, <= 30, not a type capacity); client reads of the column (the events table) in the Web / Mobile repositories not audited here"
+        },
+        {
+          "id": "R151R2-05",
+          "proposed_rating": "P4",
+          "title": "OQ-P9R15R2-1 for OPS-217: the backfill syncs the Events seated at apply time (the staging shape's platform switch is on: 30 Events); on a target whose platform seated switch is off the backfill syncs 0 and the stored numbers wait for the next paint (the checkout still follows the plan once the switch is on) - OPS-217 records the switch state before the apply"
+        },
+        {
+          "id": "R151R2-06",
+          "proposed_rating": "P4",
+          "title": "process / records: the session started in C:/dev/jf-Review-151-R2.md (empty, unused; the brief's folder C:/dev/jf-review-151-r2 created and used); dev runs of the own sections before the counted run (out/sections/, test-side corrections only); one void hash line in out/lock/ALL.txt (annotated); the REVIEW-151 invitations file answers 14 / 15 - its B9d row is REVIEW-151's pre-R151-01 expectation (an invitation since 217a, accepted by D-R151R1-SCOPE), as in REVIEW-151-R1's run"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r2-20261116/TASK_RECORD_JF027_REVIEW_151_R2.md"
     }
   ],
   "scope_dispositions": [
@@ -191053,7 +191234,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r15-r2-20261116/TASK_RECORD_JF027_P9_R15_R2.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r2-20261116/TASK_RECORD_JF027_REVIEW_151_R2.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -302129,6 +302310,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "P9-R15-R2 wrote migration 217b 87A6C654 at Platform p9-r10 1501940b (IMPLEMENTED · awaiting review 151-R2); P9 node pointer REVIEW-151-R2 (binds 1501940b); track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r15-r2-20261116/TASK_RECORD_JF027_P9_R15_R2.md"
+    },
+    {
+      "at": "2026-11-16T05:24:26.000Z",
+      "previous": "JF027_P9_R15_R2_IMPLEMENTED_REVIEW_151_R2_NEXT_P_1501940b",
+      "current": "JF027_P9_R15_REVIEW151R2_REPAIR_REQUIRED_P_1501940b",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 151-R2 of JF027-P9-R15 (+ R1 + R2) at Platform p9-r10 1501940b: REPAIR_REQUIRED; P9 node pointer P9-R15-R3; track / global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r2-20261116/TASK_RECORD_JF027_REVIEW_151_R2.md"
     }
   ],
   "next_checkpoint": {
@@ -321567,5 +321756,8 @@
   "updated_at_before_20261116_review151r1": "2026-11-16T00:03:03.000Z",
   "execution_checkpoint_before_20261116_p9r15r2": "JF027_P9_R15_REVIEW151R1_REPAIR_REQUIRED_P_951f9349",
   "checkpoint_evidence_before_20261116_p9r15r2": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review151-r1-20261116/TASK_RECORD_JF027_REVIEW_151_R1.md",
-  "updated_at_before_20261116_p9r15r2": "2026-11-16T03:05:08.000Z"
+  "updated_at_before_20261116_p9r15r2": "2026-11-16T03:05:08.000Z",
+  "execution_checkpoint_before_20261116_review151r2": "JF027_P9_R15_R2_IMPLEMENTED_REVIEW_151_R2_NEXT_P_1501940b",
+  "checkpoint_evidence_before_20261116_review151r2": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r15-r2-20261116/TASK_RECORD_JF027_P9_R15_R2.md",
+  "updated_at_before_20261116_review151r2": "2026-11-16T04:28:07.000Z"
 }
