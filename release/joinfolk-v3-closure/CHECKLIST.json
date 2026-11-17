@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-17T13:12:40.000Z",
+  "updated_at": "2026-11-17T17:16:25.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35732,6 +35732,13 @@
           "status": "OPEN",
           "reason": "JF027-D-23a: stages A-F (D-FLAGS-1, R153-03, D-PUSH-TAP-1, D-NAV-1, D-PHOTO-VIEWER-1, D-TASKS-7 kroki, ticket rulings, D-EVENT-READ-1, settings v2, D-ROW-STATUS-1 / D-LAYOUT-2 / D-CONTROLS-1, R153 findings; server216a on; D-FIXTURE-1 fixtures), d12-mobile d23a 5994369e (ea6dd8f + 20 commits of <= 24, not pushed; 4 code-only sub-agents, never more than 3 at a time (D-SUBAGENT-LIMIT-2; declared deviation DV-1; disjoint file sets: 1 D-NAV-1, 2 photo viewer, 3 settings / push, 4 retry states; no emulator / Docker / ledger / DECISIONS / commit) + one AI implementer who integrated, ran the suite and every device row; own local stack Platform cd76a94d = 217c). Proof (counted once): unit 74 new rows in components/d0/d23-gates, d23-boards, d23-tickets, d23-content, d23-nav, d23-viewer, d23-notif, d23-retry; 79 test files carry a declared legacy test edit (78 path-only D-NAV-1 moves + row edits); fails-before the 74 d23 rows of 5994369 on an export of ea6dd8f: 73 fail, 1 passes (D23-RETRY-10, declared OQ-D23ARETRY-2); device rows logs/DEVICE_ROWS_D23A.txt on an own 217c stack (Platform cd76a94d), API 36 (-feature -Vulkan, SwiftShader after the 3rd freeze) + API 31 (SwiftShader): flags ignored in production + dev control; no fps meter; push tap 12/12 (task / invitation / friend request / Event / fallback warm + cold on 36, message warm + cold on 31; DEVICE-FIX-1 root cause of NOTIF-1); D-NAV-1 10 transitions + API 31 parity; viewer 6/6 surfaces; board vs kroki both personas; stranger invitation -> accept -> assigned row; ticket form / delete / seated before plan; hold expiry; viewer Event page GET /rest/v1/events = 0; settings 7 switches round-trip; pre-permission sheet at the trigger (36 clean session) + true clean install on 36 (DEVICE-FIX-8: the Event page Katıl now asks) and 31 (OS granted, no sheet by design); row badges gone; grid 12 screens edge 16.0 x 2 APIs; dark / light 12 screens x 2 APIs; cold swipe API 36 quiet 6/6 reached switched, playing video 6/6 (FAIL 0, 4 + 4 not-run at 3 s); bundle diffs; 7 FAIL-FIXED rows re-run PASS (DEVICE-FIX-1, -2 and -6 found inside PASS rows); suite 1816/1816; ESLint per-file growth 0 vs ea6dd8f (291 files; the 4 moved files at their old paths: 0/78 -> 0/78, 23/7 -> 0/7, 15/1 -> 0/1, 33/16 -> 0/16); jf/no-literal-spacing only down; tsc 0; locales 4/4 (6327 keys each, 0 missing / 0 extra); emoji added lines ea6dd8f..5994369: Alert.alert 0, TODO(21x) 0, hex 0; 6 symbol lines, all in code comments / tests; theme 12 changed screens dark + light per API (contact sheets DK23 / LT23 _31 / _36). Items: A D-FLAGS-1, R153-03, D-PUSH-TAP-1 (+ permission, settings v2); B D-NAV-1; C D-PHOTO-VIEWER-1; D boards = kroki, D-TEAM-SEARCH-1 stranger invite, ticket rulings, hold expiry, EUX2 M3/M4; E D-EVENT-READ-1, D-BLOCKS-1, hero cover + play, D-PUBLISH-TASKS-1, D-HOST-ALBUM-1, CostsCard states, retry states, D-ROW-STATUS-1, D-LAYOUT-2, D-CONTROLS-1, nouns; DEVICE-FIX-1..8 + LINT-2. emulators stopped; stack removed (docker rm -v d23-*, network d23-net); gateway stopped; C:/dev/jf-d23a/* and C:/jfb/d21_d23a_* build dirs kept for the Owner. Final APK C:/jfb/apk_d23a_5994369.apk (sha256 c337d1441021898137d2b0c92f1bd6e3291a76be5a42e00a3354fdf2852a85bd). 6 declared deviations, OQ-D23A-1..12 (lead; + OQ-D23ANAV-1..9, OQ-D23AVIEW-1..8, OQ-D23ANOTIF-1..7, OQ-D23ARETRY-1..4). New node D +d-23a, IMPLEMENTED · D-23a (flags gate D-FLAGS-1, push tap D-PUSH-TAP-1 incl. the NOTIF-1 root cause, D-NAV-1, D-PHOTO-VIEWER-1, boards = kroki + stranger invitation, ticket rulings, D-EVENT-READ-1 viewer reads, settings v2, row / layout / controls rulings, R153 findings, states) on an own 217c stack · awaiting REVIEW-157, pointer REVIEW-157; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217c.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d23a-20261117/TASK_RECORD_JF027_D23A.md"
+        },
+        {
+          "at": "2026-11-17T17:16:25.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-REVIEW-157: independent review of D-23a, Mobile d12-mobile d23a 5994369e (ea6dd8f + 20 commits; 0 sub-agents; own 217c stack Platform cd76a94d = 39FDC817, own world w157, own APK review157_5994369 c4d477be (default = the implementer configuration; + production 950f77c9, staging 308ebc3c; deleted at teardown); bundle diff vs apk_d23a_5994369 = anon key + Hermes stamps only (repro step 1 0 bytes, step 2 39 of 40 stamp bytes)). Proof: suite 1816/1816 (142 files), tsc 0 + 0, ESLint per-file growth 0 (291 files, 10 renamed at their old paths), spacing ratchet 0 entries up (3114 -> 3114), locales 4/4 (6327 keys); fails-before implementer 73/74 fail on ea6dd8f (= record) but a 15-row sample is 3 behavioural / 1 source / 11 module-missing (R157-11); reviewer's own 15 cases (10 B / 5 W) 15/15 pass on 5994369 and 15/15 fail on ea6dd8f by assertion (drain executed, flags link + state, push routes x4, Gorevli decision, limits); static D-23a manifest 1279/1279; snapshot 4e3eaba release/ only, DECISIONS append-only; subagent sets disjoint, one author; D-SURFACE-1 rows 173 (3 new root re-exports covered by M010/M018/M019; spot-check 10); production bundle 0 fps strings but the flags screen + push-test strings remain (runtime-gated, R157-10); .from(\"events\") 71 sites classified (viewer paths remaining: R157-05); device 71 rows (56 PASS, 9 FAIL, 3 NOTE, 3 NOT RUN) on own 217c stack Platform cd76a94d (181/0/0), API 36 + API 31: gates prod / staging / dev PASS; push tap friend / Event / message / fallback / invitation warm + cold PASS, drain (60 s idle) PASS, task to a Gorevli FAIL warm + cold (R157-01); permission: no prompt at sign-in, sheet at first Katil, Simdi degil, permanent denial banner PASS, first OS denial no banner + re-ask (R157-02); NAV 12 PASS except the routingMode=host redirect hang (R157-07) and Yonetim Tasks chips 32 dp (R157-04); viewer 6 surfaces PASS; boards vs kroki + stranger invitation chain + completion notice PASS, Accept/Decline on accepted invitations (R157-03); tickets form / delete / seated / hold expiry PASS; reads Event page viewer 0, post / ticket / profile 1 (R157-05), vitrine + showcase PASS; settings 7/7 round-trip PASS, suggest_me dead 403 (R157-06); grid edge 16.0 on 48/48; dark/light sheet 12 x 4; cold swipe 36 video 6/6, quiet 6/7 reached (3 s separately); OQ-2 -> DEVICE-CHECK-1; server 217c push carries targetPersona from the row (push-delivery buildPushPayloadFromClaim); authenticated has no SELECT on user_profiles.suggest_me; get_my_team_invites_v1 lists pending only; build-41 replay 11/11 on a copy of the own 217c chain. Findings P1 0 / P2 2 / P3 7 / P4 9: P2 R157-01 task push to a Gorevli lands on Mesajlar (payload targetPersona host overrides the authority decision), R157-06 suggest_me switch dead (403 read); P3 R157-02 Android first denial no banner + re-ask, R157-03 Accept/Decline on accepted invitations, R157-04 Yonetim Tasks chips 32 dp, R157-05 viewer reads on post/ticket/profile, R157-07 routingMode=host redirect hangs, R157-08 Kesfet nudge over the carousel (R153-15 not done), R157-09 D-CONTROLS-1 missing on NavChip / IconPillBlock; P4 R157-10..18. Verdict REPAIR_REQUIRED (proposed) -> D-23a-R1; 6 declared deviations; OBS-R157-GPU-1..3 (API 36 exited three times, restarted per D-DEVICE-GPU-2; API 31 0). D-R157-SCOPE appended to DECISIONS.md. Every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217c.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review157-20261117/TASK_RECORD_JF027_REVIEW_157.md"
         }
       ],
       "execution_subgates": [
@@ -81573,6 +81580,72 @@
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-217c"
+      },
+      "review_157_20261117_review_157": {
+        "at": "2026-11-17T17:16:25.000Z",
+        "date": "2026-11-17",
+        "packet": "JF027-REVIEW-157 (REVIEW track, independent, Mobile; review of D-23a on an own 217c stack; the D-23a-ACCEPT gate = BUILD-42 head)",
+        "node": "REVIEW +review-157",
+        "status": "REVIEWED_REPAIR_REQUIRED · REPAIR_REQUIRED (proposed; REVIEW-157: P1 0 · P2 2 · P3 7 · P4 9; R157-01 a 217c task push to a Gorevli lands on Mesajlar (payload targetPersona overrides the authority decision), R157-06 the suggest_me switch is dead on 217c (403 read); everything else listed by the brief passed or is P3/P4) -> D-23a-R1",
+        "pointer": "D-23a-R1",
+        "reviewer": "one AI reviewer, 0 sub-agents, not the author of D-23a (D-SESSION-ROLE-1)",
+        "brief": "C:/dev/jf-briefs/REVIEW-157.md (sha256 88579DC3C5701E37446D35387B3A43EE4C3EB0EF1E665C302E77F9298671FB69)",
+        "rulings": "D-UNATTENDED-1; D-SESSION-ROLE-1; D-MACHINE-IDLE-4; D-DEVICE-GPU-1/-2; D-WORLD-1; D-EVIDENCE-PII-2; D-STACK-SECRETS-1; D-FIXTURE-1; D-SUBAGENT-LIMIT-2; D-R157-SCOPE (brief; appended to DECISIONS.md by this write); P9-R16-ACCEPT (217c stack cd76a94d); D-23A-SCOPE; D-R153-RATINGS; D-FLAGS-1; D-PUSH-TAP-1; D-PUSH-PERMISSION-1; D-NOTIF-SETTINGS-1; D-NAV-1; D-PHOTO-VIEWER-1; D-PHOTO-VIS-1; D-TASKS-7; D-TEAM-SEARCH-1; D-EVENT-READ-1; D-ROW-STATUS-1; D-LAYOUT-1/-2; D-CONTROLS-1; D-CONTENT-1",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d23a",
+          "base": "ea6dd8f (the D-22-ACCEPT head)",
+          "head": "5994369e6941e50a829f235351bbee43442bf95a",
+          "commits": [
+            "D23A-A1-FLAGS 16c7f2e3e8791dc909e28e671f33274578c9ca3a",
+            "D23A-A2-FPS da9c6f4ba8f39606f2362fe2617c4042c6fabac2",
+            "D23A-D1-BOARDS 41043658896c01f5580dce94858d38d8b9ee449b",
+            "D23A-D2-TICKETS 94947da68d01cabbfb1c71b1db3c92aaf32a38c9",
+            "D23A-A3-PUSH df2624c15a032cd62548d2bfd2fff18c3a70a9d4",
+            "D23A-C-VIEWER df3f2b7b2857e5ce414c7d66f82dc6759b53770a",
+            "D23A-E1-RETRY 467beb452595aff32c63e2e006ff17ac1e8fcd73",
+            "D23A-B-NAV 892bdb9b99fa7566ef19daf256ca0a820348a20b",
+            "D23A-E2-READS 532f890a1f96fcd1a1eeadf0186a00d959028970",
+            "D23A-E3-ROWS 7378a17e80810f6f4c13e1876d7add8ca16496e6",
+            "D23A-LINT f95781770264f01fa74629355bc4b9ba260f41c1",
+            "D23A-DEVICE-FIX-1 0990967891526ef69590125593ceff964dc05312",
+            "D23A-DEVICE-FIX-2 faab610b2faa1cc23a3ba551bbbb5468ee2f61f4",
+            "D23A-DEVICE-FIX-3 04e7e366368cb3c3e6a0a995973ee48b334cc69e",
+            "D23A-DEVICE-FIX-4 780099572a1f75c7e4bf24e46a5d744c2c05cc74",
+            "D23A-DEVICE-FIX-5 791d31318046f1b1f5286f9aec1a4274647bdd56",
+            "D23A-DEVICE-FIX-6 b6364ab629cfbf10b816be89f6f6603bee0dee99",
+            "D23A-DEVICE-FIX-7 75bdc8283660666985b939a1c3241c2a781f71e2",
+            "D23A-LINT-2 9f475860ef7924a370f57adae3bf8377eac9aa01",
+            "D23A-DEVICE-FIX-8 5994369e6941e50a829f235351bbee43442bf95a"
+          ],
+          "pushed": false,
+          "history_rewrite": "none"
+        },
+        "platform": "none changed (own r157-* stack: Platform cd76a94d, 217c pin 39FDC817 EQUAL, chain #45..#225 181/0/0, world w157 + test-accounts seed x2 (idempotent) + plants logs/PLANTS_R157.txt + fixtures logs/FIXTURES_R157.txt; removed with volumes; staging / production never targeted)",
+        "proof": {
+          "own_apk": "review157_5994369 c4d477be (default = the implementer configuration; + production 950f77c9, staging 308ebc3c; deleted at teardown); bundle diff vs apk_d23a_5994369 = anon key + Hermes stamps only (repro step 1 0 bytes, step 2 39 of 40 stamp bytes)",
+          "suite": "1816/1816 (142 files), tsc 0 + 0, ESLint per-file growth 0 (291 files, 10 renamed at their old paths), spacing ratchet 0 entries up (3114 -> 3114), locales 4/4 (6327 keys)",
+          "fails_before": "implementer 73/74 fail on ea6dd8f (= record) but a 15-row sample is 3 behavioural / 1 source / 11 module-missing (R157-11); reviewer's own 15 cases (10 B / 5 W) 15/15 pass on 5994369 and 15/15 fail on ea6dd8f by assertion (drain executed, flags link + state, push routes x4, Gorevli decision, limits)",
+          "static": "D-23a manifest 1279/1279; snapshot 4e3eaba release/ only, DECISIONS append-only; subagent sets disjoint, one author; D-SURFACE-1 rows 173 (3 new root re-exports covered by M010/M018/M019; spot-check 10); production bundle 0 fps strings but the flags screen + push-test strings remain (runtime-gated, R157-10); .from(\"events\") 71 sites classified (viewer paths remaining: R157-05)",
+          "device_rows": "71 rows (56 PASS, 9 FAIL, 3 NOTE, 3 NOT RUN) on own 217c stack Platform cd76a94d (181/0/0), API 36 + API 31: gates prod / staging / dev PASS; push tap friend / Event / message / fallback / invitation warm + cold PASS, drain (60 s idle) PASS, task to a Gorevli FAIL warm + cold (R157-01); permission: no prompt at sign-in, sheet at first Katil, Simdi degil, permanent denial banner PASS, first OS denial no banner + re-ask (R157-02); NAV 12 PASS except the routingMode=host redirect hang (R157-07) and Yonetim Tasks chips 32 dp (R157-04); viewer 6 surfaces PASS; boards vs kroki + stranger invitation chain + completion notice PASS, Accept/Decline on accepted invitations (R157-03); tickets form / delete / seated / hold expiry PASS; reads Event page viewer 0, post / ticket / profile 1 (R157-05), vitrine + showcase PASS; settings 7/7 round-trip PASS, suggest_me dead 403 (R157-06); grid edge 16.0 on 48/48; dark/light sheet 12 x 4; cold swipe 36 video 6/6, quiet 6/7 reached (3 s separately); OQ-2 -> DEVICE-CHECK-1",
+          "server_obs": "217c push carries targetPersona from the row (push-delivery buildPushPayloadFromClaim); authenticated has no SELECT on user_profiles.suggest_me; get_my_team_invites_v1 lists pending only",
+          "replay": "build-41 replay 11/11 on a copy of the own 217c chain",
+          "findings": "P1 0 / P2 2 / P3 7 / P4 9: P2 R157-01 task push to a Gorevli lands on Mesajlar (payload targetPersona host overrides the authority decision), R157-06 suggest_me switch dead (403 read); P3 R157-02 Android first denial no banner + re-ask, R157-03 Accept/Decline on accepted invitations, R157-04 Yonetim Tasks chips 32 dp, R157-05 viewer reads on post/ticket/profile, R157-07 routingMode=host redirect hangs, R157-08 Kesfet nudge over the carousel (R153-15 not done), R157-09 D-CONTROLS-1 missing on NavChip / IconPillBlock; P4 R157-10..18"
+        },
+        "dependencies_added": "none",
+        "open_questions": [],
+        "declared_deviations": 6,
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review157-20261117/TASK_RECORD_JF027_REVIEW_157.md",
+        "record_sha256": "E9286CAC05216EE330CFDBB460BF920AD010131A7C480B2AC7679A93D4173718",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review157-20261117/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "D-23a -> REVIEW-157 REPAIR_REQUIRED (proposed) -> D-23a-R1 (Owner) -> review of the repair -> D-23a-ACCEPT -> BUILD-42 inputs + DEVICE-CHECK-1",
+        "findings": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review157-20261117/FINDINGS_157.md",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED (the Owner rates the findings and issues D-23a-R1)",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-217c"
       }
     },
@@ -167394,6 +167467,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-23a brief; D-SUBAGENT-LIMIT-2: code-only sub-agents, <= 3 at a time)",
       "reason": "JF027-D-23a: stages A-F (D-FLAGS-1, R153-03, D-PUSH-TAP-1, D-NAV-1, D-PHOTO-VIEWER-1, D-TASKS-7 kroki, ticket rulings, D-EVENT-READ-1, settings v2, D-ROW-STATUS-1 / D-LAYOUT-2 / D-CONTROLS-1, R153 findings; server216a on; D-FIXTURE-1 fixtures), d12-mobile d23a 5994369e (ea6dd8f + 20 commits of <= 24, not pushed; 4 code-only sub-agents, never more than 3 at a time (D-SUBAGENT-LIMIT-2; declared deviation DV-1; disjoint file sets: 1 D-NAV-1, 2 photo viewer, 3 settings / push, 4 retry states; no emulator / Docker / ledger / DECISIONS / commit) + one AI implementer who integrated, ran the suite and every device row; own local stack Platform cd76a94d = 217c). Proof (counted once): unit 74 new rows in components/d0/d23-gates, d23-boards, d23-tickets, d23-content, d23-nav, d23-viewer, d23-notif, d23-retry; 79 test files carry a declared legacy test edit (78 path-only D-NAV-1 moves + row edits); fails-before the 74 d23 rows of 5994369 on an export of ea6dd8f: 73 fail, 1 passes (D23-RETRY-10, declared OQ-D23ARETRY-2); device rows logs/DEVICE_ROWS_D23A.txt on an own 217c stack (Platform cd76a94d), API 36 (-feature -Vulkan, SwiftShader after the 3rd freeze) + API 31 (SwiftShader): flags ignored in production + dev control; no fps meter; push tap 12/12 (task / invitation / friend request / Event / fallback warm + cold on 36, message warm + cold on 31; DEVICE-FIX-1 root cause of NOTIF-1); D-NAV-1 10 transitions + API 31 parity; viewer 6/6 surfaces; board vs kroki both personas; stranger invitation -> accept -> assigned row; ticket form / delete / seated before plan; hold expiry; viewer Event page GET /rest/v1/events = 0; settings 7 switches round-trip; pre-permission sheet at the trigger (36 clean session) + true clean install on 36 (DEVICE-FIX-8: the Event page Katıl now asks) and 31 (OS granted, no sheet by design); row badges gone; grid 12 screens edge 16.0 x 2 APIs; dark / light 12 screens x 2 APIs; cold swipe API 36 quiet 6/6 reached switched, playing video 6/6 (FAIL 0, 4 + 4 not-run at 3 s); bundle diffs; 7 FAIL-FIXED rows re-run PASS (DEVICE-FIX-1, -2 and -6 found inside PASS rows); suite 1816/1816; ESLint per-file growth 0 vs ea6dd8f (291 files; the 4 moved files at their old paths: 0/78 -> 0/78, 23/7 -> 0/7, 15/1 -> 0/1, 33/16 -> 0/16); jf/no-literal-spacing only down; tsc 0; locales 4/4 (6327 keys each, 0 missing / 0 extra); emoji added lines ea6dd8f..5994369: Alert.alert 0, TODO(21x) 0, hex 0; 6 symbol lines, all in code comments / tests; theme 12 changed screens dark + light per API (contact sheets DK23 / LT23 _31 / _36). Items: A D-FLAGS-1, R153-03, D-PUSH-TAP-1 (+ permission, settings v2); B D-NAV-1; C D-PHOTO-VIEWER-1; D boards = kroki, D-TEAM-SEARCH-1 stranger invite, ticket rulings, hold expiry, EUX2 M3/M4; E D-EVENT-READ-1, D-BLOCKS-1, hero cover + play, D-PUBLISH-TASKS-1, D-HOST-ALBUM-1, CostsCard states, retry states, D-ROW-STATUS-1, D-LAYOUT-2, D-CONTROLS-1, nouns; DEVICE-FIX-1..8 + LINT-2. emulators stopped; stack removed (docker rm -v d23-*, network d23-net); gateway stopped; C:/dev/jf-d23a/* and C:/jfb/d21_d23a_* build dirs kept for the Owner. Final APK C:/jfb/apk_d23a_5994369.apk (sha256 c337d1441021898137d2b0c92f1bd6e3291a76be5a42e00a3354fdf2852a85bd). 6 declared deviations, OQ-D23A-1..12 (lead; + OQ-D23ANAV-1..9, OQ-D23AVIEW-1..8, OQ-D23ANOTIF-1..7, OQ-D23ARETRY-1..4). New node D +d-23a, IMPLEMENTED · D-23a (flags gate D-FLAGS-1, push tap D-PUSH-TAP-1 incl. the NOTIF-1 root cause, D-NAV-1, D-PHOTO-VIEWER-1, boards = kroki + stranger invitation, ticket rulings, D-EVENT-READ-1 viewer reads, settings v2, row / layout / controls rulings, R153 findings, states) on an own 217c stack · awaiting REVIEW-157, pointer REVIEW-157; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217c."
+    },
+    {
+      "at": "2026-11-17T17:16:25.000Z",
+      "kind": "JF027_REVIEW_157_PASS",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "INDEPENDENT REVIEWER (REVIEW-157 brief; 0 sub-agents)",
+      "reason": "JF027-REVIEW-157: independent review of D-23a, Mobile d12-mobile d23a 5994369e (ea6dd8f + 20 commits; 0 sub-agents; own 217c stack Platform cd76a94d = 39FDC817, own world w157, own APK review157_5994369 c4d477be (default = the implementer configuration; + production 950f77c9, staging 308ebc3c; deleted at teardown); bundle diff vs apk_d23a_5994369 = anon key + Hermes stamps only (repro step 1 0 bytes, step 2 39 of 40 stamp bytes)). Proof: suite 1816/1816 (142 files), tsc 0 + 0, ESLint per-file growth 0 (291 files, 10 renamed at their old paths), spacing ratchet 0 entries up (3114 -> 3114), locales 4/4 (6327 keys); fails-before implementer 73/74 fail on ea6dd8f (= record) but a 15-row sample is 3 behavioural / 1 source / 11 module-missing (R157-11); reviewer's own 15 cases (10 B / 5 W) 15/15 pass on 5994369 and 15/15 fail on ea6dd8f by assertion (drain executed, flags link + state, push routes x4, Gorevli decision, limits); static D-23a manifest 1279/1279; snapshot 4e3eaba release/ only, DECISIONS append-only; subagent sets disjoint, one author; D-SURFACE-1 rows 173 (3 new root re-exports covered by M010/M018/M019; spot-check 10); production bundle 0 fps strings but the flags screen + push-test strings remain (runtime-gated, R157-10); .from(\"events\") 71 sites classified (viewer paths remaining: R157-05); device 71 rows (56 PASS, 9 FAIL, 3 NOTE, 3 NOT RUN) on own 217c stack Platform cd76a94d (181/0/0), API 36 + API 31: gates prod / staging / dev PASS; push tap friend / Event / message / fallback / invitation warm + cold PASS, drain (60 s idle) PASS, task to a Gorevli FAIL warm + cold (R157-01); permission: no prompt at sign-in, sheet at first Katil, Simdi degil, permanent denial banner PASS, first OS denial no banner + re-ask (R157-02); NAV 12 PASS except the routingMode=host redirect hang (R157-07) and Yonetim Tasks chips 32 dp (R157-04); viewer 6 surfaces PASS; boards vs kroki + stranger invitation chain + completion notice PASS, Accept/Decline on accepted invitations (R157-03); tickets form / delete / seated / hold expiry PASS; reads Event page viewer 0, post / ticket / profile 1 (R157-05), vitrine + showcase PASS; settings 7/7 round-trip PASS, suggest_me dead 403 (R157-06); grid edge 16.0 on 48/48; dark/light sheet 12 x 4; cold swipe 36 video 6/6, quiet 6/7 reached (3 s separately); OQ-2 -> DEVICE-CHECK-1; server 217c push carries targetPersona from the row (push-delivery buildPushPayloadFromClaim); authenticated has no SELECT on user_profiles.suggest_me; get_my_team_invites_v1 lists pending only; build-41 replay 11/11 on a copy of the own 217c chain. Findings P1 0 / P2 2 / P3 7 / P4 9: P2 R157-01 task push to a Gorevli lands on Mesajlar (payload targetPersona host overrides the authority decision), R157-06 suggest_me switch dead (403 read); P3 R157-02 Android first denial no banner + re-ask, R157-03 Accept/Decline on accepted invitations, R157-04 Yonetim Tasks chips 32 dp, R157-05 viewer reads on post/ticket/profile, R157-07 routingMode=host redirect hangs, R157-08 Kesfet nudge over the carousel (R153-15 not done), R157-09 D-CONTROLS-1 missing on NavChip / IconPillBlock; P4 R157-10..18. Verdict REPAIR_REQUIRED (proposed) -> D-23a-R1; 6 declared deviations; OBS-R157-GPU-1..3 (API 36 exited three times, restarted per D-DEVICE-GPU-2; API 31 0). D-R157-SCOPE appended to DECISIONS.md. Every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217c."
     }
   ],
   "delegated_decision_policy": {
@@ -304554,6 +304637,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "D-23a implemented (d12-mobile d23a 5994369e; IMPLEMENTED · D-23a (flags gate D-FLAGS-1, push tap D-PUSH-TAP-1 incl. the NOTIF-1 root cause, D-NAV-1, D-PHOTO-VIEWER-1, boards = kroki + stranger invitation, ticket rulings, D-EVENT-READ-1 viewer reads, settings v2, row / layout / controls rulings, R153 findings, states) on an own 217c stack · awaiting REVIEW-157; node pointer REVIEW-157); execution checkpoint, track pointers and every other node unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d23a-20261117/TASK_RECORD_JF027_D23A.md"
+    },
+    {
+      "at": "2026-11-17T17:16:25.000Z",
+      "previous": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
+      "current": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
+      "kind": "REVIEW_RECORDED",
+      "detail": "REVIEW-157 recorded (d12-mobile d23a 5994369e; REVIEWED_REPAIR_REQUIRED · REPAIR_REQUIRED (proposed; REVIEW-157: P1 0 · P2 2 · P3 7 · P4 9; R157-01 a 217c task push to a Gorevli lands on Mesajlar (payload targetPersona overrides the authority decision), R157-06 the suggest_me switch is dead on 217c (403 read); everything else listed by the brief passed or is P3/P4) -> D-23a-R1; node pointer D-23a-R1); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review157-20261117/TASK_RECORD_JF027_REVIEW_157.md"
     }
   ],
   "next_checkpoint": {
@@ -324020,5 +324111,6 @@
   "updated_at_before_20261116_ops_217c": "2026-11-16T20:50:05.000Z",
   "updated_at_before_20261117_review_153": "2026-11-16T21:37:41.000Z",
   "updated_at_before_20261117_d22_accept": "2026-11-17T01:11:43.000Z",
-  "updated_at_before_20261117_d_23a": "2026-11-17T03:04:54.000Z"
+  "updated_at_before_20261117_d_23a": "2026-11-17T03:04:54.000Z",
+  "updated_at_before_20261117_review_157": "2026-11-17T13:12:40.000Z"
 }

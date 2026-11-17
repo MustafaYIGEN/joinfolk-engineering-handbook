@@ -88713,6 +88713,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; 6 declared deviations in the record (4 sub-agents <= 3 at a time; intermediate commits not all green; stage F commits used by device fixes; no real push (staging allowlist = the Owner only); bundle diff release-vs-release; API 36 permission row on a clean session, true clean install on API 31); device rows in DEVICE_ROWS_D23A.txt against an own 217c stack, API 36 (-feature -Vulkan, SwiftShader after 3 freezes) + API 31 (SwiftShader); iOS not run; PRODUCTION NOT_APPLIED for migrations 121-217c"
+    },
+    {
+      "evidence_id": "EV-JF027-REVIEW-157-20261117",
+      "class": "INDEPENDENT_REVIEW_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review157-20261117/TASK_RECORD_JF027_REVIEW_157.md",
+      "sha256": "E9286CAC05216EE330CFDBB460BF920AD010131A7C480B2AC7679A93D4173718",
+      "observed_at": "2026-11-17T17:16:25.000Z",
+      "status": "REVIEWED_REPAIR_REQUIRED",
+      "track": "REVIEW",
+      "task": "JF-CLOSE-027",
+      "command": "review157-20261117/scripts: port of the D-23a rig (port_rig_r157.py, logs/RIG_PORT_R157.txt), build_d21_apk.sh (own APKs x3), repro_run_r157.sh + repro_proof_r157.py + apk_compare_r157.py, static_bundle_r157.py, surface_check_r157.py, subagent_check_r157.sh, eslint_delta_r157.mjs, failsbefore_r157/, world/plant_r157.py, pushtap_r157.sh + pushtap_matrix_r157.sh, rpclog_r157.sh, measure_r157.py + grid_r157.sh + sheet_r157.py, coldswipe_d21r2.sh, paint_latency_r157.py, pii_blur_r157.py, ledger_r157.py",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-157 (Mobile d12-mobile d23a 5994369e = ea6dd8f + 20 commits)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_157.md": "E9286CAC05216EE330CFDBB460BF920AD010131A7C480B2AC7679A93D4173718",
+        "FINDINGS_157.md": "284E0DE2337C9DBE65E95AFB7FD4CED418719AD31B83561B07A7A8F567974669",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "device rows on the reviewer APKs (default c4d477be: bundle = the implementer bundle except the anon key + Hermes stamps; production 950f77c9; staging 308ebc3c) against an own 217c stack; API 31 on SwiftShader; API 36 exited three times (quiet cold swipe counted on SwiftShader); push rows by local injection with the 217c field set (no real push); not run: video photo-post tap, content_blocks / hero / PrepPublishSheet / CostsCard / Mesajlar skeleton, 2 action-triggered retry routes, API 31 cold swipe"
     }
   ],
   "source_references": [
@@ -89205,7 +89225,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
-  "updated_at": "2026-11-17T13:12:40.000Z",
+  "updated_at": "2026-11-17T17:16:25.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89775,5 +89795,6 @@
   "updated_at_before_20261116_ops_217c": "2026-11-16T20:50:05.000Z",
   "updated_at_before_20261117_review_153": "2026-11-16T21:37:41.000Z",
   "updated_at_before_20261117_d22_accept": "2026-11-17T01:11:43.000Z",
-  "updated_at_before_20261117_d_23a": "2026-11-17T03:04:54.000Z"
+  "updated_at_before_20261117_d_23a": "2026-11-17T03:04:54.000Z",
+  "updated_at_before_20261117_review_157": "2026-11-17T13:12:40.000Z"
 }
