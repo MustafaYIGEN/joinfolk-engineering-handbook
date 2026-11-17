@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-17T21:33:53.000Z",
+  "updated_at": "2026-11-17T23:41:20.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35753,6 +35753,13 @@
           "status": "OPEN",
           "reason": "S-PW-R10a-1 implemented (D-R10A1-SCOPE + D-EDITOR-WALK-1; Web spw-r10 2458fedc = 65ca0de9 + 20 commits of 22, not pushed; 3 code-only subagents (D-SUBAGENT-LIMIT-2); staging 217c; code / tests only beside the D-23a-R1 emulator packet, walks after its gate): the seat-map editor launch slice (full-screen route, one Plani ac, 8-tool rail, marquee, Koltuk sec + action bar, seat numbers / labels, aligned split, orthogonal resize, corridor clipped, unique names, row-eating cut refused, colour = server colour_index, Satisa kapali in existing fields, template read-only + re-apply confirm, three paint levels, types in step 5, buyer preview = plan types, plan delete, published-plan switch warning) + R156-01..06 + 217c binds + Ops tiles TR + D-TEAM-DRAFT-1; walk repairs x6. Tests: node 699/699, vitest 1454/0/11, web 255/0/1; fails-before by assertion on 65ca0de (page 22/22, tools 14/17, render+data 13/15, nonedit 7/7, web 9/13). Five EDITOR-UX-2 venues re-run: built as briefed 5/5, silently wrong 0 (W1 32 / W2 27 / W3 27 / W4 36 / W5 36 actions; refusals 0 / 0 / 0 / 0 / 2 by design); colour parity 4/4; Lighthouse live desktop 96 / 88 / 100, mobile 88 / 81 / 95 (personal desktop -11, cause named, DEV-R10A1-4); HAR retired 0 / third-party 0 / production answered 0; R10A-* cleaned; signed out; servers stopped; S-PW node IMPLEMENTED · awaiting review 158, pointer REVIEW-158; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217c.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-20261117/TASK_RECORD_JF027_S_PW_R10A_1.md"
+        },
+        {
+          "at": "2026-11-17T23:41:20.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-REVIEW-157-R1: re-review of D-23a after R1, Mobile d12-mobile d23a cf323465 (5994369 + 4 commits; 0 sub-agents; own 217c stack Platform cd76a94d = 39FDC817, own world w158, own APK 845d3142 (cf32346, default configuration; deleted at teardown)). Proof: suite 1825 / 1825 (143 files); tsc 0 + 0; ESLint per-file growth 0 (26 files); locales 4/4 (6,328 keys); permission sheet + banner copy 8/8 in TR/EN/DE/ES; fails-before D23AR1-01..09 each run alone: head 9/9 pass, 5994369 9/9 fail by AssertionError (0 module-missing; 7 first fail on a missing export, R157R1-07 note); static ledger node +d-23a-r1 -> REVIEW-157-R1 = cf32346 = 5994369 + 4 = branch HEAD, clean, not pushed; D-23a-R1 manifest 681/681; snapshot 7ad7f97 release/ only, DECISIONS.md append-only (also carries the S-PW D-R10A1-SCOPE / D-EDITOR-WALK-1, R157R1-03); events table sites 71 -> 62 (ticket / post / profile only; Host editor unchanged); bundle diff PASS vs apk_d23ar1_32c8a25 (anon key + 40 Hermes stamp bytes only; Metro map byte-identical); device 27 rows (25 PASS, 1 FAIL, 1 NOTE): R157-01 Gorevli personal board + Host account / Host-team Yonetici Host board warm + cold, matrix 12/12; R157-06 hidden, 0 x 403; R157-02 deny-once banner + no re-ask, permanent -> App info; R157-03 pending / accepted (incl. personal Event) / revoked; R157-04 16.0 dp x 3 states x 2 APIs; R157-05 0 events reads post / ticket / profile / Event page; R157-07 warm + cold; R157-08 inline row PASS, x not kept across restart FAIL; R157-09 pill + NavChip 2 dp in / 6 dp out; regression 10/10. Findings P1 0 / P2 0 / P3 1 (R157R1-01 Kesfet nudge x not kept across a cold restart) / P4 6 (R157R1-02..07). Verdict PASS (proposed) -> D-23a-ACCEPT; 5 declared deviations; no emulator exit. D-R157R1-SCOPE appended to DECISIONS.md. Every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217c.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review157-r1-20261117/TASK_RECORD_JF027_REVIEW_157_R1.md"
         }
       ],
       "execution_subgates": [
@@ -81850,6 +81857,57 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–217c"
+      },
+      "review_157_r1_20261117_review_157_r1": {
+        "at": "2026-11-17T23:41:20.000Z",
+        "date": "2026-11-17",
+        "packet": "JF027-REVIEW-157-R1 (REVIEW track, independent, Mobile; re-review of D-23a after R1 on an own 217c stack; the D-23a-ACCEPT gate = BUILD-42 head)",
+        "node": "REVIEW +review-157-r1",
+        "status": "REVIEWED_PASS · PASS (proposed; REVIEW-157-R1: P1 0 · P2 0 · P3 1 · P4 6; the nine R157 fixes hold on device incl. R157-01 warm + cold; one brief row fails: R157R1-01 the Kesfet nudge x does not survive a cold restart (P3 -> d23b, or D-23a-R2 if the Owner gates on it)) -> D-23a-ACCEPT (Mobile head = BUILD-42 head)",
+        "pointer": "D-23a-ACCEPT",
+        "reviewer": "one AI reviewer, 0 sub-agents, author of neither D-23a nor D-23a-R1 (D-SESSION-ROLE-1)",
+        "brief": "C:/dev/jf-briefs/REVIEW-157-R1.md (sha256 9F2630C27998C34F2529C8808540CB77B9D9A47EEF39A2E71799EAF0AED47401)",
+        "rulings": "D-UNATTENDED-1; D-SESSION-ROLE-1; D-DEVICE-GPU-1/-2; D-WORLD-1; D-EVIDENCE-PII-2; D-STACK-SECRETS-1; D-FIXTURE-1; D-R157R1-SCOPE (brief; appended to DECISIONS.md by this write); D-R157-RATINGS; D-FAILS-BEFORE-1; D-R157-SCOPE; P9-R16-ACCEPT (217c stack cd76a94d); D-PUSH-TAP-1; D-PUSH-PERMISSION-1; D-NAV-1; D-EVENT-READ-1; D-LAYOUT-1/-2; D-CONTROLS-1",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d23a",
+          "base": "5994369 (the D-23a head reviewed by REVIEW-157)",
+          "head": "cf32346572ba4c02563bd162093ae5168d997c97",
+          "commits": [
+            "D23AR1-A-NOTIF-READS 725f2e1d3db165da7f726e0cebb7fa07c15a1417",
+            "D23AR1-B-SETTINGS-LAYOUT ec66808512ee2de59b77fa417830c03f08db2149",
+            "D23AR1-DEVICE-FIX-1 32c8a254e4fc3f2f68f06996db7dab3e75303bb4",
+            "D23AR1-LINT cf32346572ba4c02563bd162093ae5168d997c97"
+          ],
+          "pushed": false,
+          "history_rewrite": "none"
+        },
+        "platform": "none changed (own r157r1-* stack: Platform cd76a94d, 217c pin 39FDC817 EQUAL, chain #45..#225 181/0/0, world w158 + test-accounts seed x2 (idempotent) + plants logs/PLANTS_R157R1.txt + fixtures logs/FIXTURES_R157R1.txt; removed with volumes; staging / production never targeted)",
+        "proof": {
+          "own_apk": "845d3142 (cf32346, default configuration; deleted at teardown)",
+          "suite": "1825 / 1825 (143 files); tsc 0 + 0; ESLint per-file growth 0 (26 files); locales 4/4 (6,328 keys); permission sheet + banner copy 8/8 in TR/EN/DE/ES",
+          "fails_before": "D23AR1-01..09 each run alone: head 9/9 pass, 5994369 9/9 fail by AssertionError (0 module-missing; 7 first fail on a missing export, R157R1-07 note)",
+          "static": "ledger node +d-23a-r1 -> REVIEW-157-R1 = cf32346 = 5994369 + 4 = branch HEAD, clean, not pushed; D-23a-R1 manifest 681/681; snapshot 7ad7f97 release/ only, DECISIONS.md append-only (also carries the S-PW D-R10A1-SCOPE / D-EDITOR-WALK-1, R157R1-03); events table sites 71 -> 62 (ticket / post / profile only; Host editor unchanged)",
+          "bundle": "bundle diff PASS vs apk_d23ar1_32c8a25 (anon key + 40 Hermes stamp bytes only; Metro map byte-identical)",
+          "device_rows": "27 rows (25 PASS, 1 FAIL, 1 NOTE): R157-01 Gorevli personal board + Host account / Host-team Yonetici Host board warm + cold, matrix 12/12; R157-06 hidden, 0 x 403; R157-02 deny-once banner + no re-ask, permanent -> App info; R157-03 pending / accepted (incl. personal Event) / revoked; R157-04 16.0 dp x 3 states x 2 APIs; R157-05 0 events reads post / ticket / profile / Event page; R157-07 warm + cold; R157-08 inline row PASS, x not kept across restart FAIL; R157-09 pill + NavChip 2 dp in / 6 dp out; regression 10/10",
+          "findings": "P1 0 / P2 0 / P3 1 (R157R1-01 Kesfet nudge x not kept across a cold restart) / P4 6 (R157R1-02..07)"
+        },
+        "dependencies_added": "none",
+        "open_questions": [
+          "OQ-R157R1-1 brief row 1 \"a Yonetici of the same Event -> Host board\": an Event-role Yonetici without Host membership lands on the personal board (= D-R157-RATINGS); a Host-team Yonetici on the Host board - the Owner confirms the reading"
+        ],
+        "declared_deviations": 5,
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review157-r1-20261117/TASK_RECORD_JF027_REVIEW_157_R1.md",
+        "record_sha256": "CAB02A33B541156F415C2CB7377E1E2FDF2BAD17FBB00269E73457888EF4F880",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review157-r1-20261117/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "D-23a -> REVIEW-157 REPAIR_REQUIRED -> D-23a-R1 -> REVIEW-157-R1 PASS (proposed) -> D-23a-ACCEPT (Owner; Mobile head = BUILD-42 head) -> DEVICE-CHECK-1 + BUILD-42 (or D-23a-R2 if the Owner gates on R157R1-01)",
+        "findings": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review157-r1-20261117/FINDINGS_157R1.md",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED (the Owner rates the findings and issues D-23a-ACCEPT or D-23a-R2)",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-217c"
       }
     },
     {
@@ -167700,6 +167758,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-PW-R10a-1 brief 2026-11-17; 3 code-only subagents)",
       "reason": "S-PW-R10a-1 implemented (D-R10A1-SCOPE + D-EDITOR-WALK-1; Web spw-r10 2458fedc = 65ca0de9 + 20 commits of 22, not pushed; 3 code-only subagents (D-SUBAGENT-LIMIT-2); staging 217c; code / tests only beside the D-23a-R1 emulator packet, walks after its gate): the seat-map editor launch slice (full-screen route, one Plani ac, 8-tool rail, marquee, Koltuk sec + action bar, seat numbers / labels, aligned split, orthogonal resize, corridor clipped, unique names, row-eating cut refused, colour = server colour_index, Satisa kapali in existing fields, template read-only + re-apply confirm, three paint levels, types in step 5, buyer preview = plan types, plan delete, published-plan switch warning) + R156-01..06 + 217c binds + Ops tiles TR + D-TEAM-DRAFT-1; walk repairs x6. Tests: node 699/699, vitest 1454/0/11, web 255/0/1; fails-before by assertion on 65ca0de (page 22/22, tools 14/17, render+data 13/15, nonedit 7/7, web 9/13). Five EDITOR-UX-2 venues re-run: built as briefed 5/5, silently wrong 0 (W1 32 / W2 27 / W3 27 / W4 36 / W5 36 actions; refusals 0 / 0 / 0 / 0 / 2 by design); colour parity 4/4; Lighthouse live desktop 96 / 88 / 100, mobile 88 / 81 / 95 (personal desktop -11, cause named, DEV-R10A1-4); HAR retired 0 / third-party 0 / production answered 0; R10A-* cleaned; signed out; servers stopped; S-PW node IMPLEMENTED · awaiting review 158, pointer REVIEW-158; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217c."
+    },
+    {
+      "at": "2026-11-17T23:41:20.000Z",
+      "kind": "JF027_REVIEW_157_R1_PASS",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "INDEPENDENT REVIEWER (REVIEW-157-R1 brief; 0 sub-agents)",
+      "reason": "JF027-REVIEW-157-R1: re-review of D-23a after R1, Mobile d12-mobile d23a cf323465 (5994369 + 4 commits; 0 sub-agents; own 217c stack Platform cd76a94d = 39FDC817, own world w158, own APK 845d3142 (cf32346, default configuration; deleted at teardown)). Proof: suite 1825 / 1825 (143 files); tsc 0 + 0; ESLint per-file growth 0 (26 files); locales 4/4 (6,328 keys); permission sheet + banner copy 8/8 in TR/EN/DE/ES; fails-before D23AR1-01..09 each run alone: head 9/9 pass, 5994369 9/9 fail by AssertionError (0 module-missing; 7 first fail on a missing export, R157R1-07 note); static ledger node +d-23a-r1 -> REVIEW-157-R1 = cf32346 = 5994369 + 4 = branch HEAD, clean, not pushed; D-23a-R1 manifest 681/681; snapshot 7ad7f97 release/ only, DECISIONS.md append-only (also carries the S-PW D-R10A1-SCOPE / D-EDITOR-WALK-1, R157R1-03); events table sites 71 -> 62 (ticket / post / profile only; Host editor unchanged); bundle diff PASS vs apk_d23ar1_32c8a25 (anon key + 40 Hermes stamp bytes only; Metro map byte-identical); device 27 rows (25 PASS, 1 FAIL, 1 NOTE): R157-01 Gorevli personal board + Host account / Host-team Yonetici Host board warm + cold, matrix 12/12; R157-06 hidden, 0 x 403; R157-02 deny-once banner + no re-ask, permanent -> App info; R157-03 pending / accepted (incl. personal Event) / revoked; R157-04 16.0 dp x 3 states x 2 APIs; R157-05 0 events reads post / ticket / profile / Event page; R157-07 warm + cold; R157-08 inline row PASS, x not kept across restart FAIL; R157-09 pill + NavChip 2 dp in / 6 dp out; regression 10/10. Findings P1 0 / P2 0 / P3 1 (R157R1-01 Kesfet nudge x not kept across a cold restart) / P4 6 (R157R1-02..07). Verdict PASS (proposed) -> D-23a-ACCEPT; 5 declared deviations; no emulator exit. D-R157R1-SCOPE appended to DECISIONS.md. Every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217c."
     }
   ],
   "delegated_decision_policy": {
@@ -304884,6 +304952,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "S-PW-R10a-1 (Web spw-r10 2458fedc, IMPLEMENTED · awaiting review 158; S-PW node pointer REVIEW-158); the accepted Web head, execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-20261117/TASK_RECORD_JF027_S_PW_R10A_1.md"
+    },
+    {
+      "at": "2026-11-17T23:41:20.000Z",
+      "previous": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
+      "current": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
+      "kind": "REVIEW_RECORDED",
+      "detail": "REVIEW-157-R1 recorded (d12-mobile d23a cf323465; REVIEWED_PASS · PASS (proposed; REVIEW-157-R1: P1 0 · P2 0 · P3 1 · P4 6; the nine R157 fixes hold on device incl. R157-01 warm + cold; one brief row fails: R157R1-01 the Kesfet nudge x does not survive a cold restart (P3 -> d23b, or D-23a-R2 if the Owner gates on it)) -> D-23a-ACCEPT (Mobile head = BUILD-42 head); node pointer D-23a-ACCEPT); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review157-r1-20261117/TASK_RECORD_JF027_REVIEW_157_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -324353,5 +324429,6 @@
   "updated_at_before_20261117_d_23a": "2026-11-17T03:04:54.000Z",
   "updated_at_before_20261117_review_157": "2026-11-17T13:12:40.000Z",
   "updated_at_before_20261117_d_23a_r1": "2026-11-17T17:16:25.000Z",
-  "updated_at_before_20261117_spwr10a1": "2026-11-17T20:08:32.000Z"
+  "updated_at_before_20261117_spwr10a1": "2026-11-17T20:08:32.000Z",
+  "updated_at_before_20261117_review_157_r1": "2026-11-17T21:33:53.000Z"
 }
