@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-16T21:37:41.000Z",
+  "updated_at": "2026-11-17T01:11:43.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35711,6 +35711,13 @@
           "status": "OPEN",
           "reason": "JF027-OPS-217c (0 sub-agents; step 0 P9-R16-ACCEPT written before): migration 217c of p9-r10 cd76a94d applied to staging otzfwilsiqrvbpcyahuv: backup A 2321b7a4…; dry run: local copy of the fresh staging dump (0 restore errors, 261 / 180): 217c attempt 1, commit window 618 ms, ACCESS EXCLUSIVE on the three notification tables only (0 auth / storage / events / tickets / orders); re-run \"already recorded\", REAPPLY changed 0; keys carried 1 of 41; suites 217c 87/87, build-41 replay 11/11, address sweep 9/9; anon leak check 2 (217b) -> 0 (217c); staging, apply_022s_migration.sh m217c once (HOSTED=0, role postgres, session pooler), 20:46:20.8Z - 20:46:28.6Z, attempt 1, 0 clean aborts / 0 deadlocks, wall 5,353 ms, commit window 4,010 ms; 0 client sessions waited on a lock; PREIMAGE_OK post-217b / POSTIMAGE_OK 34 functions; settings keys carried over 1 of 41; ledger 262 / 181 after #44; inventory diff vs the dry-run end 0; min_client_build NULL; grants 0 / 72 / 673 (list / counts explicit); push-dispatch v10 -> v11 from cd76a94d (5/5 files = cd76a94d; verify_jwt false); secret names 24 unchanged; reconcile job 9 calls the 217c receipt step (no cron change); NOTIF-1 re-test (iPhone build 41, staging, main allowlisted): (a) friend_request sent on the next cron slot with 2 Expo ticket ids, lock screen, receipt reconciled (iOS ok, android DeviceNotRegistered -> token inactive); (b) push_social off set on the phone -> settings_disabled, in-app row shown; (c) push_tickets_gifts off (mirrored from the old key) -> arrived; (d) BLOCKED at accept (no active Host Event with main on the team; build 41 cannot accept a team invitation; the event_team_invite itself pushed); push tap -> last screen, deterministic -> d23a; 0 deliveries to other accounts. S-DE-E -> DONE (Owner) · staging 217c · cd76a94d (functions d3f663e2 + push-dispatch v11 = cd76a94d; push allowlist; geocode google, city mode); AE scope staging line -> #217c; PRODUCTION NOT_APPLIED for migrations 121–217c.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-217c-20261116/TASK_RECORD_JF027_OPS_217c.md"
+        },
+        {
+          "at": "2026-11-17T01:11:43.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-REVIEW-153: independent review of D-22, Mobile d12-mobile d22 ea6dd8f0 (62f5529 + 10 commits; 0 sub-agents; own 217b stack Platform 1501940b = 87A6C654, own world w153, own APK C:/jfb/review153_ea6dd8f.apk 1280e3bb (own anon key; bundle diff PASS: own bundle reproduced 0 bytes off, token-swapped JS = implementer fd24ad0 bundle b9052acf except the 40 Hermes stamp bytes; implementer APK f0a2f9c2)). Proof: suite 1742/1742 (fresh clone of ea6dd8f, 134 files); tsc 0+0; ESLint per-file growth 0 (130 files); jf/no-literal-spacing level 2; locales 4/4 (6238 keys); fails-before implementer 40/40 fail on 62f5529 (module absent); reviewer 6 cases fail on 62f5529 by assertion / lint verdict and pass on the head: lint (B), gift non-giftable (B), seat start qty (B), board visibility from real 217b reads (B), cover note (W), autosave on background (W); static head = 62f5529 + 10, clean, unpushed; D-22 manifest 1189/1189; snapshots af801d8 / 74f1670 release/ only; DECISIONS append-only; subagent sets disjoint, one author; tokens 16/12/8/12/16/20; literal horizontal spacing outside the allow-list 0; device Owner observation not reproduced (both personas); grid 12 screens x (36L, 36D, 31L) - R153-01 Gorevlerim chips 0 dp, R153-02 Host rows 24 dp; seat map e2e + 44 dp hit target + limit 4 + expiry (client mixed state R153-04) + fps 58-61 API 36; gift e2e + refusals + old QR TICKET_NOT_FOUND + seated keeps seat; boards personal / Host / whole board / notice / ROLE_LIMIT, stranger no invite (R153-05); create venue read-only / 4 lines / autosave + kill / video frame note; six 216a areas on and off; sign-out others; cold swipe API 36 best 5/10 (R153-06); server OBS-D22-SRV-1..4 reproduced (217c); SRV-3 client workaround no misroute; build-41 replay 11/11 on a copy of the own 217b chain. Findings P1 0 / P2 0 / P3 6 / P4 9 (R153-01..15); OQ-R153-1..5. Verdict PASS (proposed) -> D-22-ACCEPT (Owner); 8 declared deviations; OBS-R153-GPU-1 (API 36 exited once, restarted per D-DEVICE-GPU-2; API 31 0); the Owner observation (Gorevlerim flat list) not reproduced on D-22. D-R153-SCOPE appended to DECISIONS.md. Every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217b.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review153-20261116/TASK_RECORD_JF027_REVIEW_153.md"
         }
       ],
       "execution_subgates": [
@@ -81335,6 +81342,68 @@
           "verdict_leaf": "the review verdict PASS stays as the reviewer wrote it; the Owner routing is this key",
           "recorded_by": "JF027-OPS-217c step 0"
         }
+      },
+      "review_153_20261117_review_153": {
+        "at": "2026-11-17T01:11:43.000Z",
+        "date": "2026-11-17",
+        "packet": "JF027-REVIEW-153 (REVIEW track, independent, Mobile; review of D-22 on an own 217b stack; the D-22-ACCEPT gate)",
+        "node": "REVIEW +review-153",
+        "status": "VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE · PASS (proposed; REVIEW-153: P1 0 · P2 0 · P3 6 · P4 9; D-22 layout grid / seat map / gift / boards / create / 216a on + off verified on an own 217b stack; R153-01 Gorevlerim chips at 0 dp, R153-06 cold swipe API 36 below 8/10 in this world -> DEVICE-CHECK-1; the Owner observation (Gorevlerim flat list) not reproduced on D-22)",
+        "pointer": "D-22-ACCEPT",
+        "reviewer": "one AI reviewer, 0 sub-agents, not the author of D-22 (D-SESSION-ROLE-1)",
+        "brief": "C:/dev/jf-briefs/REVIEW-153.md (sha256 1C8E68CEF50ABABF24B8EC18183518E892E8B2CF692839045D558AD59F85DF67)",
+        "rulings": "D-UNATTENDED-1; D-SESSION-ROLE-1; D-MACHINE-IDLE-4; D-DEVICE-GPU-1/-2; D-WORLD-1; D-EVIDENCE-PII-2; D-STACK-SECRETS-1; D-FIXTURE-1; D-SUBAGENT-LIMIT-2; D-R153-SCOPE (brief; appended to DECISIONS.md by this write); P9-R15-ACCEPT (217b stack 1501940b); D-LAYOUT-1; D-SEATMAP-VISUAL-1; D-GIFT-1; D-TASKS-7; D-TEAM-SEARCH-1; D-VENUE-ADDRESS-1; D-CONTENT-1; D-COVER-1; D-PHOTO-VIS-1; D-EVENT-MANAGER-1; D-VOTING-AFTER-END-1; D-PUBLISH-TASKS-1; D-COMMENTS-1; D-HELPERS-ACCESS-1; D-AUTH-SIGNOUT-1",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d22",
+          "base": "62f5529 (the D-21-ACCEPT head)",
+          "head": "ea6dd8f09896dacc7b5f303de3f0bc1d8b31ddc4",
+          "commits": [
+            "D22-B-SEATMAP b54ccf53d25a153923828e24f3b4ad3b5fe5abab",
+            "D22-CDEF-1 1184fbc323460db86b095407304000a2daa0540a",
+            "D22-A-LAYOUT 2e06c69dbfd81617c5ac495e8ee936cfdc4da751",
+            "D22-E-CONTENT b4e52d399baabc42949353b3c42ac17a170a3b8c",
+            "D22-DEVICE-FIX-1 caa53052638161d0b598fd86c1a855b4b2911b3e",
+            "D22-DEVICE-FIX-2 47af2cbc8ca5a88cd65fde4884a9d70059bb4f5c",
+            "D22-G-CLEANUP d19754ccb9bcd02058b75cd9e20fdb015dcdf53b",
+            "D22-DEVICE-FIX-3 9e2775a63520478c764ee6c61c7f992dcf924063",
+            "D22-DEVICE-FIX-3b fd24ad02ef79bd9ddbf9ceea560aea72e18fcd8e",
+            "D22-G-LINT ea6dd8f09896dacc7b5f303de3f0bc1d8b31ddc4"
+          ],
+          "pushed": false,
+          "history_rewrite": "none"
+        },
+        "platform": "none changed (own r153-* stack: Platform 1501940b, 217b pin 87A6C654 EQUAL, chain #45..#224 180/0/0, world w153 + test-accounts seed x2 (idempotent) + plants logs/PLANTS_R153.txt with each fixture flags; removed with volumes; staging / production never targeted)",
+        "proof": {
+          "own_apk": "C:/jfb/review153_ea6dd8f.apk 1280e3bb (own anon key; bundle diff PASS: own bundle reproduced 0 bytes off, token-swapped JS = implementer fd24ad0 bundle b9052acf except the 40 Hermes stamp bytes; implementer APK f0a2f9c2)",
+          "suite": "1742/1742 (fresh clone of ea6dd8f, 134 files); tsc 0+0; ESLint per-file growth 0 (130 files); jf/no-literal-spacing level 2; locales 4/4 (6238 keys)",
+          "fails_before": "implementer 40/40 fail on 62f5529 (module absent); reviewer 6 cases fail on 62f5529 by assertion / lint verdict and pass on the head: lint (B), gift non-giftable (B), seat start qty (B), board visibility from real 217b reads (B), cover note (W), autosave on background (W)",
+          "static": "head = 62f5529 + 10, clean, unpushed; D-22 manifest 1189/1189; snapshots af801d8 / 74f1670 release/ only; DECISIONS append-only; subagent sets disjoint, one author; tokens 16/12/8/12/16/20; literal horizontal spacing outside the allow-list 0",
+          "device_rows": "Owner observation not reproduced (both personas); grid 12 screens x (36L, 36D, 31L) - R153-01 Gorevlerim chips 0 dp, R153-02 Host rows 24 dp; seat map e2e + 44 dp hit target + limit 4 + expiry (client mixed state R153-04) + fps 58-61 API 36; gift e2e + refusals + old QR TICKET_NOT_FOUND + seated keeps seat; boards personal / Host / whole board / notice / ROLE_LIMIT, stranger no invite (R153-05); create venue read-only / 4 lines / autosave + kill / video frame note; six 216a areas on and off; sign-out others; cold swipe API 36 best 5/10 (R153-06)",
+          "server_obs": "OBS-D22-SRV-1..4 reproduced (217c); SRV-3 client workaround no misroute",
+          "replay": "build-41 replay 11/11 on a copy of the own 217b chain",
+          "findings": "P1 0 / P2 0 / P3 6 / P4 9 (R153-01..15); OQ-R153-1..5"
+        },
+        "dependencies_added": "none",
+        "open_questions": [
+          "OQ-R153-1",
+          "OQ-R153-2",
+          "OQ-R153-3",
+          "OQ-R153-4",
+          "OQ-R153-5"
+        ],
+        "declared_deviations": 8,
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review153-20261116/TASK_RECORD_JF027_REVIEW_153.md",
+        "record_sha256": "AC30B0BB164F70376454E5C2E68F7D299D72611BF08D50CDD8EA7AC0B0A1CF74",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review153-20261116/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "D-22 -> REVIEW-153 PASS (proposed) -> D-22-ACCEPT (Owner) -> d23a -> BUILD-42 inputs + DEVICE-CHECK-1 sheet",
+        "findings": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review153-20261116/FINDINGS_153.md",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED (the Owner issues D-22-ACCEPT)",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-217b"
       }
     },
     {
@@ -167125,6 +167194,16 @@
       "change_request": "none",
       "authority": "OWNER (P9-R16-ACCEPT, via the OPS-217c brief) + OPERATOR (OPS-217c; 0 sub-agents)",
       "reason": "JF027-OPS-217c (0 sub-agents; step 0 P9-R16-ACCEPT written before): migration 217c of p9-r10 cd76a94d applied to staging otzfwilsiqrvbpcyahuv: backup A 2321b7a4…; dry run: local copy of the fresh staging dump (0 restore errors, 261 / 180): 217c attempt 1, commit window 618 ms, ACCESS EXCLUSIVE on the three notification tables only (0 auth / storage / events / tickets / orders); re-run \"already recorded\", REAPPLY changed 0; keys carried 1 of 41; suites 217c 87/87, build-41 replay 11/11, address sweep 9/9; anon leak check 2 (217b) -> 0 (217c); staging, apply_022s_migration.sh m217c once (HOSTED=0, role postgres, session pooler), 20:46:20.8Z - 20:46:28.6Z, attempt 1, 0 clean aborts / 0 deadlocks, wall 5,353 ms, commit window 4,010 ms; 0 client sessions waited on a lock; PREIMAGE_OK post-217b / POSTIMAGE_OK 34 functions; settings keys carried over 1 of 41; ledger 262 / 181 after #44; inventory diff vs the dry-run end 0; min_client_build NULL; grants 0 / 72 / 673 (list / counts explicit); push-dispatch v10 -> v11 from cd76a94d (5/5 files = cd76a94d; verify_jwt false); secret names 24 unchanged; reconcile job 9 calls the 217c receipt step (no cron change); NOTIF-1 re-test (iPhone build 41, staging, main allowlisted): (a) friend_request sent on the next cron slot with 2 Expo ticket ids, lock screen, receipt reconciled (iOS ok, android DeviceNotRegistered -> token inactive); (b) push_social off set on the phone -> settings_disabled, in-app row shown; (c) push_tickets_gifts off (mirrored from the old key) -> arrived; (d) BLOCKED at accept (no active Host Event with main on the team; build 41 cannot accept a team invitation; the event_team_invite itself pushed); push tap -> last screen, deterministic -> d23a; 0 deliveries to other accounts. S-DE-E -> DONE (Owner) · staging 217c · cd76a94d (functions d3f663e2 + push-dispatch v11 = cd76a94d; push allowlist; geocode google, city mode); AE scope staging line -> #217c; PRODUCTION NOT_APPLIED for migrations 121–217c."
+    },
+    {
+      "at": "2026-11-17T01:11:43.000Z",
+      "kind": "JF027_REVIEW_153_PASS",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "INDEPENDENT REVIEWER (REVIEW-153 brief; 0 sub-agents)",
+      "reason": "JF027-REVIEW-153: independent review of D-22, Mobile d12-mobile d22 ea6dd8f0 (62f5529 + 10 commits; 0 sub-agents; own 217b stack Platform 1501940b = 87A6C654, own world w153, own APK C:/jfb/review153_ea6dd8f.apk 1280e3bb (own anon key; bundle diff PASS: own bundle reproduced 0 bytes off, token-swapped JS = implementer fd24ad0 bundle b9052acf except the 40 Hermes stamp bytes; implementer APK f0a2f9c2)). Proof: suite 1742/1742 (fresh clone of ea6dd8f, 134 files); tsc 0+0; ESLint per-file growth 0 (130 files); jf/no-literal-spacing level 2; locales 4/4 (6238 keys); fails-before implementer 40/40 fail on 62f5529 (module absent); reviewer 6 cases fail on 62f5529 by assertion / lint verdict and pass on the head: lint (B), gift non-giftable (B), seat start qty (B), board visibility from real 217b reads (B), cover note (W), autosave on background (W); static head = 62f5529 + 10, clean, unpushed; D-22 manifest 1189/1189; snapshots af801d8 / 74f1670 release/ only; DECISIONS append-only; subagent sets disjoint, one author; tokens 16/12/8/12/16/20; literal horizontal spacing outside the allow-list 0; device Owner observation not reproduced (both personas); grid 12 screens x (36L, 36D, 31L) - R153-01 Gorevlerim chips 0 dp, R153-02 Host rows 24 dp; seat map e2e + 44 dp hit target + limit 4 + expiry (client mixed state R153-04) + fps 58-61 API 36; gift e2e + refusals + old QR TICKET_NOT_FOUND + seated keeps seat; boards personal / Host / whole board / notice / ROLE_LIMIT, stranger no invite (R153-05); create venue read-only / 4 lines / autosave + kill / video frame note; six 216a areas on and off; sign-out others; cold swipe API 36 best 5/10 (R153-06); server OBS-D22-SRV-1..4 reproduced (217c); SRV-3 client workaround no misroute; build-41 replay 11/11 on a copy of the own 217b chain. Findings P1 0 / P2 0 / P3 6 / P4 9 (R153-01..15); OQ-R153-1..5. Verdict PASS (proposed) -> D-22-ACCEPT (Owner); 8 declared deviations; OBS-R153-GPU-1 (API 36 exited once, restarted per D-DEVICE-GPU-2; API 31 0); the Owner observation (Gorevlerim flat list) not reproduced on D-22. D-R153-SCOPE appended to DECISIONS.md. Every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217b."
     }
   ],
   "delegated_decision_policy": {
@@ -304261,6 +304340,14 @@
       "kind": "OPS_RECORDED",
       "detail": "OPS-WEB-7 alias + preview -> 65ca0de; r9bc deployments deleted; production artefacts kept; S-PW node pointer S-PW-R10a-1; checkpoint and pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-7-20261116/TASK_RECORD_JF027_OPS_WEB_7.md"
+    },
+    {
+      "at": "2026-11-17T01:11:43.000Z",
+      "previous": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
+      "current": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
+      "kind": "REVIEW_RECORDED",
+      "detail": "REVIEW-153 recorded (d12-mobile d22 ea6dd8f0; VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE · PASS (proposed; REVIEW-153: P1 0 · P2 0 · P3 6 · P4 9; D-22 layout grid / seat map / gift / boards / create / 216a on + off verified on an own 217b stack; R153-01 Gorevlerim chips at 0 dp, R153-06 cold swipe API 36 below 8/10 in this world -> DEVICE-CHECK-1; the Owner observation (Gorevlerim flat list) not reproduced on D-22); node pointer D-22-ACCEPT); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review153-20261116/TASK_RECORD_JF027_REVIEW_153.md"
     }
   ],
   "next_checkpoint": {
@@ -323724,5 +323811,6 @@
   "updated_at_before_20261116_spwr9bcaccept": "2026-11-16T20:16:52.000Z",
   "updated_at_before_20261116_ops_217c_step0": "2026-11-16T20:26:15.000Z",
   "updated_at_before_20261116_opsweb7": "2026-11-16T20:30:52.000Z",
-  "updated_at_before_20261116_ops_217c": "2026-11-16T20:50:05.000Z"
+  "updated_at_before_20261116_ops_217c": "2026-11-16T20:50:05.000Z",
+  "updated_at_before_20261117_review_153": "2026-11-16T21:37:41.000Z"
 }
