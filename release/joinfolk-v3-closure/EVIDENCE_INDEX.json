@@ -88675,6 +88675,44 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "device rows on the reviewer APK (1280e3bb; bundle = the implementer bundle except the anon key + Hermes stamps) against an own 217b stack; API 31 on SwiftShader (fps NOT_MEASURABLE); cold swipe API 36 below 8/10 in this world (R153-06, cause not isolated); create screens light only; video upload not available locally"
+    },
+    {
+      "evidence_id": "EV-JF027-D-22-ACCEPT-20261117",
+      "class": "OWNER_ACCEPTANCE_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d23a-20261117/d-22-accept/TASK_RECORD_JF027_D22_ACCEPT.md",
+      "sha256": "34AB18E6F556C001DCEDE9B7EB94553232A8630464752CFFA8527A3B70455451",
+      "observed_at": "2026-11-17T03:04:54.000Z",
+      "status": "RECORDED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "d23a-20261117/scripts/step0_d23a.py (--dry-run first on a copy)",
+      "exit_code": 0,
+      "scope": "JF027-D-22-ACCEPT (Mobile d22 ea6dd8f)",
+      "verdict": "ACCEPTED (Owner)",
+      "files": {
+        "TASK_RECORD_JF027_D22_ACCEPT.md": "34AB18E6F556C001DCEDE9B7EB94553232A8630464752CFFA8527A3B70455451",
+        "D-22-ACCEPT.txt": "C0FABA19314E870FB7CBF6DB6DC8145DD931DE65B893AB36DB025BEAC683FD63"
+      },
+      "limitations": "records session; acceptance checks read, not rebuilt; PRODUCTION NOT_APPLIED for migrations 121–217c"
+    },
+    {
+      "evidence_id": "EV-JF027-D-23A-20261117",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d23a-20261117/TASK_RECORD_JF027_D23A.md",
+      "sha256": "7B9007E26D7A7751CB21DF0366C1060F52002FC8669D932B467B67741E0E7906",
+      "observed_at": "2026-11-17T13:12:40.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "d23a-20261117/scripts (ported from d22): stack/* (217c chain, secrets at runtime), world/* (plant_d23a.py, plant_viewer_d23a.sh), gateway, f.sh / dev_d21.py, pushtap_d23a.sh + pushtap_matrix_d23a.sh, nav_d23a.sh + nav2_d23a.sh, viewer2_d23a.sh, settings_d23a.sh, measure_d22.py + grid_specs_d23a.json + grid_d23a.sh, dark_d23a.sh, coldswipe_d21r2.sh, build_d21_apk.sh, eslint_delta_d21.mjs, scan_d22.py, surface_rows_d23a.py, step0_d23a.py, ledger_d23a.py",
+      "exit_code": 0,
+      "scope": "JF027-D-23a (Mobile d12-mobile d23a 5994369e = ea6dd8f + 20 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_D23A.md": "7B9007E26D7A7751CB21DF0366C1060F52002FC8669D932B467B67741E0E7906",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; 6 declared deviations in the record (4 sub-agents <= 3 at a time; intermediate commits not all green; stage F commits used by device fixes; no real push (staging allowlist = the Owner only); bundle diff release-vs-release; API 36 permission row on a clean session, true clean install on API 31); device rows in DEVICE_ROWS_D23A.txt against an own 217c stack, API 36 (-feature -Vulkan, SwiftShader after 3 freezes) + API 31 (SwiftShader); iOS not run; PRODUCTION NOT_APPLIED for migrations 121-217c"
     }
   ],
   "source_references": [
@@ -89167,7 +89205,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
-  "updated_at": "2026-11-17T01:11:43.000Z",
+  "updated_at": "2026-11-17T13:12:40.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89735,5 +89773,7 @@
   "execution_checkpoint_before_20261116_review155": "JF027_P9_R16_IMPLEMENTED_REVIEW_155_NEXT_P_cd76a94d",
   "updated_at_before_20261116_opsweb7": "2026-11-16T20:16:52.000Z",
   "updated_at_before_20261116_ops_217c": "2026-11-16T20:50:05.000Z",
-  "updated_at_before_20261117_review_153": "2026-11-16T21:37:41.000Z"
+  "updated_at_before_20261117_review_153": "2026-11-16T21:37:41.000Z",
+  "updated_at_before_20261117_d22_accept": "2026-11-17T01:11:43.000Z",
+  "updated_at_before_20261117_d_23a": "2026-11-17T03:04:54.000Z"
 }
