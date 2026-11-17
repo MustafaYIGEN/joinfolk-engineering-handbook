@@ -88752,6 +88752,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; 6 declared deviations in the record (rig hand edits; the DEVICE-FIX-1 slop band behaviour-neutral (a mismeasurement, corrected); permanent denial by pm flags; API 31 parity partial; final APK 32c8a25 = head minus a test line; media blobs not planted); no real push (injected local notifications with the 217c field set); device rows in DEVICE_ROWS_D23AR1.txt against an own 217c stack, API 36 (-feature -Vulkan) + API 31 (SwiftShader); iOS not run; PRODUCTION NOT_APPLIED for migrations 121-217c"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R10A-1-20261117",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-20261117/TASK_RECORD_JF027_S_PW_R10A_1.md",
+      "sha256": "6005FF9D62BCEC5416FE09A189C229156ED6DD5FCF829D24D4CC06A4EAE34DE9",
+      "observed_at": "2026-11-17T21:33:53.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "dashboard: tsc -p / tsc -b / vite build spw + staging + production (scripts/build_r10a.sh) / node --test (JOINFOLK_PLATFORM_RELEASE_ROOT) / vitest; web: tsc / build / npm test; fails-before on a worktree of 65ca0de; scripts/driver_r10a.mjs + walk/*.js (staging 217c, R10A-* writes only; playwright-core + system Chrome); r10a_lighthouse_live.mjs, r10a_cls_diag.mjs, r10a_cls_sources.mjs; har_summary_r10a.py; cf.sh pages deploy --branch r10a (joinfolk-web-preview); merge_r10.py + keys_r10a-*.json; commit_r10a.py; surface_rows_r10a.py; decisions_r10a1.py; ledger_spwr10a1.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R10a-1 (Web spw-r10 2458fedc = 65ca0de9 + 20 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R10A_1.md": "6005FF9D62BCEC5416FE09A189C229156ED6DD5FCF829D24D4CC06A4EAE34DE9",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Satisa kapali in existing fields (no 217c flag; reopen = defaults); colours exact for the plan types only (no created_at in the types read); the app band order (M3); the server label keeps Sira A on single-row blocks (SN-1); /e/<uuid> 301 waits for the slug in a by-id read (218); personal desktop Lighthouse -11 (placeholder swap); staging rows hold production Storage URLs",
+      "production": "PRODUCTION NOT_APPLIED for migrations 121–217c"
     }
   ],
   "source_references": [
@@ -89244,7 +89264,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
-  "updated_at": "2026-11-17T20:08:32.000Z",
+  "updated_at": "2026-11-17T21:33:53.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89816,5 +89836,6 @@
   "updated_at_before_20261117_d22_accept": "2026-11-17T01:11:43.000Z",
   "updated_at_before_20261117_d_23a": "2026-11-17T03:04:54.000Z",
   "updated_at_before_20261117_review_157": "2026-11-17T13:12:40.000Z",
-  "updated_at_before_20261117_d_23a_r1": "2026-11-17T17:16:25.000Z"
+  "updated_at_before_20261117_d_23a_r1": "2026-11-17T17:16:25.000Z",
+  "updated_at_before_20261117_spwr10a1": "2026-11-17T20:08:32.000Z"
 }

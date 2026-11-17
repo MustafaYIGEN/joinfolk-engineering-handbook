@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-17T20:08:32.000Z",
+  "updated_at": "2026-11-17T21:33:53.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35746,6 +35746,13 @@
           "status": "OPEN",
           "reason": "JF027-D-23a-R1: the REVIEW-157 repairs (D-R157-RATINGS: R157-01..09; D-FAILS-BEFORE-1), d12-mobile d23a cf323465 (5994369 + 4 commits of <= 6, not pushed; 0 sub-agents; one fresh AI implementer session (never a REVIEW-157 session) wrote the code, ran the suite, every device row and the ledger; own local stack Platform cd76a94d = 217c). Proof (counted once): fixes 01 R157-01 push persona from the user's own access (the 217c targetPersona hint ignored without Host access) · 02 R157-06 suggest_me row hidden (no 217c read; 218) · 03 R157-02 OS denial -> banner + 7-day quiet · 04 R157-03 invitation card state (open list + get_my_event_roles_v1) · 05 R157-04 Yönetim pill block one gutter owner · 06 R157-05 post / ticket / profile on get_public_event_v2 / get_public_person_surface_v1 · 07 R157-07 legacy host link rewritten before routing · 08 R157-08 Keşfet nudge = header row under the segment, dismissible · 09 R157-09 NavChip / pills hitSlop to 44; fails-before 9 / 9 by assertion on 5994369 (0 module-missing; proof/FAILSBEFORE_D23AR1.txt); device rows 17 (14 PASS, 1 FAIL-FIXED INV36-STATES-1 personal Event -> DEVICE-FIX-1, 1 FAIL voided by its correction NOTE HITSLOP36-PILL-1); push tap matrix 12/12 warm + cold incl. the Görevli task with the 217c field set + Host account 2; RPC log 0 events reads on post / ticket / profile; Keşfet 390 dp nudge row above the first cards; Yönetim 16.0 dp in every pill state (36 + 31); legacy link -> organizer page warm + cold; permission deny-once banner + no re-ask, permanent -> App info; hitSlop measured (pill 36 dp + 4 dp, NavChip 34 dp + 5 dp); suite 1825 / 1825 at cf32346, tsc 0 + 0; ESLint per-file growth 0 (26 files); locales 4/4, 6328 keys each; replay build-41 11 / 11 on a disposable copy of the 217c chain. both AVDs stopped, gateway down, d23r1-* containers + volume + network removed (0 / 0 / 0). Final APK C:/jfb/apk_d23ar1_32c8a25.apk (sha256 88e00ee65e6b497a3972b190bbb09fe8afb06fcd5b28b1a73dd0c44de31f6da8; the head cf32346 adds one test-file line). 6 declared deviations, OQ-D23AR1-1..6. New node D +d-23a-r1, IMPLEMENTED · D-23a-R1 (REVIEW-157 repairs R157-01..09: push persona from own access, suggest_me row hidden, OS-denial banner + 7-day quiet, invitation card state, Yönetim inset, viewer ruled reads, legacy host link, Keşfet nudge row, hitSlop) on an own 217c stack · awaiting REVIEW-157-R1, pointer REVIEW-157-R1; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217c.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d23a-r1-20261117/TASK_RECORD_JF027_D23A_R1.md"
+        },
+        {
+          "at": "2026-11-17T21:33:53.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "S-PW-R10a-1 implemented (D-R10A1-SCOPE + D-EDITOR-WALK-1; Web spw-r10 2458fedc = 65ca0de9 + 20 commits of 22, not pushed; 3 code-only subagents (D-SUBAGENT-LIMIT-2); staging 217c; code / tests only beside the D-23a-R1 emulator packet, walks after its gate): the seat-map editor launch slice (full-screen route, one Plani ac, 8-tool rail, marquee, Koltuk sec + action bar, seat numbers / labels, aligned split, orthogonal resize, corridor clipped, unique names, row-eating cut refused, colour = server colour_index, Satisa kapali in existing fields, template read-only + re-apply confirm, three paint levels, types in step 5, buyer preview = plan types, plan delete, published-plan switch warning) + R156-01..06 + 217c binds + Ops tiles TR + D-TEAM-DRAFT-1; walk repairs x6. Tests: node 699/699, vitest 1454/0/11, web 255/0/1; fails-before by assertion on 65ca0de (page 22/22, tools 14/17, render+data 13/15, nonedit 7/7, web 9/13). Five EDITOR-UX-2 venues re-run: built as briefed 5/5, silently wrong 0 (W1 32 / W2 27 / W3 27 / W4 36 / W5 36 actions; refusals 0 / 0 / 0 / 0 / 2 by design); colour parity 4/4; Lighthouse live desktop 96 / 88 / 100, mobile 88 / 81 / 95 (personal desktop -11, cause named, DEV-R10A1-4); HAR retired 0 / third-party 0 / production answered 0; R10A-* cleaned; signed out; servers stopped; S-PW node IMPLEMENTED · awaiting review 158, pointer REVIEW-158; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217c.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-20261117/TASK_RECORD_JF027_S_PW_R10A_1.md"
         }
       ],
       "execution_subgates": [
@@ -56347,9 +56354,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7",
-        "status": "DONE · OPS-WEB-7: editor-v2 alias (af7ca67d) + preview.join-folk.com (4661c218) = 65ca0de (staging, VITE_SERVER_216A on, map functions, robots); r9bc branch deployments deleted; production-mode artefacts kept for Packet C (not deployed); app.join-folk.com unchanged (d591e4e9); next: S-PW-R10a-1",
-        "pointer": "S-PW-R10a-1",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1",
+        "status": "IMPLEMENTED · awaiting review 158",
+        "pointer": "REVIEW-158",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -57783,7 +57790,18 @@
         },
         "node_before_20261116_opsweb7": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept",
         "status_before_20261116_opsweb7": "ACCEPTED (Owner) · 65ca0de",
-        "pointer_before_20261116_opsweb7": "OPS-WEB-7"
+        "pointer_before_20261116_opsweb7": "OPS-WEB-7",
+        "node_before_20261117_spwr10a1": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7",
+        "status_before_20261117_spwr10a1": "DONE · OPS-WEB-7: editor-v2 alias (af7ca67d) + preview.join-folk.com (4661c218) = 65ca0de (staging, VITE_SERVER_216A on, map functions, robots); r9bc branch deployments deleted; production-mode artefacts kept for Packet C (not deployed); app.join-folk.com unchanged (d591e4e9); next: S-PW-R10a-1",
+        "pointer_before_20261117_spwr10a1": "S-PW-R10a-1",
+        "implemented_in_spwr10a_1_20261117_spwr10a1": {
+          "at": "2026-11-17T21:33:53.000Z",
+          "web_head": "2458fedc3bb24072503158c94db45101a29a317d",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-20261117/TASK_RECORD_JF027_S_PW_R10A_1.md",
+          "record_sha256": "6005FF9D62BCEC5416FE09A189C229156ED6DD5FCF829D24D4CC06A4EAE34DE9",
+          "next": "REVIEW-158",
+          "see": "spw_r10a_1_20261117_spwr10a1"
+        }
       },
       "p67_merge_20261022_p6_accept": {
         "node": "P67-MERGE +p67-merge +review-101 +p67-r1 +review-104 +p67-r2 +p67-accept",
@@ -81712,6 +81730,126 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-217c"
+      },
+      "spw_r10a_1_20261117_spwr10a1": {
+        "at": "2026-11-17T21:33:53.000Z",
+        "date": "2026-11-17",
+        "packet": "JF027-S-PW-R10a-1 (S-PW track, Web: seat-map editor launch slice D-EDITOR-UX-2 \"no wrong publish + basic comprehension\", R156 P3/P4, OPS-217c client binds, Ops tiles TR)",
+        "node": "+s-pw-r10a-1",
+        "implementer": "one AI session + 3 code-only subagents (D-SUBAGENT-LIMIT-2)",
+        "subagents": [
+          {
+            "id": "A",
+            "task": "editor tools: marquee / Koltuk sec / aligned split / orthogonal resize / corridor / cursors / canvas slots",
+            "files": "dashboard lib/seatmapV2/interaction.ts, tools.ts, pages/seatmap-v2/SeatmapCanvas.tsx, r10a-tools.test.ts"
+          },
+          {
+            "id": "B",
+            "task": "editor data / render: seat numbers + labels, closed areas, band rule, colour source, naming, row-eating check, seat label, readiness",
+            "files": "dashboard lib/seatmap-render/*, lib/seatmapV2/{categoryMap,readiness,naming,cutCheck,seatLabel,closedAreas}.ts + tests"
+          },
+          {
+            "id": "C",
+            "task": "non-editor: R156-01/02/05/06, 217c binds (follower count, /u counters + Vitrin + photos, sitemap), Ops tiles TR, web/.env.preview test dependency, D-TEAM-DRAFT-1",
+            "files": "web/**, dashboard board/shell/workspace css, OpsDashboardPage, opsMetrics.ts, EventTeamTab + tests"
+          }
+        ],
+        "brief": "C:/dev/jf-briefs/S-PW-R10a-1.md (sha256 D2681844BF1BEF07D4B02E720BAC91926B74739E415EE8B18F7574B315E239FB)",
+        "inputs": {
+          "findings": "EDITOR_UX_2_FINDINGS.md, EDITOR_UX_1_FINDINGS.md section 3, review156-20261116/FINDINGS_156.md",
+          "rulings": "RULINGS-20261116.md + RULINGS-20261116-EVENING.md (D-EDITOR-UX-2, D-EUX2-ANSWERS, D-R156-RATINGS), D-EDITOR-WALK-1, D-SEATMAP-VISUAL-1",
+          "ops": "ops-217c-20261116",
+          "contracts": "P9_SERVER_CONTRACTS section 217c",
+          "surface_map": "SURFACE_MAP_1.csv"
+        },
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/spw-web",
+          "branch": "spw-r10 (from 65ca0de)",
+          "base": "65ca0de97b67714abb93c4489d2722c1d3d24b7a",
+          "head": "2458fedc3bb24072503158c94db45101a29a317d",
+          "commits": [
+            "def1683c1e6c587d0ffc1beb42048e4b8c1ce8d2 SPWR10A1-TOOLS: Sta",
+            "1004a7c2c7e8eac4edee7cfe23aaabc5cf355c36 SPWR10A1-CANVAS: St",
+            "dfd5971fef9adbacf30542f664a6e63c5c1ce804 SPWR10A1-RENDER: St",
+            "7385dfb76cd3f3b6173ebb7f088b701f1bc153ce SPWR10A1-ROUTE: Sta",
+            "829e374b0b105dba0bef9444e91f4be05e4f5c5f SPWR10A1-WIZARD: St",
+            "85bf38604ebaf4e60d4c63140ae7a8616457f08c SPWR10A1-KEYS: Stag",
+            "7c8307a38381c2be05e334acd21402f43644866d SPWR10A1-NAMES-CUTS",
+            "58179698a7e75e3e6b451329a80405dd839e6c30 SPWR10A1-COLOURS: S",
+            "b541486aa111c168f6e8b3e0373e86e6cc220355 SPWR10A1-CLOSED: St",
+            "8b760b82ae5f9659fefd9ce49fbc6a1325b87c1b SPWR10A1-PANELS: St",
+            "f602a4522b18e041b46c4e213aecd67792f29411 SPWR10A1-PLANS: Sta",
+            "56bf8496c8444bad1cdafd0ef3e97fbfa024080b SPWR10A1-TICKETS-TA",
+            "591cbcb0cda2dac9170c540e2fa0cdf685640290 SPWR10A1-WEB-EDGE:",
+            "b66607900f2a72a2bf784a0f052161a2a4cfe3fd SPWR10A1-WEB-217C:",
+            "90aa8f901ba8e3e8b6e96ff42a558e85400edf3d SPWR10A1-DASH-NONED",
+            "68b3657822d18646ea550b74f1dbe7bb3f8e02d0 SPWR10A1-WEB-ENV: S",
+            "d1aee994fddc6a4efcbe149d4fc0ca274b181c5d SPWR10A1-TESTS: Sta",
+            "86a510c705e5fb3ed283eaf86b6c7378b35daabe SPWR10A1-CONTRACT:",
+            "e01843b61f93150a33fc3cc6cb04403cb35352c5 SPWR10A1-WALK-REPAI",
+            "2458fedc3bb24072503158c94db45101a29a317d SPWR10A1-PROOF: con"
+          ],
+          "pushed": false
+        },
+        "platform": "unchanged (binds 217c on staging)",
+        "mobile": "unchanged",
+        "machine_gate": "D-MACHINE-IDLE-4 as split by S-PW-R9b-b / R9b-c: code / tests / builds only while D-23a-R1 ran (19:07-21:07); walks after its record + 10 min without emulators (21:17)",
+        "surface_contract": "SURFACE_ROWS_R10A.csv (36 dashboard / web rows) + SURFACE_MAP_1.register_copy.csv; the register in C:/dev/jf-briefs not edited",
+        "bridge": {
+          "head": "2458fedc (+20)",
+          "stages": "A tools (6) / B data + safety (6, incl. C) / C buyer preview (in A3 / A5 / B4) / D non-editor (4) / E tests + contract (2) / walk repairs (1) / proof (1)",
+          "subagents": "3 (A tools, B data / render, C non-editor)",
+          "fails_before": "by assertion on 65ca0de: r10a-page 22/22, r10a-tools 14/17, r10a-render + r10a-data 13/15, spwr10a-nonedit 7/7, web spwr10a-public 9/13",
+          "five_venue_rerun": "W1 32/0, W2 27/0, W3 27/0, W4 36/0, W5 36/2 (row aisles refused by design); built as briefed 5/5; silently wrong 0; heuristic self-score 16/20",
+          "fidelity": "f1-f5 x 1280 light / 390 dark + server labels; open M1 / M9 by ruling, M3 (app band order), M8 (server label, SN-1)",
+          "r156": "-01 301 behind the slug (no 217c by-id read carries it: 218), -02 44 px hit areas, -03 not reproducible on 217c (unit-tested), -05 prefetch, -06 2 preconnects (plain + CORS)",
+          "217c_binds": "follower count 2, /u counters + Vitrin + 3 Events (repair 6), sitemap walk on production hosts (unit-tested), info blocks",
+          "lighthouse": "live interleaved x3 (personal x5), before preview.join-folk.com (65ca0de) / after branch alias r10a: desktop 96->96, 99->88, 100->100; mobile 90->88, 84->81, 94->95",
+          "har": "retired 0, third-party 0, production answered 0 (317 production Storage URLs in staging rows aborted)",
+          "commits": "20/22"
+        },
+        "proof": {
+          "dashboard": "tsc -p 0; tsc -b 0; vite build spw / staging / production 0; node 699/699; vitest 1454 / 0 / 11",
+          "web": "tsc 0; build 0; tests 255 / 0 (+1 skip)",
+          "walks": "scripts/driver_r10a.mjs + walk/*.js (w1a-c, w1d, w2, w2b, w3, w3b, w4, w4b, w4c, w5, w5b, tpl, ops, taps, pub, pubui, cleanup, bin, signout); verify.js, fidelity.js",
+          "staging_writes": "R10A-* only: Event R10A-Mekanlar (binned), 7 layouts (deleted, one through the new Sil), 8 ticket types (deleted)",
+          "deploy": "joinfolk-web-preview branch r10a only (70c754fa, 3efb0bb5); preview.join-folk.com and every production project unchanged",
+          "incident": "DEV-R10A1-7: the base-worktree removal emptied spw-web dashboard/web node_modules (junctions); npm ci restored; suites identical",
+          "end_state": "servers stopped, sessions signed out (local), raw HARs / states deleted"
+        },
+        "allow_list_diff": "+ delete_layout_v2 (write) (255 -> 256)",
+        "decisions_recorded": [
+          "D-R10A1-SCOPE",
+          "D-EDITOR-WALK-1"
+        ],
+        "open_questions": [
+          "OQ-SPWR10A1-1",
+          "OQ-SPWR10A1-2",
+          "OQ-SPWR10A1-3",
+          "OQ-SPWR10A1-4",
+          "OQ-SPWR10A1-5",
+          "OQ-SPWR10A1-6",
+          "OQ-SPWR10A1-7"
+        ],
+        "declared_deviations": [
+          "DEV-R10A1-1",
+          "DEV-R10A1-2",
+          "DEV-R10A1-3",
+          "DEV-R10A1-4",
+          "DEV-R10A1-5",
+          "DEV-R10A1-6",
+          "DEV-R10A1-7"
+        ],
+        "pointer_note": "track and global pointers unchanged (D-LEDGER-POINTERS-1); the S-PW node carries its own pointer",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-20261117/TASK_RECORD_JF027_S_PW_R10A_1.md",
+        "record_sha256": "6005FF9D62BCEC5416FE09A189C229156ED6DD5FCF829D24D4CC06A4EAE34DE9",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-20261117/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "REVIEW-158 next (reviews 2458fedc)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–217c"
       }
     },
     {
@@ -167552,6 +167690,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-23a-R1 brief; 0 sub-agents)",
       "reason": "JF027-D-23a-R1: the REVIEW-157 repairs (D-R157-RATINGS: R157-01..09; D-FAILS-BEFORE-1), d12-mobile d23a cf323465 (5994369 + 4 commits of <= 6, not pushed; 0 sub-agents; one fresh AI implementer session (never a REVIEW-157 session) wrote the code, ran the suite, every device row and the ledger; own local stack Platform cd76a94d = 217c). Proof (counted once): fixes 01 R157-01 push persona from the user's own access (the 217c targetPersona hint ignored without Host access) · 02 R157-06 suggest_me row hidden (no 217c read; 218) · 03 R157-02 OS denial -> banner + 7-day quiet · 04 R157-03 invitation card state (open list + get_my_event_roles_v1) · 05 R157-04 Yönetim pill block one gutter owner · 06 R157-05 post / ticket / profile on get_public_event_v2 / get_public_person_surface_v1 · 07 R157-07 legacy host link rewritten before routing · 08 R157-08 Keşfet nudge = header row under the segment, dismissible · 09 R157-09 NavChip / pills hitSlop to 44; fails-before 9 / 9 by assertion on 5994369 (0 module-missing; proof/FAILSBEFORE_D23AR1.txt); device rows 17 (14 PASS, 1 FAIL-FIXED INV36-STATES-1 personal Event -> DEVICE-FIX-1, 1 FAIL voided by its correction NOTE HITSLOP36-PILL-1); push tap matrix 12/12 warm + cold incl. the Görevli task with the 217c field set + Host account 2; RPC log 0 events reads on post / ticket / profile; Keşfet 390 dp nudge row above the first cards; Yönetim 16.0 dp in every pill state (36 + 31); legacy link -> organizer page warm + cold; permission deny-once banner + no re-ask, permanent -> App info; hitSlop measured (pill 36 dp + 4 dp, NavChip 34 dp + 5 dp); suite 1825 / 1825 at cf32346, tsc 0 + 0; ESLint per-file growth 0 (26 files); locales 4/4, 6328 keys each; replay build-41 11 / 11 on a disposable copy of the 217c chain. both AVDs stopped, gateway down, d23r1-* containers + volume + network removed (0 / 0 / 0). Final APK C:/jfb/apk_d23ar1_32c8a25.apk (sha256 88e00ee65e6b497a3972b190bbb09fe8afb06fcd5b28b1a73dd0c44de31f6da8; the head cf32346 adds one test-file line). 6 declared deviations, OQ-D23AR1-1..6. New node D +d-23a-r1, IMPLEMENTED · D-23a-R1 (REVIEW-157 repairs R157-01..09: push persona from own access, suggest_me row hidden, OS-denial banner + 7-day quiet, invitation card state, Yönetim inset, viewer ruled reads, legacy host link, Keşfet nudge row, hitSlop) on an own 217c stack · awaiting REVIEW-157-R1, pointer REVIEW-157-R1; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217c."
+    },
+    {
+      "at": "2026-11-17T21:33:53.000Z",
+      "kind": "JF027_SPW_R10A_1_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-PW-R10a-1 brief 2026-11-17; 3 code-only subagents)",
+      "reason": "S-PW-R10a-1 implemented (D-R10A1-SCOPE + D-EDITOR-WALK-1; Web spw-r10 2458fedc = 65ca0de9 + 20 commits of 22, not pushed; 3 code-only subagents (D-SUBAGENT-LIMIT-2); staging 217c; code / tests only beside the D-23a-R1 emulator packet, walks after its gate): the seat-map editor launch slice (full-screen route, one Plani ac, 8-tool rail, marquee, Koltuk sec + action bar, seat numbers / labels, aligned split, orthogonal resize, corridor clipped, unique names, row-eating cut refused, colour = server colour_index, Satisa kapali in existing fields, template read-only + re-apply confirm, three paint levels, types in step 5, buyer preview = plan types, plan delete, published-plan switch warning) + R156-01..06 + 217c binds + Ops tiles TR + D-TEAM-DRAFT-1; walk repairs x6. Tests: node 699/699, vitest 1454/0/11, web 255/0/1; fails-before by assertion on 65ca0de (page 22/22, tools 14/17, render+data 13/15, nonedit 7/7, web 9/13). Five EDITOR-UX-2 venues re-run: built as briefed 5/5, silently wrong 0 (W1 32 / W2 27 / W3 27 / W4 36 / W5 36 actions; refusals 0 / 0 / 0 / 0 / 2 by design); colour parity 4/4; Lighthouse live desktop 96 / 88 / 100, mobile 88 / 81 / 95 (personal desktop -11, cause named, DEV-R10A1-4); HAR retired 0 / third-party 0 / production answered 0; R10A-* cleaned; signed out; servers stopped; S-PW node IMPLEMENTED · awaiting review 158, pointer REVIEW-158; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217c."
     }
   ],
   "delegated_decision_policy": {
@@ -304728,6 +304876,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "D-23a-R1 implemented (d12-mobile d23a cf323465; IMPLEMENTED · D-23a-R1 (REVIEW-157 repairs R157-01..09: push persona from own access, suggest_me row hidden, OS-denial banner + 7-day quiet, invitation card state, Yönetim inset, viewer ruled reads, legacy host link, Keşfet nudge row, hitSlop) on an own 217c stack · awaiting REVIEW-157-R1; node pointer REVIEW-157-R1); execution checkpoint, track pointers and every other node unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d23a-r1-20261117/TASK_RECORD_JF027_D23A_R1.md"
+    },
+    {
+      "at": "2026-11-17T21:33:53.000Z",
+      "previous": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
+      "current": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "S-PW-R10a-1 (Web spw-r10 2458fedc, IMPLEMENTED · awaiting review 158; S-PW node pointer REVIEW-158); the accepted Web head, execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-20261117/TASK_RECORD_JF027_S_PW_R10A_1.md"
     }
   ],
   "next_checkpoint": {
@@ -324196,5 +324352,6 @@
   "updated_at_before_20261117_d22_accept": "2026-11-17T01:11:43.000Z",
   "updated_at_before_20261117_d_23a": "2026-11-17T03:04:54.000Z",
   "updated_at_before_20261117_review_157": "2026-11-17T13:12:40.000Z",
-  "updated_at_before_20261117_d_23a_r1": "2026-11-17T17:16:25.000Z"
+  "updated_at_before_20261117_d_23a_r1": "2026-11-17T17:16:25.000Z",
+  "updated_at_before_20261117_spwr10a1": "2026-11-17T20:08:32.000Z"
 }
