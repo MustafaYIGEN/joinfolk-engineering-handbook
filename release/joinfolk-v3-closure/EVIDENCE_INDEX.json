@@ -88956,6 +88956,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "No Lighthouse (per brief); no emulator; inherited 158-R1 / 159 rows not re-run (D-R160-SCOPE); OQ-SPWR10R2-1 overlap case not exercised; PRODUCTION NOT_APPLIED for migrations 121–217c"
+    },
+    {
+      "evidence_id": "JF027-OPS-WEB-8-20261118",
+      "class": "OWNER_ACCEPTANCE_RECORD+PREVIEW_DEPLOY_STAGING+PRODUCTION_BUILD_ARTEFACT+POSTCHECKS+LIGHTHOUSE+PII_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-8-20261118/TASK_RECORD_JF027_OPS_WEB_8.md",
+      "sha256": "EEF0D11D43658251A5AE0FDC997C4E93E26385BE00ACE8C4CBED49DC68B367D1",
+      "observed_at": "2026-11-18T08:57:50.000Z",
+      "status": "DONE",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "append_rulings_opsweb8.py + rulings_sources.py; ledger_opsweb8_accept.py (dry run first); build_opsweb8.sh; bundle_checks.sh + make_artefacts.py; state.sh before/after; cf.sh pages deploy x2; smoke_curl.sh; semi_ids.mjs; probe_plans.mjs; postchecks_opsweb8.mjs semi / host / public; lighthouse_public.mjs; signout_global.mjs; pii_scan.py; ledger_opsweb8.py (dry run first)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-WEB-8 (Web spw-r10 9f331df; staging otzfwilsiqrvbpcyahuv; alias editor-v2 + preview.join-folk.com; artefacts for Packet C)",
+      "files": {
+        "TASK_RECORD_JF027_OPS_WEB_8.md": "EEF0D11D43658251A5AE0FDC997C4E93E26385BE00ACE8C4CBED49DC68B367D1",
+        "artefacts/dashboard-prod-9f331df.zip": "955e7c8a5c75a71ec48c0148e34adc477632807f6c664dd64414bdd716b90b6c",
+        "artefacts/web-prod-9f331df.zip": "7f92bcba04089f0b54d2a2aef993985646736b99c87cf64af98def5b2a9dca9c",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "/e/<uuid> 200 at 217c by design (218 adds the slug); editor rows on a Host-owned draft layout (no attached v2 plan on staging, DEV-OPSWEB8-2); semi_pro read-only; Lighthouse fetched production-Storage images (staging rows, OBS-OPSWEB7-2); PRODUCTION NOT_APPLIED for migrations 121–217c"
     }
   ],
   "source_references": [
@@ -89448,7 +89468,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
-  "updated_at": "2026-11-18T08:03:47.000Z",
+  "updated_at": "2026-11-18T08:57:50.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -90030,5 +90050,6 @@
   "updated_at_before_20261118_spwr9dr1": "2026-11-18T02:11:00.000Z",
   "updated_at_before_20261118_review158r1": "2026-11-18T02:40:13.000Z",
   "updated_at_before_20261118_spwr10r2": "2026-11-18T03:07:39.000Z",
-  "updated_at_before_20261118_review160": "2026-11-18T07:26:29.000Z"
+  "updated_at_before_20261118_review160": "2026-11-18T07:26:29.000Z",
+  "updated_at_before_20261118_opsweb8": "2026-11-18T08:03:47.000Z"
 }

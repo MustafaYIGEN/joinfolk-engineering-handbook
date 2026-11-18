@@ -10382,3 +10382,49 @@ Source: the D-23a-R1 brief `C:\dev\jf-briefs\D-23a-R1.md` (sha256 32CED7816267B9
 - Source: C:/dev/jf-briefs/REVIEW-160.md (SHA-256 D40C3CCB433AEB1E15C932AD6CFC1FF79610794A20ACFCAFBDA638AE199A3413), verbatim:
   > Owner rulings to record as **D-R160-SCOPE**: inherit everything 158-R1 and 159 passed (list); re-run only the R2 fix (with the 158-R1 scenario and every multi-object operation), the three R9d-R1 fixes, and a 6-row regression sample across both areas; the ledger string correction must be present and append-only; the hint-key switch by server version is verified on staging (217c → first key) and by a unit test for the ≥ 217d branch.
 - Applied by REVIEW-160: inherited the REVIEW-158-R1 and REVIEW-159 PASS rows R2 / R9d-R1 do not touch (listed in FINDINGS_160.md); re-ran the R2 fix with the 158-R1 scenario and every multi-object operation, the three R9d-R1 fixes and a 6-row regression sample; ledger string correction verified present and append-only; the hint-key switch verified on staging 217c (first key x4) and by unit tests for the >= 217d branch (implementer rows + OWN-6 through VITE_SERVER_217D=1). Verdict PASS. PRODUCTION NOT_APPLIED for migrations 121–217c.
+
+## S-PW-R10a-1-ACCEPT + S-PW-R9d-ACCEPT (Owner, 2026-11-18 09:25; Owner acceptance; S-PW track, Web; recorded 2026-11-18T08:33:35.000Z by JF027-OPS-WEB-8 step 0)
+
+- Source: the OPS-WEB-8 brief C:/dev/jf-briefs/OPS-WEB-8.md (SHA-256 F7B6723526D9164479F87A8EDC07511F868B40D4B7DBAEF70E6969530C0EE43A), section 0 "Record", verbatim (also in C:/dev/jf-briefs/RULINGS-20261116.md):
+  > **S-PW-R10a-1-ACCEPT + S-PW-R9d-ACCEPT (Owner, 2026-11-18 09:25)** — REVIEW-158 → R1 → R2 and REVIEW-159 → R1 closed by REVIEW-160 PASS (P1 0 · P2 0 · P3 0 · P4 2). Web accepted head **`65ca0de` → `9f331df`** (spw-r10 = 65ca0de + 35). Reviews and R9e start from `9f331df`. R160-01 (Kişisel alan header card vs PROFILE-KROKI) → R9e.
+- Web head: spw-web branch spw-r10 9f331dff19367091bff4f405d99a6f33133b94b8 (supersedes the S-PW-R9b-c accepted head 65ca0de; git counts 65ca0de + 38, the text says + 35: OBS-OPSWEB8-1). S-PW node -> ACCEPTED (Owner) · 9f331df, pointer OPS-WEB-8. G6, task statuses, track / global pointers unchanged. PRODUCTION NOT_APPLIED for migrations 121–217c.
+
+## D-23a-ACCEPT (Owner, 2026-11-18 00:50; Owner acceptance; D track, Mobile; recorded 2026-11-18T08:33:35.000Z by JF027-OPS-WEB-8 step 0)
+
+- Source: the OPS-WEB-8 brief C:/dev/jf-briefs/OPS-WEB-8.md (SHA-256 F7B6723526D9164479F87A8EDC07511F868B40D4B7DBAEF70E6969530C0EE43A), section 0, verbatim (also in C:/dev/jf-briefs/RULINGS-20261116.md):
+  > **D-23a-ACCEPT (Owner, 2026-11-18 00:50; Mobile head cf32346 = BUILD-42 head; R157R1-01 → d23b; OQ-R157R1-1: Event-only Yönetici → personal board)**
+- Mobile head cf32346572ba4c02563bd162093ae5168d997c97 = BUILD-42 head (supersedes the D-22 accepted head ea6dd8f); REVIEW-157-R1 PASS. New node D +d-23a-accept ACCEPTED, pointer DEVICE-CHECK-1 / BUILD-42. PRODUCTION NOT_APPLIED for migrations 121–217c.
+
+## D-DASH-STANDARD-1 (Owner, 2026-11-17 19:20; dashboard page templates; S-PW track; recorded 2026-11-18T08:33:35.000Z by JF027-OPS-WEB-8 step 0)
+
+- Source: C:/dev/jf-briefs/D-DASH-STANDARD-1.md (SHA-256 A2F2E92C59E2218064D2773190EFC1A6E066B1B13A7B38D156EEFCC6FDBB21F5), the whole file, verbatim (also in C:/dev/jf-briefs/RULINGS-20261116.md):
+  > # D-DASH-STANDARD-1 (Owner, 2026-11-17 19:20) — dashboard page templates (web). Reference: `DASH-STANDARD-KROKI.png`
+  >
+  > Every dashboard surface is one of three templates. A packet that touches a page states which template it applies; a review measures against it. No page invents a fourth layout.
+  >
+  > **T1 — List page** (Etkinlikler, Görevlerim, Üyeler, Mekânlar, Rezervasyonlar, Ops lists)
+  > - Header: title 22/700 + count 13 muted · right: one primary button. No KPI tiles on list pages (they belong to Genel bakış/Ops).
+  > - Toolbar, one row, 40 px controls: Search (≤ 360) · filter selects · Sort · **list/grid toggle** (remembered per user).
+  > - Status chips under the toolbar: counted, in-place filters (Yaklaşan · Taslak · Geçmiş · Arşiv for Events).
+  > - List: 72 px rows; poster 56×70 (radius 8); title 15/600 + meta 13 muted; status = **dot + text** (no badge); 1–2 numeric columns (katılımcı · koltuk · satış); ⋯ menu; row click opens the object.
+  > - Grid: 4 columns at 1280 / 2 at 768 / 1 at 390; image 150; same title/meta/status line.
+  > - Empty state: one sentence + one action.
+  >
+  > **T2 — Object page** (Event, Mekân, Üye, Ops user/Event)
+  > - "‹ List" link · **header band**: cover 72×90 · name 20/700 · meta line (type · place · status dot · readiness n/m) · right: "Herkese açık sayfa ↗" (new tab) + ⋯.
+  > - **Tabs** in one row = sections of this object. No sidebar sub-items, no chips as navigation, no anchor/tab mixes.
+  > - Content: left panels max 760; right rail 300 = **Hazırlık** checklist + short summary. Forms: 40 px fields, 12 px labels, Save bottom-right of its panel, LeaveGuard on every form.
+  >
+  > **T3 — Editor / workbench** (seat-map plan): full-bleed route under the Event (`/host/events/:id/plan/:layout`), "‹ Biletler & Plan", tools left, canvas centre, inspector right 300 (D-EDITOR-UX-2).
+  >
+  > **Common**: 16 px gutter; panel radius 16 / padding 16; row gap 8; section gap 16–24; one grey canvas (#F6F4F1), white panels, no card-in-card, no hero/slogan blocks; type scale 22/20/15/13/12; colour only on status dots, text links and the one primary button; dark/light tokens; sidebar: area → list → object → tab, no deeper level. Nouns per D-VENUES-IA-1; glossary strings only.
+  >
+  > **Routing**: Etkinlikler + Görevlerim + Üyeler + Mesajlar + Ayarlar to T1/T2 → **S-PW-R9e** (after R9d); Mekânlar → **R10b** on T1/T2 (DASH-IA-3 target structure); Ops → OPS-UX-1 (post-launch) on T1/T2.
+
+## "Also recorded today" (Owner, RULINGS-20261116-EVENING; recorded 2026-11-18T08:33:35.000Z by JF027-OPS-WEB-8 step 0)
+
+- Source: C:/dev/jf-briefs/RULINGS-20261116-EVENING.md (SHA-256 E9EBA8C09AC5BD8A606EFBF60DA84A8CB26E49E22C1D24E83356B12550B2BC6B), the paragraph verbatim (also in C:/dev/jf-briefs/RULINGS-20261116.md). Its other two remaining paragraphs (D-EUX2-ANSWERS, D-NAV-1 ADDENDUM ANSWERS) are already in this file (D-23a step 0).
+  > **Also recorded today (see earlier appends if missing):** D-SDE-E-3 (staging push = allowlist mode with the Owner's main account only, superseding D-SDE-E-2 "unset"; `NOTIFICATION_DELIVERY_MODE=allowlist` + `EXPO_ACCESS_TOKEN` stay set on staging; OPS-STAGING-HYGIENE-1 deletes device tokens of non-test accounts), D-NOTIF-SETTINGS-1 (seven categories; no in-app permission toggles), D-LIGHTHOUSE-2 (live staging: desktop ≥ 85 & LCP ≤ 2.5 s, mobile ≥ 70; reviews measure live), D-ROW-STATUS-1, D-EVENT-READ-1, D-FLAGS-1, D-SURFACE-1, D-LOCATIONS-BILLING-1, D-VENUES-IA-1 (DE "Location", ES "Local"; Event reservations only on the Event tab; Keşfet card = cover first; staff with `reservations` scope opens the venue Rezervasyonlar tab list-only; cover skippable at create; DASH-IA-3 OQ-6 one-liners in R9b-c), D-R154-RATINGS, D-R156-RATINGS, S-PW-R9b-b-ACCEPT (86b72f8), S-PW-R9b-c-ACCEPT (65ca0de).
+
+- Already in this file verbatim (recorded by earlier sessions; appended to C:/dev/jf-briefs/RULINGS-20261116.md by this step, not repeated here): D-EUX2-ANSWERS, D-NAV-1 ADDENDUM ANSWERS, D-R158-RATINGS (incl. D-EDITOR-CUT-1), D-R158R1-RATINGS (D-EDITOR-CUT-1 addendum), D-R159-RATINGS, D-PERSONAL-AREA-2, D-CAPACITY-2, D-22-ACCEPT, D-R153-RATINGS, D-22-ACCEPT ledger line.
+- PRODUCTION NOT_APPLIED for migrations 121–217c.
