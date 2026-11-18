@@ -89118,6 +89118,26 @@
       },
       "limitations": "/host/events at delta -3 (the editor inputs add modules / seat-map reads per in-view draft: OQ-SPWR9E2-1); source-limited posters (OQ-SPWR9E2-2); r8.ready.count unused (OQ-SPWR9E2-3); organizer covers wider than 21:9 (OQ-SPWR9E2-4); two first-pass walk sessions not signed out (DEV-R9E2-4)",
       "production": "PRODUCTION NOT_APPLIED for migrations 121–217c"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R17-R2-20261118",
+      "class": "TASK_RECORD+V4_CHAINS+SNAPSHOT_APPLY+STAGING_DUMP_REHEARSAL+BEHAVIOUR+PRIVACY_MATRIX+ADDRESS_LEAK_SWEEP+TAKEDOWN_MATRIX+LEAK_SWEEP+BATTERY+CONTRACTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r17-r2-20261118/TASK_RECORD_JF027_P9_R17_R2.md",
+      "sha256": "852DC2AE6E7A27376F2651337B572AA77F933590099154706AD137EAB8FE8D8D",
+      "observed_at": "2026-11-18T15:23:32.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "p9-r17-r2-20261118/scripts: step0_decisions_r17r2.py, dev_217c.sh, runsuite.sh, gen217d/ (mk_217d.py, gen.sh, hand/), suite217d/ (edit_r2.py, mk_suite.py), register_217d.py, lockset.sh, edit_contract_docs_r2.py, battery_r17.sh, compare_battery.py, proof_chain_r17r2.sh, proof_main_r17r2.sh, proof_lock_r17r2.sh, lock_events_r1.sh, hygiene_r17r2.sh, port_ledger_r2.py, ledger_p9r17r2.py (--dry-run first), mk_ledger_inputs_r17r2.py, manifest_r17r2.py, snapshot_r2.py",
+      "exit_code": 0,
+      "scope": "JF027-P9-R17-R2 (Platform p9-r10 d96b70cd = e856b3f9 + 1 commits; migration 217d regenerated in place (the door check-in, D-CAPACITY-5), its manifest / runbook pin, the 217d suite (items 5 / 9 and X2 through each version read; C6 - C8), the 217d contract test, docs/P9_SERVER_CONTRACTS.md section 217d)",
+      "verdict": "IMPLEMENTED_AWAITING_REVIEW_161_R1",
+      "files": {
+        "TASK_RECORD_JF027_P9_R17_R2.md (final, all sections)": "852DC2AE6E7A27376F2651337B572AA77F933590099154706AD137EAB8FE8D8D",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_P9_R17_R2.txt": "the bridge, kept in the evidence folder"
+      },
+      "limitations": "implementer self-check by a fresh implementer session (D-SESSION-ROLE-1; review 161-R1 is another session); local disposable containers only (p9r17r2-db 127.0.0.1:59725, p9r17r2-chain 127.0.0.1:59726, fresh for the proof); the battery a declared list of 79 suites; no client changed (the binds are S-PW / d23b); no Edge Function changed; no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–217d"
     }
   ],
   "source_references": [
@@ -89609,8 +89629,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R17_R1_IMPLEMENTED_REVIEW_161_NEXT_P_e856b3f9",
-  "updated_at": "2026-11-18T15:16:59.000Z",
+  "execution_checkpoint": "JF027_P9_R17_R2_IMPLEMENTED_REVIEW_161_R1_NEXT_P_d96b70cd",
+  "updated_at": "2026-11-18T15:23:32.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -90202,5 +90222,7 @@
   "execution_checkpoint_before_20261118_p9r17r1": "JF027_P9_R17_IMPLEMENTED_REVIEW_161_NEXT_P_2c0cc7be",
   "updated_at_before_20261118_spwr9e1": "2026-11-18T13:01:09.000Z",
   "updated_at_before_20261118_review163": "2026-11-18T14:04:20.000Z",
-  "updated_at_before_20261118_spwr9e2": "2026-11-18T14:12:56.000Z"
+  "updated_at_before_20261118_spwr9e2": "2026-11-18T14:12:56.000Z",
+  "updated_at_before_20261118_p9r17r2": "2026-11-18T15:16:59.000Z",
+  "execution_checkpoint_before_20261118_p9r17r2": "JF027_P9_R17_REVIEW161_REPAIR_REQUIRED_P_e856b3f9"
 }

@@ -10540,3 +10540,31 @@ Source: the D-23a-R1 brief `C:\dev\jf-briefs\D-23a-R1.md` (sha256 32CED7816267B9
 - Source: the same brief, its Owner paragraph, verbatim:
   > **D-THUMB-1 (Owner, 2026-11-18 15:25)** — every Storage render request from the web carries **width and height and `resize=cover`** (never width-only); sizes are box × DPR (list poster 56×70 → 112×140 @2×; grid card 150 wide → request the card's rendered width at the current breakpoint × DPR via `srcset` 1×/2×); the public site's helper is the one implementation (`storageRenderUrl` in the shared lib), used by the dashboard list, grid and the public pages; a URL that is not on the staging Storage host is never rewritten into a render request (fallback = the original, which the production-host guard blocks on staging).
 - Every Storage render request of the web (dashboard lists, public pages, edge preloads) carries width, height and resize=cover from one shared helper; a URL on another Storage origin is never rewritten (S-PW-R9e-R2 items 2 / 3).
+
+## D-R161-RATINGS (Owner, 2026-11-18 15:15; P9 track; REVIEW-161 ratings) (recorded 2026-11-18T14:14:40.000Z by JF027-P9-R17-R2 step 0)
+
+- Source: C:/dev/jf-briefs/P9-R17-R2.md (SHA-256 A5DA0965353E07E2E39AF8637FEC024F7D4D6B4A646EAD8BCB47DB8946D58A3B; copy in the task evidence JF-CLOSE-027/p9-r17-r2-20261118/logs/), title and Owner paragraph verbatim:
+  > # JF027-P9-R17-R2 — Repair after REVIEW-161: fails-before for item 5 (`get_media_post_v1`) by behaviour, door check-in capped at a reached `join_limit` (R161-02), record/doc accuracy (R161-03..06)
+  >
+  > **D-R161-RATINGS (Owner, 2026-11-18 15:15)** — R161-01 P2 accepted; R161-02 P3 accepted and fixed here (D-CAPACITY-5); R161-03..06 P4 fixed here (docs' client note → S-PW-R9f per D-CAPACITY-4).
+
+- REVIEW-161 (Platform e856b3f9, REPAIR_REQUIRED): R161-01 P2 and R161-02 P3 accepted and repaired by P9-R17-R2; R161-03 .. R161-06 P4 fixed there (record / docs accuracy; the contracts client note names S-PW-R9f per D-CAPACITY-4).
+
+## D-CAPACITY-5 (Owner, 2026-11-18 15:15; P9 track; the Katılım sınırı on every join path; answers OQ-R161-1) (recorded 2026-11-18T14:14:40.000Z by JF027-P9-R17-R2 step 0)
+
+- Source: C:/dev/jf-briefs/P9-R17-R2.md (SHA-256 A5DA0965353E07E2E39AF8637FEC024F7D4D6B4A646EAD8BCB47DB8946D58A3B; copy in the task evidence JF-CLOSE-027/p9-r17-r2-20261118/logs/), title and Owner paragraph verbatim:
+  > # JF027-P9-R17-R2 — Repair after REVIEW-161: fails-before for item 5 (`get_media_post_v1`) by behaviour, door check-in capped at a reached `join_limit` (R161-02), record/doc accuracy (R161-03..06)
+  >
+  > **D-CAPACITY-5 (Owner, 2026-11-18 15:15)** — a reached `join_limit` caps **every** path that turns a requested/invited person into a participant: Katıl, Host approve, **and Host door check-in of a not-yet-approved participant** — all refuse `EVENT_FULL`. No silent Host override: the Host raises `join_limit` (or clears it) and retries. Check-in of an **already approved** participant is never refused by the limit (they already count). `CAPACITY_REACHED` ordering unchanged.
+
+- Applied by P9-R17-R2 in migration 217d (regenerated in place; applied nowhere): manage_participant_v2 checkin of a participant not yet approved refuses EVENT_FULL at a reached join_limit, as the approve; an approved participant's check-in is never refused by the limit. PRODUCTION NOT_APPLIED for migrations 121–217d.
+
+## D-LOCK-217D-1 (Owner, 2026-11-18 15:15; P9 / OPS tracks; the OPS-217d lock budget; answers OQ-R161-2) (recorded 2026-11-18T14:14:40.000Z by JF027-P9-R17-R2 step 0)
+
+- Source: C:/dev/jf-briefs/P9-R17-R2.md (SHA-256 A5DA0965353E07E2E39AF8637FEC024F7D4D6B4A646EAD8BCB47DB8946D58A3B; copy in the task evidence JF-CLOSE-027/p9-r17-r2-20261118/logs/), title and Owner paragraph verbatim:
+  > # JF027-P9-R17-R2 — Repair after REVIEW-161: fails-before for item 5 (`get_media_post_v1`) by behaviour, door check-in capped at a reached `join_limit` (R161-02), record/doc accuracy (R161-03..06)
+  >
+  > **D-LOCK-217D-1 (Owner, 2026-11-18 15:15)** — OPS-217d spends the 10 s budget as the runbook already does: `lock_timeout` **100 ms**, retries until 10 s total have elapsed (≤ 100 attempts), so an `events` read stall is never longer than 100 ms. One 10 s wait is not allowed. Applied only with the dashboard alias and the emulator idle.
+
+- The runbook already does this by default (apply_022s_migration.sh: LOCK_TIMEOUT_MS 100, MAX_ATTEMPTS 100, clean-abort retries); OPS-217d runs m217d with the defaults, no single 10 s lock_timeout.
+
