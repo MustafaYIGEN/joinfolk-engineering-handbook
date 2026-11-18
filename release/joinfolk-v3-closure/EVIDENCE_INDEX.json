@@ -88874,6 +88874,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "no emulator (mobile side-by-side against source + a fixture capture); PROFILE-KROKI.png absent; Fotoğraflar grid not measurable live; dashboard Lighthouse on a dev server only; PRODUCTION NOT_APPLIED for migrations 121–217c"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R9DR1-20261118",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9d-r1-20261118/TASK_RECORD_JF027_S_PW_R9D_R1.md",
+      "sha256": "AB8C0400CD57FFBA56991A711800D19626BE45A63939EA301E2360CB451B6041",
+      "observed_at": "2026-11-18T02:40:13.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "dashboard: tsc -p / tsc -b / vite build spw + staging / node --test (JOINFOLK_PLATFORM_RELEASE_ROOT) / vitest; web: tsc / build / npm test; fails-before on an extract of 34b4697; scripts/driver_r9dr1.mjs + walk/*.js (staging 217c, R9DR1-* writes only; playwright-core + system Chrome); har_summary_r9dr1.py; decisions_r9dr1.py; ledger_spwr9dr1.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R9d-R1 (Web spw-r10 357e93ac = 34b46973 + 3 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R9D_R1.md": "AB8C0400CD57FFBA56991A711800D19626BE45A63939EA301E2360CB451B6041",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "PROFILE-KROKI.png absent (built from the ruling text + Mobile source); no mobile side-by-side (no emulator); Fotograflar not measurable (no consented-photo fixture); production build not run",
+      "production": "PRODUCTION NOT_APPLIED for migrations 121–217c"
     }
   ],
   "source_references": [
@@ -89366,7 +89386,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
-  "updated_at": "2026-11-18T02:11:00.000Z",
+  "updated_at": "2026-11-18T02:40:13.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89944,5 +89964,6 @@
   "updated_at_before_20261118_spwr9d": "2026-11-17T23:41:20.000Z",
   "updated_at_before_20261118_review158": "2026-11-18T00:25:07.000Z",
   "updated_at_before_20261118_spwr10r1": "2026-11-18T00:49:18.000Z",
-  "updated_at_before_20261118_review159": "2026-11-18T01:54:02.000Z"
+  "updated_at_before_20261118_review159": "2026-11-18T01:54:02.000Z",
+  "updated_at_before_20261118_spwr9dr1": "2026-11-18T02:11:00.000Z"
 }
