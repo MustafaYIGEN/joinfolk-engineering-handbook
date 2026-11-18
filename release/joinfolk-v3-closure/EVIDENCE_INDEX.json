@@ -88812,6 +88812,27 @@
       },
       "limitations": "no server cap on Katil at 217c (218; the 21st Katil not walked); two hosted definitions (218); no signed-in read of a private profile consented photos (218); mobile side-by-side capture pairs not run (no device); PROFILE-KROKI.png missing from the inputs; HAR 3 of 11 contexts (guard log complete)",
       "production": "PRODUCTION NOT_APPLIED for migrations 121–217c"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW158-20261118",
+      "class": "INDEPENDENT_REVIEW+INTEGRITY+MANIFEST+BUILDS_TESTS+PRODUCTION_MODE_LOCAL_BUILD+LITERAL_SCANS+FAIL_BEFORE_BEHAVIOURAL+FAIL_BEFORE_BROWSER+FIVE_VENUE_WALKS+FIDELITY+TOOLS_ROWS+NON_EDITOR_ROWS+OPS_LOCALHOST+BRANCH_DEPLOY_R158+LIGHTHOUSE_INTERLEAVED_X5+HAR+PRODUCTION_HOSTS_BLOCKED+PII_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review158-20261117/TASK_RECORD_JF027_REVIEW_158.md",
+      "sha256": "6B18927EE7B66D3AD638D91D20C0C21E3445E3C0CB07E1F9DCC81F97CB4297DE",
+      "observed_at": "2026-11-18T00:49:18.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/gate.sh (head 2458fed + base 65ca0de LF clones; dashboard builds spw / staging / production-mode local); review158-failsbefore.test.tsx / review158-failsbefore-web.test.mjs on both clones + a 20-row sample of the implementer suites on 65ca0de; driver_r158.mjs + walk/*.js (Playwright, headless Chrome, R158-* on staging 217c, 1280 dark + 390 light, base :4793 for browser fails-before); r158_pub.mjs + branch deployment r158 of joinfolk-web-preview + r158_lighthouse.mjs (live, interleaved x5); r158_har.mjs; r158_pii_scan.mjs; ledger_review158.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-158 of JF027-S-PW-R10a-1 (Web spw-web spw-r10 2458fedc)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_158.md": "6B18927EE7B66D3AD638D91D20C0C21E3445E3C0CB07E1F9DCC81F97CB4297DE",
+        "FINDINGS_158.md": "8421216D308CEE7AE7B9AAE298883E0BBD009A1984558D0B2F025D4156B43D2B",
+        "VERDICT_R158.json": "3FBEF31EE0D14BE8E13B0248DB9BCF2E6D5D2FBD1AF6904206778B34ADC202EA",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "mobile app not run (app band OQ-R158-3); R156-03 not reproducible on 217c; Event never published (no buyer flow on the public site by ruling OQ-1); screenshots spot-read; PRODUCTION NOT_APPLIED for migrations 121–217c"
     }
   ],
   "source_references": [
@@ -89304,7 +89325,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
-  "updated_at": "2026-11-18T00:25:07.000Z",
+  "updated_at": "2026-11-18T00:49:18.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89879,5 +89900,6 @@
   "updated_at_before_20261117_d_23a_r1": "2026-11-17T17:16:25.000Z",
   "updated_at_before_20261117_spwr10a1": "2026-11-17T20:08:32.000Z",
   "updated_at_before_20261117_review_157_r1": "2026-11-17T21:33:53.000Z",
-  "updated_at_before_20261118_spwr9d": "2026-11-17T23:41:20.000Z"
+  "updated_at_before_20261118_spwr9d": "2026-11-17T23:41:20.000Z",
+  "updated_at_before_20261118_review158": "2026-11-18T00:25:07.000Z"
 }
