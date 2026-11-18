@@ -10428,3 +10428,28 @@ Source: the D-23a-R1 brief `C:\dev\jf-briefs\D-23a-R1.md` (sha256 32CED7816267B9
 
 - Already in this file verbatim (recorded by earlier sessions; appended to C:/dev/jf-briefs/RULINGS-20261116.md by this step, not repeated here): D-EUX2-ANSWERS, D-NAV-1 ADDENDUM ANSWERS, D-R158-RATINGS (incl. D-EDITOR-CUT-1), D-R158R1-RATINGS (D-EDITOR-CUT-1 addendum), D-R159-RATINGS, D-PERSONAL-AREA-2, D-CAPACITY-2, D-22-ACCEPT, D-R153-RATINGS, D-22-ACCEPT ledger line.
 - PRODUCTION NOT_APPLIED for migrations 121–217c.
+
+## D-R17-SCOPE (Owner brief P9-R17, 2026-11-18; P9 track; recorded 2026-11-18T09:09:38.000Z by JF027-P9-R17 step 0)
+
+- Source: C:/dev/jf-briefs/P9-R17.md (SHA-256 C263A05864885A6F64884725902BBE305DDCDEC08AE6FE1BC29A8C3D6FFF6836; copy in the task evidence JF-CLOSE-027/p9-r17-20261118/logs/), verbatim:
+  > # JF027-P9-R17 — Migration **217d "launch fixes"**: Katılım sınırı enforced on Katıl, Görevli task notices in the personal list, suggest_me read, team invitations on drafts, city-wall photo public read, friends see a private profile's Event rows, one "Düzenledi" count, closed-invitation reason, area `sale_closed` flag (+ previous capacity), `created_at` on the types read, slug on the public Event read, pushable gift/publish types, Görevli whole board, TASK_CLAIMED, relic titles in 4 locales
+  >
+  > Record at step 0: **D-R17-SCOPE** (this list; anything else → 218).
+  >
+  > 1. **Katılım sınırı**: `set_my_event_rsvp_v2` (and any other join path) refuses when the Event's attendance cap (the column R9d writes with sales off — name it; if R9d wrote `capacity`, keep it and document) is reached → `EVENT_FULL`; waitlist untouched; reservations keep `max_reservations`; the dashboard's second hint key activates (server version read ≥ 217d).
+  > 2. **Görevli notices**: `get_my_notifications_v2` / counts return Host-persona task notices to a team member who holds the task (filter by access, not by `target_persona` alone); payload keeps `host_id`/`event_id`.
+  > 3. **suggest_me** readable on the own-profile RPC (`get_my_profile_*`) and writable via `set_suggest_me_v1` (exists) — no table grant.
+  > 4. **D-TEAM-DRAFT-1**: `invite_event_team_member_v1` (and the invitation accept) work on **draft** Events owned by the inviter's account; `set_event_access_v2` likewise for Host-side adds; refusal only for Events the caller cannot manage.
+  > 5. **City-wall photo by link**: the public media read allows city-wall Event photos for any signed-in user (city walls are public surfaces); private Event photos unchanged (D-PHOTO-VIS-1).
+  > 6. **Private profile, friends**: `get_public_person_surface_v1` (and the mobile person read) returns attended-public Event rows to accepted friends of a private profile; strangers get the limited card.
+  > 7. **One "Düzenledi"**: a single definition (published, public Events the person organized) used by `get_my_profile_stats_v2`, the person surface and the Host counters; document the old second count's removal.
+  > 8. **Closed invitation reason**: `get_my_team_invites_v1` returns `closed_reason ∈ {declined, revoked, expired, accepted}` + timestamp.
+  > 9. **Area `sale_closed`**: layout schema gets a per-area `sale_closed boolean` + `previous_capacity`; readiness excludes closed areas; derived capacity excludes them; reopen restores `previous_capacity`; the dashboard's client workaround (closed seats / capacity 0) stays valid for old plans — migration marks areas with capacity 0 and all seats closed as `sale_closed` (idempotent, counted).
+  > 10. **`created_at`** on `get_event_ticket_products_v1` / the types list read.
+  > 11. **Slug on the public Event read**: `get_public_event_v2(id)` returns `slug`; `get_public_event_by_slug_v1` unchanged; anon-callable.
+  > 12. **Policy rows**: `gift_received` → tickets_gifts pushable, `event_published_members` → event_updates pushable, `gift_sent` list-only (R155-02).
+  > 13. **Görevli whole board**: `get_my_task_boards_v1` returns all four sections to a Görevli; take only on open (R155-01).
+  > 14. **`TASK_CLAIMED`**: `delete_event_task_v1` refuses a task with a claimant (unassign first) (OQ-R156-1).
+  > 15. **Relic titles**: relic catalog gets `title_tr/en/de/es` (seed from the existing English + Owner-approved TR list in the record — use the glossary tone; DE/ES literal translations; mark `needs_copy_review`), returned by the relic reads.
+
+- Scope = items 1-15 above (migration 217d `…_p9_r17_launch_fixes.sql`, requires 217c; 216 … 217c stay byte-identical; no shim removed); anything else → 218. PRODUCTION NOT_APPLIED for migrations 121–217d.
