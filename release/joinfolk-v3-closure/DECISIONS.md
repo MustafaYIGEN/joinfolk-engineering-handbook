@@ -10568,3 +10568,12 @@ Source: the D-23a-R1 brief `C:\dev\jf-briefs\D-23a-R1.md` (sha256 32CED7816267B9
 
 - The runbook already does this by default (apply_022s_migration.sh: LOCK_TIMEOUT_MS 100, MAX_ATTEMPTS 100, clean-abort retries); OPS-217d runs m217d with the defaults, no single 10 s lock_timeout.
 
+## D-RELIC-TITLES-TR-1 (Owner, 2026-11-18 15:20; P9 track; the 25 relic TR titles approved; answers OQ-P9R17R1-3) (recorded 2026-11-18T15:29:55.000Z by JF027-P9-R17-R3 step 0)
+
+- Source: C:/dev/jf-briefs/P9-R17-R3.md (SHA-256 9C207C9F3070EEB156A8E98FC1C0496F4C0802467FA44D80F33987614757EFDF; copy in the task evidence JF-CLOSE-027/p9-r17-r3-20261118/logs/), title and Owner paragraph verbatim:
+  > # JF027-P9-R17-R3 — Relic TR titles approved: 217d seed closes `needs_copy_review` on the 25 rows (D-RELIC-TITLES-TR-1); nothing else
+  >
+  > **D-RELIC-TITLES-TR-1 (Owner, 2026-11-18 15:20)** — the 25 TR titles in `RELIC_TITLES_FOR_OWNER.md` (record SHA-256 `19395BCD…`) are approved **verbatim**. 217d's relic seed sets `needs_copy_review = false` on exactly those 25 rows; titles unchanged in all four locales; the 45 city relics untouched; no other row, column or function changes.
+
+- The approved list: JF-CLOSE-027/review-161-20261118/RELIC_TITLES_FOR_OWNER.md (file SHA-256 38B31036F73AF0C516D04632A5CE7C407D5E2BE7B2082E5FC435C45C19A2D6DA; it copies the table of the P9-R17-R1 record, SHA-256 19395BCD4777C9A2DB92BD040DDF99C5C98E8551DFA3AD4DD4F95EBEB1590D5C). Applied by P9-R17-R3 in migration 217d (regenerated in place; applied nowhere): the relic seed sets needs_copy_review = false on the 25 rows; titles, the 45 city relics and every other object unchanged. PRODUCTION NOT_APPLIED for migrations 121–217d.
+
