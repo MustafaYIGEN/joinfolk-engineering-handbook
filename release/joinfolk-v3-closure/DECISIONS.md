@@ -10522,3 +10522,21 @@ Source: the D-23a-R1 brief `C:\dev\jf-briefs\D-23a-R1.md` (sha256 32CED7816267B9
 - Source: the same brief, its Owner paragraph, verbatim:
   > **D-FAILS-BEFORE-2 (Owner, 2026-11-18 13:25)** — supplements D-FAILS-BEFORE-1: a fails-before test must fail on the base by a **behavioural** assertion; a "module/file exists" guard before the behavioural assertion makes the test count as **module-missing**, not fails-before. The 9 R9e tests that trip such a guard are rewritten here to import conditionally (or `vi.mock` the missing module) so the behavioural assertion is the one that fails on `9f331df`.
 - A fails-before test must fail on its base by a behavioural assertion; a "module / file exists" guard ahead of it makes the test count as module-missing. Applied by S-PW-R9e-R1 to the R9e tests (r9e-lists / r9e-boards / r9e-personal / r9e-shell): a missing module is replaced by an inert stand-in so the behavioural assertion is the one that fails on 9f331df.
+
+## D-R163-RATINGS (Owner, 2026-11-18 15:25; S-PW track, Web; REVIEW-163 ratings) (recorded 2026-11-18T14:33:32Z by JF027-S-PW-R9e-R2 step 0)
+
+- Source: the Owner brief C:/dev/jf-briefs/S-PW-R9e-R2.md (SHA-256 9626E8494A42740229AD17D6C26524463A3EA619C1FF5D4F0CF5818C099D7C75), its Owner paragraph, verbatim:
+  > **D-R163-RATINGS (Owner, 2026-11-18 15:25)** — R163-01 P1, R163-02 P2, R163-03 P3 accepted, all fixed here. P4: count re-reads on every chip/sort/search/Tarih change → fixed here if a per-page-load cache keyed by Event id is ≤ 20 lines, else OQ → R10a-2; production Storage URLs in 65 seed rows → OPS-STAGING-HYGIENE-1 (already listed; not this packet); surname in R1's record → redact now (record amended with before-copy). The production-Storage OQ is answered by D-THUMB-1 (the fix removes the width-only request everywhere, so the question becomes moot).
+- Applied by S-PW-R9e-R2 (Web worktree spw-web, branch spw-r10, from f985df7): R163-01 (P1), R163-02 (P2) and R163-03 (P3) repaired; R163-04 (count re-reads) fixed when the per-page-load cache is <= 20 lines, else an OQ to R10a-2; R163-05 (production Storage URLs in 65 seed rows) stays with OPS-STAGING-HYGIENE-1; R163-07 (the surname in R1's record) redacted with a before-copy. OQ-R163-1 (production width-only render behaviour) is answered by D-THUMB-1.
+
+## D-READINESS-COPY-1 (Owner, 2026-11-18 15:25; S-PW track, Web; the draft readiness line) (recorded 2026-11-18T14:33:32Z by JF027-S-PW-R9e-R2 step 0)
+
+- Source: the same brief, its Owner paragraph, verbatim:
+  > **D-READINESS-COPY-1 (Owner, 2026-11-18 15:25)** — the list's draft readiness is **the editor's readiness, verbatim**: same rule function with the same inputs (seat plan on for reserved seating, every other flag the editor passes), same text and colour tokens, including the count — e.g. red dot "Yayına hazır değil · 2/3", green dot "Yayına hazır". One function, imported by both; no second implementation.
+- The Etkinlikler draft row and the Event header draw one readiness line from one function over the editor's inputs and reads (S-PW-R9e-R2 item 1 / item 4).
+
+## D-THUMB-1 (Owner, 2026-11-18 15:25; S-PW track, Web; Storage image transforms) (recorded 2026-11-18T14:33:32Z by JF027-S-PW-R9e-R2 step 0)
+
+- Source: the same brief, its Owner paragraph, verbatim:
+  > **D-THUMB-1 (Owner, 2026-11-18 15:25)** — every Storage render request from the web carries **width and height and `resize=cover`** (never width-only); sizes are box × DPR (list poster 56×70 → 112×140 @2×; grid card 150 wide → request the card's rendered width at the current breakpoint × DPR via `srcset` 1×/2×); the public site's helper is the one implementation (`storageRenderUrl` in the shared lib), used by the dashboard list, grid and the public pages; a URL that is not on the staging Storage host is never rewritten into a render request (fallback = the original, which the production-host guard blocks on staging).
+- Every Storage render request of the web (dashboard lists, public pages, edge preloads) carries width, height and resize=cover from one shared helper; a URL on another Storage origin is never rewritten (S-PW-R9e-R2 items 2 / 3).

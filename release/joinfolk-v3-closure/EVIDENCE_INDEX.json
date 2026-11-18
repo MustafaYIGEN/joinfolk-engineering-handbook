@@ -89077,6 +89077,47 @@
       },
       "limitations": "R162-07 remainder, R162-08 left-overs, R162-02 parts outside the brief item (OQ); is_username_available_v1 server item (P9-R18); production needs Storage image transforms for list thumbnails (fallback to the original)",
       "production": "PRODUCTION NOT_APPLIED for migrations 121–217c"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW163-20261118",
+      "class": "INDEPENDENT_REVIEW+DIFF+BUILDS_TESTS+FAIL_BEFORE_21_12+LIVE_WALKS_1280_390+EDITOR_READINESS_57+SLOW3G+THUMBNAIL_DIMS+LIGHTHOUSE_LIVE_MEDIAN5+HAR+PRODUCTION_HOSTS_BLOCKED+KROKI_OVERLAYS+PII+SNAPSHOT_CHECK",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-163-20261118/TASK_RECORD_JF027_REVIEW_163.md",
+      "sha256": "3208894FB8F5332258327538846ECD28905EC6E5C8947523FB0CAEAD00D2E03A",
+      "observed_at": "2026-11-18T14:12:56.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/gate.sh (head clone; node rerun with dist); fails-before vitest JSON on 9f331df / 93db5db / f985df7 (fb_classify.py); deploy_review163.sh build/deploy/delete + cf.sh; driver_r163.mjs + walk/*.js (Playwright, headless Chrome, review-163 aliases, 1280 dark + 390 light, Slow 3G); lh_dash_r163.mjs (median of 5, interleaved) + lh_live_r163.mjs (/u once); per_event_reads.py; har_sanitize_r163.py / har_summary_r163.py; pii_scan_r9e1.py / pii_scan_own.py; snapshot_check.py / snapshot_check2.py; ledger_review163.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-163 of JF027-S-PW-R9e-R1 (Web spw-web spw-r10 f985df7b)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_163.md": "3208894FB8F5332258327538846ECD28905EC6E5C8947523FB0CAEAD00D2E03A",
+        "FINDINGS_163.md": "5C8196308F3D44580B3959E579835EA6E75725CD44AE362BAEFAD11ED0E25BD8",
+        "VERDICT_R163.json": "C3DB3418D87C2432E738EB1679A1A36CE6DC61FB77871929DB87FA15E0438AAB",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Production not reached; editor comparison by the EventHeader readiness (data-ready) of every draft; thumbnails judged on 6 staging posters + the render endpoint's answers; PRODUCTION NOT_APPLIED for migrations 121–217c"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R9E-R2-20261118",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9e-r2-20261118/TASK_RECORD_JF027_S_PW_R9E_R2.md",
+      "sha256": "45FEFDAA2EF2557AA12A3E39FB29FE4225A12365D6C2C4E46D18C1D4EC3B9379",
+      "observed_at": "2026-11-18T15:16:59.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "dashboard: tsc -p / tsc -b / vite build spw + staging + production (scripts/build_r9e2.sh) / node --test (JOINFOLK_PLATFORM_RELEASE_ROOT) / vitest; web: tsc / build / npm test; fails-before on an extract of f985df7 (vitest json); scripts/driver_r9e2.mjs + run_r9e2.mjs + walk/*.js (staging 217c); deploy_r9e2.sh (branch previews r9e2 / r9e2base, deleted after); lh_dash_r9e2.mjs + lh_live_r9e2.mjs; per_event_reads.py; har_sanitize_r9e2.py + har_summary_r9e2.py; pii_r9e2.py; decisions_r9e_r2.py; ledger_spwr9e2.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R9e-R2 (Web spw-r10 7f8f56f0 = f985df7b + 2 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R9E_R2.md": "45FEFDAA2EF2557AA12A3E39FB29FE4225A12365D6C2C4E46D18C1D4EC3B9379",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "/host/events at delta -3 (the editor inputs add modules / seat-map reads per in-view draft: OQ-SPWR9E2-1); source-limited posters (OQ-SPWR9E2-2); r8.ready.count unused (OQ-SPWR9E2-3); organizer covers wider than 21:9 (OQ-SPWR9E2-4); two first-pass walk sessions not signed out (DEV-R9E2-4)",
+      "production": "PRODUCTION NOT_APPLIED for migrations 121–217c"
     }
   ],
   "source_references": [
@@ -89569,7 +89610,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R17_R1_IMPLEMENTED_REVIEW_161_NEXT_P_e856b3f9",
-  "updated_at": "2026-11-18T13:22:18.000Z",
+  "updated_at": "2026-11-18T15:16:59.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -90159,5 +90200,7 @@
   "updated_at_before_20261118_review162": "2026-11-18T11:20:34.000Z",
   "updated_at_before_20261118_p9r17r1": "2026-11-18T12:16:02.000Z",
   "execution_checkpoint_before_20261118_p9r17r1": "JF027_P9_R17_IMPLEMENTED_REVIEW_161_NEXT_P_2c0cc7be",
-  "updated_at_before_20261118_spwr9e1": "2026-11-18T13:01:09.000Z"
+  "updated_at_before_20261118_spwr9e1": "2026-11-18T13:01:09.000Z",
+  "updated_at_before_20261118_review163": "2026-11-18T14:04:20.000Z",
+  "updated_at_before_20261118_spwr9e2": "2026-11-18T14:12:56.000Z"
 }

@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-18T13:22:18.000Z",
+  "updated_at": "2026-11-18T15:16:59.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35865,6 +35865,20 @@
           "status": "OPEN",
           "reason": "S-PW-R9e-R1 implemented (D-R162-RATINGS + D-FAILS-BEFORE-2; repairs of REVIEW-162; Web spw-r10 f985df7b = 93db5db3 + 6 commits of 6, not pushed; 0 subagents; staging 217c): R162-01 eager first-screen posters + per-row reads after the first screen + Storage thumbnails (live Lighthouse /host/events signed-in desktop median of 5: base 9f331df 94 / LCP 1394 ms -> 92 / 1739 ms); R162-02 Etkinlikler one divided panel, Tarih (Bu hafta . Bu ay . Aralik), draft readiness from the editor read for rows in view (57/57 after scrolling); R162-03 /settings footer = PersonalFooter; R162-04 counters number over label (Kisisel alan + /u); P4: R162-05 / -06 fixed, -07 partly (OQ), -08 / -09 OQ, -10 fixed by D-FAILS-BEFORE-2 (fails-before 20/20 behavioural on 9f331df; R1 tests 12/12 on 93db5db). Tests: node 699/699, vitest 1559/0/11, web 259/0/1; HAR retired 0 / third-party 0 / production answered 0; r9e1 alias deleted; signed out; S-PW node IMPLEMENTED · awaiting review 163, pointer REVIEW-163; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217c.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9e-r1-20261118/TASK_RECORD_JF027_S_PW_R9E_R1.md"
+        },
+        {
+          "at": "2026-11-18T14:12:56.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "Independent review 163 of JF027-S-PW-R9e-R1 (Web spw-web spw-r10 f985df7b, staging 217c): REPAIR_REQUIRED. S-PW-R9e-R1 at f985df7: history linear (6 commits, 0 merges, one author, one declared amend d47db0b -> f985df7); every hunk classified (R162-01 + the three extra changes, P3 x3, P4, D-FAILS-BEFORE-2; nothing outside). Lighthouse /host/events signed in desktop median of 5 interleaved: base 9f331df 90 / LCP 1371 ms -> head 92 / LCP 1734 ms (delta +2; LCP = the first list poster); /u desktop 97 -> 97, mobile 83 -> 84. Deferral: per-row reads start ~40 ms after the eager posters, 1 read per Event per RPC on load; Slow 3G: all counts / sales / in-view dots filled 6 s after the rows. Readiness after scrolling 57/57 dotted, each read once; but one seated draft is shown ready while the editor says 2/3 (R163-01, P1). Thumbnails: the width-only render returns a centre strip (R163-02, P2); posterThumb is a copy (R163-03, P3). P3 walks pass (one divided panel, Tarih alone + combined, URL unchanged; /settings footer x6 tabs both widths; counters number over label, 16 px at 390). P4 outcomes as declared; OQ entries present with the > 10 lines reason. Fails-before 20/21 behavioural on 9f331df (1 control passes) + 12/12 on 93db5db, 33/33 at head; guard sites = 8. Suites: tsc 0, builds 0 x3, node 699/699, vitest 1559/0/11, web 258/0/2 skip (env). HAR 0 retired / 0 off allow-list (263) / 0 third-party / 0 production answered. Snapshot a4054e7: 162's write verbatim, nothing else swept in. S-PW node -> REPAIR_REQUIRED, pointer S-PW-R9e-R2; track and global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217c.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-163-20261118/TASK_RECORD_JF027_REVIEW_163.md"
+        },
+        {
+          "at": "2026-11-18T15:16:59.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "S-PW-R9e-R2 implemented (D-R163-RATINGS + D-READINESS-COPY-1 + D-THUMB-1; repairs of REVIEW-163; Web spw-r10 7f8f56f0 = f985df7b + 2 commits of 4, not pushed; 0 subagents; staging 217c): R163-01 the Etkinlikler draft readiness IS the editor's (readinessFlags inputs, the editor's queries publish / modules / seat-map, buildEventReadiness, readinessSummary): 57 drafts 17 ready / 40 not = the editor 57/57; R163-02 / R163-03 one Storage transform helper packages/media-shared storageRenderUrl (width + height + resize=cover, own origin only; posterThumb deleted): 45 renders 0 width-only, 42 exact, 3 source-limited, grid 2x 1.00 px per device px; public pages layout unchanged, Lighthouse once each delta >= 0; D-READINESS-COPY-1 one line (green Yayina hazir / red Yayina hazir degil . n/m) on row and header; P4 R163-04 counts once per page load (fixed), -05 OPS-STAGING-HYGIENE-1, -06 by the ruling, -07 R1 record redacted (before-copy). /host/events Lighthouse signed-in desktop median of 5: 9f331df 90 / 1372 ms -> 87 / 1813 ms (delta -3). Tests: node 699/699, vitest 1567/0/11, web 259/0/1; fails-before 7/8 behavioural on f985df7 (1 control); HAR retired 0 / off allow-list 0 / third-party 0 / production answered 0; aliases r9e2 / r9e2base deleted; signed out (DEV-R9E2-4); S-PW node IMPLEMENTED · awaiting review 163-R1, pointer REVIEW-163-R1; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217c.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9e-r2-20261118/TASK_RECORD_JF027_S_PW_R9E_R2.md"
         }
       ],
       "execution_subgates": [
@@ -56466,9 +56480,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1",
-        "status": "IMPLEMENTED · awaiting review 163",
-        "pointer": "REVIEW-163",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2",
+        "status": "IMPLEMENTED · awaiting review 163-R1",
+        "pointer": "REVIEW-163-R1",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -58175,6 +58189,32 @@
           "record_sha256": "E8496245B3C7FF97BB71DF8B3DE5508A6EBC1A5EAE98D5F04A74E92BE89D2866",
           "next": "REVIEW-163",
           "see": "spw_r9e_r1_20261118_spwr9e1"
+        },
+        "node_before_20261118_review163": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1",
+        "status_before_20261118_review163": "IMPLEMENTED · awaiting review 163",
+        "pointer_before_20261118_review163": "REVIEW-163",
+        "reviewed_in_review163_20261118_review163": {
+          "at": "2026-11-18T14:12:56.000Z",
+          "verdict": "REPAIR_REQUIRED",
+          "repair_items": [
+            "R163-01",
+            "R163-02"
+          ],
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-163-20261118/TASK_RECORD_JF027_REVIEW_163.md",
+          "record_sha256": "3208894FB8F5332258327538846ECD28905EC6E5C8947523FB0CAEAD00D2E03A",
+          "next": "S-PW-R9e-R2",
+          "see": "review_163_20261118_review163"
+        },
+        "node_before_20261118_spwr9e2": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163",
+        "status_before_20261118_spwr9e2": "REVIEWED: REPAIR_REQUIRED (review 163 of f985df7: S-PW-R9e-R1 -> S-PW-R9e-R2)",
+        "pointer_before_20261118_spwr9e2": "S-PW-R9e-R2",
+        "implemented_in_spwr9e2_20261118_spwr9e2": {
+          "at": "2026-11-18T15:16:59.000Z",
+          "web_head": "7f8f56f0c97aba1b054ef46bf05a0e4c584f7d4c",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9e-r2-20261118/TASK_RECORD_JF027_S_PW_R9E_R2.md",
+          "record_sha256": "45FEFDAA2EF2557AA12A3E39FB29FE4225A12365D6C2C4E46D18C1D4EC3B9379",
+          "next": "REVIEW-163-R1",
+          "see": "spw_r9e_r2_20261118_spwr9e2"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -83591,6 +83631,195 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9e-r1-20261118/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "review": "REVIEW-163 next (reviews f985df7b)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–217c"
+      },
+      "review_163_20261118_review163": {
+        "at": "2026-11-18T14:12:56.000Z",
+        "date": "2026-11-18",
+        "packet": "JF027-REVIEW-163 (independent review, Web) of JF027-S-PW-R9e-R1 (f985df7), against staging 217c",
+        "node": "+review-163",
+        "decisions_recorded": [],
+        "reviewer": "one clean AI session, 0 sub-agents (wrote none of S-PW-R9e / -R1)",
+        "branch_moved_during_review": false,
+        "brief": "C:/dev/jf-briefs/REVIEW-163.md (sha256 8232729E1C990EC672DF00CD0E8A93C5F33A5A209605A760340CB7104FA087D0)",
+        "bound": {
+          "web_head": "f985df7bad68175c707aadb09efcdfe9e6aeed48",
+          "base": "93db5db3814771dacf5e943f7b7fc39879406a6d (R9e) / 9f331df (accepted)",
+          "commits": 6,
+          "merges": 0,
+          "pushed": false,
+          "previews": "own review-163 aliases (dashboard efd2ca90, web 7eb45967) deployed from the clone, deleted after",
+          "staging": "217c"
+        },
+        "verdict": "REPAIR_REQUIRED",
+        "repair_items": [
+          "R163-01",
+          "R163-02"
+        ],
+        "items": {
+          "diff": "93db5db..f985df7: 34 files +683/-75; all hunks in R162-01 (ListPage posterLoading / onFirstScreen / onRowSeen, posterThumb, EventListPage deferral), R162-02 (list.css panel, eventList dateFilter*, eventListReadiness, keys r9e1.events.date.* x4), R162-03 (PersonalFooter), R162-04 (profile.css), P4 (-05 shell.css / Sidebar, -06 HostProfileForm / HostMediaField, -07 TaskBoardCard chevron + hideTitle), D-FAILS-BEFORE-2 (4 R9e tests), new tests r9e1-lists / -personal, declared test edits x5, contract section 28 amendment (append-only). Outside: none.",
+          "fails_before": "9f331df: 21 R9e tests, 20 fail by a behavioural AssertionError (0 guard, 0 import), 1 control passes; 93db5db: 12/12 R1 tests behavioural; head 33/33. Guard sites 8 (7 import.meta.glob + 1 typeof); REVIEW-162's 9 counted r9e-shell's labelled 'the brand link' assertion.",
+          "gate": "dashboard tsc 0; tsc -b + spw 0; staging 0; production 0; node 699/699 (rerun with dashboard/dist, DEV-R163-1); vitest 1559/0/11; web tsc 0, build 0, tests 258/0/2 skip (env)",
+          "lighthouse": "dashboard /host/events signed in desktop median 5 interleaved: base 90 / 1371 ms (TBT 180) -> head 92 / 1734 ms (TBT 55, CLS 0.001); head runs 93 92 92 92 90; /u desktop 97 / 1222 -> 97 / 1181, mobile 83 / 4259 -> 84 / 4326",
+          "walks": "Etkinlikler 1280 dark + 390 light (panel, Tarih, readiness, posters, grid), clean load, Slow 3G, editor comparison x57, grid widths, fallback; /settings x6 tabs x2 widths; Kişisel alan + /u counters x2 widths; mixed-case leave guard (user+6) holds",
+          "har": "15 contexts, 1771 RPC calls; retired 0, not allow-listed 0 (263), third-party 0, production answered 0 (1065 aborted in HARs)",
+          "scans": "PII: R1 folder text secrets / JWT / apikey / user e-mails 0, images 21 clean; own evidence 0 after redaction (DEV-R163-3)",
+          "snapshot": "a4054e7: 162's CHECKLIST / EVIDENCE_INDEX / HANDOFF write verbatim (leaf + element level); the EDITOR-UX-1 line and the DECISIONS.md working-copy change still unstaged",
+          "staging_writes": "none (read-only walks; no R163-named records); every context signed out (local 204); aliases deleted (404)"
+        },
+        "findings": [
+          {
+            "id": "R163-01",
+            "proposed_rating": "P1",
+            "title": "Draft readiness shown as ready while the editor says not ready (seated draft): the list folds the editor rule with seatPlanOn=false",
+            "route": "S-PW-R9e-R2"
+          },
+          {
+            "id": "R163-02",
+            "proposed_rating": "P2",
+            "title": "Poster thumbnails broken: the width-only render keeps the original height, so the list box shows a 6-8x zoomed centre strip; grid thumbnails blurry at <= 1024 px",
+            "route": "S-PW-R9e-R2"
+          },
+          {
+            "id": "R163-03",
+            "proposed_rating": "P3",
+            "title": "posterThumb is a copy of the public site's storageRenderUrl (same regex and body), not the same function",
+            "route": "S-PW-R9e-R2"
+          },
+          {
+            "id": "R163-04",
+            "proposed_rating": "P4",
+            "title": "Katılımcı (get_event_stats_v1) re-read on every chip / sort / search / Tarih change (pre-existing; Tarih adds a trigger)",
+            "route": "R10a-2 list"
+          },
+          {
+            "id": "R163-05",
+            "proposed_rating": "P4",
+            "title": "posterThumb rewrites any *.supabase.co poster URL, so the 65 seed rows with production Storage URLs request the production render endpoint",
+            "route": "OQ-SPWR9E1-5 / seed data"
+          },
+          {
+            "id": "R163-06",
+            "proposed_rating": "P4",
+            "title": "List readiness copy / colour is not the editor's: the editor header shows 'Yayına hazır n/m' in the accent colour (no dot); the list shows red 'Yayına hazır değil' / grey 'Yayına hazır'; the kroki shows grey 'Taslak · 3/4 hazır'",
+            "route": "Owner (copy ruling)"
+          },
+          {
+            "id": "R163-07",
+            "proposed_rating": "P4",
+            "title": "R1 task record spells the Owner's surname (as the widened redaction needle)",
+            "route": "S-PW-R9e-R2 (record wording)"
+          }
+        ],
+        "totals": {
+          "P1": 1,
+          "P2": 1,
+          "P3": 1,
+          "P4": 4
+        },
+        "open_questions": [
+          "OQ-R163-1 Does production Supabase Storage answer width-only render requests the same way (width x original height)? The public site's storageRenderUrl (S-PW-R9b-c) builds the same URLs; not checked here (production out of bounds)."
+        ],
+        "deviations": [
+          "DEV-R163-1 the gate port omitted the spw build into dashboard/dist before the node suite: first run 697 / 1 fail (A4 ENOENT dist/index.html) / 1 skip; rerun after the build 699/699 (logs/HEAD_DASH_NODE2.txt)",
+          "DEV-R163-2 web tests 258/0/2 skipped (no sibling mobile worktree, JF_WRANGLER unset; REVIEW-162 saw the same; the implementer 259/0/1)",
+          "DEV-R163-3 own evidence PII: four /settings captures showed the Owner's name / handle (dotted-I spelling and input values missed by the DOM redaction) -> cropped to the footer; the first thumbnail comparison showed real people incl. a minor -> deleted and redrawn content-free; commit author name / e-mail, the seeded persona name in /u HAR titles and profile paths in build logs redacted -- all before the manifest",
+          "DEV-R163-4 /u Lighthouse once per preset (brief), base = preview.join-folk.com (= 9f331df, OPS-WEB-8), handle passed by environment (seeded staging persona)",
+          "DEV-R163-5 the r9e alias (= 93db5db per REVIEW-162) used read-only once, for the re-read comparison of R163-04",
+          "DEV-R163-6 Slow 3G = CDP Network.emulateNetworkConditions with the DevTools preset values (2000 ms, 50 000 B/s) in headless Chrome"
+        ],
+        "staging_writes": "none (read-only walks; no R163-named records); every context signed out (local 204); aliases deleted (404)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-163-20261118/TASK_RECORD_JF027_REVIEW_163.md",
+        "record_sha256": "3208894FB8F5332258327538846ECD28905EC6E5C8947523FB0CAEAD00D2E03A",
+        "findings_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-163-20261118/FINDINGS_163.md",
+        "findings_sha256": "5C8196308F3D44580B3959E579835EA6E75725CD44AE362BAEFAD11ED0E25BD8",
+        "verdict_file": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-163-20261118/VERDICT_R163.json",
+        "verdict_sha256": "C3DB3418D87C2432E738EB1679A1A36CE6DC61FB77871929DB87FA15E0438AAB",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-163-20261118/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "next": "S-PW-R9e-R2",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–217c"
+      },
+      "spw_r9e_r2_20261118_spwr9e2": {
+        "at": "2026-11-18T15:16:59.000Z",
+        "date": "2026-11-18",
+        "packet": "JF027-S-PW-R9e-R2 (S-PW track, Web: repairs of REVIEW-163)",
+        "node": "+s-pw-r9e-r2",
+        "implementer": "main AI session; 0 subagents",
+        "brief": "C:/dev/jf-briefs/S-PW-R9e-R2.md (sha256 9626E8494A42740229AD17D6C26524463A3EA619C1FF5D4F0CF5818C099D7C75)",
+        "inputs": {
+          "findings": "review-163-20261118/FINDINGS_163.md + BRIDGE_REVIEW_163.txt",
+          "record": "s-pw-r9e-r1-20261118/TASK_RECORD_JF027_S_PW_R9E_R1.md",
+          "rulings": "D-DASH-STANDARD-1, RULINGS-20261116.md (+ appends), D-R163-RATINGS, D-READINESS-COPY-1, D-THUMB-1"
+        },
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/spw-web",
+          "branch": "spw-r10 (from f985df7)",
+          "base": "f985df7bad68175c707aadb09efcdfe9e6aeed48",
+          "head": "7f8f56f0c97aba1b054ef46bf05a0e4c584f7d4c",
+          "commits": [
+            "b2d6730f7ec336e9b04d5670c86a705a721d1e7d SPWR9E2-A-REPAIRS: JF027 S-PW-R9e-R2 (REVIEW-163 repairs; D-R163-RATINGS, D-READINESS-COPY-1, D-THUMB-1). (1) R163-01 (P1) + D-READINESS-COPY-1: the Etkinlikle",
+            "7f8f56f0c97aba1b054ef46bf05a0e4c584f7d4c SPWR9E2-B-CONTRACT: contract section 28 amended by S-PW-R9e-R2 (docs/JF027-S-PW-R3-CLIENT-CONTRACT.md; append-only, no new section): the draft readiness = the"
+          ],
+          "pushed": false
+        },
+        "platform": "unchanged (binds 217c on staging)",
+        "mobile": "unchanged",
+        "surface_contract": "SURFACE_ROWS_R9E2.csv (10 changed rows: D039, D043, D127, W004, W005, W010, W011, W021, W022, W028); the register not edited",
+        "bridge": {
+          "head": "7f8f56f0 (+2)",
+          "readiness_table": "57/57 match (17 ready / 40 not ready), READINESS_TABLE_R9E2.md",
+          "thumbnails": "list 56x70 / 112x140, grid measured width x 150 / 2x; 45 renders, 0 width-only, 42 exact, 3 source-limited (480 px original); fallback 0 broken",
+          "helper": "packages/media-shared storageRenderUrl = the one implementation (dashboard lists, public SPA, edge preloads); posterThumb grep 0",
+          "public_lighthouse": "desktop organizer 96->96, personal 97->97, event 98->98; mobile 83->87, 82->87, 87->89 (base f985df7 alias r9e2base)",
+          "host_events_lighthouse": "9f331df 90 / 1372 ms -> 87 / 1813 ms (median of 5, interleaved; delta -3)",
+          "p4": "R163-04 fixed; R163-05 OPS-STAGING-HYGIENE-1; R163-06 by D-READINESS-COPY-1; R163-07 redacted (before-copy)",
+          "fails_before": "7/8 behavioural on f985df7 (1 control passes); head 8/8",
+          "har": "42 contexts, 2155 RPC calls, retired 0, not allow-listed 0 (263), third-party 0, production answered 0 (666 aborted)",
+          "commits": "2/4"
+        },
+        "proof": {
+          "dashboard": "tsc -p 0; tsc -b 0; vite build spw / staging / production 0; node 699/699; vitest 1567 / 0 / 11",
+          "web": "tsc 0; build 0; tests 259 / 0 (+1 skip)",
+          "walks": "scripts/driver_r9e2.mjs + walk/{w1_list,w1e_editor,w2_thumbs,w2b_dims,w3_public}.js",
+          "staging_writes": "none",
+          "deploy": "joinfolk-dashboard-live branch r9e2, joinfolk-web-preview branches r9e2 + r9e2base (3 deployments, all deleted; aliases 404); production, preview.join-folk.com and editor-v2 unchanged",
+          "end_state": "driver stopped, sessions signed out (local; DEV-R9E2-4), raw HARs / builds / extracts deleted"
+        },
+        "allow_list_diff": "none (263)",
+        "decisions_recorded": [
+          "D-R163-RATINGS",
+          "D-READINESS-COPY-1",
+          "D-THUMB-1"
+        ],
+        "open_questions": [
+          "OQ-SPWR9E2-1",
+          "OQ-SPWR9E2-2",
+          "OQ-SPWR9E2-3",
+          "OQ-SPWR9E2-4"
+        ],
+        "declared_deviations": [
+          "DEV-R9E2-1",
+          "DEV-R9E2-2",
+          "DEV-R9E2-3",
+          "DEV-R9E2-4",
+          "DEV-R9E2-5",
+          "DEV-R9E2-6",
+          "DEV-R9E2-7",
+          "DEV-R9E2-8"
+        ],
+        "pointer_note": "track and global pointers unchanged (D-LEDGER-POINTERS-1); the S-PW node carries its own pointer",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9e-r2-20261118/TASK_RECORD_JF027_S_PW_R9E_R2.md",
+        "record_sha256": "45FEFDAA2EF2557AA12A3E39FB29FE4225A12365D6C2C4E46D18C1D4EC3B9379",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9e-r2-20261118/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "REVIEW-163-R1 next (reviews 7f8f56f0)",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -169615,6 +169844,26 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-PW-R9e-R1 brief 2026-11-18; 0 subagents, D-SUBAGENT-LIMIT-3)",
       "reason": "S-PW-R9e-R1 implemented (D-R162-RATINGS + D-FAILS-BEFORE-2; repairs of REVIEW-162; Web spw-r10 f985df7b = 93db5db3 + 6 commits of 6, not pushed; 0 subagents; staging 217c): R162-01 eager first-screen posters + per-row reads after the first screen + Storage thumbnails (live Lighthouse /host/events signed-in desktop median of 5: base 9f331df 94 / LCP 1394 ms -> 92 / 1739 ms); R162-02 Etkinlikler one divided panel, Tarih (Bu hafta . Bu ay . Aralik), draft readiness from the editor read for rows in view (57/57 after scrolling); R162-03 /settings footer = PersonalFooter; R162-04 counters number over label (Kisisel alan + /u); P4: R162-05 / -06 fixed, -07 partly (OQ), -08 / -09 OQ, -10 fixed by D-FAILS-BEFORE-2 (fails-before 20/20 behavioural on 9f331df; R1 tests 12/12 on 93db5db). Tests: node 699/699, vitest 1559/0/11, web 259/0/1; HAR retired 0 / third-party 0 / production answered 0; r9e1 alias deleted; signed out; S-PW node IMPLEMENTED · awaiting review 163, pointer REVIEW-163; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217c."
+    },
+    {
+      "at": "2026-11-18T14:12:56.000Z",
+      "kind": "JF027_SPW_REVIEW163_RECORDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "JF-CLOSE-027 independent review 163 (review-only clean session; 0 sub-agents)",
+      "reason": "Independent review 163 of JF027-S-PW-R9e-R1 (Web spw-web spw-r10 f985df7b, staging 217c): REPAIR_REQUIRED. S-PW-R9e-R1 at f985df7: history linear (6 commits, 0 merges, one author, one declared amend d47db0b -> f985df7); every hunk classified (R162-01 + the three extra changes, P3 x3, P4, D-FAILS-BEFORE-2; nothing outside). Lighthouse /host/events signed in desktop median of 5 interleaved: base 9f331df 90 / LCP 1371 ms -> head 92 / LCP 1734 ms (delta +2; LCP = the first list poster); /u desktop 97 -> 97, mobile 83 -> 84. Deferral: per-row reads start ~40 ms after the eager posters, 1 read per Event per RPC on load; Slow 3G: all counts / sales / in-view dots filled 6 s after the rows. Readiness after scrolling 57/57 dotted, each read once; but one seated draft is shown ready while the editor says 2/3 (R163-01, P1). Thumbnails: the width-only render returns a centre strip (R163-02, P2); posterThumb is a copy (R163-03, P3). P3 walks pass (one divided panel, Tarih alone + combined, URL unchanged; /settings footer x6 tabs both widths; counters number over label, 16 px at 390). P4 outcomes as declared; OQ entries present with the > 10 lines reason. Fails-before 20/21 behavioural on 9f331df (1 control passes) + 12/12 on 93db5db, 33/33 at head; guard sites = 8. Suites: tsc 0, builds 0 x3, node 699/699, vitest 1559/0/11, web 258/0/2 skip (env). HAR 0 retired / 0 off allow-list (263) / 0 third-party / 0 production answered. Snapshot a4054e7: 162's write verbatim, nothing else swept in. S-PW node -> REPAIR_REQUIRED, pointer S-PW-R9e-R2; track and global pointers, execution checkpoint, task statuses, accepted heads and G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217c."
+    },
+    {
+      "at": "2026-11-18T15:16:59.000Z",
+      "kind": "JF027_SPW_R9E_R2_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-PW-R9e-R2 brief 2026-11-18; 0 subagents)",
+      "reason": "S-PW-R9e-R2 implemented (D-R163-RATINGS + D-READINESS-COPY-1 + D-THUMB-1; repairs of REVIEW-163; Web spw-r10 7f8f56f0 = f985df7b + 2 commits of 4, not pushed; 0 subagents; staging 217c): R163-01 the Etkinlikler draft readiness IS the editor's (readinessFlags inputs, the editor's queries publish / modules / seat-map, buildEventReadiness, readinessSummary): 57 drafts 17 ready / 40 not = the editor 57/57; R163-02 / R163-03 one Storage transform helper packages/media-shared storageRenderUrl (width + height + resize=cover, own origin only; posterThumb deleted): 45 renders 0 width-only, 42 exact, 3 source-limited, grid 2x 1.00 px per device px; public pages layout unchanged, Lighthouse once each delta >= 0; D-READINESS-COPY-1 one line (green Yayina hazir / red Yayina hazir degil . n/m) on row and header; P4 R163-04 counts once per page load (fixed), -05 OPS-STAGING-HYGIENE-1, -06 by the ruling, -07 R1 record redacted (before-copy). /host/events Lighthouse signed-in desktop median of 5: 9f331df 90 / 1372 ms -> 87 / 1813 ms (delta -3). Tests: node 699/699, vitest 1567/0/11, web 259/0/1; fails-before 7/8 behavioural on f985df7 (1 control); HAR retired 0 / off allow-list 0 / third-party 0 / production answered 0; aliases r9e2 / r9e2base deleted; signed out (DEV-R9E2-4); S-PW node IMPLEMENTED · awaiting review 163-R1, pointer REVIEW-163-R1; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217c."
     }
   ],
   "delegated_decision_policy": {
@@ -195788,6 +196037,51 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-162-20261118/TASK_RECORD_JF027_REVIEW_162.md"
+    },
+    {
+      "id": "D-027-SPW-REVIEW163",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "at": "2026-11-18T14:12:56.000Z",
+      "note": "verdict note, not an Owner decision",
+      "track": "S",
+      "findings": [
+        {
+          "id": "R163-01",
+          "proposed_rating": "P1",
+          "title": "Draft readiness shown as ready while the editor says not ready (seated draft): the list folds the editor rule with seatPlanOn=false"
+        },
+        {
+          "id": "R163-02",
+          "proposed_rating": "P2",
+          "title": "Poster thumbnails broken: the width-only render keeps the original height, so the list box shows a 6-8x zoomed centre strip; grid thumbnails blurry at <= 1024 px"
+        },
+        {
+          "id": "R163-03",
+          "proposed_rating": "P3",
+          "title": "posterThumb is a copy of the public site's storageRenderUrl (same regex and body), not the same function"
+        },
+        {
+          "id": "R163-04",
+          "proposed_rating": "P4",
+          "title": "Katılımcı (get_event_stats_v1) re-read on every chip / sort / search / Tarih change (pre-existing; Tarih adds a trigger)"
+        },
+        {
+          "id": "R163-05",
+          "proposed_rating": "P4",
+          "title": "posterThumb rewrites any *.supabase.co poster URL, so the 65 seed rows with production Storage URLs request the production render endpoint"
+        },
+        {
+          "id": "R163-06",
+          "proposed_rating": "P4",
+          "title": "List readiness copy / colour is not the editor's: the editor header shows 'Yayına hazır n/m' in the accent colour (no dot); the list shows red 'Yayına hazır değil' / grey 'Yayına hazır'; the kroki shows grey 'Taslak · 3/4 hazır'"
+        },
+        {
+          "id": "R163-07",
+          "proposed_rating": "P4",
+          "title": "R1 task record spells the Owner's surname (as the widened redaction needle)"
+        }
+      ],
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-163-20261118/TASK_RECORD_JF027_REVIEW_163.md"
     }
   ],
   "scope_dispositions": [
@@ -307239,6 +307533,22 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "S-PW-R9e-R1 (Web spw-r10 f985df7b, IMPLEMENTED · awaiting review 163; S-PW node pointer REVIEW-163); the accepted Web head, execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9e-r1-20261118/TASK_RECORD_JF027_S_PW_R9E_R1.md"
+    },
+    {
+      "at": "2026-11-18T14:12:56.000Z",
+      "previous": "JF027_P9_R17_REVIEW161_REPAIR_REQUIRED_P_e856b3f9",
+      "current": "JF027_P9_R17_REVIEW161_REPAIR_REQUIRED_P_e856b3f9",
+      "kind": "INDEPENDENT_REVIEW_RECORDED",
+      "detail": "review 163 of JF027-S-PW-R9e-R1 at Web spw-web spw-r10 f985df7b: REPAIR_REQUIRED; S-PW node pointer S-PW-R9e-R2; the execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-163-20261118/TASK_RECORD_JF027_REVIEW_163.md"
+    },
+    {
+      "at": "2026-11-18T15:16:59.000Z",
+      "previous": "JF027_P9_R17_REVIEW161_REPAIR_REQUIRED_P_e856b3f9",
+      "current": "JF027_P9_R17_REVIEW161_REPAIR_REQUIRED_P_e856b3f9",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "S-PW-R9e-R2 (Web spw-r10 7f8f56f0, IMPLEMENTED · awaiting review 163-R1; S-PW node pointer REVIEW-163-R1); the accepted Web head, execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9e-r2-20261118/TASK_RECORD_JF027_S_PW_R9E_R2.md"
     }
   ],
   "next_checkpoint": {
@@ -326729,5 +327039,7 @@
   "execution_checkpoint_before_20261118_p9r17r1": "JF027_P9_R17_IMPLEMENTED_REVIEW_161_NEXT_P_2c0cc7be",
   "checkpoint_evidence_before_20261118_p9r17r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r17-20261118/TASK_RECORD_JF027_P9_R17.md",
   "updated_at_before_20261118_p9r17r1": "2026-11-18T12:16:02.000Z",
-  "updated_at_before_20261118_spwr9e1": "2026-11-18T13:01:09.000Z"
+  "updated_at_before_20261118_spwr9e1": "2026-11-18T13:01:09.000Z",
+  "updated_at_before_20261118_review163": "2026-11-18T14:04:20.000Z",
+  "updated_at_before_20261118_spwr9e2": "2026-11-18T14:12:56.000Z"
 }
