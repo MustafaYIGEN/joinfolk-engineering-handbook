@@ -10493,3 +10493,20 @@ Source: the D-23a-R1 brief `C:\dev\jf-briefs\D-23a-R1.md` (sha256 32CED7816267B9
 - Source: the same brief, its Owner paragraph, verbatim:
   > **D-PERSONAL-SETTINGS-1 (Owner, 2026-11-18 10:40)** — the old `/settings/profile` page and the footer link pile (İletişim · Adresler · Şifre · Başka işletme ekle) are removed. Top bar gains **Ayarlar** (gear) next to Çıkış → `/settings` as a T2 page mirroring mobile Ayarlar: tabs **Profil** (avatar upload to Storage — no URL field —, name, @handle with availability check, bio with limit, city) · **Gizlilik** (public/private profile; "Önerilerde görün" only when the server exposes the read — else hidden) · **Bildirimler** (the 7 category switches, same keys as mobile) · **Hesap** (e-mail read-only, password change, contact info, addresses) · **İşletmeler** (my organizer accounts, "Başka işletme ekle") · **Hesabı sil** (existing flow). "Profilini düzenle" on the header card → `/settings?tab=profile`; the card's buttons sit under the card, primary filled (R160-01: layout = PROFILE-KROKI, counters compact, centred at 390). Footer everywhere = legal links + language only.
 - Retires /settings/profile and the separate /settings/contact | password | addresses pages as destinations (old addresses redirect to the matching /settings tab); closes R160-01 (header card layout = PROFILE-KROKI). Applied by S-PW-R9e stages C–D.
+
+## D-CAPACITY-3 (Owner, 2026-11-18 12:15; P9 track, Katılım sınırı = events.join_limit) (recorded 2026-11-18T11:18:26.000Z by JF027-P9-R17-R1 step 0)
+
+- Source: C:/dev/jf-briefs/P9-R17-R1.md (SHA-256 40A36A3E38D590DC5F9363D98C0781F8F886DC1118F7C2D4896C9F2BAA9CDDCD; copy in the task evidence JF-CLOSE-027/p9-r17-r1-20261118/logs/), title and Owner paragraph verbatim:
+  > # JF027-P9-R17-R1 — Repair before review: Katıl limit reads a new nullable `join_limit` (legacy `capacity` ignored for Katıl, no backfill); relic titles flagged for Owner copy review stay as-is
+  >
+  > **D-CAPACITY-3 (Owner, 2026-11-18 12:15)** — the Katılım sınırı is a **new nullable column** `events.join_limit` (and `reservation_limit` stays `max_reservations`). `set_my_event_rsvp_v2` (and every join path) enforces `EVENT_FULL` **only** when `join_limit` is set; the legacy `capacity` column is never read for Katıl (the old create form filled it on hundreds of Events — those must not become "full"). No backfill from `capacity`. The personal-Event ceiling (`min(…, 30)` → `CAPACITY_REACHED`) is unchanged and evaluated after `join_limit`. Host-side reads expose `join_limit`; the dashboard field writes it (R9e one-liner, note in contracts). Relic titles: D-RELIC-NAMES-1A is superseded — four-locale titles are allowed; the 25 TR titles stay `needs_copy_review` until the Owner returns the list (export it to the record as a table: key · EN · TR · DE · ES).
+
+- Supersedes the P9-R17 reading of D-R17-SCOPE item 1 (Katılım sınırı = events.capacity with sales and reservations off): Katıl reads events.join_limit only; events.capacity is not read for Katıl and is not copied (no backfill). Applied by P9-R17-R1 in migration 217d (regenerated in place; applied nowhere). PRODUCTION NOT_APPLIED for migrations 121–217d.
+
+## D-RELIC-NAMES-1A superseded (Owner, 2026-11-18 12:15; within D-CAPACITY-3) (recorded 2026-11-18T11:18:26.000Z by JF027-P9-R17-R1 step 0)
+
+- Source: the same paragraph, its relic sentences, verbatim:
+  > Relic titles: D-RELIC-NAMES-1A is superseded — four-locale titles are allowed; the 25 TR titles stay `needs_copy_review` until the Owner returns the list (export it to the record as a table: key · EN · TR · DE · ES).
+
+- D-RELIC-NAMES-1A (one English name per relic, P4-RULINGS) no longer binds: relic_catalog_v1.title_tr / title_en / title_de / title_es (217d item 15) are allowed. The 25 TR titles stay as 217d seeds them with needs_copy_review = true until the Owner returns the list; the export (key · EN · TR · DE · ES) is in TASK_RECORD_JF027_P9_R17_R1.md.
+

@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-18T11:20:34.000Z",
+  "updated_at": "2026-11-18T13:01:09.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35844,6 +35844,13 @@
           "status": "OPEN",
           "reason": "S-PW-R9e implemented (D-R9E-SCOPE + D-PERSONAL-AREA-3 + D-PERSONAL-SETTINGS-1; D-DASH-STANDARD-1 T1/T2, D-BRAND-ICONS-1, R160-01; Web spw-r10 93db5db3 = 9f331dff + 8 commits of 20, not pushed; 3 code-only subagents stopped at 11:05 on the Owner's quota rule, then main session only (DEV-R9E-1); staging 217c): T1 list template (per-user list/grid), Etkinlikler without KPI tiles (chips Yaklasan . Taslak . Gecmis . Arsiv, Katilimci, Satis, row menu Sil / Arsivle), Gorevlerim kroki board (groups, one open card, one action per row) + the Event role chip and action on personal cards, Uyeler T1, Mesajlar T2, shell (butterfly, no Event strip) + brand loader + favicon / OG, Host Ayarlar T2, the personal /settings (6 tabs; avatar to Storage; handle check; bio 160; visibility; 7 notification keys; allow-list +4 = 263), Kisisel alan (no access chip, switcher staff entry, PROFILE-KROKI header, photo note, T1 tickets, footer = legal + language), contract section 28, 7 walk repairs. Tests: node 699/699, vitest 1547/0/11, web 259/0/1; fails-before on 9f331df 20/21 by assertion (1 control). Walks 1280 dark + 390 light (Host, user+6, user+8, anon); Lighthouse live public desktop 87/98/100, mobile 88/81/92, dashboard /host/events 83 (OQ); HAR retired 0 / third-party 0 / production answered 0; staging state restored; signed out; S-PW node IMPLEMENTED · awaiting review 162, pointer REVIEW-162; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217c.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9e-20261118/TASK_RECORD_JF027_S_PW_R9E.md"
+        },
+        {
+          "at": "2026-11-18T13:01:09.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-P9-R17-R1 (P9 track, implementer, fresh session: repair before review 161 - D-CAPACITY-3: the Katilim siniri is a new nullable events.join_limit read by every join path (EVENT_FULL only when set; the legacy events.capacity never read for Katil; no backfill; the personal ceiling of 30 unchanged after it); D-RELIC-NAMES-1A superseded (four-locale relic titles allowed; the 25 TR titles stay needs_copy_review; exported to the record); D-CAPACITY-3 recorded at step 0) at Platform p9-r10 e856b3f9 (2c0cc7be + 1 commits of 2, 0 sub-agents, no live key used); 217d regenerated in place 57E4259B -> 726E7D2E (applied nowhere); 207 - 217c frozen; F1 from scratch #45..#226 --reapply 182 / 0 stops / 0 warnings (fingerprint a086e35f = c217d's); F2 217d (726E7D2E) first apply 1,379 ms, re-run / REAPPLY x2 unchanged, R149-06 no-op 217c .. 216, refusals PREREQUISITE_MISSING / PREIMAGE_DRIFT (32 functions); staging shape (pre-217c dump -> 217c -> 217d) 1,087 ms, 0 Events with a join_limit (523 open Events with a legacy capacity not capped; capacity values byte-identical), backfill 409 areas, REAPPLY x2 unchanged, data unchanged; item 1 rows C1-C5 green on 217d (C1 legacy capacity 20 + 25 attendees -> accepted; C2 Host-written join_limit 20 -> the 21st EVENT_FULL; C3 approve EVENT_FULL; C4 personal join_limit 40 -> the 31st CAPACITY_REACHED; C5 sales on / reservations on unchanged); 217d suite 47 / 47 on 217d (both worlds), 12 / 47 on 217c by assertion; 217c 87 / 217b 20 / 217a 35 / 217 48 / 216e 18 / 216d 60 / 216c 29 / 216 70 / 215 112 / address sweep 9 / build-41 replay 11 on all four worlds; anon leak sweep 69 functions 144 calls 0 leaks; photo leaks 0 (136 calls x 3 worlds); battery 79 suites 0 rows changed (2,709 passing on 217d); function grants anon 72 / authenticated 675 / PUBLIC 0 (as P9-R17), + column UPDATE (join_limit) for authenticated; locks events + layout_areas + relic_catalog_v1 ACCESS EXCLUSIVE, notification_type_policy_v1 ROW EXCLUSIVE, no rewrite, the events column add 6 ms, the commit window ~1.0 s local / ~4.6 s hosted; boards p95 96 ms unchanged; contracts 1,608 / 1,616 (3 pre-existing), Edge 44 / 44; 16 declared deviations; P9 node +p9-r17-r1 IMPLEMENTED · awaiting review 161, node pointer REVIEW-161 (binds e856b3f9); track, global, S and D pointers, G6, accepted heads (platform_accepted_head cd76a94d) and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–217d.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r17-r1-20261118/TASK_RECORD_JF027_P9_R17_R1.md"
         }
       ],
       "execution_subgates": [
@@ -61369,7 +61376,7 @@
         "pointer_rule_20261028_records_3": "node pointer -> STORE-READY (the next packet on the D-13 head); track pointers unchanged (D-LEDGER-POINTERS-1: acceptances move the node pointer only)"
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2 +review-151-r2 +p9-r15-accept +p9-r16 +review-155 +p9-r16-accept +p9-r17",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2 +review-151-r2 +p9-r15-accept +p9-r16 +review-155 +p9-r16-accept +p9-r17 +p9-r17-r1",
         "status": "IMPLEMENTED · awaiting review 161",
         "pointer": "REVIEW-161",
         "at": "2026-10-24T08:29:40.000Z",
@@ -62964,6 +62971,16 @@
           "next": "REVIEW-161",
           "see": "p9_r17_implemented_20261118_p9r17",
           "note": "migration 217d 57E4259B (applied nowhere); review 161 binds 2c0cc7be; platform_accepted_head unchanged (cd76a94d)"
+        },
+        "node_before_20261118_p9r17r1": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2 +review-151-r2 +p9-r15-accept +p9-r16 +review-155 +p9-r16-accept +p9-r17",
+        "implemented_in_p9r17r1_20261118_p9r17r1": {
+          "at": "2026-11-18T13:01:09.000Z",
+          "head": "e856b3f9436472889439e9ed8b1ffceef3fa0e27",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r17-r1-20261118/TASK_RECORD_JF027_P9_R17_R1.md",
+          "record_sha256": "19395BCD4777C9A2DB92BD040DDF99C5C98E8551DFA3AD4DD4F95EBEB1590D5C",
+          "next": "REVIEW-161",
+          "see": "p9_r17_r1_implemented_20261118_p9r17r1",
+          "note": "migration 217d regenerated 57E4259B -> 726E7D2E (applied nowhere); review 161 binds e856b3f9; platform_accepted_head unchanged (cd76a94d)"
         }
       },
       "s_de_d_20261024_records_1": {
@@ -83257,6 +83274,81 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–217c"
+      },
+      "p9_r17_r1_implemented_20261118_p9r17r1": {
+        "at": "2026-11-18T13:01:09.000Z",
+        "date": "2026-11-18",
+        "packet": "JF027-P9-R17-R1 (P9 track; implementer, fresh session; repair before review 161: D-CAPACITY-3 events.join_limit, the relic titles kept for the Owner copy review)",
+        "node": "+p9-r17-r1",
+        "status": "IMPLEMENTED · awaiting review 161",
+        "pointer": "REVIEW-161",
+        "implementer": "one AI session (fresh; it ran no review: D-SESSION-ROLE-1), 0 sub-agents (D-SUBAGENT-LIMIT-3)",
+        "brief": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r17-r1-20261118/logs/P9-R17-R1.md (sha256 40A36A3E38D590DC5F9363D98C0781F8F886DC1118F7C2D4896C9F2BAA9CDDCD)",
+        "step0": "D-CAPACITY-3 (the brief title line and the Owner paragraph verbatim) + the D-RELIC-NAMES-1A supersession note (its relic sentences verbatim): DECISIONS.md 152BB91A -> 0D35F119 (dry run on a copy first)",
+        "input": "P9-R17-R1.md (D-CAPACITY-3, the D-RELIC-NAMES-1A supersession); P9-R17.md; RULINGS-20261116.md; p9-r17-20261118 (record, bridge, OQ-P9R17-1..6); the dashboard lib/attendanceCap.ts (spw-web: the table read / write of the Katilim siniri)",
+        "rulings_applied": [
+          "D-CAPACITY-3 (step 0)",
+          "D-RELIC-NAMES-1A superseded (step 0)",
+          "D-R17-SCOPE",
+          "D-CAPACITY-2",
+          "D-SUBAGENT-LIMIT-3",
+          "D-SESSION-ROLE-1",
+          "D-UNATTENDED-1",
+          "D-STACK-SECRETS-1",
+          "D-FIXTURE-1",
+          "D-LEDGER-SERIAL-1"
+        ],
+        "binds": "e856b3f9436472889439e9ed8b1ffceef3fa0e27",
+        "items": {
+          "1": "Katilim siniri = the new nullable events.join_limit (no default, CHECK >= 1, no backfill): EVENT_FULL on Katil v2 / v1 and the Host approve only when set (sales / reservations off); the legacy capacity never read for Katil; the personal ceiling of 30 unchanged after it; GRANT UPDATE (join_limit) TO authenticated; five feed reads name the 217c Event columns (results unchanged)",
+          "15": "relic titles kept as P9-R17 seeded them (25 needs_copy_review); D-RELIC-NAMES-1A superseded; the export table (key / EN / TR / DE / ES) in the record"
+        },
+        "bridge": "BRIDGE_P9_R17_R1.txt",
+        "platform": {
+          "worktree": "C:/dev/joinfolk-worktrees/p9-r10",
+          "branch": "p9-r10",
+          "base": "2c0cc7be05c185697ad8fa74775e7c91acbd928a",
+          "head": "e856b3f9436472889439e9ed8b1ffceef3fa0e27",
+          "commits": [
+            "e856b3f9 P9R17R1-1: 217d repaired before review (D-CAPACITY-3, regenerated in place; applied nowhere): 57E4259B -> 726E7D2E. The Katilim siniri is a new nullable events.join_limit "
+          ],
+          "commit_budget": 2,
+          "pushed": false
+        },
+        "migration_217d": {
+          "217d": "20270305220000_p9_r17_launch_fixes.sql (manifest entry 226, runbook mode m217d|226), regenerated in place",
+          "sha256_217d_before": "57E4259B3811E75DC5D15D4D793F934129A7431C4290E36FC401A927E85AEFFE",
+          "sha256_217d": "726E7D2EA7C619810C63F68FC02F2218EB0D25037AFF0CCE93A3179C110C513D",
+          "applied": "nowhere (local disposable only)"
+        },
+        "migrations_207_217c": "frozen, unchanged (216 11D1C81A, 216a 64C77895, 216b 72EB9698, 216c 89C8F595, 216d B9EDF02B, 216e C92C4394, 217 00F264A8, 217a 1BF1DA42, 217b 87A6C654, 217c 39FDC817)",
+        "edge_functions": "none changed",
+        "no_live_key_used": true,
+        "proof": {
+          "head": "e856b3f9",
+          "counted_at": "e856b3f9",
+          "folder": "out/proof",
+          "summary": "F1 from scratch #45..#226 --reapply 182 / 0 stops / 0 warnings (fingerprint a086e35f = c217d's); F2 217d (726E7D2E) first apply 1,379 ms, re-run / REAPPLY x2 unchanged, R149-06 no-op 217c .. 216, refusals PREREQUISITE_MISSING / PREIMAGE_DRIFT (32 functions); staging shape (pre-217c dump -> 217c -> 217d) 1,087 ms, 0 Events with a join_limit (523 open Events with a legacy capacity not capped; capacity values byte-identical), backfill 409 areas, REAPPLY x2 unchanged, data unchanged; item 1 rows C1-C5 green on 217d (C1 legacy capacity 20 + 25 attendees -> accepted; C2 Host-written join_limit 20 -> the 21st EVENT_FULL; C3 approve EVENT_FULL; C4 personal join_limit 40 -> the 31st CAPACITY_REACHED; C5 sales on / reservations on unchanged); 217d suite 47 / 47 on 217d (both worlds), 12 / 47 on 217c by assertion; 217c 87 / 217b 20 / 217a 35 / 217 48 / 216e 18 / 216d 60 / 216c 29 / 216 70 / 215 112 / address sweep 9 / build-41 replay 11 on all four worlds; anon leak sweep 69 functions 144 calls 0 leaks; photo leaks 0 (136 calls x 3 worlds); battery 79 suites 0 rows changed (2,709 passing on 217d); function grants anon 72 / authenticated 675 / PUBLIC 0 (as P9-R17), + column UPDATE (join_limit) for authenticated; locks events + layout_areas + relic_catalog_v1 ACCESS EXCLUSIVE, notification_type_policy_v1 ROW EXCLUSIVE, no rewrite, the events column add 6 ms, the commit window ~1.0 s local / ~4.6 s hosted; boards p95 96 ms unchanged; contracts 1,608 / 1,616 (3 pre-existing), Edge 44 / 44"
+        },
+        "open_questions": [
+          "OQ-P9R17R1-1 the dashboard field moves from capacity to join_limit (S-PW-R9e one-liner; until then a Host limit lands in the legacy column, which Katil ignores)",
+          "OQ-P9R17R1-2 events joins the 217d runbook prelude (ACCESS EXCLUSIVE on a hot table: the OPS window)",
+          "OQ-P9R17R1-3 the Owner returns the relic TR list (25 rows needs_copy_review)",
+          "OQ-P9R17-4 EVENT_FULL client copy (carried)",
+          "OQ-P9R17-5 VITE_SERVER_217D=1 (OPS, carried)",
+          "OQ-P9R17-6 the mobile post page binds get_media_post_v1 (carried)"
+        ],
+        "declared_deviations": 16,
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r17-r1-20261118/TASK_RECORD_JF027_P9_R17_R1.md",
+        "record_sha256": "19395BCD4777C9A2DB92BD040DDF99C5C98E8551DFA3AD4DD4F95EBEB1590D5C",
+        "record_note": "the SHA-256 of the complete record file, computed after its last section (9, Ledger); the record was frozen before the dry run and is not edited after this write (R113-3 method)",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r17-r1-20261118/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "next": "review 161 (a fresh session, D-SESSION-ROLE-1) binds e856b3f9 (217d as repaired by P9-R17-R1, on top of 217 .. 217c); PASS is not closure; then the Owner's acceptance; then an OPS packet applies 217d to staging (and sets VITE_SERVER_217D=1 on the dashboard staging build) before Packet C's train; the dashboard's Katilim siniri field moves to join_limit (S-PW-R9e one-liner); 218 (the 216b shim removal, the location-column revocation, the anon rate limit) after build 42 on both stores (D-GATE-2)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged (platform_accepted_head cd76a94d)",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
       }
     },
     {
@@ -162770,7 +162862,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P9_R17_IMPLEMENTED_REVIEW_161_NEXT_P_2c0cc7be",
+  "execution_checkpoint": "JF027_P9_R17_R1_IMPLEMENTED_REVIEW_161_NEXT_P_e856b3f9",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -169247,6 +169339,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-PW-R9e brief 2026-11-18; 3 subagents stopped at 11:05 on the Owner instruction, then main session only: DEV-R9E-1)",
       "reason": "S-PW-R9e implemented (D-R9E-SCOPE + D-PERSONAL-AREA-3 + D-PERSONAL-SETTINGS-1; D-DASH-STANDARD-1 T1/T2, D-BRAND-ICONS-1, R160-01; Web spw-r10 93db5db3 = 9f331dff + 8 commits of 20, not pushed; 3 code-only subagents stopped at 11:05 on the Owner's quota rule, then main session only (DEV-R9E-1); staging 217c): T1 list template (per-user list/grid), Etkinlikler without KPI tiles (chips Yaklasan . Taslak . Gecmis . Arsiv, Katilimci, Satis, row menu Sil / Arsivle), Gorevlerim kroki board (groups, one open card, one action per row) + the Event role chip and action on personal cards, Uyeler T1, Mesajlar T2, shell (butterfly, no Event strip) + brand loader + favicon / OG, Host Ayarlar T2, the personal /settings (6 tabs; avatar to Storage; handle check; bio 160; visibility; 7 notification keys; allow-list +4 = 263), Kisisel alan (no access chip, switcher staff entry, PROFILE-KROKI header, photo note, T1 tickets, footer = legal + language), contract section 28, 7 walk repairs. Tests: node 699/699, vitest 1547/0/11, web 259/0/1; fails-before on 9f331df 20/21 by assertion (1 control). Walks 1280 dark + 390 light (Host, user+6, user+8, anon); Lighthouse live public desktop 87/98/100, mobile 88/81/92, dashboard /host/events 83 (OQ); HAR retired 0 / third-party 0 / production answered 0; staging state restored; signed out; S-PW node IMPLEMENTED · awaiting review 162, pointer REVIEW-162; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217c."
+    },
+    {
+      "at": "2026-11-18T13:01:09.000Z",
+      "kind": "JF027_P9_R17_R1_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (P9-R17-R1 brief; D-CAPACITY-3 (step 0); D-UNATTENDED-1; 0 sub-agents, D-SUBAGENT-LIMIT-3)",
+      "reason": "JF027-P9-R17-R1 (P9 track, implementer, fresh session: repair before review 161 - D-CAPACITY-3: the Katilim siniri is a new nullable events.join_limit read by every join path (EVENT_FULL only when set; the legacy events.capacity never read for Katil; no backfill; the personal ceiling of 30 unchanged after it); D-RELIC-NAMES-1A superseded (four-locale relic titles allowed; the 25 TR titles stay needs_copy_review; exported to the record); D-CAPACITY-3 recorded at step 0) at Platform p9-r10 e856b3f9 (2c0cc7be + 1 commits of 2, 0 sub-agents, no live key used); 217d regenerated in place 57E4259B -> 726E7D2E (applied nowhere); 207 - 217c frozen; F1 from scratch #45..#226 --reapply 182 / 0 stops / 0 warnings (fingerprint a086e35f = c217d's); F2 217d (726E7D2E) first apply 1,379 ms, re-run / REAPPLY x2 unchanged, R149-06 no-op 217c .. 216, refusals PREREQUISITE_MISSING / PREIMAGE_DRIFT (32 functions); staging shape (pre-217c dump -> 217c -> 217d) 1,087 ms, 0 Events with a join_limit (523 open Events with a legacy capacity not capped; capacity values byte-identical), backfill 409 areas, REAPPLY x2 unchanged, data unchanged; item 1 rows C1-C5 green on 217d (C1 legacy capacity 20 + 25 attendees -> accepted; C2 Host-written join_limit 20 -> the 21st EVENT_FULL; C3 approve EVENT_FULL; C4 personal join_limit 40 -> the 31st CAPACITY_REACHED; C5 sales on / reservations on unchanged); 217d suite 47 / 47 on 217d (both worlds), 12 / 47 on 217c by assertion; 217c 87 / 217b 20 / 217a 35 / 217 48 / 216e 18 / 216d 60 / 216c 29 / 216 70 / 215 112 / address sweep 9 / build-41 replay 11 on all four worlds; anon leak sweep 69 functions 144 calls 0 leaks; photo leaks 0 (136 calls x 3 worlds); battery 79 suites 0 rows changed (2,709 passing on 217d); function grants anon 72 / authenticated 675 / PUBLIC 0 (as P9-R17), + column UPDATE (join_limit) for authenticated; locks events + layout_areas + relic_catalog_v1 ACCESS EXCLUSIVE, notification_type_policy_v1 ROW EXCLUSIVE, no rewrite, the events column add 6 ms, the commit window ~1.0 s local / ~4.6 s hosted; boards p95 96 ms unchanged; contracts 1,608 / 1,616 (3 pre-existing), Edge 44 / 44; 16 declared deviations; P9 node +p9-r17-r1 IMPLEMENTED · awaiting review 161, node pointer REVIEW-161 (binds e856b3f9); track, global, S and D pointers, G6, accepted heads (platform_accepted_head cd76a94d) and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–217d."
     }
   ],
   "delegated_decision_policy": {
@@ -195455,7 +195557,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r17-20261118/TASK_RECORD_JF027_P9_R17.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r17-r1-20261118/TASK_RECORD_JF027_P9_R17_R1.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -306787,6 +306889,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "S-PW-R9e (Web spw-r10 93db5db3, IMPLEMENTED · awaiting review 162; S-PW node pointer REVIEW-162); the accepted Web head, execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9e-20261118/TASK_RECORD_JF027_S_PW_R9E.md"
+    },
+    {
+      "at": "2026-11-18T13:01:09.000Z",
+      "previous": "JF027_P9_R17_IMPLEMENTED_REVIEW_161_NEXT_P_2c0cc7be",
+      "current": "JF027_P9_R17_R1_IMPLEMENTED_REVIEW_161_NEXT_P_e856b3f9",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "P9-R17-R1 regenerated migration 217d 57E4259B -> 726E7D2E at Platform p9-r10 e856b3f9 (IMPLEMENTED · awaiting review 161); P9 node pointer REVIEW-161 (binds e856b3f9); track / global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r17-r1-20261118/TASK_RECORD_JF027_P9_R17_R1.md"
     }
   ],
   "next_checkpoint": {
@@ -326272,5 +326382,8 @@
   "execution_checkpoint_before_20261118_p9r17": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
   "checkpoint_evidence_before_20261118_p9r17": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review155-20261116/TASK_RECORD_JF027_REVIEW_155.md",
   "updated_at_before_20261118_p9r17": "2026-11-18T08:57:50.000Z",
-  "updated_at_before_20261118_spwr9e": "2026-11-18T10:48:34.000Z"
+  "updated_at_before_20261118_spwr9e": "2026-11-18T10:48:34.000Z",
+  "execution_checkpoint_before_20261118_p9r17r1": "JF027_P9_R17_IMPLEMENTED_REVIEW_161_NEXT_P_2c0cc7be",
+  "checkpoint_evidence_before_20261118_p9r17r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r17-20261118/TASK_RECORD_JF027_P9_R17.md",
+  "updated_at_before_20261118_p9r17r1": "2026-11-18T12:16:02.000Z"
 }
