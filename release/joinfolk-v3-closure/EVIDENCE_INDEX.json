@@ -88833,6 +88833,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "mobile app not run (app band OQ-R158-3); R156-03 not reproducible on 217c; Event never published (no buyer flow on the public site by ruling OQ-1); screenshots spot-read; PRODUCTION NOT_APPLIED for migrations 121–217c"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R10A1R1-20261118",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r1-20261118/TASK_RECORD_JF027_S_PW_R10A_1_R1.md",
+      "sha256": "881934F549E8744CF70D8ECBA1E3EB17EF54010E0EBD4E910A96526D7FF3095D",
+      "observed_at": "2026-11-18T01:54:02.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "dashboard: tsc -p / tsc -b / vite build spw + staging + production (scripts/build_r10r1.sh) / node --test (JOINFOLK_PLATFORM_RELEASE_ROOT) / vitest; web: tsc / build / npm test; fails-before on a worktree of 7c1f57c; scripts/driver_r10r1.mjs + walk/*.js (staging 217c, R10R1-* writes only; playwright-core + system Chrome); merge_r10r1.py; decisions_r10r1.py; ledger_spwr10r1.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R10a-1-R1 (Web spw-r10 34b46973 = 7c1f57cb + 4 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R10A_1_R1.md": "881934F549E8744CF70D8ECBA1E3EB17EF54010E0EBD4E910A96526D7FF3095D",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "the closed-area memory is per browser (another device reopens with defaults) until a server flag (217d/218); the multi-area rollback is not exercised on staging; the published-Event question walked with a client-side status; 127 production Storage requests aborted (OPS-STAGING-HYGIENE-1)",
+      "production": "PRODUCTION NOT_APPLIED for migrations 121–217c"
     }
   ],
   "source_references": [
@@ -89325,7 +89345,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
-  "updated_at": "2026-11-18T00:49:18.000Z",
+  "updated_at": "2026-11-18T01:54:02.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89901,5 +89921,6 @@
   "updated_at_before_20261117_spwr10a1": "2026-11-17T20:08:32.000Z",
   "updated_at_before_20261117_review_157_r1": "2026-11-17T21:33:53.000Z",
   "updated_at_before_20261118_spwr9d": "2026-11-17T23:41:20.000Z",
-  "updated_at_before_20261118_review158": "2026-11-18T00:25:07.000Z"
+  "updated_at_before_20261118_review158": "2026-11-18T00:25:07.000Z",
+  "updated_at_before_20261118_spwr10r1": "2026-11-18T00:49:18.000Z"
 }
