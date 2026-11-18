@@ -89158,6 +89158,47 @@
         "BRIDGE_P9_R17_R3.txt": "the bridge, kept in the evidence folder"
       },
       "limitations": "implementer self-check by a fresh implementer session (D-SESSION-ROLE-1; review 161-R1 is another session); local disposable containers only (p9r17r3-db 127.0.0.1:59735, p9r17r3-chain 127.0.0.1:59736, fresh for the proof); the battery a declared list of 79 suites; no client changed (the binds are S-PW / d23b); no Edge Function changed; no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–217d"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW163R1-20261118",
+      "class": "INDEPENDENT_REVIEW+DIFF+BUILDS_TESTS+FAIL_BEFORE_8+LIVE_WALKS_1280_390+EDITOR_READINESS_57+QUERY_KEYS+THUMBNAIL_DIMS_4W_2DPR+PUBLIC_PAGES+LIGHTHOUSE_LIVE_MEDIAN5+HAR+PRODUCTION_HOSTS_BLOCKED+COUNT_REREADS+HANDBOOK_REPAIR_CHECK+PII",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-163-r1-20261118/TASK_RECORD_JF027_REVIEW_163_R1.md",
+      "sha256": "A68800720727538D527262139B499065BEB35258A71CADEFA7B3CED7FED63037",
+      "observed_at": "2026-11-18T16:14:31.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/gate.sh (head clone; node rerun with dist); fails-before vitest JSON of r9e2-lists on an extract of f985df7 and on the head; deploy_r163r1.sh build/deploy/delete + cf.sh; driver_r163r1.mjs + run_r163r1.mjs + walk/{w1_list,w1c_counts,w1e_editor,w1k_keys,w2_thumbs,w3_public}.js (Playwright, headless Chrome, review-163-r1 aliases); lh_dash_r163r1.mjs (median of 5, interleaved) + lh_live_r163r1.mjs (public pages, median of 5, interleaved); per_event_reads.py; har_sanitize_r163r1.py / har_summary_r163r1.py; pii_scan.py; ledger_lines_check.py + handbook repair check (git fsck / hash-object); ledger_review163r1.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-163-R1 of JF027-S-PW-R9e-R2 (Web spw-web spw-r10 7f8f56f0)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_163_R1.md": "A68800720727538D527262139B499065BEB35258A71CADEFA7B3CED7FED63037",
+        "FINDINGS_163_R1.md": "9F871FA3CEC0431D06889306060CF1DBA47A7F33818970122EE2CDB7195B1675",
+        "VERDICT_R163R1.json": "4621876F2ADA218144E05963428DBAA400D001F6410D948A89ABC16D67033431",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Production not reached; /u Event rows had no posters (personalRowThumb proven by unit test only); thumbnails judged on the first 10 posters per view; PRODUCTION NOT_APPLIED for migrations 121–217c"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R9E-R3-20261118",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9e-r3-20261118/TASK_RECORD_JF027_S_PW_R9E_R3.md",
+      "sha256": "406C2358B87354906E2F8062BB0B367E0388BD615851710F0B1046D1A861A7F8",
+      "observed_at": "2026-11-18T16:55:07.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "dashboard: tsc -p / tsc -b / vite build spw + staging + production (scripts/build_r9e3.sh) / node --test / vitest; web: tsc / build / npm test; fails-before on extracts of 7f8f56f and f985df7 (vitest json); r9e2-lists + r9e3-lists with and without dashboard/.env.local; deploy_r9e3.sh (branch preview r9e3, deleted after); lh_dash_r9e3.mjs SERIES=1,2 + lh_summary_r9e3.py; driver_r9e3.mjs + run_r9e3.mjs + walk/*.js (staging 217c); per_event_reads.py; har_sanitize_r9e3.py + har_summary_r9e3.py; pii_r9e3.py; decisions_r9e_r3.py; ledger_spwr9e3.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R9e-R3 (Web spw-r10 17273cbf = 7f8f56f0 + 2 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R9E_R3.md": "406C2358B87354906E2F8062BB0B367E0388BD615851710F0B1046D1A861A7F8",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "/host/events delta -3 at the limit (upper-middle 10-pair median; -3.5 as the mean of the two middles): the remaining delta is the LCP poster of the R9e list, not the readiness reads (TBT below the base) -> OQ-SPWR9E3-1",
+      "production": "PRODUCTION NOT_APPLIED for migrations 121–217c"
     }
   ],
   "source_references": [
@@ -89650,7 +89691,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R17_R3_IMPLEMENTED_REVIEW_161_R1_NEXT_P_82809a63",
-  "updated_at": "2026-11-18T16:38:29.000Z",
+  "updated_at": "2026-11-18T16:55:07.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -90246,5 +90287,7 @@
   "updated_at_before_20261118_p9r17r2": "2026-11-18T15:16:59.000Z",
   "execution_checkpoint_before_20261118_p9r17r2": "JF027_P9_R17_REVIEW161_REPAIR_REQUIRED_P_e856b3f9",
   "updated_at_before_20261118_p9r17r3": "2026-11-18T16:14:31.000Z",
-  "execution_checkpoint_before_20261118_p9r17r3": "JF027_P9_R17_R2_IMPLEMENTED_REVIEW_161_R1_NEXT_P_d96b70cd"
+  "execution_checkpoint_before_20261118_p9r17r3": "JF027_P9_R17_R2_IMPLEMENTED_REVIEW_161_R1_NEXT_P_d96b70cd",
+  "updated_at_before_20261118_review163r1": "2026-11-18T15:23:32.000Z",
+  "updated_at_before_20261118_spwr9e3": "2026-11-18T16:38:29.000Z"
 }

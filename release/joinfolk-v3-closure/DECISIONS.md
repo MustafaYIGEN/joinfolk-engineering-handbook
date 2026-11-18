@@ -10577,3 +10577,9 @@ Source: the D-23a-R1 brief `C:\dev\jf-briefs\D-23a-R1.md` (sha256 32CED7816267B9
 
 - The approved list: JF-CLOSE-027/review-161-20261118/RELIC_TITLES_FOR_OWNER.md (file SHA-256 38B31036F73AF0C516D04632A5CE7C407D5E2BE7B2082E5FC435C45C19A2D6DA; it copies the table of the P9-R17-R1 record, SHA-256 19395BCD4777C9A2DB92BD040DDF99C5C98E8551DFA3AD4DD4F95EBEB1590D5C). Applied by P9-R17-R3 in migration 217d (regenerated in place; applied nowhere): the relic seed sets needs_copy_review = false on the 25 rows; titles, the 45 city relics and every other object unchanged. PRODUCTION NOT_APPLIED for migrations 121–217d.
 
+
+## D-R163R1-RATINGS (Owner, 2026-11-18 17:25; S-PW track, Web; REVIEW-163-R1 ratings) (recorded 2026-11-18T16:30:05.000Z by JF027-S-PW-R9e-R3 step 0)
+
+- Source: the Owner brief C:/dev/jf-briefs/S-PW-R9e-R3.md (SHA-256 1B10CE2228D7B1830C58C32DB1D51102ABBB91E219512F99C43B2614EFD6BEEC), its Owner paragraph, verbatim:
+  > **D-R163R1-RATINGS (Owner, 2026-11-18 17:25)** — R163R1-01 P2 accepted (Δ −4 on 10 pairs; perf/LCP targets met; cause = 2–3 readiness reads per visible draft during the Lighthouse window). Fixed here client-side; the batched server read `get_my_events_readiness_v1` stays on the P9-R18 list and replaces this later. R163R1-02 and -03 P4 fixed here.
+- Applied by S-PW-R9e-R3 (Web worktree spw-web, branch spw-r10, from 7f8f56f): R163R1-01 (P2) repaired client-side (the drafts' readiness reads start after the first paint + idle; "Hazırlık okunuyor…" until the editor's function answers); R163R1-02 and R163R1-03 (P4) fixed in the tests. The batched server read get_my_events_readiness_v1 stays on the P9-R18 list.
