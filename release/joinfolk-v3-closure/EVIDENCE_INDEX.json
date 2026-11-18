@@ -88935,6 +88935,27 @@
       },
       "limitations": "staging 217c only; 1280 only (no 390 row in this brief); sign-out per context local; production build by name, artefact deleted",
       "production": "PRODUCTION NOT_APPLIED for migrations 121–217c"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW160-20261118",
+      "class": "INDEPENDENT_REVIEW+INTEGRITY+MANIFEST+BUILDS_TESTS+PRODUCTION_MODE_LOCAL_BUILD+STATIC_GREPS+FAIL_BEFORE_BEHAVIOURAL+FAIL_BEFORE_OWN_8+EDITOR_MULTI_OBJECT_OPS+DUZELT+STEP6_GESTURES+KISISEL_ALAN_RELICS+CAP_HINT_4_LOCALES+KROKI_COMPARISON+REGRESSION_SAMPLE+HAR+PRODUCTION_HOSTS_BLOCKED+PII_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review160-20261118/TASK_RECORD_JF027_REVIEW_160.md",
+      "sha256": "85B55DE7CC9732D99A9567AF66C2FA851C75C859980190581C65C6FFF44791B1",
+      "observed_at": "2026-11-18T08:03:47.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/gate.sh (head 9f331df clone; dashboard builds spw / staging / production-mode local); the implementer suites r10a1r2*.test on 357e93a and spwr9dr1.test on 34b4697 + scripts/review160-own-editor.test.tsx / review160-own-r9d.test.tsx on both bases and the head (fb_classify.py); driver_r160.mjs + walk/*.js (Playwright, headless Chrome, R160-* on staging 217c, 1280 + 390); r160_har.mjs; pixelate_r160.py; pii_r160.py; ledger_review160.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-160 of JF027-S-PW-R10a-1-R2 + JF027-S-PW-R9d-R1 (Web spw-web spw-r10 9f331dff)",
+      "verdict": "PASS",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_160.md": "85B55DE7CC9732D99A9567AF66C2FA851C75C859980190581C65C6FFF44791B1",
+        "FINDINGS_160.md": "29D1EE96999C8E39C1DBC1A33405F54345684E6BF4BD6E80FED4C57B543FD8CD",
+        "VERDICT_R160.json": "426E492A66297B6CFE09029AA0D0DC9E8CD51138539DFEC1EE22AD2745A2C0A5",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "No Lighthouse (per brief); no emulator; inherited 158-R1 / 159 rows not re-run (D-R160-SCOPE); OQ-SPWR10R2-1 overlap case not exercised; PRODUCTION NOT_APPLIED for migrations 121–217c"
     }
   ],
   "source_references": [
@@ -89427,7 +89448,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
-  "updated_at": "2026-11-18T07:26:29.000Z",
+  "updated_at": "2026-11-18T08:03:47.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -90008,5 +90029,6 @@
   "updated_at_before_20261118_review159": "2026-11-18T01:54:02.000Z",
   "updated_at_before_20261118_spwr9dr1": "2026-11-18T02:11:00.000Z",
   "updated_at_before_20261118_review158r1": "2026-11-18T02:40:13.000Z",
-  "updated_at_before_20261118_spwr10r2": "2026-11-18T03:07:39.000Z"
+  "updated_at_before_20261118_spwr10r2": "2026-11-18T03:07:39.000Z",
+  "updated_at_before_20261118_review160": "2026-11-18T07:26:29.000Z"
 }
