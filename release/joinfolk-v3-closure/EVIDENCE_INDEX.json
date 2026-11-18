@@ -88894,6 +88894,27 @@
       },
       "limitations": "PROFILE-KROKI.png absent (built from the ruling text + Mobile source); no mobile side-by-side (no emulator); Fotograflar not measurable (no consented-photo fixture); production build not run",
       "production": "PRODUCTION NOT_APPLIED for migrations 121–217c"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW158R1-20261118",
+      "class": "INDEPENDENT_REVIEW+INTEGRITY+MANIFEST+BUILDS_TESTS+PRODUCTION_MODE_LOCAL_BUILD+STATIC_GREPS+FAIL_BEFORE_BEHAVIOURAL+STEP6_GESTURES+CUT1_STRESS+ROLLBACK_PLANTED_REFUSAL+VENUE_RERUNS+REGRESSION_SAMPLE+HAR+PRODUCTION_HOSTS_BLOCKED+PII_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review158-r1-20261118/TASK_RECORD_JF027_REVIEW_158_R1.md",
+      "sha256": "F98AF628B9F9613A97F3B0F109DB8B7DE80156E64FED0EAC82FD8CC49ADF5664",
+      "observed_at": "2026-11-18T03:07:39.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/gate.sh (head 34b4697 + base 7c1f57c clones; dashboard builds spw / staging / production-mode local); the implementer suites r10a1r1*.test on 7c1f57c + scripts/review158r1-own.test.ts on both clones (fb_classify.py); driver_r158r1.mjs + walk/*.js (Playwright, headless Chrome, R158R1-* on staging 217c, 1280 light + 390 touch); r158r1_har.mjs; PII scan; ledger_review158r1.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-158-R1 of JF027-S-PW-R10a-1 after R1 (Web spw-web spw-r10 34b46973)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_158_R1.md": "F98AF628B9F9613A97F3B0F109DB8B7DE80156E64FED0EAC82FD8CC49ADF5664",
+        "FINDINGS_158R1.md": "31B92B9FACA1B478BF9C1C59F078B05CDAB984A5DF258A345BE114200EAD6944",
+        "VERDICT_R158R1.json": "20947699418BB23C0FD1E1F04D7E4158ABE678677ED02038B5375681D1F12A2E",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Lighthouse not run (brief); inherited REVIEW-158 rows not re-run (D-R158R1-SCOPE); the edit -> banner-clear rule verified by unit rows only (no edit is possible while a plan is published); PRODUCTION NOT_APPLIED for migrations 121–217c"
     }
   ],
   "source_references": [
@@ -89386,7 +89407,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
-  "updated_at": "2026-11-18T02:40:13.000Z",
+  "updated_at": "2026-11-18T03:07:39.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89965,5 +89986,6 @@
   "updated_at_before_20261118_review158": "2026-11-18T00:25:07.000Z",
   "updated_at_before_20261118_spwr10r1": "2026-11-18T00:49:18.000Z",
   "updated_at_before_20261118_review159": "2026-11-18T01:54:02.000Z",
-  "updated_at_before_20261118_spwr9dr1": "2026-11-18T02:11:00.000Z"
+  "updated_at_before_20261118_spwr9dr1": "2026-11-18T02:11:00.000Z",
+  "updated_at_before_20261118_review158r1": "2026-11-18T02:40:13.000Z"
 }
