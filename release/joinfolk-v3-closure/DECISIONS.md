@@ -10510,3 +10510,15 @@ Source: the D-23a-R1 brief `C:\dev\jf-briefs\D-23a-R1.md` (sha256 32CED7816267B9
 
 - D-RELIC-NAMES-1A (one English name per relic, P4-RULINGS) no longer binds: relic_catalog_v1.title_tr / title_en / title_de / title_es (217d item 15) are allowed. The 25 TR titles stay as 217d seeds them with needs_copy_review = true until the Owner returns the list; the export (key · EN · TR · DE · ES) is in TASK_RECORD_JF027_P9_R17_R1.md.
 
+
+## D-R162-RATINGS (Owner, 2026-11-18 13:25; S-PW track, Web; REVIEW-162 ratings) (recorded 2026-11-18T12:26:53Z by JF027-S-PW-R9e-R1 step 0)
+
+- Source: the Owner brief C:/dev/jf-briefs/S-PW-R9e-R1.md (SHA-256 935839F11ABF11F2313F9D7EDD87AD4563BD73A14AB028C4C71C57528CFBF5C0), its Owner paragraph, verbatim:
+  > **D-R162-RATINGS (Owner, 2026-11-18 13:25)** — R162-01 P2 accepted (cause in R9e: `loading="lazy"` on every list poster). P3 ×3 accepted, all fixed here. P4 ×6: fixed here when ≤ 10 lines each, else recorded as OQ with reason. `is_username_available_v1` returning available for the caller's own mixed-case handle is **server** behaviour → P9-R18/218 list (not this packet); the web keeps its case-insensitive own-handle guard. `/organizers` 99 → 87 does not reproduce → closed.
+- Applied by S-PW-R9e-R1 (Web worktree spw-web, branch spw-r10, from 93db5db): R162-01 (P2) + R162-02..04 (P3) repaired; the six P4 (R162-05..10) fixed when <= 10 lines each, else an OQ with its reason (the packet record lists each). R162-09 (is_username_available_v1 answering available for the caller's own mixed-case handle) goes to the P9-R18 / 218 server list; the web keeps its case-insensitive own-handle guard. The /organizers 99 -> 87 Lighthouse reading is closed (not reproduced).
+
+## D-FAILS-BEFORE-2 (Owner, 2026-11-18 13:25; all tracks; supplements D-FAILS-BEFORE-1) (recorded 2026-11-18T12:26:53Z by JF027-S-PW-R9e-R1 step 0)
+
+- Source: the same brief, its Owner paragraph, verbatim:
+  > **D-FAILS-BEFORE-2 (Owner, 2026-11-18 13:25)** — supplements D-FAILS-BEFORE-1: a fails-before test must fail on the base by a **behavioural** assertion; a "module/file exists" guard before the behavioural assertion makes the test count as **module-missing**, not fails-before. The 9 R9e tests that trip such a guard are rewritten here to import conditionally (or `vi.mock` the missing module) so the behavioural assertion is the one that fails on `9f331df`.
+- A fails-before test must fail on its base by a behavioural assertion; a "module / file exists" guard ahead of it makes the test count as module-missing. Applied by S-PW-R9e-R1 to the R9e tests (r9e-lists / r9e-boards / r9e-personal / r9e-shell): a missing module is replaced by an inert stand-in so the behavioural assertion is the one that fails on 9f331df.
