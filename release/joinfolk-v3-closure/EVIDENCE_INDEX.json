@@ -88792,6 +88792,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "device rows on the reviewer APK of cf32346 (bundle = the implementer bundle except the anon key + Hermes stamps) against an own 217c stack; API 31 on SwiftShader, parity rows where measurable; push rows by local injection with the 217c field set (no real push); 157 rows R1 does not touch inherited (D-R157R1-SCOPE), a 10-row regression sample re-run"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R9D-20261118",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9d-20261117/TASK_RECORD_JF027_S_PW_R9D.md",
+      "sha256": "D73123CAF5FD0B284C772AB151AF4F1241E19C36CF7042BA4FF49BCE9A5F2692",
+      "observed_at": "2026-11-18T00:25:07.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "dashboard: tsc -p / tsc -b / vite build spw + staging + production (scripts/build_r9d.sh) / node --test (JOINFOLK_PLATFORM_RELEASE_ROOT) / vitest; web: tsc / build / npm test; fails-before on a worktree of 2458fed; scripts/driver_r9d.mjs + walk/*.js (staging 217c, R9D-* writes only; playwright-core + system Chrome); r9d_lighthouse_live.mjs; har_summary_r9d.py; cf.sh pages deploy --branch r9d (joinfolk-web-preview); merge_r9d.py + keys_r9d-*.json + delete_r9d*.txt; surface_rows_r9d.py; decisions_r9d.py; ledger_spwr9d.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R9d (Web spw-r10 7c1f57cb = 2458fedc + 9 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R9D.md": "D73123CAF5FD0B284C772AB151AF4F1241E19C36CF7042BA4FF49BCE9A5F2692",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "no server cap on Katil at 217c (218; the 21st Katil not walked); two hosted definitions (218); no signed-in read of a private profile consented photos (218); mobile side-by-side capture pairs not run (no device); PROFILE-KROKI.png missing from the inputs; HAR 3 of 11 contexts (guard log complete)",
+      "production": "PRODUCTION NOT_APPLIED for migrations 121–217c"
     }
   ],
   "source_references": [
@@ -89284,7 +89304,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
-  "updated_at": "2026-11-17T23:41:20.000Z",
+  "updated_at": "2026-11-18T00:25:07.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -89858,5 +89878,6 @@
   "updated_at_before_20261117_review_157": "2026-11-17T13:12:40.000Z",
   "updated_at_before_20261117_d_23a_r1": "2026-11-17T17:16:25.000Z",
   "updated_at_before_20261117_spwr10a1": "2026-11-17T20:08:32.000Z",
-  "updated_at_before_20261117_review_157_r1": "2026-11-17T21:33:53.000Z"
+  "updated_at_before_20261117_review_157_r1": "2026-11-17T21:33:53.000Z",
+  "updated_at_before_20261118_spwr9d": "2026-11-17T23:41:20.000Z"
 }
