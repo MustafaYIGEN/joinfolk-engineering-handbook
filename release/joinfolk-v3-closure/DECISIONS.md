@@ -10589,3 +10589,22 @@ Source: the D-23a-R1 brief `C:\dev\jf-briefs\D-23a-R1.md` (sha256 32CED7816267B9
 - Source: the Owner brief C:/dev/jf-briefs/S-PW-R9e-R4.md (SHA-256 2EAE9C920E14D57DAF90D81B19FB0101037223CC51AD68F421E013AF1803C690), its Owner paragraph, verbatim:
   > **D-R163R2-RATINGS (Owner, 2026-11-18 18:55)** — R163R2-01 rated **P2** as proposed (no false claim shown; the line is lost) and fixed here; R163R2-02 P4 fixed here (record line). D-LIGHTHOUSE-3 results (92 / 1,752 ms / 27 ms / 0.001) are accepted and need no re-measure in R4 unless the hook's render behaviour changes.
 - Applied by S-PW-R9e-R4 (Web worktree spw-web, branch spw-r10, from 17273cb): R163R2-01 (P2) repaired client-side (the drafts' readiness answers are react-query observers for as long as the list is mounted: kept past gcTime, refreshed by the editor's invalidations); R163R2-02 (P4) fixed in R3's record (the walk driver's exit 127 line). D-LIGHTHOUSE-3 results of REVIEW-163-R2 (92 / 1,752 ms / 27 ms / 0.001) stand.
+
+## D-SWIPE-1 (Owner ruling, 2026-11-18 16:45; D track; the 2026-11-18 text - adds to D-SWIPE-1 v2 (lower-65 % region stays); recorded 2026-11-18T19:41:02.000Z by JF027-D-23b step 0)
+
+Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C083D33841F0559ED867D4BB6D12CFB052EAEFF8A55587), verbatim:
+  > **D-SWIPE-1 (Owner, 2026-11-18 16:45)** — while any sheet or filter page is open, horizontal tab/persona swipe is disabled; a horizontal drag that starts on a chip (pill) row belongs to the chip row — the page underneath never moves; page swipe is recognised only from outside chip rows and only with every sheet closed.
+
+## D-INTERESTS-EDU-1 (Owner ruling, 2026-11-18 16:51; D track (client tree now; server rows 218); recorded 2026-11-18T19:41:02.000Z by JF027-D-23b step 0)
+
+Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C083D33841F0559ED867D4BB6D12CFB052EAEFF8A55587), verbatim:
+  > **D-INTERESTS-EDU-1 (Owner, 2026-11-18 16:51)** — interests gain the top-level group **Eğitim** with sub-interests **Konferans · Seminer & Atölye · Kariyer & İstihdam · Kampüs & Topluluk** (desc: kulüp/topluluk etkinlikleri, oryantasyon, kampüs festivali — parti değil; partiler Gece hayatı › Öğrenci partisi). Event categories use the same tree (Eğitim → the four tags). Keşfet: top chip **Eğitim**, sub-tags on open. Names in four locales (EN Education → Conference · Seminar & Workshop · Career & Employment · Campus & Community; DE Bildung → Konferenz · Seminar & Workshop · Karriere & Beruf · Campus & Community; ES Educación → Conferencia · Seminario y taller · Carrera y empleo · Campus y comunidad). Icon key `education` (mortarboard). **Server rows come in 218**; the client ships the tree now, keyed so that 218's rows match (keys `edu`, `edu_conference`, `edu_workshop`, `edu_career`, `edu_campus`); until 218 is on staging the group is shown from the client fallback and selections are stored under those keys (no write to a server table that lacks them — check the interests write path; if it rejects unknown keys, keep the group visible but disabled with "Yakında", and record OQ).
+
+## D-CAPACITY-COPY-1 (Owner ruling, 2026-11-18 20:40; D track; error copy for EVENT_FULL / CAPACITY_REACHED; recorded 2026-11-18T19:41:02.000Z by JF027-D-23b step 0)
+
+Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C083D33841F0559ED867D4BB6D12CFB052EAEFF8A55587), verbatim:
+  > **D-CAPACITY-COPY-1 (Owner, 2026-11-18 20:40)** — `EVENT_FULL` on Katıl: "Katılım sınırına ulaşıldı" (visitor); on Host approve / door check-in: "Katılım sınırı dolu — sınırı artır" with a one-tap link to the Event's limit field; `CAPACITY_REACHED` (personal Event, 30): "Kişisel etkinliklerde en fazla 30 kişi katılabilir — daha fazlası için Organizatör hesabı aç" (link to the account switcher/create). No "kapasite" word anywhere; the Host-side field is "Katılım sınırı" (writes `join_limit`; legacy capacity never shown).
+
+## D-SURFACE-1 rows d23b (implementer note, not an Owner decision; D track; recorded 2026-11-18T19:41:02.000Z by JF027-D-23b step 0)
+
+- Every surface D-23b touches files one D-SURFACE-1 row (SURFACE_MAP_1.csv columns) in the evidence folder `d-23b-20261118/out/SURFACE_ROWS_D23B.csv` (the source CSV in C:\dev\jf-briefs is not edited by this packet); the list is final at the record. DEVICE_CHECK_1.md: not present at step 0 (DEVICE_CHECK_MISSING).

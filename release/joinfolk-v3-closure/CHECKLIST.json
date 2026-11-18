@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-18T18:16:57.000Z",
+  "updated_at": "2026-11-18T22:19:51.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35921,6 +35921,13 @@
           "status": "OPEN",
           "reason": "S-PW-R9e-R4 implemented (D-R163R2-RATINGS; repair of REVIEW-163-R2; Web spw-r10 6eb39bd4 = 17273cbf + 2 commits of 2, not pushed; 0 subagents; staging 217d after OPS-217d's apply step): R163R2-01 the drafts' readiness answers are react-query observers for as long as the list is mounted (lib/eventListReadiness useListDraftReadiness: useQueries under the editor's keys for every draft of the Host's list, enabled in view after the R3 gate; no 'already asked' set; gcTime default, counted only after unmount; the editor's invalidations refetch the row; one render per landed batch through combineAnswers); live (alias r9e4, staging 217d): list open 360 s idle -> Taslak chip x2: 57/57 drafts still show their readiness (17 ready / 40 not; 0 \"Hazırlık okunuyor…\"; per row identical, 0 mismatches); reads during 0; full re-scroll 0 reads; posters 888 ms, LCP 948 ms, first readiness read 993 ms (after both); CDP trace: last LCP candidate 706 ms < first readiness send 754 ms; reads per Event {'get_event_public_state_v1': 4, 'get_event_stats_v1': 7, 'get_event_publish_readiness_v1': 57, 'get_event_modules_v1': 57, 'get_event_seatmap_readiness_v1': 20}, max 1; second scroll + chip x4 / sort x2 / search x2 / Tarih x3: 0 re-reads; R163R2-02 R3's record carries the driver's exit-127 line. Tests: dashboard tsc -p / -b 0, builds spw / staging / production 0, node 699/699, vitest 1575 passed / 0 failed / 11 skipped; web tsc + build 0, tests 259 / 0 / 1 skip; fails-before r9e4-lists a-d 4/4 by assertion on 17273cb; HAR retired 0 / off allow-list 0 / third-party 0 / production answered 0; alias r9e4 deleted; signed out; S-PW node IMPLEMENTED · awaiting review 163-R3, pointer REVIEW-163-R3; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217d.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9e-r4-20261118/TASK_RECORD_JF027_S_PW_R9E_R4.md"
+        },
+        {
+          "at": "2026-11-18T22:19:51.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-23b: the BUILD-42 content packet (D-BRAND-ICONS-1, D-SOCIAL-ROWS-1, D-SWIPE-1, D-INTERESTS-EDU-1, D-CAPACITY-COPY-1, D-FLAGS-1; D-FAILS-BEFORE-1/-2), d12-mobile d23b 817dfb71 (cf32346 + 7 commits of <= 24, not pushed; 0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger; remote staging 217d, no local stack). Proof (counted once): stages A brand (D-BRAND-ICONS-1: web butterfly app icon / adaptive / notification / splash, kroki tab set + grey frosted pill, the <= 0.9 s storyboard, reduce motion static) · B social (D-SOCIAL-ROWS-1 social row + People sheet Beğenenler · Katılanlar, one comment tree, get_media_post_v1) · C gestures + Keşfet (D-SWIPE-1, R157R1-01 nudge kept, D-INTERESTS-EDU-1 Eğitim) · D capacity + permissions (D-CAPACITY-COPY-1, join_limit by UPDATE, location pre-permission) · E hygiene (43 DEAD files deleted, production bundle strips the test aids, private copy, buy-ticket public read, suggest_me read) · F lint 0, contract §mobile; fails-before 15 / 15 by assertion on cf32346 (0 module-missing; 1 declared guard row; proof/FAILSBEFORE_D23B.txt); device rows 26 (22 PASS, 2 NOTE, 1 FAIL D-LIMIT-LINK-31 -> OQ-D23B-16, 1 NOT_RUN D-COPY-ONSCREEN -> OQ-D23B-17) on remote staging 217d, API 36 + API 31, dark + light; push tap 4 / 4 (task -> board, friend_request -> İstekler, warm + cold) + media post 2 / 2 via its link (injector, no real Expo push: OQ-D23B-12); suite 1832 / 1832, tsc 0; ESLint per-file growth 0; locales 4/4, 6349 keys each; bundle production env mode JS bundle: test-aid strings 0, secrets 0; diff vs staging = anon key + hosts + APP_ENV + the stubbed test aids; DEAD 43 files of 33 rows deleted (0 references); M018 / M110 / icon-symbol.ios kept (live). both AVDs stopped, adb devices empty; no container started; fixtures reverted (logs/FIXTURES_D23B.txt). Final APK C:/jfb/apk_d23b_5831b32.apk (sha256 a909cf788172dc96a7eada1fa812d396cc980ace3cc30e62a3342d497db7cc2d; staging, arm64-v8a + x86_64, with google-services.json; the head 817dfb7 adds one doc file). 6 declared deviations, OQ-D23B-1..17. New node D +d-23b, IMPLEMENTED · D-23b (the BUILD-42 content packet: brand icons + splash, social rows + People sheet, D-SWIPE-1, Eğitim, capacity copy + join_limit, location pre-permission, 43 DEAD files, production bundle strip) on remote staging 217d · awaiting REVIEW-164, pointer REVIEW-164; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d).",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-20261118/TASK_RECORD_JF027_D_23B.md"
         }
       ],
       "execution_subgates": [
@@ -84380,6 +84387,79 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
+      },
+      "d_23b_20261118_d_23b": {
+        "at": "2026-11-18T22:19:51.000Z",
+        "date": "2026-11-18",
+        "packet": "JF027-D-23b (D track, implementer, Mobile; the BUILD-42 content packet, stages A-F)",
+        "node": "D +d-23b",
+        "status": "IMPLEMENTED · D-23b (the BUILD-42 content packet: brand icons + splash, social rows + People sheet, D-SWIPE-1, Eğitim, capacity copy + join_limit, location pre-permission, 43 DEAD files, production bundle strip) on remote staging 217d · awaiting REVIEW-164",
+        "pointer": "REVIEW-164",
+        "implementer": "0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger",
+        "brief": "C:/dev/jf-briefs/D-23b.md (sha256 94F50CD15A1989E081C083D33841F0559ED867D4BB6D12CFB052EAEFF8A55587)",
+        "rulings": "D-UNATTENDED-1; step 0 (D-SWIPE-1, D-INTERESTS-EDU-1, D-CAPACITY-COPY-1, D-SURFACE-1 note in DECISIONS.md); D-23a-ACCEPT; P9-R17-ACCEPT (217d on staging); D-MACHINE-IDLE-4; D-DEVICE-GPU-1/-2; D-STACK-SECRETS-1; D-FIXTURE-1; D-EVIDENCE-PII-2; D-FAILS-BEFORE-1/-2; D-SURFACE-1",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d23b",
+          "base": "cf32346 (D-23a-ACCEPT, the BUILD-42 head)",
+          "head": "817dfb71449ec49a073fd6528a7aae61324e24f9",
+          "commits": [
+            "D23B-A-BRAND 573f3b077f68887132c1dea3fff02621aaef1e82",
+            "D23B-B-SOCIAL 21a4e7e33213138c12a4ff366cb151b5371f5c0a",
+            "D23B-C-GESTURES-KESFET 181146de6e132c3b3dbae71c3b3c4d112bbdf8f5",
+            "D23B-D-CAPACITY-PERMISSIONS ebcd042b98cbe53d33750f056e682bda30d3e1ba",
+            "D23B-E-HYGIENE 3aa56293ab873df3cb141b2e6ac500a91a2ad179",
+            "D23B-LINT 5831b32ad049ce1c604fb17ab4fa1d5b62d9f2c0",
+            "D23B-F-CONTRACT 817dfb71449ec49a073fd6528a7aae61324e24f9"
+          ],
+          "budget": "7 of 24",
+          "pushed": false,
+          "history_rewrite": "none",
+          "final_apk": "C:/jfb/apk_d23b_5831b32.apk (sha256 a909cf788172dc96a7eada1fa812d396cc980ace3cc30e62a3342d497db7cc2d; staging, arm64-v8a + x86_64, with google-services.json; the head 817dfb7 adds one doc file)"
+        },
+        "platform": "none changed (remote staging 217d, test accounts by name; fixtures reverted in logs/FIXTURES_D23B.txt (D-FIXTURE-1); production never targeted)",
+        "proof": {
+          "stages": "A brand (D-BRAND-ICONS-1: web butterfly app icon / adaptive / notification / splash, kroki tab set + grey frosted pill, the <= 0.9 s storyboard, reduce motion static) · B social (D-SOCIAL-ROWS-1 social row + People sheet Beğenenler · Katılanlar, one comment tree, get_media_post_v1) · C gestures + Keşfet (D-SWIPE-1, R157R1-01 nudge kept, D-INTERESTS-EDU-1 Eğitim) · D capacity + permissions (D-CAPACITY-COPY-1, join_limit by UPDATE, location pre-permission) · E hygiene (43 DEAD files deleted, production bundle strips the test aids, private copy, buy-ticket public read, suggest_me read) · F lint 0, contract §mobile",
+          "fails_before": "15 / 15 by assertion on cf32346 (0 module-missing; 1 declared guard row; proof/FAILSBEFORE_D23B.txt)",
+          "device_rows": "26 (22 PASS, 2 NOTE, 1 FAIL D-LIMIT-LINK-31 -> OQ-D23B-16, 1 NOT_RUN D-COPY-ONSCREEN -> OQ-D23B-17) on remote staging 217d, API 36 + API 31, dark + light; push tap 4 / 4 (task -> board, friend_request -> İstekler, warm + cold) + media post 2 / 2 via its link (injector, no real Expo push: OQ-D23B-12)",
+          "suite": "1832 / 1832, tsc 0",
+          "eslint": "per-file growth 0",
+          "locales": "4/4, 6349 keys each",
+          "bundle": "production env mode JS bundle: test-aid strings 0, secrets 0; diff vs staging = anon key + hosts + APP_ENV + the stubbed test aids",
+          "dead": "43 files of 33 rows deleted (0 references); M018 / M110 / icon-symbol.ios kept (live)",
+          "cleanup": "both AVDs stopped, adb devices empty; no container started; fixtures reverted (logs/FIXTURES_D23B.txt)"
+        },
+        "dependencies_added": "none",
+        "open_questions": [
+          "OQ-D23B-1",
+          "OQ-D23B-2",
+          "OQ-D23B-3",
+          "OQ-D23B-4",
+          "OQ-D23B-5",
+          "OQ-D23B-6",
+          "OQ-D23B-7",
+          "OQ-D23B-8",
+          "OQ-D23B-9",
+          "OQ-D23B-10",
+          "OQ-D23B-11",
+          "OQ-D23B-12",
+          "OQ-D23B-13",
+          "OQ-D23B-14",
+          "OQ-D23B-15",
+          "OQ-D23B-16",
+          "OQ-D23B-17"
+        ],
+        "declared_deviations": 6,
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-20261118/TASK_RECORD_JF027_D_23B.md",
+        "record_sha256": "580AEC16FAF5FBE6E770DB99434761A3058889D4C798D5E8E7B7541914F6CB24",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-20261118/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "D-23b -> REVIEW-164",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
       }
     },
     {
@@ -170480,6 +170560,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-PW-R9e-R4 brief 2026-11-18; 0 subagents)",
       "reason": "S-PW-R9e-R4 implemented (D-R163R2-RATINGS; repair of REVIEW-163-R2; Web spw-r10 6eb39bd4 = 17273cbf + 2 commits of 2, not pushed; 0 subagents; staging 217d after OPS-217d's apply step): R163R2-01 the drafts' readiness answers are react-query observers for as long as the list is mounted (lib/eventListReadiness useListDraftReadiness: useQueries under the editor's keys for every draft of the Host's list, enabled in view after the R3 gate; no 'already asked' set; gcTime default, counted only after unmount; the editor's invalidations refetch the row; one render per landed batch through combineAnswers); live (alias r9e4, staging 217d): list open 360 s idle -> Taslak chip x2: 57/57 drafts still show their readiness (17 ready / 40 not; 0 \"Hazırlık okunuyor…\"; per row identical, 0 mismatches); reads during 0; full re-scroll 0 reads; posters 888 ms, LCP 948 ms, first readiness read 993 ms (after both); CDP trace: last LCP candidate 706 ms < first readiness send 754 ms; reads per Event {'get_event_public_state_v1': 4, 'get_event_stats_v1': 7, 'get_event_publish_readiness_v1': 57, 'get_event_modules_v1': 57, 'get_event_seatmap_readiness_v1': 20}, max 1; second scroll + chip x4 / sort x2 / search x2 / Tarih x3: 0 re-reads; R163R2-02 R3's record carries the driver's exit-127 line. Tests: dashboard tsc -p / -b 0, builds spw / staging / production 0, node 699/699, vitest 1575 passed / 0 failed / 11 skipped; web tsc + build 0, tests 259 / 0 / 1 skip; fails-before r9e4-lists a-d 4/4 by assertion on 17273cb; HAR retired 0 / off allow-list 0 / third-party 0 / production answered 0; alias r9e4 deleted; signed out; S-PW node IMPLEMENTED · awaiting review 163-R3, pointer REVIEW-163-R3; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217d."
+    },
+    {
+      "at": "2026-11-18T22:19:51.000Z",
+      "kind": "JF027_D23B_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-23b brief; 0 sub-agents)",
+      "reason": "JF027-D-23b: the BUILD-42 content packet (D-BRAND-ICONS-1, D-SOCIAL-ROWS-1, D-SWIPE-1, D-INTERESTS-EDU-1, D-CAPACITY-COPY-1, D-FLAGS-1; D-FAILS-BEFORE-1/-2), d12-mobile d23b 817dfb71 (cf32346 + 7 commits of <= 24, not pushed; 0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger; remote staging 217d, no local stack). Proof (counted once): stages A brand (D-BRAND-ICONS-1: web butterfly app icon / adaptive / notification / splash, kroki tab set + grey frosted pill, the <= 0.9 s storyboard, reduce motion static) · B social (D-SOCIAL-ROWS-1 social row + People sheet Beğenenler · Katılanlar, one comment tree, get_media_post_v1) · C gestures + Keşfet (D-SWIPE-1, R157R1-01 nudge kept, D-INTERESTS-EDU-1 Eğitim) · D capacity + permissions (D-CAPACITY-COPY-1, join_limit by UPDATE, location pre-permission) · E hygiene (43 DEAD files deleted, production bundle strips the test aids, private copy, buy-ticket public read, suggest_me read) · F lint 0, contract §mobile; fails-before 15 / 15 by assertion on cf32346 (0 module-missing; 1 declared guard row; proof/FAILSBEFORE_D23B.txt); device rows 26 (22 PASS, 2 NOTE, 1 FAIL D-LIMIT-LINK-31 -> OQ-D23B-16, 1 NOT_RUN D-COPY-ONSCREEN -> OQ-D23B-17) on remote staging 217d, API 36 + API 31, dark + light; push tap 4 / 4 (task -> board, friend_request -> İstekler, warm + cold) + media post 2 / 2 via its link (injector, no real Expo push: OQ-D23B-12); suite 1832 / 1832, tsc 0; ESLint per-file growth 0; locales 4/4, 6349 keys each; bundle production env mode JS bundle: test-aid strings 0, secrets 0; diff vs staging = anon key + hosts + APP_ENV + the stubbed test aids; DEAD 43 files of 33 rows deleted (0 references); M018 / M110 / icon-symbol.ios kept (live). both AVDs stopped, adb devices empty; no container started; fixtures reverted (logs/FIXTURES_D23B.txt). Final APK C:/jfb/apk_d23b_5831b32.apk (sha256 a909cf788172dc96a7eada1fa812d396cc980ace3cc30e62a3342d497db7cc2d; staging, arm64-v8a + x86_64, with google-services.json; the head 817dfb7 adds one doc file). 6 declared deviations, OQ-D23B-1..17. New node D +d-23b, IMPLEMENTED · D-23b (the BUILD-42 content packet: brand icons + splash, social rows + People sheet, D-SWIPE-1, Eğitim, capacity copy + join_limit, location pre-permission, 43 DEAD files, production bundle strip) on remote staging 217d · awaiting REVIEW-164, pointer REVIEW-164; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)."
     }
   ],
   "delegated_decision_policy": {
@@ -308258,6 +308348,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "S-PW-R9e-R4 (Web spw-r10 6eb39bd4, IMPLEMENTED · awaiting review 163-R3; S-PW node pointer REVIEW-163-R3); the accepted Web head, execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9e-r4-20261118/TASK_RECORD_JF027_S_PW_R9E_R4.md"
+    },
+    {
+      "at": "2026-11-18T22:19:51.000Z",
+      "previous": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+      "current": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-23b implemented (d12-mobile d23b 817dfb71; IMPLEMENTED · D-23b (the BUILD-42 content packet: brand icons + splash, social rows + People sheet, D-SWIPE-1, Eğitim, capacity copy + join_limit, location pre-permission, 43 DEAD files, production bundle strip) on remote staging 217d · awaiting REVIEW-164; node pointer REVIEW-164); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-20261118/TASK_RECORD_JF027_D_23B.md"
     }
   ],
   "next_checkpoint": {
@@ -327760,5 +327858,6 @@
   "updated_at_before_20261118_review163r1": "2026-11-18T15:23:32.000Z",
   "updated_at_before_20261118_spwr9e3": "2026-11-18T16:38:29.000Z",
   "updated_at_before_20261118_review163r2": "2026-11-18T16:55:07.000Z",
-  "updated_at_before_20261118_spwr9e4": "2026-11-18T18:13:28.000Z"
+  "updated_at_before_20261118_spwr9e4": "2026-11-18T18:13:28.000Z",
+  "updated_at_before_20261118_d_23b": "2026-11-18T18:16:57.000Z"
 }

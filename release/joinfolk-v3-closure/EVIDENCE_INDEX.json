@@ -89240,6 +89240,25 @@
       },
       "limitations": "Live check at 1280 dark only (390 light not repeated); Lighthouse not re-measured (D-R163R2-RATINGS); the walk ran on the working tree before the commits (dashboard content identical); OPS-217d post-apply checks were still running beside the read-only walk (the apply step had committed).",
       "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
+    },
+    {
+      "evidence_id": "EV-JF027-D-23B-20261118",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-20261118/TASK_RECORD_JF027_D_23B.md",
+      "sha256": "580AEC16FAF5FBE6E770DB99434761A3058889D4C798D5E8E7B7541914F6CB24",
+      "observed_at": "2026-11-18T22:19:51.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "d-23b-20261118/scripts: step0_d23b.py, build_d23b.sh (bundles + staging APK), bundle_check_d23b.py, emu_d23b.sh, f.sh / dev_d23b.py, pushtap_d23b.sh, stg.py (staging only), retire_*_d23b.py, surface_rows_d23b.py, ledger_d23b.py",
+      "exit_code": 0,
+      "scope": "JF027-D-23b (Mobile d12-mobile d23b 817dfb71 = cf32346 + 7 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_D_23B.md": "580AEC16FAF5FBE6E770DB99434761A3058889D4C798D5E8E7B7541914F6CB24",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "implementer self-check; 6 declared deviations in the record (stage commit counts; remote staging without HAR; JS-bundle diff; API 31 parity partial; one participant row left rejected; live DEAD rows kept); device rows on remote staging 217d, API 36 (-feature -Vulkan) + API 31 (SwiftShader); EVENT_FULL copy not on screen (OQ-D23B-17); no real Expo push (OQ-D23B-12); iOS not run; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
     }
   ],
   "source_references": [
@@ -89732,7 +89751,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R17_R3_IMPLEMENTED_REVIEW_161_R1_NEXT_P_82809a63",
-  "updated_at": "2026-11-18T18:16:57.000Z",
+  "updated_at": "2026-11-18T22:19:51.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -90332,5 +90351,6 @@
   "updated_at_before_20261118_review163r1": "2026-11-18T15:23:32.000Z",
   "updated_at_before_20261118_spwr9e3": "2026-11-18T16:38:29.000Z",
   "updated_at_before_20261118_review163r2": "2026-11-18T16:55:07.000Z",
-  "updated_at_before_20261118_spwr9e4": "2026-11-18T18:13:28.000Z"
+  "updated_at_before_20261118_spwr9e4": "2026-11-18T18:13:28.000Z",
+  "updated_at_before_20261118_d_23b": "2026-11-18T18:16:57.000Z"
 }
