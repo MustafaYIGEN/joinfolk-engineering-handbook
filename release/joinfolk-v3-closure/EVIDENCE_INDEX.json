@@ -88996,6 +88996,26 @@
         "BRIDGE_P9_R17.txt": "the bridge, kept in the evidence folder"
       },
       "limitations": "implementer self-check by a fresh implementer session (D-SESSION-ROLE-1; review 161 is another session); local disposable containers only (p9r17-db 127.0.0.1:59705, p9r17-chain 127.0.0.1:59706, fresh for the proof; p9r17-stg 127.0.0.1:59707 dev only); the battery a declared list of 79 suites; no client changed (the binds are S-PW / d23b); no Edge Function changed; no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–217d"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R9E-20261118",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9e-20261118/TASK_RECORD_JF027_S_PW_R9E.md",
+      "sha256": "4A06129AAC4580DB9EE142A96CC24BE8318892D2529456CE00CBC7D2F727D0FB",
+      "observed_at": "2026-11-18T11:20:34.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "dashboard: tsc -p / tsc -b / vite build spw + staging + production (scripts/build_r9e.sh) / node --test (JOINFOLK_PLATFORM_RELEASE_ROOT) / vitest; web: tsc / build / npm test; fails-before on an extract of 9f331df; scripts/driver_r9e.mjs + walk/*.js (staging 217c; playwright-core + system Chrome); deploy_r9e.sh (branch previews r9e); r9e_lighthouse_live.mjs + r9e_lighthouse_dashboard.mjs; har_sanitize_r9e.py + har_summary_r9e.py; pii_scan_r9e.py; merge_r9e.py + keys_r9e-*.json; surface_rows_r9e.py; decisions_r9e.py; ledger_spwr9e.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R9e (Web spw-r10 93db5db3 = 9f331dff + 8 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R9E.md": "4A06129AAC4580DB9EE142A96CC24BE8318892D2529456CE00CBC7D2F727D0FB",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "DASH-STANDARD-KROKI.png absent; suggest_me hidden (no read at 217c); switcher staff entry unit-tested only (no seeded account-level staff membership); signed-in /host/events Lighthouse 83 / LCP 2.8 s; city field absent (no column)",
+      "production": "PRODUCTION NOT_APPLIED for migrations 121–217c"
     }
   ],
   "source_references": [
@@ -89488,7 +89508,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R17_IMPLEMENTED_REVIEW_161_NEXT_P_2c0cc7be",
-  "updated_at": "2026-11-18T10:48:34.000Z",
+  "updated_at": "2026-11-18T11:20:34.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -90073,5 +90093,6 @@
   "updated_at_before_20261118_review160": "2026-11-18T07:26:29.000Z",
   "updated_at_before_20261118_opsweb8": "2026-11-18T08:03:47.000Z",
   "updated_at_before_20261118_p9r17": "2026-11-18T08:57:50.000Z",
-  "execution_checkpoint_before_20261118_p9r17": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d"
+  "execution_checkpoint_before_20261118_p9r17": "JF027_P9_R16_REVIEW155_PASS_AWAITING_OWNER_ACCEPTANCE_P_cd76a94d",
+  "updated_at_before_20261118_spwr9e": "2026-11-18T10:48:34.000Z"
 }
