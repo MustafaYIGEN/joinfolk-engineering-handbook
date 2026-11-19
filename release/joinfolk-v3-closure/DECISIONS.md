@@ -10727,3 +10727,18 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
 
 - Source: the D-23b-R2 brief `C:\dev\jf-briefs\D-23b-R2.md` (SHA-256 E30457F31EB9878A80B086A3730E2B45C9E64E18990F1930E64DAA920A588DCE), verbatim:
   > **D-LAUNCH-INTENT-1 (Owner, 2026-11-19 17:50)** — a launch is routed as a notification tap **only** when the intent carries a notification response whose payload matches the app's own schema (type + id fields the dispatcher sets); any other extras (launcher, MIUI, Recents, shortcuts) are ignored and the app opens Senin için in the personal persona (D-COLD-START-1). A handled notification response is consumed once (id + timestamp) so a replayed intent never routes again. Deep links (`joinfolk://`, https app links) keep routing to their target.
+
+## D-R164R2-RATINGS (Owner, 2026-11-19 22:10; D track; REVIEW-164-R2 ratings) (recorded 2026-11-19T21:14:41.000Z by JF027-D-23b-R3 step 0)
+
+- Source: the D-23b-R3 brief `C:\dev\jf-briefs\D-23b-R3.md` (SHA-256 1C10A05F69EE7E252962A47F2D95C0F30CA799AB7AFAF26BF78789CD41B41EF9), verbatim:
+  > **D-R164R2-RATINGS (Owner, 2026-11-19 22:10)** — R164R2-01 P2 (pre-existing, but a client fault on existing files → fixed here), R164R2-02 P2 (kept at P2: an empty frame of 0.2–0.8 s on every first open is a first-impression defect), R164R2-03 re-rated **P2** (see D-VIDEO-AUTOPLAY-2), P3 ×2 fixed here; P4 ×7 recorded → d23c list.
+
+## D-VIDEO-AUTOPLAY-2 (Owner, 2026-11-19 22:10; feed video download once per launch) (recorded 2026-11-19T21:14:41.000Z by JF027-D-23b-R3 step 0)
+
+- Source: the D-23b-R3 brief `C:\dev\jf-briefs\D-23b-R3.md` (SHA-256 1C10A05F69EE7E252962A47F2D95C0F30CA799AB7AFAF26BF78789CD41B41EF9), verbatim:
+  > **D-VIDEO-AUTOPLAY-2 (Owner, 2026-11-19 22:10)** — supplements D-VIDEO-AUTOPLAY-1: a feed video is downloaded **once per launch at most** and loops from cache (local file or the player's cache); no re-fetch on loop; no fetch while the card is off-screen; total video bytes per minute with the card visible ≈ 0 after the first fetch. The preview rendition stays d23c/218.
+
+## D-VIEWER-READY-1 (Owner, 2026-11-19 22:10; viewer first frame judged by content) (recorded 2026-11-19T21:14:41.000Z by JF027-D-23b-R3 step 0)
+
+- Source: the D-23b-R3 brief `C:\dev\jf-briefs\D-23b-R3.md` (SHA-256 1C10A05F69EE7E252962A47F2D95C0F30CA799AB7AFAF26BF78789CD41B41EF9), verbatim:
+  > **D-VIEWER-READY-1 (Owner, 2026-11-19 22:10)** — "no black/empty frame" is judged by **content**, not by a luminance cut-off: from the first frame after the tap until the full image is drawn, the viewer shows the already-loaded thumbnail/poster (shared element or an underlay) scaled to the target; a frame with no media drawn (any solid colour) is a failure. The viewer page must mount within 300 ms of the tap on API 31; if the image source is not ready, the underlay stays and a spinner appears after 1 s.

@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-19T18:11:00.000Z",
+  "updated_at": "2026-11-19T23:58:27.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35956,6 +35956,13 @@
           "status": "OPEN",
           "reason": "JF027-D-23b-R2: repair after REVIEW-164-R1 (D-R164R1-RATINGS, D-PERF-TARGET-1, D-LAUNCH-INTENT-1; D-FAILS-BEFORE-1/-2), d12-mobile d23b adf13e54 (aa7ca24 + 5 commits of <= 6, not pushed; 0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger; remote staging 217d, no local stack). Proof (counted once): items 1 D-LAUNCH-INTENT-1 (R164R1-01 P1): launcher / MIUI / shortcut extras -> Senin için 3/3 (API 31) + 3/3 (API 36) (aa7ca24: Bildirimler); an FCM-shaped replay -> its target, then Senin için (31 + 36); real push taps task + friend request, cold + warm, 4/4 + 4/4; the list fallback only for type generic · 2 (R164R1-03 P2) cold start 24.99 / 24.99 / 23.84 MB (Storage originals 14.66 MB every launch) -> images 0 + REST 0.05 MB (+ the autoplaying Stream video 8.9-9.4 MB, OQ-D23BR2-3); grid first open 0.21 MB as 384x480 renders, reopen 0 (stable cache keys) · 3 (R164R1-04 P2) zoom 3 s and 12 s -> the original GET 200 and shown (API 31 HAR + API 36) · 4 (R164R1-05 P3) white poster title 15.08 : 1, date · place 5.07 : 1 (was 3.0 / 1.9), on device 17.42 / 13.46 · 5 viewer black flash fixed (0 black frames in 7 first opens); fails-before 8 / 8 by AssertionError on aa7ca24 (0 module-missing, 0 TypeError; proof/FAILSBEFORE_D23BR2.txt); device rows 22 (API 31 SwiftShader + API 36): 14 PASS, 2 BEFORE, 1 PASS images / NOTE video, 1 PASS computed / NOT_RUN device (white poster), 2 NOTE, 2 DONE; remote staging 217d; suite 1854 / 1854 (1846 + 8), tsc 0; ESLint per-file growth 0 (14 files); locales 4/4 x 6368, 0 missing (no locale edit); bundle production env mode JS bundle: test-aid strings 0, secrets 0; diff 31 / 4 literals in the D-23b-R1 classes (unchanged in kind). no staging write (4 already-read notifications re-opened, read_at unchanged, 0 new rows); HAR rig removed; both AVDs signed out and stopped, adb server stopped; 40 captures + 8 frame runs blurred, text names 0. Final APK C:/jfb/apk_d23br2_adf13e5.apk (sha256 28654d4a5d2f9543aaecb023119fe62f3995d881a5dcbe412e2c30edbaa86afe; staging, arm64-v8a + x86_64, with google-services.json; C:/jfb/LATEST_APK.txt). 7 declared deviations, OQ-D23BR2-1..8. New node D +d-23b-r2, IMPLEMENTED · D-23b-R2 (repair after REVIEW-164-R1: R164R1-01 D-LAUNCH-INTENT-1, R164R1-03 Profil grid originals / stable cache keys, R164R1-04 zoom timeout, R164R1-05 overlay contrast, the viewer black flash; D-R164R1-RATINGS, D-PERF-TARGET-1) on remote staging 217d · awaiting REVIEW-164-R2, pointer REVIEW-164-R2; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d).",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-r2-20261119/TASK_RECORD_JF027_D_23B_R2.md"
+        },
+        {
+          "at": "2026-11-19T23:58:27.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-23b-R3: repair after REVIEW-164-R2 (D-R164R2-RATINGS, D-VIDEO-AUTOPLAY-2, D-VIEWER-READY-1; D-FAILS-BEFORE-1/-2), d12-mobile d23b 214866f0 (adf13e5 + 6 commits of <= 5, not pushed; 0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger; remote staging 217d, no local stack). Proof (counted once): items 1 (R164R2-01 P2) cause: the always-mounted viewer's first commit on the old index mounted the tapped neighbour page with an animated opacity 0, then dropped the animated style (Reanimated keeps the last value) - reproduced on adf13e5 API 31 15/18 + a predicted order 1/5, exactly as modelled; fixed: one animated layer per page, the open on the tapped index, a 1.5 s watchdog; FINAL 214866f 20/20 drawn per API, mount 43-80 ms (API 31) / 42-71 ms (API 36), image <= 811 ms · 2 (R164R2-02 / D-VIEWER-READY-1) the underlay = the last DRAWN rendition of the tapped tile / card until the image has faded in, the hero waits for drawn media (<= 350 ms), spinner after 1 s; FINAL 6/6 first opens per API: 0 frames without media · 3 (R164R2-03 / D-VIDEO-AUTOPLAY-2) expo-video cache + one playback URL per launch: 60 s on the first card 1.449 MB once then 0, idle 0, scroll away 0, return 0 (was 8.86 MB / 25 s + 4.95 MB / 30 s); the next launch fetches once again (per-token p=, OQ-D23BR3-3) · 4 (R164R2-04) scrim + shadow by font scale (cap 1.3): date · place on white 5.07 / 5.42 / 5.57 : 1 at 1.0 / 1.15 / 1.3 (adf13e5 5.07 / 3.64 / 2.45), title 15.08 · 5 (R164R2-05) reminder row 'Hatırlatma · <title>' + 'Hatırlatmayı aç ›' -> Hatırlatmalar, no 'Bell ', 4/4 locales; fails-before 7 / 7 by AssertionError on adf13e5 (0 module-missing, 0 TypeError; proof/FAILSBEFORE_D23BR3.txt); device rows 20 (API 31 SwiftShader + API 36): 13 PASS, 2 BEFORE, 1 FAIL fixed by 3a56e4a, 3 NOTE, 1 DONE; remote staging 217d; suite 1861 / 1861 (1854 + 7), tsc 0; 7 declared legacy needle edits; ESLint per-file growth 0 (21 files); locales 4/4 x 6359 (+2), 0 missing; bundle production env mode JS bundle: test-aid strings 0, secrets 0; diff 31 / 4 literals in the D-23b-R1 classes -> unchanged in kind. staging fixture D23BR3-reminder + its 4 in-app rows removed (0 left); captures blurred, HAR tokens scrubbed (JWT 0, e-mail 0, profile path 0); rig off, both emulators signed out and stopped, adb server stopped, 0 processes. Final APK C:/jfb/apk_d23br3_214866f.apk (sha256 949ef2a7bde8f994ac68998f7bc43a755a598ffe9a6a9199c09e71f1a5600c95; staging, arm64-v8a + x86_64, with google-services.json; C:/jfb/LATEST_APK.txt). 6 declared deviations, OQ-D23BR3-1..6. New node D +d-23b-r3, IMPLEMENTED · D-23b-R3 (repair after REVIEW-164-R2: R164R2-01 grid viewer black page, R164R2-02 / D-VIEWER-READY-1 first-open empty frame, R164R2-03 / D-VIDEO-AUTOPLAY-2 looping video re-download, R164R2-04 overlay at large font scale, R164R2-05 reminder row copy; D-R164R2-RATINGS) on remote staging 217d · awaiting REVIEW-164-R3, pointer REVIEW-164-R3; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d).",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-r3-20261119/TASK_RECORD_JF027_D_23B_R3.md"
         }
       ],
       "execution_subgates": [
@@ -84807,6 +84814,68 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-r2-20261119/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "review": "D-23b-R2 -> REVIEW-164-R2",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
+      },
+      "d_23b_r3_20261119_d_23b_r3": {
+        "at": "2026-11-19T23:58:27.000Z",
+        "date": "2026-11-19",
+        "packet": "JF027-D-23b-R3 (D track, implementer, Mobile; repair after REVIEW-164-R2)",
+        "node": "D +d-23b-r3",
+        "status": "IMPLEMENTED · D-23b-R3 (repair after REVIEW-164-R2: R164R2-01 grid viewer black page, R164R2-02 / D-VIEWER-READY-1 first-open empty frame, R164R2-03 / D-VIDEO-AUTOPLAY-2 looping video re-download, R164R2-04 overlay at large font scale, R164R2-05 reminder row copy; D-R164R2-RATINGS) on remote staging 217d · awaiting REVIEW-164-R3",
+        "pointer": "REVIEW-164-R3",
+        "implementer": "0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger",
+        "brief": "C:/dev/jf-briefs/D-23b-R3.md (sha256 1C10A05F69EE7E252962A47F2D95C0F30CA799AB7AFAF26BF78789CD41B41EF9)",
+        "rulings": "D-UNATTENDED-1; step 0 (D-R164R2-RATINGS, D-VIDEO-AUTOPLAY-2, D-VIEWER-READY-1 in DECISIONS.md, 2026-11-19T21:14:41Z); D-DEVICE-GPU-1/-2; D-STACK-SECRETS-1; D-FIXTURE-1; D-EVIDENCE-PII-2; D-FAILS-BEFORE-1/-2; D-APK-PATH-1",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d23b",
+          "base": "adf13e5 (the REVIEW-164 object)",
+          "head": "214866f0356c877df97bd9283f05748f79eb1c74",
+          "commits": [
+            "D23BR3-A-VIEWER-READY fd166131a2d5a2e0ca6bdbc83772f8c2193c204b",
+            "D23BR3-B-VIDEO-CACHE ba3e3e4a1f276cf63150871eb525db684246601a",
+            "D23BR3-C-FONTSCALE-REMINDER 391f9e8d3b5c000dbcb7f212808197d150d440bf",
+            "D23BR3-D-TESTS 0f82777b43bc03101ed0827092e87ac0f4f00b19",
+            "D23BR3-E-HERO-GATE 3a56e4ad6d9d037f14850c8a9212bf4bc0ab4c3b",
+            "D23BR3-F-MOUNT-FIRST 214866f0356c877df97bd9283f05748f79eb1c74"
+          ],
+          "budget": "6 of 5",
+          "pushed": false,
+          "history_rewrite": "none",
+          "final_apk": "C:/jfb/apk_d23br3_214866f.apk (sha256 949ef2a7bde8f994ac68998f7bc43a755a598ffe9a6a9199c09e71f1a5600c95; staging, arm64-v8a + x86_64, with google-services.json; C:/jfb/LATEST_APK.txt)"
+        },
+        "platform": "none changed (remote staging 217d, the test Host by name; one fixture: the D23BR3-reminder special day + the in-app rows it emitted, removed after (logs/CLEANUP_D23BR3.txt, D-FIXTURE-1); production never targeted)",
+        "proof": {
+          "items": "1 (R164R2-01 P2) cause: the always-mounted viewer's first commit on the old index mounted the tapped neighbour page with an animated opacity 0, then dropped the animated style (Reanimated keeps the last value) - reproduced on adf13e5 API 31 15/18 + a predicted order 1/5, exactly as modelled; fixed: one animated layer per page, the open on the tapped index, a 1.5 s watchdog; FINAL 214866f 20/20 drawn per API, mount 43-80 ms (API 31) / 42-71 ms (API 36), image <= 811 ms · 2 (R164R2-02 / D-VIEWER-READY-1) the underlay = the last DRAWN rendition of the tapped tile / card until the image has faded in, the hero waits for drawn media (<= 350 ms), spinner after 1 s; FINAL 6/6 first opens per API: 0 frames without media · 3 (R164R2-03 / D-VIDEO-AUTOPLAY-2) expo-video cache + one playback URL per launch: 60 s on the first card 1.449 MB once then 0, idle 0, scroll away 0, return 0 (was 8.86 MB / 25 s + 4.95 MB / 30 s); the next launch fetches once again (per-token p=, OQ-D23BR3-3) · 4 (R164R2-04) scrim + shadow by font scale (cap 1.3): date · place on white 5.07 / 5.42 / 5.57 : 1 at 1.0 / 1.15 / 1.3 (adf13e5 5.07 / 3.64 / 2.45), title 15.08 · 5 (R164R2-05) reminder row 'Hatırlatma · <title>' + 'Hatırlatmayı aç ›' -> Hatırlatmalar, no 'Bell ', 4/4 locales",
+          "fails_before": "7 / 7 by AssertionError on adf13e5 (0 module-missing, 0 TypeError; proof/FAILSBEFORE_D23BR3.txt)",
+          "device_rows": "20 (API 31 SwiftShader + API 36): 13 PASS, 2 BEFORE, 1 FAIL fixed by 3a56e4a, 3 NOTE, 1 DONE; remote staging 217d",
+          "suite": "1861 / 1861 (1854 + 7), tsc 0; 7 declared legacy needle edits",
+          "eslint": "per-file growth 0 (21 files)",
+          "locales": "4/4 x 6359 (+2), 0 missing",
+          "bundle": "production env mode JS bundle: test-aid strings 0, secrets 0; diff 31 / 4 literals in the D-23b-R1 classes -> unchanged in kind",
+          "cleanup": "staging fixture D23BR3-reminder + its 4 in-app rows removed (0 left); captures blurred, HAR tokens scrubbed (JWT 0, e-mail 0, profile path 0); rig off, both emulators signed out and stopped, adb server stopped, 0 processes",
+          "limitations": "6 declared deviations in the record (commit 6 over the budget of 5 for the 300 ms mount target; items 3-5 measured on 0f82777 / 3a56e4a, code identical in 214866f; emulator-class measurements, HAR on API 31 only; API 36 exited / froze once each, runs 4-6 on SwiftShader; the reviewers' mitm venv + CA reused; BEFORE series over existing data); the clip is re-fetched once per launch (OQ-D23BR3-3 -> d23c / 218); phone re-measure -> DEVICE-CHECK-3; iOS not run",
+          "oq_summary": "measurement definitions, watchdog = page re-mount, the per-launch video re-fetch -> d23c / 218, the hero gate <= 350 ms -> DEVICE-CHECK-3, reminder routing kept / local alarm still R164R2-07, a late one-frame re-layout -> d23c"
+        },
+        "dependencies_added": "none",
+        "open_questions": [
+          "OQ-D23BR3-1",
+          "OQ-D23BR3-2",
+          "OQ-D23BR3-3",
+          "OQ-D23BR3-4",
+          "OQ-D23BR3-5",
+          "OQ-D23BR3-6"
+        ],
+        "declared_deviations": 6,
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-r3-20261119/TASK_RECORD_JF027_D_23B_R3.md",
+        "record_sha256": "4FAA5C3E81D33663DC4D407A40B7CB5019FDC97A962F113EB2BE8B59E58A558B",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-r3-20261119/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "D-23b-R3 -> REVIEW-164-R3",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -170961,6 +171030,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-23b-R2 brief; 0 sub-agents)",
       "reason": "JF027-D-23b-R2: repair after REVIEW-164-R1 (D-R164R1-RATINGS, D-PERF-TARGET-1, D-LAUNCH-INTENT-1; D-FAILS-BEFORE-1/-2), d12-mobile d23b adf13e54 (aa7ca24 + 5 commits of <= 6, not pushed; 0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger; remote staging 217d, no local stack). Proof (counted once): items 1 D-LAUNCH-INTENT-1 (R164R1-01 P1): launcher / MIUI / shortcut extras -> Senin için 3/3 (API 31) + 3/3 (API 36) (aa7ca24: Bildirimler); an FCM-shaped replay -> its target, then Senin için (31 + 36); real push taps task + friend request, cold + warm, 4/4 + 4/4; the list fallback only for type generic · 2 (R164R1-03 P2) cold start 24.99 / 24.99 / 23.84 MB (Storage originals 14.66 MB every launch) -> images 0 + REST 0.05 MB (+ the autoplaying Stream video 8.9-9.4 MB, OQ-D23BR2-3); grid first open 0.21 MB as 384x480 renders, reopen 0 (stable cache keys) · 3 (R164R1-04 P2) zoom 3 s and 12 s -> the original GET 200 and shown (API 31 HAR + API 36) · 4 (R164R1-05 P3) white poster title 15.08 : 1, date · place 5.07 : 1 (was 3.0 / 1.9), on device 17.42 / 13.46 · 5 viewer black flash fixed (0 black frames in 7 first opens); fails-before 8 / 8 by AssertionError on aa7ca24 (0 module-missing, 0 TypeError; proof/FAILSBEFORE_D23BR2.txt); device rows 22 (API 31 SwiftShader + API 36): 14 PASS, 2 BEFORE, 1 PASS images / NOTE video, 1 PASS computed / NOT_RUN device (white poster), 2 NOTE, 2 DONE; remote staging 217d; suite 1854 / 1854 (1846 + 8), tsc 0; ESLint per-file growth 0 (14 files); locales 4/4 x 6368, 0 missing (no locale edit); bundle production env mode JS bundle: test-aid strings 0, secrets 0; diff 31 / 4 literals in the D-23b-R1 classes (unchanged in kind). no staging write (4 already-read notifications re-opened, read_at unchanged, 0 new rows); HAR rig removed; both AVDs signed out and stopped, adb server stopped; 40 captures + 8 frame runs blurred, text names 0. Final APK C:/jfb/apk_d23br2_adf13e5.apk (sha256 28654d4a5d2f9543aaecb023119fe62f3995d881a5dcbe412e2c30edbaa86afe; staging, arm64-v8a + x86_64, with google-services.json; C:/jfb/LATEST_APK.txt). 7 declared deviations, OQ-D23BR2-1..8. New node D +d-23b-r2, IMPLEMENTED · D-23b-R2 (repair after REVIEW-164-R1: R164R1-01 D-LAUNCH-INTENT-1, R164R1-03 Profil grid originals / stable cache keys, R164R1-04 zoom timeout, R164R1-05 overlay contrast, the viewer black flash; D-R164R1-RATINGS, D-PERF-TARGET-1) on remote staging 217d · awaiting REVIEW-164-R2, pointer REVIEW-164-R2; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)."
+    },
+    {
+      "at": "2026-11-19T23:58:27.000Z",
+      "kind": "JF027_D23BR3_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-23b-R3 brief; 0 sub-agents)",
+      "reason": "JF027-D-23b-R3: repair after REVIEW-164-R2 (D-R164R2-RATINGS, D-VIDEO-AUTOPLAY-2, D-VIEWER-READY-1; D-FAILS-BEFORE-1/-2), d12-mobile d23b 214866f0 (adf13e5 + 6 commits of <= 5, not pushed; 0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger; remote staging 217d, no local stack). Proof (counted once): items 1 (R164R2-01 P2) cause: the always-mounted viewer's first commit on the old index mounted the tapped neighbour page with an animated opacity 0, then dropped the animated style (Reanimated keeps the last value) - reproduced on adf13e5 API 31 15/18 + a predicted order 1/5, exactly as modelled; fixed: one animated layer per page, the open on the tapped index, a 1.5 s watchdog; FINAL 214866f 20/20 drawn per API, mount 43-80 ms (API 31) / 42-71 ms (API 36), image <= 811 ms · 2 (R164R2-02 / D-VIEWER-READY-1) the underlay = the last DRAWN rendition of the tapped tile / card until the image has faded in, the hero waits for drawn media (<= 350 ms), spinner after 1 s; FINAL 6/6 first opens per API: 0 frames without media · 3 (R164R2-03 / D-VIDEO-AUTOPLAY-2) expo-video cache + one playback URL per launch: 60 s on the first card 1.449 MB once then 0, idle 0, scroll away 0, return 0 (was 8.86 MB / 25 s + 4.95 MB / 30 s); the next launch fetches once again (per-token p=, OQ-D23BR3-3) · 4 (R164R2-04) scrim + shadow by font scale (cap 1.3): date · place on white 5.07 / 5.42 / 5.57 : 1 at 1.0 / 1.15 / 1.3 (adf13e5 5.07 / 3.64 / 2.45), title 15.08 · 5 (R164R2-05) reminder row 'Hatırlatma · <title>' + 'Hatırlatmayı aç ›' -> Hatırlatmalar, no 'Bell ', 4/4 locales; fails-before 7 / 7 by AssertionError on adf13e5 (0 module-missing, 0 TypeError; proof/FAILSBEFORE_D23BR3.txt); device rows 20 (API 31 SwiftShader + API 36): 13 PASS, 2 BEFORE, 1 FAIL fixed by 3a56e4a, 3 NOTE, 1 DONE; remote staging 217d; suite 1861 / 1861 (1854 + 7), tsc 0; 7 declared legacy needle edits; ESLint per-file growth 0 (21 files); locales 4/4 x 6359 (+2), 0 missing; bundle production env mode JS bundle: test-aid strings 0, secrets 0; diff 31 / 4 literals in the D-23b-R1 classes -> unchanged in kind. staging fixture D23BR3-reminder + its 4 in-app rows removed (0 left); captures blurred, HAR tokens scrubbed (JWT 0, e-mail 0, profile path 0); rig off, both emulators signed out and stopped, adb server stopped, 0 processes. Final APK C:/jfb/apk_d23br3_214866f.apk (sha256 949ef2a7bde8f994ac68998f7bc43a755a598ffe9a6a9199c09e71f1a5600c95; staging, arm64-v8a + x86_64, with google-services.json; C:/jfb/LATEST_APK.txt). 6 declared deviations, OQ-D23BR3-1..6. New node D +d-23b-r3, IMPLEMENTED · D-23b-R3 (repair after REVIEW-164-R2: R164R2-01 grid viewer black page, R164R2-02 / D-VIEWER-READY-1 first-open empty frame, R164R2-03 / D-VIDEO-AUTOPLAY-2 looping video re-download, R164R2-04 overlay at large font scale, R164R2-05 reminder row copy; D-R164R2-RATINGS) on remote staging 217d · awaiting REVIEW-164-R3, pointer REVIEW-164-R3; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)."
     }
   ],
   "delegated_decision_policy": {
@@ -308779,6 +308858,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "D-23b-R2 implemented (d12-mobile d23b adf13e54; IMPLEMENTED · D-23b-R2 (repair after REVIEW-164-R1: R164R1-01 D-LAUNCH-INTENT-1, R164R1-03 Profil grid originals / stable cache keys, R164R1-04 zoom timeout, R164R1-05 overlay contrast, the viewer black flash; D-R164R1-RATINGS, D-PERF-TARGET-1) on remote staging 217d · awaiting REVIEW-164-R2; node pointer REVIEW-164-R2); execution checkpoint, track pointers and every other node unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-r2-20261119/TASK_RECORD_JF027_D_23B_R2.md"
+    },
+    {
+      "at": "2026-11-19T23:58:27.000Z",
+      "previous": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+      "current": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-23b-R3 implemented (d12-mobile d23b 214866f0; IMPLEMENTED · D-23b-R3 (repair after REVIEW-164-R2: R164R2-01 grid viewer black page, R164R2-02 / D-VIEWER-READY-1 first-open empty frame, R164R2-03 / D-VIDEO-AUTOPLAY-2 looping video re-download, R164R2-04 overlay at large font scale, R164R2-05 reminder row copy; D-R164R2-RATINGS) on remote staging 217d · awaiting REVIEW-164-R3; node pointer REVIEW-164-R3); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-r3-20261119/TASK_RECORD_JF027_D_23B_R3.md"
     }
   ],
   "next_checkpoint": {
@@ -328286,5 +328373,6 @@
   "updated_at_before_20261119_spwr9f": "2026-11-18T22:19:51.000Z",
   "updated_at_before_20261119_spwr9f1": "2026-11-19T08:10:29.000Z",
   "updated_at_before_20261119_d_23b_r1": "2026-11-19T11:04:43.000Z",
-  "updated_at_before_20261119_d_23b_r2": "2026-11-19T13:10:57.000Z"
+  "updated_at_before_20261119_d_23b_r2": "2026-11-19T13:10:57.000Z",
+  "updated_at_before_20261119_d_23b_r3": "2026-11-19T18:11:00.000Z"
 }
