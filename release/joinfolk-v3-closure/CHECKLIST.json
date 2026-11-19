@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-18T22:19:51.000Z",
+  "updated_at": "2026-11-19T04:44:47.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35928,6 +35928,13 @@
           "status": "OPEN",
           "reason": "JF027-D-23b: the BUILD-42 content packet (D-BRAND-ICONS-1, D-SOCIAL-ROWS-1, D-SWIPE-1, D-INTERESTS-EDU-1, D-CAPACITY-COPY-1, D-FLAGS-1; D-FAILS-BEFORE-1/-2), d12-mobile d23b 817dfb71 (cf32346 + 7 commits of <= 24, not pushed; 0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger; remote staging 217d, no local stack). Proof (counted once): stages A brand (D-BRAND-ICONS-1: web butterfly app icon / adaptive / notification / splash, kroki tab set + grey frosted pill, the <= 0.9 s storyboard, reduce motion static) · B social (D-SOCIAL-ROWS-1 social row + People sheet Beğenenler · Katılanlar, one comment tree, get_media_post_v1) · C gestures + Keşfet (D-SWIPE-1, R157R1-01 nudge kept, D-INTERESTS-EDU-1 Eğitim) · D capacity + permissions (D-CAPACITY-COPY-1, join_limit by UPDATE, location pre-permission) · E hygiene (43 DEAD files deleted, production bundle strips the test aids, private copy, buy-ticket public read, suggest_me read) · F lint 0, contract §mobile; fails-before 15 / 15 by assertion on cf32346 (0 module-missing; 1 declared guard row; proof/FAILSBEFORE_D23B.txt); device rows 26 (22 PASS, 2 NOTE, 1 FAIL D-LIMIT-LINK-31 -> OQ-D23B-16, 1 NOT_RUN D-COPY-ONSCREEN -> OQ-D23B-17) on remote staging 217d, API 36 + API 31, dark + light; push tap 4 / 4 (task -> board, friend_request -> İstekler, warm + cold) + media post 2 / 2 via its link (injector, no real Expo push: OQ-D23B-12); suite 1832 / 1832, tsc 0; ESLint per-file growth 0; locales 4/4, 6349 keys each; bundle production env mode JS bundle: test-aid strings 0, secrets 0; diff vs staging = anon key + hosts + APP_ENV + the stubbed test aids; DEAD 43 files of 33 rows deleted (0 references); M018 / M110 / icon-symbol.ios kept (live). both AVDs stopped, adb devices empty; no container started; fixtures reverted (logs/FIXTURES_D23B.txt). Final APK C:/jfb/apk_d23b_5831b32.apk (sha256 a909cf788172dc96a7eada1fa812d396cc980ace3cc30e62a3342d497db7cc2d; staging, arm64-v8a + x86_64, with google-services.json; the head 817dfb7 adds one doc file). 6 declared deviations, OQ-D23B-1..17. New node D +d-23b, IMPLEMENTED · D-23b (the BUILD-42 content packet: brand icons + splash, social rows + People sheet, D-SWIPE-1, Eğitim, capacity copy + join_limit, location pre-permission, 43 DEAD files, production bundle strip) on remote staging 217d · awaiting REVIEW-164, pointer REVIEW-164; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d).",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-20261118/TASK_RECORD_JF027_D_23B.md"
+        },
+        {
+          "at": "2026-11-19T04:44:47.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "S-PW-R9f implemented (Web coherence pass; Web spw-r10 9c9d2c51 = 6eb39bd4 + 11 commits of 16, not pushed; 0 subagents; staging 217d; D-MACHINE-IDLE-4 gate): P1 the plan wizard's step boundary + mirror / reserve hardening (not reproduced on 6eb39bd in 93 page loads; 24 step loads after the fix, 0 crashes); D-PROFILE-ONE-1 one header (/u and Kisisel alan 23 / 0 / Efsane); D-RELICS-WEB-1 the catalogue's art, strip 6 + '+n', /workspace/relics and /u/<handle>/relics; D-HOST-NOTIF-1 three account categories on the personal keys; D-LOCALE-1 translate=no rows + English copy 12 -> 0 (TR/DE/ES); D-THEME-1 one footer with Gorunum (per user); D-CAPACITY-4 join_limit (HAR PATCH 25 -> read-back -> cleared); D-PUBLIC-FACE-1 two-state CTA, og:image origin, no empty headings; item 9: Lighthouse live (own alias, median of 5; public interleaved vs 6eb39bd): desktop /e 99 vs 99, /u 98 vs 98, /organizers 99 vs 96; mobile /e 84 vs 83, /organizers 81 vs 81, /u 86 vs 94 (-8 at N=5: two-cluster simulation on both heads; N=13 interleaved 91 vs 87); /host/events desktop 93 LCP 1589 TBT 6 CLS 0.001 (D-LIGHTHOUSE-3 met); 390: /host/events 64, /settings 66 CLS 0, /workspace 63 (new mobile baseline >= 60; limit = one 604 KB bundle, LCP 6.4-8.7 s). gate run 2 at 9c9d2c51: dashboard tsc -p/-b 0, builds spw/staging/production 0, node 699/699, vitest 1602 passed / 0 failed (11 skipped); web tsc + build 0, tests 267/0 (1 skipped); HAR 6 contexts, 113 RPC calls, retired 0, not allow-listed 4 (263), third-party 0, production answered 0 (22 aborted), dialogs 3; R9F writes cleaned; aliases deleted; S-PW node IMPLEMENTED · awaiting review 165, pointer REVIEW-165; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217d.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9f-20261119/TASK_RECORD_JF027_S_PW_R9F.md"
         }
       ],
       "execution_subgates": [
@@ -56529,9 +56536,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4",
-        "status": "IMPLEMENTED · awaiting review 163-R3",
-        "pointer": "REVIEW-163-R3",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4 +review-163-r3 +s-pw-r9e-accept +ops-web-9 +s-pw-r9f",
+        "status": "IMPLEMENTED · awaiting review 165",
+        "pointer": "REVIEW-165",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -58314,6 +58321,17 @@
           "record_sha256": "062E95F0D27E6FD2C70CF30390CC775E449018F246376A716323328C8FB6A754",
           "next": "REVIEW-163-R3",
           "see": "spw_r9e_r4_20261118_spwr9e4"
+        },
+        "node_before_20261119_spwr9f": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4 +review-163-r3 +s-pw-r9e-accept +ops-web-9",
+        "status_before_20261119_spwr9f": "DONE · OPS-WEB-9: editor-v2 alias (5e7222b5) + preview.join-folk.com (714c8bae) = 6eb39bd (staging 217d, VITE_SERVER_217D=1, VITE_SERVER_216A on); router unchanged (no source; skipped); production-mode artefacts regenerated for Packet C (6eb39bd, 217D=1, not deployed); Lighthouse BASELINE_6eb39bd; hygiene counts for OPS-STAGING-HYGIENE-1; production ids unchanged; next web packet: S-PW-R9f",
+        "pointer_before_20261119_spwr9f": "OPS-STAGING-HYGIENE-1 (web) / Packet C artefacts",
+        "implemented_in_spwr9f_20261119_spwr9f": {
+          "at": "2026-11-19T04:44:47.000Z",
+          "web_head": "9c9d2c513198ca5be52f25d93c8efa4b7dc3d091",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9f-20261119/TASK_RECORD_JF027_S_PW_R9F.md",
+          "record_sha256": "960C18E5ADB6D7CC44DDB0A98B9FFE8BFD42FAE2C55E9CAC1B783CB78CC14841",
+          "next": "REVIEW-165",
+          "see": "spw_r9f_20261119_spwr9f"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -84460,6 +84478,94 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
+      },
+      "spw_r9f_20261119_spwr9f": {
+        "at": "2026-11-19T04:44:47.000Z",
+        "date": "2026-11-19",
+        "packet": "JF027-S-PW-R9f (S-PW track, Web coherence pass)",
+        "node": "+s-pw-r9f",
+        "implementer": "main AI session; 0 subagents",
+        "brief": "C:/dev/jf-briefs/S-PW-R9f.md (sha256 22DBA27CEB9E48D0EE50C8BFEB1B13ACAA05F718A3F1D364E2F85A38350242AC)",
+        "inputs": {
+          "owner": "OWNER-WALK-20261118.md, PROFILE-KROKI.png, D-DASH-STANDARD-1.md, relics_page_themes.png, mobile D-23a G36 capture",
+          "rulings": "RULINGS-20261116.md (+ appends), S-PW-R9e-R2.md / REVIEW-163-R1.md (D-R9E2-NOTES)",
+          "baseline": "OPS-WEB-9 (Lighthouse BASELINE_6eb39bd)"
+        },
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/spw-web",
+          "branch": "spw-r10 (from 6eb39bd)",
+          "base": "6eb39bd45dfb7f25cd0dd51250290b2616d7fc02",
+          "head": "9c9d2c513198ca5be52f25d93c8efa4b7dc3d091",
+          "commits": [
+            "66d46db44456ba912b4dd93e2d8706d8ea656ca4 SPWR9F-1-P1: JF027 S-PW-R9f item 1 (P1 \"Bir şeyler ters gitti\" on /host/events/<id>/plan/<planId>?",
+            "68f73b10867a8358572fd40c9150f955875b6fbc SPWR9F-2-CAPACITY: JF027 S-PW-R9f item 7 (D-CAPACITY-4). The Event's \"Katılım sınırı\" field (B",
+            "66b63f0e27ff8eff9aa37b407bafb6ee494112d8 SPWR9F-3-HOSTNOTIF: JF027 S-PW-R9f item 4 (D-HOST-NOTIF-1). Host Ayarlar > Bildirimler shows the ac",
+            "db451bb6a41611d8ea44503b19f97a0f74e521ba SPWR9F-4-THEME: JF027 S-PW-R9f items 6 + 5 (D-THEME-1; D-LOCALE-1 language row). One footer on ever",
+            "5332c3cadebfef60f9ff117dc378536d33f3a6c3 SPWR9F-5-PROFILE-RELICS: JF027 S-PW-R9f items 2 + 3 (D-PROFILE-ONE-1, D-RELICS-WEB-1). One profile",
+            "500b38abfb909d3d5eca00508b3b25c8ab59123b SPWR9F-6-PUBLIC-FACE: JF027 S-PW-R9f item 8 (D-PUBLIC-FACE-1 on /e, /u, /organizers). The one CTA b",
+            "a04165e07d951fd00816e514c2109a5dd0d52a46 SPWR9F-7-CLS: JF027 S-PW-R9f item 9 (dashboard mobile CLS). The layout shifts measured at 390 on th",
+            "cd69259c1971254bfd8e24bd303ccd47e0c9c7f3 SPWR9F-8-CONTRACT: contract section 29 by S-PW-R9f (docs/JF027-S-PW-R3-CLIENT-CONTRACT.md; append-o",
+            "71e3c8f880edc76bc4088cebed4400cefde40340 SPWR9F-9-LIST-PERF: JF027 S-PW-R9f item 9 (dashboard Lighthouse live, r9f alias at cd69259): /host/",
+            "e98b8f0964120f70e072254e49c5faf8c937783e SPWR9F-10-ROWSIG-WORKSPACE: JF027 S-PW-R9f item 9, second pass (Lighthouse live on the 71e3c8f alia",
+            "9c9d2c513198ca5be52f25d93c8efa4b7dc3d091 SPWR9F-11-CONTRACT-ADD: contract section 29 addendum by S-PW-R9f (docs/JF027-S-PW-R3-CLIENT-CONTRAC"
+          ],
+          "pushed": false
+        },
+        "platform": "unchanged (staging 217d)",
+        "mobile": "unchanged",
+        "bridge": {
+          "head": "9c9d2c51 (+11)",
+          "p1": "not reproduced on 6eb39bd (93 page loads, 0 crashes); fix = StepBoundary per step (inline step-failed panel + Tekrar dene + console.error) + mirror rows filtered (isMapRow) + reserveSeatIds (null seats); after: 24 step loads, 0 crashes",
+          "literal_table": "English copy 6eb39bd TR 12 (relic catalogue names on /workspace x 4 routes) -> r9f TR 0 / DE 0 / ES 0 (out/LOCALE_SCAN_TABLE_R9F.md)",
+          "lighthouse": "Lighthouse live (own alias, median of 5; public interleaved vs 6eb39bd): desktop /e 99 vs 99, /u 98 vs 98, /organizers 99 vs 96; mobile /e 84 vs 83, /organizers 81 vs 81, /u 86 vs 94 (-8 at N=5: two-cluster simulation on both heads; N=13 interleaved 91 vs 87); /host/events desktop 93 LCP 1589 TBT 6 CLS 0.001 (D-LIGHTHOUSE-3 met); 390: /host/events 64, /settings 66 CLS 0, /workspace 63 (new mobile baseline >= 60; limit = one 604 KB bundle, LCP 6.4-8.7 s)",
+          "har": "6 contexts, 113 RPC calls, retired 0, not allow-listed 4 (263), third-party 0, production answered 0 (22 aborted), dialogs 3",
+          "join_limit": "PATCH {\"join_limit\":25} 200 -> read-back 25 -> row join_limit 25 capacity null -> PATCH null 200 -> trashed",
+          "suites": "gate run 2 at 9c9d2c51: dashboard tsc -p/-b 0, builds spw/staging/production 0, node 699/699, vitest 1602 passed / 0 failed (11 skipped); web tsc + build 0, tests 267/0 (1 skipped)",
+          "commits": "11/16"
+        },
+        "allow_list_diff": "none (263)",
+        "decisions_recorded": [
+          "D-PROFILE-ONE-1",
+          "D-RELICS-WEB-1",
+          "D-HOST-NOTIF-1",
+          "D-LOCALE-1",
+          "D-THEME-1",
+          "D-CAPACITY-4 (S-PW-R9f wording)",
+          "D-PUBLIC-FACE-1",
+          "D-R9E2-NOTES",
+          "D-SURFACE-1 rows s-pw-r9f"
+        ],
+        "open_questions": [
+          "OQ-R9F-1 account-level notification keys (218)",
+          "OQ-R9F-2 anon earned list / count + social power on the person surface (218)",
+          "OQ-R9F-3 dashboard mobile LCP / one 604 KB bundle (route-level splitting)",
+          "OQ-R9F-4 staging rows referencing production Storage (OPS-STAGING-HYGIENE)"
+        ],
+        "declared_deviations": [
+          "DEV-R9F-1 P1 not reproduced on 6eb39bd (hardening + step boundary)",
+          "DEV-R9F-2 one gate breach (read-only CLS walk during the D-23b restart)",
+          "DEV-R9F-3 vitest timeout in gate run 1 (gate run 2 green)",
+          "DEV-R9F-4 Lighthouse series 1 hung at 26/81 (resumed in the foreground)",
+          "DEV-R9F-5 series 1 let production-host image GETs through (series 2/3 unresolvable)",
+          "DEV-R9F-6 the driver ended with signed-in contexts open (HAR re-proof; sessions not signed out)",
+          "DEV-R9F-7 4 screenshots showed the @handle (masked after)",
+          "DEV-R9F-8 mobile /u delta -8 at N=5",
+          "DEV-R9F-9 literal NBSP",
+          "DEV-R9F-10 anon relics page: catalogue only",
+          "DEV-R9F-11 private relics page = /u unavailable card",
+          "DEV-R9F-12 commits 9-11 after the first Lighthouse",
+          "DEV-R9F-13 post-create navigation race in the walk"
+        ],
+        "pointer_note": "track and global pointers unchanged (D-LEDGER-POINTERS-1); the S-PW node carries its own pointer",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9f-20261119/TASK_RECORD_JF027_S_PW_R9F.md",
+        "record_sha256": "960C18E5ADB6D7CC44DDB0A98B9FFE8BFD42FAE2C55E9CAC1B783CB78CC14841",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9f-20261119/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "REVIEW-165 next (reviews 9c9d2c51)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
       }
     },
     {
@@ -170570,6 +170676,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-23b brief; 0 sub-agents)",
       "reason": "JF027-D-23b: the BUILD-42 content packet (D-BRAND-ICONS-1, D-SOCIAL-ROWS-1, D-SWIPE-1, D-INTERESTS-EDU-1, D-CAPACITY-COPY-1, D-FLAGS-1; D-FAILS-BEFORE-1/-2), d12-mobile d23b 817dfb71 (cf32346 + 7 commits of <= 24, not pushed; 0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger; remote staging 217d, no local stack). Proof (counted once): stages A brand (D-BRAND-ICONS-1: web butterfly app icon / adaptive / notification / splash, kroki tab set + grey frosted pill, the <= 0.9 s storyboard, reduce motion static) · B social (D-SOCIAL-ROWS-1 social row + People sheet Beğenenler · Katılanlar, one comment tree, get_media_post_v1) · C gestures + Keşfet (D-SWIPE-1, R157R1-01 nudge kept, D-INTERESTS-EDU-1 Eğitim) · D capacity + permissions (D-CAPACITY-COPY-1, join_limit by UPDATE, location pre-permission) · E hygiene (43 DEAD files deleted, production bundle strips the test aids, private copy, buy-ticket public read, suggest_me read) · F lint 0, contract §mobile; fails-before 15 / 15 by assertion on cf32346 (0 module-missing; 1 declared guard row; proof/FAILSBEFORE_D23B.txt); device rows 26 (22 PASS, 2 NOTE, 1 FAIL D-LIMIT-LINK-31 -> OQ-D23B-16, 1 NOT_RUN D-COPY-ONSCREEN -> OQ-D23B-17) on remote staging 217d, API 36 + API 31, dark + light; push tap 4 / 4 (task -> board, friend_request -> İstekler, warm + cold) + media post 2 / 2 via its link (injector, no real Expo push: OQ-D23B-12); suite 1832 / 1832, tsc 0; ESLint per-file growth 0; locales 4/4, 6349 keys each; bundle production env mode JS bundle: test-aid strings 0, secrets 0; diff vs staging = anon key + hosts + APP_ENV + the stubbed test aids; DEAD 43 files of 33 rows deleted (0 references); M018 / M110 / icon-symbol.ios kept (live). both AVDs stopped, adb devices empty; no container started; fixtures reverted (logs/FIXTURES_D23B.txt). Final APK C:/jfb/apk_d23b_5831b32.apk (sha256 a909cf788172dc96a7eada1fa812d396cc980ace3cc30e62a3342d497db7cc2d; staging, arm64-v8a + x86_64, with google-services.json; the head 817dfb7 adds one doc file). 6 declared deviations, OQ-D23B-1..17. New node D +d-23b, IMPLEMENTED · D-23b (the BUILD-42 content packet: brand icons + splash, social rows + People sheet, D-SWIPE-1, Eğitim, capacity copy + join_limit, location pre-permission, 43 DEAD files, production bundle strip) on remote staging 217d · awaiting REVIEW-164, pointer REVIEW-164; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)."
+    },
+    {
+      "at": "2026-11-19T04:44:47.000Z",
+      "kind": "JF027_SPW_R9F_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-PW-R9f brief 2026-11-18; 0 subagents)",
+      "reason": "S-PW-R9f implemented (Web coherence pass; Web spw-r10 9c9d2c51 = 6eb39bd4 + 11 commits of 16, not pushed; 0 subagents; staging 217d; D-MACHINE-IDLE-4 gate): P1 the plan wizard's step boundary + mirror / reserve hardening (not reproduced on 6eb39bd in 93 page loads; 24 step loads after the fix, 0 crashes); D-PROFILE-ONE-1 one header (/u and Kisisel alan 23 / 0 / Efsane); D-RELICS-WEB-1 the catalogue's art, strip 6 + '+n', /workspace/relics and /u/<handle>/relics; D-HOST-NOTIF-1 three account categories on the personal keys; D-LOCALE-1 translate=no rows + English copy 12 -> 0 (TR/DE/ES); D-THEME-1 one footer with Gorunum (per user); D-CAPACITY-4 join_limit (HAR PATCH 25 -> read-back -> cleared); D-PUBLIC-FACE-1 two-state CTA, og:image origin, no empty headings; item 9: Lighthouse live (own alias, median of 5; public interleaved vs 6eb39bd): desktop /e 99 vs 99, /u 98 vs 98, /organizers 99 vs 96; mobile /e 84 vs 83, /organizers 81 vs 81, /u 86 vs 94 (-8 at N=5: two-cluster simulation on both heads; N=13 interleaved 91 vs 87); /host/events desktop 93 LCP 1589 TBT 6 CLS 0.001 (D-LIGHTHOUSE-3 met); 390: /host/events 64, /settings 66 CLS 0, /workspace 63 (new mobile baseline >= 60; limit = one 604 KB bundle, LCP 6.4-8.7 s). gate run 2 at 9c9d2c51: dashboard tsc -p/-b 0, builds spw/staging/production 0, node 699/699, vitest 1602 passed / 0 failed (11 skipped); web tsc + build 0, tests 267/0 (1 skipped); HAR 6 contexts, 113 RPC calls, retired 0, not allow-listed 4 (263), third-party 0, production answered 0 (22 aborted), dialogs 3; R9F writes cleaned; aliases deleted; S-PW node IMPLEMENTED · awaiting review 165, pointer REVIEW-165; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217d."
     }
   ],
   "delegated_decision_policy": {
@@ -308356,6 +308472,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "D-23b implemented (d12-mobile d23b 817dfb71; IMPLEMENTED · D-23b (the BUILD-42 content packet: brand icons + splash, social rows + People sheet, D-SWIPE-1, Eğitim, capacity copy + join_limit, location pre-permission, 43 DEAD files, production bundle strip) on remote staging 217d · awaiting REVIEW-164; node pointer REVIEW-164); execution checkpoint, track pointers and every other node unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-20261118/TASK_RECORD_JF027_D_23B.md"
+    },
+    {
+      "at": "2026-11-19T04:44:47.000Z",
+      "previous": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+      "current": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "S-PW-R9f (Web spw-r10 9c9d2c51, IMPLEMENTED · awaiting review 165; S-PW node pointer REVIEW-165); the accepted Web head, execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9f-20261119/TASK_RECORD_JF027_S_PW_R9F.md"
     }
   ],
   "next_checkpoint": {
@@ -327859,5 +327983,6 @@
   "updated_at_before_20261118_spwr9e3": "2026-11-18T16:38:29.000Z",
   "updated_at_before_20261118_review163r2": "2026-11-18T16:55:07.000Z",
   "updated_at_before_20261118_spwr9e4": "2026-11-18T18:13:28.000Z",
-  "updated_at_before_20261118_d_23b": "2026-11-18T18:16:57.000Z"
+  "updated_at_before_20261118_d_23b": "2026-11-18T18:16:57.000Z",
+  "updated_at_before_20261119_spwr9f": "2026-11-18T22:19:51.000Z"
 }

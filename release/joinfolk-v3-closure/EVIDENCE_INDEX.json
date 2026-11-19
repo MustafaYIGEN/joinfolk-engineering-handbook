@@ -89259,6 +89259,31 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; 6 declared deviations in the record (stage commit counts; remote staging without HAR; JS-bundle diff; API 31 parity partial; one participant row left rejected; live DEAD rows kept); device rows on remote staging 217d, API 36 (-feature -Vulkan) + API 31 (SwiftShader); EVENT_FULL copy not on screen (OQ-D23B-17); no real Expo push (OQ-D23B-12); iOS not run; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R9F-20261119",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9f-20261119/TASK_RECORD_JF027_S_PW_R9F.md",
+      "sha256": "960C18E5ADB6D7CC44DDB0A98B9FFE8BFD42FAE2C55E9CAC1B783CB78CC14841",
+      "observed_at": "2026-11-19T04:44:47.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "dashboard: tsc -p / tsc -b / vite build spw + staging + production (scripts/build_r9f.sh) / node --test / vitest; web: tsc / build / npm test; fails-before on the 6eb39bd checkout (out/fails_before); deploy_r9f.sh (branch alias r9f, 3 deployments per project, deleted after); driver_r9f.mjs + run_r9f.mjs + walk/*.js (staging 217d); scan_english.py + locale_table_r9f.py; lh_r9f.mjs (Lighthouse 13.5.0; resume mode); har_sanitize_r9f.py + har_summary_r9f.py + har_totals_r9f.py; pii_r9f.py; decisions_r9f.py; ledger_spwr9f.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R9f (Web spw-r10 9c9d2c51 = 6eb39bd4 + 11 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R9F.md": "960C18E5ADB6D7CC44DDB0A98B9FFE8BFD42FAE2C55E9CAC1B783CB78CC14841",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": [
+        "P1 not reproduced (hardening)",
+        "mobile /u public delta -8 at N=5 (N=13 +4)",
+        "sessions of the ended driver not signed out locally",
+        "no push; no production"
+      ],
+      "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
     }
   ],
   "source_references": [
@@ -89751,7 +89776,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R17_R3_IMPLEMENTED_REVIEW_161_R1_NEXT_P_82809a63",
-  "updated_at": "2026-11-18T22:19:51.000Z",
+  "updated_at": "2026-11-19T04:44:47.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -90352,5 +90377,6 @@
   "updated_at_before_20261118_spwr9e3": "2026-11-18T16:38:29.000Z",
   "updated_at_before_20261118_review163r2": "2026-11-18T16:55:07.000Z",
   "updated_at_before_20261118_spwr9e4": "2026-11-18T18:13:28.000Z",
-  "updated_at_before_20261118_d_23b": "2026-11-18T18:16:57.000Z"
+  "updated_at_before_20261118_d_23b": "2026-11-18T18:16:57.000Z",
+  "updated_at_before_20261119_spwr9f": "2026-11-18T22:19:51.000Z"
 }

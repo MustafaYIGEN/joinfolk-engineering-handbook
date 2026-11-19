@@ -10608,3 +10608,47 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
 ## D-SURFACE-1 rows d23b (implementer note, not an Owner decision; D track; recorded 2026-11-18T19:41:02.000Z by JF027-D-23b step 0)
 
 - Every surface D-23b touches files one D-SURFACE-1 row (SURFACE_MAP_1.csv columns) in the evidence folder `d-23b-20261118/out/SURFACE_ROWS_D23B.csv` (the source CSV in C:\dev\jf-briefs is not edited by this packet); the list is final at the record. DEVICE_CHECK_1.md: not present at step 0 (DEVICE_CHECK_MISSING).
+
+## D-PROFILE-ONE-1 (Owner, 2026-11-18 21:30; S-PW track, Web; one profile header for /u and Kisisel alan) (recorded 2026-11-18T20:36:20.000Z by JF027-S-PW-R9f step 0)
+
+- Source: the Owner brief C:/dev/jf-briefs/S-PW-R9f.md (SHA-256 22DBA27CEB9E48D0EE50C8BFEB1B13ACAA05F718A3F1D364E2F85A38350242AC), verbatim:
+  > **D-PROFILE-ONE-1 (Owner, 2026-11-18 21:30)** — one profile header component for `/u/<handle>` and the dashboard Kişisel alan: same layout (PROFILE-KROKI), same counters and labels as mobile (**Katıldı · Düzenledi · Kademe**), same relic strip (same count, same visuals), same bio/handle. Own view adds "Profilini düzenle" (→ `/settings?tab=profile`) and the own tabs (Görevlerim · Biletlerim · Etkinlikler · Fotoğraflar); the visitor view shows Etkinlikler · Fotoğraflar with privacy applied. "Herkese açık sayfa" appears **once** (top bar), not on the card. The private-profile visitor card stays as is.
+
+## D-RELICS-WEB-1 (Owner, 2026-11-18 12:51 / 21:30; S-PW track, Web; relic visuals + relics page) (recorded 2026-11-18T20:36:20.000Z by JF027-S-PW-R9f step 0)
+
+- Source: the Owner brief C:/dev/jf-briefs/S-PW-R9f.md (SHA-256 22DBA27CEB9E48D0EE50C8BFEB1B13ACAA05F718A3F1D364E2F85A38350242AC), verbatim:
+  > **D-RELICS-WEB-1 (Owner, 2026-11-18 12:51 / 21:30)** — relics on the web use the catalogue's own visuals (`mascot_asset_id` asset or `icon`, rarity tint) exactly as mobile renders them — no placeholder icons. Strip: up to 6 + "+n"; tap → `/u/<handle>/relics` (visitor) / Kişisel alan › Relics (own): the mobile relics screen's twin — collection grid by category, rarity, points, social power / event prestige summary, locked relics greyed with the rule hint (as mobile shows), privacy as mobile (private profile → friends only). Reads: `get_relic_catalog_v1` + the user relics read mobile uses (name it from the mobile contract; no new server write).
+
+## D-HOST-NOTIF-1 (Owner, 2026-11-18 21:30; S-PW track, Web; Host Ayarlar > Bildirimler account-level) (recorded 2026-11-18T20:36:20.000Z by JF027-S-PW-R9f step 0)
+
+- Source: the Owner brief C:/dev/jf-briefs/S-PW-R9f.md (SHA-256 22DBA27CEB9E48D0EE50C8BFEB1B13ACAA05F718A3F1D364E2F85A38350242AC), verbatim:
+  > **D-HOST-NOTIF-1 (Owner, 2026-11-18 21:30)** — Host Ayarlar › Bildirimler shows **account-level** categories only: Rezervasyonlar · Ekip ve görevler · Bu hesabın etkinlik güncellemeleri (keys from the server's account notification settings if they exist; if the server has only personal keys, the tab shows the three with the mapping recorded and an OQ for 218). The personal 7 switches live only in `/settings`. "Daha fazla ayar" block and the "Şirkete ait yasal bilgiler yakında…" placeholder are removed; legal info for the account is the Impressum link in the footer.
+
+## D-LOCALE-1 (Owner, 2026-11-18 21:30; S-PW track, Web; no English literal in TR/DE/ES; language row) (recorded 2026-11-18T20:36:20.000Z by JF027-S-PW-R9f step 0)
+
+- Source: the Owner brief C:/dev/jf-briefs/S-PW-R9f.md (SHA-256 22DBA27CEB9E48D0EE50C8BFEB1B13ACAA05F718A3F1D364E2F85A38350242AC), verbatim:
+  > **D-LOCALE-1 (Owner, 2026-11-18 21:30)** — no English literal in the TR/DE/ES locales anywhere in the Host shell, Host Ayarlar tabs, venue sub-navigation, or sign-out; the language row is **DE · EN · TR · ES** (the duplicated TR is the EN label bound to the wrong key). The literal scan must cover every route of the dashboard (list them) — not only pages the packet touched.
+
+## D-THEME-1 (Owner, 2026-11-18 21:30; S-PW track, Web; one footer with Gorunum) (recorded 2026-11-18T20:36:20.000Z by JF027-S-PW-R9f step 0)
+
+- Source: the Owner brief C:/dev/jf-briefs/S-PW-R9f.md (SHA-256 22DBA27CEB9E48D0EE50C8BFEB1B13ACAA05F718A3F1D364E2F85A38350242AC), verbatim:
+  > **D-THEME-1 (Owner, 2026-11-18 21:30)** — one footer component on every page (dashboard, Kişisel alan, `/settings`, public pages): legal links · language · **Görünüm (Sistem · Açık · Koyu)**; the sidebar "Görünüm: Açık" row is removed. Choice stored per user (same storage as the list view toggle).
+
+## D-CAPACITY-4 (Owner, 2026-11-18 14:15; S-PW track, Web; the S-PW-R9f wording of the field rule (the REVIEW-161 section above stays)) (recorded 2026-11-18T20:36:20.000Z by JF027-S-PW-R9f step 0)
+
+- Source: the Owner brief C:/dev/jf-briefs/S-PW-R9f.md (SHA-256 22DBA27CEB9E48D0EE50C8BFEB1B13ACAA05F718A3F1D364E2F85A38350242AC), verbatim:
+  > **D-CAPACITY-4 (recorded; Owner, 2026-11-18 14:15)** — the Event form's "Katılım sınırı" field reads/writes `events.join_limit` (nullable; empty = no limit); the legacy `capacity` field is never shown or written; hint copy "Sınıra ulaşılınca Katıl kapanır." stays, now true. Reservation limit unchanged (`max_reservations`).
+
+## D-PUBLIC-FACE-1 (Owner, 2026-11-18 21:30; S-PW track, Web; one public-page template) (recorded 2026-11-18T20:36:20.000Z by JF027-S-PW-R9f step 0)
+
+- Source: the Owner brief C:/dev/jf-briefs/S-PW-R9f.md (SHA-256 22DBA27CEB9E48D0EE50C8BFEB1B13ACAA05F718A3F1D364E2F85A38350242AC), verbatim:
+  > **D-PUBLIC-FACE-1 (Owner, 2026-11-18 21:30)** — public pages (`/e`, `/u`, `/organizers`, `/venue`) share one template: cover/identity block, one primary CTA, content tabs; no empty section headings, no placeholder sentences, no English, currency on every price, back link named by type ("← Mekânlar"), and test data renders cleanly. `/venue` is rebuilt in R10b; R9f applies the rule to `/e`, `/u`, `/organizers` and adds the **install CTA** on `/e` ("Uygulamada aç" primary when the app is installed-linkable, "JoinFolk'u indir" with store badges otherwise; buyer flow is app-only at launch).
+
+## D-R9E2-NOTES (Owner, 2026-11-18 16:35; S-PW track, Web; notes on S-PW-R9e-R2, own section) (recorded 2026-11-18T20:36:20.000Z by JF027-S-PW-R9f step 0)
+
+- Source: C:/dev/jf-briefs/REVIEW-163-R1.md (SHA-256 51BBBCED431DC01AC180083C3B71EE6233B2F1D6DC09724683951AAA567E111C), verbatim (until now quoted only inside other sections; OBS-OPSWEB9-4):
+  > **D-R9E2-NOTES (Owner, 2026-11-18 16:35)** — (a) the editor header now reading "Yayına hazır değil · 2/3" (DEV-R9E2-1) is **accepted** — one function, one copy; (b) OQ-SPWR9E2-1 (each visible draft reads modules + seat-map readiness; a server-side list readiness read would remove it) is **accepted as an OQ** → P9-R18/218 item `get_my_events_readiness_v1`; not a finding; (c) the 480 px original that cannot fill the 2× grid is not a finding; (d) the two expired-on-their-own test-Host sessions (DEV-R9E2-4) are recorded, not a finding.
+
+## D-SURFACE-1 rows s-pw-r9f (implementer note, not an Owner decision; S-PW track; recorded 2026-11-18T20:36:20.000Z by JF027-S-PW-R9f step 0)
+
+- Every surface S-PW-R9f touches files one D-SURFACE-1 row (SURFACE_MAP_1.csv columns) in the packet evidence `s-pw-r9f-20261119/out/SURFACE_ROWS_R9F.csv` (a copy; the register in C:/dev/jf-briefs is not edited by this packet); the list is final at the record. D-MACHINE-IDLE-4: D-23b (emulator) runs at step 0, so code, unit tests and builds run first; staging walks, HAR and Lighthouse wait for the emulator gate (no emulator / adb for two clean 5-min checks, polled by scripts/gate_poll.ps1). PRODUCTION NOT_APPLIED for migrations 121–217d.
