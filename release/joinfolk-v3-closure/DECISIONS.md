@@ -10652,3 +10652,18 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
 ## D-SURFACE-1 rows s-pw-r9f (implementer note, not an Owner decision; S-PW track; recorded 2026-11-18T20:36:20.000Z by JF027-S-PW-R9f step 0)
 
 - Every surface S-PW-R9f touches files one D-SURFACE-1 row (SURFACE_MAP_1.csv columns) in the packet evidence `s-pw-r9f-20261119/out/SURFACE_ROWS_R9F.csv` (a copy; the register in C:/dev/jf-briefs is not edited by this packet); the list is final at the record. D-MACHINE-IDLE-4: D-23b (emulator) runs at step 0, so code, unit tests and builds run first; staging walks, HAR and Lighthouse wait for the emulator gate (no emulator / adb for two clean 5-min checks, polled by scripts/gate_poll.ps1). PRODUCTION NOT_APPLIED for migrations 121–217d.
+
+## D-R165-RATINGS (Owner, 2026-11-19 09:35; S-PW track, Web; ratings of REVIEW-165) (recorded 2026-11-19T08:45:30.000Z by JF027-S-PW-R9f-R1 step 0)
+
+- Source: the Owner brief C:/dev/jf-briefs/S-PW-R9f-R1.md (SHA-256 9FCF26832BA50A0F87EF001D64817B5A1CC77D6F916DCB09188E7F7CFA373639), verbatim:
+  > **D-R165-RATINGS (Owner, 2026-11-19 09:35)** — R165-01 P1, R165-02 P2 accepted; P3 ×3 fixed here; P4: production Storage requests from staging rows = data (OPS-STAGING-HYGIENE-1), accepted as P4 and the "0 production requested" wording is read as "0 from code"; EVENT_FULL live proof = REVIEW-164's; Host Bildirimler note gains the key mapping table; store badges stay hidden until the store links exist (BUILD-42 / Packet C sets them).
+
+## D-RELICS-VISITOR-1 (Owner, 2026-11-19 09:35; S-PW track, Web; the visitor relics page and strip show only the Vitrin) (recorded 2026-11-19T08:45:30.000Z by JF027-S-PW-R9f-R1 step 0)
+
+- Source: the Owner brief C:/dev/jf-briefs/S-PW-R9f-R1.md (SHA-256 9FCF26832BA50A0F87EF001D64817B5A1CC77D6F916DCB09188E7F7CFA373639), verbatim:
+  > **D-RELICS-VISITOR-1 (Owner, 2026-11-19 09:35)** — until 218 exposes an anonymous/friend relic read, the visitor relics page (`/u/<handle>/relics`) shows **only what it knows**: the Vitrin tiles (≤ 3) with their art and titles under the heading "Vitrin", a line "Koleksiyonun tamamı uygulamada" with the install CTA, and **no locked/"henüz kazanılmadı" tiles and no counts** for anyone but the owner. The own page (`/workspace/relics`) keeps the full collection with locked states. Same rule on the strip: visitor strip = Vitrin only, no "+n".
+
+## D-NOTRANSLATE-1 (Owner, 2026-11-18 23:30; S-PW track, Web; dashboard pages not translatable, public site translatable) (recorded 2026-11-19T08:45:30.000Z by JF027-S-PW-R9f-R1 step 0)
+
+- Source: the Owner brief C:/dev/jf-briefs/S-PW-R9f-R1.md (SHA-256 9FCF26832BA50A0F87EF001D64817B5A1CC77D6F916DCB09188E7F7CFA373639), verbatim:
+  > **D-NOTRANSLATE-1 (Owner, 2026-11-18 23:30)** — dashboard pages (every `/host/*`, `/workspace/*`, `/settings*`, `/staff/*`, Ops) carry `<meta name="google" content="notranslate">` and `translate="no"` on `<html>`; the public site stays translatable, with `translate="no"` on brand names, handles, prices and the language row. Reviewer's reproduction (EN→TR and TR→DE forced) must show 0 crashes on the wizard.

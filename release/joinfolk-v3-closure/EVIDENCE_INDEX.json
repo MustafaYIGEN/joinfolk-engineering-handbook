@@ -89284,6 +89284,29 @@
         "no push; no production"
       ],
       "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R9F-R1-20261119",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9f-r1-20261119/TASK_RECORD_JF027_S_PW_R9F_R1.md",
+      "sha256": "97B377CB4A5BCBFF6AD9922C008EE74016A261F402310B6EFF7FC4F8877F1CBE",
+      "observed_at": "2026-11-19T11:04:43.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "decisions_r9f1.py; dashboard: tsc -p / tsc -b / vite build spw + staging + production (scripts/build_r9f1.sh) / node --test / vitest; web: tsc / build / npm test; fails-before with the 9c9d2c5 sources (out/FAILS_BEFORE_SUMMARY_R9F1.md); deploy_r9f1.sh (aliases r9f1 / r9f1b, deleted after); driver_r9f1.mjs + run_r9f1.mjs + walk/*.js (staging 217d; REVIEW-165 translation harness); lh_r9f1.mjs (Lighthouse 13.5.0, resume mode); har_r9f1.py; pii_r9f1.py; ledger_spwr9f1.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R9f-R1 (Web spw-r10 d81e8986 = 9c9d2c51 + 5 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R9F_R1.md": "97B377CB4A5BCBFF6AD9922C008EE74016A261F402310B6EFF7FC4F8877F1CBE",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": [
+        "/u Lighthouse absolute scores lower than REVIEW-165 on both builds (OBS-R9F1-LH-1)",
+        "no push; no production"
+      ],
+      "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
     }
   ],
   "source_references": [
@@ -89776,7 +89799,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R17_R3_IMPLEMENTED_REVIEW_161_R1_NEXT_P_82809a63",
-  "updated_at": "2026-11-19T04:44:47.000Z",
+  "updated_at": "2026-11-19T11:04:43.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -90378,5 +90401,6 @@
   "updated_at_before_20261118_review163r2": "2026-11-18T16:55:07.000Z",
   "updated_at_before_20261118_spwr9e4": "2026-11-18T18:13:28.000Z",
   "updated_at_before_20261118_d_23b": "2026-11-18T18:16:57.000Z",
-  "updated_at_before_20261119_spwr9f": "2026-11-18T22:19:51.000Z"
+  "updated_at_before_20261119_spwr9f": "2026-11-18T22:19:51.000Z",
+  "updated_at_before_20261119_spwr9f1": "2026-11-19T08:10:29.000Z"
 }
