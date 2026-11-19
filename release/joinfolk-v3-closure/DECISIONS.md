@@ -10712,3 +10712,18 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
 
 - Source: the Owner's message in the D-23b-R1 implementer session (received ~12:50Z), verbatim:
   > Owner correction to D-SOCIAL-ROWS-3 wording: the header strip (host avatar · name · time at left, ⋯ at right) sits ENTIRELY ABOVE the poster on the card background — not overlaid on the poster; the poster starts below it. Only the Event title and date · place are overlaid, at the poster's top-left. Same spacing rule; same budget; record the clarification.
+
+## D-R164R1-RATINGS (Owner, 2026-11-19 17:50; D track; REVIEW-164-R1 ratings) (recorded 2026-11-19T16:48:04.000Z by JF027-D-23b-R2 step 0)
+
+- Source: the D-23b-R2 brief `C:\dev\jf-briefs\D-23b-R2.md` (SHA-256 E30457F31EB9878A80B086A3730E2B45C9E64E18990F1930E64DAA920A588DCE), verbatim:
+  > **D-R164R1-RATINGS (Owner, 2026-11-19 17:50)** — R164R1-01 P1, -03 P2, -04 P2, -05 P3 accepted, fixed here. R164R1-02 re-rated under D-PERF-TARGET-1 (below): board 20.25 % on the Redmi 10C is **at** the low-end line — accepted for launch, re-measured in DEVICE-CHECK-3 after the grid fix; viewer 32.23 % accepted (≤ 35 %). Budget P4: the Owner saw "Bütçe" on his own hosted Event in the Host management view (not the feed card) — consistent; attendee case stays NOT_RUN with unit test D23BR1-09 → server enforcement 218. The viewer's ~0.1 s black flash on first open: fix if ≤ 20 lines (poster/blur frame under the viewer), else OQ.
+
+## D-PERF-TARGET-1 (Owner, 2026-11-19 15:45; low-end reference device and launch targets) (recorded 2026-11-19T16:48:04.000Z by JF027-D-23b-R2 step 0)
+
+- Source: the D-23b-R2 brief `C:\dev\jf-briefs\D-23b-R2.md` (SHA-256 E30457F31EB9878A80B086A3730E2B45C9E64E18990F1930E64DAA920A588DCE), verbatim:
+  > **D-PERF-TARGET-1 (Owner, 2026-11-19 15:45)** — the Redmi 10C (Helio G37, Android 13) is the low-end reference device. Launch targets on it: board janky ≤ 20 %, viewer ≤ 35 %, late paints 0, cold swipe at 3 s ≥ 7/10, feed first media ≤ 1.5 s. Mid-range targets (≤ 15 %) are post-launch. Emulator percentages are never pass/fail (D-DEVICE-GPU-1).
+
+## D-LAUNCH-INTENT-1 (Owner, 2026-11-19 17:50; launch intent routing) (recorded 2026-11-19T16:48:04.000Z by JF027-D-23b-R2 step 0)
+
+- Source: the D-23b-R2 brief `C:\dev\jf-briefs\D-23b-R2.md` (SHA-256 E30457F31EB9878A80B086A3730E2B45C9E64E18990F1930E64DAA920A588DCE), verbatim:
+  > **D-LAUNCH-INTENT-1 (Owner, 2026-11-19 17:50)** — a launch is routed as a notification tap **only** when the intent carries a notification response whose payload matches the app's own schema (type + id fields the dispatcher sets); any other extras (launcher, MIUI, Recents, shortcuts) are ignored and the app opens Senin için in the personal persona (D-COLD-START-1). A handled notification response is consumed once (id + timestamp) so a replayed intent never routes again. Deep links (`joinfolk://`, https app links) keep routing to their target.
