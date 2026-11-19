@@ -10667,3 +10667,48 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
 
 - Source: the Owner brief C:/dev/jf-briefs/S-PW-R9f-R1.md (SHA-256 9FCF26832BA50A0F87EF001D64817B5A1CC77D6F916DCB09188E7F7CFA373639), verbatim:
   > **D-NOTRANSLATE-1 (Owner, 2026-11-18 23:30)** — dashboard pages (every `/host/*`, `/workspace/*`, `/settings*`, `/staff/*`, Ops) carry `<meta name="google" content="notranslate">` and `translate="no"` on `<html>`; the public site stays translatable, with `translate="no"` on brand names, handles, prices and the language row. Reviewer's reproduction (EN→TR and TR→DE forced) must show 0 crashes on the wizard.
+
+## D-R164-RATINGS (Owner, 2026-11-19 08:05; D track; REVIEW-164 ratings) (recorded 2026-11-19T10:00:43.000Z by JF027-D-23b-R1 step 0)
+
+- Source: the D-23b-R1 brief `C:\dev\jf-briefs\D-23b-R1.md` (SHA-256 194F286D6CDA4BFF9394780E3D088EB193FD7FA1600913FE213FF2AE373A3D60), verbatim:
+  > **D-R164-RATINGS (Owner, 2026-11-19 08:05)** — R164-01..04 P3 accepted, all fixed here; P4 "white frame between splash and app in dark mode" fixed here (splash/window background follows the theme); "kapasite" in 23 ticket/venue strings **stays** — D-CAPACITY-COPY-1 covers Event participation copy only (recorded); the two task-push landing nits (past Event, Host persona) and the rest of the P4s → d23c list with reasons; missing Berlin wall files + "rejected" rows → OPS-STAGING-HYGIENE-1.
+
+## D-SOCIAL-ROWS-2 (Owner, 2026-11-19 08:00 (+ 08:34 spacing, 09:29 comment text); D track; brief item 1) (recorded 2026-11-19T10:00:43.000Z by JF027-D-23b-R1 step 0)
+
+- Source: the D-23b-R1 brief `C:\dev\jf-briefs\D-23b-R1.md` (SHA-256 194F286D6CDA4BFF9394780E3D088EB193FD7FA1600913FE213FF2AE373A3D60), verbatim:
+  > 1. **R164-01 + D-SOCIAL-ROWS-2 (Owner, 2026-11-19 08:00)** — the feed card passes likers to the like row; row shows ≤ 3 liker avatars (friends first) + "Ayşe ve 3 kişi beğendi" (4 locales, correct plurals); People sheet "Beğenenler" lists them; "Katılanlar" unchanged. **Card order** (standard): media → action icon row → like row → title/caption → comments entry — the like row moves **below** the icon row (today it sits above the title and the icon set). **Spacing** (Owner on device, 08:34): the card's vertical rhythm is on the 16 dp grid — 8 dp between blocks (icon row · like row · title/info · comments entry), 12 dp card padding; no reserved empty blocks (a card without likes has no gap where the row would be); today wide empty gaps sit between the Event info, "1 beğeni" and the icon set. Measure on API 31 + 36 (screenshot with a dp overlay). **Between posts**: one constant gap (12 dp) on the whole feed — measure five consecutive cards. **Comment text** (Owner on device, 09:29): comment author and comment body use the body text token (≥ 15 sp, author semibold), not caption size; same in the comment sheet and under photos. Fails-before by assertion (order + likers + no reserved gap + comment text size).
+
+## D-COLD-START-1 / D-SIGNIN-LANDING-1 (Owner on device, 2026-11-19 09:14 / 09:51; D track; brief item 6) (recorded 2026-11-19T10:00:43.000Z by JF027-D-23b-R1 step 0)
+
+- Source: the D-23b-R1 brief `C:\dev\jf-briefs\D-23b-R1.md` (SHA-256 194F286D6CDA4BFF9394780E3D088EB193FD7FA1600913FE213FF2AE373A3D60), verbatim:
+  > 6. **D-COLD-START-1 (Owner on device, 2026-11-19 09:14)** — a cold start (process not alive) always opens **Senin için**; the last route is restored only on a warm return from background; push tap / deep link opens its target (D-PUSH-TAP-1). On the Redmi 10C a full close + relaunch opened Bildirimler; and **after sign-in on a fresh install** the app opened Bildirimler in the **Host persona** (D-SIGNIN-LANDING-1, Owner 09:51: sign-in always lands on Senin için in the personal persona; the Host persona is entered only by the user or by a push/deep-link target — find where the route/persona comes from on a fresh install: server preference, pending notification intent, or navigation state; fix at the source). Find the restore path (expo-router state persistence / own navigation store), gate it on warm return; fails-before by assertion; verify on API 31 + 36 with `am force-stop` + launch and with a manual swipe-close + launch.
+
+## D-MEDIA-PLACEHOLDER-1 (Owner on device, 2026-11-19 09:14; D track; brief item 7) (recorded 2026-11-19T10:00:43.000Z by JF027-D-23b-R1 step 0)
+
+- Source: the D-23b-R1 brief `C:\dev\jf-briefs\D-23b-R1.md` (SHA-256 194F286D6CDA4BFF9394780E3D088EB193FD7FA1600913FE213FF2AE373A3D60), verbatim:
+  > 7. **D-MEDIA-PLACEHOLDER-1 (Owner on device, 2026-11-19 09:14)** — no white frame, ever: a video shows its poster (first frame or server poster/blurhash) until playback is ready, then fades in; images show a blur/colour placeholder (blurhash or dominant colour from the row if available, else the theme surface) until loaded; the feed's first screen prefetches the first two media. Fails-before by assertion (poster present before ready). Measure first-paint-to-media on the emulators (before/after, 3 cold loads each).
+
+## D-BUDGET-VISIBILITY-1 (Owner on device, 2026-11-19 10:25; D track; brief item 9) (recorded 2026-11-19T10:00:43.000Z by JF027-D-23b-R1 step 0)
+
+- Source: the D-23b-R1 brief `C:\dev\jf-briefs\D-23b-R1.md` (SHA-256 194F286D6CDA4BFF9394780E3D088EB193FD7FA1600913FE213FF2AE373A3D60), verbatim:
+  > 9. **D-BUDGET-VISIBILITY-1 (Owner on device, 2026-11-19 10:25)** — the Event budget ("Bütçe") is visible only to the Event owner, Yönetici and Görevli (Görevlerim card, Host views); never on the attendee/public Event detail. Hide by access on the client; report in the bridge whether the budget arrives in `get_public_event_v2`/attendee reads (if yes → 218 strips it; record OQ). Fails-before by assertion.
+
+## D-REMINDER-ADD-1 (Owner on device, 2026-11-19 10:56; D track; brief item 12) (recorded 2026-11-19T10:00:43.000Z by JF027-D-23b-R1 step 0)
+
+- Source: the D-23b-R1 brief `C:\dev\jf-briefs\D-23b-R1.md` (SHA-256 194F286D6CDA4BFF9394780E3D088EB193FD7FA1600913FE213FF2AE373A3D60), verbatim:
+  > 12. **D-REMINDER-ADD-1 (Owner on device, 2026-11-19 10:56)** — the Hatırlatmalar screen has one "+" in the top bar that opens the add-reminder flow (özel gün / Event); the entry point was lost; no other entry; minimal.
+
+## D-SOCIAL-ROWS-3 (Owner, 2026-11-19, mid-packet change during JF027-D-23b-R1; D track; supersedes D-SOCIAL-ROWS-2's card order) (recorded 2026-11-19T12:30:44.000Z by JF027-D-23b-R1)
+
+- Source: the Owner's message in the D-23b-R1 implementer session (received ~12:30Z), verbatim:
+  > Owner correction (D-SOCIAL-ROWS-3, supersedes D-SOCIAL-ROWS-2): feed card order is header row ABOVE the poster (host avatar · Event title · date · place, ⋯ at right; avatar no longer overlaid on the poster) → poster/video → icon row → like row → comment entry. Keep the 8 dp / 12 dp spacing rule. Record it as a mid-packet Owner change in DECISIONS.md and the record; apply within the same commit budget.
+
+## D-SOCIAL-ROWS-3 (Owner, 2026-11-19, mid-packet change during JF027-D-23b-R1; D track; supersedes D-SOCIAL-ROWS-2's card order) (recorded 2026-11-19T12:34:09.000Z by JF027-D-23b-R1)
+
+- Source: the Owner's message in the D-23b-R1 implementer session (received ~12:40Z), verbatim:
+  > Owner correction, final (D-SOCIAL-ROWS-3, supersedes D-SOCIAL-ROWS-2 and my earlier wording): top strip on the poster's top edge = host avatar (+ name · time) at left, ⋯ at right; the Event title and date · place are an OVERLAY at the TOP-LEFT of the poster (thin top gradient, white text); nothing repeated below the poster. Then: icon row → like row → comment entry. Keep the 8 dp / 12 dp spacing rule. Record as a mid-packet Owner change; same commit budget.
+
+## D-SOCIAL-ROWS-3 (Owner, 2026-11-19, mid-packet change during JF027-D-23b-R1; D track; supersedes D-SOCIAL-ROWS-2's card order) (recorded 2026-11-19T12:49:50.000Z by JF027-D-23b-R1)
+
+- Source: the Owner's message in the D-23b-R1 implementer session (received ~12:50Z), verbatim:
+  > Owner correction to D-SOCIAL-ROWS-3 wording: the header strip (host avatar · name · time at left, ⋯ at right) sits ENTIRELY ABOVE the poster on the card background — not overlaid on the poster; the poster starts below it. Only the Event title and date · place are overlaid, at the poster's top-left. Same spacing rule; same budget; record the clarification.
