@@ -10752,3 +10752,78 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
 
 - Source: the D-23b-R4 brief `C:\dev\jf-briefs\D-23b-R4.md` (SHA-256 AA03372194D78CD69E5C578F780A7BB5476D9988E8E0696ED218AA845B45B7B4), verbatim:
   > **D-VIEWER-READY-2 (Owner, 2026-11-20 08:45)** — supplements D-VIEWER-READY-1: the viewer has **no open-on-timer** path. From the tap: the tapped tile/card image stays visible (the viewer is transparent over it) until the viewer's own media (thumbnail underlay or full image) has been drawn; only then the opening animation runs; after 1 s without media a spinner appears **over the still-visible tile**; after 8 s the "Fotoğraf kullanılamıyor" card. Pressing back before media is drawn closes without any animation. No frame without media, at any network speed.
+
+## D-LAUNCH-43-1 (Owner, 2026-11-20 17:40; build 43 acceptance deadline) (recorded 2026-11-20T16:39:34.000Z by JF027-D-23c step 0)
+
+- Source: the D-23c brief `C:\dev\jf-briefs\D-23c.md` (SHA-256 B4F7EB3BEC3FFB96C4BC0EB296E11408C41F9AB933E3CB2BF9A5B5F52527A5FF), verbatim:
+  > **D-LAUNCH-43-1 (Owner, 2026-11-20 17:40)** — build 43 ships only if this packet is **accepted by 2026-11-26 18:00**. Stages are ordered by launch value; the implementer stops adding stages when the remaining time would not allow the review cycle, records the cut in the bridge, and the accepted head is what it is. Stage A is mandatory; B–E in order; F only if time remains.
+
+## D-FEED-LAYOUT-1 (Owner, 2026-11-20; feed without card containers) (recorded 2026-11-20T16:39:34.000Z by JF027-D-23c step 0)
+
+- Source: the D-23c brief `C:\dev\jf-briefs\D-23c.md` (SHA-256 B4F7EB3BEC3FFB96C4BC0EB296E11408C41F9AB933E3CB2BF9A5B5F52527A5FF), verbatim:
+  > **D-FEED-LAYOUT-1** — the feed has no card containers: media edge-to-edge, no borders or rounded frames; blocks separated by spacing and a hairline only; header/icons/likes/comments with 16 dp side padding.
+
+## D-SOCIAL-ROWS-3-SPACING (Owner, 2026-11-20; D-SOCIAL-ROWS-3 spacing final) (recorded 2026-11-20T16:39:34.000Z by JF027-D-23c step 0)
+
+- Source: the D-23c brief `C:\dev\jf-briefs\D-23c.md` (SHA-256 B4F7EB3BEC3FFB96C4BC0EB296E11408C41F9AB933E3CB2BF9A5B5F52527A5FF), verbatim:
+  > **D-SOCIAL-ROWS-3 (spacing final)** — media → 8 dp → icon row (40 dp, no inner padding) → 6 dp → likers row (18 dp avatars, 13 sp, one line) → 4 dp → poster's caption (author bold + text, one paragraph) → 4 dp → comments (13–14 sp, line-height 1.3) → 4 dp → "Yorumların tümü (n)" → 12 dp; between posts 12 dp + 1 dp hairline at 8 % opacity.
+
+## D-POSTER-OVERLAY-1 (Owner, 2026-11-20; per-Event poster overlay switch) (recorded 2026-11-20T16:39:34.000Z by JF027-D-23c step 0)
+
+- Source: the D-23c brief `C:\dev\jf-briefs\D-23c.md` (SHA-256 B4F7EB3BEC3FFB96C4BC0EB296E11408C41F9AB933E3CB2BF9A5B5F52527A5FF), verbatim:
+  > **D-POSTER-OVERLAY-1** — per-Event switch "Posterde başlık ve tarihi göster" (default on); off = nothing drawn on the poster (no title, date · place, price, no gradient). Server field `events.poster_overlay` comes in 218; until then the client reads it if present, else `true`; the switch in the mobile Event edit sheet writes it only when the server accepts it (else hidden with an OQ).
+
+## D-MEDIA-FULLSCREEN-2 (Owner, 2026-11-20; single-photo full screen, reels mode, infinite feed, create media) (recorded 2026-11-20T16:39:34.000Z by JF027-D-23c step 0)
+
+- Source: the D-23c brief `C:\dev\jf-briefs\D-23c.md` (SHA-256 B4F7EB3BEC3FFB96C4BC0EB296E11408C41F9AB933E3CB2BF9A5B5F52527A5FF), verbatim:
+  > **D-MEDIA-FULLSCREEN-2** — (1) photo tap → **that single photo** full screen (contain, pinch zoom); vertical swipe/drag up or down closes back to the card's position; no horizontal paging, no gallery; multi-photo posts page horizontally inside the card with a "1/6" counter and dots. (2) Event poster or video tap → **reels mode**: 9:16 full screen (non-9:16 sources: blurred enlarged copy fills, media centred and whole); video starts muted, tap = sound; vertical swipe = previous/next **live Event** in the feed's current order (loaded items only, no new server read); bottom-left **Katıl / Bilet al** → Event detail, **Detay** → detail; right rail like · comment · share · remind; ✕ or drag down → back to the entered card's position; the bottom info block is app chrome and ignores D-POSTER-OVERLAY-1. (3) Infinite feed: cursor pagination (10), 2 screens prefetch, ≤ 50 items in memory (FlashList), position kept on return. (4) Create-Event media: one poster upload with a 4:5 crop (feed) and an auto-suggested, adjustable 9:16 crop (reels) — stored as `poster_4x5` / `poster_9x16` derivatives if 218 provides them, else client-side `resize=cover` from the original; video 9:16 recommended with a frame guide, 16:9/1:1 accepted (blur fill), ≤ 60 s / 1080p, first frame extracted as poster (D-MEDIA-PLACEHOLDER-1); everything requested at screen × DPR; original only on zoom > 2×.
+
+## D-VIDEO-AUTOPLAY-1-2-REMINDER (Owner, 2026-11-20; reminder of D-VIDEO-AUTOPLAY-1/-2) (recorded 2026-11-20T16:39:34.000Z by JF027-D-23c step 0)
+
+- Source: the D-23c brief `C:\dev\jf-briefs\D-23c.md` (SHA-256 B4F7EB3BEC3FFB96C4BC0EB296E11408C41F9AB933E3CB2BF9A5B5F52527A5FF), verbatim:
+  > **D-VIDEO-AUTOPLAY-1/-2 (reminder)** — muted, visible card only, one fetch per launch; a preview rendition (≤ 480p, first 15 s) is used in the feed when 218/Stream provides one, else the current clip.
+
+## D-KESFET-SCOPE-1 (Owner, 2026-11-20; Keşfet scope) (recorded 2026-11-20T16:39:34.000Z by JF027-D-23c step 0)
+
+- Source: the D-23c brief `C:\dev\jf-briefs\D-23c.md` (SHA-256 B4F7EB3BEC3FFB96C4BC0EB296E11408C41F9AB933E3CB2BF9A5B5F52527A5FF), verbatim:
+  > **D-KESFET-SCOPE-1** — Keşfet lists all public Events near the user regardless of follow or Host tier (the client `semi_pro` exclusion is removed); geo mode does not require `city_id`.
+
+## D-MESSAGES-SEARCH-1 (Owner, 2026-11-20; Mesajlar search + Organizatörlerim) (recorded 2026-11-20T16:39:34.000Z by JF027-D-23c step 0)
+
+- Source: the D-23c brief `C:\dev\jf-briefs\D-23c.md` (SHA-256 B4F7EB3BEC3FFB96C4BC0EB296E11408C41F9AB933E3CB2BF9A5B5F52527A5FF), verbatim:
+  > **D-MESSAGES-SEARCH-1** — Arkadaşlar › Tümü unchanged (search + add). Organizatörler › Tümü → **Organizatörlerim**: search over all organizers (followed or not) at the top; groups **Takip ettiklerim** (unfollow) and **Beni üye ekleyenler** (leave / go to community); each row opens the organizer profile. Organizatörler tab suggestions exclude organizers the user owns; "Takip et" from a suggestion works (today it does not — P2). Reuse the existing follow/membership/search reads and writes (they existed before; find them in git history of the deleted screens); no new server work.
+
+## D-TASKS-SIDES-1 (Owner, 2026-11-20; personal vs Host task sides) (recorded 2026-11-20T16:39:34.000Z by JF027-D-23c step 0)
+
+- Source: the D-23c brief `C:\dev\jf-briefs\D-23c.md` (SHA-256 B4F7EB3BEC3FFB96C4BC0EB296E11408C41F9AB933E3CB2BF9A5B5F52527A5FF), verbatim:
+  > **D-TASKS-SIDES-1** — personal Görevlerim = tasks assigned to me across all Events; Host-side Görevler = the Event's whole board (all lists, all tasks, all assignees) for Host roles.
+
+## D-TASK-LISTS-1 / D-TASK-ADD-1 (Owner, 2026-11-20; task lists and add rights) (recorded 2026-11-20T16:39:34.000Z by JF027-D-23c step 0)
+
+- Source: the D-23c brief `C:\dev\jf-briefs\D-23c.md` (SHA-256 B4F7EB3BEC3FFB96C4BC0EB296E11408C41F9AB933E3CB2BF9A5B5F52527A5FF), verbatim:
+  > **D-TASK-LISTS-1 / D-TASK-ADD-1** — lists are titled, collapsible groups on the card with hairline-separated tasks; "Yeni liste" creates a new titled list (today it ignores the title and appends to the active list — P2); assignment: whole list to one person **or** tasks individually; adding tasks/lists inline on the same surface ("+ Görev" row at the list end, "+ Liste" on the card; details via a sheet, D-NAV-1); add rights: Sahip, Müdür, Yönetici, Görevli; assign rights: Sahip, Müdür. If the server lacks list-level assignment or the rights policy, implement the client with the server's current policy and record the gap for 218.
+
+## D-BOARD-PAST-1 (Owner, 2026-11-20; past Event cards on Görevlerim) (recorded 2026-11-20T16:39:34.000Z by JF027-D-23c step 0)
+
+- Source: the D-23c brief `C:\dev\jf-briefs\D-23c.md` (SHA-256 B4F7EB3BEC3FFB96C4BC0EB296E11408C41F9AB933E3CB2BF9A5B5F52527A5FF), verbatim:
+  > **D-BOARD-PAST-1** — past Event cards on Görevlerim: ⋯ → "Panodan kaldır" (view-only hide), "Geçmiş" chip → "Tümünü temizle"; open tasks on past Events render grey "Süresi doldu".
+
+## D-STAFF-MOBILE-1 (Owner, 2026-11-20; staff from the Event page) (recorded 2026-11-20T16:39:34.000Z by JF027-D-23c step 0)
+
+- Source: the D-23c brief `C:\dev\jf-briefs\D-23c.md` (SHA-256 B4F7EB3BEC3FFB96C4BC0EB296E11408C41F9AB933E3CB2BF9A5B5F52527A5FF), verbatim:
+  > **D-STAFF-MOBILE-1** — Event control page › Personel: add by handle/e-mail with role **Giriş kontrolü** (scan-only) at minimum; Yönetici/Müdür stay dashboard-only (copy says so for those roles only).
+
+## D-TAB-PILL-1 / D-CHIP-ROW-1 / D-LIST-TOUCH-1 (Owner, 2026-11-20; calm transitions) (recorded 2026-11-20T16:39:34.000Z by JF027-D-23c step 0)
+
+- Source: the D-23c brief `C:\dev\jf-briefs\D-23c.md` (SHA-256 B4F7EB3BEC3FFB96C4BC0EB296E11408C41F9AB933E3CB2BF9A5B5F52527A5FF), verbatim:
+  > **D-TAB-PILL-1 / D-CHIP-ROW-1 / D-LIST-TOUCH-1** — the active-tab pill follows the swipe progress and never snaps back; chip rows are fixed-height single-line horizontally scrolling, never re-wrap or move on tap, selected chip scrolled into view; list rows show pressed state only for a stationary touch (cancel on movement > 8 dp); horizontal vs vertical gesture decided in the first 8 dp.
+
+## D-R164-P4-1 (Owner, 2026-11-20; REVIEW-164 P4 lists) (recorded 2026-11-20T16:39:34.000Z by JF027-D-23c step 0)
+
+- Source: the D-23c brief `C:\dev\jf-briefs\D-23c.md` (SHA-256 B4F7EB3BEC3FFB96C4BC0EB296E11408C41F9AB933E3CB2BF9A5B5F52527A5FF), verbatim:
+  > **D-R164-P4-1** — the P4 lists of REVIEW-164 / -R1 / -R2 / -R3 / -R4 (incl. OQ-D23BR4-3: on the 8 s path keep the thumbnail and overlay "Yüklenemedi · Tekrar dene"; the twice-downloaded poster thumbnail; spinner centred on the tile; stale cache comment; `[VIEWER_READY]` log stripped from production; task-push landing nits) are fixed when ≤ 10 lines each, else listed as OQ with reason.
+
+## D-23C-STAGE-A-ADDITION (Owner, 2026-11-20, mid-packet change during JF027-D-23c; D track; CostsCard empty state + receipt_path) (recorded 2026-11-20T18:40:30.000Z by JF027-D-23c)
+
+- Source: the Owner's message in the D-23c session, verbatim:
+  > Owner addition to stage A (small, recorded as a mid-packet change): (1) the CostsCard on personal Event detail is hidden when the Event has no cost items (no "Toplam €0,00" card); (2) the receipt link reads receipt_path (server field), not receipt_url. Fails-before by assertion; same budget.
