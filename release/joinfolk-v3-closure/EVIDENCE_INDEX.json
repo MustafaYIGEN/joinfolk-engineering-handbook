@@ -89383,6 +89383,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; 7 declared deviations in the record (API 36 throttle = emulator network latency on all traffic (user build, no root / CA); the first throttled API 31 set void (navigation path + a stray set process beside debugging) and re-run; 9 T31b rows re-run (parallel load, a mitmdump crash); API 36 froze once, restarted on SwiftShader; mixed grid navigation path; emulator-class measurements; the reviewers' mitm venv + CA reused); throttled Profil-grid opens reach the 8 s card (OQ-D23BR4-3 -> d23c); phone re-measure -> DEVICE-CHECK-3; iOS not run; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
+    },
+    {
+      "evidence_id": "EV-JF027-BUILD-42-20261120",
+      "class": "BUILD_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-42-20261120/BUILD_42_REPORT.md",
+      "sha256": "043CA4FB95722A6E08DC8977DE1537588AD2F1FB7B60E81ADAE02FE7341DC8BE",
+      "observed_at": "2026-11-20T16:24:29.000Z",
+      "status": "BUILT_NOT_RELEASED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "build-42-20261120/scripts: env_names_42.py, bundle_check_42.py, poll_42.sh, verify_b42.sh, ledger_b42.py; eas build --platform ios|android --profile production --non-interactive (--auto-submit for iOS)",
+      "exit_code": 0,
+      "scope": "JF027-BUILD-42 (Mobile d12-mobile d23b 322253e0, build 42)",
+      "verdict": "BUILT_NOT_RELEASED",
+      "files": {
+        "BUILD_42_REPORT.md": "043CA4FB95722A6E08DC8977DE1537588AD2F1FB7B60E81ADAE02FE7341DC8BE",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "build session self-check; submission / ASC processing state not readable from the session (no Apple login, no submission read in eas-cli 18.7.0); no device run of build 42 (production backend lacks 121-217d); OQ-B42-1 a 16-char Maps key prefix in the session transcript; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d); build 42 points at production and will not function fully until Packet C applies them"
     }
   ],
   "source_references": [
@@ -89875,7 +89894,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R17_R3_IMPLEMENTED_REVIEW_161_R1_NEXT_P_82809a63",
-  "updated_at": "2026-11-20T11:57:21.000Z",
+  "updated_at": "2026-11-20T16:24:29.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -90482,5 +90501,6 @@
   "updated_at_before_20261119_d_23b_r1": "2026-11-19T11:04:43.000Z",
   "updated_at_before_20261119_d_23b_r2": "2026-11-19T13:10:57.000Z",
   "updated_at_before_20261119_d_23b_r3": "2026-11-19T18:11:00.000Z",
-  "updated_at_before_20261120_d_23b_r4": "2026-11-19T23:58:27.000Z"
+  "updated_at_before_20261120_d_23b_r4": "2026-11-19T23:58:27.000Z",
+  "updated_at_before_20261120_build_42": "2026-11-20T11:57:21.000Z"
 }

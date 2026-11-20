@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-20T11:57:21.000Z",
+  "updated_at": "2026-11-20T16:24:29.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35970,6 +35970,13 @@
           "status": "OPEN",
           "reason": "JF027-D-23b-R4: repair after REVIEW-164-R3 (D-R164R3-RATINGS, D-VIEWER-READY-2; D-FAILS-BEFORE-1/-2), d12-mobile d23b 322253e0 (214866f + 1 commits of <= 2, not pushed; 0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger; remote staging 217d, no local stack). Proof (counted once): items 1 (R164R3-01 P2 / D-VIEWER-READY-2) cause: heroGateOpens opened at 350 ms with nothing drawn (+ PhotoViewer's gate timer) and the provider published isOpen at 600 ms; fixed: no open-on-timer path - the gate opens on the drawn underlay / image or the 8 s / error card, the stage stays transparent over the tapped tile until then, a spinner over the tile at 1 s, back before media closes at once, a video page opens on its poster, isOpen follows the hero; 120 first opens (API 31 + 36, 60 unthrottled + 60 throttled; screenrecord every changed frame): 0 frames without media, 0 black; unthrottled mount median 59 / 47.5 ms, image <= 1.5 s in 59/60 (max 1567) · 2 (R164R3-03) D23BR2-03 re-tightened (2 lines) · 3 tests + APK + regression sample: grid 20/20 per API, launcher x2 per API Senin için 4/4, push tap cold -> Görevlerim, dark launch x2 per API 0 light frames, video 60 s 1.449 MB once then 0; fails-before 4 / 4 by AssertionError on 214866f (0 module-missing, 0 TypeError; proof/FAILSBEFORE_D23BR4.txt); device rows 14 (API 31 SwiftShader + API 36 SwiftShader): 12 PASS (1 with an image NOTE), 1 total, 1 DONE; remote staging 217d; suite 1865 / 1865 (1861 + 4), tsc 0; 3 declared legacy test edits (d23br3 x2, d23br2 D23BR2-03 re-tightened); ESLint per-file growth 0 (7 files); locales 4/4 x 6359, 0 missing, unchanged; bundle production env mode JS bundle: test-aid strings 0, secrets 0; diff 31 / 4 literals in the D-23b-R1 classes -> unchanged in kind. no staging fixture; captures fully blurred, HAR / flow-log JWTs scrubbed (JWT 0, e-mail 0, profile path 0, owner name 0, secret values 0); rig off, both emulators signed out and stopped, adb server stopped, 0 processes. Final APK C:/jfb/apk_d23br4_322253e.apk (sha256 5941348d2f0976860be0bd10d7d0e8a7903b90eaec8e5c74c2f4eb245ba1b84e; staging, arm64-v8a + x86_64, with google-services.json; C:/jfb/LATEST_APK.txt). 7 declared deviations, OQ-D23BR4-1..7. New node D +d-23b-r4, IMPLEMENTED · D-23b-R4 (repair after REVIEW-164-R3: R164R3-01 / D-VIEWER-READY-2 the viewer has no open-on-timer path - transparent over the tapped tile until media is drawn; R164R3-03 legacy test re-tightened; D-R164R3-RATINGS) on remote staging 217d · awaiting REVIEW-164-R4, pointer REVIEW-164-R4; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d).",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-r4-20261120/TASK_RECORD_JF027_D_23B_R4.md"
+        },
+        {
+          "at": "2026-11-20T16:24:29.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-BUILD-42 (D-BUILD-42-1, launch insurance): build 42 from the D-23b-ACCEPT head 322253e0 (no code change, no build commit: remote version source 41 -> autoIncrement 42; 0 sub-agents; not pushed), EAS profile production, EAS environment production. Env: EAS environment production: EXPO_PUBLIC_SUPABASE_URL host nufwrcqjiwbtydgcsukv.supabase.co, EXPO_PUBLIC_SUPABASE_ANON_KEY set (sensitive), EXPO_PUBLIC_APP_ENV production, EXPO_PUBLIC_SERVER216A 1, EXPO_PUBLIC_ENVIRONMENT production, EXPO_PUBLIC_ENV production, EXPO_PUBLIC_PUBLIC_ORIGIN join-folk.com, EXPO_PUBLIC_DASHBOARD_ORIGIN app.join-folk.com, GOOGLE_MAPS_ANDROID_KEY set, EAS_SECRET_GOOGLE_SERVICES file set; no SERVER_217D name in the code; no Cloudflare Stream / push env (as 41); names only (out/ENV_NAMES_42_reaudit.tsv). Firebase: joinfolk-86fd4 / com.joinfolk.app (google-services.json; the EAS AAB resources.pb names joinfolk-86fd4); iOS has no Firebase (APNs, aps-environment production); Owner gate 2 yes. Assets: 7 icon / adaptive / splash / notification assets byte-identical at 573f3b0, aa7ca24 (D-23b-R1 head) and 322253e (out/ASSETS_42.tsv). Bundle: local production bundle 8e46a26d vs staging be55878d: D-FLAGS-1 test-aid strings 0, secret values 0 of 31, diff = anon key + host + 2 mangled-name fragments; shipped Hermes bundles AAB c1058997 / IPA 1c2c0484: production id 1, staging id 0, staging anon key 0, test-aid 0, secrets 0 (every AAB entry 0). iOS: EAS 4bf695af-7e75-4196-b190-d1fec8a82af6 FINISHED (buildNumber 42, 1.0.0, profile production), IPA sha256 3423452f07cac6e8daa8a803dc144665c13667a3f40787d31e49c8d0d5307d2e, CFBundleVersion 42, ITSAppUsesNonExemptEncryption NO; auto-submit scheduled f40710c8-d13a-46a7-b8c2-8e90ab39038d (final state for the Owner to read, OQ-B42-4). Android: EAS a766f5af-230f-4d74-b641-35257c95bc63 FINISHED (versionCode 42, 1.0.0, app-bundle), C:/jfb/joinfolk-42.aab sha256 acbedff25e894521e9c7d82acd059ee24c2bd472c67cd1972837c3757407da9a (C:/jfb/LATEST_AAB.txt); permissions identical to 41 (24), AD_ID 0; upload cert SHA-1 B8:BC:CA:E1 unchanged; no mapping.txt (R8 off). Owner gates: gate 1 env ready (Owner added EXPO_PUBLIC_APP_ENV + EXPO_PUBLIC_SERVER216A), gate 2 Firebase yes, gate 3 instructions (OWNER_CHECKLIST_42.md, no stop). 6 open questions, 1 observations. New node BUILD +build-42, BUILT (not released) · build 42 (iOS + Android, EAS production, backend production nufwrcqjiwbtydgcsukv) from the D-23b-ACCEPT head 322253e · iOS uploaded to ASC, awaiting the Owner (swap 41 -> 42, submit for review, never release); AAB awaiting the Owner (Play internal testing), pointer PACKET-C; G6, track pointers, accepted heads and every other node unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d); build 42 points at production and will not function fully until Packet C applies them.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-42-20261120/BUILD_42_REPORT.md"
         }
       ],
       "execution_subgates": [
@@ -84945,6 +84952,68 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
+      },
+      "build_42_20261120_build_42": {
+        "at": "2026-11-20T16:24:29.000Z",
+        "date": "2026-11-20",
+        "packet": "JF027-BUILD-42 (BUILD track, release engineering; production build 42 iOS + Android via EAS, iOS auto-submit to ASC, Android AAB for Play internal testing; no release)",
+        "node": "BUILD +build-42",
+        "status": "BUILT (not released) · build 42 (iOS + Android, EAS production, backend production nufwrcqjiwbtydgcsukv) from the D-23b-ACCEPT head 322253e · iOS uploaded to ASC, awaiting the Owner (swap 41 -> 42, submit for review, never release); AAB awaiting the Owner (Play internal testing)",
+        "pointer": "PACKET-C",
+        "accepted_head": "322253e (D-23b-ACCEPT, C:/dev/jf-briefs/D-23b-ACCEPT.txt, sha256 DF654B0DF6EF42ECA52F7F0898EF5C5446CFC5EDCEF82947B57ECD67646E5855; REVIEW-164-R4 PASS). No D +d-23b-accept node exists in the ledger; the acceptance is referenced here (OQ-B42-2)",
+        "implementer": "one AI session, 0 sub-agents",
+        "brief": "C:/dev/jf-briefs/BUILD-42.md (sha256 6172B37408F22AEEC32AF908AF25858A28EAEA7480FC8EFAEB3D0E54CAE00CC2)",
+        "rulings": "D-BUILD-42-1; D-STACK-SECRETS-1; D-FLAGS-1; D-BRAND-ICONS-1; D-UNATTENDED-1 (Owner gates 1 + 2 stopped the session); D-LEDGER-SERIAL-1",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d23b",
+          "head": "322253e0fd1d65db0ee56d8acd2be969e3e375ca",
+          "commits": [],
+          "build_commit": "none (remote version source: 41 -> 42 by autoIncrement)",
+          "pushed": false,
+          "worktree_clean": true,
+          "eas_upload": "the EAS builds uploaded the tree from the local checkout (clean at the head); the branch is not pushed"
+        },
+        "platform": "none changed; the app points at production nufwrcqjiwbtydgcsukv; no production command of any kind",
+        "env": "EAS environment production: EXPO_PUBLIC_SUPABASE_URL host nufwrcqjiwbtydgcsukv.supabase.co, EXPO_PUBLIC_SUPABASE_ANON_KEY set (sensitive), EXPO_PUBLIC_APP_ENV production, EXPO_PUBLIC_SERVER216A 1, EXPO_PUBLIC_ENVIRONMENT production, EXPO_PUBLIC_ENV production, EXPO_PUBLIC_PUBLIC_ORIGIN join-folk.com, EXPO_PUBLIC_DASHBOARD_ORIGIN app.join-folk.com, GOOGLE_MAPS_ANDROID_KEY set, EAS_SECRET_GOOGLE_SERVICES file set; no SERVER_217D name in the code; no Cloudflare Stream / push env (as 41); names only (out/ENV_NAMES_42_reaudit.tsv)",
+        "firebase": "joinfolk-86fd4 / com.joinfolk.app (google-services.json; the EAS AAB resources.pb names joinfolk-86fd4); iOS has no Firebase (APNs, aps-environment production); Owner gate 2 yes",
+        "assets": "7 icon / adaptive / splash / notification assets byte-identical at 573f3b0, aa7ca24 (D-23b-R1 head) and 322253e (out/ASSETS_42.tsv)",
+        "bundle": "local production bundle 8e46a26d vs staging be55878d: D-FLAGS-1 test-aid strings 0, secret values 0 of 31, diff = anon key + host + 2 mangled-name fragments; shipped Hermes bundles AAB c1058997 / IPA 1c2c0484: production id 1, staging id 0, staging anon key 0, test-aid 0, secrets 0 (every AAB entry 0)",
+        "ios": "EAS 4bf695af-7e75-4196-b190-d1fec8a82af6 FINISHED (buildNumber 42, 1.0.0, profile production), IPA sha256 3423452f07cac6e8daa8a803dc144665c13667a3f40787d31e49c8d0d5307d2e, CFBundleVersion 42, ITSAppUsesNonExemptEncryption NO; auto-submit scheduled f40710c8-d13a-46a7-b8c2-8e90ab39038d (final state for the Owner to read, OQ-B42-4)",
+        "android": "EAS a766f5af-230f-4d74-b641-35257c95bc63 FINISHED (versionCode 42, 1.0.0, app-bundle), C:/jfb/joinfolk-42.aab sha256 acbedff25e894521e9c7d82acd059ee24c2bd472c67cd1972837c3757407da9a (C:/jfb/LATEST_AAB.txt); permissions identical to 41 (24), AD_ID 0; upload cert SHA-1 B8:BC:CA:E1 unchanged; no mapping.txt (R8 off)",
+        "gates": "gate 1 env ready (Owner added EXPO_PUBLIC_APP_ENV + EXPO_PUBLIC_SERVER216A), gate 2 Firebase yes, gate 3 instructions (OWNER_CHECKLIST_42.md, no stop)",
+        "checks": {
+          "env": "EAS environment production: EXPO_PUBLIC_SUPABASE_URL host nufwrcqjiwbtydgcsukv.supabase.co, EXPO_PUBLIC_SUPABASE_ANON_KEY set (sensitive), EXPO_PUBLIC_APP_ENV production, EXPO_PUBLIC_SERVER216A 1, EXPO_PUBLIC_ENVIRONMENT production, EXPO_PUBLIC_ENV production, EXPO_PUBLIC_PUBLIC_ORIGIN join-folk.com, EXPO_PUBLIC_DASHBOARD_ORIGIN app.join-folk.com, GOOGLE_MAPS_ANDROID_KEY set, EAS_SECRET_GOOGLE_SERVICES file set; no SERVER_217D name in the code; no Cloudflare Stream / push env (as 41); names only (out/ENV_NAMES_42_reaudit.tsv)",
+          "firebase": "joinfolk-86fd4 / com.joinfolk.app (google-services.json; the EAS AAB resources.pb names joinfolk-86fd4); iOS has no Firebase (APNs, aps-environment production); Owner gate 2 yes",
+          "assets": "7 icon / adaptive / splash / notification assets byte-identical at 573f3b0, aa7ca24 (D-23b-R1 head) and 322253e (out/ASSETS_42.tsv)",
+          "bundle": "local production bundle 8e46a26d vs staging be55878d: D-FLAGS-1 test-aid strings 0, secret values 0 of 31, diff = anon key + host + 2 mangled-name fragments; shipped Hermes bundles AAB c1058997 / IPA 1c2c0484: production id 1, staging id 0, staging anon key 0, test-aid 0, secrets 0 (every AAB entry 0)",
+          "ios": "EAS 4bf695af-7e75-4196-b190-d1fec8a82af6 FINISHED (buildNumber 42, 1.0.0, profile production), IPA sha256 3423452f07cac6e8daa8a803dc144665c13667a3f40787d31e49c8d0d5307d2e, CFBundleVersion 42, ITSAppUsesNonExemptEncryption NO; auto-submit scheduled f40710c8-d13a-46a7-b8c2-8e90ab39038d (final state for the Owner to read, OQ-B42-4)",
+          "android": "EAS a766f5af-230f-4d74-b641-35257c95bc63 FINISHED (versionCode 42, 1.0.0, app-bundle), C:/jfb/joinfolk-42.aab sha256 acbedff25e894521e9c7d82acd059ee24c2bd472c67cd1972837c3757407da9a (C:/jfb/LATEST_AAB.txt); permissions identical to 41 (24), AD_ID 0; upload cert SHA-1 B8:BC:CA:E1 unchanged; no mapping.txt (R8 off)",
+          "gates": "gate 1 env ready (Owner added EXPO_PUBLIC_APP_ENV + EXPO_PUBLIC_SERVER216A), gate 2 Firebase yes, gate 3 instructions (OWNER_CHECKLIST_42.md, no stop)",
+          "limitations": "submission / ASC processing state not readable from the session (no Apple login, no submission read in eas-cli 18.7.0); no device run of build 42 (production backend lacks 121-217d); OQ-B42-1 a 16-char Maps key prefix in the session transcript"
+        },
+        "open_questions": [
+          "OQ-B42-1",
+          "OQ-B42-2",
+          "OQ-B42-3",
+          "OQ-B42-4",
+          "OQ-B42-5",
+          "OQ-B42-6"
+        ],
+        "observations": [
+          "OBS-B42-1"
+        ],
+        "owner_next": "OWNER_CHECKLIST_42.md: ASC swap 41 -> 42 + submit for review (never release); Play internal testing upload + App signing SHA-256 to C:/dev/.secrets/play.signing.txt + SHA-1 to the Maps key; metadata / screenshots decision, Impressum, age rating (due 2027-01-15), China off, trader declaration",
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1); every other node unchanged",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-42-20261120/BUILD_42_REPORT.md",
+        "record_sha256": "043CA4FB95722A6E08DC8977DE1537588AD2F1FB7B60E81ADAE02FE7341DC8BE",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-42-20261120/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "none of its own (production build of an accepted head)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "release": "NOT_RELEASED (D-BUILD-42-1)",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d); build 42 points at production and will not function fully until Packet C applies them"
       }
     },
     {
@@ -171115,6 +171184,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-23b-R4 brief; 0 sub-agents)",
       "reason": "JF027-D-23b-R4: repair after REVIEW-164-R3 (D-R164R3-RATINGS, D-VIEWER-READY-2; D-FAILS-BEFORE-1/-2), d12-mobile d23b 322253e0 (214866f + 1 commits of <= 2, not pushed; 0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger; remote staging 217d, no local stack). Proof (counted once): items 1 (R164R3-01 P2 / D-VIEWER-READY-2) cause: heroGateOpens opened at 350 ms with nothing drawn (+ PhotoViewer's gate timer) and the provider published isOpen at 600 ms; fixed: no open-on-timer path - the gate opens on the drawn underlay / image or the 8 s / error card, the stage stays transparent over the tapped tile until then, a spinner over the tile at 1 s, back before media closes at once, a video page opens on its poster, isOpen follows the hero; 120 first opens (API 31 + 36, 60 unthrottled + 60 throttled; screenrecord every changed frame): 0 frames without media, 0 black; unthrottled mount median 59 / 47.5 ms, image <= 1.5 s in 59/60 (max 1567) · 2 (R164R3-03) D23BR2-03 re-tightened (2 lines) · 3 tests + APK + regression sample: grid 20/20 per API, launcher x2 per API Senin için 4/4, push tap cold -> Görevlerim, dark launch x2 per API 0 light frames, video 60 s 1.449 MB once then 0; fails-before 4 / 4 by AssertionError on 214866f (0 module-missing, 0 TypeError; proof/FAILSBEFORE_D23BR4.txt); device rows 14 (API 31 SwiftShader + API 36 SwiftShader): 12 PASS (1 with an image NOTE), 1 total, 1 DONE; remote staging 217d; suite 1865 / 1865 (1861 + 4), tsc 0; 3 declared legacy test edits (d23br3 x2, d23br2 D23BR2-03 re-tightened); ESLint per-file growth 0 (7 files); locales 4/4 x 6359, 0 missing, unchanged; bundle production env mode JS bundle: test-aid strings 0, secrets 0; diff 31 / 4 literals in the D-23b-R1 classes -> unchanged in kind. no staging fixture; captures fully blurred, HAR / flow-log JWTs scrubbed (JWT 0, e-mail 0, profile path 0, owner name 0, secret values 0); rig off, both emulators signed out and stopped, adb server stopped, 0 processes. Final APK C:/jfb/apk_d23br4_322253e.apk (sha256 5941348d2f0976860be0bd10d7d0e8a7903b90eaec8e5c74c2f4eb245ba1b84e; staging, arm64-v8a + x86_64, with google-services.json; C:/jfb/LATEST_APK.txt). 7 declared deviations, OQ-D23BR4-1..7. New node D +d-23b-r4, IMPLEMENTED · D-23b-R4 (repair after REVIEW-164-R3: R164R3-01 / D-VIEWER-READY-2 the viewer has no open-on-timer path - transparent over the tapped tile until media is drawn; R164R3-03 legacy test re-tightened; D-R164R3-RATINGS) on remote staging 217d · awaiting REVIEW-164-R4, pointer REVIEW-164-R4; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)."
+    },
+    {
+      "at": "2026-11-20T16:24:29.000Z",
+      "kind": "JF027_BUILD_42_BUILT",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER (D-BUILD-42-1, BUILD-42 brief) + RELEASE ENGINEER (0 sub-agents)",
+      "reason": "JF027-BUILD-42 (D-BUILD-42-1, launch insurance): build 42 from the D-23b-ACCEPT head 322253e0 (no code change, no build commit: remote version source 41 -> autoIncrement 42; 0 sub-agents; not pushed), EAS profile production, EAS environment production. Env: EAS environment production: EXPO_PUBLIC_SUPABASE_URL host nufwrcqjiwbtydgcsukv.supabase.co, EXPO_PUBLIC_SUPABASE_ANON_KEY set (sensitive), EXPO_PUBLIC_APP_ENV production, EXPO_PUBLIC_SERVER216A 1, EXPO_PUBLIC_ENVIRONMENT production, EXPO_PUBLIC_ENV production, EXPO_PUBLIC_PUBLIC_ORIGIN join-folk.com, EXPO_PUBLIC_DASHBOARD_ORIGIN app.join-folk.com, GOOGLE_MAPS_ANDROID_KEY set, EAS_SECRET_GOOGLE_SERVICES file set; no SERVER_217D name in the code; no Cloudflare Stream / push env (as 41); names only (out/ENV_NAMES_42_reaudit.tsv). Firebase: joinfolk-86fd4 / com.joinfolk.app (google-services.json; the EAS AAB resources.pb names joinfolk-86fd4); iOS has no Firebase (APNs, aps-environment production); Owner gate 2 yes. Assets: 7 icon / adaptive / splash / notification assets byte-identical at 573f3b0, aa7ca24 (D-23b-R1 head) and 322253e (out/ASSETS_42.tsv). Bundle: local production bundle 8e46a26d vs staging be55878d: D-FLAGS-1 test-aid strings 0, secret values 0 of 31, diff = anon key + host + 2 mangled-name fragments; shipped Hermes bundles AAB c1058997 / IPA 1c2c0484: production id 1, staging id 0, staging anon key 0, test-aid 0, secrets 0 (every AAB entry 0). iOS: EAS 4bf695af-7e75-4196-b190-d1fec8a82af6 FINISHED (buildNumber 42, 1.0.0, profile production), IPA sha256 3423452f07cac6e8daa8a803dc144665c13667a3f40787d31e49c8d0d5307d2e, CFBundleVersion 42, ITSAppUsesNonExemptEncryption NO; auto-submit scheduled f40710c8-d13a-46a7-b8c2-8e90ab39038d (final state for the Owner to read, OQ-B42-4). Android: EAS a766f5af-230f-4d74-b641-35257c95bc63 FINISHED (versionCode 42, 1.0.0, app-bundle), C:/jfb/joinfolk-42.aab sha256 acbedff25e894521e9c7d82acd059ee24c2bd472c67cd1972837c3757407da9a (C:/jfb/LATEST_AAB.txt); permissions identical to 41 (24), AD_ID 0; upload cert SHA-1 B8:BC:CA:E1 unchanged; no mapping.txt (R8 off). Owner gates: gate 1 env ready (Owner added EXPO_PUBLIC_APP_ENV + EXPO_PUBLIC_SERVER216A), gate 2 Firebase yes, gate 3 instructions (OWNER_CHECKLIST_42.md, no stop). 6 open questions, 1 observations. New node BUILD +build-42, BUILT (not released) · build 42 (iOS + Android, EAS production, backend production nufwrcqjiwbtydgcsukv) from the D-23b-ACCEPT head 322253e · iOS uploaded to ASC, awaiting the Owner (swap 41 -> 42, submit for review, never release); AAB awaiting the Owner (Play internal testing), pointer PACKET-C; G6, track pointers, accepted heads and every other node unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d); build 42 points at production and will not function fully until Packet C applies them."
     }
   ],
   "delegated_decision_policy": {
@@ -308949,6 +309028,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "D-23b-R4 implemented (d12-mobile d23b 322253e0; IMPLEMENTED · D-23b-R4 (repair after REVIEW-164-R3: R164R3-01 / D-VIEWER-READY-2 the viewer has no open-on-timer path - transparent over the tapped tile until media is drawn; R164R3-03 legacy test re-tightened; D-R164R3-RATINGS) on remote staging 217d · awaiting REVIEW-164-R4; node pointer REVIEW-164-R4); execution checkpoint, track pointers and every other node unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-r4-20261120/TASK_RECORD_JF027_D_23B_R4.md"
+    },
+    {
+      "at": "2026-11-20T16:24:29.000Z",
+      "previous": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+      "current": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "BUILD-42 built (Mobile d12-mobile d23b 322253e0, build 42 iOS + AAB, EAS production; BUILT (not released) · build 42 (iOS + Android, EAS production, backend production nufwrcqjiwbtydgcsukv) from the D-23b-ACCEPT head 322253e · iOS uploaded to ASC, awaiting the Owner (swap 41 -> 42, submit for review, never release); AAB awaiting the Owner (Play internal testing); node pointer PACKET-C); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-42-20261120/BUILD_42_REPORT.md"
     }
   ],
   "next_checkpoint": {
@@ -328458,5 +328545,6 @@
   "updated_at_before_20261119_d_23b_r1": "2026-11-19T11:04:43.000Z",
   "updated_at_before_20261119_d_23b_r2": "2026-11-19T13:10:57.000Z",
   "updated_at_before_20261119_d_23b_r3": "2026-11-19T18:11:00.000Z",
-  "updated_at_before_20261120_d_23b_r4": "2026-11-19T23:58:27.000Z"
+  "updated_at_before_20261120_d_23b_r4": "2026-11-19T23:58:27.000Z",
+  "updated_at_before_20261120_build_42": "2026-11-20T11:57:21.000Z"
 }
