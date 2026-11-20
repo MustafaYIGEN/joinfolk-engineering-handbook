@@ -10742,3 +10742,13 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
 
 - Source: the D-23b-R3 brief `C:\dev\jf-briefs\D-23b-R3.md` (SHA-256 1C10A05F69EE7E252962A47F2D95C0F30CA799AB7AFAF26BF78789CD41B41EF9), verbatim:
   > **D-VIEWER-READY-1 (Owner, 2026-11-19 22:10)** — "no black/empty frame" is judged by **content**, not by a luminance cut-off: from the first frame after the tap until the full image is drawn, the viewer shows the already-loaded thumbnail/poster (shared element or an underlay) scaled to the target; a frame with no media drawn (any solid colour) is a failure. The viewer page must mount within 300 ms of the tap on API 31; if the image source is not ready, the underlay stays and a spinner appears after 1 s.
+
+## D-R164R3-RATINGS (Owner, 2026-11-20 08:45; D track; REVIEW-164-R3 ratings) (recorded 2026-11-20T07:40:57.000Z by JF027-D-23b-R4 step 0)
+
+- Source: the D-23b-R4 brief `C:\dev\jf-briefs\D-23b-R4.md` (SHA-256 AA03372194D78CD69E5C578F780A7BB5476D9988E8E0696ED218AA845B45B7B4), verbatim:
+  > **D-R164R3-RATINGS (Owner, 2026-11-20 08:45)** — R164R3-01 P2 accepted, fixed here. P4 ×8 → d23c list (incl. the poster thumbnail downloaded twice per launch and the over-loosened legacy test, which this packet re-tightens if ≤ 10 lines).
+
+## D-VIEWER-READY-2 (Owner, 2026-11-20 08:45; no open-on-timer viewer path) (recorded 2026-11-20T07:40:57.000Z by JF027-D-23b-R4 step 0)
+
+- Source: the D-23b-R4 brief `C:\dev\jf-briefs\D-23b-R4.md` (SHA-256 AA03372194D78CD69E5C578F780A7BB5476D9988E8E0696ED218AA845B45B7B4), verbatim:
+  > **D-VIEWER-READY-2 (Owner, 2026-11-20 08:45)** — supplements D-VIEWER-READY-1: the viewer has **no open-on-timer** path. From the tap: the tapped tile/card image stays visible (the viewer is transparent over it) until the viewer's own media (thumbnail underlay or full image) has been drawn; only then the opening animation runs; after 1 s without media a spinner appears **over the still-visible tile**; after 8 s the "Fotoğraf kullanılamıyor" card. Pressing back before media is drawn closes without any animation. No frame without media, at any network speed.

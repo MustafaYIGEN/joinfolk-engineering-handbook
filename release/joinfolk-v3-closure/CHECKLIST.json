@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-19T23:58:27.000Z",
+  "updated_at": "2026-11-20T11:57:21.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35963,6 +35963,13 @@
           "status": "OPEN",
           "reason": "JF027-D-23b-R3: repair after REVIEW-164-R2 (D-R164R2-RATINGS, D-VIDEO-AUTOPLAY-2, D-VIEWER-READY-1; D-FAILS-BEFORE-1/-2), d12-mobile d23b 214866f0 (adf13e5 + 6 commits of <= 5, not pushed; 0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger; remote staging 217d, no local stack). Proof (counted once): items 1 (R164R2-01 P2) cause: the always-mounted viewer's first commit on the old index mounted the tapped neighbour page with an animated opacity 0, then dropped the animated style (Reanimated keeps the last value) - reproduced on adf13e5 API 31 15/18 + a predicted order 1/5, exactly as modelled; fixed: one animated layer per page, the open on the tapped index, a 1.5 s watchdog; FINAL 214866f 20/20 drawn per API, mount 43-80 ms (API 31) / 42-71 ms (API 36), image <= 811 ms · 2 (R164R2-02 / D-VIEWER-READY-1) the underlay = the last DRAWN rendition of the tapped tile / card until the image has faded in, the hero waits for drawn media (<= 350 ms), spinner after 1 s; FINAL 6/6 first opens per API: 0 frames without media · 3 (R164R2-03 / D-VIDEO-AUTOPLAY-2) expo-video cache + one playback URL per launch: 60 s on the first card 1.449 MB once then 0, idle 0, scroll away 0, return 0 (was 8.86 MB / 25 s + 4.95 MB / 30 s); the next launch fetches once again (per-token p=, OQ-D23BR3-3) · 4 (R164R2-04) scrim + shadow by font scale (cap 1.3): date · place on white 5.07 / 5.42 / 5.57 : 1 at 1.0 / 1.15 / 1.3 (adf13e5 5.07 / 3.64 / 2.45), title 15.08 · 5 (R164R2-05) reminder row 'Hatırlatma · <title>' + 'Hatırlatmayı aç ›' -> Hatırlatmalar, no 'Bell ', 4/4 locales; fails-before 7 / 7 by AssertionError on adf13e5 (0 module-missing, 0 TypeError; proof/FAILSBEFORE_D23BR3.txt); device rows 20 (API 31 SwiftShader + API 36): 13 PASS, 2 BEFORE, 1 FAIL fixed by 3a56e4a, 3 NOTE, 1 DONE; remote staging 217d; suite 1861 / 1861 (1854 + 7), tsc 0; 7 declared legacy needle edits; ESLint per-file growth 0 (21 files); locales 4/4 x 6359 (+2), 0 missing; bundle production env mode JS bundle: test-aid strings 0, secrets 0; diff 31 / 4 literals in the D-23b-R1 classes -> unchanged in kind. staging fixture D23BR3-reminder + its 4 in-app rows removed (0 left); captures blurred, HAR tokens scrubbed (JWT 0, e-mail 0, profile path 0); rig off, both emulators signed out and stopped, adb server stopped, 0 processes. Final APK C:/jfb/apk_d23br3_214866f.apk (sha256 949ef2a7bde8f994ac68998f7bc43a755a598ffe9a6a9199c09e71f1a5600c95; staging, arm64-v8a + x86_64, with google-services.json; C:/jfb/LATEST_APK.txt). 6 declared deviations, OQ-D23BR3-1..6. New node D +d-23b-r3, IMPLEMENTED · D-23b-R3 (repair after REVIEW-164-R2: R164R2-01 grid viewer black page, R164R2-02 / D-VIEWER-READY-1 first-open empty frame, R164R2-03 / D-VIDEO-AUTOPLAY-2 looping video re-download, R164R2-04 overlay at large font scale, R164R2-05 reminder row copy; D-R164R2-RATINGS) on remote staging 217d · awaiting REVIEW-164-R3, pointer REVIEW-164-R3; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d).",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-r3-20261119/TASK_RECORD_JF027_D_23B_R3.md"
+        },
+        {
+          "at": "2026-11-20T11:57:21.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-23b-R4: repair after REVIEW-164-R3 (D-R164R3-RATINGS, D-VIEWER-READY-2; D-FAILS-BEFORE-1/-2), d12-mobile d23b 322253e0 (214866f + 1 commits of <= 2, not pushed; 0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger; remote staging 217d, no local stack). Proof (counted once): items 1 (R164R3-01 P2 / D-VIEWER-READY-2) cause: heroGateOpens opened at 350 ms with nothing drawn (+ PhotoViewer's gate timer) and the provider published isOpen at 600 ms; fixed: no open-on-timer path - the gate opens on the drawn underlay / image or the 8 s / error card, the stage stays transparent over the tapped tile until then, a spinner over the tile at 1 s, back before media closes at once, a video page opens on its poster, isOpen follows the hero; 120 first opens (API 31 + 36, 60 unthrottled + 60 throttled; screenrecord every changed frame): 0 frames without media, 0 black; unthrottled mount median 59 / 47.5 ms, image <= 1.5 s in 59/60 (max 1567) · 2 (R164R3-03) D23BR2-03 re-tightened (2 lines) · 3 tests + APK + regression sample: grid 20/20 per API, launcher x2 per API Senin için 4/4, push tap cold -> Görevlerim, dark launch x2 per API 0 light frames, video 60 s 1.449 MB once then 0; fails-before 4 / 4 by AssertionError on 214866f (0 module-missing, 0 TypeError; proof/FAILSBEFORE_D23BR4.txt); device rows 14 (API 31 SwiftShader + API 36 SwiftShader): 12 PASS (1 with an image NOTE), 1 total, 1 DONE; remote staging 217d; suite 1865 / 1865 (1861 + 4), tsc 0; 3 declared legacy test edits (d23br3 x2, d23br2 D23BR2-03 re-tightened); ESLint per-file growth 0 (7 files); locales 4/4 x 6359, 0 missing, unchanged; bundle production env mode JS bundle: test-aid strings 0, secrets 0; diff 31 / 4 literals in the D-23b-R1 classes -> unchanged in kind. no staging fixture; captures fully blurred, HAR / flow-log JWTs scrubbed (JWT 0, e-mail 0, profile path 0, owner name 0, secret values 0); rig off, both emulators signed out and stopped, adb server stopped, 0 processes. Final APK C:/jfb/apk_d23br4_322253e.apk (sha256 5941348d2f0976860be0bd10d7d0e8a7903b90eaec8e5c74c2f4eb245ba1b84e; staging, arm64-v8a + x86_64, with google-services.json; C:/jfb/LATEST_APK.txt). 7 declared deviations, OQ-D23BR4-1..7. New node D +d-23b-r4, IMPLEMENTED · D-23b-R4 (repair after REVIEW-164-R3: R164R3-01 / D-VIEWER-READY-2 the viewer has no open-on-timer path - transparent over the tapped tile until media is drawn; R164R3-03 legacy test re-tightened; D-R164R3-RATINGS) on remote staging 217d · awaiting REVIEW-164-R4, pointer REVIEW-164-R4; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d).",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-r4-20261120/TASK_RECORD_JF027_D_23B_R4.md"
         }
       ],
       "execution_subgates": [
@@ -84876,6 +84883,64 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-r3-20261119/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "review": "D-23b-R3 -> REVIEW-164-R3",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
+      },
+      "d_23b_r4_20261120_d_23b_r4": {
+        "at": "2026-11-20T11:57:21.000Z",
+        "date": "2026-11-20",
+        "packet": "JF027-D-23b-R4 (D track, implementer, Mobile; repair after REVIEW-164-R3)",
+        "node": "D +d-23b-r4",
+        "status": "IMPLEMENTED · D-23b-R4 (repair after REVIEW-164-R3: R164R3-01 / D-VIEWER-READY-2 the viewer has no open-on-timer path - transparent over the tapped tile until media is drawn; R164R3-03 legacy test re-tightened; D-R164R3-RATINGS) on remote staging 217d · awaiting REVIEW-164-R4",
+        "pointer": "REVIEW-164-R4",
+        "implementer": "0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger",
+        "brief": "C:/dev/jf-briefs/D-23b-R4.md (sha256 AA03372194D78CD69E5C578F780A7BB5476D9988E8E0696ED218AA845B45B7B4)",
+        "rulings": "D-UNATTENDED-1; step 0 (D-R164R3-RATINGS, D-VIEWER-READY-2 in DECISIONS.md, 2026-11-20T07:40:57Z); D-DEVICE-GPU-1/-2; D-STACK-SECRETS-1; D-FIXTURE-1; D-EVIDENCE-PII-2; D-FAILS-BEFORE-1/-2; D-APK-PATH-1",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d23b",
+          "base": "214866f (the REVIEW-164 object)",
+          "head": "322253e0fd1d65db0ee56d8acd2be969e3e375ca",
+          "commits": [
+            "D23BR4-A-NO-TIMER 322253e0fd1d65db0ee56d8acd2be969e3e375ca"
+          ],
+          "budget": "1 of 2",
+          "pushed": false,
+          "history_rewrite": "none",
+          "final_apk": "C:/jfb/apk_d23br4_322253e.apk (sha256 5941348d2f0976860be0bd10d7d0e8a7903b90eaec8e5c74c2f4eb245ba1b84e; staging, arm64-v8a + x86_64, with google-services.json; C:/jfb/LATEST_APK.txt)"
+        },
+        "platform": "none changed (remote staging 217d, the test Host by name; no staging write (reads only: one notification id, the test Host's participations); production never targeted)",
+        "proof": {
+          "items": "1 (R164R3-01 P2 / D-VIEWER-READY-2) cause: heroGateOpens opened at 350 ms with nothing drawn (+ PhotoViewer's gate timer) and the provider published isOpen at 600 ms; fixed: no open-on-timer path - the gate opens on the drawn underlay / image or the 8 s / error card, the stage stays transparent over the tapped tile until then, a spinner over the tile at 1 s, back before media closes at once, a video page opens on its poster, isOpen follows the hero; 120 first opens (API 31 + 36, 60 unthrottled + 60 throttled; screenrecord every changed frame): 0 frames without media, 0 black; unthrottled mount median 59 / 47.5 ms, image <= 1.5 s in 59/60 (max 1567) · 2 (R164R3-03) D23BR2-03 re-tightened (2 lines) · 3 tests + APK + regression sample: grid 20/20 per API, launcher x2 per API Senin için 4/4, push tap cold -> Görevlerim, dark launch x2 per API 0 light frames, video 60 s 1.449 MB once then 0",
+          "fails_before": "4 / 4 by AssertionError on 214866f (0 module-missing, 0 TypeError; proof/FAILSBEFORE_D23BR4.txt)",
+          "device_rows": "14 (API 31 SwiftShader + API 36 SwiftShader): 12 PASS (1 with an image NOTE), 1 total, 1 DONE; remote staging 217d",
+          "suite": "1865 / 1865 (1861 + 4), tsc 0; 3 declared legacy test edits (d23br3 x2, d23br2 D23BR2-03 re-tightened)",
+          "eslint": "per-file growth 0 (7 files)",
+          "locales": "4/4 x 6359, 0 missing, unchanged",
+          "bundle": "production env mode JS bundle: test-aid strings 0, secrets 0; diff 31 / 4 literals in the D-23b-R1 classes -> unchanged in kind",
+          "cleanup": "no staging fixture; captures fully blurred, HAR / flow-log JWTs scrubbed (JWT 0, e-mail 0, profile path 0, owner name 0, secret values 0); rig off, both emulators signed out and stopped, adb server stopped, 0 processes",
+          "limitations": "7 declared deviations in the record (API 36 throttle = emulator network latency on all traffic (user build, no root / CA); the first throttled API 31 set void (navigation path + a stray set process beside debugging) and re-run; 9 T31b rows re-run (parallel load, a mitmdump crash); API 36 froze once, restarted on SwiftShader; mixed grid navigation path; emulator-class measurements; the reviewers' mitm venv + CA reused); throttled Profil-grid opens reach the 8 s card (OQ-D23BR4-3 -> d23c); phone re-measure -> DEVICE-CHECK-3; iOS not run",
+          "oq_summary": "isOpen fallback removed too, 'none' waits for the image / the 8 s card opens / video on its poster, throttled grid opens -> 8 s card (d23c / Owner), back-before-media + tile spinner by tests (spinner seen once on device), spinner on the tile centre, API 36 whole-network throttle, one 1567 ms image -> DEVICE-CHECK-3"
+        },
+        "dependencies_added": "none",
+        "open_questions": [
+          "OQ-D23BR4-1",
+          "OQ-D23BR4-2",
+          "OQ-D23BR4-3",
+          "OQ-D23BR4-4",
+          "OQ-D23BR4-5",
+          "OQ-D23BR4-6",
+          "OQ-D23BR4-7"
+        ],
+        "declared_deviations": 7,
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-r4-20261120/TASK_RECORD_JF027_D_23B_R4.md",
+        "record_sha256": "6B04BF51CE4C3ED494CA1A4394571D1D3C2B048819E2EC1D5131F36FCBB14BF6",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-r4-20261120/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "D-23b-R4 -> REVIEW-164-R4",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -171040,6 +171105,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-23b-R3 brief; 0 sub-agents)",
       "reason": "JF027-D-23b-R3: repair after REVIEW-164-R2 (D-R164R2-RATINGS, D-VIDEO-AUTOPLAY-2, D-VIEWER-READY-1; D-FAILS-BEFORE-1/-2), d12-mobile d23b 214866f0 (adf13e5 + 6 commits of <= 5, not pushed; 0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger; remote staging 217d, no local stack). Proof (counted once): items 1 (R164R2-01 P2) cause: the always-mounted viewer's first commit on the old index mounted the tapped neighbour page with an animated opacity 0, then dropped the animated style (Reanimated keeps the last value) - reproduced on adf13e5 API 31 15/18 + a predicted order 1/5, exactly as modelled; fixed: one animated layer per page, the open on the tapped index, a 1.5 s watchdog; FINAL 214866f 20/20 drawn per API, mount 43-80 ms (API 31) / 42-71 ms (API 36), image <= 811 ms · 2 (R164R2-02 / D-VIEWER-READY-1) the underlay = the last DRAWN rendition of the tapped tile / card until the image has faded in, the hero waits for drawn media (<= 350 ms), spinner after 1 s; FINAL 6/6 first opens per API: 0 frames without media · 3 (R164R2-03 / D-VIDEO-AUTOPLAY-2) expo-video cache + one playback URL per launch: 60 s on the first card 1.449 MB once then 0, idle 0, scroll away 0, return 0 (was 8.86 MB / 25 s + 4.95 MB / 30 s); the next launch fetches once again (per-token p=, OQ-D23BR3-3) · 4 (R164R2-04) scrim + shadow by font scale (cap 1.3): date · place on white 5.07 / 5.42 / 5.57 : 1 at 1.0 / 1.15 / 1.3 (adf13e5 5.07 / 3.64 / 2.45), title 15.08 · 5 (R164R2-05) reminder row 'Hatırlatma · <title>' + 'Hatırlatmayı aç ›' -> Hatırlatmalar, no 'Bell ', 4/4 locales; fails-before 7 / 7 by AssertionError on adf13e5 (0 module-missing, 0 TypeError; proof/FAILSBEFORE_D23BR3.txt); device rows 20 (API 31 SwiftShader + API 36): 13 PASS, 2 BEFORE, 1 FAIL fixed by 3a56e4a, 3 NOTE, 1 DONE; remote staging 217d; suite 1861 / 1861 (1854 + 7), tsc 0; 7 declared legacy needle edits; ESLint per-file growth 0 (21 files); locales 4/4 x 6359 (+2), 0 missing; bundle production env mode JS bundle: test-aid strings 0, secrets 0; diff 31 / 4 literals in the D-23b-R1 classes -> unchanged in kind. staging fixture D23BR3-reminder + its 4 in-app rows removed (0 left); captures blurred, HAR tokens scrubbed (JWT 0, e-mail 0, profile path 0); rig off, both emulators signed out and stopped, adb server stopped, 0 processes. Final APK C:/jfb/apk_d23br3_214866f.apk (sha256 949ef2a7bde8f994ac68998f7bc43a755a598ffe9a6a9199c09e71f1a5600c95; staging, arm64-v8a + x86_64, with google-services.json; C:/jfb/LATEST_APK.txt). 6 declared deviations, OQ-D23BR3-1..6. New node D +d-23b-r3, IMPLEMENTED · D-23b-R3 (repair after REVIEW-164-R2: R164R2-01 grid viewer black page, R164R2-02 / D-VIEWER-READY-1 first-open empty frame, R164R2-03 / D-VIDEO-AUTOPLAY-2 looping video re-download, R164R2-04 overlay at large font scale, R164R2-05 reminder row copy; D-R164R2-RATINGS) on remote staging 217d · awaiting REVIEW-164-R3, pointer REVIEW-164-R3; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)."
+    },
+    {
+      "at": "2026-11-20T11:57:21.000Z",
+      "kind": "JF027_D23BR4_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-23b-R4 brief; 0 sub-agents)",
+      "reason": "JF027-D-23b-R4: repair after REVIEW-164-R3 (D-R164R3-RATINGS, D-VIEWER-READY-2; D-FAILS-BEFORE-1/-2), d12-mobile d23b 322253e0 (214866f + 1 commits of <= 2, not pushed; 0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger; remote staging 217d, no local stack). Proof (counted once): items 1 (R164R3-01 P2 / D-VIEWER-READY-2) cause: heroGateOpens opened at 350 ms with nothing drawn (+ PhotoViewer's gate timer) and the provider published isOpen at 600 ms; fixed: no open-on-timer path - the gate opens on the drawn underlay / image or the 8 s / error card, the stage stays transparent over the tapped tile until then, a spinner over the tile at 1 s, back before media closes at once, a video page opens on its poster, isOpen follows the hero; 120 first opens (API 31 + 36, 60 unthrottled + 60 throttled; screenrecord every changed frame): 0 frames without media, 0 black; unthrottled mount median 59 / 47.5 ms, image <= 1.5 s in 59/60 (max 1567) · 2 (R164R3-03) D23BR2-03 re-tightened (2 lines) · 3 tests + APK + regression sample: grid 20/20 per API, launcher x2 per API Senin için 4/4, push tap cold -> Görevlerim, dark launch x2 per API 0 light frames, video 60 s 1.449 MB once then 0; fails-before 4 / 4 by AssertionError on 214866f (0 module-missing, 0 TypeError; proof/FAILSBEFORE_D23BR4.txt); device rows 14 (API 31 SwiftShader + API 36 SwiftShader): 12 PASS (1 with an image NOTE), 1 total, 1 DONE; remote staging 217d; suite 1865 / 1865 (1861 + 4), tsc 0; 3 declared legacy test edits (d23br3 x2, d23br2 D23BR2-03 re-tightened); ESLint per-file growth 0 (7 files); locales 4/4 x 6359, 0 missing, unchanged; bundle production env mode JS bundle: test-aid strings 0, secrets 0; diff 31 / 4 literals in the D-23b-R1 classes -> unchanged in kind. no staging fixture; captures fully blurred, HAR / flow-log JWTs scrubbed (JWT 0, e-mail 0, profile path 0, owner name 0, secret values 0); rig off, both emulators signed out and stopped, adb server stopped, 0 processes. Final APK C:/jfb/apk_d23br4_322253e.apk (sha256 5941348d2f0976860be0bd10d7d0e8a7903b90eaec8e5c74c2f4eb245ba1b84e; staging, arm64-v8a + x86_64, with google-services.json; C:/jfb/LATEST_APK.txt). 7 declared deviations, OQ-D23BR4-1..7. New node D +d-23b-r4, IMPLEMENTED · D-23b-R4 (repair after REVIEW-164-R3: R164R3-01 / D-VIEWER-READY-2 the viewer has no open-on-timer path - transparent over the tapped tile until media is drawn; R164R3-03 legacy test re-tightened; D-R164R3-RATINGS) on remote staging 217d · awaiting REVIEW-164-R4, pointer REVIEW-164-R4; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)."
     }
   ],
   "delegated_decision_policy": {
@@ -308866,6 +308941,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "D-23b-R3 implemented (d12-mobile d23b 214866f0; IMPLEMENTED · D-23b-R3 (repair after REVIEW-164-R2: R164R2-01 grid viewer black page, R164R2-02 / D-VIEWER-READY-1 first-open empty frame, R164R2-03 / D-VIDEO-AUTOPLAY-2 looping video re-download, R164R2-04 overlay at large font scale, R164R2-05 reminder row copy; D-R164R2-RATINGS) on remote staging 217d · awaiting REVIEW-164-R3; node pointer REVIEW-164-R3); execution checkpoint, track pointers and every other node unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-r3-20261119/TASK_RECORD_JF027_D_23B_R3.md"
+    },
+    {
+      "at": "2026-11-20T11:57:21.000Z",
+      "previous": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+      "current": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-23b-R4 implemented (d12-mobile d23b 322253e0; IMPLEMENTED · D-23b-R4 (repair after REVIEW-164-R3: R164R3-01 / D-VIEWER-READY-2 the viewer has no open-on-timer path - transparent over the tapped tile until media is drawn; R164R3-03 legacy test re-tightened; D-R164R3-RATINGS) on remote staging 217d · awaiting REVIEW-164-R4; node pointer REVIEW-164-R4); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-r4-20261120/TASK_RECORD_JF027_D_23B_R4.md"
     }
   ],
   "next_checkpoint": {
@@ -328374,5 +328457,6 @@
   "updated_at_before_20261119_spwr9f1": "2026-11-19T08:10:29.000Z",
   "updated_at_before_20261119_d_23b_r1": "2026-11-19T11:04:43.000Z",
   "updated_at_before_20261119_d_23b_r2": "2026-11-19T13:10:57.000Z",
-  "updated_at_before_20261119_d_23b_r3": "2026-11-19T18:11:00.000Z"
+  "updated_at_before_20261119_d_23b_r3": "2026-11-19T18:11:00.000Z",
+  "updated_at_before_20261120_d_23b_r4": "2026-11-19T23:58:27.000Z"
 }
