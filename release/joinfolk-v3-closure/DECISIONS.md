@@ -10852,3 +10852,63 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
 
 - Source: the D-23c-R1 brief `C:\dev\jf-briefs\D-23c-R1.md` (SHA-256 D0DAD6ED6C49DD5B1143370BE03EEEE407FD27B7B9EAB9DAB6151F019281F914), verbatim:
   > **D-REELS-HEADER-1 (Owner, 2026-11-21 08:00)** — reels header per FEED-REELS-KROKI: host avatar · name · "Takip et/Takip ediliyor" at top-left, ✕ at top-right; the info block bottom-left (title, date · place, price · "n kişi katılıyor"), CTA Join / Detay, right rail like · comment · share · remind.
+
+## D-R166R1-RATINGS (Owner, 2026-11-21 14:35; REVIEW-166-R1 + DEVICE-CHECK-3 ratings) (recorded 2026-11-21T13:33:35.000Z by JF027-D-23c-R2 step 0)
+
+- Source: the D-23c-R2 brief `C:\dev\jf-briefs\D-23c-R2.md` (SHA-256 367EF1C9AC2EF99509AA78E6C7F359F5E353468A1EE1F80EE374A06378B27C47), verbatim:
+  > **D-R166R1-RATINGS (Owner, 2026-11-21 14:35)** — R166R1-01 (reels perf) judged under D-PERF-TARGET-2 below; -02 (images stop loading after ~30 reels cycles) **P1-grade for 43** — fix at the cause; -03 (duplicate poster download) P2; -04 (Göl gezisi black cover) P2 — sized hero; P3 ×3 fixed here (header-band close on API 31 software = accept if ≥ 9/10 on API 36 + phone; video re-download 103 MB/30 opens → cache per D-VIDEO-AUTOPLAY-2; ~400 ms black card after closing reels → the card's poster stays drawn under the closing animation); P4 ×12 → ≤ 10 lines each or OQ. DC3: F-DC3-1, -3, -5, -6, -7, -9, -10 P2; -2 (via D-CREATE-MEDIA-2), -4, -8 P3 — all fixed here.
+
+## D-PERF-TARGET-2 (Owner, 2026-11-21 12:05; reels judged on transition quality) (recorded 2026-11-21T13:33:35.000Z by JF027-D-23c-R2 step 0)
+
+- Source: the D-23c-R2 brief `C:\dev\jf-briefs\D-23c-R2.md` (SHA-256 367EF1C9AC2EF99509AA78E6C7F359F5E353468A1EE1F80EE374A06378B27C47), verbatim:
+  > **D-PERF-TARGET-2 (Owner, 2026-11-21 12:05)** — reels are judged on **transition** quality on the Redmi 10C, not on fps while a 30-fps video plays: during a 30 s swipe session p95 ≤ 50 ms, slow bitmap uploads ≤ 30, slow draw commands ≤ 60; the blurred fill is a **pre-rendered low-res blurred image** (server derivative if 218 provides it, else generated once per media on first open and cached — no per-frame runtime blur); reels posters requested at stage size × DPR (never originals).
+
+## D-CREATE-MEDIA-2 (Owner, 2026-11-21 12:17; one-step Kapak with one frame) (recorded 2026-11-21T13:33:35.000Z by JF027-D-23c-R2 step 0)
+
+- Source: the D-23c-R2 brief `C:\dev\jf-briefs\D-23c-R2.md` (SHA-256 367EF1C9AC2EF99509AA78E6C7F359F5E353468A1EE1F80EE374A06378B27C47), verbatim:
+  > **D-CREATE-MEDIA-2 (Owner, 2026-11-21 12:17; replaces D-MEDIA-FULLSCREEN-2 (4) and stage C)** — one step "Kapak": pick photo or video → one 4:5 preview with **one** adjustable frame (drag + pinch); the 9:16 reels crop is derived automatically from the same focus (a small "Reels'te böyle görünür" preview, no second adjust UI); no "Odak noktası" tab, no "Kullan" button, no explanatory paragraphs — changes apply live, one "Devam et". Video: **on-device compression** (1080p, H.264, ~8 Mbps target) so there is no size error; longer than 60 s → in-app trimmer (60 s window) instead of "kısaltıp tekrar dene"; cover frame = first frame automatically, "Kareyi değiştir" link reveals the frame strip; 9:16 recommended as one hint line, 16:9/1:1 accepted (pre-rendered blur fill).
+
+## D-TASKS-SIDES-2 (Owner, 2026-11-21 13:50; Gorevliyim vs Yonetim boards) (recorded 2026-11-21T13:33:35.000Z by JF027-D-23c-R2 step 0)
+
+- Source: the D-23c-R2 brief `C:\dev\jf-briefs\D-23c-R2.md` (SHA-256 367EF1C9AC2EF99509AA78E6C7F359F5E353468A1EE1F80EE374A06378B27C47), verbatim:
+  > **D-TASKS-SIDES-2 (Owner, 2026-11-21 13:50)** — Personal › Etkinliklerim: tabs Katıldıklarım · Düzenlediklerim stay; the "Sadece ekipte" chip becomes **"Görevliyim"** (Events where I hold a role: Yönetici · Giriş kontrolü · Görevli) and holds the task cards; the separate "Görevler" chip is removed from the personal side. Pro › Yönetim: "Sadece ekipte" removed (the organizer owns these Events); **Görevler** = the organizer's Events' **whole boards** (who took, who finished, unassigned — never a "sana açık" list), with the "Sadece bana atananlar" switch. The two sides use separate reads/filters; a leak test proves the same Event appears with the right scope on each side. The Giriş kontrolü role shows on the Görevliyim card as a role chip + **Tara** action, not as a task.
+
+## D-EMPTY-STATE-1 (Owner, 2026-11-21 13:50; empty state only after load) (recorded 2026-11-21T13:33:35.000Z by JF027-D-23c-R2 step 0)
+
+- Source: the D-23c-R2 brief `C:\dev\jf-briefs\D-23c-R2.md` (SHA-256 367EF1C9AC2EF99509AA78E6C7F359F5E353468A1EE1F80EE374A06378B27C47), verbatim:
+  > **D-EMPTY-STATE-1 (Owner, 2026-11-21 13:50)** — an empty state is rendered only after its data has loaded; until then a skeleton. (Yönetim showed "Komut merkezin hazır" for a frame before the list.)
+
+## D-CHIP-ROW-2 (Owner, 2026-11-21 12:05; wrapped pill rows, no reorder) (recorded 2026-11-21T13:33:35.000Z by JF027-D-23c-R2 step 0)
+
+- Source: the D-23c-R2 brief `C:\dev\jf-briefs\D-23c-R2.md` (SHA-256 367EF1C9AC2EF99509AA78E6C7F359F5E353468A1EE1F80EE374A06378B27C47), verbatim:
+  > **D-CHIP-ROW-2 (Owner, 2026-11-21 12:05; replaces D-CHIP-ROW-1)** — wrapped pill rows (as d23c built them) are accepted; selection never reorders or moves a pill (F-DC3-7 / DC2-10b: Rezervasyonlar pill jumping to row 1 and back); fixed layout, selected pill highlighted in place.
+
+## D-BOARD-CARD-1 (Owner, 2026-11-21 13:50; board card density) (recorded 2026-11-21T13:33:35.000Z by JF027-D-23c-R2 step 0)
+
+- Source: the D-23c-R2 brief `C:\dev\jf-briefs\D-23c-R2.md` (SHA-256 367EF1C9AC2EF99509AA78E6C7F359F5E353468A1EE1F80EE374A06378B27C47), verbatim:
+  > **D-BOARD-CARD-1 (Owner, 2026-11-21 13:50)** — the Görevliyim/board card follows TASK-BOARD-KROKI density: 56 px poster, name, date · place, role chip, n/m progress, "sana n" badge; sections BENİM · AÇIK · ÜSTLENİLEN · TAMAMLANAN shown only when non-empty (no "—" rows); rows per D-TASK-LIST-UI-1; one card open at a time.
+
+## D-TITLE-FIT-1 (Owner, 2026-11-21 13:50; one-line page titles) (recorded 2026-11-21T13:33:35.000Z by JF027-D-23c-R2 step 0)
+
+- Source: the D-23c-R2 brief `C:\dev\jf-briefs\D-23c-R2.md` (SHA-256 367EF1C9AC2EF99509AA78E6C7F359F5E353468A1EE1F80EE374A06378B27C47), verbatim:
+  > **D-TITLE-FIT-1 (Owner, 2026-11-21 13:50)** — page titles ("Etkinliklerim", DE "Meine Events") are one line: 24 sp with auto-shrink to 20 sp; the account switcher is avatar + name truncated + ▾ at ≤ 40 % width.
+
+## D-FRAME-PROOF-1 (Owner, 2026-11-21 ~15:25 (chat); blink proof method) (recorded 2026-11-21T18:42:27.000Z by JF027-D-23c-R2 step 0b)
+
+- Source: the Owner's message in the D-23c-R2 implementer session, verbatim:
+  > Owner evidence: a 30 fps phone screen recording of the blink is at C:\Users\[user]\Videos\Bildschirmaufzeichnungen\, 15:19 (copy it into the evidence folder; no PII). Frame analysis shows two blinks: (1) feed — the poster is removed and a flat grey placeholder shows for 1–3 frames before the video's first frame; (2) reels open — ~0.3 s of flat background with no media before the video. Rule D-FRAME-PROOF-1: prove item 2 with in-app timestamps (poster hidden only at the player's first frame; log [MEDIA_SWAP], stripped from production) AND a host-side 30 fps capture of the emulator window (ffmpeg gdigrab / Game Bar), not 10 fps screencap bursts. The 10 fps bursts cannot see 1–3 frame blinks.
+
+## D-OWNER-EVIDENCE-2 (Owner, 2026-11-21 ~18:15 (chat); reels shrink + black fill) (recorded 2026-11-21T18:42:27.000Z by JF027-D-23c-R2 step 0b)
+
+- Source: the Owner's message in the D-23c-R2 implementer session, verbatim:
+  > Owner evidence 2 (30 fps recording, 17:12): on arriving at a reel the still is drawn in a larger (cover-like) box, then the video player mounts in a narrower contain box → visible shrink; at the same moment the blur fill drops to black for ~3 frames. Fix: still and player share one media box computed from the server's width/height before the player loads (never resized after), and the BlurFill is a persistent sibling layer that does not remount when the player mounts. Prove with the D-FRAME-PROOF-1 host-side 30 fps capture: 0 size change and 0 black frames across 10 reel arrivals per API.
+
+## D-OWNER-EVIDENCE-3 (Owner, 2026-11-21 ~18:47 (chat); re-open box + black) (recorded 2026-11-21T18:42:27.000Z by JF027-D-23c-R2 step 0b)
+
+- Source: the Owner's message in the D-23c-R2 implementer session, verbatim:
+  > Owner evidence 3 (30 fps, 18:45): on the SECOND reels open of the same Event the stage opens on a black background (fill arrives ~100 ms late) and the video box is narrower than on the first open (first open: full width; second: smaller box with wide fill). The media box must come from one source only (server width/height of the media; fall back to the still's intrinsic size only if absent) and be identical on every open; the BlurFill must come from cache on re-open (no regeneration, no black). Prove with 5 open/close cycles of the same Event per API on the 30 fps host capture: identical box on all 5, 0 black frames.
+
+## D-REELS-BOX-1 (Owner, 2026-11-21 ~18:50 (chat); the reels media box) (recorded 2026-11-21T18:42:27.000Z by JF027-D-23c-R2 step 0b)
+
+- Source: the Owner's message in the D-23c-R2 implementer session, verbatim:
+  > Owner rule D-REELS-BOX-1: when entering reels the media box is computed ONCE (largest contain box for the media's aspect inside the 9:16 stage, aspect from server width/height, else the still's intrinsic size) and never changes afterwards — the still and the player draw into that same box; no second resize/narrowing when the player mounts. Prove on the 30 fps host capture: box edges identical from the first frame to playback on 10 arrivals per API.

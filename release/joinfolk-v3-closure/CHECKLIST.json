@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-21T01:48:43.000Z",
+  "updated_at": "2026-11-21T18:44:09.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -35991,6 +35991,13 @@
           "status": "OPEN",
           "reason": "JF027-D-23c-R1: repair after REVIEW-166 (D-R166-RATINGS; the brief's rulings D-JOIN-VERB-1 / D-EVENT-DETAIL-COVER-1 / D-TASK-LIST-UI-1 / D-REELS-HEADER-1; D-FAILS-BEFORE-1/-2; D-LAUNCH-43-1), d12-mobile d23c d6df5619 (fe451b7 + 17 commits for a budget of 12 - DV-D23CR1-1, not pushed; 0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger; remote staging 217d, no local stack). Proof (counted once): items REVIEW-166 P2 x7 + P3 x3 fixed (reels drag-down close, 9:16 stage + blurred copy, one image request per still, 1:1 crop + pinch, live list state, Personel @handle + Davet gönderildi + pending, <= 50 rows incl. photos; swipe 40 dp / 300 ms, window pre-signed, reels header per D-REELS-HEADER-1); P4: R166-12, R166-14 fixed, the rest recorded; D-JOIN-VERB-1, D-EVENT-DETAIL-COVER-1, D-TASK-LIST-UI-1; fails-before 13 / 13 by AssertionError on fe451b7 (0 module-missing, 0 TypeError; proof/FAILSBEFORE_D23CR1.txt); device rows API 31 SwiftShader light + API 36 host GPU dark, TR: drag-down close 10 / 10 per API on d6df561; swipes 20 / 20 API 36 quiet (40 dp / 250 ms); HAR API 31: every image object <= 1 request per launch, 0 signing per swipe; crop 1:1 on 3 pushed images; list title / Listeyi ata live; Personel invite + pending; Join / cover / list screenshots light + dark; regression launcher 2 / 2, cold push -> Görevlerim, dark 0 light frames x 2, viewer x 6 0 empty frames, video once per launch; suite 1905 / 1905 (fe451b7 1892), tsc 0; ESLint per-file growth 0 (45 files); locales 4 / 4 x 6411 keys (+21 d23cr1), 0 missing; bundle production mode: test-aid 0, [VIEWER_READY] 0, secrets 0; diff 32 / 4 literals (= D-23c). captures fully blurred, 829 raw frames deleted, HAR JWT / p= scrubbed; rig off (proxy null, CA absent, adbd 2000, mitmdump 0); signed out on both; emulators and adb stopped, 0 processes. Final APK C:/jfb/apk_d23cr1_d6df561.apk (sha256 86ff199cbfae9b8f67d9f2912c493c7069f8c0aa8d96140900663f995a555e1b; staging, arm64-v8a + x86_64, with google-services.json; C:/jfb/LATEST_APK.txt). 11 declared deviations, OQ-D23CR1-1..12. New node D +d-23c-r1, IMPLEMENTED · D-23c-R1 (repair after REVIEW-166: P2 x7 + P3 x3 + P4 <= 10 lines; D-JOIN-VERB-1, D-EVENT-DETAIL-COVER-1, D-TASK-LIST-UI-1, D-REELS-HEADER-1) on remote staging 217d · awaiting REVIEW-166-R1, pointer REVIEW-166-R1; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d).",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23c-r1-20261121/TASK_RECORD_JF027_D_23C_R1.md"
+        },
+        {
+          "at": "2026-11-21T18:44:09.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-D-23c-R2: repair after REVIEW-166-R1 + DEVICE-CHECK-3 (D-R166R1-RATINGS; the brief's rulings D-PERF-TARGET-2 / D-CREATE-MEDIA-2 / D-TASKS-SIDES-2 / D-EMPTY-STATE-1 / D-CHIP-ROW-2 / D-BOARD-CARD-1 / D-TITLE-FIT-1; the Owner's mid-packet D-FRAME-PROOF-1 / D-REELS-BOX-1; D-FAILS-BEFORE-1/-2; D-LAUNCH-43-1), d12-mobile d23c bfe5cf35 (d6df561 + 17 commits for a budget of 16 - DV-D23CR2-1, not pushed; 0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger; remote staging 217d, no local stack). Proof (counted once): items R166R1-02 (P1-grade) cause found by ANR trace (Glide's single disk-cache thread deadlocked in RenderScript.releaseAllContexts via expo-image blurRadius) and fixed (no runtime blur; pre-rendered blurhash fill); R166R1-01 / D-PERF-TARGET-2 / F-DC3-8 (3 pages, poster-first sticky still, one box per D-REELS-BOX-1, persistent fill with the hash's average colour); R166R1-03 cause removed (HAR not rerun, DV-D23CR2-3); R166R1-04 sized hero + chain (the Göl gezisi poster object is black on staging, OQ-D23CR2-6); P3: header-band close 10 / 10 API 36, closing keeps the poster, video cache OQ-D23CR2-2; DC3 F-DC3-1 / -3 / -4 / -5 / -6 / -7 / -9 / -10; D-TASKS-SIDES-2 (+ leak test), D-BOARD-CARD-1, D-CHIP-ROW-2, D-EMPTY-STATE-1, D-TITLE-FIT-1; D-CREATE-MEDIA-2 one-frame Kapak (on-device compression / trimmer OFF, OQ-D23CR2-4); P4 R166R1-09 / -10 fixed; fails-before 21 / 21 by AssertionError on d6df561 (0 module-missing, 0 TypeError; proof/FAILSBEFORE_D23CR2.txt); device rows API 31 SwiftShader + API 36 host GPU, TR: 60 reels cycles API 31 after the fix (images drawn, Glide disk thread idle, 0 RenderScript); host-side 30 fps captures (ddagrab) per D-FRAME-PROOF-1 + [MEDIA_SWAP]: 5 same-Event opens + 7 arrivals per API, box identical, 0 black-fill frames (Göl gezisi black poster excepted on API 36); header-band close 10 / 10 API 36; DC3 rows on API 36; titles TR / DE / ES / EN at 360 dp; chips 30 fps capture; dark launch 0 light frames (1 run); perf API 36 direction p95 31 ms; suite 1923 / 1923, tsc 0; ESLint per-file growth 0 (64 files, warnings 154 = base 154); locales 4 / 4 x 6422 keys (+11 d23cr2); bundle production unchanged in kind: secrets 0, [MEDIA_SWAP] production 0, literal diff 33 / 4; no native module linked. signed out on API 31, API 36 read-only AVD exited (no session kept); emulators killed, adb stopped, 0 processes; PII 251 images blurred, raw videos deleted, text scrubbed. Final APK C:/jfb/apk_d23cr2_bfe5cf3.apk (sha256 212feb3096b0d6a932487cd002434f16220c874518613dd69b5fa59c940025c2; staging, arm64-v8a + x86_64, with google-services.json; C:/jfb/LATEST_APK.txt). 8 declared deviations, OQ-D23CR2-1..7. New node D +d-23c-r2, IMPLEMENTED · D-23c-R2 (repair after REVIEW-166-R1 + DEVICE-CHECK-3: R166R1-02 cause fixed, P2 / P3 / DC3 rows, D-PERF-TARGET-2, D-CREATE-MEDIA-2 (on-device compression OFF, OQ-D23CR2-4), D-TASKS-SIDES-2, D-EMPTY-STATE-1, D-CHIP-ROW-2, D-BOARD-CARD-1, D-TITLE-FIT-1, D-FRAME-PROOF-1, D-REELS-BOX-1) on remote staging 217d · awaiting REVIEW-166-R2 + DEVICE-CHECK-4, pointer REVIEW-166-R2 (+ DEVICE-CHECK-4); every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d).",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23c-r2-20261121/TASK_RECORD_JF027_D_23C_R2.md"
         }
       ],
       "execution_subgates": [
@@ -85181,6 +85188,80 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23c-r1-20261121/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "review": "D-23c-R1 -> REVIEW-166-R1",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
+      },
+      "d_23c_r2_20261121_d_23c_r2": {
+        "at": "2026-11-21T18:44:09.000Z",
+        "date": "2026-11-21",
+        "packet": "JF027-D-23c-R2 (D track, implementer, Mobile; repair after REVIEW-166-R1 + DEVICE-CHECK-3, build-43 gate)",
+        "node": "D +d-23c-r2",
+        "status": "IMPLEMENTED · D-23c-R2 (repair after REVIEW-166-R1 + DEVICE-CHECK-3: R166R1-02 cause fixed, P2 / P3 / DC3 rows, D-PERF-TARGET-2, D-CREATE-MEDIA-2 (on-device compression OFF, OQ-D23CR2-4), D-TASKS-SIDES-2, D-EMPTY-STATE-1, D-CHIP-ROW-2, D-BOARD-CARD-1, D-TITLE-FIT-1, D-FRAME-PROOF-1, D-REELS-BOX-1) on remote staging 217d · awaiting REVIEW-166-R2 + DEVICE-CHECK-4",
+        "pointer": "REVIEW-166-R2",
+        "implementer": "0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger",
+        "brief": "C:/dev/jf-briefs/D-23c-R2.md (sha256 367EF1C9AC2EF99509AA78E6C7F359F5E353468A1EE1F80EE374A06378B27C47)",
+        "rulings": "D-UNATTENDED-1; step 0 (D-R166R1-RATINGS, D-PERF-TARGET-2, D-CREATE-MEDIA-2, D-TASKS-SIDES-2, D-EMPTY-STATE-1, D-CHIP-ROW-2, D-BOARD-CARD-1, D-TITLE-FIT-1 in DECISIONS.md, 2026-11-21T13:33:35Z) + step 0b (the Owner mid-packet D-FRAME-PROOF-1, evidence 2 / 3, D-REELS-BOX-1, 2026-11-21T18:42:27Z); D-LAUNCH-43-1; D-DEVICE-GPU-1/-2; D-STACK-SECRETS-1; D-FIXTURE-1; D-EVIDENCE-PII-2; D-FAILS-BEFORE-1/-2; D-LEDGER-SERIAL-1; D-APK-PATH-1",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d23c",
+          "base": "d6df561 (D-23c-R1 head, REVIEW-166-R1 REPAIR_REQUIRED)",
+          "head": "bfe5cf35432289e62ed6d37b5942ff846f8ae4bf",
+          "commits": [
+            "D23CR2-IMAGES 72f79d86e633bc27626f03da2eb72c2da1e47974",
+            "D23CR2-NOBLINK 74e75c038dbd247c9af03a762ed105c506b70d10",
+            "D23CR2-B36-SWAP a1b930e88d1c6c53bc1f412c1eebf7485082cf0c",
+            "D23CR2-B36-CLOSE b835a77e9cfb1c3598fd2c94b4d12c288e7a199d",
+            "D23CR2-HERO 4f333b4c67de9db871bd0d38f78744dbc9d2dabe",
+            "D23CR2-DC3-FEED-MSG 91d34bb9e73f4a4ef035ebf2b047ea81bf131b7f",
+            "D23CR2-TASKS-SIDES 10144e9d196017d859de50feb18d590f90c3cd9f",
+            "D23CR2-CREATE-MEDIA 590463715c7673e1a3101d5c1a101977a4b6d047",
+            "D23CR2-TABSWIPE 187c1a8875c18c7badc81b5d559cbd75676333df",
+            "D23CR2-CREATE-MEDIA-OFF 7a71b8d616cabbea787b11fe9e4365ec78484913",
+            "D23CR2-P4 3235293971a80f9fd7abc29022e04937ccd320a5",
+            "D23CR2-LINT b0185b0d0dd2e21c90eba3d350635bcf2ef48c0b",
+            "D23CR2-ONE-BOX 7683c9bff097a1ef1d1db3b6121a184492a5c5f1",
+            "D23CR2-COVER-FRAME 15d839bc26bf914c21287b012c65d5067d48fae5",
+            "D23CR2-REELS-BOX-1 4f2ef368184ea3c17f01d47d7270352ecb1bff50",
+            "D23CR2-LINT-2 fff54ae3ba4ec3691b4449e4e6d547cd9695847c",
+            "D23CR2-B36-BOXFIT bfe5cf35432289e62ed6d37b5942ff846f8ae4bf"
+          ],
+          "budget": "17 of 16 (+1 under D-UNATTENDED-1, DV-D23CR2-1)",
+          "pushed": false,
+          "history_rewrite": "none",
+          "final_apk": "C:/jfb/apk_d23cr2_bfe5cf3.apk (sha256 212feb3096b0d6a932487cd002434f16220c874518613dd69b5fa59c940025c2; staging, arm64-v8a + x86_64, with google-services.json; C:/jfb/LATEST_APK.txt)"
+        },
+        "platform": "none changed (remote staging 217d, the test Host by name; no staging write by the session beyond the test Host's sign-ins; create-flow drafts kept local on the emulator and deleted by the app's Sil; nothing published, followed, listed or invited; no production target; production never targeted)",
+        "proof": {
+          "items": "R166R1-02 (P1-grade) cause found by ANR trace (Glide's single disk-cache thread deadlocked in RenderScript.releaseAllContexts via expo-image blurRadius) and fixed (no runtime blur; pre-rendered blurhash fill); R166R1-01 / D-PERF-TARGET-2 / F-DC3-8 (3 pages, poster-first sticky still, one box per D-REELS-BOX-1, persistent fill with the hash's average colour); R166R1-03 cause removed (HAR not rerun, DV-D23CR2-3); R166R1-04 sized hero + chain (the Göl gezisi poster object is black on staging, OQ-D23CR2-6); P3: header-band close 10 / 10 API 36, closing keeps the poster, video cache OQ-D23CR2-2; DC3 F-DC3-1 / -3 / -4 / -5 / -6 / -7 / -9 / -10; D-TASKS-SIDES-2 (+ leak test), D-BOARD-CARD-1, D-CHIP-ROW-2, D-EMPTY-STATE-1, D-TITLE-FIT-1; D-CREATE-MEDIA-2 one-frame Kapak (on-device compression / trimmer OFF, OQ-D23CR2-4); P4 R166R1-09 / -10 fixed",
+          "fails_before": "21 / 21 by AssertionError on d6df561 (0 module-missing, 0 TypeError; proof/FAILSBEFORE_D23CR2.txt)",
+          "device_rows": "API 31 SwiftShader + API 36 host GPU, TR: 60 reels cycles API 31 after the fix (images drawn, Glide disk thread idle, 0 RenderScript); host-side 30 fps captures (ddagrab) per D-FRAME-PROOF-1 + [MEDIA_SWAP]: 5 same-Event opens + 7 arrivals per API, box identical, 0 black-fill frames (Göl gezisi black poster excepted on API 36); header-band close 10 / 10 API 36; DC3 rows on API 36; titles TR / DE / ES / EN at 360 dp; chips 30 fps capture; dark launch 0 light frames (1 run); perf API 36 direction p95 31 ms",
+          "suite": "1923 / 1923, tsc 0",
+          "eslint": "per-file growth 0 (64 files, warnings 154 = base 154)",
+          "locales": "4 / 4 x 6422 keys (+11 d23cr2)",
+          "bundle": "production unchanged in kind: secrets 0, [MEDIA_SWAP] production 0, literal diff 33 / 4; no native module linked",
+          "cleanup": "signed out on API 31, API 36 read-only AVD exited (no session kept); emulators killed, adb stopped, 0 processes; PII 251 images blurred, raw videos deleted, text scrubbed",
+          "limitations": "emulator-class measurements; D-PERF-TARGET-2 numbers belong to DEVICE-CHECK-4 (Redmi 10C); API 36 froze / exited 4 times",
+          "oq_summary": "blur derivative 218, video rendition pin, list needs one item, on-device compression off, no video width / height on 217d, black Göl gezisi poster object, no organizer card / scanner role on staging"
+        },
+        "dependencies_added": "none",
+        "open_questions": [
+          "OQ-D23CR2-1",
+          "OQ-D23CR2-2",
+          "OQ-D23CR2-3",
+          "OQ-D23CR2-4",
+          "OQ-D23CR2-5",
+          "OQ-D23CR2-6",
+          "OQ-D23CR2-7"
+        ],
+        "declared_deviations": 8,
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23c-r2-20261121/TASK_RECORD_JF027_D_23C_R2.md",
+        "record_sha256": "999094473CB8797719710231515776BD7AFA2038656DD00C189BB7C390A527D4",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23c-r2-20261121/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "D-23c-R2 -> REVIEW-166-R2 (+ DEVICE-CHECK-4)",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -171385,6 +171466,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-23c-R1 brief; 0 sub-agents)",
       "reason": "JF027-D-23c-R1: repair after REVIEW-166 (D-R166-RATINGS; the brief's rulings D-JOIN-VERB-1 / D-EVENT-DETAIL-COVER-1 / D-TASK-LIST-UI-1 / D-REELS-HEADER-1; D-FAILS-BEFORE-1/-2; D-LAUNCH-43-1), d12-mobile d23c d6df5619 (fe451b7 + 17 commits for a budget of 12 - DV-D23CR1-1, not pushed; 0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger; remote staging 217d, no local stack). Proof (counted once): items REVIEW-166 P2 x7 + P3 x3 fixed (reels drag-down close, 9:16 stage + blurred copy, one image request per still, 1:1 crop + pinch, live list state, Personel @handle + Davet gönderildi + pending, <= 50 rows incl. photos; swipe 40 dp / 300 ms, window pre-signed, reels header per D-REELS-HEADER-1); P4: R166-12, R166-14 fixed, the rest recorded; D-JOIN-VERB-1, D-EVENT-DETAIL-COVER-1, D-TASK-LIST-UI-1; fails-before 13 / 13 by AssertionError on fe451b7 (0 module-missing, 0 TypeError; proof/FAILSBEFORE_D23CR1.txt); device rows API 31 SwiftShader light + API 36 host GPU dark, TR: drag-down close 10 / 10 per API on d6df561; swipes 20 / 20 API 36 quiet (40 dp / 250 ms); HAR API 31: every image object <= 1 request per launch, 0 signing per swipe; crop 1:1 on 3 pushed images; list title / Listeyi ata live; Personel invite + pending; Join / cover / list screenshots light + dark; regression launcher 2 / 2, cold push -> Görevlerim, dark 0 light frames x 2, viewer x 6 0 empty frames, video once per launch; suite 1905 / 1905 (fe451b7 1892), tsc 0; ESLint per-file growth 0 (45 files); locales 4 / 4 x 6411 keys (+21 d23cr1), 0 missing; bundle production mode: test-aid 0, [VIEWER_READY] 0, secrets 0; diff 32 / 4 literals (= D-23c). captures fully blurred, 829 raw frames deleted, HAR JWT / p= scrubbed; rig off (proxy null, CA absent, adbd 2000, mitmdump 0); signed out on both; emulators and adb stopped, 0 processes. Final APK C:/jfb/apk_d23cr1_d6df561.apk (sha256 86ff199cbfae9b8f67d9f2912c493c7069f8c0aa8d96140900663f995a555e1b; staging, arm64-v8a + x86_64, with google-services.json; C:/jfb/LATEST_APK.txt). 11 declared deviations, OQ-D23CR1-1..12. New node D +d-23c-r1, IMPLEMENTED · D-23c-R1 (repair after REVIEW-166: P2 x7 + P3 x3 + P4 <= 10 lines; D-JOIN-VERB-1, D-EVENT-DETAIL-COVER-1, D-TASK-LIST-UI-1, D-REELS-HEADER-1) on remote staging 217d · awaiting REVIEW-166-R1, pointer REVIEW-166-R1; every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)."
+    },
+    {
+      "at": "2026-11-21T18:44:09.000Z",
+      "kind": "JF027_D23C_R2_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (D-23c-R2 brief; 0 sub-agents)",
+      "reason": "JF027-D-23c-R2: repair after REVIEW-166-R1 + DEVICE-CHECK-3 (D-R166R1-RATINGS; the brief's rulings D-PERF-TARGET-2 / D-CREATE-MEDIA-2 / D-TASKS-SIDES-2 / D-EMPTY-STATE-1 / D-CHIP-ROW-2 / D-BOARD-CARD-1 / D-TITLE-FIT-1; the Owner's mid-packet D-FRAME-PROOF-1 / D-REELS-BOX-1; D-FAILS-BEFORE-1/-2; D-LAUNCH-43-1), d12-mobile d23c bfe5cf35 (d6df561 + 17 commits for a budget of 16 - DV-D23CR2-1, not pushed; 0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger; remote staging 217d, no local stack). Proof (counted once): items R166R1-02 (P1-grade) cause found by ANR trace (Glide's single disk-cache thread deadlocked in RenderScript.releaseAllContexts via expo-image blurRadius) and fixed (no runtime blur; pre-rendered blurhash fill); R166R1-01 / D-PERF-TARGET-2 / F-DC3-8 (3 pages, poster-first sticky still, one box per D-REELS-BOX-1, persistent fill with the hash's average colour); R166R1-03 cause removed (HAR not rerun, DV-D23CR2-3); R166R1-04 sized hero + chain (the Göl gezisi poster object is black on staging, OQ-D23CR2-6); P3: header-band close 10 / 10 API 36, closing keeps the poster, video cache OQ-D23CR2-2; DC3 F-DC3-1 / -3 / -4 / -5 / -6 / -7 / -9 / -10; D-TASKS-SIDES-2 (+ leak test), D-BOARD-CARD-1, D-CHIP-ROW-2, D-EMPTY-STATE-1, D-TITLE-FIT-1; D-CREATE-MEDIA-2 one-frame Kapak (on-device compression / trimmer OFF, OQ-D23CR2-4); P4 R166R1-09 / -10 fixed; fails-before 21 / 21 by AssertionError on d6df561 (0 module-missing, 0 TypeError; proof/FAILSBEFORE_D23CR2.txt); device rows API 31 SwiftShader + API 36 host GPU, TR: 60 reels cycles API 31 after the fix (images drawn, Glide disk thread idle, 0 RenderScript); host-side 30 fps captures (ddagrab) per D-FRAME-PROOF-1 + [MEDIA_SWAP]: 5 same-Event opens + 7 arrivals per API, box identical, 0 black-fill frames (Göl gezisi black poster excepted on API 36); header-band close 10 / 10 API 36; DC3 rows on API 36; titles TR / DE / ES / EN at 360 dp; chips 30 fps capture; dark launch 0 light frames (1 run); perf API 36 direction p95 31 ms; suite 1923 / 1923, tsc 0; ESLint per-file growth 0 (64 files, warnings 154 = base 154); locales 4 / 4 x 6422 keys (+11 d23cr2); bundle production unchanged in kind: secrets 0, [MEDIA_SWAP] production 0, literal diff 33 / 4; no native module linked. signed out on API 31, API 36 read-only AVD exited (no session kept); emulators killed, adb stopped, 0 processes; PII 251 images blurred, raw videos deleted, text scrubbed. Final APK C:/jfb/apk_d23cr2_bfe5cf3.apk (sha256 212feb3096b0d6a932487cd002434f16220c874518613dd69b5fa59c940025c2; staging, arm64-v8a + x86_64, with google-services.json; C:/jfb/LATEST_APK.txt). 8 declared deviations, OQ-D23CR2-1..7. New node D +d-23c-r2, IMPLEMENTED · D-23c-R2 (repair after REVIEW-166-R1 + DEVICE-CHECK-3: R166R1-02 cause fixed, P2 / P3 / DC3 rows, D-PERF-TARGET-2, D-CREATE-MEDIA-2 (on-device compression OFF, OQ-D23CR2-4), D-TASKS-SIDES-2, D-EMPTY-STATE-1, D-CHIP-ROW-2, D-BOARD-CARD-1, D-TITLE-FIT-1, D-FRAME-PROOF-1, D-REELS-BOX-1) on remote staging 217d · awaiting REVIEW-166-R2 + DEVICE-CHECK-4, pointer REVIEW-166-R2 (+ DEVICE-CHECK-4); every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)."
     }
   ],
   "delegated_decision_policy": {
@@ -309243,6 +309334,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "D-23c-R1 implemented (d12-mobile d23c d6df5619; IMPLEMENTED · D-23c-R1 (repair after REVIEW-166: P2 x7 + P3 x3 + P4 <= 10 lines; D-JOIN-VERB-1, D-EVENT-DETAIL-COVER-1, D-TASK-LIST-UI-1, D-REELS-HEADER-1) on remote staging 217d · awaiting REVIEW-166-R1; node pointer REVIEW-166-R1); execution checkpoint, track pointers and every other node unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23c-r1-20261121/TASK_RECORD_JF027_D_23C_R1.md"
+    },
+    {
+      "at": "2026-11-21T18:44:09.000Z",
+      "previous": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+      "current": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-23c-R2 implemented (d12-mobile d23c bfe5cf35; IMPLEMENTED · D-23c-R2 (repair after REVIEW-166-R1 + DEVICE-CHECK-3: R166R1-02 cause fixed, P2 / P3 / DC3 rows, D-PERF-TARGET-2, D-CREATE-MEDIA-2 (on-device compression OFF, OQ-D23CR2-4), D-TASKS-SIDES-2, D-EMPTY-STATE-1, D-CHIP-ROW-2, D-BOARD-CARD-1, D-TITLE-FIT-1, D-FRAME-PROOF-1, D-REELS-BOX-1) on remote staging 217d · awaiting REVIEW-166-R2 + DEVICE-CHECK-4; node pointer REVIEW-166-R2); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23c-r2-20261121/TASK_RECORD_JF027_D_23C_R2.md"
     }
   ],
   "next_checkpoint": {
@@ -328755,5 +328854,6 @@
   "updated_at_before_20261120_d_23b_r4": "2026-11-19T23:58:27.000Z",
   "updated_at_before_20261120_build_42": "2026-11-20T11:57:21.000Z",
   "updated_at_before_20261120_d_23c": "2026-11-20T16:24:29.000Z",
-  "updated_at_before_20261121_d_23c_r1": "2026-11-20T19:35:57.000Z"
+  "updated_at_before_20261121_d_23c_r1": "2026-11-20T19:35:57.000Z",
+  "updated_at_before_20261121_d_23c_r2": "2026-11-21T01:48:43.000Z"
 }
