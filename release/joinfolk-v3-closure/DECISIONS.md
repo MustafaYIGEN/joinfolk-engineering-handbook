@@ -10827,3 +10827,28 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
 
 - Source: the Owner's message in the D-23c session, verbatim:
   > Owner addition to stage A (small, recorded as a mid-packet change): (1) the CostsCard on personal Event detail is hidden when the Event has no cost items (no "Toplam €0,00" card); (2) the receipt link reads receipt_path (server field), not receipt_url. Fails-before by assertion; same budget.
+
+## D-R166-RATINGS (Owner, 2026-11-21 08:00; REVIEW-166 ratings) (recorded 2026-11-20T22:17:38.000Z by JF027-D-23c-R1 step 0)
+
+- Source: the D-23c-R1 brief `C:\dev\jf-briefs\D-23c-R1.md` (SHA-256 D0DAD6ED6C49DD5B1143370BE03EEEE407FD27B7B9EAB9DAB6151F019281F914), verbatim:
+  > **D-R166-RATINGS (Owner, 2026-11-21 08:00)** — R166 P2 ×7 and P3 ×3 accepted, all fixed here; P4 ×9 → fixed if ≤ 10 lines, else OQ. The reviewer's three empty task lists on `e09fbe31` → OPS-STAGING-HYGIENE-2 (no grant to delete from the app). Feed paging proven in the test runner is accepted (no fixture publishing that pushes to the Owner's phone).
+
+## D-JOIN-VERB-1 (Owner, 2026-11-20 21:17; primary Event CTA "Join") (recorded 2026-11-20T22:17:38.000Z by JF027-D-23c-R1 step 0)
+
+- Source: the D-23c-R1 brief `C:\dev\jf-briefs\D-23c-R1.md` (SHA-256 D0DAD6ED6C49DD5B1143370BE03EEEE407FD27B7B9EAB9DAB6151F019281F914), verbatim:
+  > **D-JOIN-VERB-1 (Owner, 2026-11-20 21:17)** — the primary Event CTA is **"Join"** in all four locales (paid: "Join · 15 €"; after joining: **"Joined"** ✓); Host view keeps the local "Yönet"; accessibility label stays local ("Etkinliğe katıl"); capacity/error copy updated ("Join kapalı — katılım sınırına ulaşıldı"; CAPACITY_REACHED copy keeps its sentence with "Join"); **reservation flows unchanged** ("Rezerve et" and locals). Applies to feed cards, reels CTA, Event detail bottom bar, People/Katılanlar sheets' buttons.
+
+## D-EVENT-DETAIL-COVER-1 (Owner, 2026-11-20 21:35; Event detail static cover) (recorded 2026-11-20T22:17:38.000Z by JF027-D-23c-R1 step 0)
+
+- Source: the D-23c-R1 brief `C:\dev\jf-briefs\D-23c-R1.md` (SHA-256 D0DAD6ED6C49DD5B1143370BE03EEEE407FD27B7B9EAB9DAB6151F019281F914), verbatim:
+  > **D-EVENT-DETAIL-COVER-1 (Owner, 2026-11-20 21:35)** — Event detail shows a **static cover** only (poster; if none, the video's chosen/first frame); **no play or sound control on the cover**; tap → full screen (reels mode plays there); like = overlay pill on the cover's bottom-right (heart + count, translucent); category chips start 8 dp under the cover (no gap row); then title, date · time · place, Host row; bottom bar: ticket count · Join · fiyat / Joined · "Bileti göster" when the user holds a ticket.
+
+## D-TASK-LIST-UI-1 (Owner, 2026-11-20 21:55; dense soft task lists) (recorded 2026-11-20T22:17:38.000Z by JF027-D-23c-R1 step 0)
+
+- Source: the D-23c-R1 brief `C:\dev\jf-briefs\D-23c-R1.md` (SHA-256 D0DAD6ED6C49DD5B1143370BE03EEEE407FD27B7B9EAB9DAB6151F019281F914), verbatim:
+  > **D-TASK-LIST-UI-1 (Owner, 2026-11-20 21:55)** — task lists are dense and soft: rows 44 dp, 2 dp apart, one soft surface with hairlines (no form-field boxes); round check, done = strikethrough + faded; list header 32 dp: title · n/m · thin progress line · ⋯ (Listeyi ata, Yeniden adlandır, Sil); groups 16 dp apart; the big "Görev ekle" field at the top is removed — adding is the light "+ Görev" row at a list's end (Enter adds, focus stays for the next) and "+ Liste" at the card's end; assignee 24 dp avatar at the row's right, "Al" one tap; the top "0/6 · %0" becomes one thin progress bar + "0/6".
+
+## D-REELS-HEADER-1 (Owner, 2026-11-21 08:00; reels header per FEED-REELS-KROKI) (recorded 2026-11-20T22:17:38.000Z by JF027-D-23c-R1 step 0)
+
+- Source: the D-23c-R1 brief `C:\dev\jf-briefs\D-23c-R1.md` (SHA-256 D0DAD6ED6C49DD5B1143370BE03EEEE407FD27B7B9EAB9DAB6151F019281F914), verbatim:
+  > **D-REELS-HEADER-1 (Owner, 2026-11-21 08:00)** — reels header per FEED-REELS-KROKI: host avatar · name · "Takip et/Takip ediliyor" at top-left, ✕ at top-right; the info block bottom-left (title, date · place, price · "n kişi katılıyor"), CTA Join / Detay, right rail like · comment · share · remind.
