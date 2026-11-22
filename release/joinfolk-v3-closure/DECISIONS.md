@@ -11094,3 +11094,15 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
   >
   > PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d).
 - Applied by S-PW-R10a-1-R7 (fresh implementer session; Web worktree spw-web, branch spw-r10, from d566089 = 4e91f97 + 4, REVIEW-167-R3 REPAIR_REQUIRED; subagents 0; commit budget 4). Reading of the start rule at step 0 (D-MACHINE-IDLE-4 as restated by the brief): P9-R18 (Docker) may be running, which is fine; no emulator is expected; adb devices is checked before the walks and logged (empty at 2026-11-22T14:14:10Z). D-LAUNCH-WEB-1: S-PW-R10a-1 must be accepted by 27 Nov 18:00 to be the 1 Dec web head, otherwise d81e898 ships. D-LEDGER-SERIAL-1: this step-0 append is the only ledger write before the end of the packet. PRODUCTION NOT_APPLIED for migrations 121–217d.
+
+## D-218-SCOPE (Owner brief P9-R18, 2026-11-22; P9 track; recorded 2026-11-22T14:09:30.000Z by JF027-P9-R18 step 0)
+
+- Source: C:/dev/jf-briefs/P9-R18.md (SHA-256 54B876724B3C8C6D7E15551C93F3E96CC0F06309649414CEE7B985F0AEB4F5FC; copy in the task evidence JF-CLOSE-027/p9-r18-20261122/logs/), verbatim:
+  > # JF027-P9-R18 — Migration 218: the items carried from D-23b/D-23c, S-PW-R9f/R10a and the studies; additive only, 43-compatible
+  >
+  > Record at step 0: **D-218-SCOPE**.
+  >
+  > **D-218-SCOPE (Owner, 2026-11-22 15:10)** — (1) **Additive only**: no RPC signature changes, no column drops, no renamed keys; every existing call from mobile `0a2a90f` (build 43) and web `d566089` keeps working unchanged — the packet proves this with the replay (step 6). (2) Deprecations are **flags/comments + a new function**, never a drop; `manage_participant_v1` stays if either client references it (grep both clones; record). (3) Anything that needs a client change ships the server side now and the client side in d23d / R10b. (4) Items that cannot be made additive go to a listed **219 question**, not into 218. (5) Target: accepted by **24 Nov 20:00** so OPS-PROD-1 (25 Nov) applies 121–218; if not, OPS-PROD-1 applies 121–217d and 218 follows in OPS-PROD-2.
+
+- Applied by JF027-P9-R18 (fresh implementer session; Platform worktree p9-r10 from 82809a63; subagents 0; commit budget 10): migration 218 is a new file (217d not edited); additive only; items that cannot be made additive are listed as 219 questions. PRODUCTION NOT_APPLIED for migrations 121–217d.
+

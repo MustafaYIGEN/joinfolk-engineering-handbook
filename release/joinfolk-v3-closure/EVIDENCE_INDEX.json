@@ -89636,6 +89636,26 @@
         "staging only; PRODUCTION NOT_APPLIED for migrations 121-217d"
       ],
       "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R18-20261122",
+      "class": "TASK_RECORD+V4_CHAINS+STAGING_DUMP_REHEARSAL+BEHAVIOUR+CLIENT_REPLAY+LEAK_SWEEP+BATTERY+CONTRACTS+EDGE_TESTS+STAGING_METADATA_DIFF",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r18-20261122/TASK_RECORD_JF027_P9_R18.md",
+      "sha256": "FB648FA6B0FD3904DBDB3513011C48304570B85DE9FAE0B902CE37CCB1700B19",
+      "observed_at": "2026-11-22T16:04:38.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/proof_chain_r18.sh, proof_main_r18.sh, proof_battery_r18.sh, proof_contracts_r18.sh, hygiene_r18.sh, stg_meta_r18.sh (out/proof/)",
+      "exit_code": 0,
+      "scope": "JF027-P9-R18 (Platform p9-r10 39503192 = 82809a63 + 6 commits; migration 218 (the carried items, D-218-SCOPE), its manifest / runbook registration, the media-renditions Edge worker, the 218 suite and contract test, docs/P9_SERVER_CONTRACTS.md section 218, the earlier contract tests widened and 35 earlier suite rows made version-aware)",
+      "verdict": "IMPLEMENTED_AWAITING_REVIEW_168",
+      "files": {
+        "TASK_RECORD_JF027_P9_R18.md (final, all sections)": "FB648FA6B0FD3904DBDB3513011C48304570B85DE9FAE0B902CE37CCB1700B19",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_P9_R18.txt": "the bridge, kept in the evidence folder"
+      },
+      "limitations": "implementer self-check by a fresh implementer session (D-SESSION-ROLE-1; review 168 is another session); local disposable containers only (p9r18-db 127.0.0.1:59745, p9r18-chain 127.0.0.1:59746, fresh for the proof); staging read only (catalogue metadata); the replay synthesizes the arguments (the captures keep RPC names only); the Edge worker unit-tested with injected fetch / db (no storage service locally); no client changed (the binds are d23d / R10b); no live Stripe key; PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d)"
     }
   ],
   "source_references": [
@@ -90127,8 +90147,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R17_R3_IMPLEMENTED_REVIEW_161_R1_NEXT_P_82809a63",
-  "updated_at": "2026-11-22T15:36:35.000Z",
+  "execution_checkpoint": "JF027_P9_R18_IMPLEMENTED_REVIEW_168_NEXT_P_39503192",
+  "updated_at": "2026-11-22T16:04:38.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -90747,5 +90767,7 @@
   "updated_at_before_20261122_spwr10r5": "2026-11-22T07:11:38.000Z",
   "updated_at_before_20261122_build_43": "2026-11-22T07:31:08.000Z",
   "updated_at_before_20261122_spwr10r6": "2026-11-22T11:21:43.000Z",
-  "updated_at_before_20261122_spwr10r7": "2026-11-22T14:09:25.000Z"
+  "updated_at_before_20261122_spwr10r7": "2026-11-22T14:09:25.000Z",
+  "updated_at_before_20261122_p9r18": "2026-11-22T15:36:35.000Z",
+  "execution_checkpoint_before_20261122_p9r18": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63"
 }
