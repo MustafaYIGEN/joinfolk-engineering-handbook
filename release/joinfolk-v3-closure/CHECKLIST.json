@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-22T07:11:38.000Z",
+  "updated_at": "2026-11-22T07:31:08.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -36026,6 +36026,13 @@
           "status": "OPEN",
           "reason": "JF027-D-23c-R4: repair after REVIEW-166-R3 (D-R166R3-RATINGS; D-VIEWER-READY-2; D-TITLE-FIT-1; D-BOARD-CARD-1; D-THUMB-1; D-FRAME-PROOF-1; D-MACHINE-IDLE-4; D-FAILS-BEFORE-1/-2; D-LAUNCH-43-1), d12-mobile d23c 0a2a90f3 (6edecb9 + 4 commits for a budget of 4, not pushed; 0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger; remote staging 217d, no local stack). Proof (counted once): items R166R3-01 (P2) cause found (the overlay stays mounted between opens; a drag-close left fade 1 / pull h / closing true, so the next open drew its first frames at full opacity before its still) - both close paths now leave the rest state and the open waits for the media layer (D-VIEWER-READY-2) - 0 / 10 blur-only frames per path per API, order logged; R3 close re-proof 0 black card frames; R166R3-02 (P3) title full width 2 lines, chip on the date line (wraps below when it does not fit), place below - TR 1.0 / TR 1.3 / DE 1.3 at 360 dp; R166R3-03 (P4) one avatar render - own avatar 1 request per cold launch; fails-before 3 / 3 by AssertionError on 6edecb9 (0 module-missing, 0 TypeError; proof/FAILSBEFORE_D23CR4.txt); device rows final APK 0a2a90f, API 31 SwiftShader + API 36 host GPU (two freezes; final drag run on a SwiftShader reboot), host 30 fps ddagrab + [MEDIA_SWAP] (D-FRAME-PROOF-1): reopen after drag 0 / 10 and after back 0 / 10 per API (own detector validated on the 6edecb9 app: 3 / 4 flagged); close re-proof 0 black; card 360 dp TR 1.0 / 1.3, DE 1.3 + 393 dp (API 31); HAR API 31 3 cold launches own avatar 1 request; regression: launcher 2 / 2, cold push event + task, dark launch x 2 0 light frames, viewer x 6 incl. f8821ba1 0 ground frames, video 6 requests / 0 repeats, reels box x 5 identical, chips 0 px, per API; suite 1937 / 1937 at 0a2a90f (= 1934 at 6edecb9 + 3; the R3 record's 1931 corrected: its script missed theme/), tsc 0; ESLint per-file growth 0 (7 files); locales 4 / 4 x 6423 keys (no locale file changed); bundle production unchanged in kind: secrets 0, [MEDIA_SWAP] / [VIEWER_READY] production 0, literal diff 33 / 4; no native module. signed out on API 31 and API 36; mitm rig off (proxy removed, CA unmounted, adbd unrooted); emulators killed, adb stopped, 0 processes; keep-awake process stopped (no power setting changed); PII 44 images blurred, 18 raw videos deleted, text scrubbed. Final APK C:/jfb/apk_d23cr4_0a2a90f.apk (sha256 d75e64e49efa6d4c1a68feed9bdd97affbd4f3b7c9acab9134d67e9cbaacf751; staging, arm64-v8a + x86_64, with google-services.json; C:/jfb/LATEST_APK.txt). 10 declared deviations, OQ-D23CR4-1..6. New node D +d-23c-r4, IMPLEMENTED · D-23c-R4 (repair after REVIEW-166-R3 per D-R166R3-RATINGS: R166R3-01 reels reopen after a drag-close - cause found and fixed, both close paths leave the rest state and the open waits for its media layer; R166R3-02 Görevliyim card title 2 lines, chip on the date line; R166R3-03 avatar one render) on remote staging 217d · awaiting REVIEW-166-R4 + DEVICE-CHECK-4, pointer REVIEW-166-R4 (+ DEVICE-CHECK-4 on this APK); every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d).",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23c-r4-20261122/TASK_RECORD_JF027_D_23C_R4.md"
+        },
+        {
+          "at": "2026-11-22T07:31:08.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "S-PW-R10a-1-R5 implemented (repair after REVIEW-167-R1: D-R167R1-RATINGS; Web spw-r10 4e91f976 = 05c010c6 + 2 commits of 4, not pushed; fresh session, no subagent; staging 217d): R167R1-01 P1 fixed: the category map is written inside the protected run of Bol / Yelpaze / Birlestir / the undo restore and awaited; a refused map write rolls the whole operation back, named 'Bilet turu yazilamadi -- islem geri alindi.'; ticket types deleted elsewhere are dropped before the write and named ('1 silinmis bilet turu atlanacak.'); R167R1-02 Birlestir asks first with counts; R167R1-03 the Yelpaze overlap is asked; R167R1-04 rollback copy + section 31 count 18; contract section 32. Step 0: D-R167R1-RATINGS, D-R10A1R5-SCOPE recorded. S-PW node IMPLEMENTED (S-PW-R10a-1-R5, awaiting review 167-R2), pointer REVIEW-167-R2; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217d.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r5-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R5.md"
         }
       ],
       "execution_subgates": [
@@ -56627,9 +56634,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4 +review-163-r3 +s-pw-r9e-accept +ops-web-9 +s-pw-r9f +review-165 +s-pw-r9f-r1 +review-165-r1 +s-pw-r9f-accept +ops-web-10 +s-pw-r10a-1-r3 +review-167 +s-pw-r10a-1-r4",
-        "status": "IMPLEMENTED (S-PW-R10a-1-R4, awaiting review 167-R1)",
-        "pointer": "REVIEW-167-R1",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4 +review-163-r3 +s-pw-r9e-accept +ops-web-9 +s-pw-r9f +review-165 +s-pw-r9f-r1 +review-165-r1 +s-pw-r9f-accept +ops-web-10 +s-pw-r10a-1-r3 +review-167 +s-pw-r10a-1-r4 +review-167-r1 +s-pw-r10a-1-r5",
+        "status": "IMPLEMENTED (S-PW-R10a-1-R5, awaiting review 167-R2)",
+        "pointer": "REVIEW-167-R2",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -58457,6 +58464,17 @@
           "record_sha256": "616D6C0756C978B8BCD3783871B2FBE499F08D5663CAA444C2A1CDCDA2129457",
           "next": "REVIEW-167-R1",
           "see": "spw_r10a1r4_20261122_spwr10r4"
+        },
+        "node_before_20261122_spwr10r5": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4 +review-163-r3 +s-pw-r9e-accept +ops-web-9 +s-pw-r9f +review-165 +s-pw-r9f-r1 +review-165-r1 +s-pw-r9f-accept +ops-web-10 +s-pw-r10a-1-r3 +review-167 +s-pw-r10a-1-r4 +review-167-r1",
+        "status_before_20261122_spwr10r5": "REVIEWED: REPAIR_REQUIRED (review 167-R1 of 05c010c: S-PW-R10a-1-R4 -> S-PW-R10a-1-R5)",
+        "pointer_before_20261122_spwr10r5": "S-PW-R10a-1-R5",
+        "implemented_in_spwr10r5_20261122_spwr10r5": {
+          "at": "2026-11-22T07:31:08.000Z",
+          "web_head": "4e91f9769dab9878c53434a538c0fdc33cd93343",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r5-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R5.md",
+          "record_sha256": "891550E71D3D1C198AC4065FA0A9D76061686A6BBA41960C9D2CDB493ACCB8CD",
+          "next": "REVIEW-167-R2",
+          "see": "spw_r10a1r5_20261122_spwr10r5"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -85598,6 +85616,71 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
+      },
+      "spw_r10a1r5_20261122_spwr10r5": {
+        "at": "2026-11-22T07:31:08.000Z",
+        "date": "2026-11-22",
+        "packet": "JF027-S-PW-R10a-1-R5 (S-PW track, Web: repair after REVIEW-167-R1 - the category map written inside the protected run of Bol / Yelpaze / Birlestir / undo with rollback, deleted ticket types dropped and named, Birlestir confirm with counts, Yelpaze overlap named, P4 records)",
+        "node": "+s-pw-r10a-1-r5",
+        "implementer": "one fresh AI session; subagents 0",
+        "brief": "C:/dev/jf-briefs/S-PW-R10a-1-R5.md (sha256 2F04F38324FA6638B53517C25CC611D667431CA6D0A5F655A582714C3A1EA993)",
+        "inputs": {
+          "review": "review-167-r1-20261122 FINDINGS_167_R1.md + BRIDGE_REVIEW_167_R1.txt",
+          "record": "s-pw-r10a-1-r4-20261122 TASK_RECORD_JF027_S_PW_R10A_1_R4.md",
+          "briefs": "S-PW-R10a-1-R4.md (D-SEAT-ATTRS-1), S-PW-R10a-1-R5.md",
+          "rulings": "RULINGS-20261116.md (+ appends), contract sections 30 / 31, D-R167R1-RATINGS"
+        },
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/spw-web",
+          "branch": "spw-r10 (from 05c010c)",
+          "base": "05c010c6",
+          "head": "4e91f9769dab9878c53434a538c0fdc33cd93343",
+          "commits": [
+            "5aaf68b6c015c5f37a470cf93e66e9a0e002018e SPWR10R5-1-MAP-IN-RUN-MERGE-ASK-FAN-OVERLAP: JF027 S-PW-R10a-1-R5, the REVIEW-1",
+            "4e91f9769dab9878c53434a538c0fdc33cd93343 SPWR10R5-2-CONTRACT-32: JF027 S-PW-R10a-1-R5. docs/JF027-S-PW-R3-CLIENT-CONTRAC"
+          ],
+          "pushed": false,
+          "alias": "r10r5.joinfolk-dashboard-live.pages.dev (staging, kept for REVIEW-167-R2)"
+        },
+        "platform": "unchanged (staging 217d; no new RPC)",
+        "mobile": "unchanged",
+        "bridge": "head 4e91f97 = 05c010c + 2 of 4 | forced map-write failure x4 (Bol, Yelpaze, Birlestir, undo) = the exact pre-operation read-back + the named message, also after reload | natural trigger: the deleted type named in the question, split applied, 0 map refusals, 0 typeless moved seats (the 20 seats of the deleted type typeless, named; DEV-R10R5-2) | Birlestir confirm counts = own tally, Vazgec 0 diffs, undo / redo 0 diffs | overlap question on Yelpaze 4, Vazgec 0 diffs, a fan that fits asks nothing extra | regression 1 active / 0 empty reserves, readiness on 2 plans agrees, Lighthouse 89 vs 90 (delta -1) | tests 8 / 8 fails-before AssertionError, gate green",
+        "proof": {
+          "forced": "X-a Bol x6 refused: 0 diffs (+ reload); X-d undo refused once: = post-split, next undo = pre-split; X-c Birlestir refused once: 0 diffs; X-b Yelpaze 4 x6 refused: 0 diffs",
+          "natural": "R10A5 Gecici on Parter-1-1 row A, deleted via delete_event_ticket_product_v1, one-row Bol: question line '1 silinmis bilet turu atlanacak.', split applied, unmapped 20 = row A only, later paint accepted (ready 236)",
+          "merge": "4 kapali . 2 erisilebilir . 1 refakatci . 1 kisitli gorus . 240 bilet turlu . 2 rezerv = tally; relabelled 120",
+          "overlap": "Yelpaze 4 of Parter-1-2: '4 alt blok komsu blokla cakisiyor -- yine de uygula?'; Plan2 Yelpaze 3: no line",
+          "lighthouse": "head 89 / base 90, delta -1, pass",
+          "har": "2254 RPC / 44 names; retired 0, not allow-listed 0, production answered 0, tokens 0",
+          "tests": "r10r5-run 8 / 8 fail on 05c010c by AssertionError, 8 / 8 pass; node 699, vitest 1665 / 0 / 11, web 270 / 0 / 1"
+        },
+        "decisions_recorded": [
+          "D-R167R1-RATINGS",
+          "D-R10A1R5-SCOPE (step 0)"
+        ],
+        "p4": "section 31 count corrected 17 -> 18 in section 32; r10r5.rollback.map / .done in 4 locales (11 r10r5 keys); the generic 'Kaydedilemedi. Tekrar dene.' replaced on every rollback",
+        "open_questions": [
+          "OQ-SPWR10R5-1 (218) a map row of a deleted ticket type is kept by the server and its seats counted as mapped",
+          "OQ-SPWR10R4-1 / -2 carried",
+          "OQ-SPWR10R3-1 / -2 / -4 carried"
+        ],
+        "declared_deviations": [
+          "DEV-R10R5-1 reserve set with the editor's writers; undo / redo x2 ran on X-d, Birlestir and Yelpaze",
+          "DEV-R10R5-2 natural trigger: readiness moved by exactly the named seats of the deleted type",
+          "DEV-R10R5-3 Birlestir / undo forced with one refusal (their rollback must write the map once)",
+          "DEV-R10R5-4 walks on alias r10r5, Lighthouse base r10r5b",
+          "DEV-R10R5-5 the error line stays shown over the next passing undo"
+        ],
+        "pointer_note": "track and global pointers unchanged (D-LEDGER-POINTERS-1); the S-PW node carries its own pointer: REVIEW-167-R2",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r5-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R5.md",
+        "record_sha256": "891550E71D3D1C198AC4065FA0A9D76061686A6BBA41960C9D2CDB493ACCB8CD",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r5-20261122/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "REVIEW-167-R2 next (reviews 4e91f976)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
       }
     },
     {
@@ -171858,6 +171941,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-23c-R4 brief; 0 sub-agents)",
       "reason": "JF027-D-23c-R4: repair after REVIEW-166-R3 (D-R166R3-RATINGS; D-VIEWER-READY-2; D-TITLE-FIT-1; D-BOARD-CARD-1; D-THUMB-1; D-FRAME-PROOF-1; D-MACHINE-IDLE-4; D-FAILS-BEFORE-1/-2; D-LAUNCH-43-1), d12-mobile d23c 0a2a90f3 (6edecb9 + 4 commits for a budget of 4, not pushed; 0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger; remote staging 217d, no local stack). Proof (counted once): items R166R3-01 (P2) cause found (the overlay stays mounted between opens; a drag-close left fade 1 / pull h / closing true, so the next open drew its first frames at full opacity before its still) - both close paths now leave the rest state and the open waits for the media layer (D-VIEWER-READY-2) - 0 / 10 blur-only frames per path per API, order logged; R3 close re-proof 0 black card frames; R166R3-02 (P3) title full width 2 lines, chip on the date line (wraps below when it does not fit), place below - TR 1.0 / TR 1.3 / DE 1.3 at 360 dp; R166R3-03 (P4) one avatar render - own avatar 1 request per cold launch; fails-before 3 / 3 by AssertionError on 6edecb9 (0 module-missing, 0 TypeError; proof/FAILSBEFORE_D23CR4.txt); device rows final APK 0a2a90f, API 31 SwiftShader + API 36 host GPU (two freezes; final drag run on a SwiftShader reboot), host 30 fps ddagrab + [MEDIA_SWAP] (D-FRAME-PROOF-1): reopen after drag 0 / 10 and after back 0 / 10 per API (own detector validated on the 6edecb9 app: 3 / 4 flagged); close re-proof 0 black; card 360 dp TR 1.0 / 1.3, DE 1.3 + 393 dp (API 31); HAR API 31 3 cold launches own avatar 1 request; regression: launcher 2 / 2, cold push event + task, dark launch x 2 0 light frames, viewer x 6 incl. f8821ba1 0 ground frames, video 6 requests / 0 repeats, reels box x 5 identical, chips 0 px, per API; suite 1937 / 1937 at 0a2a90f (= 1934 at 6edecb9 + 3; the R3 record's 1931 corrected: its script missed theme/), tsc 0; ESLint per-file growth 0 (7 files); locales 4 / 4 x 6423 keys (no locale file changed); bundle production unchanged in kind: secrets 0, [MEDIA_SWAP] / [VIEWER_READY] production 0, literal diff 33 / 4; no native module. signed out on API 31 and API 36; mitm rig off (proxy removed, CA unmounted, adbd unrooted); emulators killed, adb stopped, 0 processes; keep-awake process stopped (no power setting changed); PII 44 images blurred, 18 raw videos deleted, text scrubbed. Final APK C:/jfb/apk_d23cr4_0a2a90f.apk (sha256 d75e64e49efa6d4c1a68feed9bdd97affbd4f3b7c9acab9134d67e9cbaacf751; staging, arm64-v8a + x86_64, with google-services.json; C:/jfb/LATEST_APK.txt). 10 declared deviations, OQ-D23CR4-1..6. New node D +d-23c-r4, IMPLEMENTED · D-23c-R4 (repair after REVIEW-166-R3 per D-R166R3-RATINGS: R166R3-01 reels reopen after a drag-close - cause found and fixed, both close paths leave the rest state and the open waits for its media layer; R166R3-02 Görevliyim card title 2 lines, chip on the date line; R166R3-03 avatar one render) on remote staging 217d · awaiting REVIEW-166-R4 + DEVICE-CHECK-4, pointer REVIEW-166-R4 (+ DEVICE-CHECK-4 on this APK); every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)."
+    },
+    {
+      "at": "2026-11-22T07:31:08.000Z",
+      "kind": "JF027_SPW_R10A1R5_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-PW-R10a-1-R5 brief 2026-11-22; no subagent)",
+      "reason": "S-PW-R10a-1-R5 implemented (repair after REVIEW-167-R1: D-R167R1-RATINGS; Web spw-r10 4e91f976 = 05c010c6 + 2 commits of 4, not pushed; fresh session, no subagent; staging 217d): R167R1-01 P1 fixed: the category map is written inside the protected run of Bol / Yelpaze / Birlestir / the undo restore and awaited; a refused map write rolls the whole operation back, named 'Bilet turu yazilamadi -- islem geri alindi.'; ticket types deleted elsewhere are dropped before the write and named ('1 silinmis bilet turu atlanacak.'); R167R1-02 Birlestir asks first with counts; R167R1-03 the Yelpaze overlap is asked; R167R1-04 rollback copy + section 31 count 18; contract section 32. Step 0: D-R167R1-RATINGS, D-R10A1R5-SCOPE recorded. S-PW node IMPLEMENTED (S-PW-R10a-1-R5, awaiting review 167-R2), pointer REVIEW-167-R2; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217d."
     }
   ],
   "delegated_decision_policy": {
@@ -309756,6 +309849,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "D-23c-R4 implemented (d12-mobile d23c 0a2a90f3; IMPLEMENTED · D-23c-R4 (repair after REVIEW-166-R3 per D-R166R3-RATINGS: R166R3-01 reels reopen after a drag-close - cause found and fixed, both close paths leave the rest state and the open waits for its media layer; R166R3-02 Görevliyim card title 2 lines, chip on the date line; R166R3-03 avatar one render) on remote staging 217d · awaiting REVIEW-166-R4 + DEVICE-CHECK-4; node pointer REVIEW-166-R4); execution checkpoint, track pointers and every other node unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23c-r4-20261122/TASK_RECORD_JF027_D_23C_R4.md"
+    },
+    {
+      "at": "2026-11-22T07:31:08.000Z",
+      "previous": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+      "current": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "S-PW-R10a-1-R5 (Web spw-r10 4e91f976, IMPLEMENTED (S-PW-R10a-1-R5, awaiting review 167-R2); S-PW node pointer REVIEW-167-R2); the accepted Web head, execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r5-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R5.md"
     }
   ],
   "next_checkpoint": {
@@ -329274,5 +329375,6 @@
   "updated_at_before_20261121_spwr10r3fix": "2026-11-21T19:17:55.000Z",
   "updated_at_before_20261121_d_23c_r3": "2026-11-21T19:19:00.000Z",
   "updated_at_before_20261122_spwr10r4": "2026-11-21T23:48:48.000Z",
-  "updated_at_before_20261122_d_23c_r4": "2026-11-22T00:07:14.000Z"
+  "updated_at_before_20261122_d_23c_r4": "2026-11-22T00:07:14.000Z",
+  "updated_at_before_20261122_spwr10r5": "2026-11-22T07:11:38.000Z"
 }
