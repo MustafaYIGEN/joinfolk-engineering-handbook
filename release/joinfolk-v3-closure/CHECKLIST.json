@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-21T23:48:48.000Z",
+  "updated_at": "2026-11-22T00:07:14.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -36012,6 +36012,13 @@
           "status": "OPEN",
           "reason": "JF027-D-23c-R3: repair after REVIEW-166-R2 (D-R166R2-RATINGS; D-FRAME-PROOF-1; D-CHIP-ROW-2; D-BOARD-CARD-1; D-EMPTY-STATE-1; D-FAILS-BEFORE-1/-2; D-LAUNCH-43-1), d12-mobile d23c 6edecb9e (bfe5cf3 + 8 commits for a budget of 6 - DV-D23CR3-1, not pushed; 0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger; remote staging 217d, no local stack). Proof (counted once): items R166R2-01 (P2) cause measured (the reels' 393 x 491 dp video box drew black in the last close-fade frames over the feed card; a closing reel now drops its video view first) - 0 / 10 black card frames per API; R166R2-02 (P2) cause found (f8821ba1, a wide photo: the viewer's frame had no aspect on a first open, the loading ground #262B33 filled the bands around the contained underlay) - the drawn rendition carries the shape, no ground under an underlay - 12 / 12 first opens per API with 0 empty-ground frames; R166R2-03 content check (blurhash luma + spread) with 'Kapak çok karanlık — başka bir kare seç'; R166R2-04 / D-CHIP-ROW-2 reserved chip slots (3 / 3 cold loads per API, 0 px movement); R166R2-05 board card (chip on the title row, date line, place line; font scale 1.3 + DE); P4: avatar double request fixed (bucket + object key + load gate; HAR 0 repeats), immediate skeleton, event push cold = 0 lines (payload without notificationId, D-LAUNCH-INTENT-1; OQ-D23CR3-1), 218 / OPS routed; fails-before 8 / 8 by AssertionError on bfe5cf3 (0 module-missing, 0 TypeError; proof/FAILSBEFORE_D23CR3.txt); device rows final APK db9d7bf, API 31 SwiftShader + API 36 host GPU (dark launch 2 + sign-out on a SwiftShader reboot), host 30 fps ddagrab + [MEDIA_SWAP] / [VIEWER_READY] (D-FRAME-PROOF-1): closes 10 / API 0 black (baseline bfe5cf3 2 / 10, first fix 3 / 20); viewer 2 x 6 first opens / API 0 empty-ground frames (baseline 7 frames); cover black refused / dark accepted (API 31); chips 3 cold loads / API 0 px; Görevliyim TR 1.0 / TR 1.3 / DE 1.3 (API 31); regression: launcher 2 / 2, push cold task + event, dark launch x 2 0 light frames, reels box 10 / 10 identical per API, HAR API 31 3 cache-cold launches (posters 1x, avatar renders 1x, video 6 / 0 repeats); suite 1931 / 1931 at 6edecb9, tsc 0; ESLint per-file growth 0 (19 files; warnings 17 = base 17); locales 4 / 4 x 6423 keys (+1 events:d23cr3.cover_too_dark); bundle production unchanged in kind: secrets 0, [MEDIA_SWAP] / [VIEWER_READY] production 0, literal diff 33 / 4; no native module. signed out on API 31 and API 36; mitm rig off (proxy removed, CA unmounted, adbd unrooted); emulators killed, adb stopped, 0 processes; PII 53 images blurred, 19 raw host captures deleted, text scrubbed. Final APK C:/jfb/apk_d23cr3_db9d7bf.apk (sha256 c9adc7e72b11a1afa1abea99c6f021658ef99edbc09e7b418057995e02ea3d71; staging, arm64-v8a + x86_64, with google-services.json; C:/jfb/LATEST_APK.txt). 10 declared deviations, OQ-D23CR3-1..5. New node D +d-23c-r3, IMPLEMENTED · D-23c-R3 (repair after REVIEW-166-R2 per D-R166R2-RATINGS: R166R2-01 reels-close black frame and R166R2-02 viewer first-open ground - causes found and fixed; R166R2-03 cover content check + copy; R166R2-04 / D-CHIP-ROW-2 reserved chip slots; R166R2-05 board card; P4s) on remote staging 217d · awaiting REVIEW-166-R3 + DEVICE-CHECK-4, pointer REVIEW-166-R3 (+ DEVICE-CHECK-4); every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d).",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23c-r3-20261121/TASK_RECORD_JF027_D_23C_R3.md"
+        },
+        {
+          "at": "2026-11-22T00:07:14.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "S-PW-R10a-1-R4 implemented (repair after REVIEW-167: D-R167-RATINGS / D-SEAT-ATTRS-1; Web spw-r10 05c010c6 = 60b49800 + 4 commits of 6, not pushed; fresh session, no subagent; staging 217d): R167-01 P1 every per-seat attribute (Satışa kapalı, Erişilebilir, Refakatçi, Kısıtlı görüş, reserve, ticket type) carried by seat identity through Böl, Yelpaze, Birleştir and their undo / redo (lib/seatmapV2/seatCarry; refuse never drop; sequential writes with rollback; the question lists the counts); R167-02 P2 redo re-plans on the current model (current / resolveId); R167-03 nudge 1 / Shift 10 plan units; R167-04 one readiness read + function with the pre-217d legacy closures on editor / Biletler & Plan / list (no data change); R167-05 P4 inline Satışa aç on a new type; contract §31; 2 walk repairs (reserve carry after SEAT_NOT_FOUND, emptied reserves released). Step 0: D-R167-RATINGS, D-SEAT-ATTRS-1, D-R10A1R4-SCOPE recorded. S-PW node IMPLEMENTED (S-PW-R10a-1-R4, awaiting review 167-R1), pointer REVIEW-167-R1; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217d.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r4-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R4.md"
         }
       ],
       "execution_subgates": [
@@ -56613,9 +56620,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4 +review-163-r3 +s-pw-r9e-accept +ops-web-9 +s-pw-r9f +review-165 +s-pw-r9f-r1 +review-165-r1 +s-pw-r9f-accept +ops-web-10 +s-pw-r10a-1-r3",
-        "status": "IMPLEMENTED (S-PW-R10a-1-R3, awaiting review 167)",
-        "pointer": "REVIEW-167",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4 +review-163-r3 +s-pw-r9e-accept +ops-web-9 +s-pw-r9f +review-165 +s-pw-r9f-r1 +review-165-r1 +s-pw-r9f-accept +ops-web-10 +s-pw-r10a-1-r3 +review-167 +s-pw-r10a-1-r4",
+        "status": "IMPLEMENTED (S-PW-R10a-1-R4, awaiting review 167-R1)",
+        "pointer": "REVIEW-167-R1",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -58432,7 +58439,18 @@
           "next": "REVIEW-167",
           "see": "spw_r10a1r3_20261121_spwr10r3"
         },
-        "node_before_20261121_spwr10r3fix": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4 +review-163-r3 +s-pw-r9e-accept +ops-web-9 +s-pw-r9f +review-165 +s-pw-r9f-r1 +review-165-r1 +s-pw-r9f-accept +ops-web-10 +s-pw-r10a-1-r2"
+        "node_before_20261121_spwr10r3fix": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4 +review-163-r3 +s-pw-r9e-accept +ops-web-9 +s-pw-r9f +review-165 +s-pw-r9f-r1 +review-165-r1 +s-pw-r9f-accept +ops-web-10 +s-pw-r10a-1-r2",
+        "node_before_20261122_spwr10r4": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4 +review-163-r3 +s-pw-r9e-accept +ops-web-9 +s-pw-r9f +review-165 +s-pw-r9f-r1 +review-165-r1 +s-pw-r9f-accept +ops-web-10 +s-pw-r10a-1-r3 +review-167",
+        "status_before_20261122_spwr10r4": "REVIEWED: REPAIR_REQUIRED (review 167 of 60b4980: S-PW-R10a-1-R3 -> S-PW-R10a-1-R4)",
+        "pointer_before_20261122_spwr10r4": "S-PW-R10a-1-R4",
+        "implemented_in_spwr10r4_20261122_spwr10r4": {
+          "at": "2026-11-22T00:07:14.000Z",
+          "web_head": "05c010c686b9a4191fa59d2d7e048b728e74331c",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r4-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R4.md",
+          "record_sha256": "616D6C0756C978B8BCD3783871B2FBE499F08D5663CAA444C2A1CDCDA2129457",
+          "next": "REVIEW-167-R1",
+          "see": "spw_r10a1r4_20261122_spwr10r4"
+        }
       },
       "p67_merge_20261022_p6_accept": {
         "node": "P67-MERGE +p67-merge +review-101 +p67-r1 +review-104 +p67-r2 +p67-accept",
@@ -85443,6 +85461,76 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
+      },
+      "spw_r10a1r4_20261122_spwr10r4": {
+        "at": "2026-11-22T00:07:14.000Z",
+        "date": "2026-11-22",
+        "packet": "JF027-S-PW-R10a-1-R4 (S-PW track, Web: repair after REVIEW-167 - seat attributes carried through split / Yelpaze / merge / undo / redo, redo after an undone split, nudge units, legacy-closed readiness, P4 records)",
+        "node": "+s-pw-r10a-1-r4",
+        "implementer": "one fresh AI session; subagents 0",
+        "brief": "C:/dev/jf-briefs/S-PW-R10a-1-R4.md (sha256 26A342C6EC93D41A00E480C9693BFF213F4AB62B5867737FD7DB840EC4442865)",
+        "inputs": {
+          "review": "review-167-20261121 FINDINGS_167.md + BRIDGE_REVIEW_167.txt",
+          "record": "s-pw-r10a-1-r3-20261121 TASK_RECORD_JF027_S_PW_R10A_1_R3.md",
+          "briefs": "S-PW-R10a-1-R3.md, S-PW-R10a-1-R4.md",
+          "rulings": "RULINGS-20261116.md (+ appends; D-EDITOR-CUT-1, D-EDITOR-LAUNCH-2), D-R167-RATINGS, D-SEAT-ATTRS-1"
+        },
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/spw-web",
+          "branch": "spw-r10 (from 60b4980)",
+          "base": "60b49800",
+          "head": "05c010c686b9a4191fa59d2d7e048b728e74331c",
+          "commits": [
+            "da7d2227b0e4ce133e066d714689c812aeb62d29 SPWR10R4-1-SEAT-ATTRS-REDO-NUDGE-READINESS: JF027 S-PW-R10a-1-R4, the REVIEW-16",
+            "032068ac27610cee61de25636992fc4bb8cef2ba SPWR10R4-2-CONTRACT-31: JF027 S-PW-R10a-1-R4. docs/JF027-S-PW-R3-CLIENT-CONTRAC",
+            "87cde5ea34ff448a9d4a4f4c22ca4e3195da30d7 SPWR10R4-3-WALK-RESERVE-CARRY: JF027 S-PW-R10a-1-R4, the staging walk's finding",
+            "05c010c686b9a4191fa59d2d7e048b728e74331c SPWR10R4-4-WALK-EMPTY-RESERVES: JF027 S-PW-R10a-1-R4, the re-walk's finding in"
+          ],
+          "pushed": false,
+          "alias": "r10r4.joinfolk-dashboard-live.pages.dev (staging, kept for REVIEW-167-R1)"
+        },
+        "platform": "unchanged (staging 217d; no new RPC)",
+        "mobile": "unchanged",
+        "bridge": "BRIDGE_SPW_R10A_1_R4.txt (outside the manifest)",
+        "proof": {
+          "attribute_carry": "staging hall: J5 -> Parter-2 D5 Erisilebilir, J6 -> D6 Refakatci, K7 -> E7 Kisitli gorus, H11-H14 -> Parter-2 B11-B14 closed; the question 'Iki yariya tasinir: 2 koridor . 4 kapali . 2 erisilebilir . 1 refakatci . 1 kisitli gorus . 240 bilet turlu.'; Yelpaze 3 carries markings / closures, undo = before; reserve carried through Bol / undo / redo / Yelpaze / undo (re-walks, 1 active reserve)",
+          "redo": "5 / 5 split -> undo -> redo cycles on staging: every undo = the pre-split plan, every redo = the post-split plan (geometry + every attribute), 0 refusals; reload = post-split",
+          "nudge": "1 plan unit / Shift 10 (1 px of layout.canvas; 0.001 of a default plan), zoom-independent",
+          "readiness": "bar / hall / outdoor editor = Biletler & Plan 'Satisa hazir'; legacy-closed plan: editor ready, Biletler & Plan data-ok 1, Genel plan item ok; open-unpainted: not ready on all three; list = same function (RD-1 / RD-2)",
+          "regression": "corridor removal (no relabel / reopen, B5 kept), bulk persons (closed M12 keeps 6), zone split 750 / 750 typed, publish x2",
+          "tests": "fails-before 14 / 14 AssertionError on 60b4980, 14 / 14 pass; gate tsc 0, builds 0, node 699, vitest 1657 / 0 / 11, web 270 / 0 / 1",
+          "har_lighthouse": "HAR 2,645 RPC / 54 names: retired 0, not allow-listed 0, third-party 0, production 0, tokens 0; Lighthouse editor route head 89 vs 60b4980 90 (delta -1, pass)"
+        },
+        "decisions_recorded": [
+          "D-R167-RATINGS",
+          "D-SEAT-ATTRS-1",
+          "D-R10A1R4-SCOPE (step 0)"
+        ],
+        "p4": "new type starts Kapali (right, D-R167-RATINGS): the form says so and offers the inline Satisa ac switch (walk H: Arka created on sale, On created Kapali); price field hidden while paid sale is off recorded as right; mobile row-label ends / area labels on steep angles -> d23d cosmetic",
+        "open_questions": [
+          "OQ-SPWR10R4-1 (218) one server write for a carried split / fan / merge with attributes",
+          "OQ-SPWR10R4-2 (218) reserve_seats_v1 refuses seats outside the snapshot; the server empties rather than releases a reserve whose seats are deleted",
+          "OQ-SPWR10R3-1 / -2 / -4 carried; OQ-SPWR10R3-3 closed"
+        ],
+        "declared_deviations": [
+          "DEV-R10R4-1 printed labels follow the server numbering (named)",
+          "DEV-R10R4-2 sequential writes with rollback (no 217d transaction)",
+          "DEV-R10R4-3 list row did not answer in the walk window (same function, unit-tested)",
+          "DEV-R10R4-4 markings / walk-F reserve set with the editor's own writers",
+          "DEV-R10R4-5 commits 3-4 walk repairs (4 / 6)",
+          "DEV-R10R4-6 walks on the staging alias r10r4",
+          "DEV-R10R4-7 Birlestir carry unit-tested, not walked"
+        ],
+        "pointer_note": "track and global pointers unchanged (D-LEDGER-POINTERS-1); the S-PW node carries its own pointer: REVIEW-167-R1",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r4-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R4.md",
+        "record_sha256": "616D6C0756C978B8BCD3783871B2FBE499F08D5663CAA444C2A1CDCDA2129457",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r4-20261122/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "REVIEW-167-R1 next (reviews 05c010c6)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
       }
     },
     {
@@ -171683,6 +171771,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (D-23c-R3 brief; 0 sub-agents)",
       "reason": "JF027-D-23c-R3: repair after REVIEW-166-R2 (D-R166R2-RATINGS; D-FRAME-PROOF-1; D-CHIP-ROW-2; D-BOARD-CARD-1; D-EMPTY-STATE-1; D-FAILS-BEFORE-1/-2; D-LAUNCH-43-1), d12-mobile d23c 6edecb9e (bfe5cf3 + 8 commits for a budget of 6 - DV-D23CR3-1, not pushed; 0 sub-agents; one fresh AI implementer session wrote the code, ran the suite, every device row and the ledger; remote staging 217d, no local stack). Proof (counted once): items R166R2-01 (P2) cause measured (the reels' 393 x 491 dp video box drew black in the last close-fade frames over the feed card; a closing reel now drops its video view first) - 0 / 10 black card frames per API; R166R2-02 (P2) cause found (f8821ba1, a wide photo: the viewer's frame had no aspect on a first open, the loading ground #262B33 filled the bands around the contained underlay) - the drawn rendition carries the shape, no ground under an underlay - 12 / 12 first opens per API with 0 empty-ground frames; R166R2-03 content check (blurhash luma + spread) with 'Kapak çok karanlık — başka bir kare seç'; R166R2-04 / D-CHIP-ROW-2 reserved chip slots (3 / 3 cold loads per API, 0 px movement); R166R2-05 board card (chip on the title row, date line, place line; font scale 1.3 + DE); P4: avatar double request fixed (bucket + object key + load gate; HAR 0 repeats), immediate skeleton, event push cold = 0 lines (payload without notificationId, D-LAUNCH-INTENT-1; OQ-D23CR3-1), 218 / OPS routed; fails-before 8 / 8 by AssertionError on bfe5cf3 (0 module-missing, 0 TypeError; proof/FAILSBEFORE_D23CR3.txt); device rows final APK db9d7bf, API 31 SwiftShader + API 36 host GPU (dark launch 2 + sign-out on a SwiftShader reboot), host 30 fps ddagrab + [MEDIA_SWAP] / [VIEWER_READY] (D-FRAME-PROOF-1): closes 10 / API 0 black (baseline bfe5cf3 2 / 10, first fix 3 / 20); viewer 2 x 6 first opens / API 0 empty-ground frames (baseline 7 frames); cover black refused / dark accepted (API 31); chips 3 cold loads / API 0 px; Görevliyim TR 1.0 / TR 1.3 / DE 1.3 (API 31); regression: launcher 2 / 2, push cold task + event, dark launch x 2 0 light frames, reels box 10 / 10 identical per API, HAR API 31 3 cache-cold launches (posters 1x, avatar renders 1x, video 6 / 0 repeats); suite 1931 / 1931 at 6edecb9, tsc 0; ESLint per-file growth 0 (19 files; warnings 17 = base 17); locales 4 / 4 x 6423 keys (+1 events:d23cr3.cover_too_dark); bundle production unchanged in kind: secrets 0, [MEDIA_SWAP] / [VIEWER_READY] production 0, literal diff 33 / 4; no native module. signed out on API 31 and API 36; mitm rig off (proxy removed, CA unmounted, adbd unrooted); emulators killed, adb stopped, 0 processes; PII 53 images blurred, 19 raw host captures deleted, text scrubbed. Final APK C:/jfb/apk_d23cr3_db9d7bf.apk (sha256 c9adc7e72b11a1afa1abea99c6f021658ef99edbc09e7b418057995e02ea3d71; staging, arm64-v8a + x86_64, with google-services.json; C:/jfb/LATEST_APK.txt). 10 declared deviations, OQ-D23CR3-1..5. New node D +d-23c-r3, IMPLEMENTED · D-23c-R3 (repair after REVIEW-166-R2 per D-R166R2-RATINGS: R166R2-01 reels-close black frame and R166R2-02 viewer first-open ground - causes found and fixed; R166R2-03 cover content check + copy; R166R2-04 / D-CHIP-ROW-2 reserved chip slots; R166R2-05 board card; P4s) on remote staging 217d · awaiting REVIEW-166-R3 + DEVICE-CHECK-4, pointer REVIEW-166-R3 (+ DEVICE-CHECK-4); every other node, track pointers, G6, accepted heads unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)."
+    },
+    {
+      "at": "2026-11-22T00:07:14.000Z",
+      "kind": "JF027_SPW_R10A1R4_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-PW-R10a-1-R4 brief 2026-11-22; no subagent)",
+      "reason": "S-PW-R10a-1-R4 implemented (repair after REVIEW-167: D-R167-RATINGS / D-SEAT-ATTRS-1; Web spw-r10 05c010c6 = 60b49800 + 4 commits of 6, not pushed; fresh session, no subagent; staging 217d): R167-01 P1 every per-seat attribute (Satışa kapalı, Erişilebilir, Refakatçi, Kısıtlı görüş, reserve, ticket type) carried by seat identity through Böl, Yelpaze, Birleştir and their undo / redo (lib/seatmapV2/seatCarry; refuse never drop; sequential writes with rollback; the question lists the counts); R167-02 P2 redo re-plans on the current model (current / resolveId); R167-03 nudge 1 / Shift 10 plan units; R167-04 one readiness read + function with the pre-217d legacy closures on editor / Biletler & Plan / list (no data change); R167-05 P4 inline Satışa aç on a new type; contract §31; 2 walk repairs (reserve carry after SEAT_NOT_FOUND, emptied reserves released). Step 0: D-R167-RATINGS, D-SEAT-ATTRS-1, D-R10A1R4-SCOPE recorded. S-PW node IMPLEMENTED (S-PW-R10a-1-R4, awaiting review 167-R1), pointer REVIEW-167-R1; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217d."
     }
   ],
   "delegated_decision_policy": {
@@ -309565,6 +309663,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "D-23c-R3 implemented (d12-mobile d23c 6edecb9e; IMPLEMENTED · D-23c-R3 (repair after REVIEW-166-R2 per D-R166R2-RATINGS: R166R2-01 reels-close black frame and R166R2-02 viewer first-open ground - causes found and fixed; R166R2-03 cover content check + copy; R166R2-04 / D-CHIP-ROW-2 reserved chip slots; R166R2-05 board card; P4s) on remote staging 217d · awaiting REVIEW-166-R3 + DEVICE-CHECK-4; node pointer REVIEW-166-R3); execution checkpoint, track pointers and every other node unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23c-r3-20261121/TASK_RECORD_JF027_D_23C_R3.md"
+    },
+    {
+      "at": "2026-11-22T00:07:14.000Z",
+      "previous": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+      "current": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "S-PW-R10a-1-R4 (Web spw-r10 05c010c6, IMPLEMENTED (S-PW-R10a-1-R4, awaiting review 167-R1); S-PW node pointer REVIEW-167-R1); the accepted Web head, execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r4-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R4.md"
     }
   ],
   "next_checkpoint": {
@@ -329081,5 +329187,6 @@
   "updated_at_before_20261121_d_23c_r2": "2026-11-21T01:48:43.000Z",
   "updated_at_before_20261121_spwr10r3": "2026-11-21T18:44:09.000Z",
   "updated_at_before_20261121_spwr10r3fix": "2026-11-21T19:17:55.000Z",
-  "updated_at_before_20261121_d_23c_r3": "2026-11-21T19:19:00.000Z"
+  "updated_at_before_20261121_d_23c_r3": "2026-11-21T19:19:00.000Z",
+  "updated_at_before_20261122_spwr10r4": "2026-11-21T23:48:48.000Z"
 }
