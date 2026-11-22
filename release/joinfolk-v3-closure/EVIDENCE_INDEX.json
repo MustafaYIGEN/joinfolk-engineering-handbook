@@ -89676,6 +89676,27 @@
       },
       "limitations": "staging 217d only (no production); the prevention mirrors the server's count-mode seat rule on the client (a seat it does not reproduce is not asked about: the repair catches it); Birlestir asks after a verified take-back; undo / redo not asked; the map mirror can be older than the server's (OQ-SPWR10R7-3)",
       "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R18-R1-20261122",
+      "class": "TASK_RECORD+V4_CHAINS+STAGING_DUMP_REHEARSAL+BEHAVIOUR+CLIENT_REPLAY+LEAK_SWEEP+BATTERY+CONTRACTS+EDGE_TESTS+STORAGE_SIGNED_URL+STAGING_METADATA_DIFF",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r18-r1-20261122/TASK_RECORD_JF027_P9_R18_R1.md",
+      "sha256": "A9E04228AE0252B80A0B117B7DD91DD52455A9DA63B44831E9F9F2A981F1696C",
+      "observed_at": "2026-11-22T18:39:12.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/proof_main_r18r1.sh, proof_chain_r18.sh, proof_battery_r18.sh (+ rowcmp.py), proof_contracts_r18r1.sh, hygiene_r18r1.sh, stg_meta_r18r1.sh, signed_rendition/run.sh, readiness_sample.sql (out/proof/)",
+      "exit_code": 0,
+      "scope": "JF027-P9-R18-R1 (Platform p9-r10 889ff84b = 39503192 + 2 commits; migration 218 regenerated in place (R168-01 readiness, R168-02 the worker invoker + paused job, Q219-9 the city on publish, the reserve cascade), its repinned registration, the 218 suite / contract test, docs section 218 (R168-03 the signed transform URL))",
+      "verdict": "IMPLEMENTED_AWAITING_REVIEW_168_R1",
+      "files": {
+        "TASK_RECORD_JF027_P9_R18_R1.md (final, all sections)": "A9E04228AE0252B80A0B117B7DD91DD52455A9DA63B44831E9F9F2A981F1696C",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_P9_R18_R1.txt": "the bridge, kept in the evidence folder",
+        "OPS_218_INPUTS.md": "re-measured at the R1 head"
+      },
+      "limitations": "implementer self-check by a fresh implementer session (D-SESSION-ROLE-1; review 168-R1 is another session); local disposable containers only (p9r18r1-db 127.0.0.1:59755, p9r18r1-chain 127.0.0.1:59756, p9r18r1-storage 127.0.0.1:59757; fresh for the proof); staging read only (catalogue metadata, the guard in the session); the replay synthesizes the arguments (the captures keep RPC names only); the signed-URL test ran a real Storage API with imgproxy stood in by a stub; no client changed (the binds are d23d / R10b); no live Stripe key; PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d)"
     }
   ],
   "source_references": [
@@ -90167,8 +90188,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R18_IMPLEMENTED_REVIEW_168_NEXT_P_39503192",
-  "updated_at": "2026-11-22T16:58:47.000Z",
+  "execution_checkpoint": "JF027_P9_R18_R1_IMPLEMENTED_REVIEW_168_R1_NEXT_P_889ff84b",
+  "updated_at": "2026-11-22T18:39:12.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -90790,5 +90811,7 @@
   "updated_at_before_20261122_spwr10r7": "2026-11-22T14:09:25.000Z",
   "updated_at_before_20261122_p9r18": "2026-11-22T15:36:35.000Z",
   "execution_checkpoint_before_20261122_p9r18": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
-  "updated_at_before_20261122_spwr10r8": "2026-11-22T16:04:38.000Z"
+  "updated_at_before_20261122_spwr10r8": "2026-11-22T16:04:38.000Z",
+  "updated_at_before_20261122_p9r18r1": "2026-11-22T18:29:16.000Z",
+  "execution_checkpoint_before_20261122_p9r18r1": "JF027_P9_R18_IMPLEMENTED_REVIEW_168_NEXT_P_39503192"
 }

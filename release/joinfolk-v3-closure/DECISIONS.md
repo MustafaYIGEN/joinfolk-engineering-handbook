@@ -11132,3 +11132,19 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
   >
   > PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d).
 - Applied by S-PW-R10a-1-R8 (fresh implementer session; Web worktree spw-web, branch spw-r10, from 75f9079 = d566089 + 4, S-PW-R10a-1-R7 IMPLEMENTED, not yet reviewed; subagents 0; commit budget 3). Reading of the start rule at step 0 (D-MACHINE-IDLE-4): P9-R18 (Docker) may be running, which is fine; adb devices is checked before the walks and logged (empty at 2026-11-22T15:46:12Z). D-LAUNCH-WEB-1 (27 Nov 18:00) applies. D-LEDGER-SERIAL-1: this step-0 append is the only ledger write before the end of the packet. REVIEW-167-R4 reviews S-PW-R10a-1-R7 and -R8 together (d566089..head). PRODUCTION NOT_APPLIED for migrations 121–217d.
+
+## D-R168-RATINGS (Owner, 2026-11-22 18:30; P9 track; the ratings of REVIEW-168's findings R168-01 .. R168-07; recorded 2026-11-22T17:18:58.000Z by JF027-P9-R18-R1 step 0)
+
+- Source: C:/dev/jf-briefs/P9-R18-R1.md (SHA-256 357829109FB5B47C013661DE12979B66A3E591D5949F673238D0C9F66D6D3F04; copy in the task evidence JF-CLOSE-027/p9-r18-r1-20261122/logs/), verbatim:
+  > # JF027-P9-R18-R1 — Repair after REVIEW-168: readiness counts deleted types only (R168-01), media-renditions worker wired like the other workers (R168-02), §218 signed rendition URLs (R168-03), P4s; plus Q219-9 (city on publish) and the reserve cascade (D-RESERVE-EDIT-1 (c))
+  >
+  > Record at step 0: **D-R168-RATINGS**, **D-READINESS-TYPES-1**.
+  >
+  > **D-R168-RATINGS (Owner, 2026-11-22 18:30)** — R168-01 **P2 fixed**; R168-02 **P3 fixed** (worker wired exactly like the other 14: migration-owned invoker, vault secret under the existing naming pattern — name in the record, value nowhere — and a cron job created **paused**; OPS-218 only unpauses); R168-03 **P3 fixed** (§218 documents the signed transform URL for private photo renditions, with the client call to obtain it); R168-04 P4: the packet's staging guard uses a session-level `SET default_transaction_read_only = on` (verified by a refused test write on Docker, never on staging) instead of PGOPTIONS; R168-05 P4: the runbook at this head is the only one that knows 218 — recorded for OPS-218; R168-06 P4: "reload the API schema cache" becomes an OPS-218 step; R168-07 P4: superset list corrected (four layout writers). Reviewer's D-219-RATINGS append + PII redactions accepted.
+
+## D-READINESS-TYPES-1 (Owner, 2026-11-22 18:30; P9 track; readiness is structural: unmapped = no type or a deleted type; answers OQ-R168-1; recorded 2026-11-22T17:18:58.000Z by JF027-P9-R18-R1 step 0)
+
+- Source: C:/dev/jf-briefs/P9-R18-R1.md (SHA-256 357829109FB5B47C013661DE12979B66A3E591D5949F673238D0C9F66D6D3F04; copy in the task evidence JF-CLOSE-027/p9-r18-r1-20261122/logs/), verbatim:
+  > **D-READINESS-TYPES-1 (Owner, 2026-11-22 18:30)** — Readiness is structural: a seat counts as unmapped only when it has **no type** or its type is **deleted**. Paused or archived types keep their seats mapped; their sale state is shown by Biletler & Plan, never by readiness. `get_my_events_readiness_v1`, the 217d read and the publish check must agree on every plan whose types are not deleted (0 disagreement on the staging-shaped sample; the 15 plans named by REVIEW-168 read "ready").
+
+- Applied by JF027-P9-R18-R1 (fresh implementer session; Platform worktree p9-r10 from 39503192; subagents 0; commit budget 5): the unapplied migration 218 is edited in place (one file; 217d untouched; additive only, D-218-SCOPE). PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d).
