@@ -89611,6 +89611,31 @@
         "HAR content omitted; error codes only in the RPC log"
       ],
       "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R10A1R7-20261122",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r7-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R7.md",
+      "sha256": "862E1E100B61B98D7F462048ACAF0A6965DC88D8043FF4FE41002BDCF5763F20",
+      "observed_at": "2026-11-22T15:36:35.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/build_r10r7.sh (dashboard tsc -p / tsc -b / vite build spw + staging + production / node --test / vitest; web tsc / build / npm test); fails-before on an extract of d566089 (the classified runs in logs/FB_*); scripts/driver_r10r7.mjs + walk/*.js (staging 217d on the alias r10r7, R10A7-* writes only; playwright-core + system Chrome; provoked map-write failures by the driver route; non-2xx error codes logged); har_summary_r10r7.py; decisions_r10r7.py (step 0); locales_r10r7.py; deploy_r10r7.sh (aliases r10r7 / r10r7b); lh_r10r7.mjs; ledger_spwr10r7.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R10a-1-R7 (Web spw-r10 75f90794 = d5660892 + 4 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R10A_1_R7.md": "862E1E100B61B98D7F462048ACAF0A6965DC88D8043FF4FE41002BDCF5763F20",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": [
+        "the integrity marker is not implemented (no JSON field on the 217d plan row; rule (4))",
+        "a broken plan whose only damage is unmapped seats is not detected by the load check in another browser (OQ-SPWR10R7-2)",
+        "ordinary edits that leave a reserve on gone seats lock the plan with no snapshot to put back (OQ-SPWR10R7-1)",
+        "staging only; PRODUCTION NOT_APPLIED for migrations 121-217d"
+      ],
+      "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
     }
   ],
   "source_references": [
@@ -90103,7 +90128,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R17_R3_IMPLEMENTED_REVIEW_161_R1_NEXT_P_82809a63",
-  "updated_at": "2026-11-22T12:18:05.000Z",
+  "updated_at": "2026-11-22T15:36:35.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -90721,5 +90746,6 @@
   "updated_at_before_20261122_d_23c_r4": "2026-11-22T00:07:14.000Z",
   "updated_at_before_20261122_spwr10r5": "2026-11-22T07:11:38.000Z",
   "updated_at_before_20261122_build_43": "2026-11-22T07:31:08.000Z",
-  "updated_at_before_20261122_spwr10r6": "2026-11-22T11:21:43.000Z"
+  "updated_at_before_20261122_spwr10r6": "2026-11-22T11:21:43.000Z",
+  "updated_at_before_20261122_spwr10r7": "2026-11-22T14:09:25.000Z"
 }

@@ -7650,3 +7650,10 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - Verified rollback + Plan tutarsiz / Onceki plana don (D-EDITOR-ROLLBACK-1), reserve kept + carried later, seat-bar retake; staging: 5x repro 6/6 exact, 3 refusals -> reload -> recovered exact, natural trigger both branches, forced x4 exact; Lighthouse 90 vs 89; contract section 33; alias r10r6 kept, r10r6b deleted.
 - Next for S-PW: REVIEW-167-R3 (reviews d5660892; alias r10r6 on staging). Track / global pointers unchanged.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r6-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R6.md (SHA-256 4BEF4BEADE02BB57EB4D6830D26E992143DFA2856DD56E2A638D2CDC66A09F13). PRODUCTION NOT_APPLIED for migrations 121–217d.
+
+# HANDOFF - JF-CLOSE-027 S-PW-R10a-1-R7 implemented (S-PW track, Web: repair after REVIEW-167-R3; 2026-11-22)
+
+- Web spw-web branch spw-r10 75f90794 = d5660892 + 4 commits (of 4; not pushed); fresh session, no subagent. Recorded at step 0: D-R167R3-RATINGS, D-EDITOR-ROLLBACK-2, D-R10A1R7-SCOPE.
+- R167R3-01 P1 fixed by one write layer (writeGate; 7 paths 0 writes on a locked plan, named); R167R3-02 P2 fixed by the load-time check (a second browser locks without any marker; no JSON field on the 217d plan row); walk findings fixed in commits 3 (recovered line) and 4 (deleted-type repair in the mirror browser); open OQ-SPWR10R7-1..3
+- Next for S-PW: REVIEW-167-R4 (reviews 75f90794; alias r10r7 on staging). Track / global pointers unchanged.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r7-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R7.md (SHA-256 862E1E100B61B98D7F462048ACAF0A6965DC88D8043FF4FE41002BDCF5763F20). PRODUCTION NOT_APPLIED for migrations 121–217d.

@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-22T12:18:05.000Z",
+  "updated_at": "2026-11-22T15:36:35.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -36047,6 +36047,13 @@
           "status": "OPEN",
           "reason": "S-PW-R10a-1-R6 implemented (repair after REVIEW-167-R2: D-R167R2-RATINGS, D-EDITOR-ROLLBACK-1; Web spw-r10 d5660892 = 4e91f976 + 4 commits of 4, not pushed; fresh session, no subagent; staging 217d): verified rollback with a pre-operation snapshot of the whole plan in browser storage, 'islem geri alindi' only on an equal read-back, otherwise 'Plan tutarsiz' (persistent banner, Onceki plana don, edits off, survives reload) (R167R2-01 / -03); status lines never overwrite a failure, Bol names the reserves' outcome, a reserve that cannot be carried is kept and carried later (R167R2-02); seat-bar reserve SEAT_NOT_FOUND -> snapshot retake + retry, refusal shown on Sira.koltuk (R167R2-04); P4 (overlap neighbours named + marked); contract section 33; two walk findings fixed (merge keeps cut ids; carry retry once). Step 0: D-R167R2-RATINGS, D-EDITOR-ROLLBACK-1, D-R10A1R6-SCOPE recorded. S-PW node IMPLEMENTED (S-PW-R10a-1-R6, awaiting review 167-R3), pointer REVIEW-167-R3; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217d.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r6-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R6.md"
+        },
+        {
+          "at": "2026-11-22T15:36:35.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "S-PW-R10a-1-R7 implemented (repair after REVIEW-167-R3: D-R167R3-RATINGS, D-EDITOR-ROLLBACK-2; Web spw-r10 75f90794 = d5660892 + 4 commits of 4, not pushed; fresh session, no subagent; staging 217d): one write layer (lib/seatmapV2/writeGate asked by api.ts call(): a write on a locked plan is refused, named, unsent; the hooks' edit entries ask it before any local change; no per-handler checks) and the load-time consistency check (reserve on gone seats, a deleted type's seats beyond the readiness count, a cut without its block, duplicate labels) that locks a second browser ('Bu plan onu degistiren cihazda kurtarilmali', no Onceki plana don, the pill red); no JSON field on the 217d plan row, so the integrity marker is a 218 / 219 note; walk findings fixed: the recovered-plan line (commit 3) and the deleted-type repair in the mirror browser (commit 4); staging: 7 paths 0 writes then 11 writes after recovery, browser 2 locked by the check alone (with and without a broken operation) and unlocked exact after browser 1 recovered; R6 regression, carry walk, forced x4, legacy readiness hold; Lighthouse 87 vs 87. Step 0: D-R167R3-RATINGS, D-EDITOR-ROLLBACK-2, D-R10A1R7-SCOPE recorded. S-PW node IMPLEMENTED (S-PW-R10a-1-R7, awaiting review 167-R4), pointer REVIEW-167-R4; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217d.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r7-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R7.md"
         }
       ],
       "execution_subgates": [
@@ -56648,9 +56655,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4 +review-163-r3 +s-pw-r9e-accept +ops-web-9 +s-pw-r9f +review-165 +s-pw-r9f-r1 +review-165-r1 +s-pw-r9f-accept +ops-web-10 +s-pw-r10a-1-r3 +review-167 +s-pw-r10a-1-r4 +review-167-r1 +s-pw-r10a-1-r5 +review-167-r2 +s-pw-r10a-1-r6",
-        "status": "IMPLEMENTED (S-PW-R10a-1-R6, awaiting review 167-R3)",
-        "pointer": "REVIEW-167-R3",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4 +review-163-r3 +s-pw-r9e-accept +ops-web-9 +s-pw-r9f +review-165 +s-pw-r9f-r1 +review-165-r1 +s-pw-r9f-accept +ops-web-10 +s-pw-r10a-1-r3 +review-167 +s-pw-r10a-1-r4 +review-167-r1 +s-pw-r10a-1-r5 +review-167-r2 +s-pw-r10a-1-r6 +review-167-r3 +s-pw-r10a-1-r7",
+        "status": "IMPLEMENTED (S-PW-R10a-1-R7, awaiting review 167-R4)",
+        "pointer": "REVIEW-167-R4",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -58500,6 +58507,17 @@
           "record_sha256": "4BEF4BEADE02BB57EB4D6830D26E992143DFA2856DD56E2A638D2CDC66A09F13",
           "next": "REVIEW-167-R3",
           "see": "spw_r10a1r6_20261122_spwr10r6"
+        },
+        "node_before_20261122_spwr10r7": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4 +review-163-r3 +s-pw-r9e-accept +ops-web-9 +s-pw-r9f +review-165 +s-pw-r9f-r1 +review-165-r1 +s-pw-r9f-accept +ops-web-10 +s-pw-r10a-1-r3 +review-167 +s-pw-r10a-1-r4 +review-167-r1 +s-pw-r10a-1-r5 +review-167-r2 +s-pw-r10a-1-r6 +review-167-r3",
+        "status_before_20261122_spwr10r7": "REVIEWED: REPAIR_REQUIRED (review 167-R3 of d566089: S-PW-R10a-1-R6 -> S-PW-R10a-1-R7)",
+        "pointer_before_20261122_spwr10r7": "S-PW-R10a-1-R7",
+        "implemented_in_spwr10r7_20261122_spwr10r7": {
+          "at": "2026-11-22T15:36:35.000Z",
+          "web_head": "75f9079416e15054c73631950758cdf1dd2cc1ca",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r7-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R7.md",
+          "record_sha256": "862E1E100B61B98D7F462048ACAF0A6965DC88D8043FF4FE41002BDCF5763F20",
+          "next": "REVIEW-167-R4",
+          "see": "spw_r10a1r7_20261122_spwr10r7"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -85855,6 +85873,78 @@
         "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r6-20261122/SHA256_EVIDENCE.txt",
         "evidence_sha256": "written after this ledger write (hash in the bridge)",
         "review": "REVIEW-167-R2 next (reviews d5660892)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
+      },
+      "spw_r10a1r7_20261122_spwr10r7": {
+        "at": "2026-11-22T15:36:35.000Z",
+        "date": "2026-11-22",
+        "packet": "JF027-S-PW-R10a-1-R7 (S-PW track, Web: repair after REVIEW-167-R3 - one write layer that honours the lock (R167R3-01 P1), the load-time consistency check locking a second browser (R167R3-02 P2; no JSON field on the 217d plan row: the marker is a 218 note), P4 records)",
+        "node": "+s-pw-r10a-1-r7",
+        "implementer": "one fresh AI session; subagents 0",
+        "brief": "C:/dev/jf-briefs/S-PW-R10a-1-R7.md (sha256 CAD7384BBDDB1479423F2EA5633BFCCA5763E2DAE64908E8089912A2359B1E7F)",
+        "inputs": {
+          "review": "review-167-r3-20261122 FINDINGS_167_R3.md + BRIDGE_REVIEW_167_R3.txt",
+          "record": "s-pw-r10a-1-r7-20261122 TASK_RECORD_JF027_S_PW_R10A_1_R7.md",
+          "briefs": "S-PW-R10a-1-R6.md (D-EDITOR-ROLLBACK-1), S-PW-R10a-1-R7.md",
+          "rulings": "RULINGS-20261116.md (+ appends), contract sections 30-33, D-R167R3-RATINGS, D-EDITOR-ROLLBACK-2"
+        },
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/spw-web",
+          "branch": "spw-r10 (from d566089)",
+          "base": "d5660892",
+          "head": "75f9079416e15054c73631950758cdf1dd2cc1ca",
+          "commits": [
+            "4cf0af413916a530cd39d6a5b70108dedae4b103 SPWR10R7-1-WRITE-LAYER-LOAD-CHECK: JF027 S-PW-R10a-1-R7, the REVIEW-167-R3 repairs (D-R167R3-RATINGS, D-EDITOR-ROLLBACK",
+            "e7c82a6c4df456f2c6c4864e1733e9e62da3d4a3 SPWR10R7-2-CONTRACT-34: JF027 S-PW-R10a-1-R7. docs/JF027-S-PW-R3-CLIENT-CONTRACT.md section 34 (append-only; before-cop",
+            "016201e1471c1131afd3d771cff87abcad2dba2e SPWR10R7-3-WALK-RECOVERED-LINE: JF027 S-PW-R10a-1-R7, the staging walk's finding in this packet's own code (r10r7 alias",
+            "75f9079416e15054c73631950758cdf1dd2cc1ca SPWR10R7-4-WALK-GONE-TYPE-REPAIR: JF027 S-PW-R10a-1-R7, the staging walk's finding in this packet's own code (r10r7 ali"
+          ],
+          "pushed": false,
+          "alias": "r10r7.joinfolk-dashboard-live.pages.dev (staging, kept for REVIEW-167-R4)"
+        },
+        "platform": "unchanged (staging 217d; no new RPC)",
+        "mobile": "unchanged",
+        "bridge": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r7-20261122/BRIDGE_SPW_R10A_1_R7.txt",
+        "proof": {
+          "write_layer": "walk L (75f9079): Plan tutarsiz by 3 map refusals on Birlestir; paint / Silgi / type / name reached the layer and were refused + named (plan-refused 'Yazilmadi: ... (n deneme)'), reserve / nudge / corridor off in the UI; 0 editor writes, server unchanged; Onceki plana don 2.0 s exact; then the seven paths wrote 11 x 200",
+          "second_browser": "walk B (016201e): browser 2 (fresh context, no snapshot) locked by the load check (reserveGone), 0 writes, pill red, publish off; browser 1 recovered (3.0 s, exact); browser 2 reload unlocked + exact. Walk M: a plan broken with the editor's own calls (reserve on deleted seats, no snapshot anywhere) locked in both browsers by the check alone; repaired with the same calls -> unlocked, exact",
+          "marker_field": "none (venue_layouts_v2 / layout_areas have no settings / meta / notes JSON field the editor writes in 217d): 218 / 219 note; the load check carries the launch",
+          "tests": "11 new rows (GT-1..5, LC-1..6): on d566089 6 / 8 fail by AssertionError (GT-3 / LC-2 controls pass), GT-5 fails on e7c82a6, LC-5 / LC-6 on 016201e; 11 / 11 at head; gate at 75f9079: tsc -p / -b 0, builds 0, node 699, vitest 1687 / 0 / 11, web 270 / 0 / 1",
+          "regression": "undo of Birlestir x3 exact; 3-refusal recovery + cut parent (walks L / B); status lines N / N2 (kept, named with the full stop, carried once); seat-bar retake 1.3 s; carry walk field-identical; forced x4 exact; legacy readiness agrees on 2 plans; Lighthouse head 87 vs d566089 87 (delta 0); HAR 6,134 RPC: retired 0, not allow-listed 0, production answered 0, tokens 0; PII 0; sign-out 204 x2"
+        },
+        "decisions_recorded": [
+          "D-R167R3-RATINGS",
+          "D-EDITOR-ROLLBACK-2",
+          "D-R10A1R7-SCOPE (step 0)"
+        ],
+        "p4": [
+          "R167R3-03 record (218 one-write operation, OQ-SPWR10R6-1)",
+          "R167R3-04 -> R10b",
+          "R167R3-05 fixed (section 34 names the R6 commit 3-4 details; the full stop before 'Eski kaydi duruyor')"
+        ],
+        "open_questions": [
+          "OQ-SPWR10R7-1 (Owner): an ordinary edit (a reserved block deleted / its rows reduced / an aisle over reserved seats) leaves a reserve on gone seats -> locked everywhere with no snapshot; the deleted-type case is repaired only in a browser with a map mirror; proposal 218 cascade or a ruled one-button repair",
+          "OQ-SPWR10R7-2 (218 / 219): the integrity marker on the plan row; a broken plan whose only damage is unmapped seats reads as a plan being painted elsewhere",
+          "OQ-SPWR10R7-3 (218): no map read in 217d; a browser's stored map can be older than the server's",
+          "carried: OQ-SPWR10R6-1, OQ-SPWR10R6-2, OQ-SPWR10R5-1"
+        ],
+        "declared_deviations": [
+          "DEV-R10R7-1 two walk findings in own code fixed in budget (commits 3, 4)",
+          "DEV-R10R7-2 reserve / nudge / corridor are UI-off on a locked plan; their layer refusal is GT-1 / GT-2",
+          "DEV-R10R7-3 walk heads e7c82a6 / 016201e / 75f9079 as listed in the record",
+          "DEV-R10R7-4 harness re-runs kept (seat bar run 1; walk N run 1 = finding; the first write filter counted dm_get_unread_count_v1)",
+          "DEV-R10R7-5 the R6 cut-parent regression carried by walks L / B",
+          "DEV-R10R7-6 commit 4 message wording: a stored mirror may be an earlier rebuild (OQ-SPWR10R7-3)"
+        ],
+        "pointer_note": "track and global pointers unchanged (D-LEDGER-POINTERS-1); the S-PW node carries its own pointer: REVIEW-167-R4",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r7-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R7.md",
+        "record_sha256": "862E1E100B61B98D7F462048ACAF0A6965DC88D8043FF4FE41002BDCF5763F20",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r7-20261122/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "REVIEW-167-R4 next (reviews 75f90794)",
         "g6": "unchanged",
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
@@ -172149,6 +172239,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-PW-R10a-1-R6 brief 2026-11-22; no subagent)",
       "reason": "S-PW-R10a-1-R6 implemented (repair after REVIEW-167-R2: D-R167R2-RATINGS, D-EDITOR-ROLLBACK-1; Web spw-r10 d5660892 = 4e91f976 + 4 commits of 4, not pushed; fresh session, no subagent; staging 217d): verified rollback with a pre-operation snapshot of the whole plan in browser storage, 'islem geri alindi' only on an equal read-back, otherwise 'Plan tutarsiz' (persistent banner, Onceki plana don, edits off, survives reload) (R167R2-01 / -03); status lines never overwrite a failure, Bol names the reserves' outcome, a reserve that cannot be carried is kept and carried later (R167R2-02); seat-bar reserve SEAT_NOT_FOUND -> snapshot retake + retry, refusal shown on Sira.koltuk (R167R2-04); P4 (overlap neighbours named + marked); contract section 33; two walk findings fixed (merge keeps cut ids; carry retry once). Step 0: D-R167R2-RATINGS, D-EDITOR-ROLLBACK-1, D-R10A1R6-SCOPE recorded. S-PW node IMPLEMENTED (S-PW-R10a-1-R6, awaiting review 167-R3), pointer REVIEW-167-R3; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217d."
+    },
+    {
+      "at": "2026-11-22T15:36:35.000Z",
+      "kind": "JF027_SPW_R10A1R7_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-PW-R10a-1-R7 brief 2026-11-22; no subagent)",
+      "reason": "S-PW-R10a-1-R7 implemented (repair after REVIEW-167-R3: D-R167R3-RATINGS, D-EDITOR-ROLLBACK-2; Web spw-r10 75f90794 = d5660892 + 4 commits of 4, not pushed; fresh session, no subagent; staging 217d): one write layer (lib/seatmapV2/writeGate asked by api.ts call(): a write on a locked plan is refused, named, unsent; the hooks' edit entries ask it before any local change; no per-handler checks) and the load-time consistency check (reserve on gone seats, a deleted type's seats beyond the readiness count, a cut without its block, duplicate labels) that locks a second browser ('Bu plan onu degistiren cihazda kurtarilmali', no Onceki plana don, the pill red); no JSON field on the 217d plan row, so the integrity marker is a 218 / 219 note; walk findings fixed: the recovered-plan line (commit 3) and the deleted-type repair in the mirror browser (commit 4); staging: 7 paths 0 writes then 11 writes after recovery, browser 2 locked by the check alone (with and without a broken operation) and unlocked exact after browser 1 recovered; R6 regression, carry walk, forced x4, legacy readiness hold; Lighthouse 87 vs 87. Step 0: D-R167R3-RATINGS, D-EDITOR-ROLLBACK-2, D-R10A1R7-SCOPE recorded. S-PW node IMPLEMENTED (S-PW-R10a-1-R7, awaiting review 167-R4), pointer REVIEW-167-R4; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217d."
     }
   ],
   "delegated_decision_policy": {
@@ -310071,6 +310171,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "S-PW-R10a-1-R6 (Web spw-r10 d5660892, IMPLEMENTED (S-PW-R10a-1-R6, awaiting review 167-R3); S-PW node pointer REVIEW-167-R3); the accepted Web head, execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r6-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R6.md"
+    },
+    {
+      "at": "2026-11-22T15:36:35.000Z",
+      "previous": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+      "current": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "S-PW-R10a-1-R7 (Web spw-r10 75f90794, IMPLEMENTED (S-PW-R10a-1-R7, awaiting review 167-R4); S-PW node pointer REVIEW-167-R4); the accepted Web head, execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r7-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R7.md"
     }
   ],
   "next_checkpoint": {
@@ -329592,5 +329700,6 @@
   "updated_at_before_20261122_d_23c_r4": "2026-11-22T00:07:14.000Z",
   "updated_at_before_20261122_spwr10r5": "2026-11-22T07:11:38.000Z",
   "updated_at_before_20261122_build_43": "2026-11-22T07:31:08.000Z",
-  "updated_at_before_20261122_spwr10r6": "2026-11-22T11:21:43.000Z"
+  "updated_at_before_20261122_spwr10r6": "2026-11-22T11:21:43.000Z",
+  "updated_at_before_20261122_spwr10r7": "2026-11-22T14:09:25.000Z"
 }
