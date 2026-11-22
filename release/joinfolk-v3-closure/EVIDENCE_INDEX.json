@@ -89568,6 +89568,25 @@
         "Staging only; production NOT_APPLIED"
       ],
       "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
+    },
+    {
+      "evidence_id": "EV-JF027-BUILD-43-20261122",
+      "class": "BUILD_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-43-20261122/TASK_RECORD_JF027_BUILD_43.md",
+      "sha256": "9672CA4C1EF81135530621155AF1F78CF54DB46B5F4FD751038E8CE1DCD81C76",
+      "observed_at": "2026-11-22T11:21:43.000Z",
+      "status": "BUILT_NOT_SUBMITTED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "build-43-20261122/scripts: env_names_43.py, bundle_check_43.py, poll_43.sh, verify_b43.py, ledger_b43.py; eas build --platform ios --profile production --auto-submit --non-interactive; eas build --platform android --profile production --non-interactive",
+      "exit_code": 0,
+      "scope": "JF027-BUILD-43 (Mobile d12-mobile d23c 0a2a90f3, build 43; + D-23c-ACCEPT node)",
+      "verdict": "BUILT_NOT_SUBMITTED",
+      "files": {
+        "TASK_RECORD_JF027_BUILD_43.md": "9672CA4C1EF81135530621155AF1F78CF54DB46B5F4FD751038E8CE1DCD81C76",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "build session self-check; ASC / TestFlight / EAS submission state not read (no session); production ticketing switches not read (production never a command target); Play 43 version code pending the Owner upload; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d); build 43 points at production and will not function fully until Packet C / OPS-PROD-1 applies them"
     }
   ],
   "source_references": [
@@ -90060,7 +90079,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R17_R3_IMPLEMENTED_REVIEW_161_R1_NEXT_P_82809a63",
-  "updated_at": "2026-11-22T07:31:08.000Z",
+  "updated_at": "2026-11-22T11:21:43.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -90676,5 +90695,6 @@
   "updated_at_before_20261121_d_23c_r3": "2026-11-21T19:17:55.000Z",
   "updated_at_before_20261122_spwr10r4": "2026-11-21T23:48:48.000Z",
   "updated_at_before_20261122_d_23c_r4": "2026-11-22T00:07:14.000Z",
-  "updated_at_before_20261122_spwr10r5": "2026-11-22T07:11:38.000Z"
+  "updated_at_before_20261122_spwr10r5": "2026-11-22T07:11:38.000Z",
+  "updated_at_before_20261122_build_43": "2026-11-22T07:31:08.000Z"
 }

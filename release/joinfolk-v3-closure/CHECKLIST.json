@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-22T07:31:08.000Z",
+  "updated_at": "2026-11-22T11:21:43.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -36033,6 +36033,13 @@
           "status": "OPEN",
           "reason": "S-PW-R10a-1-R5 implemented (repair after REVIEW-167-R1: D-R167R1-RATINGS; Web spw-r10 4e91f976 = 05c010c6 + 2 commits of 4, not pushed; fresh session, no subagent; staging 217d): R167R1-01 P1 fixed: the category map is written inside the protected run of Bol / Yelpaze / Birlestir / the undo restore and awaited; a refused map write rolls the whole operation back, named 'Bilet turu yazilamadi -- islem geri alindi.'; ticket types deleted elsewhere are dropped before the write and named ('1 silinmis bilet turu atlanacak.'); R167R1-02 Birlestir asks first with counts; R167R1-03 the Yelpaze overlap is asked; R167R1-04 rollback copy + section 31 count 18; contract section 32. Step 0: D-R167R1-RATINGS, D-R10A1R5-SCOPE recorded. S-PW node IMPLEMENTED (S-PW-R10a-1-R5, awaiting review 167-R2), pointer REVIEW-167-R2; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217d.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r5-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R5.md"
+        },
+        {
+          "at": "2026-11-22T11:21:43.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-BUILD-43 (D-23c-ACCEPT, D-LAUNCH-43-1): build 43 from the D-23c-ACCEPT head 0a2a90f3 (no code change, no build commit: remote version source 42 -> autoIncrement 43; 0 sub-agents; not pushed), EAS profile production, EAS environment production. Env: EAS environment production, 10 names (values never printed): EXPO_PUBLIC_SUPABASE_URL host nufwrcqjiwbtydgcsukv.supabase.co, EXPO_PUBLIC_SUPABASE_ANON_KEY set (sensitive), EXPO_PUBLIC_ENVIRONMENT production, EXPO_PUBLIC_ENV production, EXPO_PUBLIC_APP_ENV production, EXPO_PUBLIC_SERVER216A 1, EXPO_PUBLIC_DASHBOARD_ORIGIN app.join-folk.com, EXPO_PUBLIC_PUBLIC_ORIGIN join-folk.com, GOOGLE_MAPS_ANDROID_KEY set, EAS_SECRET_GOOGLE_SERVICES file set (out/ENV_NAMES_43_production.tsv); server216a on; free / paid / seated ticketing are runtime server switches (get_public_platform_flags_v1), not bundle config (OQ-B43-2). Maps key: GOOGLE_MAPS_ANDROID_KEY consumed only at build time (app.config.js googleMapsAndroid -> android.config.googleMaps.apiKey -> manifest com.google.android.geo.API_KEY, 1x in the 43 AAB) and at runtime only by react-native-maps 1.20.1 (Maps SDK for Android) in components/map/MapPinCard.tsx; 0x in the JS; no Places / Geocoding / Directions use; iOS Apple Maps, no key; key unchanged (out/MAPS_KEY_43.md). Bundle: local export production b72ea124 vs staging 76ff2760: secrets 0 of 31, Maps key 0, test aids 0 (inert stub names only, as 42), [MEDIA_SWAP] 0, [VIEWER_READY] 0; literal diff 4|4 = anon key 1 + Supabase host 1 + 2 minifier-renamed fragments; shipped Hermes bundles AAB 9d5afde3 / IPA 4e8020f2: production id 1, staging id 0, production anon key 1, secrets 0, MEDIA_SWAP / VIEWER_READY 0 (out/BUNDLE_CHECK_43.txt, out/ARTEFACT_CHECK_43.txt). iOS: EAS 951c501c-022b-4867-9899-ec63a85d8e8e FINISHED 2026-11-22T11:02:22Z, buildNumber 43 (remote 42 -> 43), IPA sha256 e8e5fcaee4f59223ad7d77506d845d90b19c67ae6023e410580e4608bc80fb98, CFBundleVersion 43; --auto-submit submission 5d5268c6-4bff-41e6-89b5-964179746b92 scheduled (ASC 6763148887); TestFlight state not readable from the session (OQ-B43-1); no App Store version created or submitted. Android: EAS 954ebf37-b070-4ac8-97fa-d47e9728a8c2 FINISHED 2026-11-22T11:19:10Z, versionCode 43 (remote 42 -> 43), AAB C:/jfb/joinfolk-43.aab sha256 72d4f29d05e081ee530967bcaaf2db9ff1646f57862c1336e946388ae1b6fa27 (LATEST_AAB.txt; LATEST_APK.txt unchanged); permissions identical to 42, upload cert unchanged; Play upload = Owner (closed test Alpha, 'Yine de devam et'), not sent for review. Store states: ASC / TestFlight not readable (no session); Play Alpha 42 (status (i), Tam kullanima sunum, 20 Nov) + 41 RC3 (available to testers); dashboard 'Henuz incelemeye gonderilmedi', production inactive; 43 not yet uploaded; trader declaration 'Islem gerekli' (due Feb 2027) (out/STORE_STATE_43.md). 5 open questions, 1 observations. New nodes D +d-23c-accept (ACCEPTED, pointer BUILD-43) and D +build-43, BUILT (not submitted for review) · build 43 (iOS buildNumber 43 + Android versionCode 43, EAS production, backend production nufwrcqjiwbtydgcsukv) from the D-23c-ACCEPT head 0a2a90f · iOS auto-submitted to ASC / TestFlight; AAB C:/jfb/joinfolk-43.aab awaiting the Owner (Play closed test Alpha); nothing submitted for App Review / Play review; 41 pending release and 42 untouched, pointer OPS-PROD-1 / SUBMIT-43 (26 Nov); G6, track pointers, accepted heads and every other node unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d); build 43 points at production and will not function fully until Packet C / OPS-PROD-1 applies them.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-43-20261122/TASK_RECORD_JF027_BUILD_43.md"
         }
       ],
       "execution_subgates": [
@@ -85681,6 +85688,85 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
+      },
+      "d_23c_accept_20261122_d23c_accept": {
+        "at": "2026-11-22T11:21:43.000Z",
+        "date": "2026-11-22",
+        "packet": "JF027-D-23c-ACCEPT (D track; recorded by JF027-BUILD-43 step 0 / 7; Owner acceptance 2026-11-22 11:50 Europe/Berlin)",
+        "node": "D +d-23c-accept",
+        "status": "ACCEPTED (Owner) · 0a2a90f · BUILD-43 head · REVIEW-166-R4 PASS (P1 0 · P2 0 · P3 0 · P4 4) · next BUILD-43",
+        "pointer": "BUILD-43",
+        "text": "**D-23c-ACCEPT (Owner, 2026-11-22 11:50; Mobile head 0a2a90f = 322253e + d23c fe451b7 + R1 d6df561 + R2 bfe5cf3 + R3 6edecb9 + R4 0a2a90f; D-LAUNCH-43-1: 43 ships if built and uploaded by 26 Nov 18:00, else 42 ships and d23c follows in 42.1)**",
+        "mobile_accepted_head": "0a2a90f34ec9d7c873bc86279c8a8da10c7b42e1",
+        "mobile_accepted_head_before": "322253e0fd1d65db0ee56d8acd2be969e3e375ca (D-23b-ACCEPT / BUILD-42)",
+        "apk_of_record": "C:/jfb/apk_d23cr4_0a2a90f.apk sha256 d75e64e4... (= C:/jfb/LATEST_APK.txt, kept for DEVICE-CHECK-4)",
+        "reviews": "REVIEW-166 -> R1 -> R2 -> R3 REPAIR_REQUIRED -> D-23c-R4 -> REVIEW-166-R4 PASS, node review_166_r4_20261122_review_166_r4 (pointer D-23c-ACCEPT (Owner), left as written); DEVICE-CHECK-3 on R1; DEVICE-CHECK-4 pending on the APK of record (not a condition)",
+        "carried": "d23d: German section headers upper-cased with Turkish rules (R166R4-02); API 36 viewer double photo load (R166R3-04); still-load failure flag -> 8 s wait (R166R4-03); test D23CR3-05 boardCardLines (R166R4-01); like-row spacing on non-Event posts (D-SOCIAL-ROWS-3 addendum); D-CREATE-MEDIA-2 cover-crop default; on-device compression re-enable; D-POLLS-1; Maps key restriction. 218 / OPS: whole-board personal read; discarded draft media (9a56258c, 31af3db1) -> HYGIENE-2; staging video upload service",
+        "g6": "unchanged (the acceptance names no G6 minimum)",
+        "track_pointers": "asserted unchanged (D-LEDGER-POINTERS-1)",
+        "source": "C:/dev/jf-briefs/D-23c-ACCEPT.txt (sha256 0FF2DE16091B5647370F982CB83C0E709215AD440FCB3C2745F7734826097D83)",
+        "implementer": "the BUILD-43 operator session (D-LEDGER-SERIAL-1), 0 sub-agents",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d)"
+      },
+      "build_43_20261122_build_43": {
+        "at": "2026-11-22T11:21:43.000Z",
+        "date": "2026-11-22",
+        "packet": "JF027-BUILD-43 (D track, OPS/build; production build 43 iOS + Android via EAS, iOS auto-submit to ASC / TestFlight, Android AAB for Play closed test Alpha; NOT submitted for review)",
+        "node": "D +build-43",
+        "status": "BUILT (not submitted for review) · build 43 (iOS buildNumber 43 + Android versionCode 43, EAS production, backend production nufwrcqjiwbtydgcsukv) from the D-23c-ACCEPT head 0a2a90f · iOS auto-submitted to ASC / TestFlight; AAB C:/jfb/joinfolk-43.aab awaiting the Owner (Play closed test Alpha); nothing submitted for App Review / Play review; 41 pending release and 42 untouched",
+        "pointer": "OPS-PROD-1 / SUBMIT-43 (26 Nov)",
+        "accepted_head": "0a2a90f (D-23c-ACCEPT, C:/dev/jf-briefs/D-23c-ACCEPT.txt, sha256 0FF2DE16091B5647370F982CB83C0E709215AD440FCB3C2745F7734826097D83; REVIEW-166-R4 PASS; node d_23c_accept_20261122_d23c_accept written by this session)",
+        "implementer": "one AI session, 0 sub-agents",
+        "brief": "C:/dev/jf-briefs/BUILD-43.md (sha256 1D7EDBA17DCC142B904504103A60ABA237DF4E41B2B252ED9587089853B00070)",
+        "rulings": "BUILD-43 rulings (a) head fixed, Play manifest warnings accepted again, no code change; (b) remote build numbers -> 43 / 43; (c) nothing submitted for review, 41 pending release and 42 untouched; (d) D-STACK-SECRETS-1; (e) D-APK-PATH-1; D-UNATTENDED-1; D-LEDGER-SERIAL-1",
+        "mobile": {
+          "worktree": "C:/dev/joinfolk-worktrees/d12-mobile",
+          "branch": "d23c",
+          "head": "0a2a90f34ec9d7c873bc86279c8a8da10c7b42e1",
+          "commits": [],
+          "build_commit": "none (remote version source: 42 -> 43 by autoIncrement)",
+          "pushed": false,
+          "worktree_clean": true,
+          "eas_upload": "the EAS builds uploaded the tree from the local checkout (clean at the head); the branch is not pushed"
+        },
+        "platform": "none changed; the app points at production nufwrcqjiwbtydgcsukv; no production command of any kind",
+        "env": "EAS environment production, 10 names (values never printed): EXPO_PUBLIC_SUPABASE_URL host nufwrcqjiwbtydgcsukv.supabase.co, EXPO_PUBLIC_SUPABASE_ANON_KEY set (sensitive), EXPO_PUBLIC_ENVIRONMENT production, EXPO_PUBLIC_ENV production, EXPO_PUBLIC_APP_ENV production, EXPO_PUBLIC_SERVER216A 1, EXPO_PUBLIC_DASHBOARD_ORIGIN app.join-folk.com, EXPO_PUBLIC_PUBLIC_ORIGIN join-folk.com, GOOGLE_MAPS_ANDROID_KEY set, EAS_SECRET_GOOGLE_SERVICES file set (out/ENV_NAMES_43_production.tsv); server216a on; free / paid / seated ticketing are runtime server switches (get_public_platform_flags_v1), not bundle config (OQ-B43-2)",
+        "maps": "GOOGLE_MAPS_ANDROID_KEY consumed only at build time (app.config.js googleMapsAndroid -> android.config.googleMaps.apiKey -> manifest com.google.android.geo.API_KEY, 1x in the 43 AAB) and at runtime only by react-native-maps 1.20.1 (Maps SDK for Android) in components/map/MapPinCard.tsx; 0x in the JS; no Places / Geocoding / Directions use; iOS Apple Maps, no key; key unchanged (out/MAPS_KEY_43.md)",
+        "bundle": "local export production b72ea124 vs staging 76ff2760: secrets 0 of 31, Maps key 0, test aids 0 (inert stub names only, as 42), [MEDIA_SWAP] 0, [VIEWER_READY] 0; literal diff 4|4 = anon key 1 + Supabase host 1 + 2 minifier-renamed fragments; shipped Hermes bundles AAB 9d5afde3 / IPA 4e8020f2: production id 1, staging id 0, production anon key 1, secrets 0, MEDIA_SWAP / VIEWER_READY 0 (out/BUNDLE_CHECK_43.txt, out/ARTEFACT_CHECK_43.txt)",
+        "ios": "EAS 951c501c-022b-4867-9899-ec63a85d8e8e FINISHED 2026-11-22T11:02:22Z, buildNumber 43 (remote 42 -> 43), IPA sha256 e8e5fcaee4f59223ad7d77506d845d90b19c67ae6023e410580e4608bc80fb98, CFBundleVersion 43; --auto-submit submission 5d5268c6-4bff-41e6-89b5-964179746b92 scheduled (ASC 6763148887); TestFlight state not readable from the session (OQ-B43-1); no App Store version created or submitted",
+        "android": "EAS 954ebf37-b070-4ac8-97fa-d47e9728a8c2 FINISHED 2026-11-22T11:19:10Z, versionCode 43 (remote 42 -> 43), AAB C:/jfb/joinfolk-43.aab sha256 72d4f29d05e081ee530967bcaaf2db9ff1646f57862c1336e946388ae1b6fa27 (LATEST_AAB.txt; LATEST_APK.txt unchanged); permissions identical to 42, upload cert unchanged; Play upload = Owner (closed test Alpha, 'Yine de devam et'), not sent for review",
+        "stores": "ASC / TestFlight not readable (no session); Play Alpha 42 (status (i), Tam kullanima sunum, 20 Nov) + 41 RC3 (available to testers); dashboard 'Henuz incelemeye gonderilmedi', production inactive; 43 not yet uploaded; trader declaration 'Islem gerekli' (due Feb 2027) (out/STORE_STATE_43.md)",
+        "checks": {
+          "env": "EAS environment production, 10 names (values never printed): EXPO_PUBLIC_SUPABASE_URL host nufwrcqjiwbtydgcsukv.supabase.co, EXPO_PUBLIC_SUPABASE_ANON_KEY set (sensitive), EXPO_PUBLIC_ENVIRONMENT production, EXPO_PUBLIC_ENV production, EXPO_PUBLIC_APP_ENV production, EXPO_PUBLIC_SERVER216A 1, EXPO_PUBLIC_DASHBOARD_ORIGIN app.join-folk.com, EXPO_PUBLIC_PUBLIC_ORIGIN join-folk.com, GOOGLE_MAPS_ANDROID_KEY set, EAS_SECRET_GOOGLE_SERVICES file set (out/ENV_NAMES_43_production.tsv); server216a on; free / paid / seated ticketing are runtime server switches (get_public_platform_flags_v1), not bundle config (OQ-B43-2)",
+          "maps": "GOOGLE_MAPS_ANDROID_KEY consumed only at build time (app.config.js googleMapsAndroid -> android.config.googleMaps.apiKey -> manifest com.google.android.geo.API_KEY, 1x in the 43 AAB) and at runtime only by react-native-maps 1.20.1 (Maps SDK for Android) in components/map/MapPinCard.tsx; 0x in the JS; no Places / Geocoding / Directions use; iOS Apple Maps, no key; key unchanged (out/MAPS_KEY_43.md)",
+          "bundle": "local export production b72ea124 vs staging 76ff2760: secrets 0 of 31, Maps key 0, test aids 0 (inert stub names only, as 42), [MEDIA_SWAP] 0, [VIEWER_READY] 0; literal diff 4|4 = anon key 1 + Supabase host 1 + 2 minifier-renamed fragments; shipped Hermes bundles AAB 9d5afde3 / IPA 4e8020f2: production id 1, staging id 0, production anon key 1, secrets 0, MEDIA_SWAP / VIEWER_READY 0 (out/BUNDLE_CHECK_43.txt, out/ARTEFACT_CHECK_43.txt)",
+          "ios": "EAS 951c501c-022b-4867-9899-ec63a85d8e8e FINISHED 2026-11-22T11:02:22Z, buildNumber 43 (remote 42 -> 43), IPA sha256 e8e5fcaee4f59223ad7d77506d845d90b19c67ae6023e410580e4608bc80fb98, CFBundleVersion 43; --auto-submit submission 5d5268c6-4bff-41e6-89b5-964179746b92 scheduled (ASC 6763148887); TestFlight state not readable from the session (OQ-B43-1); no App Store version created or submitted",
+          "android": "EAS 954ebf37-b070-4ac8-97fa-d47e9728a8c2 FINISHED 2026-11-22T11:19:10Z, versionCode 43 (remote 42 -> 43), AAB C:/jfb/joinfolk-43.aab sha256 72d4f29d05e081ee530967bcaaf2db9ff1646f57862c1336e946388ae1b6fa27 (LATEST_AAB.txt; LATEST_APK.txt unchanged); permissions identical to 42, upload cert unchanged; Play upload = Owner (closed test Alpha, 'Yine de devam et'), not sent for review",
+          "stores": "ASC / TestFlight not readable (no session); Play Alpha 42 (status (i), Tam kullanima sunum, 20 Nov) + 41 RC3 (available to testers); dashboard 'Henuz incelemeye gonderilmedi', production inactive; 43 not yet uploaded; trader declaration 'Islem gerekli' (due Feb 2027) (out/STORE_STATE_43.md)",
+          "owner_next": "TASK_RECORD_JF027_BUILD_43.md Owner next: check submission 5d5268c6 + TestFlight 43 ready (no version submit; 41 pending release untouched, never 'Diese Version veroffentlichen'); upload C:/jfb/joinfolk-43.aab to Play closed test Alpha ('Yine de devam et'; not for review; confirm version code 43); Maps key restriction decision; trader declaration; 26 Nov OPS-PROD-1 -> SUBMIT-43",
+          "limitations": "ASC / TestFlight / EAS submission state not read (no session); production ticketing switches not read (production never a command target); Play 43 version code pending the Owner upload"
+        },
+        "open_questions": [
+          "OQ-B43-1",
+          "OQ-B43-2",
+          "OQ-B43-3",
+          "OQ-B43-4",
+          "OQ-B43-5"
+        ],
+        "observations": [
+          "OBS-B43-1"
+        ],
+        "owner_next": "TASK_RECORD_JF027_BUILD_43.md Owner next: check submission 5d5268c6 + TestFlight 43 ready (no version submit; 41 pending release untouched, never 'Diese Version veroffentlichen'); upload C:/jfb/joinfolk-43.aab to Play closed test Alpha ('Yine de devam et'; not for review; confirm version code 43); Maps key restriction decision; trader declaration; 26 Nov OPS-PROD-1 -> SUBMIT-43",
+        "track_pointers": "asserted, unchanged (D-LEDGER-POINTERS-1); every other node unchanged",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-43-20261122/TASK_RECORD_JF027_BUILD_43.md",
+        "record_sha256": "9672CA4C1EF81135530621155AF1F78CF54DB46B5F4FD751038E8CE1DCD81C76",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-43-20261122/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "none of its own (production build of an accepted head)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "release": "NOT_SUBMITTED / NOT_RELEASED (BUILD-43 ruling c)",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d); build 43 points at production and will not function fully until Packet C / OPS-PROD-1 applies them"
       }
     },
     {
@@ -171951,6 +172037,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-PW-R10a-1-R5 brief 2026-11-22; no subagent)",
       "reason": "S-PW-R10a-1-R5 implemented (repair after REVIEW-167-R1: D-R167R1-RATINGS; Web spw-r10 4e91f976 = 05c010c6 + 2 commits of 4, not pushed; fresh session, no subagent; staging 217d): R167R1-01 P1 fixed: the category map is written inside the protected run of Bol / Yelpaze / Birlestir / the undo restore and awaited; a refused map write rolls the whole operation back, named 'Bilet turu yazilamadi -- islem geri alindi.'; ticket types deleted elsewhere are dropped before the write and named ('1 silinmis bilet turu atlanacak.'); R167R1-02 Birlestir asks first with counts; R167R1-03 the Yelpaze overlap is asked; R167R1-04 rollback copy + section 31 count 18; contract section 32. Step 0: D-R167R1-RATINGS, D-R10A1R5-SCOPE recorded. S-PW node IMPLEMENTED (S-PW-R10a-1-R5, awaiting review 167-R2), pointer REVIEW-167-R2; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217d."
+    },
+    {
+      "at": "2026-11-22T11:21:43.000Z",
+      "kind": "JF027_BUILD_43_BUILT",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER (D-23c-ACCEPT, BUILD-43 brief) + RELEASE ENGINEER (0 sub-agents)",
+      "reason": "JF027-BUILD-43 (D-23c-ACCEPT, D-LAUNCH-43-1): build 43 from the D-23c-ACCEPT head 0a2a90f3 (no code change, no build commit: remote version source 42 -> autoIncrement 43; 0 sub-agents; not pushed), EAS profile production, EAS environment production. Env: EAS environment production, 10 names (values never printed): EXPO_PUBLIC_SUPABASE_URL host nufwrcqjiwbtydgcsukv.supabase.co, EXPO_PUBLIC_SUPABASE_ANON_KEY set (sensitive), EXPO_PUBLIC_ENVIRONMENT production, EXPO_PUBLIC_ENV production, EXPO_PUBLIC_APP_ENV production, EXPO_PUBLIC_SERVER216A 1, EXPO_PUBLIC_DASHBOARD_ORIGIN app.join-folk.com, EXPO_PUBLIC_PUBLIC_ORIGIN join-folk.com, GOOGLE_MAPS_ANDROID_KEY set, EAS_SECRET_GOOGLE_SERVICES file set (out/ENV_NAMES_43_production.tsv); server216a on; free / paid / seated ticketing are runtime server switches (get_public_platform_flags_v1), not bundle config (OQ-B43-2). Maps key: GOOGLE_MAPS_ANDROID_KEY consumed only at build time (app.config.js googleMapsAndroid -> android.config.googleMaps.apiKey -> manifest com.google.android.geo.API_KEY, 1x in the 43 AAB) and at runtime only by react-native-maps 1.20.1 (Maps SDK for Android) in components/map/MapPinCard.tsx; 0x in the JS; no Places / Geocoding / Directions use; iOS Apple Maps, no key; key unchanged (out/MAPS_KEY_43.md). Bundle: local export production b72ea124 vs staging 76ff2760: secrets 0 of 31, Maps key 0, test aids 0 (inert stub names only, as 42), [MEDIA_SWAP] 0, [VIEWER_READY] 0; literal diff 4|4 = anon key 1 + Supabase host 1 + 2 minifier-renamed fragments; shipped Hermes bundles AAB 9d5afde3 / IPA 4e8020f2: production id 1, staging id 0, production anon key 1, secrets 0, MEDIA_SWAP / VIEWER_READY 0 (out/BUNDLE_CHECK_43.txt, out/ARTEFACT_CHECK_43.txt). iOS: EAS 951c501c-022b-4867-9899-ec63a85d8e8e FINISHED 2026-11-22T11:02:22Z, buildNumber 43 (remote 42 -> 43), IPA sha256 e8e5fcaee4f59223ad7d77506d845d90b19c67ae6023e410580e4608bc80fb98, CFBundleVersion 43; --auto-submit submission 5d5268c6-4bff-41e6-89b5-964179746b92 scheduled (ASC 6763148887); TestFlight state not readable from the session (OQ-B43-1); no App Store version created or submitted. Android: EAS 954ebf37-b070-4ac8-97fa-d47e9728a8c2 FINISHED 2026-11-22T11:19:10Z, versionCode 43 (remote 42 -> 43), AAB C:/jfb/joinfolk-43.aab sha256 72d4f29d05e081ee530967bcaaf2db9ff1646f57862c1336e946388ae1b6fa27 (LATEST_AAB.txt; LATEST_APK.txt unchanged); permissions identical to 42, upload cert unchanged; Play upload = Owner (closed test Alpha, 'Yine de devam et'), not sent for review. Store states: ASC / TestFlight not readable (no session); Play Alpha 42 (status (i), Tam kullanima sunum, 20 Nov) + 41 RC3 (available to testers); dashboard 'Henuz incelemeye gonderilmedi', production inactive; 43 not yet uploaded; trader declaration 'Islem gerekli' (due Feb 2027) (out/STORE_STATE_43.md). 5 open questions, 1 observations. New nodes D +d-23c-accept (ACCEPTED, pointer BUILD-43) and D +build-43, BUILT (not submitted for review) · build 43 (iOS buildNumber 43 + Android versionCode 43, EAS production, backend production nufwrcqjiwbtydgcsukv) from the D-23c-ACCEPT head 0a2a90f · iOS auto-submitted to ASC / TestFlight; AAB C:/jfb/joinfolk-43.aab awaiting the Owner (Play closed test Alpha); nothing submitted for App Review / Play review; 41 pending release and 42 untouched, pointer OPS-PROD-1 / SUBMIT-43 (26 Nov); G6, track pointers, accepted heads and every other node unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d); build 43 points at production and will not function fully until Packet C / OPS-PROD-1 applies them."
     }
   ],
   "delegated_decision_policy": {
@@ -309857,6 +309953,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "S-PW-R10a-1-R5 (Web spw-r10 4e91f976, IMPLEMENTED (S-PW-R10a-1-R5, awaiting review 167-R2); S-PW node pointer REVIEW-167-R2); the accepted Web head, execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r5-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R5.md"
+    },
+    {
+      "at": "2026-11-22T11:21:43.000Z",
+      "previous": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+      "current": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "D-23c-ACCEPT recorded + BUILD-43 built (Mobile d12-mobile d23c 0a2a90f3, build 43 iOS + AAB, EAS production; BUILT (not submitted for review) · build 43 (iOS buildNumber 43 + Android versionCode 43, EAS production, backend production nufwrcqjiwbtydgcsukv) from the D-23c-ACCEPT head 0a2a90f · iOS auto-submitted to ASC / TestFlight; AAB C:/jfb/joinfolk-43.aab awaiting the Owner (Play closed test Alpha); nothing submitted for App Review / Play review; 41 pending release and 42 untouched; node pointer OPS-PROD-1 / SUBMIT-43 (26 Nov)); execution checkpoint, track pointers and every other node unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-43-20261122/TASK_RECORD_JF027_BUILD_43.md"
     }
   ],
   "next_checkpoint": {
@@ -329376,5 +329480,6 @@
   "updated_at_before_20261121_d_23c_r3": "2026-11-21T19:19:00.000Z",
   "updated_at_before_20261122_spwr10r4": "2026-11-21T23:48:48.000Z",
   "updated_at_before_20261122_d_23c_r4": "2026-11-22T00:07:14.000Z",
-  "updated_at_before_20261122_spwr10r5": "2026-11-22T07:11:38.000Z"
+  "updated_at_before_20261122_spwr10r5": "2026-11-22T07:11:38.000Z",
+  "updated_at_before_20261122_build_43": "2026-11-22T07:31:08.000Z"
 }
