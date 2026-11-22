@@ -89656,6 +89656,26 @@
         "BRIDGE_P9_R18.txt": "the bridge, kept in the evidence folder"
       },
       "limitations": "implementer self-check by a fresh implementer session (D-SESSION-ROLE-1; review 168 is another session); local disposable containers only (p9r18-db 127.0.0.1:59745, p9r18-chain 127.0.0.1:59746, fresh for the proof); staging read only (catalogue metadata); the replay synthesizes the arguments (the captures keep RPC names only); the Edge worker unit-tested with injected fetch / db (no storage service locally); no client changed (the binds are d23d / R10b); no live Stripe key; PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d)"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R10A1R8-20261122",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r8-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R8.md",
+      "sha256": "AF715528A29748863B9B658D17714E213D0F3D611700A36B66399EE3C2AC26CC",
+      "observed_at": "2026-11-22T16:58:47.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/build_r10r8.sh (dashboard tsc -p / tsc -b / vite build spw + staging + production / node --test / vitest; web tsc / build / npm test); scripts/fb_r10r8.sh (fails-before on extracts of 75f9079 / 11751d8, head; logs/FB_*); scripts/driver_r10r8.mjs + go.sh + walk/*.js (staging 217d on the alias r10r8, R10A8-* writes only; playwright-core + system Chrome; provoked map-write failures by the driver route; non-2xx error codes logged); har_summary_r10r8.py; pii_r10r8.py; decisions_r10r8.py (step 0); locales_r10r8.py; deploy_r10r8.sh (aliases r10r8 / r10r8b); lh_r10r8.mjs; ledger_spwr10r8.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R10a-1-R8 (Web spw-r10 89551746 = 75f90794 + 3 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R10A_1_R8.md": "AF715528A29748863B9B658D17714E213D0F3D611700A36B66399EE3C2AC26CC",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "staging 217d only (no production); the prevention mirrors the server's count-mode seat rule on the client (a seat it does not reproduce is not asked about: the repair catches it); Birlestir asks after a verified take-back; undo / redo not asked; the map mirror can be older than the server's (OQ-SPWR10R7-3)",
+      "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
     }
   ],
   "source_references": [
@@ -90148,7 +90168,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R18_IMPLEMENTED_REVIEW_168_NEXT_P_39503192",
-  "updated_at": "2026-11-22T16:04:38.000Z",
+  "updated_at": "2026-11-22T16:58:47.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -90769,5 +90789,6 @@
   "updated_at_before_20261122_spwr10r6": "2026-11-22T11:21:43.000Z",
   "updated_at_before_20261122_spwr10r7": "2026-11-22T14:09:25.000Z",
   "updated_at_before_20261122_p9r18": "2026-11-22T15:36:35.000Z",
-  "execution_checkpoint_before_20261122_p9r18": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63"
+  "execution_checkpoint_before_20261122_p9r18": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+  "updated_at_before_20261122_spwr10r8": "2026-11-22T16:04:38.000Z"
 }

@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-22T16:04:38.000Z",
+  "updated_at": "2026-11-22T16:58:47.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -36061,6 +36061,13 @@
           "status": "OPEN",
           "reason": "JF027-P9-R18 (P9 track, implementer, fresh session: D-218-SCOPE recorded at step 0 - additive only; 218 a new file, 217d not edited) at Platform p9-r10 39503192 (82809a63 + 6 commits of 10, 0 sub-agents, no live key used); migration 218 EF2CABEA (applied nowhere but local disposable databases; manifest 227, runbook m218|227); the media-renditions Edge worker; 207 - 217d frozen; Docker chain V4 #45..#227 from scratch (--reapply) 183 applied / 0 stops / 0 warnings; staging shape (OPS-217d backup B, 732 Events) -> m217d -> m218: commit window 1,118 / 1,055 / 1,030 ms vs 217d 1,071 / 1,017 / 1,035 ms on the same sample (statements 634-713 vs 644-699 ms), capacity rows 732 identical; re-run recorded, REAPPLY x2 catalogue + data unchanged, R149-06 nothing to do, refusals PREREQUISITE_MISSING / PREIMAGE_DRIFT; backfill jobs 491 queued + 13 missing_file / 0 failed, cities 71; replay 163 calls 157 identical / 6 superset / 0 differs; anon sweep 70 functions 0 leaks, photo leaks 0; suite 218 44 / 44 (217d 2 / 44, 0 x 42883); battery 81 suites 0 earlier rows changed; contracts 1,625 / 1,617 / 5 skipped / 3 pre-existing; Edge 52 / 52, 15 / 15 type-check; staging metadata (read only) = local 217d, OPS-218 adds 45 functions / 2 policies / 2 triggers / 25 constraints / 50 columns; 23 declared deviations; P9 node +p9-r18 IMPLEMENTED · awaiting review 168, node pointer REVIEW-168 (binds 39503192); track, global, S and D pointers, G6, accepted heads (platform_accepted_head 82809a63) and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d).",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r18-20261122/TASK_RECORD_JF027_P9_R18.md"
+        },
+        {
+          "at": "2026-11-22T16:58:47.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "S-PW-R10a-1-R8 implemented (short follow-on to R7 before review: D-RESERVE-EDIT-1, OQ-SPWR10R7-1; Web spw-r10 89551746 = 75f90794 + 3 commits of 3, not pushed; fresh session, no subagent; staging 217d): D-RESERVE-EDIT-1: (a) a geometry edit that would remove seats holding a Host reserve asks first ('Bu islem n rezerv koltugu kaldiracak.' / 'Rezervi serbest birak ve devam et' / 'Vazgec'; lib/seatmapV2/reserveGuard mirrors 217d's seat survival rule; Vazgec writes nothing; continue = release_reserve_v1 with exactly those seats, verified, then the geometry) for a block delete, a row / seat reduction (incl. the debounced field edit), a corridor / aisle, a sub-block, Bol / Yelpaze inside their own question (no longer a refusal for reserved seats only) and Birlestir after its verified take-back (217d has no merge preview); (b) a plan whose only load-check failure is a reserve on seats that no longer exist shows 'Rezerv artik olmayan koltuklarda' + 'Rezervi kaldir' in every browser without the operation's snapshot (the write layer's new 'repair' run; verified; readiness re-read; plan re-checked -> unlocked); every other failure keeps the R7 lock; walk finding fixed (commit 3): with a deleted type's seats too, the mirror browser's R7 type rule now runs first, then the button; staging: the four kinds (rows n=2, aisle n=1, delete n=3, Yelpaze n=7) each Vazgec 0 writes / continue released + applied / 0 reserves on missing seats / no lock; browser 2 repair = 1 release write, unlocked; R7 regression (7 paths 0 writes, 3-refusal recovery 2.0 s exact, type deletion, carry walk field-identical) holds; Lighthouse 89 vs 89. Step 0: D-RESERVE-EDIT-1, D-R10A1R8-SCOPE recorded. S-PW node IMPLEMENTED (S-PW-R10a-1-R7 + S-PW-R10a-1-R8, awaiting review 167-R4), pointer REVIEW-167-R4 (reviews R7 + R8 together: d566089..head); track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217d.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r8-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R8.md"
         }
       ],
       "execution_subgates": [
@@ -56662,8 +56669,8 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4 +review-163-r3 +s-pw-r9e-accept +ops-web-9 +s-pw-r9f +review-165 +s-pw-r9f-r1 +review-165-r1 +s-pw-r9f-accept +ops-web-10 +s-pw-r10a-1-r3 +review-167 +s-pw-r10a-1-r4 +review-167-r1 +s-pw-r10a-1-r5 +review-167-r2 +s-pw-r10a-1-r6 +review-167-r3 +s-pw-r10a-1-r7",
-        "status": "IMPLEMENTED (S-PW-R10a-1-R7, awaiting review 167-R4)",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4 +review-163-r3 +s-pw-r9e-accept +ops-web-9 +s-pw-r9f +review-165 +s-pw-r9f-r1 +review-165-r1 +s-pw-r9f-accept +ops-web-10 +s-pw-r10a-1-r3 +review-167 +s-pw-r10a-1-r4 +review-167-r1 +s-pw-r10a-1-r5 +review-167-r2 +s-pw-r10a-1-r6 +review-167-r3 +s-pw-r10a-1-r7 +s-pw-r10a-1-r8",
+        "status": "IMPLEMENTED (S-PW-R10a-1-R7 + S-PW-R10a-1-R8, awaiting review 167-R4)",
         "pointer": "REVIEW-167-R4",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
@@ -58525,6 +58532,16 @@
           "record_sha256": "862E1E100B61B98D7F462048ACAF0A6965DC88D8043FF4FE41002BDCF5763F20",
           "next": "REVIEW-167-R4",
           "see": "spw_r10a1r7_20261122_spwr10r7"
+        },
+        "node_before_20261122_spwr10r8": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4 +review-163-r3 +s-pw-r9e-accept +ops-web-9 +s-pw-r9f +review-165 +s-pw-r9f-r1 +review-165-r1 +s-pw-r9f-accept +ops-web-10 +s-pw-r10a-1-r3 +review-167 +s-pw-r10a-1-r4 +review-167-r1 +s-pw-r10a-1-r5 +review-167-r2 +s-pw-r10a-1-r6 +review-167-r3 +s-pw-r10a-1-r7",
+        "status_before_20261122_spwr10r8": "IMPLEMENTED (S-PW-R10a-1-R7, awaiting review 167-R4)",
+        "implemented_in_spwr10r8_20261122_spwr10r8": {
+          "at": "2026-11-22T16:58:47.000Z",
+          "web_head": "89551746031b415962e4da248b35a35b137e8b52",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r8-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R8.md",
+          "record_sha256": "AF715528A29748863B9B658D17714E213D0F3D611700A36B66399EE3C2AC26CC",
+          "next": "REVIEW-167-R4",
+          "see": "spw_r10a1r8_20261122_spwr10r8"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -86055,6 +86072,71 @@
         "accepted_heads": "unchanged (platform_accepted_head 82809a63)",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d)"
+      },
+      "spw_r10a1r8_20261122_spwr10r8": {
+        "at": "2026-11-22T16:58:47.000Z",
+        "date": "2026-11-22",
+        "packet": "JF027-S-PW-R10a-1-R8 (S-PW track, Web: short follow-on to S-PW-R10a-1-R7 before REVIEW-167-R4 - reserve-aware geometry edits (the question before a write that removes reserved seats) and the one-button repair of a reserve on seats that no longer exist; D-RESERVE-EDIT-1, OQ-SPWR10R7-1)",
+        "node": "+s-pw-r10a-1-r8",
+        "implementer": "one fresh AI session; subagents 0",
+        "brief": "C:/dev/jf-briefs/S-PW-R10a-1-R8.md (sha256 86B648D03D65E3A729842EE06BF8DF72B5DC35C2F979C1EE420CEFFA3EBE05BD)",
+        "inputs": {
+          "record": "s-pw-r10a-1-r7-20261122 TASK_RECORD_JF027_S_PW_R10A_1_R7.md + BRIDGE_SPW_R10A_1_R7.txt (OQ-SPWR10R7-1..3)",
+          "briefs": "S-PW-R10a-1-R7.md (D-EDITOR-ROLLBACK-2), S-PW-R10a-1-R8.md",
+          "rulings": "RULINGS-20261116.md (+ appends), contract section 34, D-RESERVE-EDIT-1"
+        },
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/spw-web",
+          "branch": "spw-r10 (from 75f9079)",
+          "base": "75f90794",
+          "head": "89551746031b415962e4da248b35a35b137e8b52",
+          "commits": [
+            "83f7097e129bbc285806acf73711a0c0a3b18f6f SPWR10R8-1-RESERVE-EDITS: JF027 S-PW-R10a-1-R8, D-RESERVE-EDIT-1 (Owner 2026-11-22 16:50; answers OQ-SPWR10R7-1; staging 217d, server unchanged).",
+            "11751d8e855b614434d82c20ad1b9028a13c660f SPWR10R8-2-CONTRACT-35: JF027 S-PW-R10a-1-R8. docs/JF027-S-PW-R3-CLIENT-CONTRACT.md section 35 (append-only; before-copy in the evidence records-before; amends",
+            "89551746031b415962e4da248b35a35b137e8b52 SPWR10R8-3-WALK-BOTH-REPAIRS: JF027 S-PW-R10a-1-R8, the staging walk's finding in this packet's own code (r10r8 alias, 217d), fixed. Walk R1 (D-RESERVE-EDIT-1"
+          ],
+          "pushed": false,
+          "alias": "r10r8.joinfolk-dashboard-live.pages.dev (staging, kept for REVIEW-167-R4; r10r7 kept by R7)"
+        },
+        "platform": "unchanged (staging 217d; no new RPC)",
+        "mobile": "unchanged",
+        "bridge": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r8-20261122/BRIDGE_SPW_R10A_1_R8.txt",
+        "proof": {
+          "prevention": "staging r10r8 (83f7097): kind 2 Parter-2 rows 6 -> 5 'Uygula' -> n=2, Vazgec 0 writes, continue release_reserve_v1 + upsert_layout_area_v1, 0 on missing seats, reload no lock; L-shaped block (front row 17 seats as predicted): kind 3 'Koridor ekle' after seat 10 -> n=1 (A17), continue release + layout_apply_cut_v1; kind 1 Sil / Delete -> n=3, Vazgec 0 writes, continue release + delete x2; kind 4 Yelpaze 2 of a second L block (A11-A17 reserved) -> its question 'Bu islem 7 rezerv koltugu kaldiracak.' with the new buttons, Vazgec 0 writes, continue release + Yelpaze; every continue: 0 reserves on missing seats, no lock after reload",
+          "repair": "a plan with a reserve on 2 gone seats + 19 seats under a deleted type: browser 2 (rebuilt map) = the R7 lock, no button, 0 writes; browser 1 (map mirror; commit 3) dropped the type's rows (1 map write) and showed 'Rezervi kaldir'; browser 2 reload -> the reserve line + button, pressed -> release_reserve_v1 the only write, reserves + readiness re-read, unlocked ('Rezerv kaldirildi ...'), a paint then written (ready 255); browser 1 reload unlocked",
+          "regression": "walk L run 2: 3 map refusals -> Plan tutarsiz, 7 paths 0 writes (refused + named), Onceki plana don 2.0 s exact (also after reload), then 11 writes x 200; commit-4 type deletion alone: browser 2 locked (goneType), browser 1 dropped + unlocked, browser 2 unlocked; carry walk: 2nd Bol, Yelpaze 4 (reserve carried), Birlestir, refused undo, undo / redo x2 field-identical, reload exact, 0 keys; the R6 waiting carry landed once",
+          "tests": "12 new rows (RE-1..6, RP-1..6): on 75f9079 8 / 11 fail by AssertionError (3 controls pass), RP-6 fails on 11751d8, 12 / 12 at head; gate at 8955174: tsc -p / -b 0, builds 0, node 699 / 699, vitest 1699 / 0 / 11, web 270 / 0 / 1",
+          "lighthouse": "13.5.0 desktop editor route, 3 interleaved pairs: head 89 vs 75f9079 89 (delta 0, pass); LCP 1985 / 1940 ms; TBT 0; CLS 0.002",
+          "har": "4,348 RPC (host 4,151 / 53 names; browser 2 197 / 26): retired 0, not allow-listed 0, production answered 0, tokens 0; PII 0"
+        },
+        "decisions_recorded": [
+          "D-RESERVE-EDIT-1",
+          "D-R10A1R8-SCOPE (step 0)"
+        ],
+        "open_questions": [
+          "OQ-SPWR10R8-1 (218): undo / redo of a geometry change are not asked; what they leave on gone seats is the repair's case; the server cascade (D-RESERVE-EDIT-1 (c), P9-R18 item 8 addendum) removes the need",
+          "OQ-SPWR10R8-2 (218): a merge preview (or the cascade) lets Birlestir ask before writing (DEV-R10R8-2)",
+          "OQ-SPWR10R7-3 seen again (DEV-R10R8-3): a browser whose map mirror is older writes it whole (map read = 218); OQ-SPWR10R7-2, OQ-SPWR10R6-1/-2, OQ-SPWR10R5-1 carried; OQ-SPWR10R7-1 answered by D-RESERVE-EDIT-1"
+        ],
+        "declared_deviations": [
+          "DEV-R10R8-1 r10r7-page LC-1's fixture gains a second inconsistency (its reserve-only case is now RP-2's repair; superseded by D-RESERVE-EDIT-1 (b)); assertions unchanged",
+          "DEV-R10R8-2 Birlestir asks after its verified take-back (no merge preview in 217d); not walked (no reserve-only merge loss on the walk plans), unit RE-6",
+          "DEV-R10R8-3 walk L run 1: recovery not verifiable because browser 1's map mirror was older than browser 2's later paint (OQ-SPWR10R7-3); harness reset, run 2 exact",
+          "DEV-R10R8-4 carry runs 1-2 (typeless seats from walk L's Silgi; a second aisle made Birlestir lose 2 painted seats: R4 refusal, verified); run 3 clean",
+          "DEV-R10R8-5 walk set-up through the editor's own calls (L blocks, reserves, the broken plan of the repair walk)",
+          "DEV-R10R8-6 the walk write filter first counted a /storage avatar GET; filter fixed",
+          "DEV-R10R8-7 the commit-3 fix was walked from a working-tree deploy; the head's staging build is byte-identical to it (310 files)"
+        ],
+        "pointer_note": "track and global pointers unchanged (D-LEDGER-POINTERS-1); the S-PW node keeps its own pointer REVIEW-167-R4, which now reviews S-PW-R10a-1-R7 and -R8 together (d566089..89551746)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r8-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R8.md",
+        "record_sha256": "AF715528A29748863B9B658D17714E213D0F3D611700A36B66399EE3C2AC26CC",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r8-20261122/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "REVIEW-167-R4 next (reviews d566089..89551746: S-PW-R10a-1-R7 + S-PW-R10a-1-R8)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
       }
     },
     {
@@ -172365,6 +172447,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (P9-R18 brief; D-218-SCOPE (step 0); D-UNATTENDED-1; 0 sub-agents)",
       "reason": "JF027-P9-R18 (P9 track, implementer, fresh session: D-218-SCOPE recorded at step 0 - additive only; 218 a new file, 217d not edited) at Platform p9-r10 39503192 (82809a63 + 6 commits of 10, 0 sub-agents, no live key used); migration 218 EF2CABEA (applied nowhere but local disposable databases; manifest 227, runbook m218|227); the media-renditions Edge worker; 207 - 217d frozen; Docker chain V4 #45..#227 from scratch (--reapply) 183 applied / 0 stops / 0 warnings; staging shape (OPS-217d backup B, 732 Events) -> m217d -> m218: commit window 1,118 / 1,055 / 1,030 ms vs 217d 1,071 / 1,017 / 1,035 ms on the same sample (statements 634-713 vs 644-699 ms), capacity rows 732 identical; re-run recorded, REAPPLY x2 catalogue + data unchanged, R149-06 nothing to do, refusals PREREQUISITE_MISSING / PREIMAGE_DRIFT; backfill jobs 491 queued + 13 missing_file / 0 failed, cities 71; replay 163 calls 157 identical / 6 superset / 0 differs; anon sweep 70 functions 0 leaks, photo leaks 0; suite 218 44 / 44 (217d 2 / 44, 0 x 42883); battery 81 suites 0 earlier rows changed; contracts 1,625 / 1,617 / 5 skipped / 3 pre-existing; Edge 52 / 52, 15 / 15 type-check; staging metadata (read only) = local 217d, OPS-218 adds 45 functions / 2 policies / 2 triggers / 25 constraints / 50 columns; 23 declared deviations; P9 node +p9-r18 IMPLEMENTED · awaiting review 168, node pointer REVIEW-168 (binds 39503192); track, global, S and D pointers, G6, accepted heads (platform_accepted_head 82809a63) and task statuses unchanged; PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d)."
+    },
+    {
+      "at": "2026-11-22T16:58:47.000Z",
+      "kind": "JF027_SPW_R10A1R8_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-PW-R10a-1-R8 brief 2026-11-22; no subagent)",
+      "reason": "S-PW-R10a-1-R8 implemented (short follow-on to R7 before review: D-RESERVE-EDIT-1, OQ-SPWR10R7-1; Web spw-r10 89551746 = 75f90794 + 3 commits of 3, not pushed; fresh session, no subagent; staging 217d): D-RESERVE-EDIT-1: (a) a geometry edit that would remove seats holding a Host reserve asks first ('Bu islem n rezerv koltugu kaldiracak.' / 'Rezervi serbest birak ve devam et' / 'Vazgec'; lib/seatmapV2/reserveGuard mirrors 217d's seat survival rule; Vazgec writes nothing; continue = release_reserve_v1 with exactly those seats, verified, then the geometry) for a block delete, a row / seat reduction (incl. the debounced field edit), a corridor / aisle, a sub-block, Bol / Yelpaze inside their own question (no longer a refusal for reserved seats only) and Birlestir after its verified take-back (217d has no merge preview); (b) a plan whose only load-check failure is a reserve on seats that no longer exist shows 'Rezerv artik olmayan koltuklarda' + 'Rezervi kaldir' in every browser without the operation's snapshot (the write layer's new 'repair' run; verified; readiness re-read; plan re-checked -> unlocked); every other failure keeps the R7 lock; walk finding fixed (commit 3): with a deleted type's seats too, the mirror browser's R7 type rule now runs first, then the button; staging: the four kinds (rows n=2, aisle n=1, delete n=3, Yelpaze n=7) each Vazgec 0 writes / continue released + applied / 0 reserves on missing seats / no lock; browser 2 repair = 1 release write, unlocked; R7 regression (7 paths 0 writes, 3-refusal recovery 2.0 s exact, type deletion, carry walk field-identical) holds; Lighthouse 89 vs 89. Step 0: D-RESERVE-EDIT-1, D-R10A1R8-SCOPE recorded. S-PW node IMPLEMENTED (S-PW-R10a-1-R7 + S-PW-R10a-1-R8, awaiting review 167-R4), pointer REVIEW-167-R4 (reviews R7 + R8 together: d566089..head); track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217d."
     }
   ],
   "delegated_decision_policy": {
@@ -310303,6 +310395,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "P9-R18 implemented migration 218 EF2CABEA at Platform p9-r10 39503192 (IMPLEMENTED · awaiting review 168); P9 node pointer REVIEW-168 (binds 39503192); track / global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r18-20261122/TASK_RECORD_JF027_P9_R18.md"
+    },
+    {
+      "at": "2026-11-22T16:58:47.000Z",
+      "previous": "JF027_P9_R18_IMPLEMENTED_REVIEW_168_NEXT_P_39503192",
+      "current": "JF027_P9_R18_IMPLEMENTED_REVIEW_168_NEXT_P_39503192",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "S-PW-R10a-1-R8 (Web spw-r10 89551746, IMPLEMENTED (S-PW-R10a-1-R7 + S-PW-R10a-1-R8, awaiting review 167-R4); S-PW node pointer REVIEW-167-R4 unchanged); the accepted Web head, execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r8-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R8.md"
     }
   ],
   "next_checkpoint": {
@@ -329828,5 +329928,6 @@
   "updated_at_before_20261122_spwr10r7": "2026-11-22T14:09:25.000Z",
   "execution_checkpoint_before_20261122_p9r18": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
   "checkpoint_evidence_before_20261122_p9r18": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-161-r1-20261118/FINDINGS_161_R1.md",
-  "updated_at_before_20261122_p9r18": "2026-11-22T15:36:35.000Z"
+  "updated_at_before_20261122_p9r18": "2026-11-22T15:36:35.000Z",
+  "updated_at_before_20261122_spwr10r8": "2026-11-22T16:04:38.000Z"
 }
