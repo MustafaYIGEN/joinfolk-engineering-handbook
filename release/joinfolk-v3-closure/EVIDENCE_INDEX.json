@@ -89697,6 +89697,30 @@
         "OPS_218_INPUTS.md": "re-measured at the R1 head"
       },
       "limitations": "implementer self-check by a fresh implementer session (D-SESSION-ROLE-1; review 168-R1 is another session); local disposable containers only (p9r18r1-db 127.0.0.1:59755, p9r18r1-chain 127.0.0.1:59756, p9r18r1-storage 127.0.0.1:59757; fresh for the proof); staging read only (catalogue metadata, the guard in the session); the replay synthesizes the arguments (the captures keep RPC names only); the signed-URL test ran a real Storage API with imgproxy stood in by a stub; no client changed (the binds are d23d / R10b); no live Stripe key; PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d)"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R10A1R9-20261122",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r9-20261124/TASK_RECORD_JF027_S_PW_R10A_1_R9.md",
+      "sha256": "F4EAA88BC7508C44BF372EE994587DBBD75D54063219FA2A77B1EF04636E6389",
+      "observed_at": "2026-11-22T19:56:44.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/build_r10r9.sh (dashboard tsc -p / tsc -b / vite build spw + staging + production / node --test / vitest; web tsc / build / npm test); scripts/fb_r10r9.sh (fails-before on extracts of 8955174 / 3bcb0ba; logs/FB_*); scripts/driver_r10r9.mjs + go.sh + walk/*.js (staging 217d on the alias r10r9, R10A9-* writes only; playwright-core + system Chrome; one provoked delete refusal by the driver route; non-2xx error codes logged); har_summary_r10r9.py; pii_r10r9.py; decisions_r10r9.py (step 0); locales_r10r9.py; deploy_r10r9.sh (aliases r10r9 / r10r9b); lh_r10r9.mjs; ledger_spwr10r9.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R10a-1-R9 (Web spw-r10 cb548a1f = 89551746 + 3 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R10A_1_R9.md": "F4EAA88BC7508C44BF372EE994587DBBD75D54063219FA2A77B1EF04636E6389",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": [
+        "two browsers painting within one read -> write window remain last-writer-wins until 218",
+        "the map read is 216's (DEV-R10R9-1; Owner question)",
+        "first-time Host minutes by the EUX2 formula from scripted walks, not a human study"
+      ],
+      "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
     }
   ],
   "source_references": [
@@ -90189,7 +90213,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R18_R1_IMPLEMENTED_REVIEW_168_R1_NEXT_P_889ff84b",
-  "updated_at": "2026-11-22T18:39:12.000Z",
+  "updated_at": "2026-11-22T19:56:44.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -90813,5 +90837,6 @@
   "execution_checkpoint_before_20261122_p9r18": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
   "updated_at_before_20261122_spwr10r8": "2026-11-22T16:04:38.000Z",
   "updated_at_before_20261122_p9r18r1": "2026-11-22T18:29:16.000Z",
-  "execution_checkpoint_before_20261122_p9r18r1": "JF027_P9_R18_IMPLEMENTED_REVIEW_168_NEXT_P_39503192"
+  "execution_checkpoint_before_20261122_p9r18r1": "JF027_P9_R18_IMPLEMENTED_REVIEW_168_NEXT_P_39503192",
+  "updated_at_before_20261122_spwr10r9": "2026-11-22T18:39:12.000Z"
 }
