@@ -89587,6 +89587,30 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "build session self-check; ASC / TestFlight / EAS submission state not read (no session); production ticketing switches not read (production never a command target); Play 43 version code pending the Owner upload; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d); build 43 points at production and will not function fully until Packet C / OPS-PROD-1 applies them"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R10A1R6-20261122",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r6-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R6.md",
+      "sha256": "4BEF4BEADE02BB57EB4D6830D26E992143DFA2856DD56E2A638D2CDC66A09F13",
+      "observed_at": "2026-11-22T12:18:05.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/build_r10r6.sh (dashboard tsc -p / tsc -b / vite build spw + staging + production / node --test / vitest; web tsc / build / npm test); fails-before on an extract of 4e91f97 (classify_fb_r10r6.py); scripts/driver_r10r6.mjs + walk/*.js (staging 217d on the alias r10r6, R10A6-* writes only; playwright-core + system Chrome; provoked map-write failures by the driver route; non-2xx error codes logged); har_summary_r10r6.py; decisions_r10r6.py (step 0); locales_r10r6.py; deploy_r10r6.sh (aliases r10r6 / r10r6b); lh_r10r6.mjs; ledger_spwr10r6.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R10a-1-R6 (Web spw-r10 d5660892 = 4e91f976 + 4 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R10A_1_R6.md": "4BEF4BEADE02BB57EB4D6830D26E992143DFA2856DD56E2A638D2CDC66A09F13",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": [
+        "the broken-state snapshot lives in one browser's localStorage",
+        "client sequential writes on 217d (218 one-write function pending)",
+        "HAR content omitted; error codes only in the RPC log"
+      ],
+      "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
     }
   ],
   "source_references": [
@@ -90079,7 +90103,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R17_R3_IMPLEMENTED_REVIEW_161_R1_NEXT_P_82809a63",
-  "updated_at": "2026-11-22T11:21:43.000Z",
+  "updated_at": "2026-11-22T12:18:05.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -90696,5 +90720,6 @@
   "updated_at_before_20261122_spwr10r4": "2026-11-21T23:48:48.000Z",
   "updated_at_before_20261122_d_23c_r4": "2026-11-22T00:07:14.000Z",
   "updated_at_before_20261122_spwr10r5": "2026-11-22T07:11:38.000Z",
-  "updated_at_before_20261122_build_43": "2026-11-22T07:31:08.000Z"
+  "updated_at_before_20261122_build_43": "2026-11-22T07:31:08.000Z",
+  "updated_at_before_20261122_spwr10r6": "2026-11-22T11:21:43.000Z"
 }

@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-22T11:21:43.000Z",
+  "updated_at": "2026-11-22T12:18:05.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -36040,6 +36040,13 @@
           "status": "OPEN",
           "reason": "JF027-BUILD-43 (D-23c-ACCEPT, D-LAUNCH-43-1): build 43 from the D-23c-ACCEPT head 0a2a90f3 (no code change, no build commit: remote version source 42 -> autoIncrement 43; 0 sub-agents; not pushed), EAS profile production, EAS environment production. Env: EAS environment production, 10 names (values never printed): EXPO_PUBLIC_SUPABASE_URL host nufwrcqjiwbtydgcsukv.supabase.co, EXPO_PUBLIC_SUPABASE_ANON_KEY set (sensitive), EXPO_PUBLIC_ENVIRONMENT production, EXPO_PUBLIC_ENV production, EXPO_PUBLIC_APP_ENV production, EXPO_PUBLIC_SERVER216A 1, EXPO_PUBLIC_DASHBOARD_ORIGIN app.join-folk.com, EXPO_PUBLIC_PUBLIC_ORIGIN join-folk.com, GOOGLE_MAPS_ANDROID_KEY set, EAS_SECRET_GOOGLE_SERVICES file set (out/ENV_NAMES_43_production.tsv); server216a on; free / paid / seated ticketing are runtime server switches (get_public_platform_flags_v1), not bundle config (OQ-B43-2). Maps key: GOOGLE_MAPS_ANDROID_KEY consumed only at build time (app.config.js googleMapsAndroid -> android.config.googleMaps.apiKey -> manifest com.google.android.geo.API_KEY, 1x in the 43 AAB) and at runtime only by react-native-maps 1.20.1 (Maps SDK for Android) in components/map/MapPinCard.tsx; 0x in the JS; no Places / Geocoding / Directions use; iOS Apple Maps, no key; key unchanged (out/MAPS_KEY_43.md). Bundle: local export production b72ea124 vs staging 76ff2760: secrets 0 of 31, Maps key 0, test aids 0 (inert stub names only, as 42), [MEDIA_SWAP] 0, [VIEWER_READY] 0; literal diff 4|4 = anon key 1 + Supabase host 1 + 2 minifier-renamed fragments; shipped Hermes bundles AAB 9d5afde3 / IPA 4e8020f2: production id 1, staging id 0, production anon key 1, secrets 0, MEDIA_SWAP / VIEWER_READY 0 (out/BUNDLE_CHECK_43.txt, out/ARTEFACT_CHECK_43.txt). iOS: EAS 951c501c-022b-4867-9899-ec63a85d8e8e FINISHED 2026-11-22T11:02:22Z, buildNumber 43 (remote 42 -> 43), IPA sha256 e8e5fcaee4f59223ad7d77506d845d90b19c67ae6023e410580e4608bc80fb98, CFBundleVersion 43; --auto-submit submission 5d5268c6-4bff-41e6-89b5-964179746b92 scheduled (ASC 6763148887); TestFlight state not readable from the session (OQ-B43-1); no App Store version created or submitted. Android: EAS 954ebf37-b070-4ac8-97fa-d47e9728a8c2 FINISHED 2026-11-22T11:19:10Z, versionCode 43 (remote 42 -> 43), AAB C:/jfb/joinfolk-43.aab sha256 72d4f29d05e081ee530967bcaaf2db9ff1646f57862c1336e946388ae1b6fa27 (LATEST_AAB.txt; LATEST_APK.txt unchanged); permissions identical to 42, upload cert unchanged; Play upload = Owner (closed test Alpha, 'Yine de devam et'), not sent for review. Store states: ASC / TestFlight not readable (no session); Play Alpha 42 (status (i), Tam kullanima sunum, 20 Nov) + 41 RC3 (available to testers); dashboard 'Henuz incelemeye gonderilmedi', production inactive; 43 not yet uploaded; trader declaration 'Islem gerekli' (due Feb 2027) (out/STORE_STATE_43.md). 5 open questions, 1 observations. New nodes D +d-23c-accept (ACCEPTED, pointer BUILD-43) and D +build-43, BUILT (not submitted for review) · build 43 (iOS buildNumber 43 + Android versionCode 43, EAS production, backend production nufwrcqjiwbtydgcsukv) from the D-23c-ACCEPT head 0a2a90f · iOS auto-submitted to ASC / TestFlight; AAB C:/jfb/joinfolk-43.aab awaiting the Owner (Play closed test Alpha); nothing submitted for App Review / Play review; 41 pending release and 42 untouched, pointer OPS-PROD-1 / SUBMIT-43 (26 Nov); G6, track pointers, accepted heads and every other node unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d); build 43 points at production and will not function fully until Packet C / OPS-PROD-1 applies them.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-43-20261122/TASK_RECORD_JF027_BUILD_43.md"
+        },
+        {
+          "at": "2026-11-22T12:18:05.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "S-PW-R10a-1-R6 implemented (repair after REVIEW-167-R2: D-R167R2-RATINGS, D-EDITOR-ROLLBACK-1; Web spw-r10 d5660892 = 4e91f976 + 4 commits of 4, not pushed; fresh session, no subagent; staging 217d): verified rollback with a pre-operation snapshot of the whole plan in browser storage, 'islem geri alindi' only on an equal read-back, otherwise 'Plan tutarsiz' (persistent banner, Onceki plana don, edits off, survives reload) (R167R2-01 / -03); status lines never overwrite a failure, Bol names the reserves' outcome, a reserve that cannot be carried is kept and carried later (R167R2-02); seat-bar reserve SEAT_NOT_FOUND -> snapshot retake + retry, refusal shown on Sira.koltuk (R167R2-04); P4 (overlap neighbours named + marked); contract section 33; two walk findings fixed (merge keeps cut ids; carry retry once). Step 0: D-R167R2-RATINGS, D-EDITOR-ROLLBACK-1, D-R10A1R6-SCOPE recorded. S-PW node IMPLEMENTED (S-PW-R10a-1-R6, awaiting review 167-R3), pointer REVIEW-167-R3; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217d.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r6-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R6.md"
         }
       ],
       "execution_subgates": [
@@ -56641,9 +56648,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4 +review-163-r3 +s-pw-r9e-accept +ops-web-9 +s-pw-r9f +review-165 +s-pw-r9f-r1 +review-165-r1 +s-pw-r9f-accept +ops-web-10 +s-pw-r10a-1-r3 +review-167 +s-pw-r10a-1-r4 +review-167-r1 +s-pw-r10a-1-r5",
-        "status": "IMPLEMENTED (S-PW-R10a-1-R5, awaiting review 167-R2)",
-        "pointer": "REVIEW-167-R2",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4 +review-163-r3 +s-pw-r9e-accept +ops-web-9 +s-pw-r9f +review-165 +s-pw-r9f-r1 +review-165-r1 +s-pw-r9f-accept +ops-web-10 +s-pw-r10a-1-r3 +review-167 +s-pw-r10a-1-r4 +review-167-r1 +s-pw-r10a-1-r5 +review-167-r2 +s-pw-r10a-1-r6",
+        "status": "IMPLEMENTED (S-PW-R10a-1-R6, awaiting review 167-R3)",
+        "pointer": "REVIEW-167-R3",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -58482,6 +58489,17 @@
           "record_sha256": "891550E71D3D1C198AC4065FA0A9D76061686A6BBA41960C9D2CDB493ACCB8CD",
           "next": "REVIEW-167-R2",
           "see": "spw_r10a1r5_20261122_spwr10r5"
+        },
+        "node_before_20261122_spwr10r6": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4 +review-163-r3 +s-pw-r9e-accept +ops-web-9 +s-pw-r9f +review-165 +s-pw-r9f-r1 +review-165-r1 +s-pw-r9f-accept +ops-web-10 +s-pw-r10a-1-r3 +review-167 +s-pw-r10a-1-r4 +review-167-r1 +s-pw-r10a-1-r5 +review-167-r2",
+        "status_before_20261122_spwr10r6": "REVIEWED: REPAIR_REQUIRED (review 167-R2 of 4e91f97: S-PW-R10a-1-R5 -> S-PW-R10a-1-R6)",
+        "pointer_before_20261122_spwr10r6": "S-PW-R10a-1-R6",
+        "implemented_in_spwr10r6_20261122_spwr10r6": {
+          "at": "2026-11-22T12:18:05.000Z",
+          "web_head": "d56608926a4abf0875f488cf66397aa4041d781d",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r6-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R6.md",
+          "record_sha256": "4BEF4BEADE02BB57EB4D6830D26E992143DFA2856DD56E2A638D2CDC66A09F13",
+          "next": "REVIEW-167-R3",
+          "see": "spw_r10a1r6_20261122_spwr10r6"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -85767,6 +85785,80 @@
         "accepted_heads": "unchanged",
         "release": "NOT_SUBMITTED / NOT_RELEASED (BUILD-43 ruling c)",
         "production": "PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d); build 43 points at production and will not function fully until Packet C / OPS-PROD-1 applies them"
+      },
+      "spw_r10a1r6_20261122_spwr10r6": {
+        "at": "2026-11-22T12:18:05.000Z",
+        "date": "2026-11-22",
+        "packet": "JF027-S-PW-R10a-1-R6 (S-PW track, Web: repair after REVIEW-167-R2 - verified rollback + pre-operation snapshot + Plan tutarsiz / Onceki plana don (R167R2-01 / -03), the reserve loss on a split named and kept (R167R2-02), the refused seat-bar reserve shown + snapshot retake (R167R2-04), P4 records)",
+        "node": "+s-pw-r10a-1-r6",
+        "implementer": "one fresh AI session; subagents 0",
+        "brief": "C:/dev/jf-briefs/S-PW-R10a-1-R6.md (sha256 4FC076D66F941263617B383D900779DE3D5D210CA3C1FE57CEBE9D726C091B18)",
+        "inputs": {
+          "review": "review-167-r2-20261122 FINDINGS_167_R2.md + BRIDGE_REVIEW_167_R2.txt",
+          "record": "s-pw-r10a-1-r6-20261122 TASK_RECORD_JF027_S_PW_R10A_1_R6.md",
+          "briefs": "S-PW-R10a-1-R6.md, S-PW-R10a-1-R6.md",
+          "rulings": "RULINGS-20261116.md (+ appends), contract sections 30-32, D-R167R2-RATINGS, D-EDITOR-ROLLBACK-1"
+        },
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/spw-web",
+          "branch": "spw-r10 (from 4e91f97)",
+          "base": "4e91f976",
+          "head": "d56608926a4abf0875f488cf66397aa4041d781d",
+          "commits": [
+            "4b6e908d65197a105b920a88620f3b73e56bc681 SPWR10R6-1-VERIFIED-ROLLBACK-PLAN-TUTARSIZ: JF027 S-PW-R10a-1-R6, the REVIEW-167-R2 repairs (D-R167R2-RATINGS, D-EDITOR",
+            "e9fb491ad2eea8d7dd11ca883018ba006f4ffcaa SPWR10R6-2-CONTRACT-33: JF027 S-PW-R10a-1-R6. docs/JF027-S-PW-R3-CLIENT-CONTRACT.md section 33 (append-only; before-cop",
+            "b92725b76620d15335f65cd85f7efa092f864f33 SPWR10R6-3-WALK-MERGE-CUT-PARENT: JF027 S-PW-R10a-1-R6, the staging walk's finding in this packet's own code (r10r6 ali",
+            "d56608926a4abf0875f488cf66397aa4041d781d SPWR10R6-4-WALK-CARRY-RETRY-ONCE: JF027 S-PW-R10a-1-R6, the staging walk's finding in this packet's own code (r10r6 ali"
+          ],
+          "pushed": false,
+          "alias": "r10r6.joinfolk-dashboard-live.pages.dev (staging, kept for REVIEW-167-R3)"
+        },
+        "platform": "unchanged (staging 217d; no new RPC)",
+        "mobile": "unchanged",
+        "bridge": "S-PW-R10a-1-R6 bridge: TASK_RECORD_JF027_S_PW_R10A_1_R6.md (reviewer 5x repro 6/6 exact; 3 refusals -> Plan tutarsiz -> reload -> Onceki plana don exact; reserve carried / kept + carried later; seat-bar retake 1.2 s; forced x4 exact; Lighthouse head 90 vs 89)",
+        "proof": {
+          "repro_5x": "Birlestir of a Bol's halves (aisles), Geri al with the map write refused once: 6/6 = the pre-undo plan right after / 20 s / after reload, named 'islem geri alindi', no banner, 1 active / 0 empty, readiness unchanged",
+          "three_refusals": "Birlestir with 3 consecutive map refusals: 'Plan tutarsiz' banner, edits off, snapshot broken; reload -> banner found on load; Onceki plana don 2.1 s -> 0 differences vs pre-merge, 1/0, readiness unchanged (walk T run 1 on e9fb491 = finding fixed in b92725b)",
+          "natural_trigger": "N: reserved row moved, reserve carried ('Bolundu ... rezerv tasindi.'); N2: block typeless -> 'Bolundu ... rezerv tasinamadi -- ...' stays, record kept, carried after retype (1/0); finding N2 (carry retry loop) fixed in d566089",
+          "seat_bar": "re-created seats: SEAT_NOT_FOUND -> snapshot 200 -> reserve 200 in 1.2 s",
+          "regression": "carry walk Bol -> Bol -> Yelpaze -> Birlestir -> undo/redo x2 field-identical; forced x4 exact with the verified line; readiness on 2 legacy-closed plans agrees; Lighthouse 90 vs 89 (delta +1)",
+          "tests": "11 new rows: on 4e91f97 10 fail by AssertionError + 1 control; 11/11 pass; gate tsc -p/-b 0, builds 0, node 699, vitest 1676/0/11, web 270/0/1"
+        },
+        "decisions_recorded": [
+          "D-R167R2-RATINGS",
+          "D-EDITOR-ROLLBACK-1",
+          "D-R10A1R6-SCOPE (step 0)"
+        ],
+        "p4": [
+          "Iptal / Yelpaze yap kept",
+          "overlap question names the neighbour blocks; applied overlap marked on the canvas",
+          "stale reserve row: 'tasinmayi bekliyor'",
+          "merge refused after its question: recorded, unchanged",
+          "own: missing full stop between the reason and 'Eski kaydi duruyor' (copy, next packet)"
+        ],
+        "open_questions": [
+          "OQ-SPWR10R6-1 (218) one server write for carried operations",
+          "OQ-SPWR10R6-2 (218) reserve_seats_v1 vs the seat snapshot",
+          "OQ-SPWR10R6-3 the broken snapshot is per browser",
+          "OQ-SPWR10R5-1 carried"
+        ],
+        "declared_deviations": [
+          "DEV-R10R6-1 walk findings fixed in commits 3-4; section 33 does not name the two details",
+          "DEV-R10R6-2 5x repro on successive merged blocks + chain C3",
+          "DEV-R10R6-3 natural trigger carried; tasinamadi branch produced with Silgi",
+          "DEV-R10R6-4 harness re-runs kept",
+          "DEV-R10R6-5 gate re-armed once (device on adb before Lighthouse)"
+        ],
+        "pointer_note": "track and global pointers unchanged (D-LEDGER-POINTERS-1); the S-PW node carries its own pointer: REVIEW-167-R3",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r6-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R6.md",
+        "record_sha256": "4BEF4BEADE02BB57EB4D6830D26E992143DFA2856DD56E2A638D2CDC66A09F13",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r6-20261122/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "REVIEW-167-R2 next (reviews d5660892)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
       }
     },
     {
@@ -172047,6 +172139,16 @@
       "change_request": "none",
       "authority": "OWNER (D-23c-ACCEPT, BUILD-43 brief) + RELEASE ENGINEER (0 sub-agents)",
       "reason": "JF027-BUILD-43 (D-23c-ACCEPT, D-LAUNCH-43-1): build 43 from the D-23c-ACCEPT head 0a2a90f3 (no code change, no build commit: remote version source 42 -> autoIncrement 43; 0 sub-agents; not pushed), EAS profile production, EAS environment production. Env: EAS environment production, 10 names (values never printed): EXPO_PUBLIC_SUPABASE_URL host nufwrcqjiwbtydgcsukv.supabase.co, EXPO_PUBLIC_SUPABASE_ANON_KEY set (sensitive), EXPO_PUBLIC_ENVIRONMENT production, EXPO_PUBLIC_ENV production, EXPO_PUBLIC_APP_ENV production, EXPO_PUBLIC_SERVER216A 1, EXPO_PUBLIC_DASHBOARD_ORIGIN app.join-folk.com, EXPO_PUBLIC_PUBLIC_ORIGIN join-folk.com, GOOGLE_MAPS_ANDROID_KEY set, EAS_SECRET_GOOGLE_SERVICES file set (out/ENV_NAMES_43_production.tsv); server216a on; free / paid / seated ticketing are runtime server switches (get_public_platform_flags_v1), not bundle config (OQ-B43-2). Maps key: GOOGLE_MAPS_ANDROID_KEY consumed only at build time (app.config.js googleMapsAndroid -> android.config.googleMaps.apiKey -> manifest com.google.android.geo.API_KEY, 1x in the 43 AAB) and at runtime only by react-native-maps 1.20.1 (Maps SDK for Android) in components/map/MapPinCard.tsx; 0x in the JS; no Places / Geocoding / Directions use; iOS Apple Maps, no key; key unchanged (out/MAPS_KEY_43.md). Bundle: local export production b72ea124 vs staging 76ff2760: secrets 0 of 31, Maps key 0, test aids 0 (inert stub names only, as 42), [MEDIA_SWAP] 0, [VIEWER_READY] 0; literal diff 4|4 = anon key 1 + Supabase host 1 + 2 minifier-renamed fragments; shipped Hermes bundles AAB 9d5afde3 / IPA 4e8020f2: production id 1, staging id 0, production anon key 1, secrets 0, MEDIA_SWAP / VIEWER_READY 0 (out/BUNDLE_CHECK_43.txt, out/ARTEFACT_CHECK_43.txt). iOS: EAS 951c501c-022b-4867-9899-ec63a85d8e8e FINISHED 2026-11-22T11:02:22Z, buildNumber 43 (remote 42 -> 43), IPA sha256 e8e5fcaee4f59223ad7d77506d845d90b19c67ae6023e410580e4608bc80fb98, CFBundleVersion 43; --auto-submit submission 5d5268c6-4bff-41e6-89b5-964179746b92 scheduled (ASC 6763148887); TestFlight state not readable from the session (OQ-B43-1); no App Store version created or submitted. Android: EAS 954ebf37-b070-4ac8-97fa-d47e9728a8c2 FINISHED 2026-11-22T11:19:10Z, versionCode 43 (remote 42 -> 43), AAB C:/jfb/joinfolk-43.aab sha256 72d4f29d05e081ee530967bcaaf2db9ff1646f57862c1336e946388ae1b6fa27 (LATEST_AAB.txt; LATEST_APK.txt unchanged); permissions identical to 42, upload cert unchanged; Play upload = Owner (closed test Alpha, 'Yine de devam et'), not sent for review. Store states: ASC / TestFlight not readable (no session); Play Alpha 42 (status (i), Tam kullanima sunum, 20 Nov) + 41 RC3 (available to testers); dashboard 'Henuz incelemeye gonderilmedi', production inactive; 43 not yet uploaded; trader declaration 'Islem gerekli' (due Feb 2027) (out/STORE_STATE_43.md). 5 open questions, 1 observations. New nodes D +d-23c-accept (ACCEPTED, pointer BUILD-43) and D +build-43, BUILT (not submitted for review) · build 43 (iOS buildNumber 43 + Android versionCode 43, EAS production, backend production nufwrcqjiwbtydgcsukv) from the D-23c-ACCEPT head 0a2a90f · iOS auto-submitted to ASC / TestFlight; AAB C:/jfb/joinfolk-43.aab awaiting the Owner (Play closed test Alpha); nothing submitted for App Review / Play review; 41 pending release and 42 untouched, pointer OPS-PROD-1 / SUBMIT-43 (26 Nov); G6, track pointers, accepted heads and every other node unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d); build 43 points at production and will not function fully until Packet C / OPS-PROD-1 applies them."
+    },
+    {
+      "at": "2026-11-22T12:18:05.000Z",
+      "kind": "JF027_SPW_R10A1R6_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-PW-R10a-1-R6 brief 2026-11-22; no subagent)",
+      "reason": "S-PW-R10a-1-R6 implemented (repair after REVIEW-167-R2: D-R167R2-RATINGS, D-EDITOR-ROLLBACK-1; Web spw-r10 d5660892 = 4e91f976 + 4 commits of 4, not pushed; fresh session, no subagent; staging 217d): verified rollback with a pre-operation snapshot of the whole plan in browser storage, 'islem geri alindi' only on an equal read-back, otherwise 'Plan tutarsiz' (persistent banner, Onceki plana don, edits off, survives reload) (R167R2-01 / -03); status lines never overwrite a failure, Bol names the reserves' outcome, a reserve that cannot be carried is kept and carried later (R167R2-02); seat-bar reserve SEAT_NOT_FOUND -> snapshot retake + retry, refusal shown on Sira.koltuk (R167R2-04); P4 (overlap neighbours named + marked); contract section 33; two walk findings fixed (merge keeps cut ids; carry retry once). Step 0: D-R167R2-RATINGS, D-EDITOR-ROLLBACK-1, D-R10A1R6-SCOPE recorded. S-PW node IMPLEMENTED (S-PW-R10a-1-R6, awaiting review 167-R3), pointer REVIEW-167-R3; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217d."
     }
   ],
   "delegated_decision_policy": {
@@ -309961,6 +310063,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "D-23c-ACCEPT recorded + BUILD-43 built (Mobile d12-mobile d23c 0a2a90f3, build 43 iOS + AAB, EAS production; BUILT (not submitted for review) · build 43 (iOS buildNumber 43 + Android versionCode 43, EAS production, backend production nufwrcqjiwbtydgcsukv) from the D-23c-ACCEPT head 0a2a90f · iOS auto-submitted to ASC / TestFlight; AAB C:/jfb/joinfolk-43.aab awaiting the Owner (Play closed test Alpha); nothing submitted for App Review / Play review; 41 pending release and 42 untouched; node pointer OPS-PROD-1 / SUBMIT-43 (26 Nov)); execution checkpoint, track pointers and every other node unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-43-20261122/TASK_RECORD_JF027_BUILD_43.md"
+    },
+    {
+      "at": "2026-11-22T12:18:05.000Z",
+      "previous": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+      "current": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "S-PW-R10a-1-R6 (Web spw-r10 d5660892, IMPLEMENTED (S-PW-R10a-1-R6, awaiting review 167-R3); S-PW node pointer REVIEW-167-R3); the accepted Web head, execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r6-20261122/TASK_RECORD_JF027_S_PW_R10A_1_R6.md"
     }
   ],
   "next_checkpoint": {
@@ -329481,5 +329591,6 @@
   "updated_at_before_20261122_spwr10r4": "2026-11-21T23:48:48.000Z",
   "updated_at_before_20261122_d_23c_r4": "2026-11-22T00:07:14.000Z",
   "updated_at_before_20261122_spwr10r5": "2026-11-22T07:11:38.000Z",
-  "updated_at_before_20261122_build_43": "2026-11-22T07:31:08.000Z"
+  "updated_at_before_20261122_build_43": "2026-11-22T07:31:08.000Z",
+  "updated_at_before_20261122_spwr10r6": "2026-11-22T11:21:43.000Z"
 }
