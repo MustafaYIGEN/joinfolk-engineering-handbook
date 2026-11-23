@@ -7689,3 +7689,10 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - D-EDITOR-CUT-2 applied (Böl / Yelpaze / Birleştir off by EDITOR_CARRIED_OPS; R6-R8 machinery removed; the form's writes through writeGate; the reserve question kept; every paint over a fresh read of the server's map -- 216 get_layout_category_map_v1, served by 217d, DEV-R10R9-1 / OQ-SPWR10R9-1); contract section 36; walks on alias r10r9 (kept): R167R4-01 two-browser case kept the newer paint, reserve question x3, regression, bar 1.1 min / hall 1.3 min, Lighthouse 88 vs 90 (pass)
 - Next for S-PW: REVIEW-167-R5 (reviews 8955174..cb548a1f; alias r10r9 on staging). D-LAUNCH-WEB-1: accepted by 27 Nov 18:00 or d81e898 ships. Track / global pointers unchanged.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r9-20261124/TASK_RECORD_JF027_S_PW_R10A_1_R9.md (SHA-256 F4EAA88BC7508C44BF372EE994587DBBD75D54063219FA2A77B1EF04636E6389). PRODUCTION NOT_APPLIED for migrations 121–217d.
+
+# HANDOFF - JF-CLOSE-027 S-PW-R10a-1-R10 implemented (S-PW track, Web: repair after REVIEW-167-R5, D-R167R5-RATINGS; 2026-11-23)
+
+- Web spw-web branch spw-r10 837d8bcf = cb548a1f + 2 commits (of 3; not pushed); fresh session, no subagent. Recorded at step 0: D-R167R5-RATINGS, D-R10A1R10-SCOPE.
+- R167R5-01 paint writes serialised (6/6 at 0 / 300 / 800 / 1500 ms on staging, 0 overlapping map sends; two browsers 30/30); R167R5-03 Koltukları yeniden üret through writeGate (+ copy-on-write, Ops official via gated()); R167R5-04 hint; R167R5-05 polygon corridor fixed (12 lines); contract section 37; R167R5-02 recorded for 218 / 219; gate 1695/0/11; Lighthouse 86 vs 88.
+- Next for S-PW: REVIEW-167-R6 (reviews cb548a1..837d8bcf; alias r10r10 on staging). D-LAUNCH-WEB-1: accepted by 27 Nov 18:00 or d81e898 ships. Track / global pointers unchanged.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r10-20261123/TASK_RECORD_JF027_S_PW_R10A_1_R10.md (SHA-256 4FF73F40CA76A4654FE8296B1995E9BD0968A7170AB07AE417FD58AC2B8E749C). PRODUCTION NOT_APPLIED for migrations 121–217d.
