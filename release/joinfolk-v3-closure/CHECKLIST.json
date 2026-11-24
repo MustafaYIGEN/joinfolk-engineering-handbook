@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-24T01:18:09.000Z",
+  "updated_at": "2026-11-24T08:16:47.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -36096,6 +36096,13 @@
           "status": "OPEN",
           "reason": "S-PW-R10a-1-R11 implemented (the repair of REVIEW-167-R6: D-R167R6-RATINGS; Web spw-r10 73a95c1f = 837d8bcf + 2 commits of 2, not pushed; fresh session, no subagent; staging 218): R167R6-01 (P2) fixed: every entry that sends snapshot_event_seatmap_v1 asks writeRefusal() first (Yayınla's publishWithSnapshot at its entry on a draft and on an already-published plan; the hook's snapshot(origin); the reserve's retake); refused while an undo / redo runs with PLAN_BUSY's line, nothing sent; a draft publish overtaken by an undo is reverted to draft by its own plan-origin revert; the grep over the editor page + Biletler & Plan left none (delete_event_ticket_product_v1 and set_event_seat_selection_mode_v1 now asked); contract section 38. Step 0: D-R167R6-RATINGS, D-R10A1R11-SCOPE recorded. S-PW node IMPLEMENTED (S-PW-R10a-1-R11, awaiting review 167-R7), pointer REVIEW-167-R7; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–218.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r11-20261124/TASK_RECORD_JF027_S_PW_R10A_1_R11.md"
+        },
+        {
+          "at": "2026-11-24T08:16:47.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-P9-R19 (P9 track, implementer, fresh session: D-PREIMAGE-2 and D-028E-1 recorded at step 0; OPS-PROD-0 BLOCK-1 and BLOCK-2 repaired) at Platform p9-r10 09f59a03 (889ff84b + 3 commits of 4, 0 sub-agents); migrations #201-#210 amended in place (their guards assert only JoinFolk's own objects on storage.objects; manifest v1 -> v2, runbook modes 201-210 repinned, the PIN check unchanged); 028E two profiles by head (215 / 218); the runbook's 216-218 operator steps; (a) backup-B train #45..#218 without the emulation: 183 / 183 after #44 (264 rows), every step rc 0, #201 / #202 1,527 / 1,503 ms; fails-before at the post-200 production state: old #201 rc 2 PREIMAGE_DRIFT 434 / 435 (catalogue unchanged), new #201 committed; (b) Baseline V4 chain #45..#227 --reapply: 183 applied, 0 stops, 0 warnings, 183 reapplied; (c) catalogue old-built vs new-built at 218: 0 JoinFolk / 0 vendor lines (backup B worlds 9,219 lines; V4 chains 9,172 lines; comment OIDs only); the head runbook on the old-files world: 201..210 already recorded, catalogue unchanged; (d) REVIEW-168-R1 replay set on backup B old vs new: 228 identical (fixture-normalised; raw 221 identical / 7 fixture-derived), build-41 11 / 11 both; (e) capacity 612 / 612 identical; (f) the head runbook refuses all 10 superseded files (PIN MISMATCH, rc 5), the 889ff84b runbook refuses the amended ones; 028E: #215 128 / 12 (statuses = 889ff84b), 218 131 / 9 (the 9 cron rows), after the operator steps 141 / 0; contracts 1,634: 1,626 pass / 5 skipped / the 3 pre-existing failures; deno check 15 / 15; 12 declared deviations; P9 node +p9-r19 IMPLEMENTED · awaiting review 169, node pointer REVIEW-169 (binds 09f59a03); track, global, S and D pointers, G6, accepted heads (platform_accepted_head 889ff84b) and task statuses unchanged; PRODUCTION NOT_APPLIED (at #44).",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r19-20261124/TASK_RECORD_JF027_P9_R19.md"
         }
       ],
       "execution_subgates": [
@@ -61847,9 +61854,9 @@
         "pointer_rule_20261028_records_3": "node pointer -> STORE-READY (the next packet on the D-13 head); track pointers unchanged (D-LEDGER-POINTERS-1: acceptances move the node pointer only)"
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2 +review-151-r2 +p9-r15-accept +p9-r16 +review-155 +p9-r16-accept +p9-r17 +p9-r17-r1 +review-161 +p9-r17-r2 +p9-r17-r3 +review-161-r1 +p9-r17-accept +p9-r18 +review-168 +p9-r18-r1",
-        "status": "IMPLEMENTED · awaiting review 168-R1",
-        "pointer": "REVIEW-168-R1",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2 +review-151-r2 +p9-r15-accept +p9-r16 +review-155 +p9-r16-accept +p9-r17 +p9-r17-r1 +review-161 +p9-r17-r2 +p9-r17-r3 +review-161-r1 +p9-r17-accept +p9-r18 +review-168 +p9-r18-r1 +review-168-r1 +p9-r18-accept +ops-218 +ops-prod-0 +p9-r19",
+        "status": "IMPLEMENTED · awaiting review 169",
+        "pointer": "REVIEW-169",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -63498,6 +63505,18 @@
           "next": "REVIEW-168-R1",
           "see": "p9_r18_r1_implemented_20261122_p9r18r1",
           "note": "migration 218 regenerated in place 1CF92C03 (applied nowhere but local disposable databases); review 168-R1 binds 889ff84b; platform_accepted_head unchanged (82809a63)"
+        },
+        "node_before_20261124_p9r19": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2 +review-151-r2 +p9-r15-accept +p9-r16 +review-155 +p9-r16-accept +p9-r17 +p9-r17-r1 +review-161 +p9-r17-r2 +p9-r17-r3 +review-161-r1 +p9-r17-accept +p9-r18 +review-168 +p9-r18-r1 +review-168-r1 +p9-r18-accept +ops-218 +ops-prod-0",
+        "status_before_20261124_p9r19": "ACCEPTED (Owner) · 889ff84b · Packet C Platform head · OPS-218 DONE (staging 218) · OPS-PROD-0 DONE (rehearsal on backup B; BLOCK-1 #201-#210 storage.objects pins, BLOCK-2 028E after 216-218 -> Owner)",
+        "pointer_before_20261124_p9r19": "OPS-PROD-1 v2",
+        "implemented_in_p9r19_20261124_p9r19": {
+          "at": "2026-11-24T08:16:47.000Z",
+          "head": "09f59a03",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r19-20261124/TASK_RECORD_JF027_P9_R19.md",
+          "record_sha256": "11C00689FF3836B8310994A5FE4BE032C836F7D10C8B23A5FCCAFB422CE93F48",
+          "next": "REVIEW-169",
+          "see": "p9_r19_implemented_20261124_p9r19",
+          "note": "#201-#210 amended in place (D-PREIMAGE-2; manifest v2) and 028E two profiles (D-028E-1) at 09f59a03; REVIEW-169 binds 09f59a03; platform_accepted_head unchanged (889ff84b)"
         }
       },
       "s_de_d_20261024_records_1": {
@@ -86507,6 +86526,74 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–218"
+      },
+      "p9_r19_implemented_20261124_p9r19": {
+        "at": "2026-11-24T08:16:47.000Z",
+        "date": "2026-11-24",
+        "packet": "JF027-P9-R19 (P9 track; implementer, fresh session; D-PREIMAGE-2: #201-#210 amended in place, JoinFolk-owned storage.objects assertions only; D-028E-1: 028E two profiles by head; the runbook 216-218 steps)",
+        "node": "+p9-r19",
+        "status": "IMPLEMENTED · awaiting review 169",
+        "pointer": "REVIEW-169",
+        "implementer": "one AI session (fresh), 0 sub-agents",
+        "brief": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r19-20261124/logs/P9-R19.md (sha256 491C485488ABBECBECA940903E5DB21DA56AFE5953D4FFA0167543195A1811E1)",
+        "step0": "D-PREIMAGE-2 and D-028E-1 appended to DECISIONS.md at 2026-11-24T07:28:30Z (dry run first, before-copy logs/before/DECISIONS.before_p9r19.md; 7D69FA10 -> C4C2058C)",
+        "input": "ops-prod-0-20261124 (TASK_RECORD, OPS_PROD_1_INPUTS.md, the #201 refusal, the two storage.objects vendor indexes, 028E_CLASSIFICATION 34 rows, the backup-B harness), backup B (sha f15a654a...2605; production data, counts only in evidence), PACKET_C_RUNBOOK.md, RULINGS (D-PREIMAGE-1), the OPS-216 / 217 / 217c / 217d / 218 records",
+        "rulings_applied": "D-PREIMAGE-2, D-028E-1 (Owner, 2026-11-24 08:30); D-PREIMAGE-1",
+        "binds": "09f59a03",
+        "items": {
+          "1": "migrations #201-#210 amended in place: the storage.objects vendor-shape rows (pre-image and post-image) replaced by one JoinFolk-owned item each (its policies + the triggers whose function lives outside a Supabase-managed schema; pre 5c091b83 / post 4f65282a); DDL blocks byte-identical; repin = manifest v1 -> v2 + repins; the runbook PIN check unchanged",
+          "2": "028E: profile 215 (byte for byte the 889ff84b admitted sets) and profile 218 (61 body pins of 30 functions + 22 shape rows + the post207 marker), selected by the ledger head or -v jf028e_profile; P7-5 through m218",
+          "3": "PACKET_C_RUNBOOK: 2.38l (216 .. m218), 2.39 (183 / 264), 3.1 / 3.8 (028E profiles), 3.3 EXPO_ACCESS_TOKEN, 3.4 the off call mandatory, 3.5b-d (217 fix, 218 jobs, 218 worker, PC-VIDEO-RECHECK, the 209 job), smoke 8 near-term Event, 1.2 the #215 lock on hosted"
+        },
+        "bridge": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r19-20261124/BRIDGE_P9_R19.txt",
+        "platform": {
+          "worktree": "C:/dev/joinfolk-worktrees/p9-r10",
+          "branch": "p9-r10",
+          "base": "889ff84b",
+          "head": "09f59a03",
+          "commits": [
+            "2c924853 P9R19-1: #201-#210 amended in place (D-PREIMAGE-2) + the repin (manifest v2, runbook modes 201..210, Packet C 0.7, the 201..215 contract tests) + p9_r19_preimage2_storage_objects_contract.test.mjs",
+            "f72c0424 P9R19-2: 028E two profiles by head (D-028E-1) + the 028E file pin + release_preflight_028e_profiles_contract.test.mjs",
+            "09f59a03 P9R19-3: PACKET_C_RUNBOOK the 216 .. 218 operator steps (docs only)"
+          ],
+          "commit_budget": 4,
+          "pushed": false
+        },
+        "migrations_201_210": {
+          "amended": {
+            "201": "E63C3912 -> DE350380",
+            "202": "9C8418CF -> 6F81908A",
+            "203": "9E57340F -> 5758BB0B",
+            "204": "DEBD1019 -> 534B7301",
+            "205": "30675669 -> E9141485",
+            "206": "5366FFD8 -> 266D9FDF",
+            "207": "2D8D7021 -> 536E6C7D",
+            "208": "AD5C0B22 -> 544DF989",
+            "209": "FE64931F -> E259FD93",
+            "210": "00A3C1E7 -> BD1F59AC"
+          },
+          "manifest": "post-r2-platform-migration-authority-v1.json version 1 -> 2 (+ repins: decision, superseded / new LF sha per file, the rule)",
+          "frozen": "#1 .. #200 and #211 .. #218 byte-identical (218 1CF92C03)"
+        },
+        "edge_functions": "untouched (0 changes since 889ff84b); deno check 15 / 15",
+        "replay": "REVIEW-168-R1 call set (228) on backup B old-files vs head-files worlds: 228 identical after the fixture normalisation, 0 differ; build-41 11 / 11 on both",
+        "proof": {
+          "summary": "(a) backup-B train #45..#218 without the emulation: 183 / 183 after #44 (264 rows), every step rc 0, #201 / #202 1,527 / 1,503 ms; fails-before at the post-200 production state: old #201 rc 2 PREIMAGE_DRIFT 434 / 435 (catalogue unchanged), new #201 committed; (b) Baseline V4 chain #45..#227 --reapply: 183 applied, 0 stops, 0 warnings, 183 reapplied; (c) catalogue old-built vs new-built at 218: 0 JoinFolk / 0 vendor lines (backup B worlds 9,219 lines; V4 chains 9,172 lines; comment OIDs only); the head runbook on the old-files world: 201..210 already recorded, catalogue unchanged; (d) REVIEW-168-R1 replay set on backup B old vs new: 228 identical (fixture-normalised; raw 221 identical / 7 fixture-derived), build-41 11 / 11 both; (e) capacity 612 / 612 identical; (f) the head runbook refuses all 10 superseded files (PIN MISMATCH, rc 5), the 889ff84b runbook refuses the amended ones; 028E: #215 128 / 12 (statuses = 889ff84b), 218 131 / 9 (the 9 cron rows), after the operator steps 141 / 0; contracts 1,634: 1,626 pass / 5 skipped / the 3 pre-existing failures; deno check 15 / 15",
+          "contracts": "1634 tests: 1626 pass, 5 skipped, 3 fail (identity_persona_access_v3, notification_settings_v1, v2-wave01 - as at 889ff84b)",
+          "edge": "untouched; deno check 15 / 15 (deno 2.9.2)"
+        },
+        "open_questions": "OQ-P9R19-1 (reviewer): 218's search_discover_events_v1 reads the linked venue for lat / lng only (no _venue_public_visible_v1), recorded in 028E's state:160 under profile 218; OQ-P9R19-2: 202..210's reader-audit function bodies keep their vendor allowlist rows (JoinFolk-owned bodies, result-identical rule; 211 R2' removed them)",
+        "declared_deviations": 12,
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r19-20261124/TASK_RECORD_JF027_P9_R19.md",
+        "record_sha256": "11C00689FF3836B8310994A5FE4BE032C836F7D10C8B23A5FCCAFB422CE93F48",
+        "record_note": "the SHA-256 of the complete record file, computed after its last section (10, Ledger); the record was frozen before the dry run and is not edited after this write (R113-3 method)",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r19-20261124/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "next": "REVIEW-169 (a fresh session) binds 09f59a03; PASS is not closure; then the Owner's acceptance; OPS-PROD-1 v2 with this head (the LF export of 09f59a03; PACKET_C_RUNBOOK 0.6 / 0.7 / 2.38l / 3.1 / 3.8 at this head); OPS adds the one-line ledger note per #201-#210 on staging (amended for vendor shape; result identical)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged (platform_accepted_head 889ff84b)",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED (at #44)"
       }
     },
     {
@@ -166020,7 +166107,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P9_R18_R1_IMPLEMENTED_REVIEW_168_R1_NEXT_P_889ff84b",
+  "execution_checkpoint": "JF027_P9_R19_IMPLEMENTED_REVIEW_169_NEXT_P_09f59a03",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -172867,6 +172954,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-PW-R10a-1-R11 brief dated 2026-11-24; no subagent)",
       "reason": "S-PW-R10a-1-R11 implemented (the repair of REVIEW-167-R6: D-R167R6-RATINGS; Web spw-r10 73a95c1f = 837d8bcf + 2 commits of 2, not pushed; fresh session, no subagent; staging 218): R167R6-01 (P2) fixed: every entry that sends snapshot_event_seatmap_v1 asks writeRefusal() first (Yayınla's publishWithSnapshot at its entry on a draft and on an already-published plan; the hook's snapshot(origin); the reserve's retake); refused while an undo / redo runs with PLAN_BUSY's line, nothing sent; a draft publish overtaken by an undo is reverted to draft by its own plan-origin revert; the grep over the editor page + Biletler & Plan left none (delete_event_ticket_product_v1 and set_event_seat_selection_mode_v1 now asked); contract section 38. Step 0: D-R167R6-RATINGS, D-R10A1R11-SCOPE recorded. S-PW node IMPLEMENTED (S-PW-R10a-1-R11, awaiting review 167-R7), pointer REVIEW-167-R7; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–218."
+    },
+    {
+      "at": "2026-11-24T08:16:47.000Z",
+      "kind": "JF027_P9_R19_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (P9-R19 brief; D-PREIMAGE-2, D-028E-1 (step 0); D-PREIMAGE-1; 0 sub-agents)",
+      "reason": "JF027-P9-R19 (P9 track, implementer, fresh session: D-PREIMAGE-2 and D-028E-1 recorded at step 0; OPS-PROD-0 BLOCK-1 and BLOCK-2 repaired) at Platform p9-r10 09f59a03 (889ff84b + 3 commits of 4, 0 sub-agents); migrations #201-#210 amended in place (their guards assert only JoinFolk's own objects on storage.objects; manifest v1 -> v2, runbook modes 201-210 repinned, the PIN check unchanged); 028E two profiles by head (215 / 218); the runbook's 216-218 operator steps; (a) backup-B train #45..#218 without the emulation: 183 / 183 after #44 (264 rows), every step rc 0, #201 / #202 1,527 / 1,503 ms; fails-before at the post-200 production state: old #201 rc 2 PREIMAGE_DRIFT 434 / 435 (catalogue unchanged), new #201 committed; (b) Baseline V4 chain #45..#227 --reapply: 183 applied, 0 stops, 0 warnings, 183 reapplied; (c) catalogue old-built vs new-built at 218: 0 JoinFolk / 0 vendor lines (backup B worlds 9,219 lines; V4 chains 9,172 lines; comment OIDs only); the head runbook on the old-files world: 201..210 already recorded, catalogue unchanged; (d) REVIEW-168-R1 replay set on backup B old vs new: 228 identical (fixture-normalised; raw 221 identical / 7 fixture-derived), build-41 11 / 11 both; (e) capacity 612 / 612 identical; (f) the head runbook refuses all 10 superseded files (PIN MISMATCH, rc 5), the 889ff84b runbook refuses the amended ones; 028E: #215 128 / 12 (statuses = 889ff84b), 218 131 / 9 (the 9 cron rows), after the operator steps 141 / 0; contracts 1,634: 1,626 pass / 5 skipped / the 3 pre-existing failures; deno check 15 / 15; 12 declared deviations; P9 node +p9-r19 IMPLEMENTED · awaiting review 169, node pointer REVIEW-169 (binds 09f59a03); track, global, S and D pointers, G6, accepted heads (platform_accepted_head 889ff84b) and task statuses unchanged; PRODUCTION NOT_APPLIED (at #44)."
     }
   ],
   "delegated_decision_policy": {
@@ -199225,7 +199322,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r18-r1-20261122/TASK_RECORD_JF027_P9_R18_R1.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r19-20261124/TASK_RECORD_JF027_P9_R19.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -310845,6 +310942,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "S-PW-R10a-1-R11 (Web spw-r10 73a95c1f, IMPLEMENTED (S-PW-R10a-1-R11, awaiting review 167-R7); S-PW node pointer S-PW-R10a-1-R11 -> REVIEW-167-R7); the accepted Web head, execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r11-20261124/TASK_RECORD_JF027_S_PW_R10A_1_R11.md"
+    },
+    {
+      "at": "2026-11-24T08:16:47.000Z",
+      "previous": "JF027_P9_R18_R1_IMPLEMENTED_REVIEW_168_R1_NEXT_P_889ff84b",
+      "current": "JF027_P9_R19_IMPLEMENTED_REVIEW_169_NEXT_P_09f59a03",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "P9-R19 amended #201-#210 (D-PREIMAGE-2) and made 028E follow the head (D-028E-1) at Platform p9-r10 09f59a03 (IMPLEMENTED · awaiting review 169); P9 node pointer REVIEW-169 (binds 09f59a03); track / global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r19-20261124/TASK_RECORD_JF027_P9_R19.md"
     }
   ],
   "next_checkpoint": {
@@ -330377,5 +330482,8 @@
   "updated_at_before_20261122_p9r18r1": "2026-11-22T18:29:16.000Z",
   "updated_at_before_20261122_spwr10r9": "2026-11-22T18:39:12.000Z",
   "updated_at_before_20261123_spwr10r10": "2026-11-22T22:29:52.000Z",
-  "updated_at_before_20261124_spwr10r11": "2026-11-24T00:38:07.000Z"
+  "updated_at_before_20261124_spwr10r11": "2026-11-24T00:38:07.000Z",
+  "execution_checkpoint_before_20261124_p9r19": "JF027_P9_R18_R1_IMPLEMENTED_REVIEW_168_R1_NEXT_P_889ff84b",
+  "checkpoint_evidence_before_20261124_p9r19": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r18-r1-20261122/TASK_RECORD_JF027_P9_R18_R1.md",
+  "updated_at_before_20261124_p9r19": "2026-11-24T07:10:49.000Z"
 }

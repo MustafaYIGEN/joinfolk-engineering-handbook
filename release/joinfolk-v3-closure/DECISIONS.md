@@ -11233,3 +11233,19 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
   >
   > PRODUCTION NOT_APPLIED for migrations 121–218 (staging at 218).
 - Applied by S-PW-R10a-1-R11 (fresh implementer session; Web worktree spw-web, branch spw-r10, from 837d8bc = cb548a1 + 2, REVIEW-167-R6 REPAIR_REQUIRED; subagents 0; commit budget 2). D-MACHINE-IDLE-4: adb devices is checked before the walks and logged (empty at 2026-11-24T00:52:30Z). D-LAUNCH-WEB-1 (accepted by 27 Nov 18:00 or d81e898 ships) applies. PRODUCTION NOT_APPLIED for migrations 121–218 (staging at 218).
+
+## D-PREIMAGE-2 (Owner, 2026-11-24 08:30; P9 track; D-PREIMAGE-1 applies to every migration from #201 on: #201-#210 amended in place, JoinFolk-owned assertions only on storage.objects; answers BLOCK-1 of OPS-PROD-0; recorded 2026-11-24T07:28:30.000Z by JF027-P9-R19 step 0)
+
+- Source: C:/dev/jf-briefs/P9-R19.md (SHA-256 491C485488ABBECBECA940903E5DB21DA56AFE5953D4FFA0167543195A1811E1; copy in the task evidence JF-CLOSE-027/p9-r19-20261124/logs/), verbatim:
+  > # JF027-P9-R19 — Migrations #201–#210 stop pinning the vendor `storage.objects` shape (D-PREIMAGE-1 from #201); 028E updated to the 218 function bodies; manifest repin — the production-train blocker from OPS-PROD-0
+  >
+  > Record at step 0: **D-PREIMAGE-2**, **D-028E-1**.
+  >
+  > **D-PREIMAGE-2 (Owner, 2026-11-24 08:30)** — D-PREIMAGE-1 (no migration pins a vendor-owned schema's shape) applies to **every** migration from #201 on. #201–#210 are amended **in place** so that they assert only what JoinFolk owns (its own policies/functions/triggers on `storage.objects`), never the vendor index/constraint set; the amended files must produce the **same JoinFolk-owned result** on a database where they already ran unamended (staging) — proven by catalogue equality of the JoinFolk-owned objects. Manifest entries repinned; the runbook's drift check accepts the repin (record how: a manifest version bump, not a weakened check). The ledger rows on staging for #201–#210 keep their original shas; a one-line ledger note per file ("amended for vendor shape; result identical") is added by OPS, not here.
+
+## D-028E-1 (Owner, 2026-11-24 08:30; P9 track; 028E checks the bodies of the current head: the 218 profile, the #215 profile kept selectable by head; answers BLOCK-2 of OPS-PROD-0; recorded 2026-11-24T07:28:30.000Z by JF027-P9-R19 step 0)
+
+- Source: C:/dev/jf-briefs/P9-R19.md (SHA-256 491C485488ABBECBECA940903E5DB21DA56AFE5953D4FFA0167543195A1811E1; copy in the task evidence JF-CLOSE-027/p9-r19-20261124/logs/), verbatim:
+  > **D-028E-1 (Owner, 2026-11-24 08:30)** — 028E checks the function bodies as of the current head: updated to the 218 bodies so that a clean 218 database gives **0 FAIL** apart from the cron-row items the runbook lists as expected; its #215 expectation (128/12) is kept as a second profile selectable by head, so OPS-PROD-1's pre-run at #215 and full run at #218 both have exact expectations.
+
+- Applied by JF027-P9-R19 (fresh implementer session; Platform worktree p9-r10 from 889ff84b; subagents 0; commit budget 4). PRODUCTION NOT_APPLIED (at #44).

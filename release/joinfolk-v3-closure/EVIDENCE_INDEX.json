@@ -89761,6 +89761,26 @@
       },
       "limitations": "staging 218 walks with the test Host only (no Ops walk in this packet); the publish-overtaken-by-undo revert proven by PB-6 (unit) only; production untouched",
       "production": "PRODUCTION NOT_APPLIED for migrations 121–218"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R19-20261124",
+      "class": "TASK_RECORD+BACKUP_B_TRAIN+V4_CHAINS+CATALOGUE_EQUALITY+CLIENT_REPLAY+RUNBOOK_DRIFT_CHECK+PREFLIGHT_028E_PROFILES+CONTRACTS+EDGE_CHECK",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r19-20261124/TASK_RECORD_JF027_P9_R19.md",
+      "sha256": "11C00689FF3836B8310994A5FE4BE032C836F7D10C8B23A5FCCAFB422CE93F48",
+      "observed_at": "2026-11-24T08:16:47.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/b/btrain.sh restore | s1 | to200 | fb | oldw | rest | w215; scripts/proof_chain_new.sh; scripts/dev_old_chain.sh; scripts/b/replay.sh; scripts/b/section3.sh (s3); node --test \"**/*.test.mjs\"; deno check",
+      "exit_code": 0,
+      "scope": "JF027-P9-R19 (Platform p9-r10 09f59a03 = 889ff84b + 3 commits; #201-#210 amended in place (D-PREIMAGE-2) and repinned (manifest v2), 028E two profiles (D-028E-1), PACKET_C_RUNBOOK the 216-218 operator steps)",
+      "verdict": "IMPLEMENTED_AWAITING_REVIEW_169",
+      "files": {
+        "TASK_RECORD_JF027_P9_R19.md (final, all sections)": "11C00689FF3836B8310994A5FE4BE032C836F7D10C8B23A5FCCAFB422CE93F48",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_P9_R19.txt": "the bridge, kept in the evidence folder"
+      },
+      "limitations": "implementer self-check by a fresh implementer session (REVIEW-169 is another session); local disposable containers only (--network none: p9r19-b, p9r19-old, p9r19-new; removed); backup B = production data, counts only in evidence; staging not read; no Edge runtime, GoTrue, PostgREST or Storage API in Docker (the operator steps rehearsed on a clone with a simulated Ops session); PRODUCTION NOT_APPLIED (at #44)"
     }
   ],
   "source_references": [
@@ -90252,8 +90272,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R18_R1_IMPLEMENTED_REVIEW_168_R1_NEXT_P_889ff84b",
-  "updated_at": "2026-11-24T01:18:09.000Z",
+  "execution_checkpoint": "JF027_P9_R19_IMPLEMENTED_REVIEW_169_NEXT_P_09f59a03",
+  "updated_at": "2026-11-24T08:16:47.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -90880,5 +90900,7 @@
   "execution_checkpoint_before_20261122_p9r18r1": "JF027_P9_R18_IMPLEMENTED_REVIEW_168_NEXT_P_39503192",
   "updated_at_before_20261122_spwr10r9": "2026-11-22T18:39:12.000Z",
   "updated_at_before_20261123_spwr10r10": "2026-11-22T22:29:52.000Z",
-  "updated_at_before_20261124_spwr10r11": "2026-11-24T00:38:07.000Z"
+  "updated_at_before_20261124_spwr10r11": "2026-11-24T00:38:07.000Z",
+  "updated_at_before_20261124_p9r19": "2026-11-24T07:10:49.000Z",
+  "execution_checkpoint_before_20261124_p9r19": "JF027_P9_R18_R1_IMPLEMENTED_REVIEW_168_R1_NEXT_P_889ff84b"
 }
