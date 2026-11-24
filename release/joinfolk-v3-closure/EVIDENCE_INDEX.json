@@ -89741,6 +89741,26 @@
       },
       "limitations": "staging 217d only; latency via CDP emulation in one headless Chrome; reserves placed with the editor's own RPCs",
       "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R10A1R11-20261124",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r11-20261124/TASK_RECORD_JF027_S_PW_R10A_1_R11.md",
+      "sha256": "F81A6997ED8B09FCF17696627936B67EEFD6E24E95FD006216C22C4D89E33A26",
+      "observed_at": "2026-11-24T01:18:09.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/build_r10r11.sh (dashboard tsc -p / tsc -b / vite build spw + staging + production / node --test / vitest; web tsc / build / npm test); scripts/fb_r10r11.sh (fails-before on an extract of 837d8bc; logs/FB_*); scripts/gen_test_r10r11.py (+ .body.ts); scripts/driver_r10r11.mjs + run_r10r11.mjs + go.sh / go2.sh + walk/*.js (the REVIEW-167-R6 harness ported; staging 218 on the alias r10r11, R10A11-* writes only; CDP latency; provoked refusals by the driver route; walk/w_idle_publish.js own); latency_order_r10r11.py; gate_windows_r10r11.py; har_summary_r10r11.py; pii_r10r11.py; decisions_r10r11.py (step 0); deploy_r10r11.sh (aliases r10r11 / r10r11b); lh_r10r11.mjs; ledger_spwr10r11.py (--dry-run on a copy first); snapshot_r10r11.py",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R10a-1-R11 (Web spw-r10 73a95c1f = 837d8bcf + 2 commits)",
+      "verdict": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R10A_1_R11.md": "F81A6997ED8B09FCF17696627936B67EEFD6E24E95FD006216C22C4D89E33A26",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "staging 218 walks with the test Host only (no Ops walk in this packet); the publish-overtaken-by-undo revert proven by PB-6 (unit) only; production untouched",
+      "production": "PRODUCTION NOT_APPLIED for migrations 121–218"
     }
   ],
   "source_references": [
@@ -90233,7 +90253,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R18_R1_IMPLEMENTED_REVIEW_168_R1_NEXT_P_889ff84b",
-  "updated_at": "2026-11-23T23:08:04.000Z",
+  "updated_at": "2026-11-24T01:18:09.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -90859,5 +90879,6 @@
   "updated_at_before_20261122_p9r18r1": "2026-11-22T18:29:16.000Z",
   "execution_checkpoint_before_20261122_p9r18r1": "JF027_P9_R18_IMPLEMENTED_REVIEW_168_NEXT_P_39503192",
   "updated_at_before_20261122_spwr10r9": "2026-11-22T18:39:12.000Z",
-  "updated_at_before_20261123_spwr10r10": "2026-11-22T22:29:52.000Z"
+  "updated_at_before_20261123_spwr10r10": "2026-11-22T22:29:52.000Z",
+  "updated_at_before_20261124_spwr10r11": "2026-11-24T00:38:07.000Z"
 }

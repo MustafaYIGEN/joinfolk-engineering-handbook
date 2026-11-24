@@ -7696,3 +7696,10 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - R167R5-01 paint writes serialised (6/6 at 0 / 300 / 800 / 1500 ms on staging, 0 overlapping map sends; two browsers 30/30); R167R5-03 Koltukları yeniden üret through writeGate (+ copy-on-write, Ops official via gated()); R167R5-04 hint; R167R5-05 polygon corridor fixed (12 lines); contract section 37; R167R5-02 recorded for 218 / 219; gate 1695/0/11; Lighthouse 86 vs 88.
 - Next for S-PW: REVIEW-167-R6 (reviews cb548a1..837d8bcf; alias r10r10 on staging). D-LAUNCH-WEB-1: accepted by 27 Nov 18:00 or d81e898 ships. Track / global pointers unchanged.
 - Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r10-20261123/TASK_RECORD_JF027_S_PW_R10A_1_R10.md (SHA-256 4FF73F40CA76A4654FE8296B1995E9BD0968A7170AB07AE417FD58AC2B8E749C). PRODUCTION NOT_APPLIED for migrations 121–217d.
+
+# HANDOFF - JF-CLOSE-027 S-PW-R10a-1-R11 implemented (S-PW track, Web: repair after REVIEW-167-R6, D-R167R6-RATINGS; 2026-11-24)
+
+- Web spw-web branch spw-r10 73a95c1f = 837d8bcf + 2 commits (of 2; not pushed); fresh session, no subagent. Recorded at step 0: D-R167R6-RATINGS, D-R10A1R11-SCOPE.
+- R167R6-01 fixed (Yayınla / snapshot / retake through writeRefusal; 2 Biletler & Plan writes gated); staging reproduction refused with 0 snapshot sends; regression holds (paint 6/6 at 1500 ms, reserve question, readiness on 2 plans, Lighthouse 88 vs 90, HAR 0/0/0/0); contract section 38 (R10b list incl. get_my_events_readiness_v1).
+- Next for S-PW: REVIEW-167-R7 (reviews 837d8bc..73a95c1f; alias r10r11 on staging). D-LAUNCH-WEB-1: accepted by 27 Nov 18:00 or d81e898 ships. Track / global pointers unchanged.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r11-20261124/TASK_RECORD_JF027_S_PW_R10A_1_R11.md (SHA-256 F81A6997ED8B09FCF17696627936B67EEFD6E24E95FD006216C22C4D89E33A26). PRODUCTION NOT_APPLIED for migrations 121–218.

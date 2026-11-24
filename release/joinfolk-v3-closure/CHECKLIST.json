@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-23T23:08:04.000Z",
+  "updated_at": "2026-11-24T01:18:09.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -36089,6 +36089,13 @@
           "status": "OPEN",
           "reason": "S-PW-R10a-1-R10 implemented (the repairs of REVIEW-167-R5: D-R167R5-RATINGS; Web spw-r10 837d8bcf = cb548a1f + 2 commits of 3, not pushed; fresh session, no subagent; staging 217d): R167R5-01 paint writes serialised (one in flight, paints made meanwhile one pending delta written after it returned, read after the previous write landed; a refused write keeps its paints, named); R167R5-03 Koltukları yeniden üret through writeGate (useLayoutEditor.regenerate) + the gate grep (copy-on-write and the Ops official switch through gated()); R167R5-04 hint without S / M (x4); R167R5-05 polygon vertices on the 1e-6 grid + corridor vertices fitted to 217d's cut test (12 lines); contract section 37; r10r10.* x4 2 keys. Step 0: D-R167R5-RATINGS, D-R10A1R10-SCOPE recorded. S-PW node IMPLEMENTED (S-PW-R10a-1-R10, awaiting review 167-R6), pointer REVIEW-167-R6; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217d.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r10-20261123/TASK_RECORD_JF027_S_PW_R10A_1_R10.md"
+        },
+        {
+          "at": "2026-11-24T01:18:09.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "S-PW-R10a-1-R11 implemented (the repair of REVIEW-167-R6: D-R167R6-RATINGS; Web spw-r10 73a95c1f = 837d8bcf + 2 commits of 2, not pushed; fresh session, no subagent; staging 218): R167R6-01 (P2) fixed: every entry that sends snapshot_event_seatmap_v1 asks writeRefusal() first (Yayınla's publishWithSnapshot at its entry on a draft and on an already-published plan; the hook's snapshot(origin); the reserve's retake); refused while an undo / redo runs with PLAN_BUSY's line, nothing sent; a draft publish overtaken by an undo is reverted to draft by its own plan-origin revert; the grep over the editor page + Biletler & Plan left none (delete_event_ticket_product_v1 and set_event_seat_selection_mode_v1 now asked); contract section 38. Step 0: D-R167R6-RATINGS, D-R10A1R11-SCOPE recorded. S-PW node IMPLEMENTED (S-PW-R10a-1-R11, awaiting review 167-R7), pointer REVIEW-167-R7; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–218.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r11-20261124/TASK_RECORD_JF027_S_PW_R10A_1_R11.md"
         }
       ],
       "execution_subgates": [
@@ -56690,9 +56697,9 @@
         "at": "2026-10-22T10:11:19.000Z",
         "date": "2026-10-22",
         "packet": "JF027-S-PW (D track, Web: Ops console P5/P6 surfaces, dashboard + Ops sign-in D-11, public event page + legal pages + marketing D-6/D-7, review 89/90/93 carries)",
-        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4 +review-163-r3 +s-pw-r9e-accept +ops-web-9 +s-pw-r9f +review-165 +s-pw-r9f-r1 +review-165-r1 +s-pw-r9f-accept +ops-web-10 +s-pw-r10a-1-r3 +review-167 +s-pw-r10a-1-r4 +review-167-r1 +s-pw-r10a-1-r5 +review-167-r2 +s-pw-r10a-1-r6 +review-167-r3 +s-pw-r10a-1-r7 +s-pw-r10a-1-r8 +review-167-r4 +s-pw-r10a-1-r9 +review-167-r5 +s-pw-r10a-1-r10",
-        "status": "IMPLEMENTED (S-PW-R10a-1-R10, awaiting review 167-R6)",
-        "pointer": "REVIEW-167-R6",
+        "node": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4 +review-163-r3 +s-pw-r9e-accept +ops-web-9 +s-pw-r9f +review-165 +s-pw-r9f-r1 +review-165-r1 +s-pw-r9f-accept +ops-web-10 +s-pw-r10a-1-r3 +review-167 +s-pw-r10a-1-r4 +review-167-r1 +s-pw-r10a-1-r5 +review-167-r2 +s-pw-r10a-1-r6 +review-167-r3 +s-pw-r10a-1-r7 +s-pw-r10a-1-r8 +review-167-r4 +s-pw-r10a-1-r9 +review-167-r5 +s-pw-r10a-1-r10 +review-167-r6 +s-pw-r10a-1-r11",
+        "status": "IMPLEMENTED (S-PW-R10a-1-R11, awaiting review 167-R7)",
+        "pointer": "REVIEW-167-R7",
         "implementer": "one AI session, 0 sub-agents (D-SUBAGENT-LIMIT)",
         "brief": "C:/dev/jf-briefs/S-PW.md (sha256 8C137E3FAF6C35D019F8157F45BBD8343B82569982210D3E8F9C09E09D04F118)",
         "step0": "18/18 ruling ids present in DECISIONS.md (D-5 acceptance as D-D5-OWNER-ACCEPTANCE, by content); pending-record D-DESIGN-D11 / D-R89-RATINGS / D-SPW-SCOPE / D-LEGAL-DRAFT-1 applied as written; D-11 zip + spec hashes match",
@@ -58589,6 +58596,17 @@
           "record_sha256": "4FF73F40CA76A4654FE8296B1995E9BD0968A7170AB07AE417FD58AC2B8E749C",
           "next": "REVIEW-167-R6",
           "see": "spw_r10a1r10_20261123_spwr10r10"
+        },
+        "node_before_20261124_spwr10r11": "S-PW +s-pw +review-100 +s-pw-r1 +review-102 +s-pw-r2 +review-109 +s-pw-accept +s-pw-r3 +review-118 +s-pw-r3-r1 +review-120 +s-pw-r3-accept +s-pw-r4 +s-pw-r5a +s-pw-r5b +review-135 +s-pw-r5-r1 +review-135-r1 +s-pw-r6a +s-pw-r6 +review-145 +s-pw-r6-r1 +review-145-r1 +s-pw-r6-r2 +review-145-r2 +s-pw-r6-accept +ops-web-1 +s-pw-r7a +review-146 +s-pw-r7a-r1 +review-146-r1 +s-pw-r7a-accept +ops-web-2 +s-pw-r8 +review-148 +s-pw-r8-r1 +s-pw-r8-r2 +review-148-r1 +s-pw-r8-accept +ops-web-3 +s-pw-r9a +review-150 +s-pw-r9a-r1 +review-150-r1 +s-pw-r9a-accept +ops-web-4 +s-pw-r9b-a +review-152 +s-pw-r9b-a-accept +ops-web-5 +s-pw-r9b-b +review-154 +s-pw-r9b-b-accept +ops-web-6 +s-pw-r9b-c +review-156 +s-pw-r9b-c-accept +ops-web-7 +s-pw-r10a-1 +s-pw-r9d +review-158 +s-pw-r10a-1-r1 +review-159 +s-pw-r9d-r1 +review-158-r1 +s-pw-r10a-1-r2 +review-160 +s-pw-r10a-1-accept +s-pw-r9d-accept +ops-web-8 +s-pw-r9e +review-162 +s-pw-r9e-r1 +review-163 +s-pw-r9e-r2 +review-163-r1 +s-pw-r9e-r3 +review-163-r2 +s-pw-r9e-r4 +review-163-r3 +s-pw-r9e-accept +ops-web-9 +s-pw-r9f +review-165 +s-pw-r9f-r1 +review-165-r1 +s-pw-r9f-accept +ops-web-10 +s-pw-r10a-1-r3 +review-167 +s-pw-r10a-1-r4 +review-167-r1 +s-pw-r10a-1-r5 +review-167-r2 +s-pw-r10a-1-r6 +review-167-r3 +s-pw-r10a-1-r7 +s-pw-r10a-1-r8 +review-167-r4 +s-pw-r10a-1-r9 +review-167-r5 +s-pw-r10a-1-r10 +review-167-r6",
+        "status_before_20261124_spwr10r11": "REVIEWED: REPAIR_REQUIRED (review 167-R6 of 837d8bc: S-PW-R10a-1-R10 -> S-PW-R10a-1-R11)",
+        "pointer_before_20261124_spwr10r11": "S-PW-R10a-1-R11",
+        "implemented_in_spwr10r11_20261124_spwr10r11": {
+          "at": "2026-11-24T01:18:09.000Z",
+          "web_head": "73a95c1f76e34758b109b8791b3230ec7ee94625",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r11-20261124/TASK_RECORD_JF027_S_PW_R10A_1_R11.md",
+          "record_sha256": "F81A6997ED8B09FCF17696627936B67EEFD6E24E95FD006216C22C4D89E33A26",
+          "next": "REVIEW-167-R7",
+          "see": "spw_r10a1r11_20261124_spwr10r11"
         }
       },
       "p67_merge_20261022_p6_accept": {
@@ -86424,6 +86442,71 @@
         "accepted_heads": "unchanged",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
+      },
+      "spw_r10a1r11_20261124_spwr10r11": {
+        "at": "2026-11-24T01:18:09.000Z",
+        "date": "2026-11-24",
+        "packet": "JF027-S-PW-R10a-1-R11 (S-PW track, Web: repair after REVIEW-167-R6 - Yayınla on an already-published plan through the write gate R167R6-01 P2, every snapshot entry asks writeRefusal(); records; D-R167R6-RATINGS)",
+        "node": "+s-pw-r10a-1-r11",
+        "implementer": "one fresh AI session; subagents 0",
+        "brief": "C:/dev/jf-briefs/S-PW-R10a-1-R11.md (sha256 7D497A70D55E1351F10E7C2C94505D8C47AA235A7683D85546CEB224E7ED9E38)",
+        "inputs": {
+          "review": "review-167-r6-20261124 FINDINGS_167_R6.md + BRIDGE_REVIEW_167_R6.txt (SeatmapWizardPage.tsx:713; the Geri al + Yayınla 300 ms reproduction at 1500 ms latency)",
+          "records": "the S-PW-R10a-1-R10 record",
+          "rulings": "RULINGS-20261116.md (+ appends), contract sections 36-37, D-R167R6-RATINGS"
+        },
+        "web": {
+          "worktree": "C:/dev/joinfolk-worktrees/spw-web",
+          "branch": "spw-r10 (from 837d8bc)",
+          "base": "837d8bcf",
+          "head": "73a95c1f76e34758b109b8791b3230ec7ee94625",
+          "commits": [
+            "b7e811f39e1accb6196f0f99a94d4c5f69c52dfa SPWR10R11-1-REPAIRS: JF027 S-PW-R10a-1-R11, the repair of REVIEW-167-R6 (D-R167R6-RATINGS, Owner 2026-11-24 02:00: R167R6-01 P2; staging 218, server unchanged)",
+            "73a95c1f76e34758b109b8791b3230ec7ee94625 SPWR10R11-2-CONTRACT-38: JF027 S-PW-R10a-1-R11. docs/JF027-S-PW-R3-CLIENT-CONTRACT.md section 38 (append-only; before-copy in the evidence records-before; amen"
+          ],
+          "pushed": false,
+          "alias": "r10r11.joinfolk-dashboard-live.pages.dev (staging, the head dashboard bytes, kept for REVIEW-167-R7; r10r11b deleted)"
+        },
+        "platform": "unchanged (staging 218)",
+        "mobile": "unchanged",
+        "bridge": "head 73a95c1 (837d8bc + 2 of 2) · staging reproduction (Geri al + Yayınla 337 ms apart at 1500 ms): Bir işlem sürüyor shown, 0 snapshot_event_seatmap_v1 sends until (and after) the undo's run ended; idle Yayınla 200, buyer plan = editor (6 areas, 1 aisle, 572 seats) · grep: none left (2 Biletler & Plan writes gated, plan-choice pages named) · regression: paint 1500 ms 6/6, reserve question x1, readiness 2 plans agree, Lighthouse 88 vs 90 (delta -2), HAR 0/0/0/0, R10A11-* trashed, sign-out 204 · tests r10r11-repair 8 rows (837d8bc: 6 AssertionError + 2 controls); vitest 1703 / 0 / 11, node 699, web 271 (270 / 0 / 1) · commits 2/2",
+        "proof": {
+          "fails_before_837d8bc": "6 / 8 AssertionError; controls PB-2 / PB-3 pass",
+          "gate_run_2": "tsc -p / -b 0; builds spw / staging / production 0; node 699 / 699; vitest 1703 / 0 / 11; web tsc + build 0, tests 271 (270 / 0 / 1)",
+          "reproduction": "out/w_gate_publish.json + out/gate_publish_window.txt: window writes only the undo's upsert_layout_area_v1; run ended +3069 ms; snapshot sends 0",
+          "idle_publish": "out/w_idle_publish.json: snapshot_event_seatmap_v1 200; buyer plan = editor",
+          "latency_1500": "6 / 6 kept, 3 writes after a fresh read, 0 overlaps",
+          "reserve_question": "K1: n 3, Vazgeç 0 writes, refused delete -> release then 400, block kept; n 2 -> release + delete 200; 0 reserves on missing seats",
+          "readiness": "bar + salon: server = editor pill = Biletler & Plan = Genel",
+          "lighthouse": "head 88 vs d81e898 90 (delta -2 >= -3)",
+          "har": "1,648 RPC; retired 0, not allow-listed 0, production answered 0, tokens 0"
+        },
+        "decisions_recorded": [
+          "D-R167R6-RATINGS",
+          "D-R10A1R11-SCOPE (step 0)"
+        ],
+        "open_questions": [
+          "OQ-R167R6-1 closed by D-R167R6-RATINGS",
+          "OQ-R167R6-2 -> R10b record (get_my_events_readiness_v1 allow-list + the readiness read switch; R167R5-02 record-only for launch)"
+        ],
+        "declared_deviations": [
+          "DEV-R10R11-1 the two Biletler & Plan writes gated (not only named); the publish revert passes origin plan",
+          "DEV-R10R11-2 REVIEW-167-R6 harness ported; w_r_setup run twice (type created by w_gate_cdp)",
+          "DEV-R10R11-3 K1 refused line not read (harness act())",
+          "DEV-R10R11-4 alias built from b7e811f (commit 2 docs only)",
+          "DEV-R10R11-5 gate run 1 mixed content; gate run 2 = head",
+          "DEV-R10R11-6 LH file renamed; driver exit 1 on Windows stop"
+        ],
+        "pointer_note": "track and global pointers unchanged (D-LEDGER-POINTERS-1); the S-PW node pointer S-PW-R10a-1-R11 -> REVIEW-167-R7 (reviews 837d8bc..73a95c1f); D-LAUNCH-WEB-1: accepted by 27 Nov 18:00 or d81e898 ships",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r11-20261124/TASK_RECORD_JF027_S_PW_R10A_1_R11.md",
+        "record_sha256": "F81A6997ED8B09FCF17696627936B67EEFD6E24E95FD006216C22C4D89E33A26",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r11-20261124/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "review": "REVIEW-167-R7 next (reviews 837d8bc..73a95c1f: S-PW-R10a-1-R11)",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION NOT_APPLIED for migrations 121–218"
       }
     },
     {
@@ -172774,6 +172857,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (S-PW-R10a-1-R10 brief dated 2026-11-23; no subagent)",
       "reason": "S-PW-R10a-1-R10 implemented (the repairs of REVIEW-167-R5: D-R167R5-RATINGS; Web spw-r10 837d8bcf = cb548a1f + 2 commits of 3, not pushed; fresh session, no subagent; staging 217d): R167R5-01 paint writes serialised (one in flight, paints made meanwhile one pending delta written after it returned, read after the previous write landed; a refused write keeps its paints, named); R167R5-03 Koltukları yeniden üret through writeGate (useLayoutEditor.regenerate) + the gate grep (copy-on-write and the Ops official switch through gated()); R167R5-04 hint without S / M (x4); R167R5-05 polygon vertices on the 1e-6 grid + corridor vertices fitted to 217d's cut test (12 lines); contract section 37; r10r10.* x4 2 keys. Step 0: D-R167R5-RATINGS, D-R10A1R10-SCOPE recorded. S-PW node IMPLEMENTED (S-PW-R10a-1-R10, awaiting review 167-R6), pointer REVIEW-167-R6; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–217d."
+    },
+    {
+      "at": "2026-11-24T01:18:09.000Z",
+      "kind": "JF027_SPW_R10A1R11_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (S-PW-R10a-1-R11 brief dated 2026-11-24; no subagent)",
+      "reason": "S-PW-R10a-1-R11 implemented (the repair of REVIEW-167-R6: D-R167R6-RATINGS; Web spw-r10 73a95c1f = 837d8bcf + 2 commits of 2, not pushed; fresh session, no subagent; staging 218): R167R6-01 (P2) fixed: every entry that sends snapshot_event_seatmap_v1 asks writeRefusal() first (Yayınla's publishWithSnapshot at its entry on a draft and on an already-published plan; the hook's snapshot(origin); the reserve's retake); refused while an undo / redo runs with PLAN_BUSY's line, nothing sent; a draft publish overtaken by an undo is reverted to draft by its own plan-origin revert; the grep over the editor page + Biletler & Plan left none (delete_event_ticket_product_v1 and set_event_seat_selection_mode_v1 now asked); contract section 38. Step 0: D-R167R6-RATINGS, D-R10A1R11-SCOPE recorded. S-PW node IMPLEMENTED (S-PW-R10a-1-R11, awaiting review 167-R7), pointer REVIEW-167-R7; track / global pointers, execution checkpoint, accepted heads, G6 unchanged; no Owner acceptance; PRODUCTION NOT_APPLIED for migrations 121–218."
     }
   ],
   "delegated_decision_policy": {
@@ -310744,6 +310837,14 @@
       "kind": "IMPLEMENTATION_RECORDED",
       "detail": "S-PW-R10a-1-R10 (Web spw-r10 837d8bcf, IMPLEMENTED (S-PW-R10a-1-R10, awaiting review 167-R6); S-PW node pointer S-PW-R10a-1-R10 -> REVIEW-167-R6); the accepted Web head, execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r10-20261123/TASK_RECORD_JF027_S_PW_R10A_1_R10.md"
+    },
+    {
+      "at": "2026-11-24T01:18:09.000Z",
+      "previous": "JF027_P9_R18_R1_IMPLEMENTED_REVIEW_168_R1_NEXT_P_889ff84b",
+      "current": "JF027_P9_R18_R1_IMPLEMENTED_REVIEW_168_R1_NEXT_P_889ff84b",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "S-PW-R10a-1-R11 (Web spw-r10 73a95c1f, IMPLEMENTED (S-PW-R10a-1-R11, awaiting review 167-R7); S-PW node pointer S-PW-R10a-1-R11 -> REVIEW-167-R7); the accepted Web head, execution checkpoint, track and global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r11-20261124/TASK_RECORD_JF027_S_PW_R10A_1_R11.md"
     }
   ],
   "next_checkpoint": {
@@ -330275,5 +330376,6 @@
   "checkpoint_evidence_before_20261122_p9r18r1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r18-20261122/TASK_RECORD_JF027_P9_R18.md",
   "updated_at_before_20261122_p9r18r1": "2026-11-22T18:29:16.000Z",
   "updated_at_before_20261122_spwr10r9": "2026-11-22T18:39:12.000Z",
-  "updated_at_before_20261123_spwr10r10": "2026-11-22T22:29:52.000Z"
+  "updated_at_before_20261123_spwr10r10": "2026-11-22T22:29:52.000Z",
+  "updated_at_before_20261124_spwr10r11": "2026-11-24T00:38:07.000Z"
 }

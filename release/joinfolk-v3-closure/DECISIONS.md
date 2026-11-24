@@ -11208,3 +11208,28 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
   >
   > PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d).
 - Applied by S-PW-R10a-1-R10 (fresh implementer session; Web worktree spw-web, branch spw-r10, from cb548a1 = d81e898 + 27, REVIEW-167-R5 REPAIR_REQUIRED; subagents 0; commit budget 3). D-MACHINE-IDLE-4: OPS-218 may be running, which is fine; adb devices is checked before the walks and logged (empty at 2026-11-23T22:03:16Z). D-LAUNCH-WEB-1 (accepted by 27 Nov 18:00 or d81e898 ships) applies. PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d).
+
+## D-R167R6-RATINGS (Owner, 2026-11-24 02:00; S-PW track, Web; the ratings of REVIEW-167-R6 (R167R6-01 P2 fixed: the snapshot / publish entries ask writeRefusal() first; OQ-R167R6-1 closed; OQ-R167R6-2 -> R10b record; the reviewer's Ops walk on localhost accepted)) (recorded 2026-11-24T00:52:30Z by JF027-S-PW-R10a-1-R11 step 0)
+
+- Source: the Owner brief C:/dev/jf-briefs/S-PW-R10a-1-R11.md (SHA-256 7D497A70D55E1351F10E7C2C94505D8C47AA235A7683D85546CEB224E7ED9E38), verbatim:
+  > **D-R167R6-RATINGS (Owner, 2026-11-24 02:00)** — R167R6-01 **P2 fixed** (precedent R167R4-02, R167R5-03): `snapshot_event_seatmap_v1` sent by "Yayınla" on an already-published plan bypasses the gate; every entry that sends it (publish, re-publish, snapshot retake) asks `writeRefusal()` first; during an in-flight undo/redo it refuses with "Bir işlem sürüyor…" and sends nothing. OQ-R167R6-1 closed by this rating. OQ-R167R6-2 (218's `get_my_events_readiness_v1` not in the dashboard RPC allow-list; the editor uses `get_event_seatmap_readiness_v1`) → **R10b** record (R167R5-02 stays record-only for launch). The reviewer's Ops walk on localhost (alias refuses Ops sign-in) — accepted; record.
+
+## D-R10A1R11-SCOPE (Owner brief, dated 2026-11-24; S-PW track, Web; the repair after REVIEW-167-R6) (recorded 2026-11-24T00:52:30Z by JF027-S-PW-R10a-1-R11 step 0)
+
+- Source: the Owner brief C:/dev/jf-briefs/S-PW-R10a-1-R11.md (SHA-256 7D497A70D55E1351F10E7C2C94505D8C47AA235A7683D85546CEB224E7ED9E38), the whole file, verbatim:
+  > # JF027-S-PW-R10a-1-R11 — Repair after REVIEW-167-R6: "Yayınla" on an already-published plan through the write gate (R167R6-01 P2); records
+  >
+  > Packet: JF-CLOSE-027 · Track: S-PW (implementer, Web) · Date: 2026-11-24
+  > Role: implementer — fresh session. Worktree `C:\dev\joinfolk-worktrees\spw-web`, branch **spw-r10**, from **`837d8bc`** (= cb548a1 + 2, REVIEW-167-R6 REPAIR_REQUIRED). Same rules as R10; subagents **0**; commit budget **2**. **D-LAUNCH-WEB-1: accepted by 27 Nov 18:00 or d81e898 ships.** Staging is at **218**. D-MACHINE-IDLE-4: no emulator expected; check `adb devices` before walks and log. **Evidence root `C:\dev\joinfolk-evidence\joinfolk-v3-master-closure-audit\JF-CLOSE-027\s-pw-r10a-1-r11-20261124\` — never search the disk for it.** Inputs: `…\review-167-r6-20261124\FINDINGS_167_R6.md` + bridge (`SeatmapWizardPage.tsx:713`; the Geri al + Yayınla 300 ms reproduction at 1500 ms latency), `…\s-pw-r10a-1-r10-20261123\` record, `RULINGS-20261116.md` (+ appends), contracts §36–§37. Record at step 0: **D-R167R6-RATINGS**.
+  >
+  > **D-R167R6-RATINGS (Owner, 2026-11-24 02:00)** — R167R6-01 **P2 fixed** (precedent R167R4-02, R167R5-03): `snapshot_event_seatmap_v1` sent by "Yayınla" on an already-published plan bypasses the gate; every entry that sends it (publish, re-publish, snapshot retake) asks `writeRefusal()` first; during an in-flight undo/redo it refuses with "Bir işlem sürüyor…" and sends nothing. OQ-R167R6-1 closed by this rating. OQ-R167R6-2 (218's `get_my_events_readiness_v1` not in the dashboard RPC allow-list; the editor uses `get_event_seatmap_readiness_v1`) → **R10b** record (R167R5-02 stays record-only for launch). The reviewer's Ops walk on localhost (alias refuses Ops sign-in) — accepted; record.
+  >
+  > ## Items
+  > 1. **R167R6-01** — gate the snapshot/publish entry; fails-before on `837d8bc` by assertion (publish on a published plan during an in-flight undo sends the snapshot today; refused after); grep once more for `api.ts call()` / direct RPC sends outside `writeGate` on the editor page and the Biletler & Plan page → list (all gated or named with reason); staging walk: the reviewer's reproduction (edit draft → publish → Geri al + Yayınla 300 ms apart at 1500 ms latency) → "Bir işlem sürüyor…", 0 snapshot writes until the undo returns; idle Yayınla → 200 and the buyer plan matches.
+  > 2. **Records**: §38 (gate covers publish/snapshot; R10b list: `get_my_events_readiness_v1` allow-list + readiness read switch, carried ops on `apply_seatmap_operation_v1`, integrity marker, map read, "Sahneye çevir" presses, deleted-type sellable seats); regression after the gate: paint latency 1500 ms 6/6 once, reserve question ×1, readiness on 2 plans, Lighthouse editor route once (Δ ≥ −3 vs `d81e898`), HAR 0/0/0/0, `R10A11-*` trashed, sign-out.
+  >
+  > ## Record, ledger, report
+  > `TASK_RECORD_JF027_S_PW_R10A_1_R11.md`; ledger S-PW `+s-pw-r10a-1-r11` IMPLEMENTED → REVIEW-167-R7; dry run; before-copies; LF; manifest; snapshot; no push. Bridge: head (837d8bc + n ≤ 2) · reproduction refused · grep list · regression · tests · commits n/2.
+  >
+  > PRODUCTION NOT_APPLIED for migrations 121–218 (staging at 218).
+- Applied by S-PW-R10a-1-R11 (fresh implementer session; Web worktree spw-web, branch spw-r10, from 837d8bc = cb548a1 + 2, REVIEW-167-R6 REPAIR_REQUIRED; subagents 0; commit budget 2). D-MACHINE-IDLE-4: adb devices is checked before the walks and logged (empty at 2026-11-24T00:52:30Z). D-LAUNCH-WEB-1 (accepted by 27 Nov 18:00 or d81e898 ships) applies. PRODUCTION NOT_APPLIED for migrations 121–218 (staging at 218).
