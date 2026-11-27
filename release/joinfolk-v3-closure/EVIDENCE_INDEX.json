@@ -89800,6 +89800,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "build session self-check; ASC / TestFlight / EAS submission state not read (no session); iPhone smoke and HEAT-1 feel are the Owner's; eas credentials not readable non-interactively (artefact identities compared instead); production server state never queried (the smoke read it only through the app as the review account); PRODUCTION APPLIED through 218 @ 09f59a03; web production site 43fc050 / dashboard 1a61614; this packet ran no production command (the binaries only carry the public production pair)"
+    },
+    {
+      "evidence_id": "EV-JF027-BUILD-45-20261127",
+      "class": "BUILD_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-45-20261127/TASK_RECORD_JF027_BUILD_45.md",
+      "sha256": "FB854C7FF607541C468E5CD99E84C1567C3E0FC6666A1A898864964324CD812D",
+      "observed_at": "2026-11-27T13:03:45.000Z",
+      "status": "BUILT_NOT_SUBMITTED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "build-45-20261127/scripts: env_names_45.py, pair_hash_45.py, poll_45.sh, verify_b45.py, secrets_grep_b45.py, ledger_b45.py; eas build --platform ios --profile production --auto-submit --non-interactive; eas build --platform android --profile production --non-interactive; eas build --platform android --profile production-apk --non-interactive",
+      "exit_code": 0,
+      "scope": "JF027-BUILD-45 (Mobile d12-mobile d23e f2e2e524, build 45; + D-23e-ACCEPT node)",
+      "verdict": "BUILT_NOT_SUBMITTED",
+      "files": {
+        "TASK_RECORD_JF027_BUILD_45.md": "FB854C7FF607541C468E5CD99E84C1567C3E0FC6666A1A898864964324CD812D",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "build session self-check; ASC / TestFlight / EAS submission state not read (no session); iPhone TestFlight 45 checks and heat note are the Owner's; eas credentials not readable non-interactively (artefact identities compared instead); production server state never queried (the smoke read it only through the app as the review account); PRODUCTION APPLIED through 218 @ 09f59a03; web production site 2083294 / dashboard 1a61614; this packet ran no production command (the binaries only carry the public production pair)"
     }
   ],
   "source_references": [
@@ -90292,7 +90311,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R19_IMPLEMENTED_REVIEW_169_NEXT_P_09f59a03",
-  "updated_at": "2026-11-27T07:59:31.000Z",
+  "updated_at": "2026-11-27T13:03:45.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -90922,5 +90941,6 @@
   "updated_at_before_20261124_spwr10r11": "2026-11-24T00:38:07.000Z",
   "updated_at_before_20261124_p9r19": "2026-11-24T07:10:49.000Z",
   "execution_checkpoint_before_20261124_p9r19": "JF027_P9_R18_R1_IMPLEMENTED_REVIEW_168_R1_NEXT_P_889ff84b",
-  "updated_at_before_20261127_build_44": "2026-11-24T08:16:47.000Z"
+  "updated_at_before_20261127_build_44": "2026-11-24T08:16:47.000Z",
+  "updated_at_before_20261127_build_45": "2026-11-27T07:59:31.000Z"
 }
