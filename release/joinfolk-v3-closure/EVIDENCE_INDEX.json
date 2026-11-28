@@ -89079,6 +89079,27 @@
       "production": "PRODUCTION NOT_APPLIED for migrations 121–217c"
     },
     {
+      "evidence_id": "EV-JF027-P9-REVIEW161-20261118",
+      "class": "INDEPENDENT_REVIEW+DIFF+D_CAPACITY_3+EVENTS_RLS_WRITE_MATRIX+JOIN_PATHS+CAPACITY_READERS+FEED_SHAPE_BASE_HEAD+AUDIT_DIFF+ANON_LEAK_SWEEP+JOIN_LIMIT_SENTINEL_SWEEP+FAILS_BEFORE+CHAIN_FROM_SCRATCH_226_REAPPLY+RUNBOOK_215PP_STAGING_SHAPE+IDEMPOTENCY+REFUSALS+SUITE_BATTERY_79+CONTRACTS+EDGE_TESTS+LOCK_TIMING+LOCK_QUEUE+RELIC_TITLES_FILE",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-161-20261118/FINDINGS_161.md",
+      "sha256": "98F5E0D6C8276A6E3C4E6F67D49CD731E2E845AFE3B02FFF5CD83B60482D6F39",
+      "observed_at": "2026-11-18T14:04:20.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-161-20261118/scripts (h/lib.sh and the implementer scripts ported from p9-r17-r1-20261118/scripts; own: r161_catalogue.sql, r161_tail.sql, r161_review_rows.sql, r161_feeds.sql, mk_ledger_r161.py, ledger_review161.py, manifest_r161.py)",
+      "exit_code": 0,
+      "scope": "JF027-P9-R17 + P9-R17-R1 at Platform p9-r10 e856b3f9; own disposable stacks (removed with their volumes); the Platform worktrees read-only (own clones)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_161.md": "98F5E0D6C8276A6E3C4E6F67D49CD731E2E845AFE3B02FFF5CD83B60482D6F39",
+        "VERDICT_R161.json": "472129DBC381F94E27B3D72A41322AF3A92A776AEAE90BCBD7C0246D46495713",
+        "RELIC_TITLES_FOR_OWNER.md": "38B31036F73AF0C516D04632A5CE7C407D5E2BE7B2082E5FC435C45C19A2D6DA",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "local disposable Postgres only; hosted lock window estimated from the OPS-217c calibration; no hosted project touched"
+    },
+    {
       "evidence_id": "EV-JF027-SPW-REVIEW163-20261118",
       "class": "INDEPENDENT_REVIEW+DIFF+BUILDS_TESTS+FAIL_BEFORE_21_12+LIVE_WALKS_1280_390+EDITOR_READINESS_57+SLOW3G+THUMBNAIL_DIMS+LIGHTHOUSE_LIVE_MEDIAN5+HAR+PRODUCTION_HOSTS_BLOCKED+KROKI_OVERLAYS+PII+SNAPSHOT_CHECK",
       "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-163-20261118/TASK_RECORD_JF027_REVIEW_163.md",
@@ -89140,26 +89161,6 @@
       "limitations": "implementer self-check by a fresh implementer session (D-SESSION-ROLE-1; review 161-R1 is another session); local disposable containers only (p9r17r2-db 127.0.0.1:59725, p9r17r2-chain 127.0.0.1:59726, fresh for the proof); the battery a declared list of 79 suites; no client changed (the binds are S-PW / d23b); no Edge Function changed; no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–217d"
     },
     {
-      "evidence_id": "EV-JF027-P9-R17-R3-20261118",
-      "class": "TASK_RECORD+V4_CHAINS+SNAPSHOT_APPLY+STAGING_DUMP_REHEARSAL+BEHAVIOUR+PRIVACY_MATRIX+ADDRESS_LEAK_SWEEP+TAKEDOWN_MATRIX+LEAK_SWEEP+BATTERY+CONTRACTS",
-      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r17-r3-20261118/TASK_RECORD_JF027_P9_R17_R3.md",
-      "sha256": "D1D6C71D4A5F7CE01C3B5DBBCCB5D4345571BBE1F94B28EE1A1E706A6919922E",
-      "observed_at": "2026-11-18T16:38:29.000Z",
-      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
-      "track": "P9",
-      "task": "JF-CLOSE-027",
-      "command": "p9-r17-r3-20261118/scripts: step0_decisions_r17r3.py, dev_217c.sh, dev_apply217d.sh, runsuite.sh, edit_seed_r3.py, gen217d/ (mk_217d.py, gen.sh, hand/), proof_block_r3.py, suite217d/ (edit_r3.py, mk_suite.py), register_217d.py, lockset.sh, edit_contract_docs_r3.py, titles_compare_r3.py, battery_r17.sh, compare_battery.py, proof_chain_r17r3.sh, proof_main_r17r3.sh (port_main_r3.py), proof_lock_r17r3.sh, lock_events_r1.sh, hygiene_r17r3.sh, port_ledger_r3.py, ledger_p9r17r3.py (--dry-run first), mk_ledger_inputs_r17r3.py, manifest_r17r3.py, snapshot_r3.py (port_snapshot_r3.py)",
-      "exit_code": 0,
-      "scope": "JF027-P9-R17-R3 (Platform p9-r10 82809a63 = d96b70cd + 1 commit; migration 217d regenerated in place (the relic seed: needs_copy_review false on the 25 rows, D-RELIC-TITLES-TR-1), its manifest / runbook pin, the 217d suite (R1 the mark answered; R3 / R4 the approved titles, no row in review), the 217d contract test, docs/P9_SERVER_CONTRACTS.md section 217d)",
-      "verdict": "IMPLEMENTED_AWAITING_REVIEW_161_R1",
-      "files": {
-        "TASK_RECORD_JF027_P9_R17_R3.md (final, all sections)": "D1D6C71D4A5F7CE01C3B5DBBCCB5D4345571BBE1F94B28EE1A1E706A6919922E",
-        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
-        "BRIDGE_P9_R17_R3.txt": "the bridge, kept in the evidence folder"
-      },
-      "limitations": "implementer self-check by a fresh implementer session (D-SESSION-ROLE-1; review 161-R1 is another session); local disposable containers only (p9r17r3-db 127.0.0.1:59735, p9r17r3-chain 127.0.0.1:59736, fresh for the proof); the battery a declared list of 79 suites; no client changed (the binds are S-PW / d23b); no Edge Function changed; no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–217d"
-    },
-    {
       "evidence_id": "EV-JF027-SPW-REVIEW163R1-20261118",
       "class": "INDEPENDENT_REVIEW+DIFF+BUILDS_TESTS+FAIL_BEFORE_8+LIVE_WALKS_1280_390+EDITOR_READINESS_57+QUERY_KEYS+THUMBNAIL_DIMS_4W_2DPR+PUBLIC_PAGES+LIGHTHOUSE_LIVE_MEDIAN5+HAR+PRODUCTION_HOSTS_BLOCKED+COUNT_REREADS+HANDBOOK_REPAIR_CHECK+PII",
       "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-163-r1-20261118/TASK_RECORD_JF027_REVIEW_163_R1.md",
@@ -89179,6 +89180,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "Production not reached; /u Event rows had no posters (personalRowThumb proven by unit test only); thumbnails judged on the first 10 posters per view; PRODUCTION NOT_APPLIED for migrations 121–217c"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R17-R3-20261118",
+      "class": "TASK_RECORD+V4_CHAINS+SNAPSHOT_APPLY+STAGING_DUMP_REHEARSAL+BEHAVIOUR+PRIVACY_MATRIX+ADDRESS_LEAK_SWEEP+TAKEDOWN_MATRIX+LEAK_SWEEP+BATTERY+CONTRACTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r17-r3-20261118/TASK_RECORD_JF027_P9_R17_R3.md",
+      "sha256": "D1D6C71D4A5F7CE01C3B5DBBCCB5D4345571BBE1F94B28EE1A1E706A6919922E",
+      "observed_at": "2026-11-18T16:38:29.000Z",
+      "status": "IMPLEMENTED_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "p9-r17-r3-20261118/scripts: step0_decisions_r17r3.py, dev_217c.sh, dev_apply217d.sh, runsuite.sh, edit_seed_r3.py, gen217d/ (mk_217d.py, gen.sh, hand/), proof_block_r3.py, suite217d/ (edit_r3.py, mk_suite.py), register_217d.py, lockset.sh, edit_contract_docs_r3.py, titles_compare_r3.py, battery_r17.sh, compare_battery.py, proof_chain_r17r3.sh, proof_main_r17r3.sh (port_main_r3.py), proof_lock_r17r3.sh, lock_events_r1.sh, hygiene_r17r3.sh, port_ledger_r3.py, ledger_p9r17r3.py (--dry-run first), mk_ledger_inputs_r17r3.py, manifest_r17r3.py, snapshot_r3.py (port_snapshot_r3.py)",
+      "exit_code": 0,
+      "scope": "JF027-P9-R17-R3 (Platform p9-r10 82809a63 = d96b70cd + 1 commit; migration 217d regenerated in place (the relic seed: needs_copy_review false on the 25 rows, D-RELIC-TITLES-TR-1), its manifest / runbook pin, the 217d suite (R1 the mark answered; R3 / R4 the approved titles, no row in review), the 217d contract test, docs/P9_SERVER_CONTRACTS.md section 217d)",
+      "verdict": "IMPLEMENTED_AWAITING_REVIEW_161_R1",
+      "files": {
+        "TASK_RECORD_JF027_P9_R17_R3.md (final, all sections)": "D1D6C71D4A5F7CE01C3B5DBBCCB5D4345571BBE1F94B28EE1A1E706A6919922E",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_P9_R17_R3.txt": "the bridge, kept in the evidence folder"
+      },
+      "limitations": "implementer self-check by a fresh implementer session (D-SESSION-ROLE-1; review 161-R1 is another session); local disposable containers only (p9r17r3-db 127.0.0.1:59735, p9r17r3-chain 127.0.0.1:59736, fresh for the proof); the battery a declared list of 79 suites; no client changed (the binds are S-PW / d23b); no Edge Function changed; no live Stripe key; staging not touched; PRODUCTION NOT_APPLIED for migrations 121–217d"
     },
     {
       "evidence_id": "EV-JF027-SPW-R9E-R3-20261118",
@@ -89222,6 +89243,45 @@
       "limitations": "Production not reached; the render counter counts commits, not per-component renders; R163R2-01's write-invalidation consequence read from the code, not walked; PRODUCTION NOT_APPLIED for migrations 121–217c"
     },
     {
+      "evidence_id": "EV-JF027-P9-REVIEW161R1-20261118",
+      "class": "INDEPENDENT_REVIEW+DIFF+SHA_CHAIN+D_CAPACITY_5_OWN_ROWS+MANAGE_PARTICIPANT_V2_SENTINEL_SWEEP+GRANTS+RLS_SPOT+FAILS_BEFORE_217C+FAILS_BEFORE_OLD_217D+RELIC_SEED_BLOCK_DIFF+RELIC_TITLES_BYTE_COMPARE+CHAIN_FROM_SCRATCH_226_REAPPLY+RUNBOOK_215PP_STAGING_SHAPE+IDEMPOTENCY+REFUSALS+SUITE_BATTERY_79+CONTRACTS+EDGE_TESTS+LOCK_TIMING+DOCS+SNAPSHOTS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-161-r1-20261118/FINDINGS_161_R1.md",
+      "sha256": "D7581FBF9B740D88D6D7CB9CAABDECE6119AA60F1CB388E72BF7D532E0D84B33",
+      "observed_at": "2026-11-18T17:40:13.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-161-r1-20261118/scripts (h/lib.sh and the implementer scripts ported from p9-r17-r3-20261118/scripts; own: r161r1_tail.sql, r161r1_review_rows.sql, r161r1_relic.py, proof_main_r161r1.sh, proof_chain_r161r1.sh, proof_lock_r161r1.sh, port_ledger_r161r1.py, ledger_review161r1.py, manifest_r161r1.py)",
+      "exit_code": 0,
+      "scope": "JF027-P9-R17-R2 + P9-R17-R3 at Platform p9-r10 82809a63; own disposable stacks (removed with their volumes); the Platform worktrees read-only (own clones)",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_161_R1.md": "D7581FBF9B740D88D6D7CB9CAABDECE6119AA60F1CB388E72BF7D532E0D84B33",
+        "VERDICT_R161R1.json": "A078EA8CCAE236FDF511E247AB66A64B287D1F8C127026BEA79F977F8144086F",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "local disposable Postgres only (the staging shape is a local restore of OPS-217c's backup); hosted lock timing estimated only; procedural AI-session independence, not an external audit"
+    },
+    {
+      "evidence_id": "EV-JF027-OPS-217D-20261118",
+      "class": "IMPLEMENTATION_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-217d-20261118/OPS_217D_REPORT.md",
+      "sha256": "AE5E199A35F6BCB107ADF3D0B3EBDD2B14AB2BF3801B0DD0F986C03F36A39B06",
+      "observed_at": "2026-11-18T18:13:28.000Z",
+      "status": "APPLIED",
+      "track": "OPS",
+      "task": "JF-CLOSE-027",
+      "command": "ops-217d-20261118/scripts: target_check.sh, pre217d.sql, mgmt_read.py, copies.sql (before / after), lock_precheck.sql, idle_check.ps1, dump.sh (backups B / C), live_apply.sh -> apply_mig.sh (m217d, D-LOCK-217D-1 budget; re-run), lock_sampler.sh, post_checks.sql, replay_staging.sql, row_counts.sql, rehearsal_restore.sh + leak/s_leak.sql (REVIEW-155, unchanged; local copy), ledger_ops217d.py (--dry-run on a copy first); psql / pg_dump 17.6 (docker supabase/postgres 17.6.1.167)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-217d (staging 217d, p9-r10 82809a63; no Edge deploy)",
+      "verdict": "APPLIED (staging)",
+      "files": {
+        "OPS_217D_REPORT.md": "AE5E199A35F6BCB107ADF3D0B3EBDD2B14AB2BF3801B0DD0F986C03F36A39B06",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "staging only; Owner smoke pending (bridge); leak sweep on a local copy of the post-217d dump; no REAPPLY on staging (proven on copies); P9-R17-ACCEPT not in the ledger (OQ-OPS217D-1); operator self-check; PRODUCTION NOT_APPLIED for migrations 121–217d"
+    },
+    {
       "evidence_id": "EV-JF027-SPW-R9E-R4-20261118",
       "class": "IMPLEMENTATION_RECORD",
       "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9e-r4-20261118/TASK_RECORD_JF027_S_PW_R9E_R4.md",
@@ -89240,6 +89300,47 @@
       },
       "limitations": "Live check at 1280 dark only (390 light not repeated); Lighthouse not re-measured (D-R163R2-RATINGS); the walk ran on the working tree before the commits (dashboard content identical); OPS-217d post-apply checks were still running beside the read-only walk (the apply step had committed).",
       "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW163R3-20261118",
+      "class": "INDEPENDENT_REVIEW+DIFF+BUILDS_TESTS+FAIL_BEFORE+READ_SCOPE+LIVE_WALKS_1280_390+OBSERVATION_6MIN_1280_390+INVALIDATION_1280_390+TIMING_TRACE_1+LIGHTHOUSE_DASH_10_ABSOLUTE+HAR+PRODUCTION_HOSTS_BLOCKED+REREADS+RECORDS_CHECK+SNAPSHOT_CHECK+ALIAS_CONTENT_CHECK+PII",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-163-r3-20261118/TASK_RECORD_JF027_REVIEW_163_R3.md",
+      "sha256": "F4592FDE46B6506F90E4EE096BCFC5F7381BD64F5253987E6EE239DADECF9B8F",
+      "observed_at": "2026-11-18T18:52:23.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/gate.sh (head clone) + node_rerun.sh (with dists); fails-before vitest (r9e4-lists on 17273cb with the head test + hookRunner; r9e1-4 at head with / without dashboard/.env.local); deploy_r163r3.sh build/deploy/delete + cf.sh; driver_r163r3.mjs + run_r163r3.mjs + walk/{w1t_timing,w1g6,w2_inval,w3_cleanup_check,signout,stop_driver}.js (Playwright, headless Chrome, CDP trace, review-163-r3 alias); timing_summary.py / readiness_summary.py / rereads.py; lh_dash_r163r3.mjs (10 runs, absolute targets) + lh_summary.py; har_sanitize / har_summary / har_totals_r163r3.py; pii_r163r3.py; snapshot_check.py + unstaged_check.py + blocks_check.py; write_verdict.py; ledger_review163r3.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-163-R3 of JF027-S-PW-R9e-R4 (Web spw-web spw-r10 6eb39bd4)",
+      "verdict": "PASS",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_163_R3.md": "F4592FDE46B6506F90E4EE096BCFC5F7381BD64F5253987E6EE239DADECF9B8F",
+        "FINDINGS_163_R3.md": "E6BEC0702E188FEB109A865FF6A4EDAA0C6BB26EE3CEDCDEE0EB1A2A253C30A2",
+        "VERDICT_R163R3.json": "2E3DB1041D6CD9EFD229C4D4636268AC14C9F096D95A2F146B5F62661A49779A",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "one 57-draft Host; observer cost for 100+ drafts reasoned from the code, not measured; Lighthouse simulated desktop only; PRODUCTION NOT_APPLIED for migrations 121–217d"
+    },
+    {
+      "evidence_id": "JF027-OPS-WEB-9-20261118",
+      "class": "OWNER_ACCEPTANCE_RECORD+PREVIEW_DEPLOY_STAGING+PRODUCTION_BUILD_ARTEFACT+POSTCHECKS+LIGHTHOUSE_BASELINE+HAR+HYGIENE_COUNTS+PII_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-9-20261118/OPS_WEB_9_REPORT.md",
+      "sha256": "F8EFF203EA183FD26787D5DB6E4BD0B17A91C2189712E4E02A9E574A1CF6C9E6",
+      "observed_at": "2026-11-18T19:29:21.000Z",
+      "status": "DONE",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "ledger_spwr9e_accept.py + rulings_spwr9e_accept.py (dry runs first); build_opsweb9.sh; bundle_checks.sh + make_artefacts.py; state.sh before/after/final; deploy_opsweb9.sh dashboard|web (guarded cf.sh pages deploy x2); smoke_curl.sh; postchecks_opsweb9.mjs host / public; lighthouse_baseline.mjs; har_summary_opsweb9.py + har_sanitize_opsweb9.py; hygiene_counts.mjs; pii_scan.py + redact_handles.py; ledger_opsweb9.py (dry run first)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-WEB-9 (Web spw-r10 6eb39bd; staging otzfwilsiqrvbpcyahuv at 217d; alias editor-v2 + preview.join-folk.com; artefacts for Packet C)",
+      "files": {
+        "OPS_WEB_9_REPORT.md": "F8EFF203EA183FD26787D5DB6E4BD0B17A91C2189712E4E02A9E574A1CF6C9E6",
+        "artefacts/dashboard-prod-6eb39bd.zip": "f92730ec4d5719ce73b8688c4fe729f2e86dc2b98e9bb7a85306560fab451d6d",
+        "artefacts/web-prod-6eb39bd.zip": "3e7530958db059ed6271dfdf167e483b5ff5ea7a59ab9d179fe21d0d49257e15",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "router not built (no source in spw-web); hygiene counts RLS-scoped (anon + test Host); dashboard mobile Lighthouse < 70 (baseline); Lighthouse fetched production-Storage images (staging rows); PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d)"
     },
     {
       "evidence_id": "EV-JF027-D-23B-20261118",
@@ -89286,6 +89387,48 @@
       "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
     },
     {
+      "evidence_id": "EV-JF027-REVIEW-164-20261119",
+      "class": "INDEPENDENT_REVIEW_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-164-20261119/TASK_RECORD_JF027_REVIEW_164.md",
+      "sha256": "7329E68A4A0378994CCE8F57776EEE82DCA4879058D1C12ABA7BC31B8E4685AB",
+      "observed_at": "2026-11-19T06:33:11.000Z",
+      "status": "REVIEWED_PASS",
+      "track": "REVIEW",
+      "task": "JF-CLOSE-027",
+      "command": "review-164-20261119/scripts: dead_refs_r164.py, locales_r164.py, eslint_cmp_r164.py, bundles_r164.sh + bundle_check_r164.py, icon_compare_r164.mjs, emu_r164.sh, f.sh / dev_r164.py, pushtap_r164.sh, har_addon_r164.py (mitmproxy) + har_scrub*_r164.py, stg_r164.py + storage_probe_r164.py + priv_r164.py + cleanup_r164.py (staging only), pii_blur_r164.mjs, secrets_pii_grep_r164.py, ledger_r164.py",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-164 (Mobile d12-mobile d23b 817dfb71 = cf32346 + 7 commits)",
+      "verdict": "PASS (proposed)",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_164.md": "7329E68A4A0378994CCE8F57776EEE82DCA4879058D1C12ABA7BC31B8E4685AB",
+        "FINDINGS_164.md": "90759BB9F0C553C4A115541159D957B94BFF463773966029FB3A2E85F15CCFAD",
+        "VERDICT_R164.json": "written after this ledger write (hash in the bridge)",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "device rows on the implementer APK (= head app) against remote staging 217d; API 31 on SwiftShader; push rows by the staging injector (no real push); the city-wall post push cell by link; friend grid / Anilar viewer not walked (no data); HAR via a reviewer mitm CA on API 31 (RAM only); iOS not run; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW165-20261119",
+      "class": "INDEPENDENT_REVIEW+DIFF+BUILDS_TESTS+FAIL_BEFORE+BROWSER_TRANSLATION_REPRO_BOTH_HEADS+WIZARD_1280_390+FORCED_STEP_ERROR+PROFILE_OVERLAY+RELICS_SIDE_BY_SIDE+PRIVATE_PROFILE+HOST_NOTIF_MAPPING+LOCALE_SCAN_ALL_ROUTES_TR_DE_ES+THEME+JOIN_LIMIT_HAR+PUBLIC_FACE+LIGHTHOUSE_DASH+LIGHTHOUSE_PUBLIC_10_PAIRS+HAR+PRODUCTION_HOSTS_UNRESOLVABLE+SNAPSHOT_CHECK+PII",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-165-20261119/TASK_RECORD_JF027_REVIEW_165.md",
+      "sha256": "61E4C5FDB22C6536AA020608096DC41DADF59DFC415DD442778FC219DB7760AB",
+      "observed_at": "2026-11-19T08:10:29.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/gate.sh (head clone); fails_before.sh (R9f tests copied into the 6eb39bd clone, each alone); deploy_r165.sh build/deploy/delete + cf.sh (own aliases r165 / r165b); driver_r165.mjs + run_r165.mjs + walk/*.js (Playwright + a real Chrome over CDP with page translation forced); scan_english_r165.py; lh_r165.mjs (dash + public 10 interleaved pairs); har_r165.py; pii_r165.py; snapshot_check_r165.py; write_verdict_r165.py; ledger_review165.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-165 of JF027-S-PW-R9f (Web spw-web spw-r10 9c9d2c51)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_165.md": "61E4C5FDB22C6536AA020608096DC41DADF59DFC415DD442778FC219DB7760AB",
+        "FINDINGS_165.md": "4DB8BEDA5CB87A6CEBAB6246BFFEAD65CA5ADFE13772954D5F6ED3BF144C0902",
+        "VERDICT_R165.json": "659389A01D62091D67BB82BD2C04A2A3735FC921EF5585646C3D1D2C7B9DF5C0",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "staging 217d, test accounts only; ops routes not reachable; EVENT_FULL cited from REVIEW-164; Lighthouse simulated throttling on this machine; PRODUCTION NOT_APPLIED for migrations 121–217d"
+    },
+    {
       "evidence_id": "EV-JF027-SPW-R9F-R1-20261119",
       "class": "IMPLEMENTATION_RECORD",
       "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r9f-r1-20261119/TASK_RECORD_JF027_S_PW_R9F_R1.md",
@@ -89328,6 +89471,68 @@
       "limitations": "implementer self-check; 6 declared deviations in the record (emulator-class measurements; gfxinfo profile, no Hermes sampling; viewer pair API 31 only; 4 FAIL-FIXED rows; card rows re-walked after the Owner change; budget row NOT_RUN); janky < 15 % and cold swipe >= 7/10 not reached on the SwiftShader emulator (-> DEVICE-CHECK-2); iOS not run; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
     },
     {
+      "evidence_id": "EV-JF027-SPW-REVIEW165R1-20261119",
+      "class": "INDEPENDENT_REVIEW+DIFF+BUILDS_TESTS+FAIL_BEFORE+BUNDLE+VISITOR_RELICS_1280_390+OWNER_RELICS+PRIVATE_PROFILE+BROWSER_TRANSLATION_HARNESS+PUBLIC_POSITIVE_CONTROL+CURL_META+FORCED_STEP_ERROR+404_4_LOCALES+HOST_NOTIF_MAPPING+LIGHTHOUSE_DASH+LIGHTHOUSE_PUBLIC_10_PAIRS+HAR+PRODUCTION_HOSTS_UNRESOLVABLE+SNAPSHOT_CHECK+PII",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-165-r1-20261119/TASK_RECORD_JF027_REVIEW_165_R1.md",
+      "sha256": "97B1CE1FDA8C94C362CB7F2030B8D57C1B6EA57D61588594A1383C2F77C24D8E",
+      "observed_at": "2026-11-19T13:38:01.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/gate.sh (head clone); fails_before.sh (R9f-R1 tests copied into the 9c9d2c5 clone); deploy_r165r1.sh build/deploy/deploy-web/delete + cf.sh (own aliases r165r1 / r165r1b); driver_r165r1.mjs + run_r165r1.mjs + walk/*.js (Playwright + a real Chrome over CDP with page translation forced); lh_r165r1.mjs (dash + public 10 interleaved pairs); har_r165r1.py; pii_r165r1.py; snapshot_check_r165r1.py; ledger_review165r1.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-165-R1 of JF027-S-PW-R9f-R1 (Web spw-web spw-r10 d81e8986)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_165_R1.md": "97B1CE1FDA8C94C362CB7F2030B8D57C1B6EA57D61588594A1383C2F77C24D8E",
+        "FINDINGS_165_R1.md": "D99954B6F98DE52CE5CEF17626403D0CCED62B7B49E31C8ED09CF4A0BC49BDED",
+        "VERDICT_R165R1.json": "A4334D1A7C0DD0AE63CE2758B884E6017E549A2A3F6561F22F348ED5AF31A012",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "staging 217d, test accounts only; price positive control not live; Lighthouse simulated throttling on this machine; the 9c9d2c5 dashboard not deployed (its 404 status inferred from identical _redirects); PRODUCTION NOT_APPLIED for migrations 121–217d"
+    },
+    {
+      "evidence_id": "EV-JF027-REVIEW-164-R1-20261119",
+      "class": "INDEPENDENT_REVIEW_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-164-r1-20261119/TASK_RECORD_JF027_REVIEW_164_R1.md",
+      "sha256": "415510C64ECC7E3E7F1AB9B571D4735328E37AD28636886D40D6559EC5BC587C",
+      "observed_at": "2026-11-19T16:40:23.000Z",
+      "status": "REVIEWED_REPAIR_REQUIRED",
+      "track": "REVIEW",
+      "task": "JF-CLOSE-027",
+      "command": "review-164-r1-20261119/scripts: poll_gate.sh, failsbefore_r164r1.py, plurals_r164r1.mjs, bundles_r164r1.sh + bundle_check_r164r1.py, emu_r164r1.sh, f.sh / dev_r164r1.py, pushtap_r164r1.sh, frames_r164r1.py + lum_summary_r164r1.py + paint_media_r164r1.py, rhythm_r164r1.py, contrast_r164r1.py + contrast_model_r164r1.py, har_addon_r164r1.py (mitmproxy) + har_media_r164r1.py, stg_r164r1.py + cleanup_r164r1.py (staging only), pii_blur_r164r1.py, pii_text_r164r1.py, ledger_r164r1.py",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-164-R1 (Mobile d12-mobile d23b aa7ca248 = 817dfb7 + 12 commits)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_164_R1.md": "415510C64ECC7E3E7F1AB9B571D4735328E37AD28636886D40D6559EC5BC587C",
+        "FINDINGS_164_R1.md": "4C5D6FF25965A6B13DBF5D6B4812D7477E4FA44A1146EE65D8CED645F9E4508D",
+        "VERDICT_R164R1.json": "written after this ledger write (hash in the bridge)",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "device rows on the APK under review against remote staging 217d; API 31 on SwiftShader (jank % not pass/fail, D-R23BR1-NOTES a; the phone numbers are DEVICE-CHECK-2); push rows by the staging injector; HAR via a reviewer mitm CA on API 31 (RAM only); light-poster contrast modelled; budget rows NOT_RUN; iOS not run; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
+    },
+    {
+      "evidence_id": "JF027-OPS-WEB-10-20261119",
+      "class": "OWNER_ACCEPTANCE_RECORD+PREVIEW_DEPLOY_STAGING+PRODUCTION_BUILD_ARTEFACT+POSTCHECKS+LIGHTHOUSE_BASELINE+HAR+HYGIENE_COUNTS+PII_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-10-20261119/OPS_WEB_10_REPORT.md",
+      "sha256": "405521ACE85F2DBC80CF570411644A8D4520D746EE440BC1B0ACDBCA2035217F",
+      "observed_at": "2026-11-19T16:53:00.000Z",
+      "status": "DONE",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "ledger_spwr9f_accept.py + rulings_spwr9f_accept.py (dry runs first); build_opsweb10.sh; bundle_checks.sh + make_artefacts.py; local_curl_built.sh; state.sh before/after/final; deploy_opsweb10.sh dashboard|web (guarded cf.sh pages deploy x2); smoke_curl.sh; postchecks_opsweb10.mjs public / host (after the REVIEW-164-R1 gate); lighthouse_baseline.mjs; har_summary_opsweb10.py + har_sanitize_opsweb10.py; hygiene_counts_opsweb10.mjs + hygiene_r164_probe.mjs; pii_scan.py + redact_handles.py; ledger_opsweb10.py (dry run first)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-WEB-10 (Web spw-r10 d81e898; staging otzfwilsiqrvbpcyahuv at 217d; alias editor-v2 + preview.join-folk.com; artefacts for Packet C)",
+      "files": {
+        "OPS_WEB_10_REPORT.md": "405521ACE85F2DBC80CF570411644A8D4520D746EE440BC1B0ACDBCA2035217F",
+        "artefacts/dashboard-prod-d81e898.zip": "c290ab6a19e220206ced6c14102490c513d80e00ee2c317d3f925219d55c4c2c",
+        "artefacts/web-prod-d81e898.zip": "086af8c3a17bfa037d9107ac99aa4a09fc3ed9a0128eab779052955d0e409d84",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "router not built (no source in spw-web); /host/nonexistent answers HTTP 200 with the branded card (OQ-R165R1-1, accepted); Lighthouse fetched production-Storage images (staging rows); PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d)"
+    },
+    {
       "evidence_id": "EV-JF027-D-23B-R2-20261119",
       "class": "IMPLEMENTATION_RECORD",
       "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-r2-20261119/TASK_RECORD_JF027_D_23B_R2.md",
@@ -89345,6 +89550,45 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; 7 declared deviations in the record (emulator-class measurements, HAR on API 31 only; APKs from the D-23b-R1 build copy; 3 void push-tap rig rows; no white-poster draft (computed + real posters); 28-item grid with 23 objects missing on staging; no emulator BEFORE for the flash; the reviewer mitm venv reused); the Stream video autoplay bytes (8.9-9.4 MB per cold start) unchanged (OQ-D23BR2-3); phone targets (D-PERF-TARGET-1) -> DEVICE-CHECK-3; iOS not run; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
+    },
+    {
+      "evidence_id": "JF027-OPS-STAGING-HYGIENE-1-20261119",
+      "class": "STAGING_DATA_HYGIENE+BEFORE_COPIES+DRY_RUN+PLACEHOLDER_UPLOAD+VERIFICATION",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-hygiene-1-20261119/OPS_STAGING_HYGIENE_1_REPORT.md",
+      "sha256": "65472B20D19C5F48C9D3D844DCDD612DC768AA0AE0669B75EBAEC6DDE51FC266",
+      "observed_at": "2026-11-19T18:38:07.000Z",
+      "status": "DONE",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "census.py before; hygiene.py dry (writes disabled); hygiene.py apply notifications|posters|avatars|wall|leftovers|rejected|tokens (after the D-23b-R2 gate); census.py after; verify_reads.py; ledger_hygiene1.py (dry run first)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-STAGING-HYGIENE-1 (staging otzfwilsiqrvbpcyahuv at 217d; data only, no function / schema change)",
+      "files": {
+        "OPS_STAGING_HYGIENE_1_REPORT.md": "65472B20D19C5F48C9D3D844DCDD612DC768AA0AE0669B75EBAEC6DDE51FC266",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "jf022s15_config_reconciliation_audit_v1.new_value 254 rows keep production poster URLs (audit history, not read by the app; not rewritten); wall placeholder path = event/<event>/<user>/hygiene-wall-<id>.webp, not hygiene/wall/<id>.webp (event_media_storage_path_canonical_v5_chk); event_media outside the city walls: 93 of 110 rows have no staging file (not in scope; Owner/OPS follow-up); released dead metadata: 309 posters + 41 avatar staging objects named like the production paths had no file (GET 400); poster ones go through the shared-media deletion queue, avatar ones stay as metadata-only rows; PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d)"
+    },
+    {
+      "evidence_id": "EV-JF027-REVIEW-164-R2-20261119",
+      "class": "INDEPENDENT_REVIEW_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-164-r2-20261119/TASK_RECORD_JF027_REVIEW_164_R2.md",
+      "sha256": "33B58CB3D23DD91143A37FF760D624748161AA3B8FF5675659F67508ECE92171",
+      "observed_at": "2026-11-19T21:01:42.000Z",
+      "status": "REVIEWED_REPAIR_REQUIRED",
+      "track": "REVIEW",
+      "task": "JF-CLOSE-027",
+      "command": "review-164-r2-20261119/scripts: failsbefore_r164r2.py, eslint_delta_r164r2.py, locales_r164r2.py, bundles_r164r2.sh + bundle_check_r164r2.py, contrast_model_r164r2.py, emu_r164r2.sh, f.sh / dev_r164r2.py, launch_r164r2.sh, pushtap_r164r2.sh, rig_r164r2.sh + har_all_r164r2.py (mitmproxy) + har_phases_r164r2.sh + har_bytes_r164r2.py + har_scrub_all_r164r2.py, viewer_black_r164r2.sh, viewerflash_r164r2.sh, frames_r164r2.py, contrast_r164r2.py, stg_r164r2.py + cleanup_r164r2_rows.py (staging only), pii_blur_r164r2_own.py, pii_text_r164r2_own.py, ledger_r164r2.py",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-164-R2 (Mobile d12-mobile d23b adf13e54 = aa7ca24 + 5 commits)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_164_R1.md": "33B58CB3D23DD91143A37FF760D624748161AA3B8FF5675659F67508ECE92171",
+        "FINDINGS_164_R2.md": "1405845C91B0A3F8D413748691A74209D4A116CE5F36AB76F3BD0E9AE8927C9D",
+        "VERDICT_R164R2.json": "written after this ledger write (hash in the bridge)",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "device rows on the APK under review against remote staging 217d; API 31 on SwiftShader, API 36 host GPU (emulator-class timings, D-DEVICE-GPU-1; the phone is DEVICE-CHECK-3); push rows by the staging injector + FCM-shaped launch intents; own-reminder routing via launch extras (no local alarm armed); HAR via the reviewer CA on API 31 (RAM only); font-scale contrast modelled; iOS not run; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
     },
     {
       "evidence_id": "EV-JF027-D-23B-R3-20261119",
@@ -89366,6 +89610,27 @@
       "limitations": "implementer self-check; 6 declared deviations in the record (commit 6 over the budget of 5 for the 300 ms mount target; items 3-5 measured on 0f82777 / 3a56e4a, code identical in 214866f; emulator-class measurements, HAR on API 31 only; API 36 exited / froze once each, runs 4-6 on SwiftShader; the reviewers' mitm venv + CA reused; BEFORE series over existing data); the clip is re-fetched once per launch (OQ-D23BR3-3 -> d23c / 218); phone re-measure -> DEVICE-CHECK-3; iOS not run; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
     },
     {
+      "evidence_id": "EV-JF027-REVIEW-164-R3-20261120",
+      "class": "INDEPENDENT_REVIEW_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-164-r3-20261120/TASK_RECORD_JF027_REVIEW_164_R3.md",
+      "sha256": "24716D3D6A23DCD49B4517C16ACA7C14984FFFD7EBC18F9FC7218D131CBD484B",
+      "observed_at": "2026-11-20T04:54:01.000Z",
+      "status": "REVIEWED_REPAIR_REQUIRED",
+      "track": "REVIEW",
+      "task": "JF-CLOSE-027",
+      "command": "review-164-r3-20261120/scripts: failsbefore_r164r3.sh, eslint_delta_r164r3.py, locales_r164r3.py, bundles_r164r3.sh + bundle_check_r164r3.py, contrast_model_r164r3.py, emu_r164r3.sh, f.sh / dev_r164r3.py, viewer_mount_r164r3.sh, viewerready_r164r3.sh + viewerready_frames_r164r3.py, rig_r164r3.sh + har_all_r164r3.py (mitmproxy) + video_har_r164r3.sh + har_video_r164r3.py, launch_r164r3.sh, pushtap_r164r3.sh, darklaunch_r164r3.sh, stg_r164r3.py (staging only), pii_blur_r164r3_own.py, secrets_pii_grep_r164r3.py, ledger_r164r3.py",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-164-R3 (Mobile d12-mobile d23b 214866f0 = adf13e5 + 6 commits)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_164_R3.md": "24716D3D6A23DCD49B4517C16ACA7C14984FFFD7EBC18F9FC7218D131CBD484B",
+        "FINDINGS_164_R3.md": "1687432B234EC75926FA8281BCC9B256AABD1A9A0E79403A04A28DE465D12C1B",
+        "VERDICT_R164R3.json": "written after this ledger write (hash in the bridge)",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "device rows on the APK under review against remote staging 217d; API 31 SwiftShader, API 36 host GPU then SwiftShader after a crash (emulator-class timings, D-DEVICE-GPU-1/-2); first-open frames by on-device screenrecord (content criterion); push tap by the staging injector with a real notification id + FCM-shaped launch intents; HAR via the reviewer CA on API 31 (RAM only); two-line title fit modelled (no such poster on staging); iOS not run; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
+    },
+    {
       "evidence_id": "EV-JF027-D-23B-R4-20261120",
       "class": "IMPLEMENTATION_RECORD",
       "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23b-r4-20261120/TASK_RECORD_JF027_D_23B_R4.md",
@@ -89383,6 +89648,27 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; 7 declared deviations in the record (API 36 throttle = emulator network latency on all traffic (user build, no root / CA); the first throttled API 31 set void (navigation path + a stray set process beside debugging) and re-run; 9 T31b rows re-run (parallel load, a mitmdump crash); API 36 froze once, restarted on SwiftShader; mixed grid navigation path; emulator-class measurements; the reviewers' mitm venv + CA reused); throttled Profil-grid opens reach the 8 s card (OQ-D23BR4-3 -> d23c); phone re-measure -> DEVICE-CHECK-3; iOS not run; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
+    },
+    {
+      "evidence_id": "EV-JF027-REVIEW-164-R4-20261120",
+      "class": "INDEPENDENT_REVIEW_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-164-r4-20261120/TASK_RECORD_JF027_REVIEW_164_R4.md",
+      "sha256": "C4CAC25FCFE8380F245258D2BEB8E55440310A32C1850D2128B330A314E19458",
+      "observed_at": "2026-11-20T15:22:30.000Z",
+      "status": "REVIEWED_PASS",
+      "track": "REVIEW",
+      "task": "JF-CLOSE-027",
+      "command": "review-164-r4-20261120/scripts: failsbefore_r164r4.sh, eslint_delta_r164r4.py, locales_r164r4.py, bundles_r164r4.sh + bundle_check_r164r4.py, emu_r164r4.sh, f.sh / dev_r164r4.py, viewerfirst_r164r4.sh + vf_prep_r164r4.sh / vf_burst_r164r4.sh + frames_first_r164r4.py + summary_r164r4.py, rig_r164r4.sh + throttle_r164r4.py (mitmproxy, API 31), latency_proxy_r164r4.py (API 36), har_all_r164r4.py + video_har_r164r4.sh + har_video_r164r4.py, viewer_mount_r164r4.sh, launch_r164r4.sh, pushtap_r164r4.sh, darklaunch_r164r4.sh, stg_r164r4.py (staging reads only), pii_blur_r164r4_own.py, secrets_pii_grep_r164r4.py, ledger_r164r4.py",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-164-R4 (Mobile d12-mobile d23b 322253e0 = 214866f + 1 commit)",
+      "verdict": "PASS (proposed)",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_164_R4.md": "C4CAC25FCFE8380F245258D2BEB8E55440310A32C1850D2128B330A314E19458",
+        "FINDINGS_164_R4.md": "78116EEB3A50821C8B06482D9C21E85ABBCB436837A1591B0A5FA00E1025C0EE",
+        "VERDICT_R164R4.json": "written after this ledger write (hash in the bridge)",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "device rows on the APK under review against remote staging 217d; API 31 + API 36 SwiftShader (emulator-class timings, D-DEVICE-GPU-1/-2); first-open frames by on-device screenrecord (content criterion, frames on change); API 31 throttle = own mitmproxy image-GET delay (reviewer CA, RAM only), API 36 throttle = own CONNECT latency proxy on all traffic (user build; the console delay has no effect); push tap by the staging injector with a real notification id; iOS not run; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
     },
     {
       "evidence_id": "EV-JF027-BUILD-42-20261120",
@@ -89423,6 +89709,27 @@
       "limitations": "implementer self-check; emulator-class measurements; API 31 SwiftShader below 50 fps for every surface; feed page 2 not reachable with 4 eligible Events; no gallery pick for create media; semi_pro Keşfet row server-side (218); PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
     },
     {
+      "evidence_id": "EV-JF027-REVIEW-166-20261120",
+      "class": "INDEPENDENT_REVIEW_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-166-20261120/TASK_RECORD_JF027_REVIEW_166.md",
+      "sha256": "5C551E4E953E52685B5539DCFE72555F2114B3FDE3D932B51E6F2D3CE09B3C9C",
+      "observed_at": "2026-11-20T22:02:09.000Z",
+      "status": "REVIEWED_REPAIR_REQUIRED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "review-166-20261120/scripts: suite_r166.sh, failsbefore_r166.sh, eslint_delta_r166.py, locales_r166.py, bundles_r166.sh + bundle_check_r166.py, apk_bundle_vs_head_r166.py, emu_r166.sh, f.sh / dev_r166.py, stg_r166.py, rig_r166.sh + har_all_r166.py (mitmproxy, API 31), rhythm_r166.py, r166-feed-paging.test.mjs, rec_r166.sh + pill_r166.py + presstouch_r166.py + vf6_r166.sh + vfempty_r166.py, launch_r166.sh, pushtap_r166.sh, darklaunch_r166.sh, video_har_r166.sh, pii_blur_r166.py, secrets_pii_grep_r166.py, ledger_r166.py",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-166 (Mobile d12-mobile d23c fe451b70 = 322253e + 12 commits)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_166.md": "5C551E4E953E52685B5539DCFE72555F2114B3FDE3D932B51E6F2D3CE09B3C9C",
+        "FINDINGS_166.md": "C68E7D20CB6DE03C29C4A909B387FAC04B34CDADB0BD8F378939545D6BD2E64F",
+        "VERDICT_R166.json": "written after this ledger write (hash in the bridge)",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "device rows on the APK under review against remote staging 217d; API 31 SwiftShader + API 36 host GPU (emulator-class timings; one API 36 freeze, restarted, runs void); feed paging past page 1 by the test runner (no published fixture, R164-14); CostsCard with items, multi-photo and suggestion follow not reachable on staging; HAR on API 31 only (own mitmproxy CA, RAM only); iOS not run; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
+    },
+    {
       "evidence_id": "EV-JF027-D-23C-R1-20261121",
       "class": "IMPLEMENTATION_RECORD",
       "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23c-r1-20261121/TASK_RECORD_JF027_D_23C_R1.md",
@@ -89440,6 +89747,27 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "implementer self-check; emulator-class measurements; feed window proven in the test runner (path B); pinch by unit rows; API 31 drag frame run stopped by SwiftShader (mid-drag still instead); 17 commits for a budget of 12 (DV-D23CR1-1); PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
+    },
+    {
+      "evidence_id": "EV-JF027-REVIEW-166-R1-20261121",
+      "class": "INDEPENDENT_REVIEW_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-166-r1-20261121/TASK_RECORD_JF027_REVIEW_166_R1.md",
+      "sha256": "2A822A5A1FF72D98539CB717F4A00AE1D123AE76F2F8BA80ABB9AE063C8D7A72",
+      "observed_at": "2026-11-21T13:24:19.000Z",
+      "status": "REVIEWED_REPAIR_REQUIRED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "review-166-r1-20261121/scripts: suite_r166r1.sh, failsbefore_r166r1.sh, eslint_delta_r166r1.py, locales_r166r1.py, bundles_r166r1.sh + bundle_check_r166r1.py, apk_bundle_vs_head_r166r1.py, emu_r166r1.sh, f.sh / dev_r166r1.py, stg_r166r1.py, rig_r166r1.sh + har_all_r166r1.py + har_summary_r166r1.py + har_dupes_r166r1.py (mitmproxy, API 31), dragclose(2)_r166r1.sh, rec_r166r1.sh + contact_r166r1.py, crop_imgs(_exif)_r166r1.py + crop_walk_r166r1.sh + crop_measure_r166r1.py, r166r1-window.test.mjs, luma_r166r1.py, rhythm_r166r1.py, vf6_r166r1.sh + vfempty_r166r1.py, launch_r166r1.sh, pushtap_r166r1.sh, darklaunch_r166r1.sh, pii_blur_r166r1.py, secrets_pii_grep_r166r1.py, ledger_r166r1.py",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-166-R1 (Mobile d12-mobile d23c d6df5619 = fe451b7 + 17 commits)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_166_R1.md": "2A822A5A1FF72D98539CB717F4A00AE1D123AE76F2F8BA80ABB9AE063C8D7A72",
+        "FINDINGS_166_R1.md": "5720422A30F630C99C2236091D2D00FCCF754DA4F6D9F260BA46B46CB3871722",
+        "VERDICT_R166R1.json": "written after this ledger write (hash in the bridge)",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "device rows on the APK under review against remote staging 217d; API 31 SwiftShader + API 36 host GPU (emulator-class timings; one API 36 process exit, restarted, rows re-run); performance judged on DEVICE-CHECK-3 (Redmi 10C); memory window by the test runner (path B); 4:5 video / poster-only reel / Join price not reachable on staging; HAR on API 31 only (own mitmproxy CA, RAM only); iOS not run; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
     },
     {
       "evidence_id": "EV-JF027-D-23C-R2-20261121",
@@ -89485,6 +89813,48 @@
       "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
     },
     {
+      "evidence_id": "EV-JF027-REVIEW-166-R2-20261121",
+      "class": "INDEPENDENT_REVIEW_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-166-r2-20261121/TASK_RECORD_JF027_REVIEW_166_R2.md",
+      "sha256": "3F7E7BD4D66694E67DD8A8A291F31F8B80B6A4B02AA16C5D09AE50F02B1B873A",
+      "observed_at": "2026-11-21T21:02:16.000Z",
+      "status": "REVIEWED_REPAIR_REQUIRED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "review-166-r2-20261121/scripts: suite_r166r2.sh, failsbefore_r166r2.sh, eslint_delta_r166r2.py, locales_r166r2.py, bundles_r166r2.sh + bundle_check_r166r2.py + bundle_markers_r166r2.py, apk_bundle_vs_head_r166r2.py, emu_r166r2.sh, f.sh / dev_r166r2.py, stg_r166r2.py, stress_r166r2.sh, hostcap_r166r2.sh + winrect_r166r2.ps1, frames_r166r2.py, edges_r166r2.py, zoom_r166r2.py, cardblack_r166r2.py, feedflat_r166r2.py, blankcontent_r166r2.py, chiprow_r166r2.py, luma_r166r2.py, rig_r166r2.sh + har_all_r166r2.py + har_dupes_r166r2.py (mitmproxy, own CA, API 31), launch_r166r2.sh, pushtap_r166r2.sh, vf6_r166r2.sh, pii_blur_r166r2.py, scrub_r166r2.py, secrets_pii_grep_r166r2.py, ledger_r166r2.py",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-166-R2 (Mobile d12-mobile d23c bfe5cf35 = d6df561 + 17 commits)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_166_R2.md": "3F7E7BD4D66694E67DD8A8A291F31F8B80B6A4B02AA16C5D09AE50F02B1B873A",
+        "FINDINGS_166_R2.md": "65BC4B638DFB934190282B97835A5E220D1F801CE34FE1CC834412D6C3FD7121",
+        "VERDICT_R166R2.json": "written after this ledger write (hash in the bridge)",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "device rows on the APK under review against remote staging 217d; API 31 SwiftShader + API 36 host GPU (emulator class; frame proofs on host 30 fps captures of a ~400 px wide window); API 36 thread dump impossible (user build); HAR on API 31 only (own mitmproxy CA, RAM only); performance not judged (DEVICE-CHECK-4 absent); video publish not walked end to end (staging VIDEO_SERVICE_UNAVAILABLE); iOS not run; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW167-20261121",
+      "class": "INDEPENDENT_REVIEW+DIFF+BUILDS_TESTS+FAIL_BEFORE+BUNDLE+MOBILE_RENDERER_READ+SPLIT_INTEGRITY_AND_BREAK+READINESS_3_SURFACES+OVERLAY_PICKS+START_COPY+SIZE_SNAP_NUDGE+ROTATION_YELPAZE+BUYER_READ+TIMINGS+LIGHTHOUSE_EDITOR_5_PAIRS+HAR+SNAPSHOT_CHECK+PII",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-167-20261121/TASK_RECORD_JF027_REVIEW_167.md",
+      "sha256": "83A8C345C7282C6CA8E8C7004C0A2D065DDAE1F617861DC600F0836816992ECA",
+      "observed_at": "2026-11-21T22:45:24.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/gate.sh (head clone, LF); fails_before.sh (R10a-1-R3 tests copied into the d81e898 clone) + classify_fb.py; deploy_r167.sh build/deploy/deploy-dash/delete + cf.sh (own aliases r167 / r167b); driver_r167.mjs + run_r167.mjs + walk/*.js (Playwright, system Chrome); lh_r167.mjs (editor route, 5 interleaved pairs); har_summary_r167.py; pii_r167.py; snapshot_check_r167.py; ledger_review167.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-167 of JF027-S-PW-R10a-1-R3 (Web spw-web spw-r10 60b49800)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_167.md": "83A8C345C7282C6CA8E8C7004C0A2D065DDAE1F617861DC600F0836816992ECA",
+        "FINDINGS_167.md": "4F298A3B7DB7EA1236960F019DBC6763291CB1264A6421E620605FB8B599C9EC",
+        "VERDICT_R167.json": "29CA90ABA8225B6ECFDC25D7078E4371F7CC43FD9C4725E3B2B7030AE2C27DA9",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "mobile parity checked by reading the renderer and the buyer read, not on a device (no emulator by brief); timings are the EUX2 formula over scripted actions; PRODUCTION NOT_APPLIED for migrations 121–217d"
+    },
+    {
       "evidence_id": "EV-JF027-D-23C-R3-20261121",
       "class": "IMPLEMENTATION_RECORD",
       "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d-23c-r3-20261121/TASK_RECORD_JF027_D_23C_R3.md",
@@ -89526,6 +89896,48 @@
         "sequential writes with rollback instead of one server transaction (218)"
       ],
       "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
+    },
+    {
+      "evidence_id": "EV-JF027-REVIEW-166-R3-20261122",
+      "class": "INDEPENDENT_REVIEW_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-166-r3-20261122/TASK_RECORD_JF027_REVIEW_166_R3.md",
+      "sha256": "C3800325B01DC93A0A54F05AB407E488D8983B7FCD77CB3B289B17F6C4BF0AB0",
+      "observed_at": "2026-11-22T02:48:51.000Z",
+      "status": "REVIEWED_REPAIR_REQUIRED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "review-166-r3-20261122/scripts: suite_r166r3.sh, failsbefore_r166r3.sh, eslint_delta_r166r3.py, locales_r166r3.py, bundles_r166r3.sh + bundle_check_r166r3.py + bundle_markers_r166r3.py, apk_bundle_vs_head_r166r3.py, emu_r166r3.sh, f.sh / dev_r166r3.py, stg_r166r3.py, hostcap_r166r3.sh, closes_r166r3.sh, viewer12_r166r3.sh, harcold_r166r3.sh, flatblock_r166r3.py, closeorder_r166r3.py, viewerground_r166r3.py, pillsettle_r166r3.py, photoshape_r166r3.py, imgdims_r166r3.py, boardcard_r166r3.py, sheet_r166r3.sh + winrect_r166r3.ps1, frames_r166r3.py, edges_r166r3.py, zoom_r166r3.py, cardblack_r166r3.py, feedflat_r166r3.py, blankcontent_r166r3.py, chiprow_r166r3.py, luma_r166r3.py, rig_r166r3.sh + har_all_r166r3.py + har_dupes_r166r3.py (mitmproxy, own CA, API 31), launch_r166r3.sh, pushtap_r166r3.sh, vf6_r166r3.sh, pii_blur_r166r3.py, scrub_r166r3.py, secrets_pii_grep_r166r3.py, ledger_r166r3.py",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-166-R3 (Mobile d12-mobile d23c 6edecb9e = bfe5cf3 + 8 commits; APK db9d7bf)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_166_R3.md": "C3800325B01DC93A0A54F05AB407E488D8983B7FCD77CB3B289B17F6C4BF0AB0",
+        "FINDINGS_166_R3.md": "D6FDE0954F65316DC561415D0F7B56C6BE613B4B95DCD9EA3F8A7528A386D18F",
+        "VERDICT_R166R3.json": "written after this ledger write (hash in the bridge)",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "device rows on the APK of record against remote staging 217d; API 31 SwiftShader + API 36 host GPU (emulator class; frame proofs on host 30 fps captures of a ~400 px wide window); HAR on API 31 only (own mitmproxy CA, RAM only); cover check and card on API 31 only; performance not judged (DEVICE-CHECK-4 absent); iOS not run; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW167R1-20261122",
+      "class": "INDEPENDENT_REVIEW+DIFF+BUILDS_TESTS+FAIL_BEFORE+BUNDLE+SEAT_ATTRIBUTE_CARRY_SPLIT_FAN_MERGE+RESERVES+REDO_5_CYCLES+ROLLBACK_PROVOKED_AND_NATURAL+READINESS_LEGACY_2_PLANS+NUDGE_PLAN_UNITS+SATISA_AC+REGRESSION+LIGHTHOUSE_EDITOR_5_PAIRS+HAR+SNAPSHOT_CHECK+PII",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-167-r1-20261122/TASK_RECORD_JF027_REVIEW_167_R1.md",
+      "sha256": "6D20E44D436DA6D01A117F0F9B3830D3BC46F88021E21B5F2E49470991A4E4F5",
+      "observed_at": "2026-11-22T03:35:26.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/gate_poll.sh (D-MACHINE-IDLE-4); gate.sh (head clone, LF); fails_before.sh (R10a-1-R4 tests copied into the 60b4980 clone) + classify_fb.py; deploy_r167r1.sh build/deploy/deploy-dash/delete + cf.sh (own aliases r167r1 / r167r1b); driver_r167r1.mjs (+ h.failNext) + run_r167r1.mjs + walk/*.js (Playwright, system Chrome); lh_r167r1.mjs (editor route, 5 interleaved pairs); har_summary_r167r1.py; pii_r167r1.py; snapshot_check_r167r1.py; ledger_review167r1.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-167-R1 of JF027-S-PW-R10a-1-R4 (Web spw-web spw-r10 05c010c6)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_167_R1.md": "6D20E44D436DA6D01A117F0F9B3830D3BC46F88021E21B5F2E49470991A4E4F5",
+        "FINDINGS_167_R1.md": "E7F6B2F38EFA87E5032945CD0240E9A73B8FA45BE201E846FF7166BE45E59C0F",
+        "VERDICT_R167R1.json": "B57EB125EBDC0835C10EEE2326EB3B8C1D789BD9DA37E33B7FDB8B7D98618C01",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Yelpaze / Birleştir / undo map-write failure not walked (same code path by reading); reserve straddling a split line not walked; PRODUCTION NOT_APPLIED for migrations 121–217d"
     },
     {
       "evidence_id": "EV-JF027-D-23C-R4-20261122",
@@ -89570,6 +89982,48 @@
       "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
     },
     {
+      "evidence_id": "EV-JF027-SPW-REVIEW167R2-20261122",
+      "class": "INDEPENDENT_REVIEW+DIFF+BUILDS_TESTS+FAIL_BEFORE+BUNDLE+ROLLBACK_X4_PROVOKED+DOUBLE_FAILURE+NATURAL_TRIGGER+MERGE_CONFIRM+FAN_OVERLAP+CARRY_WALK_UNDO_REDO_X2+RESERVES+READINESS_LEGACY_2_PLANS+NUDGE_PLAN_UNITS+SATISA_AC+LIGHTHOUSE_EDITOR_5_PAIRS+HAR+PII",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-167-r2-20261122/TASK_RECORD_JF027_REVIEW_167_R2.md",
+      "sha256": "BCEE090FC89651B0290B50D137EDA92B685814F2D21833AB6B2C77B3D8519062",
+      "observed_at": "2026-11-22T08:59:09.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/gate_poll.sh (D-MACHINE-IDLE-4, adb-only, re-arm); gate.sh (head clone, LF); fails_before.sh (the R10a-1-R5 test copied into the 05c010c clone); deploy_r167r2.sh build/deploy/deploy-dash/delete + cf.sh (own aliases r167r2 / r167r2b); driver_r167r2.mjs (+ h.failNext / failCount) + run_r167r2.mjs + walk/*.js (Playwright, system Chrome); lh_r167r2.mjs (editor route, 5 interleaved pairs); har_summary_r167r2.py; pii_r167r2.py; verdict_r167r2.py; ledger_review167r2.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-167-R2 of JF027-S-PW-R10a-1-R5 (Web spw-web spw-r10 4e91f976)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_167_R2.md": "BCEE090FC89651B0290B50D137EDA92B685814F2D21833AB6B2C77B3D8519062",
+        "FINDINGS_167_R2.md": "951A2399431A4F2041325220447F181611E10616D2FF6848D6018C7C8794A280",
+        "VERDICT_R167R2.json": "0F2E86576BDB1C07551ED867DB8A568476146645C1068CDDD7EB2589F0F993FF",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "undo of a Yelpaze with its map refused not walked (Böl and Birleştir undos walked); the refused-merge-undo after-reload read once (U5), the server read-backs 20 s later 4 times; production untouched; PRODUCTION NOT_APPLIED for migrations 121–217d"
+    },
+    {
+      "evidence_id": "EV-JF027-REVIEW-166-R4-20261122",
+      "class": "INDEPENDENT_REVIEW_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-166-r4-20261122/TASK_RECORD_JF027_REVIEW_166_R4.md",
+      "sha256": "E5F1E76341201DE6D8D300E08582DBBBF109F81212C963DA10CE22D48A578685",
+      "observed_at": "2026-11-22T10:19:51.000Z",
+      "status": "REVIEWED_PASS",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "review-166-r4-20261122/scripts: suite_r166r4.sh, failsbefore_r166r4.sh + srcrows_r166r4.mjs, eslint_delta_r166r4.py, locales_r166r4.py, bundles_r166r4.sh + bundle_check_r166r4.py + bundle_markers_r166r4.py, apk_bundle_vs_head_r166r4.py, gatepoll_r166r4.sh, emu_r166r4.sh, f.sh / dev_r166r4.py, stg_r166r4.py, awake_r166r4.ps1, hostcap_r166r4.sh + winrect_r166r4.ps1, reopen_r166r4.sh, analyse_r166r4.sh, flatblock_r166r4.py, cardblack_r166r4.py, structure_r166r4.py, reorder_r166r4.py, cardcheck_r166r4.py + cardshot_r166r4.sh, rig_r166r4.sh + har_all_r166r4.py + har_dupes_r166r4.py + harcold_r166r4.sh (mitmproxy, own CA, API 31), launch_r166r4.sh, pushtap_r166r4.sh, luma_r166r4.py, viewer12_r166r4.sh + viewerground_r166r4.py, chips_r166r4.sh + pillsettle_r166r4.py, pii_blur_r166r4.py, scrub_r166r4.py, secrets_pii_grep_r166r4.py, ledger_r166r4.py (+ ledgerfix_r166r4.py)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-166-R4 (Mobile d12-mobile d23c 0a2a90f3 = 6edecb9 + 4 commits; APK = head)",
+      "verdict": "PASS",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_166_R4.md": "E5F1E76341201DE6D8D300E08582DBBBF109F81212C963DA10CE22D48A578685",
+        "FINDINGS_166_R4.md": "50BDBF703ACAB2022801DBF88AF83AEF6383CE39DF99830A979D8E57FFA335A9",
+        "VERDICT_R166R4.json": "written after this ledger write (hash in the bridge)",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "device rows on the APK of record against remote staging 217d; API 31 SwiftShader + API 36 host GPU (emulator class; frame proofs on host 30 fps captures of a ~400 px wide window); HAR and card on API 31 only (own mitmproxy CA, RAM only); performance not judged (DEVICE-CHECK-4 absent); iOS not run; PRODUCTION NOT_APPLIED for migrations 121-217d (staging at 217d)"
+    },
+    {
       "evidence_id": "EV-JF027-BUILD-43-20261122",
       "class": "BUILD_RECORD",
       "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-43-20261122/TASK_RECORD_JF027_BUILD_43.md",
@@ -89611,6 +90065,27 @@
         "HAR content omitted; error codes only in the RPC log"
       ],
       "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW167R3-20261122",
+      "class": "INDEPENDENT_REVIEW+DIFF+BUILDS_TESTS+FAIL_BEFORE+BUNDLE+REPRO_X5+PLAN_TUTARSIZ_RELOAD_RECOVERY+CUT_PARENT_BREAK+RESTORE_GEOMETRY_FAULT+SECOND_BROWSER+STATUS_LINES+CARRY_RETRY_NETWORK+SEATBAR_RETAKE+CARRY_WALK_UNDO_REDO+FORCED_REFUSAL_X4+READINESS_LEGACY_2_PLANS+NUDGE+SATISA_AC+LIGHTHOUSE_EDITOR_5_PAIRS+HAR+PII",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-167-r3-20261122/TASK_RECORD_JF027_REVIEW_167_R3.md",
+      "sha256": "0CEA10CF1EB41AAB08B9A2A1199E42A7EFE9897D7254F2DB1E3F19AFE3E1FFE0",
+      "observed_at": "2026-11-22T14:09:25.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "D-MACHINE-IDLE-4 adb checks (logs/FIRST_WALK.txt, ADB_BEFORE_LH.txt, ADB_END.txt); gate.sh (head clone, LF, one run, no walk); fails_before.sh (the 2 R10a-1-R6 test files copied into the 4e91f97 clone); static_r167r3.py; deploy_r167r3.sh build/deploy/deploy-dash/delete + cf.sh (own aliases r167r3 / r167r3b); driver_r167r3.mjs (+ h.failNext(fn, n, skip) / failCount, error codes) + run_r167r3.mjs + walk/*.js (Playwright, system Chrome; two browser contexts for step 4); lh_r167r3.mjs (editor route, 5 interleaved pairs); har_summary_r167r3.py; pii_r167r3.py; verdict_r167r3.py; ledger_review167r3.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-167-R3 of JF027-S-PW-R10a-1-R6 (Web spw-web spw-r10 d5660892)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_167_R3.md": "0CEA10CF1EB41AAB08B9A2A1199E42A7EFE9897D7254F2DB1E3F19AFE3E1FFE0",
+        "FINDINGS_167_R3.md": "B00287B4E4187BB8B45036E58AF27F57F4108707F8C19A5152A2298725C6A50F",
+        "VERDICT_R167R3.json": "43850CB4F21276B60696EFEDCD0EF92BBC95540FF8136514599CD47EE8D6FE14",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "the seat bar while broken was not opened live (code wiring read instead); browser 2's line for its applied Böl of the reserved block not captured (rpc log only); the deep-redo refusal (R167R3-04) not re-walked on 4e91f97; PRODUCTION NOT_APPLIED for migrations 121–217d"
     },
     {
       "evidence_id": "EV-JF027-SPW-R10A1R7-20261122",
@@ -89678,6 +90153,49 @@
       "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
     },
     {
+      "evidence_id": "EV-JF027-P9-REVIEW168-20261122",
+      "class": "INDEPENDENT_REVIEW+DIFF_HASH_ALL_MIGRATIONS+ADDITIVE_INVENTORY+CLIENT_USE_GREP+REPLAY_228_CALLS+TABLE_READS_RLS+IDEMPOTENCY_ORDERING+PLANTED_DRIFT+CHAIN_FROM_SCRATCH+CAPACITY_ROWS+COMMIT_WINDOW_7X2+BACKFILL_JOBS_X3+LOCK_WINDOW_PROBES+SUITE_218_FAILS_BEFORE+BATTERY_81_ROW_LEVEL+CONTRACTS+EDGE+WORKER_SAMPLE+OWN_BEHAVIOUR_ROWS+STAGING_METADATA_READ_ONLY+OPS_218_INPUTS+PII",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-168-20261122/TASK_RECORD_JF027_REVIEW_168.md",
+      "sha256": "76D2F165168A9C5C892DD71FE45E8DA9CB771F26C12DB36459BE5E12FB4B2AF2",
+      "observed_at": "2026-11-22T17:10:43.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "own read-only clones (head 39503192, base 82809a63, mobile 0a2a90f, web 75f9079); scripts/h/lib.sh (containers r168-db / r168-chain / r168-rest, password generated at runtime in the session scratchpad); worlds.sh (s217c restore of OPS-217d backup B -> m217d -> m218; chain V4 #45..#226 base, + m218, #45..#227 --reapply head); inv168.sql (own catalogue inventory); idem.sh / idem_b.sh; jobs.sh; window168.sh (7 interleaved rounds); lockwin168.sh (3 probe sessions); callset.py + replay/mk_calls168.py + replay168.sql + compare168.py + tables168.sql; suite168.sh; battery168.sh + compare_battery168.py; contracts168.sh; behaviour168.sql / behaviour168b.sql; worker/run_worker168.ts (deno, PostgREST); stg168.sh (staging catalogue metadata, SELECT only); pii168.py; ledger_review168.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-168 of JF027-P9-R18 (Platform p9-r10 39503192, migration 218 20270305230000_p9_r18_carried_items.sql)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_168.md": "76D2F165168A9C5C892DD71FE45E8DA9CB771F26C12DB36459BE5E12FB4B2AF2",
+        "FINDINGS_168.md": "AC23C08BB603F736F3C9BF71819E7A30A9CB46542D6504C2305522F0326DECAF",
+        "VERDICT_R168.json": "91FF783CE2FA48A2E4249289A15F1A319FA81771210F97E5BE06F251F0CD9987",
+        "OPS_218_INPUTS.md": "1D6714C1073A499966CCF38948A43DE8C9D259C26D17680B0D055F662C40156F",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Docker only (local Postgres 17.6 image); staging catalogue metadata read, no staging data read or write; the worker's Storage / Stream answers simulated; hosted durations extrapolated with OPS-217d's x3; PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d)"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW167R4-20261122",
+      "class": "INDEPENDENT_REVIEW+DIFF+BUILDS_TESTS+FAIL_BEFORE+BUNDLE+WRITE_LAYER_LOCKED_PATHS+LOAD_CHECK_FRESH_BROWSER+SECOND_BROWSER+STALE_MAP+RESERVE_EDITS_X4+MERGE_ASK_AFTER+CARRY_WALK_UNDO_REDO+FORCED_REFUSAL_X4+SEATBAR_RETAKE+READINESS_LEGACY_2_PLANS+NUDGE+SATISA_AC+LIGHTHOUSE_EDITOR_5_PAIRS+HAR+PII",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-167-r4-20261122/TASK_RECORD_JF027_REVIEW_167_R4.md",
+      "sha256": "C4DD7F6B70278F8F23477C60A92A1A67B508308F1BBC0D1671B11C5F2E6EF69F",
+      "observed_at": "2026-11-22T18:29:16.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "D-MACHINE-IDLE-4 adb checks (logs/START.txt, FIRST_WALK.txt, ADB_BEFORE_LH.txt, ADB_END.txt); gate.sh (head clone, LF, one run, no walk); fb_r167r4.sh (head versions of the 4 new test files on git-archive extracts of each predecessor); static_r167r4.py; deploy_r167r4.sh build/deploy/deploy-dash/delete + cf.sh (own aliases r167r4 / r167r4b); driver_r167r4.mjs + run_r167r4.mjs + go.sh + walk/*.js (Playwright, system Chrome; browser contexts host / b2 / b3); lh_r167r4.mjs (editor route, 5 interleaved pairs); har_summary_r167r4.py; pii_r167r4.py; verdict_r167r4.py; ledger_review167r4.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-167-R4 of JF027-S-PW-R10a-1-R7 + R8 (Web spw-web spw-r10 89551746)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_167_R4.md": "C4DD7F6B70278F8F23477C60A92A1A67B508308F1BBC0D1671B11C5F2E6EF69F",
+        "FINDINGS_167_R4.md": "1C4C36F9B48E65A78308B38CDCC5351274473533DCA8638F3C77616CE49ACC8D",
+        "VERDICT_R167R4.json": "8B5B41FC18B973E4EC1E2C9664072F627390E40048E831795FFA0E9C84B88B6D",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "R167R4-02's busy / pre-check window not walked; lock kinds 3 / 4 not constructible on 217d; the merge 'continue' outcome walked once; PRODUCTION NOT_APPLIED for migrations 121–217d"
+    },
+    {
       "evidence_id": "EV-JF027-P9-R18-R1-20261122",
       "class": "TASK_RECORD+V4_CHAINS+STAGING_DUMP_REHEARSAL+BEHAVIOUR+CLIENT_REPLAY+LEAK_SWEEP+BATTERY+CONTRACTS+EDGE_TESTS+STORAGE_SIGNED_URL+STAGING_METADATA_DIFF",
       "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r18-r1-20261122/TASK_RECORD_JF027_P9_R18_R1.md",
@@ -89723,6 +90241,49 @@
       "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
     },
     {
+      "evidence_id": "EV-JF027-P9-REVIEW168R1-20261124",
+      "class": "INDEPENDENT_REVIEW+DIFF_HASH_ALL_MIGRATIONS+READINESS_3_READS_54_PLANS+RESERVE_CASCADE_217D_WRITERS_AND_OPERATION+LOCK_WINDOW_PROBES_LAYOUT_SEATS+CITY_ON_PUBLISH_CLIENT_ROUTES+WORKER_WIRING_CRON_VAULT+SIGNED_TRANSFORM_URL_LOCAL_STORAGE_API+IDEMPOTENCY_ORDERING+PLANTED_DRIFT+CHAIN_FROM_SCRATCH+CAPACITY_ROWS+COMMIT_WINDOW_7X2+BACKFILL_JOBS+SUITE_218_FAILS_BEFORE+BATTERY_81_ROW_LEVEL+CONTRACTS+EDGE+REPLAY+STAGING_METADATA_READ_ONLY_SESSION_GUARD+OPS_218_INPUTS+PII",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-168-r1-20261124/TASK_RECORD_JF027_REVIEW_168_R1.md",
+      "sha256": "C7181EF81D7A11D135ADFAEF7CCB62AB04CF8E13F121B18C960A4B043FF1058D",
+      "observed_at": "2026-11-22T20:55:07.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "own read-only clones (head 889ff84b, base 39503192, base0 82809a63, mobile 0a2a90f, web 8955174); scripts/h/lib.sh (containers r168r1-db / r168r1-chain / r168r1-storage; password and keys generated at runtime in the session scratchpad); worlds.sh (s217c restore of OPS-217d backup B -> m217d -> m218, o218 = the old 218; chain V4 #45..#226 base0, + m218, #45..#227 --reapply head); readiness168r1.sql; cascade168r1.sql; lockwin168r1.sh; city168r1.sql; worker168r1.sql; signed168r1/ (storage-api v1.77.0 + the apps supabase-js 2.109.0); idem.sh / idem_b.sh; jobs.sh; window168r1.sh (7 interleaved rounds); suite168r1.sh; battery168r1.sh + compare_battery168r1.py; replay/; contracts168r1.sh; stg168r1.sh (ro_guard.sql in the session; staging catalogue metadata only); pii168r1.py; ledger_review168r1.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-168-R1 of JF027-P9-R18-R1 (Platform p9-r10 889ff84b, migration 218 20270305230000_p9_r18_carried_items.sql 1CF92C03)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_168_R1.md": "C7181EF81D7A11D135ADFAEF7CCB62AB04CF8E13F121B18C960A4B043FF1058D",
+        "FINDINGS_168_R1.md": "342C30742ECEAE53C36E1D7AEC80D80D09252C469101BFED022B203D4448BBDB",
+        "VERDICT_R168R1.json": "82E812331E3C16BF85F7186ADDD1ED105A817E7DF370F220C2508131A65C5D03",
+        "OPS_218_INPUTS_reviewed.md": "14AAC54AB2BD3FAB96B5DDFE6FBEE894F4DE362D7293642EF52B9CF95DE1A2A2",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Docker only (staging-shape restore of OPS-217d backup B, V4 chains, a local Storage API with imgproxy stood in); staging catalogue metadata read once in a read-only-guarded session; hosted lock / commit timings are projections from OPS-217d's measured ratio; no client UI run; PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d)"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW167R5-20261122",
+      "class": "INDEPENDENT_REVIEW+DIFF+BUILDS_TESTS+FAIL_BEFORE+DELETED_TEST_SPOTCHECK+CHAIN_CHECK_MAP_READ+LEDGER_FIX_CHECK+BUNDLE+UNREACHABLE_X3+TWO_BROWSER_DELTA_PAINT+ONE_BROWSER_LATENCY_RUNS+DELETED_TYPE_READINESS+GATE_FORM_WRITES+RESERVE_QUESTION_X3+READINESS_4_PLANS+OVERLAY_X3+NUMBERING+ROTATION+BUYER_PLAN+KOPYALA+NUDGE+MINUTES_BAR_HALL+LIGHTHOUSE_EDITOR_5_PAIRS+HAR+PII",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-167-r5-20261123/TASK_RECORD_JF027_REVIEW_167_R5.md",
+      "sha256": "A7BC64F7AD0D6771EDEB5DB4544750EFD4384E0697ED1B48E43583EAA3C807D5",
+      "observed_at": "2026-11-22T22:29:52.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "D-MACHINE-IDLE-4 adb checks (logs/START.txt, FIRST_WALK.txt, ADB_BEFORE_LH.txt, ADB_END.txt); gate.sh (head clone, LF, one run, no walk); fb_r167r5.sh (head versions of the 2 new test files on git-archive extracts of 8955174 and 3bcb0ba); probe/run_probe.sh (the head harness + SR-1); static_r167r5.py; map_order.py; deploy_r167r5.sh build/deploy/deploy-dash/delete + cf.sh (own aliases r167r5 / r167r5b); driver_r167r5.mjs + run_r167r5.mjs + go.sh / go2.sh + walk/*.js (Playwright, system Chrome; browser contexts host / b2; CDP latency); lh_r167r5.mjs (editor route, 5 interleaved pairs); har_summary_r167r5.py; pii_r167r5.py; verdict_r167r5.py; ledger_review167r5.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-167-R5 of JF027-S-PW-R10a-1-R9 (Web spw-web spw-r10 cb548a1f)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_167_R5.md": "A7BC64F7AD0D6771EDEB5DB4544750EFD4384E0697ED1B48E43583EAA3C807D5",
+        "FINDINGS_167_R5.md": "25E283A24BD1EAA4C9A276869BCF80B9280B589420A82E0C53D44730EFDEA85C",
+        "VERDICT_R167R5.json": "F68559328B1A72DDAECA425A1C77BE4131FA5458ECFFBFCBADD13CEBB34A9954",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "one session, desktop Chrome headless; latency emulated with CDP (no packet loss); the published buyer view read through get_event_plan_v2 / get_event_area_seats_v2, not a buyer checkout; the mobile seat picker stated from the diff, not walked; PRODUCTION NOT_APPLIED for migrations 121–217d"
+    },
+    {
       "evidence_id": "EV-JF027-SPW-R10A1R10-20261123",
       "class": "IMPLEMENTATION_RECORD",
       "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-1-r10-20261123/TASK_RECORD_JF027_S_PW_R10A_1_R10.md",
@@ -89741,6 +90302,45 @@
       },
       "limitations": "staging 217d only; latency via CDP emulation in one headless Chrome; reserves placed with the editor's own RPCs",
       "production": "PRODUCTION NOT_APPLIED for migrations 121–217d"
+    },
+    {
+      "evidence_id": "EV-JF027-OPS-218-20261123",
+      "class": "OPS_STAGING_APPLY+BACKUP+PITR_STATUS+CATALOGUE_DIFF+IDEMPOTENCY+VERIFICATION+CAPACITY_ROWS+BACKFILL_JOBS+EDGE_DEPLOY+SECRETS_BY_NAME+CRON_UNPAUSE+WORKER_DRAIN+RENDITION_KEYS+REPLAY_CALL_SET+BUILD41_REPLAY+READINESS_54+CLIENTS_SMOKE+VIDEO_SERVICE_CHECK+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-218-20261123/TASK_RECORD_JF027_OPS_218.md",
+      "sha256": "7EAAE336156396A56DC1091ACD80F4E139216F1831192147F9715344FCF3E15B",
+      "observed_at": "2026-11-23T23:48:53.000Z",
+      "status": "OPS_DONE",
+      "track": "OPS",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/ (target_check.sh, dump.sh, copies.sql, ro_guard.sql + inv168.sql, lock_precheck.sql, live_apply.sh -> apply_mig.sh (runbook m218 of the 889ff84b LF export), verify218.sql, jobs218.sql, npx supabase@3.0.0 functions deploy media-renditions, unpause.sql, watch_drain.sh, render_check.py, worlds218.sh + replay/, replay_staging.sql, readiness218_read.sql, ledger_ops218.py (--dry-run on a copy first))",
+      "exit_code": 0,
+      "scope": "JF027-OPS-218: migration 218 (1CF92C03) on staging otzfwilsiqrvbpcyahuv from Platform 889ff84b; P9-R18-ACCEPT + D-23c-ACCEPT ledger",
+      "files": {
+        "TASK_RECORD_JF027_OPS_218.md": "7EAAE336156396A56DC1091ACD80F4E139216F1831192147F9715344FCF3E15B",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "web smoke read-only as the Owner account; rendition URLs signed with the service role; PRODUCTION NOT_APPLIED for migrations 121–217d (staging now at 218)"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW167R6-20261124",
+      "class": "INDEPENDENT_REVIEW+DIFF+BUILDS_TESTS+FAIL_BEFORE+STATIC+BUNDLE+LATENCY_4X+REFUSED_PAINT+TWO_BROWSER_DELTA_PAINT+MAP_ORDER_SESSION+GATE_FORM_REGENERATE_OPS_SWITCH+KOPYALA_IDLE+GATE_GREP+PUBLISH_SNAPSHOT_UNDO+HINT_X4+POLYGON_CORRIDOR+RESERVE_QUESTION_X3+READINESS_4_PLANS_ON_218+DELETED_TYPE_218_READ+OVERLAY_X3+NUMBERING+ROTATION+BUYER_PLAN+START_CARDS+KOPYALA+NUDGE+UNREACHABLE_X3+MINUTES_BAR_HALL+LIGHTHOUSE_EDITOR_5_PAIRS+HAR+PII",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-167-r6-20261124/TASK_RECORD_JF027_REVIEW_167_R6.md",
+      "sha256": "2A9CEDC855346358276BCFAAA9944FE57C2D9D54FEF7A3DD973E421E1B135C30",
+      "observed_at": "2026-11-24T00:38:07.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "D-MACHINE-IDLE-4 adb checks (logs/START.txt, FIRST_WALK.txt, ADB_BEFORE_LH.txt, ADB_END.txt); gate.sh (head clone, one run); fb_r167r6.sh (the new test file on git-archive extracts of cb548a1 and 837d8bc); static_r167r6.py; deploy_r167r6.sh build/deploy/deploy-dash/delete + cf.sh (own aliases r167r6 / r167r6b); driver_r167r6.mjs + run_r167r6.mjs + go.sh / go2.sh + walk/*.js (Playwright, system Chrome; contexts host / b2 / ops; CDP latency); static_serve_r167r6.mjs (localhost serve of the same build, the Ops sign-in); latency_order_r167r6.py; map_overlap_r167r6.py; map_order.py; gate_windows_r167r6.py; lh_r167r6.mjs (editor route, 5 interleaved pairs); har_summary_r167r6.py; pii_r167r6.py; ledger_review167r6.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-167-R6 of JF027-S-PW-R10a-1-R10 (Web spw-web spw-r10 837d8bcf)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_167_R6.md": "2A9CEDC855346358276BCFAAA9944FE57C2D9D54FEF7A3DD973E421E1B135C30",
+        "FINDINGS_167_R6.md": "2F6E6D3CEB02CF3787BBBB62355817C85E20C7377E156FC124F86F26A34F6E6C",
+        "VERDICT_R167R6.json": "4813699E7CEC5505531D6D95A4313F2C11282FFD3BDB2EAFCE68EB57605E8BCD",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Kopyala ve düzenle during an undo is not reachable in the UI and was verified by code / bundle / unit test; the Ops switch was walked on a localhost serve of the same build; one pass of the launch walk; PRODUCTION NOT_APPLIED for migrations 121–218 (staging at 218 after OPS-218)"
     },
     {
       "evidence_id": "EV-JF027-SPW-R10A1R11-20261124",
@@ -89763,6 +90363,66 @@
       "production": "PRODUCTION NOT_APPLIED for migrations 121–218"
     },
     {
+      "evidence_id": "EV-JF027-SPW-REVIEW167R7-20261124",
+      "class": "INDEPENDENT_REVIEW+DIFF+BUILDS_TESTS+FAIL_BEFORE+STATIC+BUNDLE+PUBLISH_SNAPSHOT_UNDO_REPRODUCTION+IDLE_PUBLISH_BUYER_PLAN+GATE_GREP+LATENCY_1500+TWO_BROWSER_DELTA_PAINT+RESERVE_QUESTION_X1+READINESS_BAR_LEGACY+UNREACHABLE+MINUTES_BAR_HALL+LIGHTHOUSE_EDITOR_3_PAIRS+HAR+PII",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-167-r7-20261124/TASK_RECORD_JF027_REVIEW_167_R7.md",
+      "sha256": "2B7AE0E94240DC9DF43DCC0A9F35C7EA978956F3B06C4D8B9B68B864758B228E",
+      "observed_at": "2026-11-24T01:49:15.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "D-MACHINE-IDLE-4 adb checks (logs/START.txt, FIRST_WALK.txt, ADB_BEFORE_LH.txt, ADB_END.txt); gate.sh (head clone, one run); fb_r167r7.sh (the new test file on a git-archive extract of 837d8bc); static_r167r7.py; deploy_r167r7.sh build/deploy/deploy-dash/delete + cf.sh (own aliases r167r7 / r167r7b); driver_r167r7.mjs + run_r167r7.mjs + go.sh / go2.sh + walk/*.js (Playwright, system Chrome; contexts host / b2; CDP latency); latency_order_r167r7.py; lh_r167r7.mjs (editor route, 3 interleaved pairs); har_summary_r167r7.py; pii_r167r7.py; ledger_review167r7.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-167-R7 of JF027-S-PW-R10a-1-R11 (Web spw-web spw-r10 73a95c1f)",
+      "verdict": "PASS",
+      "files": {
+        "TASK_RECORD_JF027_REVIEW_167_R7.md": "2B7AE0E94240DC9DF43DCC0A9F35C7EA978956F3B06C4D8B9B68B864758B228E",
+        "FINDINGS_167_R7.md": "D105A68A619F7D87731CBF366B3BE94AD69BC446C97B2B4FE1CD3E6558C2C412",
+        "VERDICT_R167R7.json": "1876D3582DA1C07F11D544317045AD104B89739B152E00E1C94013EF2A634B16",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Light gate per D-R10A11-NOTES: the whole launch set was not repeated (REVIEW-167-R6 walked it at 837d8bc); one pass of each regression item; PRODUCTION NOT_APPLIED for migrations 121–218 (staging at 218)"
+    },
+    {
+      "evidence_id": "JF027-OPS-WEB-11-20261124",
+      "class": "OWNER_ACCEPTANCE_RECORD+PREVIEW_DEPLOY_STAGING+PRODUCTION_BUILD_ARTEFACT+SMOKE+LIGHTHOUSE+HAR+PII_SCAN+LEDGER_LEFTOVERS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-11-20261124/TASK_RECORD_JF027_OPS_WEB_11.md",
+      "sha256": "2C207CD6DC7BBA299AA37A863C1D7F77772329D9255980F6D3E8B42B4DCF13B2",
+      "observed_at": "2026-11-24T02:28:50.000Z",
+      "status": "DONE",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "ledger_spwr10a1_accept.py (dry run first); build_opsweb11.sh; static_opsweb11.py; stack_secrets_check.py; bundle_checks_opsweb11.sh + make_artefacts_opsweb11.py; state.sh before/after/final; deploy_opsweb11.sh dashboard|web (guarded cf.sh pages deploy x2); smoke_curl.sh; driver_opsw11.mjs + walk/00_login, w_smoke, w_seat, w_public, w_public_phone, ids, cleanup, signout; lh_opsw11.mjs; har_summary_opsweb11.py; aliases.sh list/delete/check; pii_scan.py; ledger_opsweb11.py (dry run first)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-WEB-11 (Web spw-r10 73a95c1; staging otzfwilsiqrvbpcyahuv at 218; alias editor-v2 + preview.join-folk.com; Packet C zips in C:/jfb)",
+      "files": {
+        "TASK_RECORD_JF027_OPS_WEB_11.md": "2C207CD6DC7BBA299AA37A863C1D7F77772329D9255980F6D3E8B42B4DCF13B2",
+        "C:/jfb/dashboard-prod-73a95c1.zip": "c1a271cd97a0439e9147c97d37823110dacf5d2ce55dbd02d5b58b6321386ed5",
+        "C:/jfb/web-prod-73a95c1.zip": "698b706e1740a9565cd9c045f21f0615fd352a05730a5f739d6401f0cdfc43a1",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Lighthouse once per row (D-LIGHTHOUSE-3 median of 10 not run); /organizers and /u mobile < 70 in this run; web-prod zip equal to d81e898 only modulo line endings; RSVP verb not observable; PRODUCTION NOT_APPLIED for migrations 121–218 (staging at 218)"
+    },
+    {
+      "evidence_id": "EV-JF027-OPS-PROD-0-20261124",
+      "class": "OPS_REHEARSAL_DOCKER_RESTORE+PREFLIGHT_EQUALITY+TRAIN_45_218+GATES_PRODUCTION_COUNTS+STOP_201_REPRODUCED+028E_CLASSIFIED+EDGE_TYPECHECK+SECRET_NAMES+TIMING+REPLAY_CALL_SET+BUILD41_REPLAY+REVIEW_ACCOUNT_FLOW+ROLLBACK_TEST+OPS_PROD_1_INPUTS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-prod-0-20261124/TASK_RECORD_JF027_OPS_PROD_0.md",
+      "sha256": "2EC56BF5A1268A4A3627A382EC2CB393C18F074A0CD701D1158E60D50353F9AC",
+      "observed_at": "2026-11-24T07:10:49.000Z",
+      "status": "OPS_DONE",
+      "track": "OPS",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/ (env.sh, restore.sh, preflight_ro.sql + inv168.sql, section1.sh, train.sh (runbook modes of the 889ff84b LF export; gate_box + the 5 box commands verbatim), diag_201_preimage.sql, storage_shape_emulation.sh, section3.sh, task_release_fix.sql, review_flow.sql, world.sh / world215.sh, mk_replay_prod.py + replay/, fn_secrets.py, timing.py, rollback_b.sh / rollback_subject.sh, ledger_opsprod0.py (--dry-run on a copy first))",
+      "exit_code": 0,
+      "scope": "JF027-OPS-PROD-0: the production train #45-#218 rehearsed on Docker restores of backup B (f15a654a) from Platform 889ff84b; no production command",
+      "files": {
+        "TASK_RECORD_JF027_OPS_PROD_0.md": "2EC56BF5A1268A4A3627A382EC2CB393C18F074A0CD701D1158E60D50353F9AC",
+        "OPS_PROD_1_INPUTS.md": "ED4B38D801489F5533D24EAB051D518864DFE6D0B0F9BD317E1FF036313BCD81",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Docker only (--network none): no Edge runtime, no GoTrue / PostgREST / Storage API; Ops sessions simulated with claims; the #201-#210 run used a Docker-only emulation of the pre-upgrade storage.objects shape; PRODUCTION NOT_APPLIED (at #44); OPS-PROD-0 never targeted it"
+    },
+    {
       "evidence_id": "EV-JF027-P9-R19-20261124",
       "class": "TASK_RECORD+BACKUP_B_TRAIN+V4_CHAINS+CATALOGUE_EQUALITY+CLIENT_REPLAY+RUNBOOK_DRIFT_CHECK+PREFLIGHT_028E_PROFILES+CONTRACTS+EDGE_CHECK",
       "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r19-20261124/TASK_RECORD_JF027_P9_R19.md",
@@ -89781,6 +90441,500 @@
         "BRIDGE_P9_R19.txt": "the bridge, kept in the evidence folder"
       },
       "limitations": "implementer self-check by a fresh implementer session (REVIEW-169 is another session); local disposable containers only (--network none: p9r19-b, p9r19-old, p9r19-new; removed); backup B = production data, counts only in evidence; staging not read; no Edge runtime, GoTrue, PostgREST or Storage API in Docker (the operator steps rehearsed on a clone with a simulated Ops session); PRODUCTION NOT_APPLIED (at #44)"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-REVIEW169-20261124",
+      "class": "INDEPENDENT_REVIEW+DIFF_HASH_ALL_MIGRATIONS+HUNK_AUDIT_201_210+PIN_DRIFT_CHECK+PLANTED_DRIFT+FAILS_BEFORE_201+BACKUP_B_TRAIN_NO_EMULATION+GATES+CAPACITY_ROWS+PREFLIGHT_028E_PROFILES+CATALOGUE_EQUALITY_OLD_VS_NEW+CHAIN_FROM_SCRATCH+REPLAY_168R1+BUILD41_REPLAY+RUNBOOK_VS_OPS_RECORDS+OPS_PROD_1_INPUTS+CONTRACTS+PII",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-169-20261124/FINDINGS_169.md",
+      "sha256": "7DEA982048967BA807F39D9267363B27F9D78D3A6BEC5B5380C381572322512E",
+      "observed_at": "2026-11-24T08:58:01.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "own read-only clones (head 09f59a03, base 889ff84b; C:/dev/jf-review-169); scripts/pin_check.py; scripts/port (P9-R19 harness port: b/btrain.sh restore|s1|to200|fb|rest|oldw|w215, b/replay.sh, proof_chain_new.sh; containers r169-b / r169-new, --network none, password at runtime in the session scratchpad); scripts/drive1.sh, drive2.sh, drift_plant.sh; node --test; scripts/pii169.py; ledger_review169.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-169 of JF027-P9-R19 (Platform p9-r10 09f59a03 = 889ff84b + 3; manifest v2, #201-#210 repinned)",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_169.md": "7DEA982048967BA807F39D9267363B27F9D78D3A6BEC5B5380C381572322512E",
+        "VERDICT_R169.json": "D099975C96B58EC419C3605D70603EB677D53D94D25139EFC39CEF99E3F99AB6",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_REVIEW_169.txt": "the bridge, outside the manifest"
+      },
+      "limitations": "Docker only (backup B restore, --network none; V4 from-scratch chain); staging not read; production never a target; no Edge runtime / GoTrue / PostgREST / Storage API; the operator steps of section 3 not rehearsed here (runbook text checked against the OPS records); hosted timings not measured; PRODUCTION NOT_APPLIED (at #44)"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R19-ACCEPT-20261124",
+      "class": "OWNER_ACCEPTANCE+HEAD_PIN_CHECK+CONTRACT_TEST+INPUTS_V2+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-prod-1-v2-20261124/logs/00_step0.md",
+      "sha256": "A989332C7F9DA7464833840EB31AB2F07E8D34B9E3B54EB88E79422B8A2B7EE3",
+      "observed_at": "2026-11-24T09:12:56.000Z",
+      "status": "OWNER_ACCEPTED",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/inputs_v2.py; scripts/ledger_p9r19_accept.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "P9-R19-ACCEPT: Platform p9-r10 accepted head 889ff84b -> 09f59a03 (the OPS-PROD-1 v2 head)",
+      "files": {
+        "logs/00_step0.md": "A989332C7F9DA7464833840EB31AB2F07E8D34B9E3B54EB88E79422B8A2B7EE3",
+        "OPS_PROD_1_INPUTS_v2.md": "AB4BA970DB0CC040B7A97E1BFB401BB569EB97C22307CCF605C5E125938AF211",
+        "P9-R19-ACCEPT.txt": "51CA0D3D9BF78A1E0E4B29873F7530B7C23291B84CD2E07768877CFB86303BD1"
+      },
+      "limitations": "records only; PRODUCTION NOT_APPLIED (at #44)"
+    },
+    {
+      "evidence_id": "EV-JF027-OPS-PROD-1-20261124",
+      "class": "OPS_PRODUCTION_APPLY+PREFLIGHT+BACKUP_B2+RESTORE_DRY_RUN+GATES+LOCK_WINDOWS+LEDGER_264+EDGE_DEPLOY+SECRETS_BY_NAME+VAULT+PAID_OFF+JOBS_217_218+WORKER_DRAIN+CRON_UNPAUSE+028E+AUTH_PARITY+OPS_VERIFY+REVIEW_ACCOUNT+SAMPLE_EVENT+SMOKE+CLEANUP+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-prod-1-v2-20261124/TASK_RECORD_JF027_OPS_PROD_1_v2.md",
+      "sha256": "37F965AA06FDAA79091436D596964CFF6828B2AACE95DFC7DD30208482BCA7E0",
+      "observed_at": "2026-11-24T16:45:48.000Z",
+      "status": "OPS_DONE",
+      "track": "OPS",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/ (target_check.py, prod.sh, dump.sh, docker/restore.sh + rollback_b2.sh, cron_pause.sql, vault_check.sh, train_prod.sh (runbook of the 09f59a03 LF export), verify218_ro.sql, section3_prod.sh, prodcli.sh (functions deploy / secrets), secrets_verify.py, ops_session_calls.py, task_release_fix.sql, cron_unpause.sql, review_prod.py, smoke_api.py, smoke8.py, smoke6_delete.py, smoke7_ops.py, smoke10_server.py, cleanup_events.py, ledger_opsprod1.py (--dry-run on a copy first))",
+      "exit_code": 0,
+      "scope": "JF027-OPS-PROD-1 v2: production nufwrcqjiwbtydgcsukv #44 -> 218 from Platform 09f59a03; every production command in logs/PROD_COMMANDS.tsv",
+      "files": {
+        "TASK_RECORD_JF027_OPS_PROD_1_v2.md": "37F965AA06FDAA79091436D596964CFF6828B2AACE95DFC7DD30208482BCA7E0",
+        "logs/PROD_COMMANDS.tsv": "748C5A0A479F8556935E7A4E920023A4BA9FA6DA44CE9C9857AE35BBC6984837",
+        "OPS_PROD_1_INPUTS_v2.md": "AB4BA970DB0CC040B7A97E1BFB401BB569EB97C22307CCF605C5E125938AF211",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "028E final 138 / 3 (Owner-classified), re-run at PC-POST-1; Auth parity read by the Owner (token scope 403); smoke 5 skipped (R0); PRODUCTION APPLIED through 218 (20270305230000, 264 ledger rows) from 09f59a03 (JF027-OPS-PROD-1 v2, 2026-11-24)"
+    },
+    {
+      "evidence_id": "EV-JF027-PC-POST-1-20261125",
+      "class": "OPS_PRODUCTION_READ_ONLY+RO_GUARD_DOCKER+HEAD+EDGE+CRON_RUNS+SECRETS_BY_NAME+DISPATCH_OUTCOMES+028E+AUTH+REVIEW_ACCOUNT+SAMPLE_EVENT+PUBLIC_READS+CAPACITY+STORAGE+STREAM_OWNER+SETTINGS+STEP_2B_DB_SIDE+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/pc-post-1-20261125/TASK_RECORD_JF027_PC_POST_1.md",
+      "sha256": "8D7ECB566FD269FEA9DF86C456FFF924C8EF1770A1AFB7071B966690E69EFB28",
+      "observed_at": "2026-11-25T11:46:17.000Z",
+      "status": "OPS_DONE",
+      "track": "OPS",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/ (ro.sh + ro_guard.sql (Docker-verified), head.sql, discover*.sql, c2_jobs.sql, c3_dispatch.sql, run_028e.sql (028E of the 09f59a03 LF export), c5_auth.sql, c5b_audit.sql, c6_data.sql, c6b_plan.sql, c6c_plan.sql, c78_storage_settings.sql, c2b_db.sql, c2b_diag.sql, c2b_diag2.sql, mgmt_read_pcpost.py, ledger_pcpost1.py (--dry-run on a copy first))",
+      "exit_code": 0,
+      "scope": "JF027-PC-POST-1: production nufwrcqjiwbtydgcsukv read only at 218 (Platform 09f59a03); every production command in logs/PROD_COMMANDS.tsv",
+      "files": {
+        "TASK_RECORD_JF027_PC_POST_1.md": "8D7ECB566FD269FEA9DF86C456FFF924C8EF1770A1AFB7071B966690E69EFB28",
+        "logs/PROD_COMMANDS.tsv": "AAAA0F816DE2E2C3E09030B6E2CF78164DAA37CBEF44EE2E96F4A02DE0D2E59C",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "verdict ATTENTION, Owner-accepted (A-1..A-6); auth error codes and the 2b per-endpoint split not readable (analytics_logs_read 403); Stream read by the Owner; PRODUCTION APPLIED through 218 (20270305230000, 264 ledger rows) from 09f59a03 (JF027-OPS-PROD-1 v2, 2026-11-24)"
+    },
+    {
+      "evidence_id": "EV-JF027-SUBMIT-43-20261125",
+      "class": "STORE_SUBMISSION_RECORD+OWNER_ANSWERS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/submit-43-20261125/TASK_RECORD_JF027_SUBMIT_43.md",
+      "sha256": "DCB9293E9BD4BDBFEBD69450530B31760273C58DF875CCA82BBB7713CC2A0CE6",
+      "observed_at": "2026-11-25T13:41:16.000Z",
+      "status": "SUBMITTED_IOS_ANDROID_BLOCKED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "none against production or the stores (the Owner acted in ASC / Play Console / the app); scripts/ledger_submit43.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-SUBMIT-43 (build 43, Mobile 0a2a90f3; ASC 1.0 (43) submission 7181ab7d-5512-428d-a648-a62163986de5; Play production access pending)",
+      "verdict": "SUBMITTED_IOS_ANDROID_BLOCKED",
+      "files": {
+        "TASK_RECORD_JF027_SUBMIT_43.md": "DCB9293E9BD4BDBFEBD69450530B31760273C58DF875CCA82BBB7713CC2A0CE6",
+        "logs/owner_answers.log": "86BE8E2F95A5A1BB3D8B05C452F8391922A46799C6F2BA4FA9E2BBAC06A74416",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "every store state is the Owner's report / screenshot text (the session has no store login); credentials and e-mail addresses deliberately not recorded; Production unchanged: 218 (20270305230000, 264 rows) @ 09f59a03; SUBMIT-43 ran no production command"
+    },
+    {
+      "evidence_id": "EV-JF027-HEAT-1-20261125",
+      "class": "DIAGNOSIS_RECORD+STAGING_ROWS+EMULATOR_TRACES+FRAME_PROOF+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/heat-1-20261125/FINDINGS_HEAT_1.md",
+      "sha256": "A4353C05B280B64ED6D2E8DA444BE64AE2C2E47F4D99E88EE0A8B0E43467CA20",
+      "observed_at": "2026-11-25T15:24:15.000Z",
+      "status": "DIAGNOSED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "staging reads (scripts/stg_heat1.py, poll_heat1.py, rate_heat1.py, use_heat1.py); emulator traces (threads_heat1.sh, idleframes_heat1.sh, offscreen_heat1.sh, atrace); host capture (hostcap_heat1.sh); scripts/ledger_heat1.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-HEAT-1 (build 43 Mobile 0a2a90f3, Platform 09f59a03; staging only)",
+      "verdict": "DIAGNOSED",
+      "files": {
+        "FINDINGS_HEAT_1.md": "A4353C05B280B64ED6D2E8DA444BE64AE2C2E47F4D99E88EE0A8B0E43467CA20",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Android emulator only (no iOS); API 36 froze once (host GPU) and exited once (SwiftShader) -> step 9 device half, run 1 play proof and the Keşfet host capture not run; performance numbers are emulator-relative; staging Edge logs 403; Production unchanged: 218 @ 09f59a03; HEAT-1 never targeted production (staging otzfwilsiqrvbpcyahuv reads + the emulator; app writes by the test Host only)"
+    },
+    {
+      "evidence_id": "EV-JF027-WEB-INV-1-20261125",
+      "class": "DIAGNOSIS_RECORD+BUILD_INVENTORY+PUBLIC_HTTP_CRAWL+STAGING_CRAWL+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/web-inv-1-20261125/FINDINGS_WEB_INV_1.md",
+      "sha256": "7ACE3A82578C5F83A15270BC74C70E17BB5A3BE2D3279793975D02F1D2F9BF2D",
+      "observed_at": "2026-11-25T19:19:46.000Z",
+      "status": "DIAGNOSED",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "sha256sum + unzip of the Packet C zips; scripts/get.sh, crawl_prod.sh, crawl_staging.sh (curl -sL, 1 s apart); scripts/classify.py, tables.py (offline); scripts/ledger_webinv1.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-WEB-INV-1 (join-folk.com, app.join-folk.com, preview.join-folk.com, editor-v2 alias; Web 73a95c1 zips)",
+      "verdict": "DIAGNOSED",
+      "files": {
+        "FINDINGS_WEB_INV_1.md": "7ACE3A82578C5F83A15270BC74C70E17BB5A3BE2D3279793975D02F1D2F9BF2D",
+        "BUILD_ROUTES.md": "26C4A5BB6FB88AAD235BFCD3A1D1212656A35694616D95F76C6F18DA09C06EF3",
+        "PROD_ROUTES.md": "10407B6D8279D109DE2CE72BB609EB83E2F6BAB4097861232F8B1DE6E33185CD",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "public GETs only (no browser JS run, no cookies, no Cloudflare API): the router mapping is read from the OPS-WEB-1 record source + the live x-jf-* headers; the Owner observation (Q1) not reproduced; 60-request cap reached; PRODUCTION APPLIED through 218 @ 09f59a03; web production at d591e4e9 (unchanged by this packet); production touched: NO (public GETs only, 60 requests)"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R10A2-20261125",
+      "class": "IMPLEMENTATION_RECORD+PRODUCTION_MODE_BUILD+DIST_DIFF+WRANGLER_PAGES_DEV+UNIT_TESTS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-2-20261125/TASK_RECORD_JF027_S_PW_R10A_2.md",
+      "sha256": "638E8049F7F8FDB86345F936816FD957B199E0A6726AC8C12FCCAED8A4A610DF",
+      "observed_at": "2026-11-25T20:09:16.000Z",
+      "status": "IMPLEMENTED",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/build_r10a2.sh <head> <out> (twice, clone autocrlf=false); npm test (JF_REQUIRE_ASSETLINKS=1, JF_WRANGLER=wrangler 4.157.0); scripts/dist_diff_r10a2.py vs C:/jfb/web-prod-73a95c1.zip; scripts/ledger_spwr10a2.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R10a-2 (Web spw-web s-pw-r10a-2 43fc0503, web/ only)",
+      "verdict": "IMPLEMENTED",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R10A_2.md": "638E8049F7F8FDB86345F936816FD957B199E0A6726AC8C12FCCAED8A4A610DF",
+        "out/DIST_DIFF_vs_73a95c1.txt": "3BAAF85805F6BDF2867DEA41A7347AAE2E5397921D60E65D26B339269F553776",
+        "logs/gate.txt": "9B356227B1740CBDA14D587A6E0D14F928E0F90663FB0207C2BB2D514C1EE241",
+        "logs/wrangler-smoke.txt": "7034241F335B5BE140B978278F90350E2126BF3A0E32A8E22AFD0E39D6A0DB9E",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "wrangler pages dev stands in for Cloudflare Pages production (same _redirects engine; production not touched); www -> apex 308 not expressible in _redirects (OPS-WEB-12); no deploy, no Lighthouse (no UI change); PRODUCTION APPLIED through 218 @ 09f59a03; web production at d591e4e9; this packet deploys nothing (production touched: NO)"
+    },
+    {
+      "evidence_id": "EV-JF027-D23D-20261125",
+      "class": "TASK_RECORD+COMMITS+TESTS+EMULATOR_MEASUREMENTS+STAGING_PROOFS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d23d-20261125/TASK_RECORD_JF027_D23D.md",
+      "sha256": "B435E8F3575F6CE745B519051A4577ACCC83A33BCC0C6AECBE53546BBC232590",
+      "observed_at": "2026-11-25T20:16:57.000Z",
+      "status": "IMPLEMENTED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "node --test (git-listed *.test.mjs); tsc; eslint; emulator measurements (threads_d23d.sh, heatmeasure_d23d.sh, videomeasure_d23d.sh); staging proofs (diagcount_d23d.py, mfa_proof_d23d.py, suggest_reads_d23d.py); build_d23d.sh",
+      "exit_code": 0,
+      "scope": "JF027-d23d (Mobile d23d ab40af1c, Platform 09f59a03; staging only)",
+      "verdict": "IMPLEMENTED",
+      "files": {
+        "TASK_RECORD_JF027_D23D.md": "B435E8F3575F6CE745B519051A4577ACCC83A33BCC0C6AECBE53546BBC232590",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Android emulator only (no iOS); D-VIDEO-COVER-2 frame proof not run; Part C 11-14 / 16-18 not done (PARTIAL-1); performance numbers are emulator-relative; Production unchanged: 218 @ 09f59a03; d23d never targeted production (staging otzfwilsiqrvbpcyahuv + the emulator; app writes by the test Host only)"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW170W-20261126",
+      "class": "INDEPENDENT_REVIEW+DIFF_SCOPE+HUNK_AUDIT+REDIRECTS_VS_WEB_INV_1_S5+WRANGLER_PAGES_DEV+BASELINE_73A95C1+ASSETLINKS_BY_HASH+AUTH_HASH_HEADLESS+LOGO_BYTES+REPRODUCIBLE_BUILD+DIST_DIFF+UNIT_TESTS+LEAK_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-170w-20261126/FINDINGS_170W.md",
+      "sha256": "887DEE2B4FC7B794D93689B46195770A2A5C6DA052F526D6ACAEAA3535F705C6",
+      "observed_at": "2026-11-26T00:18:17.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "own read-only clone (C:/dev/jf-review-170W/repo, head 43fc050, base 73a95c1, autocrlf=false); scripts/build_r170w.sh (A, B, unset, malformed); scripts/check_dist_r170w.py; scripts/main_chunk_diff_r170w.py; scripts/redirects_r170w.mjs (wrangler 4.157.0 pages dev 43fc050 + 73a95c1 zip); scripts/authhash_cdp_r170w.mjs (headless Chrome, off-host intercepted); npm test (JF_REQUIRE_ASSETLINKS=1, JF_WRANGLER); scripts/leak_scan_r170w.py; ledger_review170w.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-170W of JF027-S-PW-R10a-2 (Web spw-web s-pw-r10a-2 43fc0503 = 73a95c1 + 3, web/ only)",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_170W.md": "887DEE2B4FC7B794D93689B46195770A2A5C6DA052F526D6ACAEAA3535F705C6",
+        "VERDICT_R170W.json": "FE552949531F8AA5963DF31B76273CF0C63FB7E785DA7F17EF1599F27D824AA5",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_REVIEW_170W.txt": "the bridge, outside the manifest"
+      },
+      "limitations": "no deploy, production and staging not read; wrangler 4.157.0 local Pages emulation; headless Chrome with all off-host requests intercepted; www -> apex 308 not testable in _redirects (OPS-WEB-12); dashboard side of the 301 targets not exercised (dashboard unchanged); PRODUCTION APPLIED through 218 @ 09f59a03; web production at d591e4e9 (unchanged by this packet); production touched: NO"
+    },
+    {
+      "evidence_id": "JF027-OPS-WEB-11B-20261126",
+      "class": "OWNER_ACCEPTANCE_RECORD+PRODUCTION_BUILD_ARTEFACT+PREVIEW_DEPLOY_STAGING+CRAWL+PRODUCTION_PUBLIC_PROBE+LEAK_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-11b-20261126/TASK_RECORD_JF027_OPS_WEB_11B.md",
+      "sha256": "5B3F8A473F783588B6A5D0C450D384D4AD51A8EBFE6D4E3F754763E5046C5D05",
+      "observed_at": "2026-11-26T00:45:56.000Z",
+      "status": "BUILT",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "taskkill /T /F x3 (stale wrangler trees); ledger_spwr10a2_accept.py (dry run first); build_opsweb11b.sh; gates_opsweb11b.py; make_artefacts_opsweb11b.py; verify_zips_opsweb11b.py; preview_dist_edit.sh; state.sh before/after/final; deploy_opsweb11b.sh web (guarded cf.sh pages deploy); crawl_preview_opsweb11b.py; trailing_slash_prod_opsweb11b.py; leak_scan_opsweb11b.py; lf_normalise.py; ledger_opsweb11b.py (dry run first)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-WEB-11b (Web s-pw-r10a-2 43fc050; staging preview joinfolk-web-preview / preview.join-folk.com; Packet C zips in C:/jfb; 7 public GETs to join-folk.com)",
+      "files": {
+        "TASK_RECORD_JF027_OPS_WEB_11B.md": "5B3F8A473F783588B6A5D0C450D384D4AD51A8EBFE6D4E3F754763E5046C5D05",
+        "C:/jfb/dashboard-prod-43fc050.zip": "a64433c19e0e96db5cb868c6dfe9b0e42580139db65295f499bf10eee427d731",
+        "C:/jfb/web-prod-43fc050.zip": "059c38c2e518dcdbe4b52f0dcdc366b2e54103944fb53e0d3025412314ea5e92",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "dashboard staging / editor-v2 not rebuilt (not in the brief); preview crawl sample of 20 / 93 301 rows (the full table is RT-1 / RT-W / REVIEW-170W); trailing-slash forms measured on production with first + follow hops only; PRODUCTION APPLIED through 218 @ 09f59a03; web production at d591e4e9 (unchanged by this packet)"
+    },
+    {
+      "evidence_id": "EV-JF027-HYGIENE-PROD-1-20261126",
+      "class": "OPS_PRODUCTION_WRITE_D-PROD-APPLY-4+BACKUP_B3_B4+DOCKER_REHEARSAL+028E+READ_ONLY_DIAGNOSIS+ACCOUNT_DELETION_PATH+OWNER_APPROVED_DELETES+KEEP_LIST+PUBLIC_READS+STORAGE_API+STREAM_OWNER+TOTP_REENROL+REVIEW_PASSWORD+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/hygiene-prod-1-20261126/TASK_RECORD_JF027_HYGIENE_PROD_1.md",
+      "sha256": "ABD230A001A9F4015DF6AA72D017CD2670B338A60C7479220EE8C46BE54AAA83",
+      "observed_at": "2026-11-26T09:59:00.000Z",
+      "status": "OPS_DONE",
+      "track": "OPS",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/ (prod.sh, ro.sh + ro_guard.sql, dump.sh, docker/env.sh + restore.sh + rehearse.sh, wipe_A / B / B2 / C / D12 / E1-E5.sql, acct_delete.py, prodwipe.sh, keep_check.sql, public_reads.sql, d2a_vid6.sql, d2cd.sql, mgmt_read_hyg.py, fix_D3_aud.sql, d4_*.sql, storage_remove.py, totp_step.py, run_028e_prod.sql, ledger_hygiene1.py)",
+      "exit_code": 0,
+      "scope": "JF027-HYGIENE-PROD-1: production nufwrcqjiwbtydgcsukv at 218 (Platform 09f59a03); every production command in logs/PROD_COMMANDS.tsv",
+      "files": {
+        "TASK_RECORD_JF027_HYGIENE_PROD_1.md": "ABD230A001A9F4015DF6AA72D017CD2670B338A60C7479220EE8C46BE54AAA83",
+        "logs/PROD_COMMANDS.tsv": "28C980AD669F1DFD52691305D1B2E4163CCF0A2D3912B067DF3432643B50D314",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Auth config not readable (403), 2e Owner inputs not present at close; Stream deleted by the Owner in the dashboard; 3 pinned Events + Host kept (immutability, ruling 1); PRODUCTION APPLIED through 218 (20270305230000, 264 ledger rows) from 09f59a03 (JF027-OPS-PROD-1 v2, 2026-11-24)"
+    },
+    {
+      "evidence_id": "EV-JF027-D23D-REVIEW170-20261126",
+      "class": "INDEPENDENT_REVIEW+DIFF_SCOPE+OTA_TAG_AUDIT+EMULATOR_CPU_THREADS_ATRACE+NET_BYTES+STAGING_UPLOADS+DIAG_REQUEST_COUNT+HOST_30FPS_FRAME_PROOF+MFA_DEVICE_UI+DEVICE_SCREENSHOTS+UNIT_TESTS+FAILS_BEFORE+LEAK_SCAN+PII_BLUR",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-170-20261126/FINDINGS_170.md",
+      "sha256": "85110107FF27C2F278EEBA59786220A64F1C0CA94BE1E82817F1BD05942226AF",
+      "observed_at": "2026-11-26T12:52:00.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "own read-only clones (C:/dev/jf-review-170/ab40af1, /0a2a90f, autocrlf=false); node --test (git-listed *.test.mjs) on both + d23d.test.mjs on a 0a2a90f export; emulator r121_api36 (scripts/emu_r170.sh, setup_r170.sh, heatmeasure_r170.sh, kesfet*_r170.sh, pair_r170.sh, videomeasure_r170.sh, airplane_r170.sh, create_r170.sh, heat5_r170.sh, hostcap_r170.sh + frames_r170.py, plant_r170.py, cfdelete_r170.py, totp_r170.py, pwcheck_r170.py, switch_r170.sh, vid5_r170.sh); staging reads stg_r170.py / diagcount_r170.py / cfstate_r170.py; pii_blur_r170.py; leak_scan_r170.py; ledger_review170.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-170 of JF027-d23d (Mobile d12-mobile d23d ab40af1c = 0a2a90f + 7)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_170.md": "85110107FF27C2F278EEBA59786220A64F1C0CA94BE1E82817F1BD05942226AF",
+        "VERDICT_R170.json": "C1A77FCC2633931004D5B41752AD1949C990FBA2CB0EB089FC4B34CBF8122D97",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_REVIEW_170.txt": "the bridge, outside the manifest"
+      },
+      "limitations": "Android emulator only (API 36; boots 2-3 host GPU, boot 5 SwiftShader); iOS behaviour from code; absolute CPU boot-dependent; non-owner item-15 view and localized phrase typing not run; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 218; production touched: NO (staging otzfwilsiqrvbpcyahuv + the emulator only)"
+    },
+    {
+      "evidence_id": "EV-JF027-D23D-R1-20261126",
+      "class": "TASK_RECORD+COMMITS+TESTS+EMULATOR_MEASUREMENTS+STAGING_PROOFS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d23d-r1-20261126/TASK_RECORD_JF027_D23D_R1.md",
+      "sha256": "C43E3D588FD2C796F720C9F18A69329119F544C1E0D237FE46152FDE30B9B6DA",
+      "observed_at": "2026-11-26T15:25:41.000Z",
+      "status": "IMPLEMENTED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "node --test (git-listed *.test.mjs); tsc; eslint; emulator proofs (run4b_d23dr1.sh, hostcap_d23dr1.sh + frames_d23dr1.py, dewalk_d23dr1.sh, dev_d23dr1.py); staging (stg_d23dr1.py, cfstate_d23dr1.py, cfdelete_d23dr1.py, task13_d23dr1.py); build_d23dr1.sh",
+      "exit_code": 0,
+      "scope": "JF027-d23d-R1 (Mobile d23d 58bc8a96, Platform 09f59a03; staging only)",
+      "verdict": "IMPLEMENTED",
+      "files": {
+        "TASK_RECORD_JF027_D23D_R1.md": "C43E3D588FD2C796F720C9F18A69329119F544C1E0D237FE46152FDE30B9B6DA",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Android emulator only (no iOS); HEAT-1 residual not measured on a dev build; R170-05 unit only; item 17 frame picker not located; Production unchanged: 218 @ 09f59a03; d23d never targeted production (staging otzfwilsiqrvbpcyahuv + the emulator; app writes by the test Host only)"
+    },
+    {
+      "evidence_id": "JF027-OPS-WEB-12-20261126",
+      "class": "PRODUCTION_WEB_DEPLOY+PRODUCTION_ZONE_CONFIG+PRODUCTION_AUTH_URL_CONFIG+CRAWL+LIGHTHOUSE+HEADLESS+DIAGNOSIS+LEAK_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-12-20261126/TASK_RECORD_JF027_OPS_WEB_12.md",
+      "sha256": "1406B5D654AC00A37B889D7FF0A0917DD1E286EDEE6CA46E279F8570BA8392B2",
+      "observed_at": "2026-11-26T17:26:37.000Z",
+      "status": "DEPLOYED",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "state.sh before/after; crawl.sh (rows_before / rows_step1 / rows_step2); deploy_opsweb12.sh dashboard; deploy_opsweb12.sh web (x2); env_fix.sh (PATCH env, values by name); chain.sh (rows_after / rows_after2); classify.py / classify_chain.py; assetlinks_hash.py; authlogs.py (403); lh_headless_opsw12.mjs; lf_normalise; leak_scan_opsweb12.py; ledger_opsweb12.py (dry run first)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-WEB-12 (production web: joinfolk-dashboard-live, joinfolk-web-live, zone join-folk.com routes / redirect rules, Supabase production Auth URL config by the Owner; Web 43fc050)",
+      "files": {
+        "TASK_RECORD_JF027_OPS_WEB_12.md": "1406B5D654AC00A37B889D7FF0A0917DD1E286EDEE6CA46E279F8570BA8392B2",
+        "C:/jfb/dashboard-prod-43fc050.zip": "A64433C19E0E96DB5CB868C6DFE9B0E42580139DB65295F499BF10EEE427D731",
+        "C:/jfb/web-prod-43fc050.zip": "059C38C2E518DCDBE4B52F0DCDC366B2E54103944FB53E0D3025412314EA5E92",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "E1 FAIL (D-AUTH-RESET-1 open); E2 id not given; Auth logs unreadable (analytics_logs_read); zone rule text read by the Owner, verified by curl; /u/<real handle> not probed; step-4 GETs 104 over two crawls (Owner-ordered repeat); PRODUCTION APPLIED through 218 @ 09f59a03 (database untouched by this packet); web production d591e4e9 -> 43fc050 (Pages-direct)"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R10A3-20261126",
+      "class": "IMPLEMENTATION_RECORD+PRODUCTION_MODE_BUILD+DIST_DIFF+UNIT_TESTS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-3-20261126/TASK_RECORD_JF027_S_PW_R10A_3.md",
+      "sha256": "877AE66576DA81A8E0ECFE7C0072E134F9D12A757A5F48E68E8AEB6CAAC43B0A",
+      "observed_at": "2026-11-26T17:27:38.000Z",
+      "status": "IMPLEMENTED",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "dashboard: tsc -p / tsc -b / npm run test:node / npm run test:vitest (worktree); scripts/build_r10a3.sh <out> (clone autocrlf=false); scripts/dist_diff_r10a3.py + index_pair_r10a3.py vs C:/jfb/dashboard-prod-43fc050.zip; scripts/ledger_spwr10a3.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R10a-3 (Web spw-web s-pw-r10a-3 1a616145, dashboard/ only)",
+      "verdict": "IMPLEMENTED",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R10A_3.md": "877AE66576DA81A8E0ECFE7C0072E134F9D12A757A5F48E68E8AEB6CAAC43B0A",
+        "out/dist_diff_r10a3.txt": "C30064DB03F9B98E6E8CEDE494528399E5BCDF742347992BC0136EEFA210BF9F",
+        "out/index_pair_r10a3.txt": "7398DEC360550C139EC13557CF230653FAA342AC9FB791CE9C7B655BC5A1B955",
+        "logs/g_vitest.txt": "838DD4BECA4F58F677A5A19BE18B7C90436050354158045992EF0FE3109BF1B2",
+        "logs/g_node.txt": "291E3640E8678130A02FFF7821263609A570B37318921B55691D123BC63D60FE",
+        "logs/build_r10a3.txt": "BA773D45D13674232259C88B41369EDA7DCA6443047529818A968E6879A0437B",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "no live verify against GoTrue in this packet (unit rows with a fake client that refuses a used token as GoTrue does); E1 re-test on desktop and on a phone with the app is OPS-WEB-13; no deploy, no Lighthouse (no layout change); PRODUCTION APPLIED through 218 @ 09f59a03; web production 43fc050 (Pages-direct); this packet deploys nothing (production touched: NO)"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW171W-20261126",
+      "class": "INDEPENDENT_REVIEW+DIFF_SCOPE+HUNK_AUDIT+RESET_PAGE_HEADLESS_FAKE_GOTRUE+CONTROL_43FC050+STRICTMODE_DEV+TEMPLATES_FROM_RECORD+REPRODUCIBLE_BUILD+DIST_DIFF_VS_43FC050_ZIP+UNIT_TESTS+CONTROL_ROWS+LEAK_SCAN+LIVE_GET",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-171w-20261126/FINDINGS_171W.md",
+      "sha256": "C95349D055C410BEAE8D13669D7C10EABDBFBDB680F853B75A0ACB6FAFB143ED",
+      "observed_at": "2026-11-26T17:57:08.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "own read-only clones (C:/dev/jf-review-171W/src-1a61614 + src-43fc050, autocrlf=false, npm ci from the lockfile); scripts/build_r171w.sh (A, B); scripts/dist_cmp_r171w.py; scripts/serve_dist_r171w.mjs + scripts/reset_cdp_r171w.mjs (headless Chrome, fake GoTrue, off-host intercepted; production dists 1a61614 / 43fc050, vite dev StrictMode at both heads); tsc -p x2, tsc -b, npm run test:node, npm run test:vitest; the 12 new rows on 43fc050; scripts/leak_scan_r171w.py; ledger_review171w.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-171W of JF027-S-PW-R10a-3 (spw-web s-pw-r10a-3 1a616145 = 43fc050 + 1, dashboard/ only)",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_171W.md": "C95349D055C410BEAE8D13669D7C10EABDBFBDB680F853B75A0ACB6FAFB143ED",
+        "VERDICT_R171W.json": "D26638BFEBDD3F0A61D50CCD32B68ABB11BA99A17CEA92AFB24F4A9FDCB1EEB1",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_REVIEW_171W.txt": "the bridge, outside the manifest"
+      },
+      "limitations": "no deploy, no emulator; production read only by one public GET without a token; Auth templates read from the OPS-WEB-12 record, not from Supabase; headless Chrome with a fake GoTrue (real GoTrue otp_expired shape assumed from the record); no phone test (OPS-WEB-13); PRODUCTION APPLIED through 218 @ 09f59a03; web production at 43fc050 (Pages-direct, unchanged by this packet); production touched: NO (one public GET without a token)"
+    },
+    {
+      "evidence_id": "EV-JF027-D23D-REVIEW170R1-20261126",
+      "class": "INDEPENDENT_REVIEW+DIFF_SCOPE+OTA_TAG_AUDIT+STAGING_UPLOADS+CLOUDFLARE_STATE+HOST_30FPS_FRAME_PROOF+DEVICE_SCREENSHOTS+DEVICE_LOGS+UNIT_TESTS+FAILS_BEFORE+LEAK_SCAN+PII_BLUR",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-170-r1-20261126/FINDINGS_170_R1.md",
+      "sha256": "98B2C9C7442CD2462C865EDF454D3A1793C9C1372E4ED6C612DE4CE04FF1048A",
+      "observed_at": "2026-11-26T19:59:03.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "own read-only clones (C:/dev/jf-review-170-r1/58bc8a9, /ab40af1, autocrlf=false); node --test (git-listed *.test.mjs) on both + d23dr1.test.mjs on an ab40af1 export; emulator r121_api36 (scripts/emu_r170r1.sh, setup_r170r1.sh, run4b_r170r1.sh, create_r170r1.sh, hostcap_r170r1.sh + frames_r170r1.py, cfdelete_r170r1.py, dewalk_r170r1.sh); staging reads stg_r170r1.py / cfstate_r170r1.py; pii_blur_r170r1.py; leak_scan_r170r1.py; ledger_review170r1.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-170-R1 of JF027-d23d-R1 (Mobile d12-mobile d23d 58bc8a96 = ab40af1 + 7)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_170_R1.md": "98B2C9C7442CD2462C865EDF454D3A1793C9C1372E4ED6C612DE4CE04FF1048A",
+        "VERDICT_R170R1.json": "6DDD13D42D713B47755920EB24C78A620FC93BF14332B2D72E5CAC04F0B1690E",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_REVIEW_170_R1.txt": "the bridge, outside the manifest"
+      },
+      "limitations": "Android emulator API 36 only (boots 1-2, host GPU); iOS from code; R170-03 404 form by log, not by frame capture; still-media tap by code; R170-05 not re-run (unit, as in d23d-R1); PRODUCTION APPLIED through 218 @ 09f59a03; staging at 218; production touched: NO (staging otzfwilsiqrvbpcyahuv + the emulator only)"
+    },
+    {
+      "evidence_id": "JF027-OPS-WEB-13-20261126",
+      "class": "BUILD+ARTEFACT+PRODUCTION_WEB_DEPLOY+CRAWL+OWNER_E2E+HEADLESS+LEAK_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-13-20261126/TASK_RECORD_JF027_OPS_WEB_13.md",
+      "sha256": "A9B543FF5FF53049EE294E6AB118948797F1AB5EAE9D5C1A532EBDD0A95E2030",
+      "observed_at": "2026-11-26T20:28:09.000Z",
+      "status": "DEPLOYED",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "ledger_spwr10a3_accept.py (dry run first); build_opsweb13.sh; gates_opsweb13.py; make_artefacts_opsweb13.py; state.sh before/after; crawl.sh (rows_before / rows_step1); unzip_opsweb13.py; deploy_opsweb13.sh dashboard; classify.py; headless_opsweb13.mjs; lf_normalise.py; leak_scan_opsweb13.py; ledger_opsweb13.py (dry run first)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-WEB-13 (production dashboard joinfolk-dashboard-live only; Web 1a61614; public site 43fc050 untouched)",
+      "files": {
+        "TASK_RECORD_JF027_OPS_WEB_13.md": "A9B543FF5FF53049EE294E6AB118948797F1AB5EAE9D5C1A532EBDD0A95E2030",
+        "C:/jfb/dashboard-prod-1a61614.zip": "B1E479C4ED14077394980048E147032F5B361286575E179A82CD8C877943650B",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "E1 run and observed by the Owner (no token / address recorded); headless anonymous only; PRODUCTION APPLIED through 218 @ 09f59a03 (database untouched); web production site 43fc050 -> dashboard 1a61614"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R10A4-20261126",
+      "class": "IMPLEMENTATION_RECORD+STAGING_PREVIEW+RENDER_TESTS+LIGHTHOUSE+SCREENSHOTS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-4-20261126/TASK_RECORD_JF027_S_PW_R10A_4.md",
+      "sha256": "1B7E5F1DEEE06F964DA2AD1BC24A69EDE85211BC30BCCEFDA1B7F7CA075B3987",
+      "observed_at": "2026-11-26T20:41:53.000Z",
+      "status": "IMPLEMENTED",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "web: tsc -p / npm test (worktree); scripts/build_r10a4.sh build | failsbefore (clone autocrlf=false); scripts/deploy_r10a4.sh deploy (alias r10a4); scripts/lh_r10a4.mjs; scripts/shots_r10a4.mjs; scripts/ledger_spwr10a4.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R10a-4 (Web spw-web s-pw-r10a-4 7a220fcc, web/ only)",
+      "verdict": "IMPLEMENTED",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R10A_4.md": "1B7E5F1DEEE06F964DA2AD1BC24A69EDE85211BC30BCCEFDA1B7F7CA075B3987",
+        "lighthouse/LH_R10A4.json": "9D30139BCFEF53DD7FD6087FCB10A1E64164A53EFF4E69A56576ACEAD969D71F",
+        "out/shots_preview.json": "A476365EFE3F9C5294A55723EE06325FF2BE6337A67AD73A4719375CF667736F",
+        "logs/g_web_test.txt": "210ABD4A1A89B009B0B87D5AA6E1DD7E5D6F12C0E575AE476E65AE6BA9514D60",
+        "logs/clone-test-run2.log": "9FB4CAA162894720B8E12ED6763596C19FFB0BAC9EE069B69D33B5B9541383C6",
+        "logs/build_r10a4.txt": "15F70101B1444D33AE16650B9506B840A7F02997441627280D8ACAD6BF5298AE",
+        "logs/deploy_summary.txt": "4225F9D82366396296D37BB51689E7A57367BBCE35BF951F80A2893D6D2BE0A9",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "screenshots and the hero video are not delivered yet (SCREENSHOTS-1): every slot shows the placeholder and no video element exists on the preview; the \"with files\" states are proven by render tests only; DE / EN / ES copy awaits the Owner review; PRODUCTION APPLIED through 218 @ 09f59a03; web production: site 43fc050, dashboard 1a61614 (Pages-direct); this packet deploys nothing to production (production touched: NO; staging preview alias r10a4 only)"
+    },
+    {
+      "evidence_id": "EV-JF027-D23D-R2-20261126",
+      "class": "TASK_RECORD+COMMITS+TESTS+EMULATOR_MEASUREMENTS+STAGING_PROOFS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d23d-r2-20261126/TASK_RECORD_JF027_D23D_R2.md",
+      "sha256": "0728AD2D6B41FB6A4A8A83BFEFEE1559D80966AC6BB211E85AE4B42452025923",
+      "observed_at": "2026-11-26T21:18:50.000Z",
+      "status": "IMPLEMENTED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "node --test (git-listed *.test.mjs + d23dr2); tsc; eslint; emulator proofs (kill_d23dr2.sh, run4b_d23dr2.sh, dev_d23dr2.py); staging (stg_d23dr2.py, cfstate_d23dr2.py); build_d23dr2.sh",
+      "exit_code": 0,
+      "scope": "JF027-d23d-R2 (Mobile d23d 159e08dc, Platform 09f59a03; staging only)",
+      "verdict": "IMPLEMENTED",
+      "files": {
+        "TASK_RECORD_JF027_D23D_R2.md": "0728AD2D6B41FB6A4A8A83BFEFEE1559D80966AC6BB211E85AE4B42452025923",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Android emulator only (no iOS); create flow reopened by the publish entry deep link; Production unchanged: 218 @ 09f59a03; d23d-R2 never targeted production (staging otzfwilsiqrvbpcyahuv + the emulator; app writes by the test Host only)"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R10A4-R1-20261126",
+      "class": "IMPLEMENTATION_RECORD+STAGING_PREVIEW+RENDER_TESTS+LIGHTHOUSE+SCREENSHOTS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-4-r1-20261126/TASK_RECORD_JF027_S_PW_R10A_4_R1.md",
+      "sha256": "C190266AD2F1D2C646906D4B842300036C0EA954947F4D230085CF88E93FF2AE",
+      "observed_at": "2026-11-26T21:21:50.000Z",
+      "status": "IMPLEMENTED",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "web: tsc -p / npm test (worktree); scripts/build_r10a4_r1.sh build | failsbefore; deploy_r10a4_r1.sh deploy (alias r10a4); lh_r10a4_r1.mjs; shots_r10a4_r1.mjs; ledger_spwr10a4_r1.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R10a-4-R1 (Web spw-web s-pw-r10a-4 20832947, web/ only)",
+      "verdict": "IMPLEMENTED",
+      "files": {
+        "TASK_RECORD_JF027_S_PW_R10A_4_R1.md": "C190266AD2F1D2C646906D4B842300036C0EA954947F4D230085CF88E93FF2AE",
+        "lighthouse/LH_R10A4.json": "E3808CDB14438E28346A0468A19A0EC86E611C76C64DAC21C0EAB6AE76A19224",
+        "out/shots_preview.json": "851D1E98CBA836E08E970E57148C971E2CA2D9321D7AFF9DA6DA4A20EF1FA3EE",
+        "logs/build_r10a4_r1.txt": "FCF3D252D5F0979756C114864DAAF0B3166C96D88CC0824533C7B0A1E42805B1",
+        "logs/failsbefore_7a220fc.txt": "3B438F568D9AD213B28BA5802D0D88608698DF4BF8591E7D5B083067854AD80A",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "screenshots / video not delivered (SCREENSHOTS-1): placeholders on the preview, the with-files states by render tests only; DE / EN / ES and the session-written value H2s await the Owner copy review; PRODUCTION APPLIED through 218 @ 09f59a03; web production: site 43fc050, dashboard 1a61614 (Pages-direct); this addendum deploys nothing to production (production touched: NO; staging preview alias r10a4 only)"
+    },
+    {
+      "evidence_id": "EV-JF027-D23D-REVIEW170R2-20261126",
+      "class": "INDEPENDENT_REVIEW+DIFF_SCOPE+OTA_TAG_AUDIT+STAGING_UPLOADS+CLOUDFLARE_STATE+SECOND_CLIENT_UPLOAD+HOST_30FPS_FRAME_PROOF+DEVICE_SCREENSHOTS+DEVICE_LOGS+UNIT_TESTS+FAILS_BEFORE+LEAK_SCAN+PII_BLUR",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-170-r2-20261126/FINDINGS_170_R2.md",
+      "sha256": "C61CDFF5181D83E6E68B6FCA205EED7937E09E50F00697BCF28584B801CAFB5A",
+      "observed_at": "2026-11-26T22:51:22.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "own read-only clones (C:/dev/jf-review-170-r2/m_159e08d, /m_58bc8a9, autocrlf=false); node --test (git-listed *.test.mjs) on both + d23dr2.test.mjs on a 58bc8a9 export; emulator r121_api36 (scripts/emu_r170r2.sh, setup_r170r2.sh, kill_r170r2.sh, run4b_r170r2.sh, otherphone_r170r2.py, coldscroll_r170r2.sh, hostcap_r170r2.sh + rainbow_r170r2.py + sheet_r170r2.py, cfdelete_r170r2.py); staging reads stg_r170r2.py / cfstate_r170r2.py; pii_blur_r170r2.py; leak_scan_r170r2.py; ledger_review170r2.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-170-R2 of JF027-d23d-R2 (Mobile d12-mobile d23d 159e08dc = 58bc8a9 + 2)",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_170_R2.md": "C61CDFF5181D83E6E68B6FCA205EED7937E09E50F00697BCF28584B801CAFB5A",
+        "VERDICT_R170R2.json": "B02A9C6B8071456F14E67C90788860180180F75BC588B47EBA9A8D0140547342",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_REVIEW_170_R2.txt": "the bridge, outside the manifest"
+      },
+      "limitations": "Android emulator API 36 only (boots 1-2); iOS from code; the other-phone case simulated by reinstall and by a second client script (same test Host); cover cold start measured on R170R1 a5f77d3d after a scroll (not the top card); PRODUCTION APPLIED through 218 @ 09f59a03; staging at 218; production touched: NO (staging otzfwilsiqrvbpcyahuv + the emulator only)"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEW172W-20261127",
+      "class": "INDEPENDENT_REVIEW+DIFF_SCOPE+DIST_COMPARE_VS_1A61614+HEADLESS_LAYOUT_PROBES+SCREENSHOTS+VARIANT_BUILDS(MEDIA,FLAG45,VIDEO)+COPY_CHECK+LIGHTHOUSE_PREVIEW+A11Y+UNIT_TESTS+FAILS_BEFORE+LEAK_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-172w-20261127/FINDINGS_172W.md",
+      "sha256": "9DBFFB765A7A3E57BD860B22618ED2074750A02204A55F8607E4E1293CCA6B4F",
+      "observed_at": "2026-11-26T23:52:30.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "web: npm ci; typecheck; build:publish; npm test (head + base); variant builds; scripts/probe.mjs (48 renders + variants); copycheck.mjs; lh.mjs (preview, mobile x3 + desktop x1); targets.mjs; fails-before on 1a61614; ledger_review172w.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-172W of JF027-S-PW-R10a-4 (+R1) (spw-web s-pw-r10a-4 20832947 = 1a61614 + 4, web/ only)",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_172W.md": "9DBFFB765A7A3E57BD860B22618ED2074750A02204A55F8607E4E1293CCA6B4F",
+        "VERDICT_R172W.json": "0A811021F8EF6FA39C19323112A7971189B16F4AF289A15C614A1A5D2C213F20",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_REVIEW_172W.txt": "the bridge, outside the manifest"
+      },
+      "limitations": "screenshot / video files not delivered (SCREENSHOTS-1): with-file states checked with placeholder webp files and a dummy mp4 (DOM / layout / requests, not image quality); PRODUCTION APPLIED through 218 @ 09f59a03; web production site 43fc050 / dashboard 1a61614 (Pages-direct, unchanged by this packet); production touched: NO (one public GET)"
     },
     {
       "evidence_id": "EV-JF027-BUILD-44-20261127",
@@ -89802,6 +90956,89 @@
       "limitations": "build session self-check; ASC / TestFlight / EAS submission state not read (no session); iPhone smoke and HEAT-1 feel are the Owner's; eas credentials not readable non-interactively (artefact identities compared instead); production server state never queried (the smoke read it only through the app as the review account); PRODUCTION APPLIED through 218 @ 09f59a03; web production site 43fc050 / dashboard 1a61614; this packet ran no production command (the binaries only carry the public production pair)"
     },
     {
+      "evidence_id": "JF027-OPS-WEB-14-20261127",
+      "class": "BUILD+ARTEFACT+PRODUCTION_WEB_DEPLOY+CRAWL+HEADLESS+LIGHTHOUSE+LEAK_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-14-20261127/TASK_RECORD_JF027_OPS_WEB_14.md",
+      "sha256": "E7095002A66F83F01C6A961B7145DDB2FDDAC7F2A4F1564CFBBC72104A1A73D6",
+      "observed_at": "2026-11-27T08:30:02.000Z",
+      "status": "DEPLOYED",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "ledger_spwr10a4_accept.py (dry run first); build_opsweb14.sh; gates_opsweb14.py; make_artefacts_opsweb14.py; state.sh before/after; crawl.sh (rows_before / rows_step1 / rows_step1b); unzip_opsweb14.py; deploy_opsweb14.sh (--check, then deploy); classify.py; headless_opsweb14.mjs; redact_crawl_opsweb14.py; lf_normalise.py; leak_scan_opsweb14.py; leak_scan_crawl.py; ledger_opsweb14.py (dry run first)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-WEB-14 (production public site joinfolk-web-live only; Web 2083294; dashboard 1a61614 untouched)",
+      "files": {
+        "TASK_RECORD_JF027_OPS_WEB_14.md": "E7095002A66F83F01C6A961B7145DDB2FDDAC7F2A4F1564CFBBC72104A1A73D6",
+        "C:/jfb/web-prod-2083294.zip": "D1D2990B0F9BF781E41921A9FC48C372272263A4D40CB5D233FD0CC59AE2E9C1",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "anonymous curl + headless only; screenshots are placeholders until SCREENSHOTS-1; PRODUCTION APPLIED through 218 @ 09f59a03 (database untouched); web production site 43fc050 -> 2083294; dashboard 1a61614"
+    },
+    {
+      "evidence_id": "EV-JF027-D23E-20261127",
+      "class": "TASK_RECORD+COMMITS+TESTS+EMULATOR_MEASUREMENTS+STAGING_PROOFS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d23e-20261127/TASK_RECORD_JF027_D23E.md",
+      "sha256": "CEF20E12961C415E080704D192E6237DCD1FD360B83052E25BBEE05250143FD8",
+      "observed_at": "2026-11-27T10:56:37.000Z",
+      "status": "IMPLEMENTED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "node --test (git-listed *.test.mjs + d23e); tsc; eslint; emulator proofs (dev_d23e.py, hostcap_d23e.sh); staging (stg_d23e.py); build_d23e.sh",
+      "exit_code": 0,
+      "scope": "JF027-d23e (Mobile d23e f2e2e524, Platform 09f59a03; staging only)",
+      "verdict": "IMPLEMENTED",
+      "files": {
+        "TASK_RECORD_JF027_D23E.md": "CEF20E12961C415E080704D192E6237DCD1FD360B83052E25BBEE05250143FD8",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Android emulator only; iOS items by code reading, verified by the Owner on TestFlight 45; item 2 freeze not reproduced on Android; other-phone wait message unit-tested only; Production unchanged: 218 @ 09f59a03; d23e never targeted production (staging otzfwilsiqrvbpcyahuv + the emulator; app writes by the test Host only)"
+    },
+    {
+      "evidence_id": "EV-JF027-AUDIT-46-20261127",
+      "class": "AUDIT_RECORD+STATIC_CATALOGUE+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-46-20261127/STABILITY_FINDINGS.md",
+      "sha256": "5A5E552EA8CD913BA7486558CF67EC4BE1A8A962EC89FA3FB627A529F34B3779",
+      "observed_at": "2026-11-27T11:45:08.000Z",
+      "status": "AUDITED",
+      "track": "X",
+      "task": "JF-CLOSE-027",
+      "command": "read-only clones (git clone --no-checkout + detached checkout); scripts/catalogue.mjs, clientnames.mjs, fnbody.mjs (static server catalogue and client name index); scripts/ledger_audit46.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-AUDIT-46 (Mobile f2e2e524, Web 2083294, Platform 09f59a03; static only)",
+      "verdict": "AUDITED",
+      "files": {
+        "PLATFORM_MAP.md": "D861EDA295ADB9C512D2EA895AE1A6F545D419D9785617A1A1E7929734080679",
+        "CAPABILITY_MATRIX.md": "F2D849D2B94570E62E49DE4303BB86D69CC2F1EEE9DFEBFB9FAB7F7B2EEEBD64",
+        "STABILITY_FINDINGS.md": "5A5E552EA8CD913BA7486558CF67EC4BE1A8A962EC89FA3FB627A529F34B3779",
+        "GAP_MATRIX.md": "39FBC3E703A585447D352B346B6A7644FDD54E3D8ED47B9BCC3FFFE04B56F55F",
+        "RUNBOOK_46.md": "EDD1BC18B337B9CD939F4428D9F8738BA998145C3B9381A731AA5D4B16F7488C",
+        "RECOMMENDATIONS.md": "55C574FF1DCD40CAF6BD94AF96DF86F3B5AC61995084A97C1E1D6E5FCA7A3734",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "static reading only; staging reads not run (DV-AUD46-1); no emulator run; Production unchanged: 218 @ 09f59a03; staging at 218; web production site 2083294 / dashboard 1a61614; AUDIT-46 changed nothing (static reading of read-only clones; staging reads not run, DV-AUD46-1; production never contacted)"
+    },
+    {
+      "evidence_id": "EV-JF027-D23E-REVIEW173-20261127",
+      "class": "INDEPENDENT_REVIEW+DIFF_SCOPE+OTA_TAG_AUDIT+STAGING_UPLOADS+CLOUDFLARE_STATE+SLOW_PROXY_UPLOAD+HOST_30FPS_FRAME_PROOF+NOTCH_INSETS+DEVICE_SCREENSHOTS+DEVICE_LOGS+UNIT_TESTS+FAILS_BEFORE+LEAK_SCAN+PII_BLUR",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-173-20261127/FINDINGS_173.md",
+      "sha256": "CF36351DD4345F7CBD1EEFCEA356C6F2F993997C4EAB7B973FCCFB50B1503B59",
+      "observed_at": "2026-11-27T12:15:17.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "own read-only clones (C:/dev/jf-review-173/m_f2e2e52, /m_159e08d, autocrlf=false); node --test (git-listed *.test.mjs) on both + d23e.test.mjs on a 159e08d export; emulator r121_api36 (scripts/emu_r173.sh, setup_r173.sh, create_r173.sh, slowproxy_r173.py, hostcap_r173.sh + frames_r173.py + changes_r173.py, coldscroll_r173.sh + rainbow_r173.py, insets_r173.py, poster_luma_r173.py, progress_cap_r173.mjs); staging reads stg_r173.py / cfstate_r173.py; proof_crops_r173.py; pii_blur_r173.py; leak_scan_r173.py; ledger_review173.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-173 of JF027-d23e (Mobile d12-mobile d23e f2e2e524 = 159e08d + 4)",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_173.md": "CF36351DD4345F7CBD1EEFCEA356C6F2F993997C4EAB7B973FCCFB50B1503B59",
+        "VERDICT_R173.json": "7D89BCD9EDA1C57FEBDECF6A8B640988286EDFB6E36FA1748F6FD430304943F8",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_REVIEW_173.txt": "the bridge, outside the manifest"
+      },
+      "limitations": "Android emulator API 36 only; iOS from code (expo-video source checked) and the Owner's TestFlight 45 check; the other-device case simulated by reinstall; mid-upload held by a local proxy throttling the Cloudflare upload host; cover-tab latency from 30 fps host captures (+-0.1 s); PRODUCTION APPLIED through 218 @ 09f59a03; staging at 218; production touched: NO (staging otzfwilsiqrvbpcyahuv + the emulator only)"
+    },
+    {
       "evidence_id": "EV-JF027-BUILD-45-20261127",
       "class": "BUILD_RECORD",
       "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-45-20261127/TASK_RECORD_JF027_BUILD_45.md",
@@ -89821,6 +91058,224 @@
       "limitations": "build session self-check; ASC / TestFlight / EAS submission state not read (no session); iPhone TestFlight 45 checks and heat note are the Owner's; eas credentials not readable non-interactively (artefact identities compared instead); production server state never queried (the smoke read it only through the app as the review account); PRODUCTION APPLIED through 218 @ 09f59a03; web production site 2083294 / dashboard 1a61614; this packet ran no production command (the binaries only carry the public production pair)"
     },
     {
+      "evidence_id": "EV-JF027-AUDIT-CREATE-1-20261128",
+      "class": "AUDIT_RECORD+STATIC_READING+DESK_RESEARCH+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-create-20261128/CREATE_ENGINE_FINDINGS.md",
+      "sha256": "25F32531C77FEDD822B8FAB8FDCD436644CDDB807485E8296B9E7B1C0C5336C3",
+      "observed_at": "2026-11-27T16:12:21.000Z",
+      "status": "AUDITED",
+      "track": "X",
+      "task": "JF-CLOSE-027",
+      "command": "read-only clones (git clone --no-checkout + detached checkout); static reading; scripts/annotate.py (record screenshots); scripts/ledger_auditcreate1.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-AUDIT-CREATE-1 (Mobile f2e2e524, Web 20832947, Platform 858752e4; static only)",
+      "verdict": "AUDITED",
+      "files": {
+        "CREATE_INVENTORY.md": "1D42AD9F22AA366283CD174B5C6A027659D148DEB78578D63F34D79922184E7B",
+        "CREATE_ENGINE_FINDINGS.md": "25F32531C77FEDD822B8FAB8FDCD436644CDDB807485E8296B9E7B1C0C5336C3",
+        "CREATE_LOOK.md": "6E6F7F94C21848CF2F29BB68E4EB9B069A2315844A3DA5C1DF4B881FCF62C56E",
+        "CREATE_REFERENCE.md": "CDF2BED2A177574850314A6C3BA1EB30D5F34E2DDD290C80E302BD1ECE17941B",
+        "CREATE_PROPOSAL.md": "8FEAF7FE59BB3A6AE9A5BE136E4200C61B11896794489F4033C36A761701F77F",
+        "CREATE_QUICK_WINS.md": "31644DCB2ECD26F3B9717FE7C6E678516CFF2744EF1628C666A64EB8F5EF870D",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "static reading only; no staging read; no emulator run; screenshots blurred at source; Production unchanged: 218 @ 09f59a03; staging at 218 (219-A on branch 219a); web production site 2083294 / dashboard 1a61614; AUDIT-CREATE-1 changed nothing (static reading of read-only clones; no staging read needed; no emulator; production never contacted)"
+    },
+    {
+      "evidence_id": "EV-JF027-AUDIT-RELICS-1-20261128",
+      "class": "AUDIT_RECORD+STATIC_READING+RECORD_COUNTS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-relics-20261128/RELICS_ENGINE.md",
+      "sha256": "313AA6CBDE7F4F1F103BE587156EB441375C2B39A4522FDB752AAF37C9422B66",
+      "observed_at": "2026-11-27T16:46:40.000Z",
+      "status": "AUDITED",
+      "track": "X",
+      "task": "JF-CLOSE-027",
+      "command": "read-only clones (git clone --no-checkout + detached checkout); static reading; scripts/parse.mjs, cat3.mjs, catalogue_table.mjs (catalogue diff); scripts/distribution_readonly.sql prepared, NOT run; scripts/ledger_auditrelics1.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-AUDIT-RELICS-1 (Mobile 7f7b035e, Web 20832947, Platform 858752e4; static only)",
+      "verdict": "AUDITED",
+      "files": {
+        "RELICS_CATALOGUE.md": "ADDD686086F0CCDA873CCB4B8A4441014BE52CD90377B2B939812998DB8F87B5",
+        "RELICS_ENGINE.md": "313AA6CBDE7F4F1F103BE587156EB441375C2B39A4522FDB752AAF37C9422B66",
+        "RELICS_DISTRIBUTION.md": "53BD067B620A06D32628C01FB0F20782B97F96EE5FDA6B4DB77FA86E068F39DD",
+        "RELICS_SURFACES.md": "C7CB1F095F1FB243D4A7898EC4C75FD84C05B9B0B5BB7ACA941117B165B6E3C4",
+        "RELICS_PROPOSAL.md": "41B11E4A20DEB88E4368F83F511663120070F6ECA965EF364D77D538AA69F09A",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "static reading only; staging reads not run (secret refused); no emulator run; Production unchanged: 218 @ 09f59a03; staging at 218 (219-A on branch 219a); web production site 2083294 / dashboard 1a61614; AUDIT-RELICS-1 changed nothing (static reading of read-only clones; staging reads not run - the secret was refused by the permission layer; no emulator; production never contacted)"
+    },
+    {
+      "evidence_id": "EV-JF027-AUDIT-RELICS-1-ADD1-20261127",
+      "class": "STAGING_READ_ONLY_QUERY+AUDIT_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-relics-20261128/RELICS_DISTRIBUTION.md",
+      "sha256": "F4BFE64A49E11914C3326F8613374C36DDA74252BE7D7AB1E7A143E8C9F4630D",
+      "observed_at": "2026-11-27T17:07:14Z",
+      "status": "AUDITED",
+      "track": "X",
+      "task": "JF-CLOSE-027",
+      "command": "docker run --rm --entrypoint psql (local Supabase image) \"$STAGING_DB_URL\" -f scripts/distribution_readonly.sql (BEGIN TRANSACTION READ ONLY ... ROLLBACK) + one read-only follow-up",
+      "exit_code": 0,
+      "scope": "staging otzfwilsiqrvbpcyahuv only; aggregates only",
+      "verdict": "DV-AUDR-1 CLOSED",
+      "files": {
+        "RELICS_DISTRIBUTION.md": "F4BFE64A49E11914C3326F8613374C36DDA74252BE7D7AB1E7A143E8C9F4630D",
+        "out/distribution_staging.txt": "C13D564754857331CCB1146FB73F8F3527DBE2883FFD773EF2551EE3990DC284",
+        "out/distribution_staging_q5b_q2b.txt": "B363EC71969ED93F6E9D5C7B5234A6635D3243A38C32F7C26ACE2BFD813CF9A2",
+        "scripts/distribution_readonly.sql": "5A6332AD16359BA58DF066EF55C27A0C356883EAD135FB1C58F214B452EEFA05",
+        "BRIDGE_AUDIT_RELICS.txt": "B13AAB64C1A5F3ACB8BAE6E9121506CA59E085F18A8428D7E9EAF3A259F98F3D",
+        "SHA256_EVIDENCE.txt": "2E3AF1FA3003B1E04F306F1098E02FCDF87DCAD1119A9C8151CCDF140481DDF2"
+      },
+      "limitations": "production never contacted; the review-account match is a heuristic (id prefix / handle), 1 candidate"
+    },
+    {
+      "evidence_id": "EV-JF027-D23E-R1-20261127",
+      "class": "TASK_RECORD+COMMITS+TESTS+EMULATOR_MEASUREMENTS+STAGING_PROOFS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d23e-r1-20261127/RECORD_d23e_R1.md",
+      "sha256": "0B7959336BF0611E9F82B856D05A37F406D553377B128AA3EFF1FE148207EC9A",
+      "observed_at": "2026-11-27T17:18:47.000Z",
+      "status": "IMPLEMENTED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "node --test (git-listed *.test.mjs + d23er1); tsc; eslint; emulator proofs (dev_d23er1.py, hostcap_d23er1.sh, heat_d23er1.sh); staging (stg_d23er1.py); build_d23er1.sh",
+      "exit_code": 0,
+      "scope": "JF027-d23e-R1 (Mobile d23e bd231579, Platform 09f59a03; staging only)",
+      "verdict": "IMPLEMENTED",
+      "files": {
+        "RECORD_d23e_R1.md": "0B7959336BF0611E9F82B856D05A37F406D553377B128AA3EFF1FE148207EC9A",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Android emulator only (API 36; two guest freezes, later proofs on SwiftShader); iOS-only behaviour (create-flow refusal on the Owner draft, cover-tab freeze, heat, icon badge) for the Owner TestFlight on BUILD-46; the .ips files absent; heat CPU unchanged on Android by design; Production unchanged: 218 @ 09f59a03; d23e-R1 never targeted production (staging otzfwilsiqrvbpcyahuv + the emulator; app writes by the test Host only)"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R10A5-20261128",
+      "class": "IMPLEMENTATION_RECORD+LOCAL_BUILDS+RENDER_TESTS+FLAG_FLIP_SIMULATION+LIGHTHOUSE+SCREENSHOTS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-5-20261128/RECORD_R10a_5.md",
+      "sha256": "D3D94598DCF10B94A3706AC0DF4D4BBC0EB63B82CE48BEE00BE49F03C4B99233",
+      "observed_at": "2026-11-27T18:10:13.000Z",
+      "status": "IMPLEMENTED",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "web / dashboard: tsc, npm test (worktree + clean clone); scripts/flipsim (as is / STORE / LAUNCH / both true); build_r10a5.sh builds|base|webhead|test; serve.mjs; shots_r10a5.mjs; lh_r10a5.mjs; ledger_spwr10a5.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R10a-5 (Web spw-web r10a-5 338a7cd8, web/ + dashboard/)",
+      "verdict": "IMPLEMENTED",
+      "files": {
+        "RECORD_R10a_5.md": "D3D94598DCF10B94A3706AC0DF4D4BBC0EB63B82CE48BEE00BE49F03C4B99233",
+        "lighthouse/LH_R10A5.json": "8A09E414FC9A3A9D1B6F27A3DBE1CF908CFE342FC7AB9B0FB4A17AA1528F8180",
+        "out/shots_checks.json": "44E8EEB27050F113E4B182071E94829F1D127288040F5B6522B1EC50C2973A9D",
+        "logs/clone-web-test.log": "3DF2867D255DB466A1D07CACC4E571F32E6497735C7254A1060CAD93BDA6DA5A",
+        "logs/builds.txt": "C02C46BAFE45114FF2F89AC3C16CB0BF809374347F325F9B078534C36E35EF20",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "local staging builds only (no preview deploy); the store-on state with neutral placeholder badge files (the vendors' artwork lands with RELEASE-1); PRODUCTION APPLIED through 218 @ 09f59a03; web production: site 2083294, dashboard 1a61614 (Pages-direct); this packet deploys nothing (production touched: NO; no staging deploy either: local builds only)"
+    },
+    {
+      "evidence_id": "EV-JF027-D23ER1-REVIEW173R1-20261127",
+      "class": "INDEPENDENT_REVIEW+DIFF_SCOPE+OTA_TAG_AUDIT+STAGING_UPLOADS+CLOUDFLARE_STATE+SLOW_PROXY_UPLOAD+HOST_30FPS_FRAME_PROOF+NOTCH_INSETS+DEVICE_SCREENSHOTS+DEVICE_LOGS+UNIT_TESTS+FAILS_BEFORE+LEAK_SCAN+PII_BLUR",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-173-r1-20261127/FINDINGS_173_R1.md",
+      "sha256": "047987C62CB5D0026ED2064007AA6839AEFBE80103C6330859C58838B03B97B7",
+      "observed_at": "2026-11-27T20:50:04.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "own read-only clones (C:/dev/jf-review-173-R1/m_bd23157, /m_f2e2e52, autocrlf=false); node --test (git-listed *.test.mjs) on bd23157 + d23er1.test.mjs on an f2e2e52 export (twice); emulator r121_api36 (scripts/emu_r173r1.sh, setup_r173r1.sh, p1_matrix_r173r1.sh + open4_r173r1.sh, frames_timing_r173r1.sh, blackcols_r173r1.py, p8_badge_r173r1.sh, heat_r173r1.sh, p3_sharp_r173r1.sh + hostcap_r173r1.sh + sharp_r173r1.py); staging reads / test-account writes stg_r173r1.py; pii_blur_r173r1.py; leak_scan_r173r1.py; sha_evidence_r173r1.py; ledger_review173r1.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-173-R1 of JF027-d23e-R1 (Mobile d12-mobile d23e bd231579 = f2e2e52 + 4)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_173_R1.md": "047987C62CB5D0026ED2064007AA6839AEFBE80103C6330859C58838B03B97B7",
+        "VERDICT_R173R1.json": "105B38CA7FD0B0421FF72C77FF4E50F953220DDC1910C64CB8AFEBB3B2463B9B",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_REVIEW_173_R1.txt": "the bridge, outside the manifest"
+      },
+      "limitations": "Android emulator API 36 only (3 cold boots); iOS from code (expo-image 3.0.11 iOS source checked) and the Owner TestFlight 46 check; item 7 copy not re-run on the device (no slow proxy this review); unknown server code not provoked on the device; typecheck / eslint not re-run (record values); PRODUCTION APPLIED through 218 @ 09f59a03; staging at 218; production touched: NO (staging otzfwilsiqrvbpcyahuv + the emulator only)"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R11A-20261128",
+      "class": "IMPLEMENTATION_RECORD+RENDER_TESTS+LIGHTHOUSE+SCREENSHOTS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r11a-20261128/RECORD_R11a.md",
+      "sha256": "F1B43AEC8DF926C94A5F9861A4D257EFB258ABF902B74DA9D9BB742C53192403",
+      "observed_at": "2026-11-27T21:21:20.000Z",
+      "status": "IMPLEMENTED",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "dashboard: tsc -p / npm run test:node / vitest run; web: tsc -p / npm test (worktree); scripts/*.py (asserted edits); ledger_spwr11a.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R11a (Web spw-web r11a 5c61e858, dashboard/ + web/)",
+      "verdict": "IMPLEMENTED",
+      "files": {
+        "RECORD_R11a.md": "F1B43AEC8DF926C94A5F9861A4D257EFB258ABF902B74DA9D9BB742C53192403",
+        "out/commits.txt": "33E40147DC01FC6612064B61C1FDEBCADBD2B9DE92EE35756D7963588B7088CA",
+        "out/files_changed_338a7cd.txt": "995B096E03A1E5BB7EBBBBB1478E64F1189EC2BA428CE15C1489AB8794159560",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "lighthouse/LH_R11A.json": "CA8902BE6E08CD222CC64EF26422BC15101A5BB07C533FB047D6E1176ADA31B4",
+        "out/walk_r11a.json": "B6BC753E8B2F7657FA3C0D0AF702CD9A233FC4B2803B9219B884A7FEB144057E",
+        "out/measurements_line.txt": "BED0C77F6BFE1655E40DAB0F871E9515549E57C018DB052B4CBCC56FF840D56E"
+      },
+      "limitations": "written against the frozen 219-A contracts with SERVER_219A = false (staging / production at 218): the 219-A paths are exercised by the contract stub only; measured on local staging builds (brotli, test Host signed in; production hosts blocked, 0 hits): Lighthouse desktop /host/events 10 runs head 92 / LCP 1750 ms / TBT 13 ms / CLS 0.0006 (D-LIGHTHOUSE-3 absolute PASS; base 338a7cd 93 / 1542 / 15 / 0.0006), Event page 5 runs head 93 vs base 92 (Delta +1); tab switches CLS 0 on every tab in two rounds (base 0.0629); Genel 752 px and Icerik 784 px of 800 at 1280 x 800; 32 redacted screenshots; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 218 (219-A pending); web production site 2083294 / dashboard 1a61614 (Pages-direct); this packet deploys nothing (production touched: NO)"
+    },
+    {
+      "evidence_id": "EV-JF027-D23E-R2-20261128",
+      "class": "TASK_RECORD+COMMITS+TESTS+EMULATOR_MEASUREMENTS+STAGING_PROOFS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d23e-r2-20261128/RECORD_d23e_R2.md",
+      "sha256": "C7D4BD4E88E535F0F883FFE4B656E431C6994052BF8D990E07675F7D09555CF9",
+      "observed_at": "2026-11-27T22:28:59.000Z",
+      "status": "IMPLEMENTED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "node --test (git-listed *.test.mjs + d23er2); tsc; eslint; emulator proofs (dev_d23er2.py, hostcap_d23er2.sh, heat_d23er2.sh); staging (stg_d23er2.py); build_d23er2.sh",
+      "exit_code": 0,
+      "scope": "JF027-d23e-R2 (Mobile d23e 6c7b02ee, Platform 09f59a03; staging only)",
+      "verdict": "IMPLEMENTED",
+      "files": {
+        "RECORD_d23e_R2.md": "C7D4BD4E88E535F0F883FFE4B656E431C6994052BF8D990E07675F7D09555CF9",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Android emulator only (API 36; one emulator loss, later rows on SwiftShader); the flag-on write path by unit rows only; iOS behaviour for the Owner TestFlight on BUILD-46; Production unchanged: 218 @ 09f59a03; d23e-R2 never targeted production (staging otzfwilsiqrvbpcyahuv + the emulator; app writes by the test Host only)"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEWR11A-20261128",
+      "class": "INDEPENDENT_REVIEW+DIFF_SCOPE+219A_GATE_STATIC+HAR_DIFF_STAGING218+PATHS_PROBE+PORT_HASH_DRIFT_TEST+ERROR_MAP_CHECK+UNIT_TESTS+STAGING_BUILDS+SIGNED_IN_WALK(REDACTED)+TAB_SWITCH_CLS+LAYOUT_800_390+LIGHTHOUSE_DASHBOARD+LIGHTHOUSE_SITE(BOTH_FLAG_STATES)+LEAK_PII_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-r11a-20261128/FINDINGS_R11A.md",
+      "sha256": "0A1357C2416A00E332970CEC1FB166AC44C0367F8236C12D3E70806E754A9EFC",
+      "observed_at": "2026-11-27T23:25:41.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "npm ci (web, dashboard; 3 clones); web npm test (no build row), dashboard tsc / node / vitest; scripts/paths_probe.mjs; port-hash drift cases (scratch); build_r11a_review.sh (staging builds web base / head / flip, dashboard base / head); walk_review_r11a.mjs; lh_dash_review_r11a.mjs; lh_site_review_r11a.mjs; ledger_reviewr11a.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-R11a of JF027-S-PW-R10a-5 + JF027-S-PW-R11a (spw-web 5c61e858 = 2083294 + 12)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_R11A.md": "0A1357C2416A00E332970CEC1FB166AC44C0367F8236C12D3E70806E754A9EFC",
+        "VERDICT_R11A.json": "3579E306540BD36752134383CEAAFA266C0C8C6D264591961D338A629C8624EF",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_REVIEW_R11A.txt": "the bridge, outside the manifest"
+      },
+      "limitations": "local staging builds on 127.0.0.1 (no Pages alias); the bell badge rule shown by probe, not with staging data (the test Host has no notifications); PRODUCTION APPLIED through 218 @ 09f59a03; staging at 218 (219-A on branch 219a, not applied); web production site 2083294 / dashboard 1a61614 (unchanged by this packet); production touched: NO"
+    },
+    {
+      "evidence_id": "EV-JF027-D23ER2-REVIEW173R2-20261128",
+      "class": "INDEPENDENT_REVIEW+DIFF_SCOPE+OTA_TAG_AUDIT+STAGING_UPLOADS+DEVICE_SCREENSHOTS+DEVICE_LOGS+UNIT_TESTS+FAILS_BEFORE+TYPECHECK+ESLINT+LEAK_SCAN+PII_BLUR",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-173-r2-20261128/FINDINGS_173_R2.md",
+      "sha256": "9EA41EE41675F8D0E22EB4AB9D917D7BBE45482C3F8A68BFE5FE3FC0E04C5755",
+      "observed_at": "2026-11-28T00:17:24.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "own read-only clones (C:/dev/jf-review-173-R2/head @6c7b02e, /base @bd23157, autocrlf=false; node_modules = a junction to the d12-mobile worktree); node --test (git-listed *.test.mjs) on both + d23er2.test.mjs on a bd23157 export (twice); tsc --noEmit; eslint on the 20 changed sources; emulator r121_api36 (scripts/emu_r173r2.sh, setup_r173r2.sh, mkdrafts_r173r2.py, here_r173r2.sh, matrix_r173r2.sh + open4_r173r2.sh, watchdog_r173r2.sh, copy_r173r2.sh, regress_r173r2.sh + blackbox_r173r2.py); staging reads / test-account writes stg_r173r2.py; pii_blur_r173r2.py; leak_scan_r173r2.py; sha_evidence_r173r2.py; ledger_review173r2.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-173-R2 of JF027-d23e-R2 (Mobile d12-mobile d23e 6c7b02ee = bd23157 + 2)",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_173_R2.md": "9EA41EE41675F8D0E22EB4AB9D917D7BBE45482C3F8A68BFE5FE3FC0E04C5755",
+        "VERDICT_R173R2.json": "3A610454B9FD6F30C96512FF512DBEE7A23AF8D789E1FD48538A9F85A548E4D5",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_REVIEW_173_R2.txt": "the bridge, outside the manifest"
+      },
+      "limitations": "Android emulator (API 36) only; iOS by code reading; the flag-on write is proven by the unit row D23ER2-03 (no real JS-thread block provoked on the device); typecheck/eslint/suite with node_modules junctioned to the d12-mobile worktree; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 218; production touched: NO (staging otzfwilsiqrvbpcyahuv + the emulator only)"
+    },
+    {
       "evidence_id": "EV-JF027-BUILD-46-20261128",
       "class": "BUILD_RECORD",
       "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-46-20261128/RECORD_BUILD_46.md",
@@ -89838,6 +91293,72 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "build session self-check; ASC / TestFlight / EAS submission state not read; iPhone TestFlight 46 checks and heat are the Owner's; eas credentials not readable non-interactively (artefact identities compared); the staging flows ran on the staging APK of the same code, the production APK only to its sign-in screen; PRODUCTION APPLIED through 218 @ 09f59a03; web production site 2083294 / dashboard 1a61614; this packet ran no production command (the binaries only carry the public production pair)"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R11A-R1-20261128",
+      "class": "IMPLEMENTATION_RECORD+RENDER_TESTS+LIGHTHOUSE+SCREENSHOTS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r11a-r1-20261128/RECORD_R11a_R1.md",
+      "sha256": "6C3B8A2780DEE05877D3586B440A654FCDA7C9AF0DA88B8806B6DE752544B1C1",
+      "observed_at": "2026-11-28T01:05:24.000Z",
+      "status": "IMPLEMENTED",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "dashboard: tsc -p / npm run test:node / test:vitest; web: tsc -p / npm test (worktree); build_r11a_r1.sh; walk_r11a_r1.mjs; lh_download_r11a_r1.mjs; ledger_spwr11a_r1.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R11a-R1 (Web spw-web r11a e473ba98, dashboard/ + web/)",
+      "verdict": "IMPLEMENTED",
+      "files": {
+        "RECORD_R11a_R1.md": "6C3B8A2780DEE05877D3586B440A654FCDA7C9AF0DA88B8806B6DE752544B1C1",
+        "out/commits.txt": "2BA099D98032039AB528383CDB235BAC30B0BD6B8B8ED08EB8A81C89D3F2139E",
+        "out/files_changed_5c61e85.txt": "9626DE3A48DDDD1FA71F4E59831BA129C08830527E49B69131DDA857CE7564A5",
+        "lighthouse/LH_R11A_R1_DOWNLOAD.json": "E086394708F4E5388AA46B6CAB26E1F275745F0992886A74597314E9EE95DA52",
+        "out/walk_r11a_r1.json": "B4F7D6F47098743329ADDEE8E8365923F8D947B27E69D39DBB2B0DC981F50987",
+        "out/measurements_line.txt": "9AD84F1270963515DD88E17B07ED073EA83980D6C4EF8E5450DBEAC9B90E4044",
+        "SHA256_EVIDENCE.txt": "written after this ledger write"
+      },
+      "limitations": "SERVER_219A = false (staging / production at 218); the web publish gate passes no d23e-R2 `fields` (OQ-R11AR1-1); measured after \"emulator free\": /download mobile perf 85 -> 87, LCP 3663 -> 3370 ms (the 700 font file gone), desktop 99 -> 99, CLS 0, D-LIGHTHOUSE-3 PASS vs 338a7cd; 6 settings shots retaken masked (13/14/15 x 1280/390, check hits 0), R11a manifest re-hashed; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 218 (219-A on branch 219a, not applied); web production site 2083294 / dashboard 1a61614; this packet deploys nothing (production touched: NO)"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEWR11A-R1-20261128",
+      "class": "INDEPENDENT_REVIEW+DIFF_SCOPE+FLAG_AUTH_CHECK+NEW_ROWS_HEAD_AND_BASE+BADGE_RULE+PII_SHOTS_VIEWED+MANIFEST_VERIFY+OLD_COPY_SEARCH+MASK_RULE_COVERAGE+PORT_BYTE_HASH+PIN_DRIFT_TEST+LEAK_PII_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-r11a-r1-20261128/FINDINGS_R11A_R1.md",
+      "sha256": "BB1366713641B7BB973458CD6DFC9D8BB971314766E9BC39EA0877FCA876E28D",
+      "observed_at": "2026-11-28T01:18:23.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "git clone --no-checkout x3 (spw-web e473ba9 / 5c61e85, d12-mobile 6c7b02e); git diff / show + sha256sum; vitest + node --test (new rows, head and base); pin drift cases on a git-archive extract (scratch); sha256sum -c (2 manifests); scripts/mask_label_coverage.cjs; ledger_reviewr11a_r1.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-R11a-R1 of JF027-S-PW-R11a-R1 (spw-web e473ba98 = 5c61e85 + 4)",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_R11A_R1.md": "BB1366713641B7BB973458CD6DFC9D8BB971314766E9BC39EA0877FCA876E28D",
+        "VERDICT_R11A_R1.json": "09F4CBCFACF19E51941CCC5B3B6A7BB58032AE50466C28325AC9CAB3C0C9DAAF",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_REVIEW_R11A_R1.txt": "the bridge, outside the manifest"
+      },
+      "limitations": "diff-only: no build, no Lighthouse (the record measurements accepted; request counts read from its rows.jsonl); full suites not re-run; dashboard rows with a dummy non-routable Supabase URL; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 218 (219-A on branch 219a, not applied); web production site 2083294 / dashboard 1a61614 (unchanged by this packet); production touched: NO"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R20-20261128",
+      "class": "TASK_RECORD+CONTRACTS+MIGRATIONS_219A+LOCAL_PROOFS+V4_CHAIN+PREFLIGHT_028E_PROFILE+STAGING_BACKUP_A+STAGING_DRY_RUN+STAGING_APPLY+CATALOGUE_DIFF+HUB_P95",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r20-20261128/RECORD_219A.md",
+      "sha256": "8C1C14F3F7C3D76E6AA7B2AF5FC1FBC4A0D1FC6759A1175EA9ADBB9E26F3F7B9",
+      "observed_at": "2026-11-28T01:36:38.000Z",
+      "status": "IMPLEMENTED_ON_STAGING_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "the runbook (tools/jf022-apply-runbook/apply_022s_migration.sh) modes 219_01 .. 219_10, 219_12, 219_13 on staging (scripts/live219a.sh), after the dry run on a restore of backup A (scripts/dryrun219a.sh)",
+      "exit_code": 0,
+      "scope": "JF027-P9-R20 (Platform 219a e540d59c = 09f59a03 + 17 commits; 219-A migrations 228-239; 028E profile 219a) applied to staging otzfwilsiqrvbpcyahuv",
+      "verdict": "IMPLEMENTED_ON_STAGING_AWAITING_REVIEW_219A_1",
+      "files": {
+        "RECORD_219A.md (final, all sections)": "8C1C14F3F7C3D76E6AA7B2AF5FC1FBC4A0D1FC6759A1175EA9ADBB9E26F3F7B9",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_219A.txt": "the bridge, kept in the evidence folder",
+        "COMPAT_45.md": "the plan (not run)"
+      },
+      "limitations": "implementer self-check (REVIEW-219A-1 is another session); proofs on the local disposable container p20-db; F-7 open (hub p95 495 ms on staging vs < 300 ms); supabase db reset not run (no CLI; D-1: the Baseline V4 chain instead); the 45-APK hour not run (emulator gate); PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A (otzfwilsiqrvbpcyahuv); production is never a target"
     },
     {
       "evidence_id": "EV-JF027-AUDIT-VENUE-1-20261128",
@@ -89863,6 +91384,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge addendum)"
       },
       "limitations": "static reading only; no staging read; no emulator run; Production unchanged: 218 @ 09f59a03; staging 218 -> 219-A (apply in progress); web production site 2083294 (-> e473ba9 by OPS-WEB-15) / dashboard 1a61614; AUDIT-VENUE-1 changed nothing (static reading of read-only clones; no staging read, no counts taken; no emulator; production never contacted)"
+    },
+    {
+      "evidence_id": "JF027-OPS-WEB-15-20261128",
+      "class": "BUILD+ARTEFACT+PRODUCTION_WEB_DEPLOY+CRAWL+HEADLESS+LIGHTHOUSE+WATCH+LEAK_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-15-20261128/RECORD_OPS_WEB_15.md",
+      "sha256": "1177AB6674B5FE7424DB88097C798A33800E8A647E11B0C9C50183511C78F075",
+      "observed_at": "2026-11-28T02:10:17.000Z",
+      "status": "APPLIED",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "preflight_opsweb15.sh; build_opsweb15.sh; gates_opsweb15.py; make_artefacts_opsweb15.py; unzip_opsweb15.py; state.sh before/after; crawl.sh (rows_before / rows_step4 / rows_old_deployment); deploy_opsweb15.sh (--check, then deploy); classify.py; verify_crawl_opsweb15.py; headless_opsweb15.mjs; watch15_opsweb15.sh (gql_pages_fn.sh); ledger_spwr11a_accept.py + ledger_opsweb15.py (dry runs first); redact_crawl_opsweb15.py; lf_normalise.py; leak_scan_opsweb15.py; leak_scan_crawl.py; sha_evidence_opsweb15.py",
+      "exit_code": 0,
+      "scope": "JF027-OPS-WEB-15 (production public site joinfolk-web-live only; Web e473ba9; dashboard 1a61614 untouched)",
+      "files": {
+        "RECORD_OPS_WEB_15.md": "1177AB6674B5FE7424DB88097C798A33800E8A647E11B0C9C50183511C78F075",
+        "C:/jfb/web-prod-e473ba9.zip": "7A44EB84711BCB58651546B616FAC0F0B19E1802CD7BB808D5B3B2F331A0D5E6",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "anonymous curl + headless only; the login heading is dashboard copy (OPS-WEB-16); screenshots are placeholders until SCREENSHOTS-1; PRODUCTION APPLIED through 218 @ 09f59a03 (database untouched); staging 219-A apply in progress; web production site 2083294 -> e473ba9 by OPS-WEB-15 / dashboard 1a61614 unchanged"
     },
     {
       "evidence_id": "EV-JF027-AUDIT-VENUE-1B-20261128",
@@ -89912,6 +91452,86 @@
       "limitations": "static reading + public desk research only; no staging read; no emulator run; Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14; web production site e473ba9 / dashboard 1a61614; AUDIT-IDEAS-2 changed nothing (static reading of read-only clones + public desk research; no staging read; no emulator; production never contacted)"
     },
     {
+      "evidence_id": "EV-JF027-D23E-R3-20261128",
+      "class": "TASK_RECORD+COMMITS+TESTS+EMULATOR_MEASUREMENTS+STAGING_PROOFS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d23e-r3-20261128/RECORD_d23e_R3.md",
+      "sha256": "B62BD28BAF2A21DFA664101CD42F4D169192AAD9B4566F717C4184680CA5AE15",
+      "observed_at": "2026-11-28T11:33:20.000Z",
+      "status": "IMPLEMENTED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "node --test (git-listed *.test.mjs incl. d23er3); tsc; eslint; emulator proofs (dev_d23er3.py, mkevent_d23er3.sh, surfaces_d23er3.sh); staging (stg_d23er3.py); web public page fetch (curl); build_d23er3.sh",
+      "exit_code": 0,
+      "scope": "JF027-d23e-R3 (Mobile d23e 22173b0c, Platform 09f59a03; staging only)",
+      "verdict": "IMPLEMENTED",
+      "files": {
+        "RECORD_d23e_R3.md": "B62BD28BAF2A21DFA664101CD42F4D169192AAD9B4566F717C4184680CA5AE15",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Android emulator only (API 36); iOS behaviour for the Owner TestFlight on BUILD-47; og:image fetched from the staging web preview (production edge cache s-maxage 300 handed to OPS-WEB-16 / R11b); cross-device stale playback URL left to 219-B / d24a; Production unchanged: 218 @ 09f59a03; d23e-R3 never targeted production (staging otzfwilsiqrvbpcyahuv + the emulator; app writes by the test Host only)"
+    },
+    {
+      "evidence_id": "EV-JF027-D23ER3-REVIEW173R3-20261128",
+      "class": "INDEPENDENT_REVIEW+DIFF_SCOPE+OTA_TAG_AUDIT+STAGING_UPLOADS+DEVICE_SCREENSHOTS+DEVICE_LOGS+UNIT_TESTS+FAILS_BEFORE+TYPECHECK+ESLINT+LEAK_SCAN+PII_BLUR",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-173-r3-20261128/FINDINGS_173_R3.md",
+      "sha256": "52AE2A7D7D30611214F7A5147ED15111E1D4F53FBE4759515EC0DF6891F9A0DF",
+      "observed_at": "2026-11-28T13:16:50.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "own read-only clones (C:/dev/jf-review-173-r3/head @22173b0, /base @00d8f06, autocrlf=false; node_modules = a junction to the d12-mobile worktree); node --test (git-listed *.test.mjs) on both + d23er3.test.mjs on a 00d8f06 export (twice); tsc --noEmit; eslint on the 17 changed sources; emulator r121_api36 (scripts/emu_r173r3.sh, setup_r173r3.sh, tohost_unpub_r173r3.sh, surfaces_r173r3.sh, state_r173r3.sh, streamprobe_r173r3.sh, mkmedia_r173r3.sh, readiness_r173r3.py, dev_r173r3.py); staging reads / test-account writes stg_r173r3.py; pii_blur_r173r3.py; leak_scan_r173r3.py; sha_evidence_r173r3.py; ledger_review173r3.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-173-R3 of JF027-d23e-R3 (Mobile d12-mobile d23e 22173b0c = 00d8f06 + 6)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_173_R3.md": "52AE2A7D7D30611214F7A5147ED15111E1D4F53FBE4759515EC0DF6891F9A0DF",
+        "VERDICT_R173R3.json": "542545A4C554D2DEFFF116C0EDAB47152B0E24D27536478D800EF3650BEF0370",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_REVIEW_173_R3.txt": "the bridge, outside the manifest"
+      },
+      "limitations": "Android emulator (API 36) only; iOS by code reading; Stream deletion checked by unsigned endpoint probes (404 deleted / 401 exists), no provider listing; step 3 live timing not measured; typecheck/eslint/suite with node_modules junctioned to the d12-mobile worktree; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14; production touched: NO (staging otzfwilsiqrvbpcyahuv + the emulator only)"
+    },
+    {
+      "evidence_id": "EV-JF027-D23E-R4-20261128",
+      "class": "TASK_RECORD+COMMITS+TESTS+EMULATOR_MEASUREMENTS+STAGING_PROOFS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d23e-r4-20261128/RECORD_d23e_R4.md",
+      "sha256": "4B3315519FFAADB28CBE6D0AA44440F0CF52DEAE27D3A0DDF49443DFC552A58E",
+      "observed_at": "2026-11-28T14:51:25.000Z",
+      "status": "IMPLEMENTED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "node --test (git-listed *.test.mjs incl. d23er4); tsc; eslint; emulator proofs (dev_d23er4.py, surf_d23er4.py, frames_d23er4.py, tohost_unpub_d23er4.sh); staging (stg_d23er4.py, state_d23er4.sh, streamprobe_d23er4.sh); web public page fetch (curl); build_d23er4.sh",
+      "exit_code": 0,
+      "scope": "JF027-d23e-R4 (Mobile d23e 86c15237, Platform 09f59a03; staging only)",
+      "verdict": "IMPLEMENTED",
+      "files": {
+        "RECORD_d23e_R4.md": "4B3315519FFAADB28CBE6D0AA44440F0CF52DEAE27D3A0DDF49443DFC552A58E",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "the home feed card of the test Event was not listed in the session (DV-D23ER4-2); the feed-card timing, 390 dp headers and publish matrix / watchdog are REVIEW-173-R4's carry-over (item 5); Production unchanged: 218 @ 09f59a03; d23e-R4 never targeted production (staging otzfwilsiqrvbpcyahuv + the emulator; app writes by the test Host only)"
+    },
+    {
+      "evidence_id": "EV-JF027-D23ER4-REVIEW173R4-20261128",
+      "class": "INDEPENDENT_REVIEW+DIFF_SCOPE+OTA_TAG_AUDIT+STAGING_UPLOADS+DEVICE_SCREENSHOTS+DEVICE_LOGS+UNIT_TESTS+FAILS_BEFORE+TYPECHECK+ESLINT+LEAK_SCAN+PII_BLUR",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-173-r4-20261128/FINDINGS_173_R4.md",
+      "sha256": "BB3F1CAD1B2A61A4A5E0E0BD1281A8C605CCF38FF1F8DBB060197828C2607931",
+      "observed_at": "2026-11-28T15:54:47.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "own read-only clones (C:/dev/jf-review-173-r4/head @86c1523, /base @22173b0, autocrlf=false; node_modules = a junction to the d12-mobile worktree); node --test (git-listed *.test.mjs) at head + d23er4.test.mjs on a 22173b0 export (twice); tsc --noEmit; eslint on the 7 changed sources; emulator r121_api36 (scripts/emu_r173r4.sh, setup_r173r4.sh, tohost_unpub_r173r4.sh, surfaces_r173r4.sh, state_r173r4.sh, cfprobe_r173r4.py, frames_r173r4.py, srvpoll_r173r4.sh, timing_cli_r173r4.py, mkmedia_r173r4.sh, readiness_r173r4.py, dev_r173r4.py); staging reads / test-account writes stg_r173r4.py; pii_blur_r173r4.py; leak_scan_r173r4.py; sha_evidence_r173r4.py; ledger_review173r4.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-173-R4 of JF027-d23e-R4 (Mobile d12-mobile d23e 86c15237 = 22173b0 + 2)",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_173_R4.md": "BB3F1CAD1B2A61A4A5E0E0BD1281A8C605CCF38FF1F8DBB060197828C2607931",
+        "VERDICT_R173R4.json": "660DF3FEA64224EC4C53E99F548C480B4B18BC9E9C6A8F76F18549D791C44FFD",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_REVIEW_173_R4.txt": "the bridge, outside the manifest"
+      },
+      "limitations": "Android emulator API 36 only; iOS by code reading; Stream deletion by the Stream API GET of the asset (404 deleted / 200 exists); typecheck / eslint / suite with node_modules junctioned to the d12-mobile worktree; feed timing by uiautomator dumps (~2.5-3.4 s apart) + the app's own readiness log; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14; production touched: NO (staging otzfwilsiqrvbpcyahuv + the emulator only)"
+    },
+    {
       "evidence_id": "EV-JF027-BUILD-47-20261128",
       "class": "BUILD_RECORD",
       "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-47-20261128/RECORD_BUILD_47.md",
@@ -89929,6 +91549,71 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "build session self-check; ASC / TestFlight / EAS submission state not read; iPhone TestFlight 47 checks are the Owner's; eas credentials not readable non-interactively (artefact identities compared); the staging flows ran on the staging APK of the same code, the production APK only to its sign-in screen; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14; web production site e473ba9 / dashboard 1a61614; this packet ran no production command (the binaries only carry the public production pair)"
+    },
+    {
+      "evidence_id": "EV-JF027-SUBMIT-47-20261128",
+      "class": "STORE_SUBMISSION_RECORD+OWNER_ANSWERS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/submit-47-20261128/RECORD_SUBMIT_47.md",
+      "sha256": "9ED45AE1C12D1B3B17C2EAD54D46CC386D4464A65F7B311ADA413DD0E8D8D696",
+      "observed_at": "2026-11-28T17:58:02.000Z",
+      "status": "SUBMITTED_HELD",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "none against production or the stores (the Owner acted in ASC / Play Console); scripts/ledger_submit47.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-SUBMIT-47 (build 47 = RELEASE-1 build, Mobile a6a2e90e; ASC 1.0.1 (47) submission 2f70c42f-54ef-4211-a4d8-9a12339886ec; Play production 1.0.1 (47) in review, managed publishing)",
+      "verdict": "SUBMITTED_HELD",
+      "files": {
+        "RECORD_SUBMIT_47.md": "9ED45AE1C12D1B3B17C2EAD54D46CC386D4464A65F7B311ADA413DD0E8D8D696",
+        "logs/owner_answers.log": "E9C7585FC155D01A1E87649DDA633F6A951129BFBA4F3F8C4A81C74CFB8A3A6F",
+        "owner/play-icon-512.png": "DB41CFD5EEEC3A641BF27E0003F2D4BD45DC06762C0FB0D89E9CF109A55AF771",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "every store state is the Owner's report (the session has no store login; no screenshots); credentials and e-mail addresses deliberately not recorded; Production unchanged: 218 @ 09f59a03; SUBMIT-47 ran no production command and changed no code"
+    },
+    {
+      "evidence_id": "EV-JF027-REVIEW-219A-1-20261128",
+      "class": "INDEPENDENT_REVIEW+STAGING_CATALOGUE_READ+ROLLED_BACK_PROBES+CONTRACT_SHAPE_DIFF+LOCAL_RESTORE_TRAIN_REAPPLY_DOWN+MANIFEST_PIN_CHECK+RLS_GRANTS_READER_AUDIT+HUB_P95_EXPLAIN+PREFLIGHT_028E+LEAK_SECRET_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-219a-20261128/FINDINGS_219A.md",
+      "sha256": "8ED843B4086B3BE46FC619BCEE2152583E32646AD7A64323D842680EDC0BFF29",
+      "observed_at": "2026-11-28T18:37:36.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "P",
+      "task": "JF-CLOSE-027",
+      "command": "git clone --no-checkout + worktrees at d14e50a2 / 09f59a03; staging psql read-only sessions (catalogue, inventory, reader audit, 028E, hub timing / EXPLAIN) and three BEGIN ... ROLLBACK probe files; local container r219a-db: pg_restore of backup A, the 13 runbook modes + direct re-apply + downs (scripts/local_train.sh); scripts/shape_diff.py, manifest_check.py, hygiene.py; ledger_review219a.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-219A-1 of JF027-P9-R20 (platform 219a d14e50a2; staging otzfwilsiqrvbpcyahuv at 219-A + 219_14)",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_219A.md": "8ED843B4086B3BE46FC619BCEE2152583E32646AD7A64323D842680EDC0BFF29",
+        "VERDICT_219A.json": "4E54E55E96875E9AC1F774D242AFCF50776D4E20050410CF13A3EC7AFDCD4EC2",
+        "CONTRACT_DIFF.md": "407D3C658DD0F85BEF8365970DA72BC76D2EA1347C5C4DC3A655C9ED79B0044C",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_REVIEW_219A.txt": "the bridge, outside the manifest"
+      },
+      "limitations": "no emulator (COMPAT_45 read, not re-run); the 45 / 47 message-only claim not re-verified; 028E counts by environment (DV-1); not committed (DV-5); PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 @ d14e50a2 (otzfwilsiqrvbpcyahuv); web production site e473ba9 / dashboard 1a61614; production touched: NO"
+    },
+    {
+      "evidence_id": "EV-JF027-LEDGER-COMMIT-1-20261128",
+      "class": "OWNER_ACCEPTANCE+RECORD_ADDENDUM+DECISIONS_COPY+LEDGER+LEDGER_CATCH_UP_COMMIT",
+      "artifact": "C:/dev/jf-briefs/D-219A-ACCEPT.txt",
+      "sha256": "EB1232F0217FB41F31A7EC09D8EA27D0DFC91CC6A581E1DFD698352DAC949F9C",
+      "observed_at": "2026-11-28T18:46:46.000Z",
+      "status": "OWNER_ACCEPTED",
+      "track": "P",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/ledger_commit1.py (--dry-run on a copy first, then live); scripts/commit1.py (one local commit of the ledger files; no push)",
+      "exit_code": 0,
+      "scope": "D-219A-ACCEPT: Platform p9-platform 219a accepted head 09f59a03 -> d14e50a2; R219A-01 / R219A-05 record copies; the handbook catch-up commit through D-219A-ACCEPT",
+      "files": {
+        "D-219A-ACCEPT.txt": "EB1232F0217FB41F31A7EC09D8EA27D0DFC91CC6A581E1DFD698352DAC949F9C",
+        "FINDINGS_219A.md": "8ED843B4086B3BE46FC619BCEE2152583E32646AD7A64323D842680EDC0BFF29",
+        "BRIDGE_219A.txt": "8ABA00A6329C8B6DB3AEF7CE955BBEA2C744AF5F8889FAAA8126C4067E62EE8A",
+        "RECORD_219A.md (after the addendum)": "63C0C0B28089703B9777ED9D1782D5EFB03926736EB860A51B9F11E8E10B15CF",
+        "COMPAT_45.md (after the ruling paragraph)": "75DC4612F4351AA38EA74A33B9A4D38C0119A412F0C55C69790E19603D34E40C",
+        "RECORD_LEDGER_COMMIT_1.md": "written after the commit (hash in BRIDGE_LEDGER_COMMIT_1.txt)"
+      },
+      "limitations": "records only; the evidence tree is not a git repository, so the two record addenda are not in the commit (their hashes are); PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 @ d14e50a2 (otzfwilsiqrvbpcyahuv); web production site e473ba9 / dashboard 1a61614; this packet changes no code and ran no staging / production command"
     }
   ],
   "source_references": [
@@ -90420,8 +92105,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R19_IMPLEMENTED_REVIEW_169_NEXT_P_09f59a03",
-  "updated_at": "2026-11-28T16:55:07.000Z",
+  "execution_checkpoint": "JF027_P9_R20_IMPLEMENTED_ON_STAGING_REVIEW_219A_1_NEXT_P_e540d59c",
+  "updated_at": "2026-11-28T18:46:46.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -91012,50 +92697,134 @@
   "updated_at_before_20261118_p9r17r1": "2026-11-18T12:16:02.000Z",
   "execution_checkpoint_before_20261118_p9r17r1": "JF027_P9_R17_IMPLEMENTED_REVIEW_161_NEXT_P_2c0cc7be",
   "updated_at_before_20261118_spwr9e1": "2026-11-18T13:01:09.000Z",
+  "updated_at_before_20261118_review161": "2026-11-18T13:22:18.000Z",
+  "execution_checkpoint_before_20261118_review161": "JF027_P9_R17_R1_IMPLEMENTED_REVIEW_161_NEXT_P_e856b3f9",
   "updated_at_before_20261118_review163": "2026-11-18T14:04:20.000Z",
   "updated_at_before_20261118_spwr9e2": "2026-11-18T14:12:56.000Z",
   "updated_at_before_20261118_p9r17r2": "2026-11-18T15:16:59.000Z",
   "execution_checkpoint_before_20261118_p9r17r2": "JF027_P9_R17_REVIEW161_REPAIR_REQUIRED_P_e856b3f9",
+  "updated_at_before_20261118_review163r1": "2026-11-18T15:23:32.000Z",
   "updated_at_before_20261118_p9r17r3": "2026-11-18T16:14:31.000Z",
   "execution_checkpoint_before_20261118_p9r17r3": "JF027_P9_R17_R2_IMPLEMENTED_REVIEW_161_R1_NEXT_P_d96b70cd",
-  "updated_at_before_20261118_review163r1": "2026-11-18T15:23:32.000Z",
   "updated_at_before_20261118_spwr9e3": "2026-11-18T16:38:29.000Z",
   "updated_at_before_20261118_review163r2": "2026-11-18T16:55:07.000Z",
+  "updated_at_before_20261118_review161r1": "2026-11-18T17:38:03.000Z",
+  "execution_checkpoint_before_20261118_review161r1": "JF027_P9_R17_R3_IMPLEMENTED_REVIEW_161_R1_NEXT_P_82809a63",
+  "updated_at_before_20261118_ops_217d": "2026-11-18T17:40:13.000Z",
   "updated_at_before_20261118_spwr9e4": "2026-11-18T18:13:28.000Z",
-  "updated_at_before_20261118_d_23b": "2026-11-18T18:16:57.000Z",
+  "updated_at_before_20261118_review163r3": "2026-11-18T18:16:57.000Z",
+  "updated_at_before_20261118_opsweb9": "2026-11-18T18:52:23.000Z",
+  "updated_at_before_20261118_d_23b": "2026-11-18T19:29:21.000Z",
   "updated_at_before_20261119_spwr9f": "2026-11-18T22:19:51.000Z",
+  "updated_at_before_20261119_review_164": "2026-11-19T04:44:47.000Z",
+  "updated_at_before_20261119_review165": "2026-11-19T06:33:11.000Z",
   "updated_at_before_20261119_spwr9f1": "2026-11-19T08:10:29.000Z",
   "updated_at_before_20261119_d_23b_r1": "2026-11-19T11:04:43.000Z",
-  "updated_at_before_20261119_d_23b_r2": "2026-11-19T13:10:57.000Z",
-  "updated_at_before_20261119_d_23b_r3": "2026-11-19T18:11:00.000Z",
-  "updated_at_before_20261120_d_23b_r4": "2026-11-19T23:58:27.000Z",
-  "updated_at_before_20261120_build_42": "2026-11-20T11:57:21.000Z",
+  "updated_at_before_20261119_review165r1": "2026-11-19T13:10:57.000Z",
+  "updated_at_before_20261119_review_164_r1": "2026-11-19T13:38:01.000Z",
+  "updated_at_before_20261119_opsweb10": "2026-11-19T16:40:23.000Z",
+  "updated_at_before_20261119_d_23b_r2": "2026-11-19T16:53:00.000Z",
+  "updated_at_before_20261119_hygiene1": "2026-11-19T18:11:00.000Z",
+  "updated_at_before_20261119_review_164_r2": "2026-11-19T18:38:07.000Z",
+  "updated_at_before_20261119_d_23b_r3": "2026-11-19T21:01:42.000Z",
+  "updated_at_before_20261120_review_164_r3": "2026-11-19T23:58:27.000Z",
+  "updated_at_before_20261120_d_23b_r4": "2026-11-20T04:54:01.000Z",
+  "updated_at_before_20261120_review_164_r4": "2026-11-20T11:57:21.000Z",
+  "updated_at_before_20261120_build_42": "2026-11-20T15:22:30.000Z",
   "updated_at_before_20261120_d_23c": "2026-11-20T16:24:29.000Z",
-  "updated_at_before_20261121_d_23c_r1": "2026-11-20T19:35:57.000Z",
-  "updated_at_before_20261121_d_23c_r2": "2026-11-21T01:48:43.000Z",
+  "updated_at_before_20261120_review_166": "2026-11-20T19:35:57.000Z",
+  "updated_at_before_20261121_d_23c_r1": "2026-11-20T22:02:09.000Z",
+  "updated_at_before_20261121_review_166_r1": "2026-11-21T01:48:43.000Z",
+  "updated_at_before_20261121_d_23c_r2": "2026-11-21T13:24:19.000Z",
   "updated_at_before_20261121_spwr10r3": "2026-11-21T18:44:09.000Z",
-  "updated_at_before_20261121_d_23c_r3": "2026-11-21T19:17:55.000Z",
+  "updated_at_before_20261121_review_166_r2": "2026-11-21T19:17:55.000Z",
+  "updated_at_before_20261121_review167": "2026-11-21T21:02:16.000Z",
+  "updated_at_before_20261121_d_23c_r3": "2026-11-21T22:45:24.000Z",
   "updated_at_before_20261122_spwr10r4": "2026-11-21T23:48:48.000Z",
-  "updated_at_before_20261122_d_23c_r4": "2026-11-22T00:07:14.000Z",
+  "updated_at_before_20261122_review_166_r3": "2026-11-22T00:07:14.000Z",
+  "updated_at_before_20261122_review167r1": "2026-11-22T02:48:51.000Z",
+  "updated_at_before_20261122_d_23c_r4": "2026-11-22T03:35:26.000Z",
   "updated_at_before_20261122_spwr10r5": "2026-11-22T07:11:38.000Z",
-  "updated_at_before_20261122_build_43": "2026-11-22T07:31:08.000Z",
+  "updated_at_before_20261122_review167r2": "2026-11-22T07:31:08.000Z",
+  "updated_at_before_20261122_review_166_r4": "2026-11-22T08:59:09.000Z",
+  "updated_at_before_20261122_build_43": "2026-11-22T10:19:51.000Z",
   "updated_at_before_20261122_spwr10r6": "2026-11-22T11:21:43.000Z",
+  "updated_at_before_20261122_review167r3": "2026-11-22T12:18:05.000Z",
   "updated_at_before_20261122_spwr10r7": "2026-11-22T14:09:25.000Z",
   "updated_at_before_20261122_p9r18": "2026-11-22T15:36:35.000Z",
   "execution_checkpoint_before_20261122_p9r18": "JF027_P9_R17_REVIEW161R1_PASS_AWAITING_OWNER_ACCEPTANCE_P_82809a63",
   "updated_at_before_20261122_spwr10r8": "2026-11-22T16:04:38.000Z",
+  "updated_at_before_20261122_review168": "2026-11-22T16:58:47.000Z",
+  "updated_at_before_20261122_review167r4": "2026-11-22T17:10:43.000Z",
   "updated_at_before_20261122_p9r18r1": "2026-11-22T18:29:16.000Z",
   "execution_checkpoint_before_20261122_p9r18r1": "JF027_P9_R18_IMPLEMENTED_REVIEW_168_NEXT_P_39503192",
   "updated_at_before_20261122_spwr10r9": "2026-11-22T18:39:12.000Z",
+  "updated_at_before_20261124_review168r1": "2026-11-22T19:56:44.000Z",
+  "updated_at_before_20261122_review167r5": "2026-11-22T20:55:07.000Z",
   "updated_at_before_20261123_spwr10r10": "2026-11-22T22:29:52.000Z",
+  "updated_at_before_20261123_ops218": "2026-11-23T23:08:04.000Z",
+  "updated_at_before_20261124_review167r6": "2026-11-23T23:48:53.000Z",
   "updated_at_before_20261124_spwr10r11": "2026-11-24T00:38:07.000Z",
+  "updated_at_before_20261124_review167r7": "2026-11-24T01:18:09.000Z",
+  "updated_at_before_20261124_opsweb11": "2026-11-24T01:49:15.000Z",
+  "updated_at_before_20261124_opsprod0": "2026-11-24T02:28:50.000Z",
   "updated_at_before_20261124_p9r19": "2026-11-24T07:10:49.000Z",
   "execution_checkpoint_before_20261124_p9r19": "JF027_P9_R18_R1_IMPLEMENTED_REVIEW_168_R1_NEXT_P_889ff84b",
-  "updated_at_before_20261127_build_44": "2026-11-24T08:16:47.000Z",
-  "updated_at_before_20261127_build_45": "2026-11-27T07:59:31.000Z",
-  "updated_at_before_20261128_build_46": "2026-11-27T13:03:45.000Z",
+  "updated_at_before_20261124_review169": "2026-11-24T08:16:47.000Z",
+  "updated_at_before_20261124_p9r19accept": "2026-11-24T08:58:01.000Z",
+  "updated_at_before_20261124_opsprod1": "2026-11-24T09:12:56.000Z",
+  "updated_at_before_20261125_pcpost1": "2026-11-24T16:45:48.000Z",
+  "updated_at_before_20261125_submit_43": "2026-11-25T11:46:17.000Z",
+  "updated_at_before_20261125_heat_1": "2026-11-25T13:41:16.000Z",
+  "updated_at_before_20261125_web_inv_1": "2026-11-25T15:24:15.000Z",
+  "updated_at_before_20261125_spwr10a2": "2026-11-25T19:19:46.000Z",
+  "updated_at_before_20261125_d23d": "2026-11-25T20:09:16.000Z",
+  "updated_at_before_20261126_review170w": "2026-11-25T20:16:57.000Z",
+  "updated_at_before_20261126_opsweb11b": "2026-11-26T00:18:17.000Z",
+  "updated_at_before_20261126_hygiene1": "2026-11-26T00:45:56.000Z",
+  "updated_at_before_20261126_review170": "2026-11-26T09:59:00.000Z",
+  "updated_at_before_20261126_d23d_r1": "2026-11-26T12:52:00.000Z",
+  "updated_at_before_20261126_opsweb12": "2026-11-26T15:25:41.000Z",
+  "updated_at_before_20261126_spwr10a3": "2026-11-26T17:26:37.000Z",
+  "updated_at_before_20261126_review171w": "2026-11-26T17:27:38.000Z",
+  "updated_at_before_20261126_review170r1": "2026-11-26T17:57:08.000Z",
+  "updated_at_before_20261126_opsweb13": "2026-11-26T19:59:03.000Z",
+  "updated_at_before_20261126_spwr10a4": "2026-11-26T20:28:09.000Z",
+  "updated_at_before_20261126_d23d_r2": "2026-11-26T20:41:53.000Z",
+  "updated_at_before_20261126_spwr10a4r1": "2026-11-26T21:18:50.000Z",
+  "updated_at_before_20261126_review170r2": "2026-11-26T21:21:50.000Z",
+  "updated_at_before_20261127_review172w": "2026-11-26T22:51:22.000Z",
+  "updated_at_before_20261127_build_44": "2026-11-26T23:52:30.000Z",
+  "updated_at_before_20261127_opsweb14": "2026-11-27T07:59:31.000Z",
+  "updated_at_before_20261127_d23e": "2026-11-27T08:30:02.000Z",
+  "updated_at_before_20261127_audit_46": "2026-11-27T10:56:37.000Z",
+  "updated_at_before_20261127_review173": "2026-11-27T11:45:08.000Z",
+  "updated_at_before_20261127_build_45": "2026-11-27T12:15:17.000Z",
+  "updated_at_before_20261127_audit_create_1": "2026-11-27T13:03:45.000Z",
+  "updated_at_before_20261127_audit_relics_1": "2026-11-27T16:12:21.000Z",
+  "updated_at_before_20261127_audit_relics_1_add1": "2026-11-27T16:46:40.000Z",
+  "updated_at_before_20261127_d23er1": "2026-11-27T17:11:35.000Z",
+  "updated_at_before_20261127_spwr10a5": "2026-11-27T17:18:47.000Z",
+  "updated_at_before_20261127_review173r1": "2026-11-27T18:10:13.000Z",
+  "updated_at_before_20261127_spwr11a": "2026-11-27T20:50:04.000Z",
+  "updated_at_before_20261127_d23er2": "2026-11-27T21:21:20.000Z",
+  "updated_at_before_20261128_reviewr11a": "2026-11-27T22:28:59.000Z",
+  "updated_at_before_20261128_review173r2": "2026-11-27T23:25:41.000Z",
+  "updated_at_before_20261128_build_46": "2026-11-28T00:17:24.000Z",
+  "updated_at_before_20261128_spwr11a_r1": "2026-11-28T00:54:34.000Z",
+  "updated_at_before_20261128_reviewr11a_r1": "2026-11-28T01:05:24.000Z",
+  "updated_at_before_20261128_p9r20": "2026-11-28T01:18:23.000Z",
+  "execution_checkpoint_before_20261128_p9r20": "JF027_P9_R19_IMPLEMENTED_REVIEW_169_NEXT_P_09f59a03",
   "updated_at_before_20261128_audit_venue_1": "2026-11-28T01:36:38.000Z",
+  "updated_at_before_20261128_opsweb15": "2026-11-28T02:00:06.000Z",
   "updated_at_before_20261128_audit_venue_1b": "2026-11-28T02:10:17.000Z",
   "updated_at_before_20261128_audit_ideas_2": "2026-11-28T10:41:53.000Z",
-  "updated_at_before_20261128_build_47": "2026-11-28T11:19:50.000Z"
+  "updated_at_before_20261128_d23er3": "2026-11-28T11:19:50.000Z",
+  "updated_at_before_20261128_review173r3": "2026-11-28T11:33:20.000Z",
+  "updated_at_before_20261128_d23er4": "2026-11-28T13:16:50.000Z",
+  "updated_at_before_20261128_review173r4": "2026-11-28T14:51:25.000Z",
+  "updated_at_before_20261128_build_47": "2026-11-28T15:54:47.000Z",
+  "updated_at_before_20261128_submit_47": "2026-11-28T16:55:07.000Z",
+  "updated_at_before_20261128_review219a": "2026-11-28T17:58:02.000Z",
+  "updated_at_before_20261128_d219a_accept": "2026-11-28T18:37:36.000Z"
 }

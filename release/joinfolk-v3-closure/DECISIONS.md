@@ -10242,12 +10242,6 @@ Source: the D-23a-R1 brief `C:\dev\jf-briefs\D-23a-R1.md` (sha256 32CED7816267B9
   > **D-EDITOR-WALK-1 (Owner, 2026-11-17 18:40)** — (1) a type-less seat can be closed with one click; (2) three paint levels: area · row band ("Sıralara göre", visible, not collapsed) · seat selection ("Tür ata"); (3) Geri al / Yinele / Sığdır as three small icons together top-right with tooltips; (4) **Böl** cuts along an aligned guide (horizontal/vertical or parallel to the block edge, snapped) with a preview line before the cut — not along the free stroke; resize = corner/edge handles that keep right angles (no skew), Shift = aspect lock; (5) every area (tables included) has a **"Satışa kapalı"** switch and keeps its name drawn; the Engel tool is for physical obstacles only; seat-level closing via the seat tool; (6) **Seç** = areas, **Koltuk seç** = seats inside an area, with a one-line canvas hint ("V alan · K koltuk"); (7) after creation the template step is read-only ("Şablon: Stadyum") with "Şablonu yeniden uygula — mevcut alanlar silinsin mi?"; no overlapping re-generation; (8) in Seç, dragging on empty canvas draws a marquee, dragging on an object moves it, Shift adds; multi-select edits in the panel: Sil, table persons (all), type. Variables for launch = rows + seats/row (or total) + row label scheme + numbering direction + vertical aisles + closed seats + narrowing blocks; per-row counts, curvature, stagger, row aisles → SN (post-launch).
 - Applied by S-PW-R10a-1 stages A–C.
 
-## D-R157R1-SCOPE (Owner, 2026-11-17; REVIEW track, Mobile) (recorded 2026-11-17T23:41:20.000Z by JF027-REVIEW-157-R1)
-
-- Source: the Owner brief C:/dev/jf-briefs/REVIEW-157-R1.md (SHA-256 9F2630C27998C34F2529C8808540CB77B9D9A47EEF39A2E71799EAF0AED47401), verbatim:
-  > Owner rulings to record as **D-R157R1-SCOPE**: inherit every 157 row that R1 does not touch (list them; do not re-run the full 157 matrix — re-run only the nine fixes plus a 10-row regression sample across push tap, nav, viewer, board, tickets, settings); OQ-D23AR1-1..6 are **217d (P9-R17)** items, not findings — but verify the client side of each is honest (no silent failure, no stale state); DV-D23AR1-2 (an unnecessary pill-row change kept) is P4 unless it changed behaviour; the hidden `suggest_me` switch is correct per ruling (217d adds the read).
-- Applied by REVIEW-157-R1: inherited (not re-run) R157-10..18, R153-07 / -09 / -12 / -14, R149R2-01..09 and the REVIEW-157 PASS rows on surfaces R1 did not change (gates, other D-NAV-1 transitions, viewer x6, tickets / seat picker, Event-page reads, grid 12 x 2, cold swipe, OQ-2); re-run the nine fixes + a 10-row regression sample (all PASS); OQ-D23AR1-1..6 = 217d items, client side verified (one client gap: R157R1-02 P4); DV-D23AR1-2 behaviour-neutral on device (not rated separately); the hidden suggest_me switch correct per ruling.
-
 ## D-R9D-SCOPE (Owner brief, 2026-11-17; S-PW track, Web) (recorded 2026-11-17T21:38:35.000Z by JF027-S-PW-R9d step 0)
 
 - Source: the Owner brief C:/dev/jf-briefs/S-PW-R9d.md (SHA-256 CB4121CBD884C2CFB2F18FCFA1304EE3D3DEA5123BFFE4EF2DC55342008A64B2), the whole file, verbatim:
@@ -10285,6 +10279,12 @@ Source: the D-23a-R1 brief `C:\dev\jf-briefs\D-23a-R1.md` (sha256 32CED7816267B9
 - Source: the same brief, its Owner paragraph, verbatim:
   > **D-CAPACITY-2 (Owner, 2026-11-17 19:00)** — the Event-level "Kapasite" field leaves the create form (web and mobile). With ticket sales on, capacity is derived (painted seats / sum of ticket-type capacities) and shown read-only "(plandan)" or "(bilet türlerinden)". With sales off, Biletler & Plan offers an optional **"Katılım sınırı"** (default Sınırsız) that caps Katıl; for a semi_pro Event taking reservations the same field reads **"Rezervasyon sınırı"** and reservations stop when reached. Mobile part → d23b.
 - Amends D-CAPACITY-1 (the free Event-level integer leaves the create form). Web part applied by S-PW-R9d stage C; Mobile part → d23b.
+
+## D-R157R1-SCOPE (Owner, 2026-11-17; REVIEW track, Mobile) (recorded 2026-11-17T23:41:20.000Z by JF027-REVIEW-157-R1)
+
+- Source: the Owner brief C:/dev/jf-briefs/REVIEW-157-R1.md (SHA-256 9F2630C27998C34F2529C8808540CB77B9D9A47EEF39A2E71799EAF0AED47401), verbatim:
+  > Owner rulings to record as **D-R157R1-SCOPE**: inherit every 157 row that R1 does not touch (list them; do not re-run the full 157 matrix — re-run only the nine fixes plus a 10-row regression sample across push tap, nav, viewer, board, tickets, settings); OQ-D23AR1-1..6 are **217d (P9-R17)** items, not findings — but verify the client side of each is honest (no silent failure, no stale state); DV-D23AR1-2 (an unnecessary pill-row change kept) is P4 unless it changed behaviour; the hidden `suggest_me` switch is correct per ruling (217d adds the read).
+- Applied by REVIEW-157-R1: inherited (not re-run) R157-10..18, R153-07 / -09 / -12 / -14, R149R2-01..09 and the REVIEW-157 PASS rows on surfaces R1 did not change (gates, other D-NAV-1 transitions, viewer x6, tickets / seat picker, Event-page reads, grid 12 x 2, cold swipe, OQ-2); re-run the nine fixes + a 10-row regression sample (all PASS); OQ-D23AR1-1..6 = 217d items, client side verified (one client gap: R157R1-02 P4); DV-D23AR1-2 behaviour-neutral on device (not rated separately); the hidden suggest_me switch correct per ruling.
 
 ## D-R158-SCOPE (Owner, 2026-11-17; REVIEW-158 brief; S-PW track; recorded 2026-11-18T00:49:18.000Z by JF027-REVIEW-158)
 
@@ -10454,7 +10454,6 @@ Source: the D-23a-R1 brief `C:\dev\jf-briefs\D-23a-R1.md` (sha256 32CED7816267B9
 
 - Scope = items 1-15 above (migration 217d `…_p9_r17_launch_fixes.sql`, requires 217c; 216 … 217c stay byte-identical; no shim removed); anything else → 218. PRODUCTION NOT_APPLIED for migrations 121–217d.
 
-
 ## D-R9E-SCOPE (Owner brief, 2026-11-18; S-PW track, Web) (recorded 2026-11-18T09:57:49Z by JF027-S-PW-R9e step 0)
 
 - Source: the Owner brief C:/dev/jf-briefs/S-PW-R9e.md (SHA-256 E1FA31A27956C8664E784F0E0399D577799D9C1F2AE785EA55584FA76CEB10D2), the whole file, verbatim:
@@ -10510,7 +10509,6 @@ Source: the D-23a-R1 brief `C:\dev\jf-briefs\D-23a-R1.md` (sha256 32CED7816267B9
 
 - D-RELIC-NAMES-1A (one English name per relic, P4-RULINGS) no longer binds: relic_catalog_v1.title_tr / title_en / title_de / title_es (217d item 15) are allowed. The 25 TR titles stay as 217d seeds them with needs_copy_review = true until the Owner returns the list; the export (key · EN · TR · DE · ES) is in TASK_RECORD_JF027_P9_R17_R1.md.
 
-
 ## D-R162-RATINGS (Owner, 2026-11-18 13:25; S-PW track, Web; REVIEW-162 ratings) (recorded 2026-11-18T12:26:53Z by JF027-S-PW-R9e-R1 step 0)
 
 - Source: the Owner brief C:/dev/jf-briefs/S-PW-R9e-R1.md (SHA-256 935839F11ABF11F2313F9D7EDD87AD4563BD73A14AB028C4C71C57528CFBF5C0), its Owner paragraph, verbatim:
@@ -10523,23 +10521,18 @@ Source: the D-23a-R1 brief `C:\dev\jf-briefs\D-23a-R1.md` (sha256 32CED7816267B9
   > **D-FAILS-BEFORE-2 (Owner, 2026-11-18 13:25)** — supplements D-FAILS-BEFORE-1: a fails-before test must fail on the base by a **behavioural** assertion; a "module/file exists" guard before the behavioural assertion makes the test count as **module-missing**, not fails-before. The 9 R9e tests that trip such a guard are rewritten here to import conditionally (or `vi.mock` the missing module) so the behavioural assertion is the one that fails on `9f331df`.
 - A fails-before test must fail on its base by a behavioural assertion; a "module / file exists" guard ahead of it makes the test count as module-missing. Applied by S-PW-R9e-R1 to the R9e tests (r9e-lists / r9e-boards / r9e-personal / r9e-shell): a missing module is replaced by an inert stand-in so the behavioural assertion is the one that fails on 9f331df.
 
-## D-R163-RATINGS (Owner, 2026-11-18 15:25; S-PW track, Web; REVIEW-163 ratings) (recorded 2026-11-18T14:33:32Z by JF027-S-PW-R9e-R2 step 0)
+## D-CAPACITY-4 (Owner, 2026-11-18 14:15; P9 / S-PW tracks; the dashboard join_limit field in S-PW-R9f) (recorded 2026-11-18T14:04:20.000Z by JF027-REVIEW-161)
 
-- Source: the Owner brief C:/dev/jf-briefs/S-PW-R9e-R2.md (SHA-256 9626E8494A42740229AD17D6C26524463A3EA619C1FF5D4F0CF5818C099D7C75), its Owner paragraph, verbatim:
-  > **D-R163-RATINGS (Owner, 2026-11-18 15:25)** — R163-01 P1, R163-02 P2, R163-03 P3 accepted, all fixed here. P4: count re-reads on every chip/sort/search/Tarih change → fixed here if a per-page-load cache keyed by Event id is ≤ 20 lines, else OQ → R10a-2; production Storage URLs in 65 seed rows → OPS-STAGING-HYGIENE-1 (already listed; not this packet); surname in R1's record → redact now (record amended with before-copy). The production-Storage OQ is answered by D-THUMB-1 (the fix removes the width-only request everywhere, so the question becomes moot).
-- Applied by S-PW-R9e-R2 (Web worktree spw-web, branch spw-r10, from f985df7): R163-01 (P1), R163-02 (P2) and R163-03 (P3) repaired; R163-04 (count re-reads) fixed when the per-page-load cache is <= 20 lines, else an OQ to R10a-2; R163-05 (production Storage URLs in 65 seed rows) stays with OPS-STAGING-HYGIENE-1; R163-07 (the surname in R1's record) redacted with a before-copy. OQ-R163-1 (production width-only render behaviour) is answered by D-THUMB-1.
+- Source: C:/dev/jf-briefs/REVIEW-161.md (SHA-256 EC356C8E7A78AAAA0AF2294B59FFB611E01E3B04BE1360072FDA7AEDE4F186E7; copy in the task evidence JF-CLOSE-027/review-161-20261118/logs/), verbatim:
+  > **D-CAPACITY-4 (Owner, 2026-11-18 14:15)** — the dashboard field switch to `join_limit` (write + read) goes into the next web packet after S-PW-R9e-R1 (S-PW-R9f). OPS-217d may reach staging before that: on staging the gap only affects test Hosts and is accepted; in production both ship together in Packet C, so the gap never exists there. REVIEW-161 records this; it is not a finding against 217d.
+- Applied in review 161: the dashboard gap (the dashboard writes events.capacity until its field moves to join_limit) is recorded and is not a finding against 217d; the field switch (write + read) is S-PW-R9f, after S-PW-R9e-R1; on staging the gap is accepted for test Hosts; in production both ship together in Packet C.
 
-## D-READINESS-COPY-1 (Owner, 2026-11-18 15:25; S-PW track, Web; the draft readiness line) (recorded 2026-11-18T14:33:32Z by JF027-S-PW-R9e-R2 step 0)
+## D-027-P9-REVIEW161 (verdict note, not an Owner decision; P9 track; 2026-11-18T14:04:20.000Z)
 
-- Source: the same brief, its Owner paragraph, verbatim:
-  > **D-READINESS-COPY-1 (Owner, 2026-11-18 15:25)** — the list's draft readiness is **the editor's readiness, verbatim**: same rule function with the same inputs (seat plan on for reserved seating, every other flag the editor passes), same text and colour tokens, including the count — e.g. red dot "Yayına hazır değil · 2/3", green dot "Yayına hazır". One function, imported by both; no second implementation.
-- The Etkinlikler draft row and the Event header draw one readiness line from one function over the editor's inputs and reads (S-PW-R9e-R2 item 1 / item 4).
-
-## D-THUMB-1 (Owner, 2026-11-18 15:25; S-PW track, Web; Storage image transforms) (recorded 2026-11-18T14:33:32Z by JF027-S-PW-R9e-R2 step 0)
-
-- Source: the same brief, its Owner paragraph, verbatim:
-  > **D-THUMB-1 (Owner, 2026-11-18 15:25)** — every Storage render request from the web carries **width and height and `resize=cover`** (never width-only); sizes are box × DPR (list poster 56×70 → 112×140 @2×; grid card 150 wide → request the card's rendered width at the current breakpoint × DPR via `srcset` 1×/2×); the public site's helper is the one implementation (`storageRenderUrl` in the shared lib), used by the dashboard list, grid and the public pages; a URL that is not on the staging Storage host is never rewritten into a render request (fallback = the original, which the production-host guard blocks on staging).
-- Every Storage render request of the web (dashboard lists, public pages, edge preloads) carries width, height and resize=cover from one shared helper; a URL on another Storage origin is never rewritten (S-PW-R9e-R2 items 2 / 3).
+- Independent review 161 of JF027-P9-R17 + P9-R17-R1 (Platform p9-r10 e856b3f9; migration 217d 726E7D2E): **REPAIR_REQUIRED**. Findings / report: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-161-20261118/FINDINGS_161.md (SHA-256 98F5E0D6C8276A6E3C4E6F67D49CD731E2E845AFE3B02FFF5CD83B60482D6F39). Relic titles for the Owner: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-161-20261118/RELIC_TITLES_FOR_OWNER.md.
+- Findings: R161-01 (proposed P2): Item 5 (get_media_post_v1) has no fails-before by assertion on cd76a94d: P1 and M5 x8 fail on 217c only with 42883 function does not exist (module-missing, D-FAILS-BEFORE-2); repair suite-only, 217d unchanged; R161-02 (proposed P3): The Host door check-in (manage_participant_v2 checkin) of a requested participant passes a reached join_limit (the approve is refused EVENT_FULL); OQ-R161-1; R161-03 (proposed P4): Record accuracy: base result 45 rows (X1-X3 one Z_X_section_error), get_my_event_v1 answers join_limit with the whole row, the approve EVENT_FULL has no DETAIL; R161-04 (proposed P4): Test notes: C4 base failure is its join_limit column assertion (control); item 9 A1/A4 module-missing (item counted by A2/A3); p6 PR202 drops ordinality unconditionally; R161-05 (proposed P4): Docs section 217d client note names S-PW-R9e; D-CAPACITY-4 moved the dashboard field switch to S-PW-R9f; R161-06 (proposed P4): Legacy manage_participant_v1 writes accepted / checked_in without the join_limit check (service_role only, needs auth.uid: unreachable); 218 removal candidate
+- Open questions: OQ-R161-1 the Host door check-in at a reached join_limit: override or capped (R161-02) | OQ-R161-2 OPS-217d lock budget form: one lock_timeout 10 s (readers stall up to 10 s) or the runbook LOCK_TIMEOUT_MS x MAX_ATTEMPTS (readers stall <= 100 ms per attempt)
+- P9 -> REPAIR_REQUIRED (node +review-161); P9 node pointer -> P9-R17-R2 (and on the P9-R17 / P9-R17-R1 keys); track and global pointers unchanged; JF-CLOSE-015 unchanged. No Owner acceptance; task status, accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d.
 
 ## D-R161-RATINGS (Owner, 2026-11-18 15:15; P9 track; REVIEW-161 ratings) (recorded 2026-11-18T14:14:40.000Z by JF027-P9-R17-R2 step 0)
 
@@ -10568,6 +10561,24 @@ Source: the D-23a-R1 brief `C:\dev\jf-briefs\D-23a-R1.md` (sha256 32CED7816267B9
 
 - The runbook already does this by default (apply_022s_migration.sh: LOCK_TIMEOUT_MS 100, MAX_ATTEMPTS 100, clean-abort retries); OPS-217d runs m217d with the defaults, no single 10 s lock_timeout.
 
+## D-R163-RATINGS (Owner, 2026-11-18 15:25; S-PW track, Web; REVIEW-163 ratings) (recorded 2026-11-18T14:33:32Z by JF027-S-PW-R9e-R2 step 0)
+
+- Source: the Owner brief C:/dev/jf-briefs/S-PW-R9e-R2.md (SHA-256 9626E8494A42740229AD17D6C26524463A3EA619C1FF5D4F0CF5818C099D7C75), its Owner paragraph, verbatim:
+  > **D-R163-RATINGS (Owner, 2026-11-18 15:25)** — R163-01 P1, R163-02 P2, R163-03 P3 accepted, all fixed here. P4: count re-reads on every chip/sort/search/Tarih change → fixed here if a per-page-load cache keyed by Event id is ≤ 20 lines, else OQ → R10a-2; production Storage URLs in 65 seed rows → OPS-STAGING-HYGIENE-1 (already listed; not this packet); surname in R1's record → redact now (record amended with before-copy). The production-Storage OQ is answered by D-THUMB-1 (the fix removes the width-only request everywhere, so the question becomes moot).
+- Applied by S-PW-R9e-R2 (Web worktree spw-web, branch spw-r10, from f985df7): R163-01 (P1), R163-02 (P2) and R163-03 (P3) repaired; R163-04 (count re-reads) fixed when the per-page-load cache is <= 20 lines, else an OQ to R10a-2; R163-05 (production Storage URLs in 65 seed rows) stays with OPS-STAGING-HYGIENE-1; R163-07 (the surname in R1's record) redacted with a before-copy. OQ-R163-1 (production width-only render behaviour) is answered by D-THUMB-1.
+
+## D-READINESS-COPY-1 (Owner, 2026-11-18 15:25; S-PW track, Web; the draft readiness line) (recorded 2026-11-18T14:33:32Z by JF027-S-PW-R9e-R2 step 0)
+
+- Source: the same brief, its Owner paragraph, verbatim:
+  > **D-READINESS-COPY-1 (Owner, 2026-11-18 15:25)** — the list's draft readiness is **the editor's readiness, verbatim**: same rule function with the same inputs (seat plan on for reserved seating, every other flag the editor passes), same text and colour tokens, including the count — e.g. red dot "Yayına hazır değil · 2/3", green dot "Yayına hazır". One function, imported by both; no second implementation.
+- The Etkinlikler draft row and the Event header draw one readiness line from one function over the editor's inputs and reads (S-PW-R9e-R2 item 1 / item 4).
+
+## D-THUMB-1 (Owner, 2026-11-18 15:25; S-PW track, Web; Storage image transforms) (recorded 2026-11-18T14:33:32Z by JF027-S-PW-R9e-R2 step 0)
+
+- Source: the same brief, its Owner paragraph, verbatim:
+  > **D-THUMB-1 (Owner, 2026-11-18 15:25)** — every Storage render request from the web carries **width and height and `resize=cover`** (never width-only); sizes are box × DPR (list poster 56×70 → 112×140 @2×; grid card 150 wide → request the card's rendered width at the current breakpoint × DPR via `srcset` 1×/2×); the public site's helper is the one implementation (`storageRenderUrl` in the shared lib), used by the dashboard list, grid and the public pages; a URL that is not on the staging Storage host is never rewritten into a render request (fallback = the original, which the production-host guard blocks on staging).
+- Every Storage render request of the web (dashboard lists, public pages, edge preloads) carries width, height and resize=cover from one shared helper; a URL on another Storage origin is never rewritten (S-PW-R9e-R2 items 2 / 3).
+
 ## D-RELIC-TITLES-TR-1 (Owner, 2026-11-18 15:20; P9 track; the 25 relic TR titles approved; answers OQ-P9R17R1-3) (recorded 2026-11-18T15:29:55.000Z by JF027-P9-R17-R3 step 0)
 
 - Source: C:/dev/jf-briefs/P9-R17-R3.md (SHA-256 9C207C9F3070EEB156A8E98FC1C0496F4C0802467FA44D80F33987614757EFDF; copy in the task evidence JF-CLOSE-027/p9-r17-r3-20261118/logs/), title and Owner paragraph verbatim:
@@ -10577,18 +10588,83 @@ Source: the D-23a-R1 brief `C:\dev\jf-briefs\D-23a-R1.md` (sha256 32CED7816267B9
 
 - The approved list: JF-CLOSE-027/review-161-20261118/RELIC_TITLES_FOR_OWNER.md (file SHA-256 38B31036F73AF0C516D04632A5CE7C407D5E2BE7B2082E5FC435C45C19A2D6DA; it copies the table of the P9-R17-R1 record, SHA-256 19395BCD4777C9A2DB92BD040DDF99C5C98E8551DFA3AD4DD4F95EBEB1590D5C). Applied by P9-R17-R3 in migration 217d (regenerated in place; applied nowhere): the relic seed sets needs_copy_review = false on the 25 rows; titles, the 45 city relics and every other object unchanged. PRODUCTION NOT_APPLIED for migrations 121–217d.
 
-
 ## D-R163R1-RATINGS (Owner, 2026-11-18 17:25; S-PW track, Web; REVIEW-163-R1 ratings) (recorded 2026-11-18T16:30:05.000Z by JF027-S-PW-R9e-R3 step 0)
 
 - Source: the Owner brief C:/dev/jf-briefs/S-PW-R9e-R3.md (SHA-256 1B10CE2228D7B1830C58C32DB1D51102ABBB91E219512F99C43B2614EFD6BEEC), its Owner paragraph, verbatim:
   > **D-R163R1-RATINGS (Owner, 2026-11-18 17:25)** — R163R1-01 P2 accepted (Δ −4 on 10 pairs; perf/LCP targets met; cause = 2–3 readiness reads per visible draft during the Lighthouse window). Fixed here client-side; the batched server read `get_my_events_readiness_v1` stays on the P9-R18 list and replaces this later. R163R1-02 and -03 P4 fixed here.
 - Applied by S-PW-R9e-R3 (Web worktree spw-web, branch spw-r10, from 7f8f56f): R163R1-01 (P2) repaired client-side (the drafts' readiness reads start after the first paint + idle; "Hazırlık okunuyor…" until the editor's function answers); R163R1-02 and R163R1-03 (P4) fixed in the tests. The batched server read get_my_events_readiness_v1 stays on the P9-R18 list.
 
+## D-027-P9-REVIEW161R1 (verdict note, not an Owner decision; P9 track; 2026-11-18T17:40:13.000Z)
+
+- Independent re-review 161-R1 of JF027-P9-R17-R2 + P9-R17-R3 (Platform p9-r10 82809a63; migration 217d F3AA8059): **PASS**. Findings / report: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-161-r1-20261118/FINDINGS_161_R1.md (SHA-256 D7581FBF9B740D88D6D7CB9CAABDECE6119AA60F1CB388E72BF7D532E0D84B33).
+- Findings: R161R1-01 (proposed P4): manage_participant_v1 noted as a 218 removal candidate only inline (docs section 217d item 1, HANDOFF), not in the docs' Carried to 218 list; R161R1-02 (proposed P4): get_relic_catalog_v1.version unchanged R2 -> R3 (71b078f2; the flag is not in the version; a function change is ruled out by D-RELIC-TITLES-TR-1); the brief expected one change; R161R1-03 (proposed P4): 217d comment above the relic block still says the 25 translated rows needs_copy_review (now false); kept for file-minus-block equality
+- Open questions: OQ-R161R1-1 (-> d23b copy): the Host's approve and door check-in EVENT_FULL carry no DETAIL (Katil's carries {join_limit}) | carried OQ-P9R17R3-1 (version vs flag, R161R1-02), OQ-P9R17-5 (VITE_SERVER_217D=1, OPS), OQ-P9R17-6 (mobile post page binds get_media_post_v1)
+- P9 -> VERIFIED_BY_INDEPENDENT_REVIEW_AWAITING_OWNER_ACCEPTANCE (node +review-161-r1); P9 node pointer -> P9-R17-ACCEPT (and on the P9-R17-R2 / P9-R17-R3 keys); track and global pointers unchanged; JF-CLOSE-015 unchanged. No Owner acceptance; task status, accepted heads and G6 unchanged; PRODUCTION NOT_APPLIED for migrations 121-217d.
+
 ## D-R163R2-RATINGS (Owner, 2026-11-18 18:55; S-PW track, Web; REVIEW-163-R2 ratings) (recorded 2026-11-18T17:58:57Z by JF027-S-PW-R9e-R4 step 0)
 
 - Source: the Owner brief C:/dev/jf-briefs/S-PW-R9e-R4.md (SHA-256 2EAE9C920E14D57DAF90D81B19FB0101037223CC51AD68F421E013AF1803C690), its Owner paragraph, verbatim:
   > **D-R163R2-RATINGS (Owner, 2026-11-18 18:55)** — R163R2-01 rated **P2** as proposed (no false claim shown; the line is lost) and fixed here; R163R2-02 P4 fixed here (record line). D-LIGHTHOUSE-3 results (92 / 1,752 ms / 27 ms / 0.001) are accepted and need no re-measure in R4 unless the hook's render behaviour changes.
 - Applied by S-PW-R9e-R4 (Web worktree spw-web, branch spw-r10, from 17273cb): R163R2-01 (P2) repaired client-side (the drafts' readiness answers are react-query observers for as long as the list is mounted: kept past gcTime, refreshed by the editor's invalidations); R163R2-02 (P4) fixed in R3's record (the walk driver's exit 127 line). D-LIGHTHOUSE-3 results of REVIEW-163-R2 (92 / 1,752 ms / 27 ms / 0.001) stand.
+
+## D-027-OPS-217d (verdict note, not an Owner decision; OPS track; 2026-11-18T18:13:28.000Z)
+
+- JF027-OPS-217d: migration 217d of p9-r10 82809a63 (F3AA8059 = manifest 226 = runbook m217d PIN) **applied to staging** otzfwilsiqrvbpcyahuv under D-LOCK-217D-1: staging, apply_022s_migration.sh m217d (role postgres, session pooler; D-LOCK-217D-1: LOCK_TIMEOUT_MS 100, one attempt per call, budget 10 s / 100), 18:01:51.7Z - 18:01:58.7Z, call 1 attempt 1, 0 clean aborts / 0 deadlocks, commit window 3,147 ms; 0 client sessions waited on a lock; PREIMAGE_OK post-217c / POSTIMAGE_OK 32 functions (anon 72 / authenticated 675); relic titles 25 + 45; sale_closed backfill 409 areas; policy rows 2; ledger 263 / 182 after #44.
+- Before: no staging dry run (none asked; 217d proven on the staging shape by P9-R17-R3 / REVIEW-161-R1); lock pre-check idle (0 xacts > 5 s, 0 locks on the prelude tables, emulator / adb 0, Owner: no web walk); before-copies events 732 / relics 70 / fingerprint / catalogue / grants 0 / 72 / 673 / feeds; backup B. Edge: no Edge deploy (217d changes no Edge file): 14 functions = OPS-217c end, push-dispatch v11; after = before.
+- post: head 217d; events.join_limit nullable, CHECK >= 1, set 0 / 732; events capacity 732 / 732 byte-identical; relics needs_copy_review 0, 25 / 25 titles = RELIC_TITLES_FOR_OWNER.md, 45 city relics unchanged; get_relic_catalog_v1 version 71b078f2 (= the 217d record; 217c bb34e987); grants 0 / 72 / 675; five feed reads equal (column lists, rows, fixture e09fbe31); manage_participant_v2 present; get_media_post_v1 / suggest_me / get_public_event_v2.slug answer; build-41 replay on staging 11 / 11 (rolled back, 0 rows changed); anon leak sweep 0 (post-217d copy); re-run refused already recorded, fingerprint unchanged.
+- S-DE-E node +ops-217d (staging 217d), pointer OPS-WEB-9; AE scope staging line -> #217d. P9-R17-ACCEPT is not recorded in the ledger by this packet (OQ-OPS217D-1). Deviations DEV-OPS217D-1, DEV-OPS217D-2, DEV-OPS217D-3, DEV-OPS217D-4, DEV-OPS217D-5, DEV-OPS217D-6, DEV-OPS217D-7, DEV-OPS217D-8, DEV-OPS217D-9, DEV-OPS217D-10, DEV-OPS217D-11, DEV-OPS217D-12; observations OBS-OPS217D-1, OBS-OPS217D-2. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-217d-20261118/OPS_217D_REPORT.md (SHA-256 AE5E199A35F6BCB107ADF3D0B3EBDD2B14AB2BF3801B0DD0F986C03F36A39B06). Production touched: NO. PRODUCTION NOT_APPLIED for migrations 121–217d.
+
+## P9-R17-ACCEPT (Owner decision; P9 track; 2026-11-18 18:50 (Europe/Berlin); recorded 2026-11-18T18:23:15.000Z by the OPS-217d session)
+
+- Source: `C:/dev/jf-briefs/P9-R17-ACCEPT.txt` (SHA-256 D99F21CC9DA543014805C10C29820CB3C225082DF7E294D68F589A8CD7395004), verbatim:
+
+  > JF027-P9-R17-ACCEPT — Owner acceptance of P9-R17 + R1 + R2 + R3 (217d "launch fixes")
+  > Date: 2026-11-18 18:50 (Europe/Berlin) · Packet JF-CLOSE-027 · Track P9
+  >
+  > ACCEPTED Platform head: p9-r10 82809a63 (= cd76a94d + 7).
+  > 217d file: 20270305220000_p9_r17_launch_fixes.sql · SHA-256 (LF) F3AA805918A59E8E90AB9B96D1CBA4469C8E85F20EDA2AF2C1BB0CC9942B0940 = manifest entry 226 = runbook m217d|226 PIN.
+  > Migrations #1..#217c byte-identical to cd76a94d. Edge functions unchanged (44/44; push-dispatch stays v11).
+  > Basis: REVIEW-161 (REPAIR_REQUIRED → R2), REVIEW-161-R1 PASS (P1 0 · P2 0 · P3 0 · P4 3), evidence review-161-20261118 and review-161-r1-20261118.
+  >
+  > Rulings recorded with this acceptance:
+  > - D-CAPACITY-3 / -4 / -5 and D-LOCK-217D-1 stand as written in DECISIONS.md.
+  > - D-RELIC-TITLES-TR-1: 25 TR titles approved verbatim; needs_copy_review = 0 after 217d.
+  > - D-RELIC-VERSION-1: get_relic_catalog_v1.version does not include needs_copy_review — correct; R161R1-02 closed, no 218 change.
+  > - R161R1-01 (manage_participant_v1 not in "Carried to 218" list) and R161R1-03 (stale comment above the relic seed block) → fixed in 218, not in 217d.
+  > - OQ (approve / door check-in EVENT_FULL carry no detail) → d23b copy item: "Katılım sınırı dolu — sınırı artır".
+  > - Brief errata: REVIEW-161-R1 named "faina_access_v3_contract"; the file is identity_persona_access_v3_contract (reviewer's reading correct). The brief file was updated on disk after the session started (D-RELIC-VERSION-1 paragraph only) — DEV-R161R1-OWNER-1, harmless.
+  >
+  > Carried to 218 (launch-adjacent, small): interests/category tree "Eğitim" (D-INTERESTS-EDU-1), get_my_events_readiness_v1, manage_participant_v1 removal, is_username_available_v1 own-handle case, relic seed comment, docs list.
+  >
+  > Next: OPS-217d (staging apply, D-LOCK-217D-1), then VITE_SERVER_217D=1 on the staging dashboard alias at OPS-WEB-9.
+  > PRODUCTION NOT_APPLIED for migrations 121–217d.
+
+- Accepted Platform head p9-r10 `82809a63807ad325d3fb70f1291129beb12df935` (= cd76a94d + 7 commits, `git log cd76a94d..82809a63`, 0 merges): migration 217d `20270305220000_p9_r17_launch_fixes` F3AA805918A59E8E90AB9B96D1CBA4469C8E85F20EDA2AF2C1BB0CC9942B0940 (LF, 0 CR) = manifest entry 226 = runbook m217d|226 PIN; #1 .. #217c byte-identical to cd76a94d; Edge unchanged = the Packet C Platform head (supersedes cd76a94d).
+- Review: REVIEW-161-R1 PASS (P1 0 / P2 0 / P3 0 / P4 3; D-027-P9-REVIEW161R1); FINDINGS_161_R1.md D7581FBF9B740D88D6D7CB9CAABDECE6119AA60F1CB388E72BF7D532E0D84B33, SHA256_EVIDENCE.txt 3B7636C1DA9B27FEC0797BC3DB29EB2290B7C05EEA36F8297F7FA96B9062E65E, BRIDGE_REVIEW_161_R1.txt BD52B855725EBC991AD713B917E48F2DAA5AB5ED8A85F3707DA0A010E2DB7255, VERDICT_R161R1.json A078EA8CCAE236FDF511E247AB66A64B287D1F8C127026BEA79F977F8144086F.
+- Staging is already at 217d from this head (D-027-OPS-217d). P9 node -> ACCEPTED (Owner) · 82809a63 · Packet C Platform head (node +p9-r17-accept), pointer -> P9-R18, platform_accepted_head -> 82809a63 (the P9-R17-R2 / R3 keys: accepted, pointer P9-R18; the review 161-R1 node: the rulings as a new key). G6 unchanged. PRODUCTION NOT_APPLIED for migrations 121–217d.
+
+## S-PW-R9e-ACCEPT (Owner decision; S-PW track, Web; 2026-11-18 20:00 (Europe/Berlin); recorded 2026-11-18T19:02:11.000Z by JF027-OPS-WEB-9 step 0)
+
+- Source: `C:/dev/jf-briefs/S-PW-R9e-ACCEPT.txt` (SHA-256 5013E0740CD41899AC4515F0DA65A1F04A2ABE0FE801DD32EE4776CBB950144B), verbatim:
+
+  > JF027-S-PW-R9e-ACCEPT — Owner acceptance of S-PW-R9e + R1 + R2 + R3 + R4 (dashboard standard pass, Kişisel alan completion, /settings, brand mark + loader, list performance and readiness)
+  > Date: 2026-11-18 20:00 (Europe/Berlin) · Packet JF-CLOSE-027 · Track S-PW
+  >
+  > ACCEPTED Web head: spw-web spw-r10 6eb39bd (= 9f331df + 20: R9e 8, R1 6, R2 2, R3 2, R4 2). Not pushed.
+  > Basis: REVIEW-162 (REPAIR_REQUIRED), REVIEW-163 (REPAIR_REQUIRED), REVIEW-163-R1 (REPAIR_REQUIRED), REVIEW-163-R2 (REPAIR_REQUIRED), REVIEW-163-R3 PASS (P1 0 · P2 0 · P3 0 · P4 1); evidence review-162 … review-163-r3-20261118.
+  >
+  > Rulings recorded with this acceptance (full text in the briefs / DECISIONS.md): D-PERSONAL-AREA-3, D-PERSONAL-SETTINGS-1, D-R162-RATINGS, D-FAILS-BEFORE-2, D-R163-RATINGS, D-READINESS-COPY-1, D-THUMB-1, D-R9E2-NOTES, D-R163R1-RATINGS, D-LIGHTHOUSE-3, D-R163R2-RATINGS.
+  > Closed by this acceptance: R163R3-01 (R3 manifest first line; fix at next records touch), OQ-R163R3-1 (test cover files stay; OPS-STAGING-HYGIENE-1), count reads re-run on return from the editor (unrated; → R10a-2 with get_my_events_readiness_v1), r9e1 .env.local-dependent test (→ R10b housekeeping line).
+  > Process note: DEV-R163R3-1 — the reviewer ran `find / -maxdepth 6` to locate the evidence root (forbidden by the brief). Every later brief states the evidence root and adds "never search the disk for it".
+  >
+  > Carried to the next web packets: S-PW-R9f (relics page D-RELICS-WEB-1; join_limit field write/read D-CAPACITY-4; /e "Uygulamada aç / indir" CTA), S-PW-R10b (Mekânlar IA; category tree D-INTERESTS-EDU-1 in the create form; Kopyala when a duplicate write exists), R10a-2 (post-launch).
+  >
+  > Next: OPS-WEB-9 (staging alias + preview to 6eb39bd, VITE_SERVER_217D=1, production artefacts regenerated).
+  > PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d).
+
+- Accepted Web head spw-web spw-r10 `6eb39bd45dfb7f25cd0dd51250290b2616d7fc02` (= 9f331df + 20 commits by git, `git log 9f331df..6eb39bd`, 0 merges; supersedes the S-PW-R10a-1 / R9d accepted head 9f331df).
+- Review: REVIEW-163-R3 PASS (P1 0 / P2 0 / P3 0 / P4 1); FINDINGS_163_R3.md E6BEC0702E188FEB109A865FF6A4EDAA0C6BB26EE3CEDCDEE0EB1A2A253C30A2, SHA256_EVIDENCE.txt 7541D601F764E1EDDA569F8354ABC6BFF02CE59BE27804E43E5265979B1B3C2A, BRIDGE_REVIEW_163_R3.txt AEBBDDC28F983E6F385E71482D0C9F8AC87EE8B491AE9EA3E5061C4F7420B65A, VERDICT_R163R3.json 2E3DB1041D6CD9EFD229C4D4636268AC14C9F096D95A2F146B5F62661A49779A, TASK_RECORD_JF027_REVIEW_163_R3.md F4592FDE46B6506F90E4EE096BCFC5F7381BD64F5253987E6EE239DADECF9B8F.
+- The rulings list line (line 7) appended to C:/dev/jf-briefs/RULINGS-20261116.md by the same step. S-PW node -> ACCEPTED (Owner) · 6eb39bd (node +s-pw-r9e-accept), pointer -> S-PW-R9f. G6, task statuses, track / global pointers unchanged. PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d).
 
 ## D-SWIPE-1 (Owner ruling, 2026-11-18 16:45; D track; the 2026-11-18 text - adds to D-SWIPE-1 v2 (lower-65 % region stays); recorded 2026-11-18T19:41:02.000Z by JF027-D-23b step 0)
 
@@ -10712,6 +10788,32 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
 
 - Source: the Owner's message in the D-23b-R1 implementer session (received ~12:50Z), verbatim:
   > Owner correction to D-SOCIAL-ROWS-3 wording: the header strip (host avatar · name · time at left, ⋯ at right) sits ENTIRELY ABOVE the poster on the card background — not overlaid on the poster; the poster starts below it. Only the Event title and date · place are overlaid, at the poster's top-left. Same spacing rule; same budget; record the clarification.
+
+## S-PW-R9f-ACCEPT (Owner decision; S-PW track, Web; 2026-11-19 14:50 (Europe/Berlin); recorded 2026-11-19T13:56:06.000Z by JF027-OPS-WEB-10 step 0)
+
+- Source: `C:/dev/jf-briefs/S-PW-R9f-ACCEPT.txt` (SHA-256 53AFA575236FF9BA32C4C5274A8D46895F3E62B1C19843C5F6202EE3D513E6CF), verbatim:
+
+  > JF027-S-PW-R9f-ACCEPT — Owner acceptance of S-PW-R9f + R1 (web coherence pass: one profile, relics, Host notifications, locale, theme footer, join_limit, public-face rules, dashboard mobile performance, translation fuse)
+  > Date: 2026-11-19 14:50 (Europe/Berlin) · Packet JF-CLOSE-027 · Track S-PW
+  >
+  > ACCEPTED Web head: spw-web spw-r10 d81e898 (= 6eb39bd + 16: R9f 11, R1 5). Not pushed.
+  > Basis: REVIEW-165 (REPAIR_REQUIRED), REVIEW-165-R1 (REPAIR_REQUIRED on one P2 re-rated by the Owner below → PASS by ruling; P1 0 · P2 0 after re-rating · P4 2); evidence review-165-20261119, review-165-r1-20261119.
+  >
+  > D-R165R1-RATINGS (Owner, 2026-11-19 14:50):
+  > - R165R1-01 ("/host/<unknown> answers 200 with the branded Sayfa bulunamadı card") re-rated P2 → P4 / OQ-R165R1-1: the dashboard is behind sign-in and noindex; the user-visible card is correct; a true 404 status for unknown SPA routes (Pages Function or per-route rules) is post-launch housekeeping → R10b item list (not blocking).
+  > - R165R1-02 ("Tekrar Dene" casing) P4 → R10b item 0 copy line.
+  > - DEV-R9F1-1/-2, the gate-file name note and the extra staging sign-ins are recorded, harmless.
+  >
+  > Rulings recorded with this acceptance (full text in DECISIONS.md / briefs): D-PROFILE-ONE-1, D-RELICS-WEB-1, D-RELICS-VISITOR-1, D-HOST-NOTIF-1, D-LOCALE-1, D-THEME-1, D-CAPACITY-4 (applied), D-PUBLIC-FACE-1, D-NOTRANSLATE-1, D-R9F-NOTES, D-R165-RATINGS, D-R9F1-NOTES, D-R165R1-RATINGS.
+  > Carried to 218: account-level notification keys; anonymous/friend relic read for /u; city_id derivation on publish + backfill; budget stripped server-side from attendee reads; get_my_events_readiness_v1; Eğitim interest/category rows (D-INTERESTS-EDU-1); manage_participant_v1 removal; relic seed comment.
+  > Carried to R10b: Mekânlar IA (T1/T2), public /venue page (D-PUBLIC-FACE-1), venue soft cap 3 (D-LOCATIONS-BILLING-1), category tree in the create form, Kopyala when a duplicate write exists, D-BOARD-PAST-1 on the dashboard board, D-NOTRANSLATE-1 verified on Ops/staff shells, "Tekrar dene" copy, SPA 404 status (OQ).
+  >
+  > Next: OPS-WEB-10 (staging alias + preview → d81e898; Packet C artefacts regenerated).
+  > PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d).
+
+- Accepted Web head spw-web spw-r10 `d81e8986839ece3f458323352746804038be8ce7` (= 6eb39bd + 16 commits by git, `git log 6eb39bd..d81e898`: SPWR9F-* 11, SPWR9F1-* 5; 9f331df + 36; 0 merges; supersedes the S-PW-R9e accepted head 6eb39bd).
+- Review: REVIEW-165-R1 REPAIR_REQUIRED on R165R1-01 (P2), re-rated P2 -> P4 / OQ-R165R1-1 by the Owner above (D-R165R1-RATINGS) -> PASS by ruling; FINDINGS_165_R1.md D99954B6F98DE52CE5CEF17626403D0CCED62B7B49E31C8ED09CF4A0BC49BDED, SHA256_EVIDENCE.txt E8F7B025DE200DD146500EE3C7C65696C21503B4047EC9CC5FE59CBC94E111BA, BRIDGE_REVIEW_165_R1.txt DC60362EA28B1612AD1B84BAF89BE4DEB84D2CB1D05B1AA65FC32F6BAE624291, VERDICT_R165R1.json A4334D1A7C0DD0AE63CE2758B884E6017E549A2A3F6561F22F348ED5AF31A012, TASK_RECORD_JF027_REVIEW_165_R1.md 97B1CE1FDA8C94C362CB7F2030B8D57C1B6EA57D61588594A1383C2F77C24D8E.
+- The rulings list line (line 12) appended to C:/dev/jf-briefs/RULINGS-20261116.md by the same step. S-PW node -> ACCEPTED (Owner) · d81e898 (node +s-pw-r9f-accept), pointer -> S-PW-R10b. G6, task statuses, track / global pointers unchanged. PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d).
 
 ## D-R164R1-RATINGS (Owner, 2026-11-19 17:50; D track; REVIEW-164-R1 ratings) (recorded 2026-11-19T16:48:04.000Z by JF027-D-23b-R2 step 0)
 
@@ -10893,26 +10995,6 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
 - Source: the D-23c-R2 brief `C:\dev\jf-briefs\D-23c-R2.md` (SHA-256 367EF1C9AC2EF99509AA78E6C7F359F5E353468A1EE1F80EE374A06378B27C47), verbatim:
   > **D-TITLE-FIT-1 (Owner, 2026-11-21 13:50)** — page titles ("Etkinliklerim", DE "Meine Events") are one line: 24 sp with auto-shrink to 20 sp; the account switcher is avatar + name truncated + ▾ at ≤ 40 % width.
 
-## D-FRAME-PROOF-1 (Owner, 2026-11-21 ~15:25 (chat); blink proof method) (recorded 2026-11-21T18:42:27.000Z by JF027-D-23c-R2 step 0b)
-
-- Source: the Owner's message in the D-23c-R2 implementer session, verbatim:
-  > Owner evidence: a 30 fps phone screen recording of the blink is at C:\Users\[user]\Videos\Bildschirmaufzeichnungen\, 15:19 (copy it into the evidence folder; no PII). Frame analysis shows two blinks: (1) feed — the poster is removed and a flat grey placeholder shows for 1–3 frames before the video's first frame; (2) reels open — ~0.3 s of flat background with no media before the video. Rule D-FRAME-PROOF-1: prove item 2 with in-app timestamps (poster hidden only at the player's first frame; log [MEDIA_SWAP], stripped from production) AND a host-side 30 fps capture of the emulator window (ffmpeg gdigrab / Game Bar), not 10 fps screencap bursts. The 10 fps bursts cannot see 1–3 frame blinks.
-
-## D-OWNER-EVIDENCE-2 (Owner, 2026-11-21 ~18:15 (chat); reels shrink + black fill) (recorded 2026-11-21T18:42:27.000Z by JF027-D-23c-R2 step 0b)
-
-- Source: the Owner's message in the D-23c-R2 implementer session, verbatim:
-  > Owner evidence 2 (30 fps recording, 17:12): on arriving at a reel the still is drawn in a larger (cover-like) box, then the video player mounts in a narrower contain box → visible shrink; at the same moment the blur fill drops to black for ~3 frames. Fix: still and player share one media box computed from the server's width/height before the player loads (never resized after), and the BlurFill is a persistent sibling layer that does not remount when the player mounts. Prove with the D-FRAME-PROOF-1 host-side 30 fps capture: 0 size change and 0 black frames across 10 reel arrivals per API.
-
-## D-OWNER-EVIDENCE-3 (Owner, 2026-11-21 ~18:47 (chat); re-open box + black) (recorded 2026-11-21T18:42:27.000Z by JF027-D-23c-R2 step 0b)
-
-- Source: the Owner's message in the D-23c-R2 implementer session, verbatim:
-  > Owner evidence 3 (30 fps, 18:45): on the SECOND reels open of the same Event the stage opens on a black background (fill arrives ~100 ms late) and the video box is narrower than on the first open (first open: full width; second: smaller box with wide fill). The media box must come from one source only (server width/height of the media; fall back to the still's intrinsic size only if absent) and be identical on every open; the BlurFill must come from cache on re-open (no regeneration, no black). Prove with 5 open/close cycles of the same Event per API on the 30 fps host capture: identical box on all 5, 0 black frames.
-
-## D-REELS-BOX-1 (Owner, 2026-11-21 ~18:50 (chat); the reels media box) (recorded 2026-11-21T18:42:27.000Z by JF027-D-23c-R2 step 0b)
-
-- Source: the Owner's message in the D-23c-R2 implementer session, verbatim:
-  > Owner rule D-REELS-BOX-1: when entering reels the media box is computed ONCE (largest contain box for the media's aspect inside the 9:16 stage, aspect from server width/height, else the still's intrinsic size) and never changes afterwards — the still and the player draw into that same box; no second resize/narrowing when the player mounts. Prove on the 30 fps host capture: box edges identical from the first frame to playback on 10 arrivals per API.
-
 ## D-EDITOR-LAUNCH-2 (Owner, 2026-11-19 22:30; S-PW track, Web; seat-map editor launch stories EUX3-L1..L11) (recorded 2026-11-21T15:28:09.000Z by JF027-S-PW-R10a-1-R3 step 0)
 
 - Source: the Owner brief C:/dev/jf-briefs/S-PW-R10a-1-R3.md (SHA-256 C400AF6A85E2A1C85E7E0702D9A70FAE5180A940E2C2F2C8E69E93E9B10D7FBD), verbatim:
@@ -10955,6 +11037,26 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
   >
   > PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d).
 - Applied by S-PW-R10a-1-R3 (fresh implementer session; Web worktree spw-web, branch spw-r10, from the accepted head d81e898; subagents 0; commit budget 24). Reading of the start rule at step 0: the Mobile emulator packet D-23c-R2 is running (emulator-5594 attached, qemu running at 2026-11-21T15:28:09.000Z), so under D-MACHINE-IDLE-4 this packet does code, unit tests, builds and the literal scan first; every staging walk, HAR and Lighthouse run waits for the emulator gate (no emulator / adb for two clean 5-min checks, polled and logged in the evidence logs/WAIT_LOG.txt). D-LEDGER-SERIAL-1: this step-0 append is the only ledger write before the end of the packet. The D-SURFACE-1 contract rows of every touched surface are filed in the packet evidence (a copy; the register in C:/dev/jf-briefs is not edited). PRODUCTION NOT_APPLIED for migrations 121–217d.
+
+## D-FRAME-PROOF-1 (Owner, 2026-11-21 ~15:25 (chat); blink proof method) (recorded 2026-11-21T18:42:27.000Z by JF027-D-23c-R2 step 0b)
+
+- Source: the Owner's message in the D-23c-R2 implementer session, verbatim:
+  > Owner evidence: a 30 fps phone screen recording of the blink is at C:\Users\[user]\Videos\Bildschirmaufzeichnungen\, 15:19 (copy it into the evidence folder; no PII). Frame analysis shows two blinks: (1) feed — the poster is removed and a flat grey placeholder shows for 1–3 frames before the video's first frame; (2) reels open — ~0.3 s of flat background with no media before the video. Rule D-FRAME-PROOF-1: prove item 2 with in-app timestamps (poster hidden only at the player's first frame; log [MEDIA_SWAP], stripped from production) AND a host-side 30 fps capture of the emulator window (ffmpeg gdigrab / Game Bar), not 10 fps screencap bursts. The 10 fps bursts cannot see 1–3 frame blinks.
+
+## D-OWNER-EVIDENCE-2 (Owner, 2026-11-21 ~18:15 (chat); reels shrink + black fill) (recorded 2026-11-21T18:42:27.000Z by JF027-D-23c-R2 step 0b)
+
+- Source: the Owner's message in the D-23c-R2 implementer session, verbatim:
+  > Owner evidence 2 (30 fps recording, 17:12): on arriving at a reel the still is drawn in a larger (cover-like) box, then the video player mounts in a narrower contain box → visible shrink; at the same moment the blur fill drops to black for ~3 frames. Fix: still and player share one media box computed from the server's width/height before the player loads (never resized after), and the BlurFill is a persistent sibling layer that does not remount when the player mounts. Prove with the D-FRAME-PROOF-1 host-side 30 fps capture: 0 size change and 0 black frames across 10 reel arrivals per API.
+
+## D-OWNER-EVIDENCE-3 (Owner, 2026-11-21 ~18:47 (chat); re-open box + black) (recorded 2026-11-21T18:42:27.000Z by JF027-D-23c-R2 step 0b)
+
+- Source: the Owner's message in the D-23c-R2 implementer session, verbatim:
+  > Owner evidence 3 (30 fps, 18:45): on the SECOND reels open of the same Event the stage opens on a black background (fill arrives ~100 ms late) and the video box is narrower than on the first open (first open: full width; second: smaller box with wide fill). The media box must come from one source only (server width/height of the media; fall back to the still's intrinsic size only if absent) and be identical on every open; the BlurFill must come from cache on re-open (no regeneration, no black). Prove with 5 open/close cycles of the same Event per API on the 30 fps host capture: identical box on all 5, 0 black frames.
+
+## D-REELS-BOX-1 (Owner, 2026-11-21 ~18:50 (chat); the reels media box) (recorded 2026-11-21T18:42:27.000Z by JF027-D-23c-R2 step 0b)
+
+- Source: the Owner's message in the D-23c-R2 implementer session, verbatim:
+  > Owner rule D-REELS-BOX-1: when entering reels the media box is computed ONCE (largest contain box for the media's aspect inside the 9:16 stage, aspect from server width/height, else the still's intrinsic size) and never changes afterwards — the still and the player draw into that same box; no second resize/narrowing when the player mounts. Prove on the 30 fps host capture: box edges identical from the first frame to playback on 10 arrivals per API.
 
 ## D-R166R2-RATINGS (Owner, 2026-11-21 22:15; REVIEW-166-R2 ratings) (recorded 2026-11-21T21:42:43.000Z by JF027-D-23c-R3 step 0)
 
@@ -11062,6 +11164,17 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
   > PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d).
 - Applied by S-PW-R10a-1-R6 (fresh implementer session; Web worktree spw-web, branch spw-r10, from 4e91f97 = REVIEW-167-R2 REPAIR_REQUIRED; subagents 0; commit budget 4). Reading of the start rule at step 0: REVIEW-166-R4 (emulator) is running (adb lists an attached emulator at 2026-11-22T09:26:17Z), so under D-MACHINE-IDLE-4 this packet does code, unit tests and builds first; every staging walk, HAR and Lighthouse run waits until the REVIEW-166-R4 bridge BRIDGE_REVIEW_166_R4.txt exists AND adb devices is empty for two clean 5-min checks (polled and logged in the evidence logs/WAIT_LOG.txt). D-LEDGER-SERIAL-1: this step-0 append is the only ledger write before the end of the packet. PRODUCTION NOT_APPLIED for migrations 121–217d.
 
+## D-218-SCOPE (Owner brief P9-R18, 2026-11-22; P9 track; recorded 2026-11-22T14:09:30.000Z by JF027-P9-R18 step 0)
+
+- Source: C:/dev/jf-briefs/P9-R18.md (SHA-256 54B876724B3C8C6D7E15551C93F3E96CC0F06309649414CEE7B985F0AEB4F5FC; copy in the task evidence JF-CLOSE-027/p9-r18-20261122/logs/), verbatim:
+  > # JF027-P9-R18 — Migration 218: the items carried from D-23b/D-23c, S-PW-R9f/R10a and the studies; additive only, 43-compatible
+  >
+  > Record at step 0: **D-218-SCOPE**.
+  >
+  > **D-218-SCOPE (Owner, 2026-11-22 15:10)** — (1) **Additive only**: no RPC signature changes, no column drops, no renamed keys; every existing call from mobile `0a2a90f` (build 43) and web `d566089` keeps working unchanged — the packet proves this with the replay (step 6). (2) Deprecations are **flags/comments + a new function**, never a drop; `manage_participant_v1` stays if either client references it (grep both clones; record). (3) Anything that needs a client change ships the server side now and the client side in d23d / R10b. (4) Items that cannot be made additive go to a listed **219 question**, not into 218. (5) Target: accepted by **24 Nov 20:00** so OPS-PROD-1 (25 Nov) applies 121–218; if not, OPS-PROD-1 applies 121–217d and 218 follows in OPS-PROD-2.
+
+- Applied by JF027-P9-R18 (fresh implementer session; Platform worktree p9-r10 from 82809a63; subagents 0; commit budget 10): migration 218 is a new file (217d not edited); additive only; items that cannot be made additive are listed as 219 questions. PRODUCTION NOT_APPLIED for migrations 121–217d.
+
 ## D-R167R3-RATINGS (Owner, 2026-11-22 15:20; S-PW track, Web; ratings of REVIEW-167-R3 R167R3-01..05) (recorded 2026-11-22T14:14:10Z by JF027-S-PW-R10a-1-R7 step 0)
 
 - Source: the Owner brief C:/dev/jf-briefs/S-PW-R10a-1-R7.md (SHA-256 CAD7384BBDDB1479423F2EA5633BFCCA5763E2DAE64908E8089912A2359B1E7F), verbatim:
@@ -11095,18 +11208,6 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
   > PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d).
 - Applied by S-PW-R10a-1-R7 (fresh implementer session; Web worktree spw-web, branch spw-r10, from d566089 = 4e91f97 + 4, REVIEW-167-R3 REPAIR_REQUIRED; subagents 0; commit budget 4). Reading of the start rule at step 0 (D-MACHINE-IDLE-4 as restated by the brief): P9-R18 (Docker) may be running, which is fine; no emulator is expected; adb devices is checked before the walks and logged (empty at 2026-11-22T14:14:10Z). D-LAUNCH-WEB-1: S-PW-R10a-1 must be accepted by 27 Nov 18:00 to be the 1 Dec web head, otherwise d81e898 ships. D-LEDGER-SERIAL-1: this step-0 append is the only ledger write before the end of the packet. PRODUCTION NOT_APPLIED for migrations 121–217d.
 
-## D-218-SCOPE (Owner brief P9-R18, 2026-11-22; P9 track; recorded 2026-11-22T14:09:30.000Z by JF027-P9-R18 step 0)
-
-- Source: C:/dev/jf-briefs/P9-R18.md (SHA-256 54B876724B3C8C6D7E15551C93F3E96CC0F06309649414CEE7B985F0AEB4F5FC; copy in the task evidence JF-CLOSE-027/p9-r18-20261122/logs/), verbatim:
-  > # JF027-P9-R18 — Migration 218: the items carried from D-23b/D-23c, S-PW-R9f/R10a and the studies; additive only, 43-compatible
-  >
-  > Record at step 0: **D-218-SCOPE**.
-  >
-  > **D-218-SCOPE (Owner, 2026-11-22 15:10)** — (1) **Additive only**: no RPC signature changes, no column drops, no renamed keys; every existing call from mobile `0a2a90f` (build 43) and web `d566089` keeps working unchanged — the packet proves this with the replay (step 6). (2) Deprecations are **flags/comments + a new function**, never a drop; `manage_participant_v1` stays if either client references it (grep both clones; record). (3) Anything that needs a client change ships the server side now and the client side in d23d / R10b. (4) Items that cannot be made additive go to a listed **219 question**, not into 218. (5) Target: accepted by **24 Nov 20:00** so OPS-PROD-1 (25 Nov) applies 121–218; if not, OPS-PROD-1 applies 121–217d and 218 follows in OPS-PROD-2.
-
-- Applied by JF027-P9-R18 (fresh implementer session; Platform worktree p9-r10 from 82809a63; subagents 0; commit budget 10): migration 218 is a new file (217d not edited); additive only; items that cannot be made additive are listed as 219 questions. PRODUCTION NOT_APPLIED for migrations 121–217d.
-
-
 ## D-RESERVE-EDIT-1 (Owner, 2026-11-22 16:50; S-PW track, Web; reserve-aware geometry edits (the question before a write that removes reserved seats) and the one-button repair of a reserve on seats that no longer exist; answers OQ-SPWR10R7-1) (recorded 2026-11-22T15:46:12Z by JF027-S-PW-R10a-1-R8 step 0)
 
 - Source: the Owner brief C:/dev/jf-briefs/S-PW-R10a-1-R8.md (SHA-256 86B648D03D65E3A729842EE06BF8DF72B5DC35C2F979C1EE420CEFFA3EBE05BD), verbatim:
@@ -11132,6 +11233,12 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
   >
   > PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d).
 - Applied by S-PW-R10a-1-R8 (fresh implementer session; Web worktree spw-web, branch spw-r10, from 75f9079 = d566089 + 4, S-PW-R10a-1-R7 IMPLEMENTED, not yet reviewed; subagents 0; commit budget 3). Reading of the start rule at step 0 (D-MACHINE-IDLE-4): P9-R18 (Docker) may be running, which is fine; adb devices is checked before the walks and logged (empty at 2026-11-22T15:46:12Z). D-LAUNCH-WEB-1 (27 Nov 18:00) applies. D-LEDGER-SERIAL-1: this step-0 append is the only ledger write before the end of the packet. REVIEW-167-R4 reviews S-PW-R10a-1-R7 and -R8 together (d566089..head). PRODUCTION NOT_APPLIED for migrations 121–217d.
+
+## D-219-RATINGS (Owner brief REVIEW-168, 2026-11-22 17:30; P9 track; recorded 2026-11-22T17:10:43.000Z by JF027-REVIEW-168)
+
+- Source: C:/dev/jf-briefs/REVIEW-168.md (SHA-256 9D5B5797D9D7413BB90F65BCAE1DEED572BA5EE2EFB10407183104A2EB938785; copy in the task evidence JF-CLOSE-027/review-168-20261122/), verbatim:
+  > **D-219-RATINGS (Owner, 2026-11-22 17:30)** — Q219-1 deprecated stays (drop in 219); Q219-2 assign restriction enforced in the clients now (D-TASK-ADD-1), server in 219; Q219-3 the new `get_my_events_readiness_v1` counts deleted-type seats as unmapped — the old read and the publish check follow in 219 (you check the two do not disagree on a plan that has none such seats); Q219-4/-5/-6/-7/-8/-11 → 219; **Q219-9** (derive city on publish) is additive — if your review requires an R1 anyway, it goes in there, else 219; **Q219-10** → an OPS runbook SQL line, not a function; **reserve cascade** (D-RESERVE-EDIT-1 (c): reserve rows released when their seats are deleted) same rule as Q219-9. Backfills moved to OPS jobs — accepted (record the job runtimes on the sample). Renditions as Storage resize links — accepted for launch (Q219-5).
+- Applied by REVIEW-168 (independent review of P9-R18 at Platform 39503192): Q219-3 checked (the new readiness read and the 217d read / publish check on plans without deleted-type seats: they disagree where a ticket type is inactive, R168-01 P2); the verdict REPAIR_REQUIRED sends Q219-9 and the reserve cascade (D-RESERVE-EDIT-1 (c)) into P9-R18-R1 per this ruling. PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d).
 
 ## D-R168-RATINGS (Owner, 2026-11-22 18:30; P9 track; the ratings of REVIEW-168's findings R168-01 .. R168-07; recorded 2026-11-22T17:18:58.000Z by JF027-P9-R18-R1 step 0)
 
@@ -11182,6 +11289,18 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
   > PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d).
 - Applied by S-PW-R10a-1-R9 (fresh implementer session; Web worktree spw-web, branch spw-r10, from 8955174 = d81e898 + 15, REVIEW-167-R4 REPAIR_REQUIRED; subagents 0; commit budget 3). D-MACHINE-IDLE-4: P9 / OPS Docker packets may be running, which is fine; adb devices is checked before the walks and logged (empty at 2026-11-22T18:48:40Z). D-LAUNCH-WEB-1 (accepted by 27 Nov 18:00 or d81e898 ships) applies. The evidence root is the brief's (s-pw-r10a-1-r9-20261124). PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d).
 
+## D-R18R1-NOTES (Owner brief REVIEW-168-R1, 2026-11-22 19:50; P9 track; recorded 2026-11-22T20:55:07.000Z by JF027-REVIEW-168-R1)
+
+- Source: C:/dev/jf-briefs/REVIEW-168-R1.md (SHA-256 749ED4DE0A9BE0CEC8AD6C3B7B79F200D8ECE386A09EDC6768546AA0DD6A0179; copy in the task evidence JF-CLOSE-027/review-168-r1-20261124/), verbatim:
+  > **D-R18R1-NOTES (Owner, 2026-11-22 19:50)** — (a) Of the 15 paused-type plans, 4 read "not ready" on all three reads for other reasons (no plan attached ×3; 196 typeless seats ×1) — accepted, the bar is "0 disagreement on 54". (b) The reserve cascade as a trigger on seat deletion + the runbook's SHARE ROW EXCLUSIVE lock on `layout_seats` at apply start — you measure that lock window on Docker with the 732-Event sample and state the hosted projection; > 2 s = P2. (c) City on publish as a trigger — accepted; you check it fires for every publish route the two clients use. (d) Vault entry `joinfolk_media_renditions_secret` name recorded; value nowhere. (e) The stray `C:\logs\before_r18r1` is the Owner's to delete; not your concern.
+- Applied by REVIEW-168-R1 (independent re-review of P9-R18-R1 at Platform 889ff84b): (a) the 0-disagreement bar met on the 54 mapped plans (the 4 paused-type plans not ready on all three reads alike: 3 unattached, 1 with 196 typeless seats); (b) the layout_seats lock window measured on Docker with the 732-Event sample (seat writers 943.7 / 942.9 / 999.5 ms; commit window median 1,010 ms) and projected hosted ~2.6-2.9 s > 2 s -> R168R1-01 P2; (c) the city-on-publish trigger fires for every client publish route (publish_event_with_groups_and_snapshot_v4 web + mobile, revert_live_to_published mobile); (d) vault entry name joinfolk_media_renditions_secret recorded, the value nowhere; (e) C:/logs/before_r18r1 untouched. PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d).
+
+## D-R10A9-NOTES (Owner brief REVIEW-167-R5, 2026-11-22 21:15; S-PW track; recorded 2026-11-22T22:29:52.000Z by JF027-REVIEW-167-R5)
+
+- Source: C:/dev/jf-briefs/REVIEW-167-R5.md (SHA-256 EB4EAE9D1459638D6A5B1F641903BED41B5CEB9E39E2D37398F438811020349E; copy in the task evidence JF-CLOSE-027/review-167-r5-20261123/), verbatim:
+  > **D-R10A9-NOTES (Owner, 2026-11-22 21:15)** — (a) **OQ-SPWR10R9-1**: `get_layout_category_map_v1` stays in the launch editor **if and only if** it is defined in the 001–217d migration chain in `p9-r10` at `82809a63` (grep the chain; name the migration file); if it exists only on staging and not in the chain, that is **P1** (production after Packet C-DB would lack it) and the paint path must not depend on it. (b) OQ-SPWR10R9-2 (two browsers painting in the same instant) → 218 (one-write operation), accepted. (c) OQ-SPWR10R9-3 (rows field keeps a typed value after Vazgeç) P4. (d) The ledger suffix slip corrected with a before-copy and an addendum — accepted; verify the entry and that nothing else moved. (e) 28 tests deleted with the machinery — accepted if each deleted test covered removed code only (spot-check 6).
+- Applied by REVIEW-167-R5 (independent re-review of S-PW-R10a-1-R9 at Web spw-web spw-r10 cb548a1f): (a) get_layout_category_map_v1 is defined in the 001-217d chain at p9-r10 82809a63: migration 216, supabase/migrations/20270305120000_p9_r14_main.sql:2227 (STABLE SECURITY DEFINER, GRANT authenticated line 3128, not dropped through 217d) -- it stays in the launch editor, no P1; (b) OQ-SPWR10R9-2 (two browsers in the same instant) left to 218 -- R167R5-01 is one browser's own overlapping writes (OQ-R167R5-1); (c) OQ-SPWR10R9-3 held as P4 (the rows field keeps 13 after Vazgeç); (d) the ledger fix verified: 1 leaf (the S-PW node string) + the 2-leaf correction note, nothing else moved on the S-PW node; (e) the 28 deleted tests: 6 spot-checked (GT-2, RB-1, RB-7, LC-4, RE-6, P1-1) cover removed code only -- accepted. PRODUCTION NOT_APPLIED for migrations 121–217d.
+
 ## D-R167R5-RATINGS (Owner, 2026-11-23 00:20; S-PW track, Web; the ratings of REVIEW-167-R5 (R167R5-01 P1 fixed: serialised paint writes; -02 P2 pre-existing, 218 / 219, record only; -03 P2 fixed: Koltukları yeniden üret through writeGate; -04 P3 fixed; -05 P3 if <= 15 lines; -06 / -07 P4 recorded)) (recorded 2026-11-23T22:03:16Z by JF027-S-PW-R10a-1-R10 step 0)
 
 - Source: the Owner brief C:/dev/jf-briefs/S-PW-R10a-1-R10.md (SHA-256 8A0BE3096F4CA5B6D2081110131F4C3B8F9C223D48F670B0DA86205D16A41A56), verbatim:
@@ -11209,6 +11328,57 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
   > PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d).
 - Applied by S-PW-R10a-1-R10 (fresh implementer session; Web worktree spw-web, branch spw-r10, from cb548a1 = d81e898 + 27, REVIEW-167-R5 REPAIR_REQUIRED; subagents 0; commit budget 3). D-MACHINE-IDLE-4: OPS-218 may be running, which is fine; adb devices is checked before the walks and logged (empty at 2026-11-23T22:03:16Z). D-LAUNCH-WEB-1 (accepted by 27 Nov 18:00 or d81e898 ships) applies. PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d).
 
+## D-OPS218-1 (Owner, 2026-11-23 10:30; OPS track; recorded 2026-11-23T23:48:53.000Z by JF027-OPS-218 step 0)
+
+- Source: C:/dev/jf-briefs/OPS-218.md (SHA-256 E985C91525577B54FEFC10985E6C69EC3DA95E5B50AD61C15A4502BF20460547), verbatim:
+  > **D-OPS218-1 (Owner, 2026-11-23 10:30)** — (a) Backup before apply exactly as OPS-217d did (pg_dump of the JoinFolk schemas + the project's PITR/backup status read and recorded); the apply is refused by the runbook if the catalogue ≠ 217d. (b) The runbook at `889ff84b` (mode `m218|227`) is the only apply tool; no hand SQL except the verification queries listed in OPS_218_INPUTS_reviewed.md. (c) Secrets: the vault entry `joinfolk_media_renditions_secret` and the worker's function secret are **set by the Owner in a separate PowerShell window** when the session asks (the session prints the exact command with a placeholder, never the value, and verifies only that the entry exists). (d) The hosted "image transformation" setting is checked by the Owner in the Supabase dashboard when asked; the session records yes/no. (e) The 100 ms lock timeout retry is the runbook's; if the apply stops on a lock three times, stop and report (do not raise the timeout). (f) Rollback = restore from the backup in (a); the Owner decides.
+
+## P9-R18-ACCEPT (Owner decision; P9 track; 2026-11-22 22:15 (Europe/Berlin); recorded 2026-11-23T23:48:53.000Z by the OPS-218 session)
+
+- Source: `C:/dev/jf-briefs/P9-R18-ACCEPT.txt` (SHA-256 47B654313C73524DC4E84E8E801F20DEBC923C0E6A5C8229C01EC0BC6639712C), verbatim:
+
+  > P9-R18-ACCEPT — Owner acceptance of Platform packet P9-R18 (migration 218) (JF-CLOSE-027, Track P9)
+  > Date: 2026-11-22 22:15 Europe/Berlin
+  > Accepted head: p9-r10 @ 889ff84b (= 82809a63 [P9-R17-ACCEPT] + P9-R18 39503192 + R1 889ff84b)
+  > Migration file: 20270305230000_p9_r18_carried_items.sql sha256 1CF92C034379BBF6BFFAF199D1D62E23B564AE739EBD5505FD71C39976ED23C0; manifest entry 227; runbook mode m218|227. Migrations #1–#217d byte-identical to P9-R17-ACCEPT.
+  > Basis: REVIEW-168 (REPAIR_REQUIRED, P2 readiness predicate) → P9-R18-R1 → REVIEW-168-R1: P1 0 · P2 1 · P4 2. The one P2 (R168R1-01: SHARE ROW EXCLUSIVE on layout_seats held for the commit window because the reserve-cascade trigger is created at apply start; hosted projection 2.6–2.9 s) is re-rated by the Owner to P3 (219-12): clients cannot reach layout_seats during the window (they read layout_areas first, already ACCESS EXCLUSIVE; no direct write grant), and both applies (staging OPS-218, production OPS-PROD-1) run in maintenance windows before launch. The fix (create the trigger as the last statement under the file's 100 ms lock timeout) is the pattern for 219.
+  > Proof at 889ff84b (REVIEW-168-R1): additive only; replay 0 differ; idempotency ×4; from-scratch 183/0/0; 732 capacity rows identical; commit window ×1.03; backfills idempotent; 218 suite 50/50; 80 suites 0 rows changed; contracts same 3 base failures; Edge 52/52; readiness 0/54 disagreement (D-READINESS-TYPES-1); reserve cascade 33/33; city on publish 7/7; worker wired like video-recheck, cron paused; vault entry joinfolk_media_renditions_secret (name only); staging +146 lines.
+  > Status: 218 is the OPS-218 (staging) and OPS-PROD-1 (production, 121–218) target. OPS inputs of record: …\review-168-r1-20261124\OPS_218_INPUTS_reviewed.md.
+  > 219 list (open, Owner-rated): Q219-1..-11 per D-219-RATINGS; 219-12 trigger-at-end lock pattern; Q219-3 follow-up (217d readiness read + publish check on deleted types).
+  > Ledger: the OPS-218 session records this acceptance (P9 node P9-R18-ACCEPT → OPS-218) append-only with before-copies; dry run on a copy first; no push.
+  > PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d).
+
+- Accepted Platform head p9-r10 `889ff84b86ed33ae7dfaf04f392bc5f85f679300` (supersedes 82809a63 as the Packet C Platform head); migration 218 `20270305230000_p9_r18_carried_items` 1CF92C034379BBF6BFFAF199D1D62E23B564AE739EBD5505FD71C39976ED23C0 = manifest 227 = runbook m218|227 PIN. Staging at 218 from this head (D-027-OPS-218). P9 node -> ACCEPTED (Owner) · 889ff84b · Packet C Platform head · OPS-218 DONE (staging 218), pointer OPS-PROD-1. PRODUCTION NOT_APPLIED for migrations 121–217d (staging now at 218).
+
+## D-23c-ACCEPT (Owner decision; Track D; 2026-11-22 11:50 Europe/Berlin; DECISIONS section recorded 2026-11-23T23:48:53.000Z by the OPS-218 session)
+
+- Source: `C:/dev/jf-briefs/D-23c-ACCEPT.txt` (SHA-256 0FF2DE16091B5647370F982CB83C0E709215AD440FCB3C2745F7734826097D83), verbatim:
+
+  > D-23c-ACCEPT — Owner acceptance of Mobile packet D-23c (JF-CLOSE-027, Track D)
+  > Date: 2026-11-22 11:50 Europe/Berlin
+  > Accepted head: d12-mobile branch d23c @ 0a2a90f (= 322253e [D-23b-ACCEPT / BUILD-42] + d23c fe451b7 + R1 d6df561 + R2 bfe5cf3 + R3 6edecb9 + R4 0a2a90f)
+  > APK of record: C:\jfb\apk_d23cr4_0a2a90f.apk sha256 d75e64e4… (= C:\jfb\LATEST_APK.txt at acceptance)
+  > Basis: REVIEW-166-R4 PASS (P1 0 · P2 0 · P3 0 · P4 4), after REVIEW-166 → R1 → R2 → R3 chain; DEVICE-CHECK-3 on R1; DEVICE-CHECK-4 pending on this APK (numbers go to the BUILD-43 record; not a condition of this acceptance).
+  > Status: 0a2a90f is the BUILD-43 head (D-LAUNCH-43-1: 43 ships if built and uploaded by 26 Nov 18:00; else 42 ships and d23c follows in 42.1).
+  > Carried to d23d (not blocking): German section headers upper-cased with Turkish rules (R166R3 note / R166R4-02); API 36 viewer double photo load (R166R3-04); still-load failure flag → 8 s wait (R166R4-03); test D23CR3-05 boardCardLines (R166R4-01); like-row spacing on non-Event posts (D-SOCIAL-ROWS-3 addendum, Owner observation 22 Nov); D-CREATE-MEDIA-2 cover-crop default; on-device compression re-enable; D-POLLS-1; Maps key restriction.
+  > Carried to 218 / OPS: whole-board personal read; discarded draft media (9a56258c, 31af3db1) → HYGIENE-2; staging video upload service.
+  > Ledger: the next OPS session records this acceptance (Track D node D-23c-ACCEPT → BUILD-43) append-only with before-copies; dry run on a copy first; no push.
+  > PRODUCTION NOT_APPLIED for migrations 121–217d (staging at 217d).
+
+- The CHECKLIST node (d_23c_accept_20261122_d23c_accept -> BUILD-43; build_43_20261122_build_43 BUILT) was recorded 2026-11-22T11:21:43Z; this section only adds the missing DECISIONS entry (append-only).
+
+## D-027-OPS-218 (verdict note, not an Owner decision; OPS track; 2026-11-23T23:48:53.000Z)
+
+- JF027-OPS-218 DONE: migration 218 on staging otzfwilsiqrvbpcyahuv from 889ff84b (22:47Z, attempt 1, commit window 7,251 ms, catalogue +146 = REVIEW-168-R1); backup B 8802f163; jobs, media-renditions worker, cron unpaused, drained; replay 0 differ; readiness 0 / 54; capacity 789 / 789; Owner mobile smoke 6 / 6.
+- Observations for OPS-PROD-1 / 219: hosted commit window 7.25 s (needs a maintenance window); 93 photo originals missing on staging storage (HYGIENE-2 input); hosted cover renditions keep the original aspect when smaller than the box; dispatch rows TRANSPORT_ERROR while batches complete; Edge versions +2 from secrets set.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-218-20261123/TASK_RECORD_JF027_OPS_218.md (SHA-256 7EAAE336156396A56DC1091ACD80F4E139216F1831192147F9715344FCF3E15B). PRODUCTION NOT_APPLIED for migrations 121–217d (staging now at 218).
+
+## D-R10A10-NOTES (Owner brief REVIEW-167-R6, 2026-11-24 00:35; S-PW track; recorded 2026-11-24T00:38:07.000Z by JF027-REVIEW-167-R6)
+
+- Source: C:/dev/jf-briefs/REVIEW-167-R6.md (SHA-256 69209514FC5E4167054422681750FB30251CEBD7EDF0C4E2177A0AD735DBAC09; copy in the task evidence JF-CLOSE-027/review-167-r6-20261124/), verbatim:
+  > **D-R10A10-NOTES (Owner, 2026-11-24 00:35)** — (a) The two extra gated writes ("Kopyala ve düzenle", Ops "official" switch) are in scope — verify them. (b) "Sahneye çevir" needing two presses on a large block stays P4 (R10b). (c) Only 2 of 3 commits used — fine. (d) PASS here = **S-PW-R10a-1-ACCEPT** at `837d8bc`; the review is light: the R10 hunks + a one-pass launch walk.
+- Applied by REVIEW-167-R6 (independent re-review of S-PW-R10a-1-R10 at Web spw-web spw-r10 837d8bcf): D-R10A10-NOTES (a) the two extra gated writes verified (the Ops switch walked; Kopyala ve düzenle idle + code / bundle / GT-3); (b) Sahneye çevir two presses stays P4 (R10b), seen again; (c) 2 of 3 commits accepted; (d) PASS would issue S-PW-R10a-1-ACCEPT -- not reached: one ungated write (R167R6-01). PRODUCTION NOT_APPLIED for migrations 121–218 (staging at 218 after OPS-218).
+
 ## D-R167R6-RATINGS (Owner, 2026-11-24 02:00; S-PW track, Web; the ratings of REVIEW-167-R6 (R167R6-01 P2 fixed: the snapshot / publish entries ask writeRefusal() first; OQ-R167R6-1 closed; OQ-R167R6-2 -> R10b record; the reviewer's Ops walk on localhost accepted)) (recorded 2026-11-24T00:52:30Z by JF027-S-PW-R10a-1-R11 step 0)
 
 - Source: the Owner brief C:/dev/jf-briefs/S-PW-R10a-1-R11.md (SHA-256 7D497A70D55E1351F10E7C2C94505D8C47AA235A7683D85546CEB224E7ED9E38), verbatim:
@@ -11234,6 +11404,87 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
   > PRODUCTION NOT_APPLIED for migrations 121–218 (staging at 218).
 - Applied by S-PW-R10a-1-R11 (fresh implementer session; Web worktree spw-web, branch spw-r10, from 837d8bc = cb548a1 + 2, REVIEW-167-R6 REPAIR_REQUIRED; subagents 0; commit budget 2). D-MACHINE-IDLE-4: adb devices is checked before the walks and logged (empty at 2026-11-24T00:52:30Z). D-LAUNCH-WEB-1 (accepted by 27 Nov 18:00 or d81e898 ships) applies. PRODUCTION NOT_APPLIED for migrations 121–218 (staging at 218).
 
+## D-R10A11-NOTES (Owner brief REVIEW-167-R7, 2026-11-24 02:00; S-PW track; recorded 2026-11-24T01:49:15.000Z by JF027-REVIEW-167-R7)
+
+- Source: C:/dev/jf-briefs/REVIEW-167-R7.md (SHA-256 1D981462CD3868B953C42539A38E97FBA907A86DA6083C57C4F898422E819640; copy in the task evidence JF-CLOSE-027/review-167-r7-20261124/), verbatim:
+  > **D-R10A11-NOTES (Owner, 2026-11-24 02:00)** — Light gate: the R11 hunks, the R6 reproduction, the grep, a short regression. REVIEW-167-R6 already walked the whole launch set on 218 at `837d8bc`; do not repeat it. PASS here = **S-PW-R10a-1-ACCEPT**.
+- Applied by REVIEW-167-R7 (independent re-review of S-PW-R10a-1-R11 at Web spw-web spw-r10 73a95c1f): D-R10A11-NOTES: light gate (R11 hunks, the R6 reproduction, the grep, a short regression); the REVIEW-167-R6 launch walk not repeated; PASS = S-PW-R10a-1-ACCEPT. PRODUCTION NOT_APPLIED for migrations 121–218 (staging at 218).
+
+## S-PW-R10a-1-ACCEPT (slice 2: editor launch slice 2, launch cut; Owner decision; S-PW track, Web; 2026-11-24 03:00 (Europe/Berlin); recorded 2026-11-24T02:01:21.000Z by JF027-OPS-WEB-11 step 0)
+
+- Source: `C:/dev/jf-briefs/S-PW-R10a-1-ACCEPT.txt` (SHA-256 A2512C312699A36BD525595D2AF30C7877B00D045EED9D7A6C43D7AF633D896E), verbatim:
+
+  > S-PW-R10a-1-ACCEPT — Owner acceptance of Web packet S-PW-R10a-1 (editor launch slice 2, launch cut) (JF-CLOSE-027, Track S-PW)
+  > Date: 2026-11-24 03:00 Europe/Berlin
+  > Accepted head: spw-web branch spw-r10 @ 73a95c1 (= d81e898 [S-PW-R9f-ACCEPT] + 31: R3 60b4980, R4 05c010c, R5 4e91f97, R6 d566089, R7 75f9079, R8 8955174, R9 cb548a1 [D-EDITOR-CUT-2], R10 837d8bc, R11 73a95c1)
+  > Basis: REVIEW-167 → R1 → R2 → R3 → R4 (REPAIR_REQUIRED chain on carried operations) → D-EDITOR-CUT-2 (carried ops Böl/Yelpaze/Birleştir behind EDITOR_CARRIED_OPS = off; R6–R8 rollback/lock/repair machinery removed) → REVIEW-167-R5, -R6 (REPAIR_REQUIRED, gate gaps) → REVIEW-167-R7 PASS (P1 0 · P2 0 · P3 0 · P4 1) on staging 218.
+  > Ships: L2 readiness pill + one readiness function + legacy-closed handling; L3 selection overlay; L5 prices/counts + "Satışa aç"; L7 corridor + numbering; L8 start cards + Kopyala; L6/L10 draw/handles/snap/nudge (plan units); free rotation + "Sahneye çevir" (single block); D-NOTRANSLATE-1; one write gate (writeGate.ts) covering every editor and Biletler & Plan send incl. publish/snapshot; serialised delta-only paints from a fresh server map; reserve-aware geometry edits (D-RESERVE-EDIT-1 a); confirm sheets with counts. First-time Host: bar 1.1 min, hall 1.3 min (EUX2 formula; was 5.3 / 13.0). Lighthouse editor route 88 vs d81e898 90 (Δ −2). `web/` (public site) unchanged since d81e898.
+  > Not shipped (R10b on 218): Böl / Yelpaze / Birleştir on apply_seatmap_operation_v1; integrity marker + map read; get_my_events_readiness_v1 in the dashboard allow-list + readiness read switch (R167R5-02 deleted-type seats sellable until then); "Sahneye çevir" presses on large blocks; mobile row-label ends on steep angles (d23d); dispatch/221 notes.
+  > Web launch plan: 1 Dec web prod = this head (OPS-WEB-12 after OPS-PROD-1); staging editor-v2 / preview to this head via OPS-WEB-11.
+  > Ledger: the OPS-WEB-11 session records this acceptance (S-PW node S-PW-R10a-1-ACCEPT → OPS-WEB-11) append-only with before-copies; dry run on a copy first; no push.
+  > PRODUCTION NOT_APPLIED for migrations 121–218 (staging at 218).
+
+- Accepted Web head spw-web spw-r10 `73a95c1f76e34758b109b8791b3230ec7ee94625` (= d81e898 + 31 commits by git, `git log d81e898..73a95c1`, 0 merges; supersedes the S-PW-R9f accepted head d81e898). Not the 2026-11-18 section "S-PW-R10a-1-ACCEPT + S-PW-R9d-ACCEPT" (slice 1, head 9f331df); same name, second acceptance.
+- Review: REVIEW-167-R7 PASS (P1 0 · P2 0 · P3 0 · P4 1); FINDINGS_167_R7.md D105A68A619F7D87731CBF366B3BE94AD69BC446C97B2B4FE1CD3E6558C2C412, SHA256_EVIDENCE.txt 5A3EDF73B711BE38502EFADAB532817D849B35F45C435F8FAA1EC43179DE5111, BRIDGE_REVIEW_167_R7.txt 90139C23A7789F1B00395D83F81F3AD35C17F777176C153386761D3D2639E2F8, VERDICT_R167R7.json 1876D3582DA1C07F11D544317045AD104B89739B152E00E1C94013EF2A634B16, TASK_RECORD_JF027_REVIEW_167_R7.md 2B7AE0E94240DC9DF43DCC0A9F35C7EA978956F3B06C4D8B9B68B864758B228E.
+- S-PW node -> ACCEPTED (Owner) · 73a95c1 (node +s-pw-r10a-1-accept-2), pointer -> OPS-WEB-11. G6, task statuses, track / global pointers unchanged. PRODUCTION NOT_APPLIED for migrations 121–218 (staging at 218).
+
+## D-R9F-NOTES (Owner, 2026-11-19 08:00; S-PW track, Web; notes on REVIEW-165, own section) (recorded 2026-11-24T02:28:50.000Z by JF027-OPS-WEB-11 step 4; OBS-OPSWEB10-4, Owner answer 2026-11-24)
+
+- Source: `C:/dev/jf-briefs/REVIEW-165.md` line 6 (SHA-256 709644243601017AE0F896040986A0CC0A7B1281E867EF224F83C7929B721016), verbatim:
+
+  > **D-R9F-NOTES (Owner, 2026-11-19 08:00)** — (a) The Owner's "Bir şeyler ters gitti" crash is attributed to **Chrome page translation** (the Owner's tab title was German; the language row read "DE · TR · TR · BT"). The reviewer **reproduces this on `6eb39bd`** with Chrome's translate-to-German forced on the plan wizard; if it crashes there and the step boundary on `9c9d2c5` keeps the editor up, the P1 is closed as "browser translation" and **D-NOTRANSLATE-1** (dashboard pages carry `<meta name="google" content="notranslate">` + `translate="no"` on `<html>`; public pages stay translatable) becomes a **P3 finding → S-PW-R10b item 0**, not a repair. If it does not reproduce either way, record "not reproducible" and close. (b) Mobile `/u` Δ −8 with bimodal 86/94 clusters on both heads: measure **10 interleaved pairs**; if both heads show the same two clusters, accept (DEV-R9F-8 stands); if the head's median is a cluster lower, P2. (c) DEV-R9F-6 (driver sessions not signed out; expire on their own) accepted; (d) DEV-R9F-7 (test Host name in four screenshots, cropped afterwards) — verify the evidence folder is clean now; residue = P2.
+
+## D-R9F1-NOTES (Owner, 2026-11-19 12:20; S-PW track, Web; notes on REVIEW-165-R1, own section) (recorded 2026-11-24T02:28:50.000Z by JF027-OPS-WEB-11 step 4; OBS-OPSWEB10-4, Owner answer 2026-11-24)
+
+- Source: `C:/dev/jf-briefs/REVIEW-165-R1.md` line 6 (SHA-256 491F150FDFDA07543CD810A7DD61B722552CCDC2F63390AA1B77B2AAC20AF4BE), verbatim:
+
+  > **D-R9F1-NOTES (Owner, 2026-11-19 12:20)** — (a) DEV-R9F1-2: notranslate covers the whole dashboard origin including dashboard-served `/e`, `/p`, `/invite`, `/login` — **accepted** (in-app navigation from a translated page into `/host` is the crash path; the public `web/` app stays translatable). (b) DEV-R9F1-1 (top bar moved back into `ProfileWorkspacePage.tsx` to satisfy 7 pinned tests, no test edited) — accepted; confirm one definition, no duplicate component. (c) R9f-R1's walks and Lighthouse ran while the D-23b-R1 emulator may have been up (noisy CLS 0.22–0.25 on both builds) — **the reviewer's own measurements are the ones that count**; R1's are reference only.
+
+## D-R165R1-RATINGS (Owner, 2026-11-19 14:50; S-PW track, Web; ratings of REVIEW-165-R1, own section) (recorded 2026-11-24T02:28:50.000Z by JF027-OPS-WEB-11 step 4; OBS-OPSWEB10-4, Owner answer 2026-11-24)
+
+- Source: `C:/dev/jf-briefs/S-PW-R9f-ACCEPT.txt` lines 7–10 (SHA-256 53AFA575236FF9BA32C4C5274A8D46895F3E62B1C19843C5F6202EE3D513E6CF), verbatim:
+
+  > D-R165R1-RATINGS (Owner, 2026-11-19 14:50):
+  > - R165R1-01 ("/host/<unknown> answers 200 with the branded Sayfa bulunamadı card") re-rated P2 → P4 / OQ-R165R1-1: the dashboard is behind sign-in and noindex; the user-visible card is correct; a true 404 status for unknown SPA routes (Pages Function or per-route rules) is post-launch housekeeping → R10b item list (not blocking).
+  > - R165R1-02 ("Tekrar Dene" casing) P4 → R10b item 0 copy line.
+  > - DEV-R9F1-1/-2, the gate-file name note and the extra staging sign-ins are recorded, harmless.
+
+- OPS-WEB-11 step 4 note: the two OPS-WEB-10 leftovers the brief names were checked: "the D-R9E2-NOTES section" is already present (## D-R9E2-NOTES, recorded 2026-11-18 by S-PW-R9f step 0), nothing appended; no "S-PW pointer fix" is named in the OPS-WEB-10 record, nothing applied. The three sections above close OBS-OPSWEB10-4. PRODUCTION NOT_APPLIED for migrations 121–218 (staging at 218).
+
+## D-PROD-DATA-1 (Owner, 2026-11-24 07:30; OPS track; recorded at step 0 of JF027-OPS-PROD-0, written to the ledger 2026-11-24T07:10:49.000Z)
+
+- Source: C:/dev/jf-briefs/OPS-PROD-0.md (SHA-256 5D61ED1235F36C2C2FEAE2F96FC621F371841D61C5AA4B44B51E9EB6EA4054BD), verbatim:
+
+  > **D-PROD-DATA-1 (Owner, 2026-11-24 07:30)** — Everything on production today (49 accounts, 612 Events, 231 tickets, 71 orders, 6 hosts, 373 posters, since 2026-01-14) is **test data from the V4 era**; no real customer, no real money. It is kept through the train (no deletion in OPS-PROD-1); a separate **HYGIENE-PROD-1** before 10 Dec removes test Events/accounts except the review account and sample Event. Rollback basis for OPS-PROD-1 = backup B + the daily backups (PITR off until launch day).
+
+## D-PROD-RULINGS-1 (Owner, 2026-11-24 07:30; OPS track; the runbook Owner decisions ruled for production; recorded at step 0 of JF027-OPS-PROD-0, written 2026-11-24T07:10:49.000Z)
+
+- Source: C:/dev/jf-briefs/OPS-PROD-0.md (SHA-256 5D61ED1235F36C2C2FEAE2F96FC621F371841D61C5AA4B44B51E9EB6EA4054BD), verbatim:
+
+  > **D-PROD-RULINGS-1 (Owner, 2026-11-24 07:30)** — the runbook's Owner decisions, ruled for production:
+  > - **R0 Payments = §6.7 OFF branch.** `paid_ticketing` off at launch: no Stripe live keys, no live webhooks (0.4 skipped), `payment_livemode` stays false, test-mode `host_payment_accounts` bindings **left as they are** (OQ-P8-3 = (a) leave), Smoke 5 skipped. `JOINFOLK_PAYMENT_ENVIRONMENT` and the Stripe secrets follow the runbook's off branch exactly (record what it sets).
+  > - **R1 Ops accounts (0.3, 3.10):** exactly one Ops account = the Owner's main account; the Owner enrols his own TOTP; `OPS_ACCOUNTS.txt` = that one line; the seeded Ops identity `b69dec43…` (OQ-P67-R1-3) is **deactivated**; G3's one unreconciled host chain **accepted**.
+  > - **R2 Gates G1/G3/G4 (0.1, 2.4, 2.6):** the pre-ruled V4 counts (42/6/35; 36 ceiling 39) are **informational**; the pass criterion on production is the gates' own consistency checks (33 checks = 0 inconsistencies; DRIFT_STOP = stop). Production's counts are recorded in the rehearsal and become the expected counts for OPS-PROD-1 (a mismatch there = stop).
+  > - **R3 Gate 2 after #123 (2.10):** any paid O2 order / T1 ticket rows are V4 test rows → listed, accepted as-is, no refunds, no deletion.
+  > - **R4 PC-DATA-3 (1.9):** the one `aud NULL` account → (a) **leave**; if any migration fails on it in the rehearsal, (b) set `aud = 'authenticated'` in OPS-PROD-1 and record.
+  > - **R5 137-cleanup (2.18/2.21):** proceed; the affected Events are test data (D-PROD-DATA-1); the list goes in the record; if the cleanup refuses as a whole because a Host edit is needed, the rehearsal records which Events and OPS-PROD-1 stops there for the Owner (no hand edits).
+  > - **R6 Compute (1.2):** resize t4g.nano → micro **approved** for OPS-PROD-1 (Owner clicks; billing ≈ 10 $/month) — the rehearsal records what the train needs (locks at #201/#202, index builds).
+  > - **R7 PITR (1.1):** off until 10 Dec (D-PROD-APPLY-1 (6) amended); backup B + daily backups are the rollback.
+  > - **R8 Secrets (1.4, 1.5, 3.3, 216–218):** every generated secret (push dispatch rotation, shared media deletion, transactional email, payments reconcile, media renditions, video recheck) = one hex value each, generated by the Owner with the PowerShell pattern from OPS-PROD-1-ADDENDUM item 4, set in the function secret **and** the vault entry from the same variable; proof = the worker's successful answers. Provided values: `RESEND_PRODUCTION_KEY` → `RESEND_API_KEY`; FCM from `C:\dev\.secrets\fcm-v1.json`; **`EXPO_ACCESS_TOKEN`**: the rehearsal states which function uses it and for what — if only for Expo push, it is **not needed** (push is FCM v1 / APNs through Firebase) and the Owner creates one only if a function requires it; `NOTIFICATION_DELIVERY_MODE=live`; Cloudflare Stream webhook (0.5) pointed at production by the Owner in the Cloudflare dashboard (secret exists by name).
+  > - **R9 Maintenance window (2.34/2.35, 2.38k):** any time — nothing is live; #215 scheduled outside door times is trivially met (record).
+  > - **R10 Smoke (4):** 1–4, 11, 12 yes; 5 skipped (R0); 6 video yes; 7 Ops with the Owner's account and the review account as the test account; 8 check-in on a free test ticket of the sample Event; 9 publish = the review account's sample Event; 10 sign-up (16-year-old) with a test email the Owner owns, deleted afterwards via the account-deletion path; 028E manual password change on the review account (Owner types).
+  > - **R11 PC-POST-1 (4b):** 24 h after OPS-PROD-1, read-only, before SUBMIT-43 goes out — SUBMIT-43 may be prepared in parallel but is pressed only after PC-POST-1 is clean.
+  > - **R12 216–218 steps:** taken from the OPS-216/217/218 records (listed in the rehearsal); the backfill jobs run once after the train.
+
+## D-027-OPS-PROD-0 (verdict note, not an Owner decision; OPS track; 2026-11-24T07:10:49.000Z)
+
+- JF027-OPS-PROD-0 DONE: the production train #45-#218 rehearsed on Docker restores of backup B (restore = the production pre-flight; 0 JoinFolk catalogue lines). Gates on production data = the V4 values (42 / 6 / 35, 36, 0 drift, 0 T1 / P2D / O2, 1 chain b69dec43); consistency 33 / 0.
+- **BLOCK-1 (Owner):** #201 refuses on production (JF027P5201_PREIMAGE_DRIFT): Supabase Storage added two storage.objects indexes after the pins were learned; #201-#210 pin that shape (D-PREIMAGE-1 only from #211). A Platform repair is needed before OPS-PROD-1 v2; the operator cannot work around it on production.
+- **BLOCK-2 (Owner):** 028E at 889ff84b is stale after 216-218 (34 FAIL rows at 218 that pass at #215: 33 state rows + P7-5); update 028E or rule the expected list.
+- Findings: EXPO_ACCESS_TOKEN is required (push-dispatch sends through the Expo Push API; no function reads fcm-v1.json); paid_ticketing reads true after the train (the R0 3.4 call is required); the 217 one-off fix finds the same 4 pairs; 218 jobs 413 + 12 / 25; staging lacks joinfolk-mark-ended-events-v1; smoke 8 needs an Event inside its start window.
+- Replay p217d -> p218 on production data 228 calls: 217 identical / 11 superset / 0 differ; build-41 11 / 11. The review-account flow is a scripted sequence; the rollback from B is tested (procedure in the inputs).
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-prod-0-20261124/TASK_RECORD_JF027_OPS_PROD_0.md (SHA-256 2EC56BF5A1268A4A3627A382EC2CB393C18F074A0CD701D1158E60D50353F9AC); inputs for OPS-PROD-1 v2: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-prod-0-20261124/OPS_PROD_1_INPUTS.md (SHA-256 ED4B38D801489F5533D24EAB051D518864DFE6D0B0F9BD317E1FF036313BCD81). P9 node pointer -> OPS-PROD-1 v2. PRODUCTION NOT_APPLIED (at #44); OPS-PROD-0 never targeted it.
+
 ## D-PREIMAGE-2 (Owner, 2026-11-24 08:30; P9 track; D-PREIMAGE-1 applies to every migration from #201 on: #201-#210 amended in place, JoinFolk-owned assertions only on storage.objects; answers BLOCK-1 of OPS-PROD-0; recorded 2026-11-24T07:28:30.000Z by JF027-P9-R19 step 0)
 
 - Source: C:/dev/jf-briefs/P9-R19.md (SHA-256 491C485488ABBECBECA940903E5DB21DA56AFE5953D4FFA0167543195A1811E1; copy in the task evidence JF-CLOSE-027/p9-r19-20261124/logs/), verbatim:
@@ -11249,6 +11500,612 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
   > **D-028E-1 (Owner, 2026-11-24 08:30)** — 028E checks the function bodies as of the current head: updated to the 218 bodies so that a clean 218 database gives **0 FAIL** apart from the cron-row items the runbook lists as expected; its #215 expectation (128/12) is kept as a second profile selectable by head, so OPS-PROD-1's pre-run at #215 and full run at #218 both have exact expectations.
 
 - Applied by JF027-P9-R19 (fresh implementer session; Platform worktree p9-r10 from 889ff84b; subagents 0; commit budget 4). PRODUCTION NOT_APPLIED (at #44).
+
+## P9-R19-ACCEPT (Owner decision; P9 track; 2026-11-24 10:15 (Europe/Berlin); recorded 2026-11-24T09:12:56.000Z by the OPS-PROD-1 v2 session, step 0)
+
+- Source: C:/dev/jf-briefs/P9-R19-ACCEPT.txt (SHA-256 51CA0D3D9BF78A1E0E4B29873F7530B7C23291B84CD2E07768877CFB86303BD1), verbatim:
+
+  > P9-R19-ACCEPT — Owner acceptance of Platform packet P9-R19 (JF-CLOSE-027, Track P9)
+  > Date: 2026-11-24 10:15 Europe/Berlin
+  > Accepted head: p9-r10 @ 09f59a03 (= 889ff84b [P9-R18-ACCEPT] + 3: 2c924853 #201–#210 amended + manifest v2 repin; f72c0424 028E profiles #215/#218; 09f59a03 runbook 216–218 steps)
+  > Basis: REVIEW-169 PASS (P1 0 · P2 0 · P3 2 · P4 3): #1–#200 and #211–#218 byte-identical; amended files assert JoinFolk-owned objects only (D-PREIMAGE-2); old files still refused by the pin check (10/10); backup-B train #45–#218 without workaround 183/183 (gates = OPS-PROD-0: G4 42/6/35 · 33/0, G1 36, G3 one chain, 137 cleanup 10 cleared; capacity 612/612); equivalence old vs new #201–#210 at 218: 0 lines differ (9,219 = 9,219); from-scratch 183/0/0; replay 228 → 0 content differences; build-41 11/11; 028E 128/12 at #215, 131/9 at #218 (cron rows), 141/0 after the operator steps.
+  > Rulings: R169-02 → 219 D-VENUE-VIS-1 (distance check uses the Event's own coordinates; a hidden venue's coordinates are never used); R169-01 → OPS-PROD-1 v2 lists "a new client-callable Supabase function building dynamic SQL" as a possible clean stop; R169-03 → the OPS-PROD-1 v2 session updates OPS_PROD_1_INPUTS.md's five line groups to this head at step 0; R169-04 record.
+  > Status: 09f59a03 is the OPS-PROD-1 v2 head (production train #45–#218). Staging stays at 218 (applied from 889ff84b files; #201–#210 result-identical — ledger notes per D-PREIMAGE-2 added by the next staging OPS packet).
+  > Ledger: the OPS-PROD-1 v2 session records this acceptance (P9 node P9-R19-ACCEPT → OPS-PROD-1) append-only with before-copies; dry run on a copy; no push.
+  > PRODUCTION NOT_APPLIED (at #44).
+
+- Accepted Platform head p9-r10 `09f59a03c61e4c9a7250fbe58a6a1fc95ff68160` (supersedes 889ff84b as the Packet C Platform head; the production train #45-#218). P9 node -> ACCEPTED (Owner) · 09f59a03 · Packet C Platform head (production train #45-#218; P9-R19-ACCEPT), pointer OPS-PROD-1 v2. PRODUCTION NOT_APPLIED (at #44).
+
+## D-PROD-APPLY-2 (Owner, 2026-11-24 10:20; OPS track; production apply rules of JF027-OPS-PROD-1 v2; recorded 2026-11-24T16:45:48.000Z by its step 6)
+
+- Source: C:/dev/jf-briefs/OPS-PROD-1-v2.md (SHA-256 C08ABC2BF7547946868DBECC5A393C19963A365720A5D0B4EAFB803129FF862B), verbatim:
+  > **D-PROD-APPLY-2 (Owner, 2026-11-24 10:20)** — (1) D-PROD-APPLY-1 holds with these changes: pre-condition = ledger head **#44** (81 rows) exactly as the v1 pre-flight found; rollback = **backup B** (`C:\dev\prod-backups\prod-pre-opsprod1-20261124T060214Z.dump`, sha f15a654a…2605) restored by the **tested postgres-only procedure** from OPS-PROD-0 (not plain `pg_restore --clean`) + the daily backups; PITR stays off until 10 Dec. A **fresh backup B2** is taken at step 1 anyway (production may have changed since 06:02Z) and becomes the rollback point. (2) Credentials: `prod.env` by name through the runbook/scripts only (PROD_PROJECT_REF, PROD_DB_URL, PROD_ACCESS_TOKEN, PROD_SERVICE_ROLE_KEY, RESEND_PRODUCTION_KEY, **EXPO_ACCESS_TOKEN**); `fcm-v1.json` is **not** set on Supabase (push goes through Expo's push service; the FCM V1 key is already in EAS credentials — verified by the Owner 24 Nov). (3) Every gate question in Turkish, one at a time, the Owner answers before the next production command; every production command logged with timestamp and exit code. (4) The Owner performs, when asked: compute resize to micro (R6); Cloudflare Stream webhook → production (0.5); TOTP enrolment on his own account (R1); generated secrets with the hex pattern (addendum 4) — one value per secret, function secret and vault entry from the same variable; Resend key into the Edge secret `RESEND_API_KEY` and the Auth SMTP; the paid-ticketing **off** call at 3.4 from his Ops account (R0); dashboard checks (image transformation already on; `net` schema not exposed; PITR off). (5) Possible clean stops to expect and report, not work around: a new client-callable Supabase function building dynamic SQL (R169-01); a gate consistency failure (R2); a DRIFT_STOP. (6) After step 8 the standing rule returns: production is never a command target.
+
+## D-OPSPROD1V2-RULINGS (Owner, 2026-11-24, during the OPS-PROD-1 v2 window; OPS track; recorded 2026-11-24T16:45:48.000Z by its step 6)
+
+- The Owner's answers that ruled something in the window (verbatim; Turkish as given; the full list in the record):
+
+  - step 0 gate: "Evet, pencere açılsın."
+  - 1 account: "Ana hesabım eee7605f-1d4f-486c-93c6-74c99e471a8e."
+  - 1.2 compute: "micro"
+  - 1.5 vault, publishable key: "A, eklendi"
+  - step 1 gate: "Evet, tren başlasın"
+  - step 2 gate: "Evet, işletmen adımlarına geçilsin"
+  - 3.4 seated: "evet, koltuklu biletleme açılsın"
+  - 3.8 028E: "A kabul ve payments_reconcile_15m'yi ödeme açılana kadar duraklat (kayıt: R0 eki); B kabul; C için Resend Logs'a bakıyorum, sebebi birazdan yazacağım."
+  - 3.8 028E C: "C: Resend log 403 "Domain not verified: Verify join-folk.com" — fonksiyon security@join-folk.com'dan gönderiyordu, Resend'de yalnız mail.join-folk.com doğruluydu. join-folk.com Resend'e eklendi (Ireland eu-west-1), DKIM/SPF Verified, sending açık (12:50 local)."
+  - step 3 gate: "Sunucu tarafı temiz. Adım 4'e geç; şifre bildirimi manuel satırı inceleme hesabıyla."
+  - 4 application contact: "evet, hesabın kendi e-postası kullanılsın"
+  - step 4 gate: "evet"
+  - 5 smoke 10 server check: "evet, sunucu korumasını iki kayıt çağrısıyla doğrula"
+  - 5 cleanup: "temizle"
+  - 5 orphan posters: "Kalsın, artık dosya olarak kaydet; HYGIENE-PROD-1 ve 219 (çöp/arşiv → Stream + poster temizliği sunucu tarafında)."
+  - 5 follow of the review Host: "kalsin"
+  - step 5 gate: "kapatilsim"
+
+- Effects: payments_reconcile_15m paused until paid ticketing is on (R0 addendum); vault joinfolk_publishable_key = PROD_PUBLISHABLE_KEY (ruling A at 1.5); the 3 test posters stay as orphans (HYGIENE-PROD-1; 219: trash / archive -> Stream + poster cleanup server side).
+
+## D-027-OPS-PROD-1 (verdict note, not an Owner decision; OPS track; 2026-11-24T16:45:48.000Z)
+
+- JF027-OPS-PROD-1 v2 DONE: production nufwrcqjiwbtydgcsukv #44 -> 218 (264 rows, head 20270305230000) from 09f59a03; window 09:32:47-16:40:53Z; backup B2 92e73932 (rollback point, not used); compute micro.
+- Train 183 / 183 at attempt 1; gates = OPS-PROD-0 (G4 42 / 6 / 35, consistency 33 / 0, G1 36, G3 b69dec43); lock windows #201 3.5 s, #202 6.2 s, #215 30.9 s, 216 10.4 s, m218 6.5 s.
+- Edge 15 / 15; 21 function secrets by name (11 digests verified; payment names absent, R0); vault 8; paid ticketing off; 217 fix 4 pairs; 218 jobs 413 + 12 / 25; cron unpaused 11:16:58Z (14 / 15 active); 028E 138 / 3 Owner-classified (PC-POST-1 re-runs).
+- Review account 23f9d045 (Host bf1a6cdf), sample Event f250d8bc public; smoke PASS (5 skipped, R0), real push, device walk, web.
+- Observations for 219 / HYGIENE-PROD-1: trash / archive leave Stream videos and posters (client has no DELETE on posters); 13 poster originals HTTP 416; build 43 password change freezes on MFA accounts; video picker 60 s / 80 MB.
+- Production pointer: 218 (20270305230000, 264 rows) @ 09f59a03. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-prod-1-v2-20261124/TASK_RECORD_JF027_OPS_PROD_1_v2.md (SHA-256 37F965AA06FDAA79091436D596964CFF6828B2AACE95DFC7DD30208482BCA7E0). PRODUCTION APPLIED through 218 (20270305230000, 264 ledger rows) from 09f59a03 (JF027-OPS-PROD-1 v2, 2026-11-24).
+
+## D-PROD-APPLY-3 (Owner, 2026-11-24 18:00; OPS track; the read-only lift of JF027-PC-POST-1; recorded 2026-11-25T11:46:17.000Z by its step 9)
+
+- Source: C:/dev/jf-briefs/PC-POST-1.md (SHA-256 5BDF15437BEBEAE74B743400B8F3CA5C88AA09ED025A8C27868B7C0A2EAA5183), verbatim:
+  > **D-PROD-APPLY-3 (Owner, 2026-11-24 18:00)**: the standing rule is lifted for **reads only** in this packet — `prod.env` by name through the scripts of `…\ops-prod-1-v2-20261124\scripts\` (session-level `SET default_transaction_read_only = on`, verified on Docker first), every command logged with timestamp/exit code, **no write of any kind** (no SQL beyond SELECT, no secrets, no deploys, no cron changes, no Storage deletes). Owner present.
+
+## D-PCPOST1-RULINGS (Owner, 2026-11-25, during PC-POST-1; OPS track; recorded 2026-11-25T11:46:17.000Z by its step 9)
+
+- The Owner's answers (verbatim):
+
+  - start: "Moved it to jf-briefs, go ahead"
+  - step 2b: "Additional read-only step 2b (Owner, 2026-11-25): for 2026-11-24 18:30Z–20:10Z, count requests per minute by endpoint (PostgREST RPC/table and Edge function) for the Owner's account eee7605f… and the review account 23f9d045…, and list any endpoint called more than 10 times per minute — a heating investigation input; reads only, no PII in the record."
+  - 7 Stream (dashboard): "Matches the 4"
+  - 2b logs: "Record DB-side only"
+  - verdict ATTENTION: "Accept, SUBMIT-43 goes"
+
+- Effects: the ATTENTION items A-1..A-6 are accepted as findings (219: dispatch timeouts of the video recheck / push-dispatch, the legacy processing clip, trash leaves Stream videos; HYGIENE-PROD-1: the 3 orphan posters); SUBMIT-43 may go; step 2b recorded database side only.
+
+## D-027-PC-POST-1 (verdict note, not an Owner decision; OPS track; 2026-11-25T11:46:17.000Z)
+
+- JF027-PC-POST-1 DONE: production nufwrcqjiwbtydgcsukv read only (D-PROD-APPLY-3) 11:30:22-11:42:07Z; guard verified on Docker first; 0 writes; head 218 / 264 rows.
+- Edge 15 / 15 (versions +2, code unchanged); cron 14 / 15 on schedule, 0 failures; renditions 0 pending; secrets by name and 11 digests unchanged; vault 8.
+- 028E profile:218 138 / 3 (expected 139 / 2; + outcomes:last_24h from 34 TRANSPORT_ERROR rows: video recheck 32, push-dispatch 2).
+- Review account 23f9d045 intact (no MFA, not suspended); Owner eee7605f TOTP verified; sample Event f250d8bc intact; test Events not public; 51 accounts; capacity 612 / 612; Storage unchanged; Stream 4 assets (Owner); paid off, free / seated on, livemode false, allowlist 0, server216a on.
+- Step 2b database side: >10 / min only POST /rest/v1/app_diagnostics for eee7605f (max 24 / min); the per-endpoint request log not readable (403).
+- Verdict ATTENTION (A-1..A-6), Owner: "Accept, SUBMIT-43 goes". Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/pc-post-1-20261125/TASK_RECORD_JF027_PC_POST_1.md (SHA-256 8D7ECB566FD269FEA9DF86C456FFF924C8EF1770A1AFB7071B966690E69EFB28). PRODUCTION APPLIED through 218 (20270305230000, 264 ledger rows) from 09f59a03 (JF027-OPS-PROD-1 v2, 2026-11-24); unchanged.
+
+## D-SUBMIT-43-1 (Owner, 2026-11-24 18:00; D track; the store submission of build 43; recorded 2026-11-25T13:41:16.000Z by JF027-SUBMIT-43)
+
+- Source: C:/dev/jf-briefs/SUBMIT-43.md (SHA-256 7292E932DE4094C971ECEED6C2F8B19DF835E0511A2A13DD1BF194C57BA2DE36), verbatim:
+  > **D-SUBMIT-43-1 (Owner, 2026-11-24 18:00)** — (1) Build 43 is the launch build (D-LAUNCH-43-1 met: built 22 Nov, verified on production 24 Nov). (2) The App Store version **1.0** currently holds build 41 in "Pending Developer Release": the Owner **does not press release**; he removes 41 from that version (Cancel/Remove this version from release → developer-rejected), attaches **build 43**, and submits — the approval of 41 is given up knowingly. (3) Review notes carry the review account (`+applereview` e-mail + its password, typed by the Owner into ASC only), the sample Event name, and one paragraph: free app, no payments, seated plans free, how to Join and check in. (4) **Before submitting**, the Owner edits the sample Event in the app (review account) so a reviewer sees natural copy: title "JoinFolk Örnek Etkinlik" may stay; description → "JoinFolk örnek etkinlik — Berlin'de tanışma gecesi. Join'e bas, yerini ayır."; Host name "JoinFolk Review Host" → "JoinFolk Berlin". (5) Release mode: **manual** on both stores (App Store: "Manually release this version"; Play: managed publishing / a production release created but not rolled out) — launch is pressed 10 Dec (iOS) / 12 Dec (Android), never before. (6) Play: the 43 AAB is in closed test Alpha; the Owner creates a **Production** release from it with the manifest warnings accepted ("Yine de devam et"), countries DE/TR, and sends it for review without rolling out. (7) Metadata/screenshots: what is already in ASC/Play stays for 43 (screenshots are from build 41 UI — accepted for review; refresh in 43.1 — D-SCREENSHOTS-1); age rating, privacy nutrition labels and data safety form must be **complete** before submitting — the session walks the Owner through the lists and records "complete"/"missing".
+  > **Open Owner items that block submission if missing**: Play trader declaration (Satıcı beyanı); Impressum/privacy URLs live on join-folk.com; export compliance answer (uses standard encryption only → "No" to the extra question); Apple "Sign in with Apple" not required (email-only sign-in); support URL/e-mail.
+
+## D-SUBMIT43-RULINGS (Owner, 2026-11-25, during SUBMIT-43; D track; recorded 2026-11-25T13:41:16.000Z)
+
+- The Owner's answers (verbatim log C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/submit-43-20261125/logs/owner_answers.log, SHA-256 86BE8E2F95A5A1BB3D8B05C452F8391922A46799C6F2BA4FA9E2BBAC06A74416; no credentials, no e-mail addresses):
+
+  - 2026-11-25 step1 gate PC-POST-1: bridge verdict ATTENTION (not CLEAN). Owner: "Evet: ATTENTION + Owner kabulü ("Accept, SUBMIT-43 goes"; A-1…A-6 operasyonel, lansman verisi temiz) bu kapı için CLEAN yerine geçer — DEV-SUBMIT43-1 olarak kaydet." -> DEV-SUBMIT43-1
+  - 2026-11-25 step1 TestFlight: Owner: build 43 "Bereit zur Übermittlung" (Läuft in 88 Tagen ab), group JoinFolkTest1; 42 and 41 also "Bereit zur Übermittlung".
+  - 2026-11-25 step1 Play Alpha 43: NOT ANSWERED (Owner message contained the unfilled template "<yüklendi … | henüz yüklenmedi …>") -> asked again.
+  - 2026-11-25 step2 sample Event copy: Owner: "Adım 2 (örnek Event açıklaması ve Host adı) uygulamada yapıldı." (session read nothing from production)
+  - 2026-11-25 step1 Play Alpha 43: Owner: "43 (1.0.0) yüklendi (API 24+, hedef SDK 36, 63.3 MB); uyarı yalnız "kod gösterme dosyası mevcut değil"; Yayın özetinden incelemeye gönderildi: evet." -> OBS-SUBMIT43-1: Alpha 43 sent for (closed-track) review via Publishing overview (BUILD-43 record planned "not for review"); only warning = deobfuscation file missing. Gate step 1 CLOSED.
+  - 2026-11-25 step2 confirm: Owner: "Başlık "JoinFolk Örnek Etkinlik" kaldı; açıklama ve Host adı ("JoinFolk Berlin") değişti." -> step 2 DONE.
+  - 2026-11-25 step3 Owner (verbatim): "Adım 3 tamamlandı. 3a: 1.0 sürümünde "Breche diese Freigabe ab" bağlantısına basıldı → durum "Vom Entwickler abgelehnt" (≈13:33). Çin anakarası satış bölgelerinden kaldırıldı (Preise und Verfügbarkeit, ≈13:50). 3b: Build 41 kaldırıldı, build 1.0.0 (43) eklendi; App-Prüfung: Anmeldung erforderlich işaretli (inceleme hesabı), İngilizce notlar girildi; Versionsfreigabe: manuell; 13:51 "Zur Prüfung hinzufügen", 13:57 "Zur Prüfung übermitteln" → durum "Warten auf Prüfung". Play: 43 Alpha'da, incelemeye gönderildi; Production'a başvuru bugün yapılacak."
+  -   -> 3a button text = "Breche diese Freigabe ab" (link), 41 -> "Vom Entwickler abgelehnt" ≈13:33 (Owner local time)
+  -   -> DEV-SUBMIT43-2: China mainland removed from sale territories (Preise und Verfügbarkeit ≈13:50) — not in D-SUBMIT-43-1; Owner action, reason to be recorded
+  -   -> ASC 1.0 (43) "Warten auf Prüfung" since 13:57 (Owner local time); release mode manuell
+  -   -> OPEN: submission id, review-notes content check, export compliance, age rating, privacy labels, URLs, Play "Production'a başvuru" meaning
+  - 2026-11-25 step3 post-submit confirmations (Owner, Europe/Berlin):
+  -   1 ASC App-Prüfung -> Einsendungen: "Heute um 13:57", iOS 1.0, 1 Element, "Warten auf Prüfung". Submission ID: NOT ANSWERED (unfilled template) -> asked again.
+  -   2 Review notes: review account present; "JoinFolk Örnek Etkinlik" present; free / no payments / Join + check-in paragraph present. (credentials not recorded)
+  -   3 Export compliance: build 43 metadata "Verschlüsselung erfordert Unterlagen: Nein"; no extra question at submission.
+  -   4 Altersfreigabe: completed for 41, not re-asked for 43 (ASC notice: Standort/Dating update optional until 15 Jan 2027) -> complete. App-Datenschutz: completed for 41, unchanged -> complete.
+  -   5 join-folk.com/privacy and /terms live; /impressum 404; /imprint NOT ANSWERED (unfilled template); Impressum data inside /privacy; /impressum redirect planned in OPS-WEB-12. Support URL/e-mail: NOT ANSWERED. Sign in with Apple: not required (e-mail only, no third-party social login).
+  -   6 DEV-SUBMIT43-2 reason: China mainland required Apple security assessment + AIGC declaration as submission condition; China not in plan; territory removed (D-LAUNCH: DE/TR focus).
+  -   7 Play: "Üretim erişimi için başvur" (closed-test requirements 12 testers / 14 days - all three marked met; Production "Etkin değil"). Application form being filled now; Production release only after access approval -> step 4 BLOCKED on Google.
+  - 2026-11-25 Owner: Submission ID 7181ab7d-5512-428d-a648-a62163986de5 (ASC 1.0 (43), 13:57 Europe/Berlin, "Warten auf Prüfung").
+  - 2026-11-25 Owner: join-folk.com/imprint live (DE/TR/EN/ES, support e-mail present - not recorded) -> blocking item "Impressum URL live" MET via /imprint; /impressum 404 = cosmetic, redirect in OPS-WEB-12 (no DEV-SUBMIT43-3 needed).
+  - 2026-11-25 Owner: "Support-URL ve Veri güvenliği kaldı." -> Support-URL OPEN, Play data safety OPEN.
+  - 2026-11-25 Owner (new): icon - ASC/Play show the old icon. Play: listing icon (independent of the build, Owner will update). iOS TestFlight 43 home-screen icon: NOT ANSWERED (unfilled template "<yeni / eski>"; ruling "<önbellek… / DEV-SUBMIT43-4…>" not chosen) -> asked again.
+  -   still unanswered: trader declaration status, Play access application time/status, session close vs keep open.
+  - 2026-11-25 Owner closing answers (verbatim, paste):
+  -   Ikon: "TestFlight 43 ana ekran = yeni; ASC'deki eski ikon önbellek, işlem yok. Play'deki eski ikon mağaza kaydı simgesidir (build'den bağımsız; Owner listing'de güncelleyecek, RELEASE-1 öncesi)."
+  -   1 "Submission ID: 7181ab7d-5512-428d-a648-a62163986de5; 25 Kas 13:57; "Warten auf Prüfung"."
+  -     "/imprint: canlı (TR/EN/DE/ES, support e-postası görünür). Impressum: (a) — DEV-SUBMIT43-3; /impressum → /imprint yönlendirmesi OPS-WEB-12'de, RELEASE-1 kontrol listesine şart."
+  -     "Support-URL: https://join-folk.com/support — açılıyor (SSS + support e-postası). Şifreleme: standart, belge yok."
+  -   2 "Veri güvenliği: Tamamlandı — Play "Uygulama içeriği → Tamamlanması gerekenler" sekmesi boş ("Tamamlanmayı bekleyen beyan yok")."
+  -   3 "Satıcı beyanı: Tamamlandı (aynı sekme boş); Hizmet Şartları join-folk.com/terms; hesap + uygulama düzeyi 24 Kas."
+  -   4 "Üretim erişimi: 14:15 gönderildi; "Üretim erişimi başvurunuzu aldık — başvuru formunuz incelenmektedir, genellikle 7 gün veya daha kısa"; Production "Etkin değil"."
+  -   5 "Oturumu "iOS SUBMITTED, Android BLOCKED (üretim erişimi bekleniyor)" olarak kaydet ve kapat; Adım 4 Google onayından sonra SUBMIT-43-R1 devam oturumunda. Ledger D +submit-43 → RELEASE-1; dry run; before-copies; no push. Kapanışta BRIDGE_SUBMIT_43.txt'i tam yapıştır."
+
+- Effects: gate PC-POST-1 ATTENTION accepted as CLEAN (DEV-SUBMIT43-1); China mainland removed (DEV-SUBMIT43-2); Impressum via /imprint, /impressum redirect a RELEASE-1 condition (DEV-SUBMIT43-3); Play Production release moved to SUBMIT-43-R1 after production access (DEV-SUBMIT43-4); icons: ASC cache, Play listing icon before RELEASE-1.
+
+## D-027-SUBMIT-43 (submission note, not an Owner decision; D track; 2026-11-25T13:41:16.000Z)
+
+- iOS: ASC iOS 1.0: 41 "Breche diese Freigabe ab" -> "Vom Entwickler abgelehnt" (~13:33); China mainland removed (~13:50); build 1.0.0 (43) attached; Anmeldung erforderlich + English review notes (review account typed by the Owner into ASC only, sample Event "JoinFolk Örnek Etkinlik", free / no payments / Join + check-in paragraph); export compliance "Verschlüsselung erfordert Unterlagen: Nein"; Altersfreigabe complete; App-Datenschutz complete; Versionsfreigabe manuell; 13:51 "Zur Prüfung hinzufügen", 13:57 "Zur Prüfung übermitteln" -> "Warten auf Prüfung"; submission 7181ab7d-5512-428d-a648-a62163986de5; TestFlight 43 "Bereit zur Übermittlung" (group JoinFolkTest1).
+- Android: Play: Alpha 43 (1.0.0, API 24+, target SDK 36, 63.3 MB; warning only deobfuscation file missing) sent for closed-track review; production access application 14:15 ("Üretim erişimi başvurunuzu aldık ... genellikle 7 gün veya daha kısa"), Production "Etkin değil"; data safety complete; trader declaration complete (24 Nov); Production release (43, notes TR/DE/EN/ES, DE/TR, managed publishing, no rollout) -> SUBMIT-43-R1.
+- Owner items: trader declaration complete; /privacy, /terms, /imprint live (/impressum 404, DEV-SUBMIT43-3); export compliance standard encryption "Nein"; Sign in with Apple not required (e-mail only); support URL https://join-folk.com/support opens (FAQ + support e-mail).
+- Node D +submit-43 -> RELEASE-1 (10 Dec iOS / 12 Dec Android); Android first via SUBMIT-43-R1 (after Play production access). Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/submit-43-20261125/TASK_RECORD_JF027_SUBMIT_43.md (SHA-256 DCB9293E9BD4BDBFEBD69450530B31760273C58DF875CCA82BBB7713CC2A0CE6). Production unchanged: 218 (20270305230000, 264 rows) @ 09f59a03; SUBMIT-43 ran no production command.
+
+## D-027-HEAT-1 (diagnosis note, not an Owner decision; D track; 2026-11-25T15:24:15.000Z)
+
+- Brief: C:/dev/jf-briefs/HEAT-1.md (SHA-256 8A76A9206C2E0575C9EA83BE15875475C1EB33C8CE9E27F3A4A06007F4E471B7). Heads: Mobile 0a2a90f34ec9d7c873bc86279c8a8da10c7b42e1, Platform 09f59a03c61e4c9a7250fbe58a6a1fc95ff68160. No code change; not committed; not pushed.
+- Findings (the Owner rates and splits them into d23d (43.1 / OTA), 219 and HYGIENE-PROD-1):
+  - HEAT-1 idle tab content redraws every vsync (60/s measured, UI+RenderThread, 19-26 % of a core, JS idle) - OTA if JS / 43.1; cause view to isolate
+  - HEAT-2 iOS looping HLS feed/reels video re-downloads every loop (no HLS cache on iOS) - OTA (MP4 download_url or loop limit)
+  - HEAT-3 active feed video loops indefinitely (42.5 % vs 18.9 % of a core) - OTA
+  - HEAT-4 feed video kept decoding behind another tab after resume (seen once) - OTA, PLAUSIBLE
+  - HEAT-5 app_diagnostics ~19 unbatched inserts/min in normal use, 12 per notification-center visit (production 24/min explained) - OTA + HYGIENE-PROD-1 retention
+  - HEAT-6 resume burst from 14 AppState listeners - OTA
+  - HEAT-7 Keşfet rail prefetch of full-size images - OTA
+  - HEAT-8 legacy clip rechecked every minute forever + 5 s dispatch timeouts - 219 (+ HYGIENE-PROD-1 for c0d8592b)
+  - VID-1 Android: Stream upload reported FAILED after 180 s though received (expo-file-system onResponse EOFException) - OTA status check / 43.1 transport; 2/2
+  - VID-2 create-flow publish re-uploads, create_upload on a ready asset answers 503 -> publish refused (manage-page publish works) - OTA + 219
+  - VID-3 JoinFolk ready waits for the MP4 download; flipped by the minute sweep (61-80 s), not the webhook - 219
+  - VID-4 production no-play not reproduced on Android (plays in card, reels, Keşfet->reels); iOS HLS + useCaching suspect - OTA; OPEN (iOS run + Owner inputs)
+  - VID-5 "60 sn / 80 MB" only for picker fileSize > 80 MB; not reproduced on Android - OTA copy/logging; OPEN (Owner clip info)
+  - VID-6 chosen cover frame not stored in poster_video_cover_time_ms - OBSERVATION
+  - VID-7 no recheck attempt cap (= HEAT-8 server side) - 219
+  - PIC-1 profile picture: new object path per upload; stale surfaces hold the old profile row - OTA, PLAUSIBLE (device step not run)
+- app_diagnostics rows of the test Host: foreground feed 5 min 0/min; background 5 min 0/min; scripted normal use 13.5/min authed (peak 15) + 5.4/min anon.
+- staging Events of the test Host left: 1841cfab "HEAT1 video A" (draft) and f9a4e1ed "HEAT1 video B cover" (published, public), Stream assets a86adaa8 / 3a435f69 - cleanup at the Owner's choice.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/heat-1-20261125/FINDINGS_HEAT_1.md (SHA-256 A4353C05B280B64ED6D2E8DA444BE64AE2C2E47F4D99E88EE0A8B0E43467CA20). Production unchanged: 218 @ 09f59a03; HEAT-1 never targeted production (staging otzfwilsiqrvbpcyahuv reads + the emulator; app writes by the test Host only).
+
+## D-027-WEB-INV-1 (diagnosis note, not an Owner decision; W track; 2026-11-25T19:19:46.000Z)
+
+- Brief: C:/dev/jf-briefs/WEB-INV-1.md (SHA-256 E64C026367A77A98D5E9ADB597225BE20773548118697FD59F05F221EDF10CB9). Web head 73a95c1f76e34758b109b8791b3230ec7ee94625; Packet C zips verified (C:/jfb/web-prod-73a95c1.zip 698b706e, C:/jfb/dashboard-prod-73a95c1.zip c1a271cd). Read-only; no deploy; not committed; not pushed.
+- State: DIAGNOSED (read-only; no deploy): join-folk.com = Worker joinfolk-public-router-v1 4f7385a1 over 3 pinned origins - Vercel joinfolk-platform-web (OLD Next.js: /, /?lang=*, /tr|de|en|es[/*], /login, /download, /auth*, /personal, /_next), W 5fb8732f (ec2d99d: legal, unknown paths), RC-B daa738ca (/e /u /organizers); 0 production responses from 73a95c1; every OLD route = (b) leftover of the router origins, 0 inside the 73a95c1 build; OPS-WEB-12 must replace the routing (a Pages deploy of joinfolk-web-live alone changes nothing visible); app.join-folk.com Pages-direct (full replacement).
+- Findings:
+  - WEB-INV-1 the router decides every join-folk.com path; joinfolk-web-live (e7b07cf9, custom domains join-folk.com / www) is shadowed
+  - WEB-INV-2 / and /?lang=tr|de|en|es are OLD (Vercel) for every client; the old root client code always router.replace("/tr") (ignores ?lang) - the Owner observation of NEW on /?lang=de not reproduced (Q1)
+  - WEB-INV-3 classification: all OLD routes (b) leftovers (Vercel origin), 0 (a): the 73a95c1 build has no _next and 0 hits of the old strings; staging 73a95c1 crawl OLD 0 / 27 -> no S-PW-R10a-2 removal needed
+  - WEB-INV-4 joinfolk-web-live production branch is refactor/joinfolk-stabilization-p0; the MANIFEST deploys --branch main = a preview deployment (Q3)
+  - WEB-INV-5 behind a pages.dev-origin router the 73a95c1 robots.txt answers Disallow: / and canonical falls back to the pages.dev origin unless PUBLIC_SITE_ORIGIN is bound (Q2: A Pages-direct vs B thin router)
+  - WEB-INV-6 build gaps: /:lang/* is a client hop only (server 301 needed); /auth/password (old recovery target) absent; the Home has no recovery-hash handler (Q5)
+  - WEB-INV-7 assetlinks.json in the web zip carries <RELEASE_SHA256> (production withholds it today: 404) (Q4)
+  - WEB-INV-8 /joinfolk-email-symbol-512-transparent.png (e-mail logo, served by Vercel today) is absent from the web zip (present in the dashboard zip) - keep it reachable
+  - WEB-INV-9 production robots.txt has no directives (only the managed content-signal comments); sitemap = W static (legal only)
+  - WEB-INV-10 app.join-folk.com Sept build: /auth/* 404 (fixed by the 73a95c1 dashboard); /editor-v2 is a staging alias host, not a path
+- Proposal for OPS-WEB-12: route table of 28 rows (FINDINGS section 5): /tr|de|en|es -> 301 /?lang=; /{l}/for-hosts|for-venues -> 301 /?lang=#organizers; /{l}/<legal> -> 301 as today; /login -> 301 app.join-folk.com/login?next=%2Fworkspace; /signin|/sign-in -> app /login; /signup|/register -> app /signup; /personal* -> app /workspace; /download keep (store links); /auth/password -> 301 /auth/reset-password; /impressum -> /imprint?lang=de; /datenschutz -> /privacy?lang=de; /_next remove; e-mail png kept reachable; assetlinks withheld until the release fingerprint; Vercel + RC-B + W 5fb8732f dropped from the router (kept as rollback); verification: OLD 0, every redirect 301 -> 200 NEW (index-BI1hNRYD.js / index-8120d8b0.js).
+- Open questions (Owner): Q1 where the Owner saw NEW on /?lang=de; Q2 OPS-WEB-12 shape: (A) retire the router route, Pages-direct + _redirects (S-PW-R10a-2) [recommended] or (B) thin router + PUBLIC_SITE_ORIGIN + router robots; Q3 joinfolk-web-live production branch vs --branch main; Q4 assetlinks placeholder: withhold or real fingerprint; Q5 Supabase Auth redirect targets on join-folk.com; /tr/privacy -> /privacy/app vs /privacy.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/web-inv-1-20261125/FINDINGS_WEB_INV_1.md (SHA-256 7ACE3A82578C5F83A15270BC74C70E17BB5A3BE2D3279793975D02F1D2F9BF2D). PRODUCTION APPLIED through 218 @ 09f59a03; web production at d591e4e9 (unchanged by this packet); production touched: NO (public GETs only, 60 requests).
+
+## D-WEB-ROUTING-1 (Owner, 2026-11-25 20:45; W track; recorded 2026-11-25T20:09:16.000Z by JF027-S-PW-R10a-2)
+
+  > **D-WEB-ROUTING-1 (Owner, 2026-11-25 20:45)** — (1) join-folk.com is served directly by Cloudflare Pages project joinfolk-web-live (production branch main); the Worker joinfolk-public-router-v1 route is removed in OPS-WEB-12 (kept deployed, unrouted, as rollback until 31 Dec; Vercel and the RC-B / W-R5A Pages builds likewise). (2) Every old route is answered by the 73a95c1 build itself with a server-side 301 from _redirects (WEB-INV-1 section 5 table is the spec; /download kept; /_next, /v -> 404). (3) assetlinks.json carries the real Play app-signing SHA-256 (public), read at build from play.signing.txt into VITE_ASSETLINKS_SHA256 (or equivalent); the <RELEASE_SHA256> placeholder is gone; the Apple AASA stays as is. (4) All Supabase Auth links (reset, sign-up confirm, magic link) land on app.join-folk.com/auth/*; join-folk.com/auth/* and /auth/password 301 to the same path on the dashboard (fragments survive); the public Home needs no recovery-hash handler, but if a hash type=recovery|signup arrives at / the shell forwards it to the dashboard once (belt and braces). (5) The e-mail logo joinfolk-email-symbol-512-transparent.png is served by the public site too. (6) PUBLIC_SITE_ORIGIN = https://join-folk.com baked for canonical/robots; robots.txt Allow + Sitemap on the custom domain only (pages.dev hostnames keep Disallow).
+
+- Source: the S-PW-R10a-2 brief C:/dev/jf-briefs/S-PW-R10a-2.md (SHA-256 FAB62C454FBA8B563E123C86AB992EF2BEC7D39EAF3CF2042BC3D905B62584CC).
+
+## D-027-S-PW-R10A-2 (implementation note, not an Owner decision; W track; 2026-11-25T20:09:16.000Z)
+
+- Web spw-web branch s-pw-r10a-2 43fc0503057f31e21599b410a75f8dddca608aac = 73a95c1f + 3 commits (defe9f1, c1c3d7f, 43fc050); not pushed; no deploy.
+- web/public/_redirects = the WEB-INV-1 section 5 table as server 301s (112 rules, 93 x 301; 98 static lines before the 14 splat lines: Pages keeps <= 100 dynamic and counts every line after the first splat as dynamic); /auth/* -> app.join-folk.com/auth/:splat, /auth/password -> app /auth/reset-password, /auth/verified kept (DEV-SPWR10A2-1, Owner); assetlinks.json written by the build from JF_ASSETLINKS_SHA256 (the Play app-signing SHA-256 read from play.signing.txt; no placeholder; DEV-SPWR10A2-2: not VITE_*, which origins.ts would inline into the main chunk); AASA unchanged; the shell forwards a type=recovery|signup fragment at / once; the e-mail logo in web/public; robots / canonical unchanged in code (per host already). Production-mode build = OPS-WEB-11 recipe + JF_ASSETLINKS_SHA256 in a fresh autocrlf=false clone, reproducible (241 / 241 identical); dist vs web-prod-73a95c1.zip: _redirects, assetlinks.json, the main chunk (+ index.html / 404.html refs, 21 chunks equal modulo chunk names), + the logo; functions/ identical. Gate: tsc 0, web 281 = 280 / 0 fail / 1 skipped (both wrangler pages dev tests ran); D-LIGHTHOUSE not required (no UI change).
+- Deviations:
+  - DEV-SPWR10A2-1 (Owner answer 2026-11-25): /auth/verified stays a 200 on the web (the 73a95c1 dashboard signs up with emailRedirectTo join-folk.com/auth/verified and has no such route); every other /auth/<x> 301 to the dashboard; a type=signup fragment at / goes to the web /auth/verified
+  - DEV-SPWR10A2-2: the build variable is JF_ASSETLINKS_SHA256 (brief: VITE_ASSETLINKS_SHA256 or equivalent) - a VITE_* value is inlined into the main chunk (origins.ts reads import.meta.env whole)
+  - DEV-SPWR10A2-3: a Pages target with a query replaces the request query (measured): /login?next=x -> app /login?next=%2Fworkspace (section 5 row 7 "keep an incoming next" not expressible); /{l}/* sets lang and drops other params
+  - DEV-SPWR10A2-4: Pages folds no trailing "/": every specific line has its "<path>/" twin (the retired router answered both)
+- Open: OQ-SPWR10A2-1 dashboard sign-up callback on app.join-folk.com (a dashboard /auth/verified route, R10b) vs the web keeping it; OQ-SPWR10A2-2 www -> apex 308 is a zone rule for OPS-WEB-12 (_redirects cannot match hosts); OQ-SPWR10A2-3 every VITE_* build variable reaches the public main chunk (origins.ts buildEnv reads import.meta.env whole); harmless today, narrower read in R10b.
+- Next: REVIEW-170W -> S-PW-R10a-2-ACCEPT -> OPS-WEB-11b (both zips rebuilt at the new head; the web zip with JF_ASSETLINKS_SHA256) -> OPS-WEB-12.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-2-20261125/TASK_RECORD_JF027_S_PW_R10A_2.md (SHA-256 638E8049F7F8FDB86345F936816FD957B199E0A6726AC8C12FCCAED8A4A610DF). PRODUCTION APPLIED through 218 @ 09f59a03; web production at d591e4e9; this packet deploys nothing (production touched: NO).
+
+## D-027-D23D (implementation note, not an Owner decision; D track; 2026-11-25T20:16:57.000Z)
+
+- Brief: C:/dev/jf-briefs/d23d.md (SHA-256 8D450F9EB3DCDAB9D069994C0B5BAB8E9FC9E2E6213AD61292ECC710934B066E). Heads: Mobile ab40af1ce4a26bed300a381ebc66ed9aee2f5668, Platform 09f59a03c61e4c9a7250fbe58a6a1fc95ff68160. Branch d23d committed (7), not pushed.
+- Items (per TASK_RECORD; 219 list there):
+  - HEAT-1 DONE [OTA-OK]: cause = the Keşfet list skeleton pulse in the hidden never-focused tab; idle CPU Feed 4.8 -> 1.6 %, Etkinliklerim 6.1 -> 1.6 %, traversal/draw 175 -> 0 per 3 s
+  - HEAT-2/3 DONE [OTA-OK]: feed card plays once (reels loop), iOS MP4 source; 60 s card CPU 33.7 -> 10.1 %, rx 4.6 MB -> 16 KB
+  - VID-1/2 DONE [OTA-OK]: upload read without gzip + server state decides; 2 uploads published from the create flow; 219: 409 VIDEO_ALREADY_READY
+  - HEAT-5 DONE [OTA-OK]: diagnostics batched; 5 min feed + notification visit = 2 requests
+  - PIC-1, VID-5, HEAT-4/6/7 DONE [OTA-OK]; HEAT-8 / VID-3 / VID-7 -> 219
+  - D-VIDEO-COVER-2 DONE (code + unit) [OTA-OK]; frame proof NOT RUN -> REVIEW-170
+  - DEL-1 / TKT-1 SPLIT [OTA-OK]: accurate block text + Biletlerim link; disabled leave action with reason; 219: release on delete, cancel_my_free_ticket, gift withdraw
+  - MFA password change DONE [OTA-OK] (staging API proof aal1 401 insufficient_aal -> aal2 422 same_password); verify link, deletion phrase DONE; e-mail language -> OPS
+  - Part C item 15 budget DONE [OTA-OK]; items 11-14, 16-18 NOT DONE (PARTIAL-1); 16 media aspect held back by ADDENDUM-1
+  - PHOTO-STD-1 interim report (Owner ruling D-PHOTO-STD-1); SUGGEST-STD-1 interim report (Owner ruling D-SUGGEST-STD-1)
+  - version 1.0.1 / 44 commit [NATIVE] (metadata; runtime 1.0.1; 43 runtime 1.0.0)
+- suite 1946/1946; d23d.test.mjs 9 rows, fails-before 9/9 on 0a2a90f; 7 commits (6 OTA-OK + 1 NATIVE); APK apk_d23d_ab40af1.apk 2f10ccf7.
+- staging artefacts of the test Host left (synthetic): moments 375861a3, 8e0d1bb9, bb65f72b; Events adb713f1, 6803c041 (published) - cleanup at the Owner choice.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d23d-20261125/TASK_RECORD_JF027_D23D.md (SHA-256 B435E8F3575F6CE745B519051A4577ACCC83A33BCC0C6AECBE53546BBC232590). Production unchanged: 218 @ 09f59a03; d23d never targeted production (staging otzfwilsiqrvbpcyahuv + the emulator; app writes by the test Host only).
+
+## S-PW-R10a-2-ACCEPT (public site hardening for Pages-direct hosting; Owner decision; W track, Web; 2026-11-26 01:30 (Europe/Berlin); recorded 2026-11-26T00:32:02.000Z by JF027-OPS-WEB-11b step 0)
+
+- Source: `C:/dev/jf-briefs/S-PW-R10a-2-ACCEPT.txt` (SHA-256 21FC9118E2D297FC8C7D06E0B2D3622941D448077CAD28EAE7FF52A17EDE42F6), verbatim:
+
+  > S-PW-R10a-2-ACCEPT — Owner acceptance of web packet S-PW-R10a-2 (JF-CLOSE-027, Track W)
+  > Date: 2026-11-26 01:30 Europe/Berlin
+  > Accepted head: spw-web s-pw-r10a-2 @ 43fc050 (= 73a95c1 [S-PW-R10a-1-ACCEPT] + 3: _redirects 112 rules / 93 301s with trailing-slash twins, fixed paths before the 14 dynamic lines; assetlinks from JF_ASSETLINKS_SHA256 (play.signing.txt, never printed); auth-hash forward at / for recovery and sign-up; e-mail logo served by the public site; robots/canonical unchanged by design)
+  > Basis: REVIEW-170W PASS (P1 0 · P2 0 · P3 3 · P4 3): diff 15 files under web/ only, dashboard/ and functions/ byte-identical; 151 probes incl. 113 301s, 0 misses, independent parser + wrangler pages dev; assetlinks single fingerprint, hash-equal to the secret, in no other dist file; AASA unchanged; auth hash 14/14 under headless Chrome, no loop, fragment intact; build reproducible 241/241, DIST_DIFF matches; tests 280/281 (1 valid skip); leaks 0.
+  > Departures accepted: /auth/verified stays on the web (dashboard has no such route); env name JF_ASSETLINKS_SHA256 (a VITE_ name would inline the value); Pages drops the incoming query when the target has one; trailing-slash forms as separate lines.
+  > Carried: R170W-01 → OPS-WEB-11b verifies assetlinks.json is present in the zip (fail if absent); R170W-02 → OPS-WEB-12 confirms Supabase Auth Site URL / redirect list point at app.join-folk.com (magic link, invite, typeless token); R170W-03 → OPS-WEB-12 measures /download/, /support/, /terms/, /imprint/, /organizer-terms/, /account/delete/ (trailing slash) on today's production before the switch and adds redirects in a follow-up if they were live; www → apex 308 as a Cloudflare zone rule in OPS-WEB-12; P4: three stale `wrangler pages dev` processes from 25 Nov (one on port 5963) to be ended by OPS-WEB-11b before building.
+  > Status: 43fc050 is the web production head for OPS-WEB-12 (1 Dec, D-WEB-ROUTING-1 (A): Pages-direct, router route removed). Staging preview may be refreshed by OPS-WEB-11b.
+  > Ledger: the OPS-WEB-11b session records this acceptance (S-PW node S-PW-R10a-2-ACCEPT → OPS-WEB-11b) append-only with before-copies; dry run on a copy; no push.
+  > PRODUCTION APPLIED through 218 @ 09f59a03; web production at d591e4e9 until OPS-WEB-12.
+
+- Accepted Web head spw-web s-pw-r10a-2 `43fc0503057f31e21599b410a75f8dddca608aac` (= 73a95c1 + 3 commits by git: defe9f1, c1c3d7f, 43fc050; 0 merges; supersedes the S-PW-R10a-1-ACCEPT slice 2 head 73a95c1).
+- Review: REVIEW-170W PASS (P1 0 · P2 0 · P3 3 · P4 3); FINDINGS_170W.md 887DEE2B4FC7B794D93689B46195770A2A5C6DA052F526D6ACAEAA3535F705C6, SHA256_EVIDENCE.txt FE7D0C90F15606EEA2518921F50941B5F8EE955939C2283429A9EC17AB705D81, BRIDGE_REVIEW_170W.txt 58EF06A5667D6367FAA5BCD2E9F7876331445D9D1611F73729B395CFD4B4A5EB, VERDICT_R170W.json FE552949531F8AA5963DF31B76273CF0C63FB7E785DA7F17EF1599F27D824AA5.
+- S-PW node -> ACCEPTED (Owner) · 43fc050 (node +s-pw-r10a-2-accept), pointer -> OPS-WEB-11b. G6, task statuses, track / global pointers unchanged. PRODUCTION APPLIED through 218 @ 09f59a03; web production at d591e4e9 until OPS-WEB-12.
+
+## D-PROD-APPLY-4 (Owner, 2026-11-26 03:10; OPS track; the production write lift of JF027-HYGIENE-PROD-1; recorded 2026-11-26T09:59:00.000Z by its step 8)
+
+- Source: C:/dev/jf-briefs/HYGIENE-PROD-1.md (SHA-256 ABCFCA3DEE42F3CF196A4057AA4D72346A0D62055D0E44573184CCF5462AB3DE), verbatim:
+  > **D-PROD-APPLY-4 (Owner, 2026-11-26 03:10)** — The standing rule ("production is never a command target") is lifted **for this packet only**, with: (1) `prod.env` by name through the OPS-PROD-1 v2 scripts; every production command logged with timestamp/exit code in `PROD_COMMANDS.tsv`; each step gated by a Turkish question the Owner answers before the next production command; (2) **backup B3** (full dump + sha + Docker restore dry run with counts) before any write, **backup B4** after; PITR stays off until 10 Dec; (3) writes are limited to the steps below — no schema change, no migration, no Edge deploy, no secret change except the Owner's own TOTP factor; (4) the **keep list** is absolute: review account `23f9d045…` with its Host `bf1a6cdf…` ("JoinFolk Berlin") and the sample Event `f250d8bc…` with its poster, plan, ticket types, tasks, the one attendee ticket and relics; the Owner's account `eee7605f…` (account kept, its test Events/posts/media deleted); platform rows (feature flags, settings, cities, categories, cron, vault); (5) everything else that is user data is deleted — accounts, Hosts, Events, posts, media, follows, tickets, reservations, lists, notifications, diagnostics, messages — through the existing deletion paths (account-deletion RPC / Ops functions) **rehearsed on the B3 restore in Docker first** (counts before/after equal to the plan); plain `DELETE`/`TRUNCATE` on tables only where no deletion path exists, listed and approved by the Owner one by one; (6) after step 8 the standing rule returns.
+- After step 8 the standing rule returned: production is never a command target.
+
+## D-HYGIENE1-RULINGS (Owner, 2026-11-26, during HYGIENE-PROD-1; OPS track; recorded 2026-11-26T09:59:00.000Z by its step 8)
+
+- The Owner's answers (verbatim):
+
+  - step 0 gate:
+    > "onayliyorum" (K-1 e14e7071 kept, K-2 the follow of bf1a6cdf kept, K-3 joinfolk_system kept, ca549a29 deleted)
+  - rehearsal rulings 1-6:
+    > "Evet, altısı da önerdiğin gibi:
+    > 1. Kilitli 3 arşiv Etkinliği + "JoinFolk" Host kalsın, bypass yok (219'a: arşiv Etkinlik silme → snapshot immutability istisnası). Şart: bu 3 Etkinlik ve Host'un hiçbir public read'de görünmediğini silme sonrası doğrula ve kaydet.
+    > 2. Evet — örnek Etkinlikteki 4 test bileti düz DELETE (9121ca3a dahil); 2e2608b9 kalır; koltuk/kapasite sayaçlarının 4 bilet geri bırakıldığını doğrula (plan koltukları serbest).
+    > 3. Evet — D-1 avatar alanları NULL, sonra silme yolu.
+    > 4. Evet — D-2 personel kaydı silinsin, sonra silme yolu.
+    > 5. Evet, E1–E5 grup halinde düz DELETE; review hesabının 4 gönderisi dahil. Şart: her E grubunda silinen satır sayısı prova ile eşit, aksi halde dur.
+    > 6. Evet — Stream 4 varlık, adım 2 teşhisi kaydedildikten sonra, Cloudflare panelinden ben silerim.
+    > Ek: sistem hesabı joinfolk_system ve 45 şehir duvarı Etkinliği platform satırı olarak kalır (keep list'e ekle). Son provayı koş, 028E kopyada, sonra kapı."
+  - step 1 gate:
+    > "Evet, önce adım 2 teşhisi, sonra silme ba" (cut off; read as: step 2 first)
+  - step 2 gate:
+    > "2e girdileri `…\hygiene-prod-1-20261126\owner\` klasöründe (Site URL + 15 yönlendirme + şablon link biçimleri).
+    > D-STREAM-SIGNED-1 (Owner): (a) — public Event videoları imzasız, özel Event'ler imzalı; reconcile işçisi 219; dashboard anahtarına dokunulmaz. VID6 teşhisini 219 listesine yaz.
+    > Evet, silmeye geç: A → B → B2 → C → D-1/D-2 → D → E1…E5, her grupta prova sayısıyla karşılaştır; eşit değilse dur."
+  - D-3 aud NULL:
+    > "(a): aud='authenticated' (1 satır, R4(b)) → bu hesap için silme yolunu tekrar çalıştır → kalan 46 ile devam. Sapma olarak kaydet (aud NULL hesap OPS-PROD-0 R4). Başka aud NULL hesap varsa aynı çare, önce say."
+  - Stream:
+    > "Stream: 4 video silindi (87006c32, b78c4206, aa8317bb, 8ba8c01b); panelde başka video yok. 2e girdilerini şimdi klasöre koyuyorum. Adım 5 başlasın."
+  - TOTP:
+    > "OWNER_TOKEN yazıldı, OWNER_AAL2_TOKEN silindi, QR başlasın." · "tarandi" · (the one-time code, not recorded)
+  - review password:
+    > "İnceleme hesabının şifresi değiştirildi; ASC notları güncellendi."
+  - phone:
+    > "Telefon kontrolü tamam — hepsi doğru; adım 8'e geç."
+
+## D-STREAM-SIGNED-1 (Owner, 2026-11-26, at the HYGIENE-PROD-1 step 2 gate; OPS track; recorded 2026-11-26T09:59:00.000Z)
+
+- Verbatim: "D-STREAM-SIGNED-1 (Owner): (a) — public Event videoları imzasız, özel Event'ler imzalı; reconcile işçisi 219; dashboard anahtarına dokunulmaz. VID6 teşhisini 219 listesine yaz."
+- Basis: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/hygiene-prod-1-20261126/VID6_DIAGNOSIS.md, C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/hygiene-prod-1-20261126/STEP2_DIAGNOSIS.md (2b).
+
+## D-CENTER-1 (Owner; D track; recorded 2026-11-26T09:59:00.000Z by JF027-HYGIENE-PROD-1 step 8)
+
+- Source: C:/dev/jf-briefs/CENTER-SPEC-1.md (SHA-256 4B049359E67129758FC6C17FA529E7D39E866C3A3BD24CEEA8C0C60B6D3EAFE2), verbatim:
+  > **D-CENTER-1 (Owner, 2026-11-26 00:53)** — The tab is named **"Join"** in every language (brand word, never translated; butterfly icon kept). Everywhere this document or the kroki says "Merkez", read "Join". Content = this spec §0–§9.
+
+## D-LAUNCH-BUILD-2 (Owner; D track; recorded 2026-11-26T09:59:00.000Z by JF027-HYGIENE-PROD-1 step 8)
+
+- Source: C:/dev/jf-briefs/CENTER-SPEC-1.md (SHA-256 4B049359E67129758FC6C17FA529E7D39E866C3A3BD24CEEA8C0C60B6D3EAFE2), verbatim:
+  > **D-LAUNCH-BUILD-2 (Owner, 2026-11-26 00:53) — option C** — 10 Dec (iOS) / 12 Dec (Android): build **44 released quietly** (no announcement, no press; store listing public; the ~30 known users verify the heat/video fixes on real phones). **5 Jan 2027: official launch and announcement with build 45** (fixes + this spec + D-TASK-BOARD-2 + D-EVENT-STATES-1 + photo/suggestion standards + 219). Gates: 44 submitted to both stores by **4 Dec** (d23d-R1 → REVIEW-170 → BUILD-44); 45 submitted to Apple by **19 Dec** (holiday review slowdown). Build 43's approval is the fallback for 10 Dec if 44 is not approved in time.
+
+## D-OTA-1 (Owner; D track; recorded 2026-11-26T09:59:00.000Z by JF027-HYGIENE-PROD-1 step 8)
+
+- Source: C:/dev/jf-briefs/d23d.md (SHA-256 8D450F9EB3DCDAB9D069994C0B5BAB8E9FC9E2E6213AD61292ECC710934B066E), verbatim:
+  > **D-OTA-1 (Owner, 2026-11-25 19:00)** — (1) Every commit on `d23d` is tagged in its message `[OTA-OK]` (JS/assets only, same native runtime as 43) or `[NATIVE]` (native module, config plugin, permission, SDK or dependency with native code). (2) No `[NATIVE]` change unless the fix cannot be done otherwise; each one is justified in the record. (3) Build 44 (1.0.1) is the carrier for all of it; an EAS Update to the 43 runtime is a **separate Owner decision after launch**, taken from the `[OTA-OK]` set only, and is never published before the stores release 43. (4) Build 44 is not submitted to the stores before 43 is released (D-SCREENSHOTS-1 refresh ships with 44).
+
+## D-DEL-TICKET-1 (Owner; D track; recorded 2026-11-26T09:59:00.000Z by JF027-HYGIENE-PROD-1 step 8)
+
+- Source: C:/dev/jf-briefs/d23d.md (SHA-256 8D450F9EB3DCDAB9D069994C0B5BAB8E9FC9E2E6213AD61292ECC710934B066E), verbatim:
+  > **D-DEL-TICKET-1 (Owner)** — Deleting an account must succeed when the account holds free tickets, reservations or unaccepted ticket gifts: they are released (ticket cancelled, seat freed, gift withdrawn) as part of deletion; the user is told what will be released in the confirmation. Free tickets and reservations get a "Katılmaktan vazgeç" action (owner of the ticket only; seat freed; not for checked-in tickets).
+
+## D-VIDEO-COVER-2 (Owner; D track; recorded 2026-11-26T09:59:00.000Z by JF027-HYGIENE-PROD-1 step 8)
+
+- Source: C:/dev/jf-briefs/d23d.md (SHA-256 8D450F9EB3DCDAB9D069994C0B5BAB8E9FC9E2E6213AD61292ECC710934B066E), verbatim:
+  > **D-VIDEO-COVER-2 (Owner)** — A video post shows its cover only while the video is not ready; once ready, the player's first frame is the still (no cover flash before playback); if playback fails (401/404/decode), the card shows the cover with an "unavailable" state, never a black frame. Supersedes the earlier "cover before start" decision.
+
+## D-027-HYGIENE-PROD-1 (verdict note, not an Owner decision; OPS track; 2026-11-26T09:59:00.000Z)
+
+- JF027-HYGIENE-PROD-1 DONE (D-PROD-APPLY-4): production wiped to the keep list 07:32:41-09:50:03Z; B3 C:/dev/prod-backups/prod-pre-hygiene1-20261126T073254Z.dump (sha256 e916efca9b4c01d620bd70b2275e431d887120935fb1090c95e3a11aec98ae83), B4 C:/dev/prod-backups/prod-post-hygiene1-20261126T094559Z.dump (sha256 eedd53a5519e7b023b926cd6023ec864a9bca705d66ade2f3836f6fe14a2158c), schema unchanged.
+- accounts 56 -> 4 (23f9d045 review, eee7605f Owner, e14e7071 attendee, 4593bdf3 joinfolk_system); Hosts 7 -> 2 (bf1a6cdf, eee7605f JoinFolk: pinned); Events 622 -> 49 (sample f250d8bc + 45 city walls + 3 pinned archived Owner Events); tickets 237 -> 5; commerce_orders 77 -> 5; app_diagnostics 45,428 -> 0; posts 104 -> 0; seat plans v1 361 -> 3 / v2 363 -> 4; notifications / messages 0; Storage objects 827 -> 366 (avatars 5, posters 4, relic-assets 357); Stream 4 -> 0 (Owner dashboard).
+- Accounts through the account-deletion path (52 / 52; D-1 / D-2 / D-3 one-row fixes by ruling); Events, Hosts and the rest by Owner-approved plain DELETE (no deletion path), each group equal to the Docker rehearsal on B3; the keep list verified after every group.
+- Kept by evidence: 45 city-wall Events + joinfolk_system (platform); 3 archived Owner Events + Host "JoinFolk" pinned by immutable published-layout snapshots (no bypass; invisible to every anon read).
+- Owner TOTP re-enrolled (aal2 Ops RPC 200); review password rotated; 028E 139 / 3 (known rows); flags / cron / vault unchanged. D-WEB-ROUTING-1 was already recorded (S-PW-R10a-2).
+- 219: VID-6 / D-STREAM-SIGNED-1 (a), reconcile + provider-delete outbox workers, recheck cap, archived-Event deletion vs snapshot immutability, account-deletion gaps (D-1 / D-2 / D-3 / DEL-1).
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/hygiene-prod-1-20261126/TASK_RECORD_JF027_HYGIENE_PROD_1.md (SHA-256 ABD230A001A9F4015DF6AA72D017CD2670B338A60C7479220EE8C46BE54AAA83). PRODUCTION APPLIED through 218 (20270305230000, 264 ledger rows) from 09f59a03 (JF027-OPS-PROD-1 v2, 2026-11-24); schema unchanged.
+
+## D-027-D23D-R1 (implementation note, not an Owner decision; D track; 2026-11-26T15:25:41.000Z)
+
+- Brief: C:/dev/jf-briefs/d23d-R1.md (SHA-256 7A03C71DB504F5517F896B7EEF0A58BE61FBFACE9881BE6108C824EA29DF4CF9). Heads: Mobile 58bc8a96a8e7704bef226a1f72acb7ef8437c41f, Platform 09f59a03c61e4c9a7250fbe58a6a1fc95ff68160. Branch d23d committed (7 more, all OTA-OK), not pushed.
+- Items (per TASK_RECORD; 219 list there):
+  - R170-01 P1 DONE [OTA-OK]: only a local completion or server ready counts as uploaded; device record per Event; stale processing asset deleted before a new URL; Yayınla blocked (Tekrar yükle / Videoyu kaldır); direct publish refuses VIDEO_NOT_ARRIVED; run-4 scenario re-run: re-upload -> published -> ready +1.2 min (CF 38.7 MB)
+  - R170-02 P2 DONE [OTA-OK]: ready card gives the player no cover; cold start 0 cover frames (D-FRAME-PROOF-1); OBS: stale cached processing row shows cover + İşleniyor 0.6 s once
+  - R170-03 P2 DONE [OTA-OK]: signing refusal / player 404 / stall -> cover + Video kullanılamıyor on card and reels, never black, no loop
+  - R170-05 / -06 / -09 / -10 DONE [OTA-OK]; R170-04 HEAT-1 residual -> 45 [NATIVE]; R170-07 -> 45; R170-11 -> BUILD-44
+  - Part C 11 DONE (still -> detail, video -> reels on origin, Keşfet avatar -> profile); 12 DONE + D-CREATE-CLOSE-1 (← / × Taslak olarak kaydet · Sil · Vazgeç)
+  - Part C 13 SPLIT (server creates the assignee row at 218; client: taken sub-task makes the card; 219 sub-task assignees); 14 DONE (Arbeit pages routed); 16 DONE (aspect 4:5..1.91, gap consistent)
+  - Part C 17 PART (German caps fixed; relic titles by rule; badge count not reproduced; frame picker not located OQ); 18 DONE (trashed draft leaves the list at once; 219 Stream / poster deletion)
+- suite 1952/1952; d23dr1.test.mjs 6 rows, fails-before 6/6 on ab40af1; 7 commits all OTA-OK (native surface 0); APK apk_d23dr1_58bc8a9.apk 1f74242d.
+- staging artefacts of the test Host left (synthetic): Events e145fa37, 7d5a1031 (CF clip deleted), baf60074 (published); trashed draft 0a1ecada - cleanup at the Owner choice.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d23d-r1-20261126/TASK_RECORD_JF027_D23D_R1.md (SHA-256 C43E3D588FD2C796F720C9F18A69329119F544C1E0D237FE46152FDE30B9B6DA). Production unchanged: 218 @ 09f59a03; d23d never targeted production (staging otzfwilsiqrvbpcyahuv + the emulator; app writes by the test Host only).
+
+## D-WEB-CUTOVER-1 (Owner, 2026-11-26 15:50; recorded by JF027-OPS-WEB-12 2026-11-26T17:26:37.000Z, as briefed in OPS-WEB-12.md sha256 471B96172549644C)
+
+(1) Order: dashboard first, public site second, router route last; each step verified before the next; every step has a named rollback. (2) Rollback: dashboard -> Pages rollback to the kept d591e4e9 deployment; public site -> re-add the Worker route (Worker stays deployed, unrouted); zone rules -> delete the rules; Auth -> the recorded previous values. (3) Nothing is deleted: Vercel project, RC-B / W-R5A Pages builds, the Worker stay until 31 Dec (LAUNCH-PLAN). (4) /download/ -> /download 301 as a zone rule (R170W-03); www -> apex 308 as a zone rule. (5) Pages production branch of joinfolk-web-live = main before the deploy (WEB-INV-1 Q3). (6) Auth: Site URL -> https://app.join-folk.com; redirect list += https://app.join-folk.com/auth/** (keep the existing 15 until verified, then prune the Vercel-era ones); e-mail templates use {{ .ConfirmationURL }} or app.join-folk.com/auth/... links; the old join-folk.com/auth/reset-password entry replaced - per ADDENDUM_2E.
+
+## DEV-OPSWEB12-4 forward fix (Owner, 2026-11-26 ~15:36Z, OPS-WEB-12 step 4; verbatim)
+
+"1 — Forward fix: SUPABASE_URL ve SUPABASE_ANON_KEY'i joinfolk-web-live production env'e API ile ekle (web.env.production'dan adıyla, yazdırmadan), aynı 43fc050 zip'i yeniden dağıt, adım 4 taramasını gerçek /e /u /organizers id'leriyle tekrarla. DEV-OPSWEB12-4. 15 dakika içinde yeşil değilse rotaları geri ekle (rollback) ve dur. Ayrıca OPS-WEB-11b'nin bu env farkını yakalamamış olmasını ve "/u/<unknown> 500 yerine markalı 404" eksiğini R10b listesine yaz."
+
+-> applied 15:37Z, green 15:39:05Z (no rollback); R10b items in ops-web-12-20261126/R10B_ITEMS.md.
+
+## D-AUTH-RESET-1 (Owner, 2026-11-26, OPS-WEB-12 step 5; verbatim)
+
+"Karar: R1 şimdi, R2 R10b'ye (D-AUTH-RESET-1)." then (after the Mobile PKCE analysis, AskUserQuestion) "Hold R1, R2 hotfix now (Recommended)", then: "R1 uygulanmıştı; geri al: Reset password şablonundaki iki href'i kaydedilen "önce" değerine döndür (https://join-folk.com/auth/reset-password?token_hash={{ .TokenHash }}&amp;type=recovery) — bana adımı söyle, ben Save'e basacağım. D-AUTH-RESET-1: R2 hotfix şimdi (S-PW-R10a-3: dashboard reset sayfası ?token_hash=&type=recovery için verifyOtp; eski Next sayfası gibi), ardından OPS-WEB-13 (dashboard zip + deploy). Tarayıcı sıfırlaması o zamana kadar başarısız — kapanışta açık madde. Budama: 8, 11, 12, 13, 14, 15 silinsin; 6, 9, 10 kalır. Lighthouse + headless şimdi, sonra kapat."
+
+-> template reverted (Owner, Save); redirect list 15 -> 9; S-PW pointer S-PW-R10a-3 -> OPS-WEB-13 -> RELEASE-1. Diagnosis: ops-web-12-20261126/E1_DIAGNOSIS.md. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-12-20261126/TASK_RECORD_JF027_OPS_WEB_12.md (SHA-256 1406B5D654AC00A37B889D7FF0A0917DD1E286EDEE6CA46E279F8570BA8392B2).
+
+## D-027-S-PW-R10A-3 (implementation note, not an Owner decision; W track; 2026-11-26T17:27:38.000Z)
+
+- Implements D-AUTH-RESET-1 (Owner, 2026-11-26 18:15; recorded verbatim by OPS-WEB-12): the dashboard reset page accepts all three link forms.
+- Web spw-web branch s-pw-r10a-3 1a61614547337519a9f45d0ba3bfa7a5b499c398 = 43fc0503 + 1 commit (1a61614); not pushed; no deploy.
+- dashboard reset page accepts the Reset password e-mail's ?token_hash=...&type=recovery (query or fragment) with verifyOtp({ token_hash, type: "recovery" }) then the form; ?code= exchange and #access_token / existing session as before; another type or a consumed / expired token -> the existing "Bağlantının süresi doldu" state with "Yeni bağlantı iste"; one verify per token per page load (StrictMode); token_hash / type / code removed from the address by history.replaceState after use; never logged. /auth/verified unchanged (Confirm signup = {{ .ConfirmationURL }}). dashboard/ only, 3 files. Tests: authRecovery.r10a3 12 rows (12 fail on 43fc050); gate tsc -p / -b 0, node 699 / 0, vitest 1715 / 0 / 11. Production-mode build = OPS-WEB-11b dashboard recipe (JF_ASSETLINKS_SHA256 web-only, not set); dist vs dashboard-prod-43fc050.zip: content differs only in ResetPasswordPage + authRecovery chunks; index.html and both index chunks equal modulo chunk names; 95 other renamed chunks equal modulo chunk names; 310 / 310 files.
+- Deviations:
+  - DEV-SPWR10A3-1: the token_hash form is also read from the fragment (the OPS-WEB-12 decision text "(query or hash)"), and verified once per token per page load (StrictMode double effect)
+  - DEV-SPWR10A3-2: type is removed from the query with token_hash / code after use
+- Next: REVIEW-171W (small) -> OPS-WEB-13 (dashboard-only deploy + E1 re-test on desktop and on a phone with the app) -> RELEASE-1.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-3-20261126/TASK_RECORD_JF027_S_PW_R10A_3.md (SHA-256 877AE66576DA81A8E0ECFE7C0072E134F9D12A757A5F48E68E8AEB6CAAC43B0A). PRODUCTION APPLIED through 218 @ 09f59a03; web production 43fc050 (Pages-direct); this packet deploys nothing (production touched: NO).
+
+## S-PW-R10a-3-ACCEPT (hotfix D-AUTH-RESET-1, dashboard reset page; Owner decision; W track, Web; 2026-11-26 19:05 (Europe/Berlin); recorded 2026-11-26T20:06:41.000Z by JF027-OPS-WEB-13 step 0)
+
+- Source: `C:/dev/jf-briefs/S-PW-R10a-3-ACCEPT.txt` (SHA-256 AD372B09FD5DDA648A19E3766D3EEE4F3E0E4211ABBDBE229632A6DDEE9BF97E), verbatim:
+
+  > S-PW-R10a-3-ACCEPT — Owner acceptance of web hotfix S-PW-R10a-3 (JF-CLOSE-027, Track W)
+  > Date: 2026-11-26 19:05 Europe/Berlin
+  > Accepted head: spw-web s-pw-r10a-3 @ 1a61614 (= 43fc050 [S-PW-R10a-2-ACCEPT] + 1: dashboard/ only, 3 files — ResetPasswordPage + authRecovery handle ?token_hash=…&type=recovery (query or fragment) with one verifyOtp, token stripped from the address and history, expired/used/wrong-type/network → "Bağlantının süresi doldu" + "Yeni bağlantı iste"; ?code= and session paths unchanged)
+  > Basis: REVIEW-171W PASS (P1 0 · P2 0 · P3 0 · P4 4): headless 16/16 against a fake backend (43fc050 control 4/16 reproduces E1); StrictMode single verify; builds byte-identical ×2, dist diff limited to the two chunks + chunk names; typecheck/tsc 0, node 699/0, vitest 1715/0/11; 12 new rows fail on 43fc050; leaks 0.
+  > Carried (P4): R171W-01 test-file comment host literal (cosmetic); R171W-02 dev-only double code exchange (pre-existing); R171W-03 record the full test env (VITE_SUPABASE_* fakes + both dists) in the next record; R171W-04 #access_token fragment left in the previous history entry by the library (pre-existing; e-mail does not use this form) → R10b.
+  > Status: 1a61614 is the dashboard production head for OPS-WEB-13 (app.join-folk.com only; the public site stays at 43fc050).
+  > Ledger: the OPS-WEB-13 session records this acceptance (S-PW node S-PW-R10a-3-ACCEPT → OPS-WEB-13) append-only with before-copies; dry run on a copy; no push.
+  > PRODUCTION APPLIED through 218 @ 09f59a03; web production at 43fc050 (Pages-direct); dashboard → 1a61614 after OPS-WEB-13.
+
+- Accepted Web head spw-web s-pw-r10a-3 `1a61614547337519a9f45d0ba3bfa7a5b499c398` (= 43fc050 + 1 commit by git: 1a61614; 0 merges; dashboard/ only; supersedes the S-PW-R10a-2-ACCEPT head 43fc050 for the dashboard; the public site stays at 43fc050).
+- Review: REVIEW-171W PASS (P1 0 · P2 0 · P3 0 · P4 4); FINDINGS_171W.md C95349D055C410BEAE8D13669D7C10EABDBFBDB680F853B75A0ACB6FAFB143ED, SHA256_EVIDENCE.txt DD61179C44669A6FA6DFC4EA0FD13EFE63150F90A692E9201E24F93B0E73E29A, BRIDGE_REVIEW_171W.txt 8D7F8548389423F155842867787F7267942CD77EDAE043209F98888D857776DA, VERDICT_R171W.json D26638BFEBDD3F0A61D50CCD32B68ABB11BA99A17CEA92AFB24F4A9FDCB1EEB1.
+- S-PW node -> ACCEPTED (Owner) · 1a61614 (node +s-pw-r10a-3-accept), pointer -> OPS-WEB-13. G6, task statuses, track / global pointers unchanged. PRODUCTION APPLIED through 218 @ 09f59a03; web production site 43fc050, dashboard 43fc050 (06efd1ca) until OPS-WEB-13 step 1.
+
+## D-AUTH-RESET-1 closed (Owner E1 re-test, 2026-11-26; recorded by JF027-OPS-WEB-13 2026-11-26T20:28:09.000Z)
+
+- Dashboard app.join-folk.com = 1a61614 (S-PW-R10a-3-ACCEPT), joinfolk-dashboard-live 26654339-c218-4857-bde7-2831b623b5f2 (rollback 06efd1ca-6474-4cd4-8762-8595e11f1bbd). Owner (verbatim):
+
+  > "E1 masaüstü PASS: link app.join-folk.com/auth/reset-password?token_hash=…&type=recovery üzerinden form açıldı, şifre değiştirildi, bildirim e-postası geldi. / E1 telefon PASS: link uygulamayı açtı, uygulama içi sıfırlama ekranı çalıştı. / Adım 4 (headless) şimdi koş — emulator free; sonra kapat."
+
+- Headless: /auth/reset-password without a token and /login, console errors 0. Footer: web production: site 43fc050, dashboard 1a61614 (Pages-direct). Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-13-20261126/TASK_RECORD_JF027_OPS_WEB_13.md (SHA-256 A9B543FF5FF53049EE294E6AB118948797F1AB5EAE9D5C1A532EBDD0A95E2030). PRODUCTION APPLIED through 218 @ 09f59a03 (database untouched); web production site 43fc050 -> dashboard 1a61614.
+
+## D-SITE-1 (Owner, 2026-11-26 21:10; W track; recorded by S-PW-R10a-4 at 2026-11-26T20:41:53.000Z, verbatim from the brief)
+
+> **D-SITE-1 (Owner, 2026-11-26 21:10)** — (1) The Home tells the whole product, not only "find events": discover · join · remember (walls, relics) · organise together (roles, tasks, budget) · everything in one place (Join) · you choose who sees (lists) · trust line. (2) Screenshots: every device frame is a **slot** with a fixed aspect (phone 9:19.5) fed from `web/public/screens/<lang>/<name>.webp`; until SCREENSHOTS-1 delivers them the slot renders a neutral placeholder (no lorem, no fake UI). (3) Store badges: rendered only when `STORE_LINKS_ENABLED` is true (flipped at RELEASE-1); until then the "Yakında App Store ve Google Play'de" line. (4) A **video slot** above the fold on desktop / below the hero on mobile: a muted, looping, poster-first `<video>` fed from `web/public/video/hero.<lang>.mp4` when present, otherwise nothing (no layout shift either way). (5) Four languages, TR is the master; DE/EN/ES translated by the session in the site's existing tone (du / informal); the Owner approves on the preview before review. (6) No new dependency; no tracking.
+
+## D-027-S-PW-R10A-4 (implementation note, not an Owner decision; W track; 2026-11-26T20:41:53.000Z)
+
+- Implements D-SITE-1: the marketing Home tells the whole product, 10 screenshot slots, store badges behind the flag, video slot, four languages (TR master).
+- Web spw-web branch s-pw-r10a-4 7a220fcce3354e87ff0bcbdcfc1a55523d8c991f = 1a616145 + 1 commit (7a220fc); not pushed; staging preview alias only.
+- join-folk.com "/" tells the whole product (D-SITE-1): hero (h1, sub-line, CTA row Uygulamayı indir / Giriş yap, store badges behind STORE_LINKS_ENABLED else the Yakında line, trust line "16 yaş ve üzeri · Reklam yok · Ücretsiz") · Üç şey yeter · Anı duvarı (moved up) · Birlikte düzenle (new) · Join: Her şeyin tek yeri (new) · Organizatörler için · Kimler görsün, sen seçersin (new) · Hepsi bir arada (new 2 x 4 grid) · Nasıl çalışır · SSS (6) · footer; 10 screenshot slots (Slot: fixed 9 : 19.5 phone frame, /screens/<lang>/<name>.webp + png fallback, sized lazy img, neutral same-size placeholder until SCREENSHOTS-1; files known at build time via __JF_SITE_MEDIA__, a missing file is never requested); hero video only when video/hero.<lang>.mp4 exists (muted loop inline, preload none, poster first, after load + idle, not under reduced motion); TR = the brief copy master verbatim, DE / EN / ES translated (du / tú; "Join" untranslated); Plus Jakarta Sans 800 + 400 preloaded; _headers /screens/* and /video/* 3600; no new dependency, no new tracking; _redirects / sitemap / functions / dashboard unchanged. web/ only, 15 files. Tests: spwr10a4-site SITE-1..7 (Home rendered in 4 languages without / with files: same slots and sizes, page outside the slots byte-identical, no store badge while the flag is false); declared edits in marketing.test.mjs; gate tsc 0, web 288 / 286 / 0 fail / 2 skipped; clean clone with assetlinks + wrangler 288 / 287 / 0 / 1 (run 1 had one wrangler start-up timeout, re-run green). Lighthouse mobile "/" on the preview 95 / 98 / 96, CLS 0 / 0 / 0.
+- Deviations:
+  - DEV-SPWR10A4-1: the hero slot loads eagerly with fetchpriority high (above the fold, the future LCP image); every other slot lazy
+  - DEV-SPWR10A4-2: the staging preview is the branch alias r10a4 of joinfolk-web-preview (not main = preview.join-folk.com, which keeps 43fc050 ef206113)
+  - DEV-SPWR10A4-3: session-written words outside the copy master: eyebrows "Birlikte düzenle" / "Join", screenshot alt texts, video label (4 languages)
+  - DEV-SPWR10A4-4: the hero video is assumed phone-portrait (9 : 19.5 frame); poster video/hero.<lang>.webp optional
+  - DEV-SPWR10A4-5: page title / description unchanged (no meta copy in the brief; index.html pinned to homeHeadTags)
+  - DEV-SPWR10A4-6: existing FAQ rows kept verbatim, incl. "kaydın Biletlerim'de durur" (OQ-SPWR10A4-1)
+- Open questions (Owner copy review):
+  - OQ-SPWR10A4-1: FAQ "Biletlerim" vs the Katıl card "Join'de" - keep until build 45 (default) or change now?
+  - OQ-SPWR10A4-2: DE "Terminerinnerungen" for Hatırlatmalar - follow the app's DE word if different
+  - OQ-SPWR10A4-3: hero video format - phone-portrait (assumed) or landscape?
+- Preview: https://r10a4.joinfolk-web-preview.pages.dev/?lang=tr (en / de / es).
+- Next: Owner copy review -> REVIEW-172W -> S-PW-R10a-4-ACCEPT -> OPS-WEB-14; RELEASE-1 pending in parallel.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-4-20261126/TASK_RECORD_JF027_S_PW_R10A_4.md (SHA-256 1B7E5F1DEEE06F964DA2AD1BC24A69EDE85211BC30BCCEFDA1B7F7CA075B3987). PRODUCTION APPLIED through 218 @ 09f59a03; web production: site 43fc050, dashboard 1a61614 (Pages-direct); this packet deploys nothing to production (production touched: NO; staging preview alias r10a4 only).
+
+## D-027-D23D-R2 (implementation note, not an Owner decision; D track; 2026-11-26T21:18:50.000Z)
+
+- Brief: C:/dev/jf-briefs/d23d-R2.md (SHA-256 7F4DC7DC693654D9A282750989E0681F8980D21CCC4C9B2C590102C86609BEED). Heads: Mobile 159e08dcfc575b42d2362b6ad98e1d966981efdb, Platform 09f59a03c61e4c9a7250fbe58a6a1fc95ff68160. Branch d23d committed (2 more, both OTA-OK), not pushed.
+- Items (per TASK_RECORD; 219 list there):
+  - R170R1-01 P1 DONE [OTA-OK]: one function draftVideoVerdict (ready or this device completed upload) on both publish paths (coverPlan + prepPublishVideoGate); no record + processing = not arrived; stale asset reset also without a record; reinstall scenario blocked, re-upload -> published -> ready; run-4 passes; legit processing from this phone allowed
+  - R170R1-03 P3 DONE [OTA-OK]: one message (draftVideoStrip): reopened byte-less draft shows only Video yüklenemedi on every step, never with Video hazırlanıyor
+  - R170R1-02 P3 DONE [OTA-OK]: D-EVENT-CARD-TAP-2 photo Event media -> full-screen viewer; body -> detail; video media -> reels
+- suite 1955/1955; d23dr2.test.mjs 3 rows, fails-before 3/3 on 58bc8a9; 2 commits both OTA-OK (native surface 0); APK apk_d23dr2_159e08d.apk e3a11892.
+- staging artefacts of the test Host left (synthetic): Events 8c445cce, 57fdbaf5 (published, ready), 7b1b7afd (photo, published); draft 6f37c85e (byte-less) - cleanup at the Owner choice.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d23d-r2-20261126/TASK_RECORD_JF027_D23D_R2.md (SHA-256 0728AD2D6B41FB6A4A8A83BFEFEE1559D80966AC6BB211E85AE4B42452025923). Production unchanged: 218 @ 09f59a03; d23d-R2 never targeted production (staging otzfwilsiqrvbpcyahuv + the emulator; app writes by the test Host only).
+
+## D-SITE-1-R1 (Owner, 2026-11-26; W track; answers to OQ-SPWR10A4-1..3 of S-PW-R10a-4 and the 21:50 ruling in the S-PW-R10a-4-R1 brief; recorded at 2026-11-26T21:21:50.000Z, verbatim)
+
+> 1. SSS "Biletlerim'de" build 45'e kadar kalsın; ayrıca Join bölümü ve Masraf paylaşımı kutusuna küçük bir "Ocak'ta" rozeti ekle (bayrakla; 5 Ocak'ta kalkar) — 10 Aralık sessiz yayınında uygulama henüz 44.
+> 2. "Terminerinnerungen" uygun; uygulama DE'de aynı kelimeyi kullanmıyorsa 45'te hizalanır.
+> 3. Hero video dikey (telefon kaydı, 9:19.5), slot öyle kalsın.
+
+> 3. **"Ocak'ta" badges** behind `LAUNCH_45_LIVE` (config, default `false`): shown on the **Join** section header and on the **Masraf paylaşımı** bullet/tile while false; nothing else changes; a test asserts both states. (Owner, 26 Nov 21:50: the app is 44 at the quiet release; Join and cost sharing ship with 45 on 5 Jan.)
+> 4. Answers (Owner): FAQ keeps "Biletlerim'de" until 45; DE "Terminerinnerungen" stays; hero video is portrait 9:19.5.
+
+## D-027-S-PW-R10A-4-R1 (implementation note, not an Owner decision; W track; 2026-11-26T21:21:50.000Z)
+
+- Web spw-web branch s-pw-r10a-4 208329471a7dffbd682b4281a92e655b3ac4b80b = 1a61614 + 4 commits (2083294, ba1232b, c84f927, 7a220fc); not pushed.
+- 2083294 (on ba1232b = ADDENDUM-1, the Owner answers implemented before R1 arrived): the S-PW-R10a-4 layout rules applied (max 1120, spacing 96 / 56; hero text left + overlapping phone pair hero / hero-2, the video replaces the pair; zigzag rows with one phone slot each; Anı duvarı full-bleed with a 16:10 photo-grid slot; organiser cards with 3:4 crops; 4 x 2 icon grid; 1·2·3 accent circles; accordion FAQ; sticky App laden bar on phones; 44 px targets; no scroll at 360); Kendi etkinliğin replaces Birlikte düzenle right after the values (R1 TR master verbatim; DE / EN / ES translated); hero sub-line + grid tile per R1; LAUNCH_45_LIVE = false shows Ocak'ta on the Join header + the Masraf paylaşımı bullet only (replaces ADDENDUM-1 JANUARY_BADGE_ENABLED); Owner answers (FAQ Biletlerim, DE Terminerinnerungen, portrait video). Tests SITE-1..8 rewritten (fails before on 7a220fc: 8 / 16); worktree web 289 / 287 / 0 / 2; clean clone 289 / 288 / 0 / 1; Lighthouse mobile 96 / 98 / 97, CLS 0; 12 screenshots with probes (H1 3 lines at 1280, <= 5 on phones, no overflow at 360).
+- Preview: https://r10a4.joinfolk-web-preview.pages.dev/?lang=tr (en / de / es). Pointer REVIEW-172W unchanged.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-4-r1-20261126/TASK_RECORD_JF027_S_PW_R10A_4_R1.md (SHA-256 C190266AD2F1D2C646906D4B842300036C0EA954947F4D230085CF88E93FF2AE). PRODUCTION APPLIED through 218 @ 09f59a03; web production: site 43fc050, dashboard 1a61614 (Pages-direct); this addendum deploys nothing to production (production touched: NO; staging preview alias r10a4 only).
+
+## S-PW-R10a-4-ACCEPT (S-PW-R10a-4 (+R1), D-SITE-1 marketing Home; Owner decision; W track, Web; 2026-11-27 01:00 (Europe/Berlin); recorded 2026-11-27T08:11:34.000Z by JF027-OPS-WEB-14 step 0)
+
+- Source: `C:/dev/jf-briefs/S-PW-R10a-4-ACCEPT.txt` (SHA-256 59E81A11D3DE25DE665C5BFB3A2B5029ECEF0F54CB62085C76F9AACBF8CAD030), verbatim:
+
+  > S-PW-R10a-4-ACCEPT — Owner acceptance of web packet S-PW-R10a-4 (+R1) (JF-CLOSE-027, Track W)
+  > Date: 2026-11-27 01:00 Europe/Berlin
+  > Accepted head: spw-web s-pw-r10a-4 @ 2083294 (= 1a61614 [S-PW-R10a-3-ACCEPT] + 4, web/ only, 16 files: site restructure per D-SITE-1 — hero + Üç şey yeter + Kendi etkinliğin + Anı duvarı + Join + Organizatörler + Kimler görsün + Hepsi bir arada + Nasıl çalışır + SSS; layout rules; 10 phone slots + wall grid + personal slot with build-time placeholders; hero video slot; STORE_LINKS_ENABLED (badges) and LAUNCH_45_LIVE ("Ocak'ta" badges on Join + Masraf paylaşımı) flags, both false; TR master copy word for word, DE/EN/ES complete)
+  > Basis: Owner copy approval on the r10a4 preview (4 languages) + REVIEW-172W PASS (P1 0 · P2 0 · P3 0 · P4 4): 48 headless renders (1280/390/360 × 4 languages × 2 themes) match the layout rules; H1 ≤ 3 lines desktop / ≤ 5 phone; no horizontal scroll at 360; _redirects and sitemap byte-identical to 1a61614; no tracking; slots shift nothing when files arrive; flags verified both ways; Lighthouse mobile 97/97/99 CLS 0, desktop 100; a11y: real elements, alt texts, keyboard accordion, contrast ≥ 4.95:1; tests 286/289 (3 env skips); leaks 0.
+  > Carried (P4): R172W-01 hero CTA keeps the site's existing per-language download label (fine); R172W-02 heading offset (fine); R172W-03 import-level failure on the predecessor (fine); R172W-04 light theme Anı duvarı card stays light (Owner: keep).
+  > Status: 2083294 is the public-site production head for OPS-WEB-14 (dashboard stays 1a61614). Screenshot files arrive with SCREENSHOTS-1 (rebuild + redeploy = OPS-WEB-15); STORE_LINKS_ENABLED flips at RELEASE-1 (10 Dec); LAUNCH_45_LIVE flips at RELEASE-2 (5 Jan).
+  > Ledger: the OPS-WEB-14 session records this acceptance (S-PW node S-PW-R10a-4-ACCEPT → OPS-WEB-14) append-only with before-copies; dry run on a copy; no push.
+  > PRODUCTION APPLIED through 218 @ 09f59a03; web production site 43fc050 → 2083294 after OPS-WEB-14; dashboard 1a61614.
+
+- Accepted Web head spw-web s-pw-r10a-4 `208329471a7dffbd682b4281a92e655b3ac4b80b` (= 1a61614 + 4 commits by git: 7a220fc, c84f927, ba1232b, 2083294; 0 merges; web/ only; supersedes the S-PW-R10a-3-ACCEPT head 1a61614 for the public site; the dashboard stays at 1a61614).
+- Review: REVIEW-172W PASS (P1 0 · P2 0 · P3 0 · P4 4); FINDINGS_172W.md 9DBFFB765A7A3E57BD860B22618ED2074750A02204A55F8607E4E1293CCA6B4F, SHA256_EVIDENCE.txt 371FCB99AFFFC4BED3FB39D7CD15E02AC2295516BC4A1F06575331B296F209F2, BRIDGE_REVIEW_172W.txt 6FE2BD480E9151D0D9A43BD7F015F18FE7C03335A5D3C95EABA2B9BC0F1143B6, VERDICT_R172W.json 0A811021F8EF6FA39C19323112A7971189B16F4AF289A15C614A1A5D2C213F20.
+- S-PW node -> ACCEPTED (Owner) · 2083294 (node +s-pw-r10a-4-accept), pointer -> OPS-WEB-14. G6, task statuses, track / global pointers unchanged. PRODUCTION APPLIED through 218 @ 09f59a03; web production site 43fc050 (82140b2e) until OPS-WEB-14 step 1, dashboard 1a61614 (26654339).
+
+## D-027-D23E (implementation note, not an Owner decision; D track; 2026-11-27T10:56:37.000Z)
+
+- Brief: C:/dev/jf-briefs/d23e.md (SHA-256 52CBC7E43C6651D99E25AA65F221FC18EC0753914F81FDAE9D37D063C8FD48D2). Heads: Mobile f2e2e5249b0daa0b062c10bd6100d644e129fda9, Platform 09f59a03c61e4c9a7250fbe58a6a1fc95ff68160. Branch d23e from 159e08d: 4 commits (f536805 / f23b723 / f2e2e52 OTA-OK, 6065839 NATIVE build-45 metadata; version 1.0.1, iOS 45 / Android 45, runtime 1.0.1 unchanged), not pushed.
+- Items (per TASK_RECORD; 219 list there):
+  - Item 1 P2 DONE [OTA-OK]: root = iOS expo-video generateThumbnailsAsync answers [] before the item loads -> no cover frame -> CoverStill #000 ground published as the poster; frames after readyToPlay + per-time retry, frameless still = placeholder, detail header D-VIDEO-COVER-2 (ready first frame / processing cover + İşleniyor / failed + Video kullanılamıyor); emulator: poster = blue first frame, 0 black hero frames at 30 fps
+  - Item 2 P2 DONE [OTA-OK] (freeze not reproduced on Android, OQ-D23E-1): upload progress throttled (whole percent, 250 ms), cover tab state chip + disabled Kareyi değiştir without the file, async extraction with İptal; cover tab drawn in 2.8 s while processing
+  - Item 3 P3 DONE [OTA-OK]: never an empty strip - spinner / strip / time slider with live preview
+  - Item 4 P2 DONE [OTA-OK]: create flow + Edit cover and poll-edit by useSafeAreaInsets (native SafeAreaView in the iOS full-screen modal); 3 fixed-64 tops and the preview close bounded by the inset; 16 modal routes audited; tall cutout 128 px -> header at 144
+  - R170R2-01 P3 DONE [OTA-OK]: other-device processing = wait copy + Tekrar kontrol et; re-upload secondary, Videoyu kaldır last; Yönet VIDEO_NOT_READY copy; rule unchanged
+  - R170R2-02 P3 DONE [OTA-OK]: strip re-pick / new cover pick clears step 4's failure
+  - Item 7 heat check PENDING: the Owner's TestFlight 44 observation not received; iOS profiling note prepared for a warm report
+- suite 1961/1961 (159e08d 1955); d23e.test.mjs 6 rows, fails-before 6/6 on 159e08d by AssertionError; tsc clean; eslint 0 errors; 4 commits (3 OTA-OK, 1 NATIVE version metadata); APK C:/jfb/apk_d23e_f2e2e52.apk a3ccf713.
+- staging artefacts of the test Host left (synthetic): Event d7d7f7ee (published, ready); drafts d42aadb8, 98b1597b - cleanup at the Owner choice.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d23e-20261127/TASK_RECORD_JF027_D23E.md (SHA-256 CEF20E12961C415E080704D192E6237DCD1FD360B83052E25BBEE05250143FD8). Production unchanged: 218 @ 09f59a03; d23e never targeted production (staging otzfwilsiqrvbpcyahuv + the emulator; app writes by the test Host only).
+
+## D-027-AUDIT-46 (audit note, not an Owner decision; X track; 2026-11-27T11:45:08.000Z)
+
+- Brief: C:/dev/jf-briefs/AUDIT-46.md (SHA-256 50186217147D635EDA61DCA0221DB333F16D1D4A979CCFDB8D3EF2D6E91DF1BD). Heads: Mobile f2e2e5249b0daa0b062c10bd6100d644e129fda9, Web 2083294 (dashboard 1a61614 contained), Platform 09f59a03c61e4c9a7250fbe58a6a1fc95ff68160. No code change; not committed; not pushed.
+- Findings (the Owner rules RULINGS-46, then the 219-A brief):
+  - AUD-1 P2 offline scan saved during a running sync is overwritten (gate-scan-read-d21.ts:41-58) - d24
+  - AUD-2 P2 offline scans re-decided at sync time against the current Event state; refusals leave the queue silently (sync_scans_v1, gate-scan-d21.ts:148) - 219 + d24
+  - AUD-3 P2 four client Event-state rules disagree; nothing writes live; mark-ended job absent on staging; ends_at NULL never ends - 219 + d24 / R11
+  - AUD-4 P2 "Kimler goersuen" audience written by up to six client table calls (draft-audience-d12.ts:21-56) - 219 + d24
+  - AUD-5 P2 business codes parsed from English messages; hard-coded status / type sets that 219 can break - 219 rule + d24 / R11
+  - AUD-6 P2 carried: reconcile + provider-delete outboxes have no consumer; recheck without a cap (VID6, HEAT-8) - 219
+  - AUD-7 P3 legacy gift claim screen calls transfer_gift_ticket_v2 (always DEPRECATED) - d24
+  - AUD-8 P3 publish not idempotent; mobile reads already-published as success, web as error - 219 + d24 / R11
+  - AUD-9 P3 web check-in bypasses the gate core (no gate policy, no gate_scans_v2 row) - 219 / R11b
+  - AUD-10 P3 rejected / cancelled requests keep their notification - 219
+  - AUD-11 P3 saved Events and suggestion dismissals device-only (server dismiss RPC unused) - 219 + d24
+  - AUD-12 P3 draft readiness computed per row on the phone; 218 get_my_events_readiness_v1 unused - d24
+  - AUD-13 P3 175 .catch(() => undefined) + 17 empty catch in mobile; three on state-bearing writes - d24
+  - AUD-14 P3 mobile people search = global unescaped ILIKE over all accounts; web exact handle - 219 + d24
+  - AUD-15 P3 gifts cannot be withdrawn (ALREADY_GIFTED forever); two gift models live - 219
+  - AUD-16 P3 server task limits 200 / 120 and lists need >= 1 item vs CENTER-SPEC 5.1 - 219
+  - AUD-17 P4 mobile wrappers for nine RPCs dropped by 216 (unimported, test-guarded) - d24
+  - AUD-18 P4 seat plan re-renders every second (plan.tsx:82) - d24
+  - AUD-19 P4 offline manifest staleness (accepted risk, documented)
+- Open questions:
+  - OQ-AUD46-1 build numbering: d23e took 45 for the 10 Dec release; the launch build with CENTER-SPEC + 219 is read as 46 (19 Dec Apple gate kept)
+  - OQ-AUD46-2 any-user task assignment: proposed as an invitation the assignee accepts (draft details only after acceptance)
+- Reports: PLATFORM_MAP.md (D861EDA295ADB9C5), CAPABILITY_MATRIX.md (F2D849D2B94570E6), STABILITY_FINDINGS.md (5A5E552EA8CD913B), GAP_MATRIX.md (39FBC3E703A58544), RUNBOOK_46.md (EDD1BC18B337B9CD), RECOMMENDATIONS.md (55C574FF1DCD40CA) in C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-46-20261127.
+- Production unchanged: 218 @ 09f59a03; staging at 218; web production site 2083294 / dashboard 1a61614; AUDIT-46 changed nothing (static reading of read-only clones; staging reads not run, DV-AUD46-1; production never contacted).
+
+## D-027-AUDIT-CREATE-1 (audit note, not an Owner decision; X track; 2026-11-27T16:12:21.000Z)
+
+- Brief: C:/dev/jf-briefs/AUDIT-CREATE-1.md (SHA-256 9DC526C99E8E67DE04F9AA6F93EDA83D1B085E701EBD14C79481B54EF49BD931). Heads: Mobile f2e2e5249b0daa0b062c10bd6100d644e129fda9, Web 208329471a7dffbd682b4281a92e655b3ac4b80b (dashboard 1a61614 contained), Platform 858752e414a69b8e4f69045477052fe37e857de1 (219a). No code change; not committed; not pushed.
+- Findings (the Owner reads OQ-AUDC-1..3, then the d24a / R11a briefs and the 219-B list):
+  - AUDC-1 P2 three publish rules (create flow CreateEventScreen.tsx:1166-1180 / Yonet prep-publish.v1.ts:19-48 / web webPublish.ts:24-29,76-83); server readiness checks no place, start, owner cover or video; VIDEO_NOT_READY frozen but never raised - 219-B + d24 + R11
+  - AUDC-2 P2 optional end invented: mobile start + 3 h (create-flow-d12.ts:148-158, basics-d18a.ts:29), web end required; CHECK events_times_required_when_not_draft -> the 6-hour rule never applies to a published Event - 219-B + d24 + R11
+  - AUDC-3 P2 mobile draft INSERT without a client id (CreateEventScreen.tsx:809); lost answer / 10 s leave timeout + device restore -> duplicate draft (web has a create key) - d24
+  - AUDC-4 P2 three draft shapes; device record lacks helpers, attendees-only address, member audience; step 1 cannot advance offline (create-d18a.ts:28-31) - d24 + R11
+  - AUDC-5 P3 one save = up to 8 sequential writes, definition result unchecked (CreateEventScreen.tsx:744-887) - 219-B save_event_draft_v1 + d24
+  - AUDC-6 P3 25 s publish timeout shows unreachable for a possibly published Event; video cover time written fire-and-forget (:1262, :1280) - d24
+  - AUDC-7 P3 two still pipelines: mobile screenshot JPEG q0.7 (posterSnapshot.ts:76-80), 720 px video thumbnails; web raw file any ratio (api.ts:1640-1686) - 219-B renditions + d24 + R11
+  - AUDC-8 P3 video upload only after a titled server draft, Pro only, non-resumable; kill restarts from 0 (CreateEventScreen.tsx:175, 969-979) - d24 + 219-B S-10
+  - AUDC-9 P3 orphans: Stream assets and poster objects of discarded / re-picked covers never deleted - 219-B
+  - AUDC-10 P3 client-only validation; generic refusal at f2e2e52 (R1 names reasons); codes keyed on English text until d24a / R11a - 219-A + d24 + R11
+  - AUDC-11 P3 four unchecked state-bearing writes (CreateEventScreen.tsx:827, 913, 1280; basics-edit.tsx:99) - d24
+  - AUDC-12 P4 two video contracts (80 MB / first frame vs 200 MB / 0.1 s) - d24 + R11
+  - AUDC-13 P4 no duplicate / repeat / template at create (R1 Kopyala only for cancelled) - d24 + R11 (+ 219-B copy_event_v1)
+- Open questions:
+  - OQ-AUDC-1 end rule: write start + 6 h now (QW-7) and relax the non-draft end CHECK in 219-B, or keep a stored end always
+  - OQ-AUDC-2 cover required to continue step 1 (today) or only to publish (QW-4)
+  - OQ-AUDC-3 a JoinFolk default backdrop the host may tap (E18): yes / no, and the look
+- Reports: CREATE_INVENTORY.md (1D42AD9F22AA3662), CREATE_ENGINE_FINDINGS.md (25F32531C77FEDD8), CREATE_LOOK.md (6E6F7F94C21848CF), CREATE_REFERENCE.md (CDF2BED2A1775748), CREATE_PROPOSAL.md (8FEAF7FE59BB3A6A), CREATE_QUICK_WINS.md (31644DCB2ECD26F3) in C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-create-20261128.
+- Production unchanged: 218 @ 09f59a03; staging at 218 (219-A on branch 219a); web production site 2083294 / dashboard 1a61614; AUDIT-CREATE-1 changed nothing (static reading of read-only clones; no staging read needed; no emulator; production never contacted).
+
+## D-027-AUDIT-RELICS-1 (audit note, not an Owner decision; X track; 2026-11-27T16:46:40.000Z)
+
+- Brief: C:/dev/jf-briefs/AUDIT-RELICS-1.md (SHA-256 37E3340F90378621ACD85D469C1B4B615BE01B0A0739659711C76ED9AE7A9A7B). Heads: Mobile 7f7b035ebddc0933fd8c601c725b8e2efc2dd0dd (d23e-R1 branch head; relic paths = f2e2e52), Web 208329471a7dffbd682b4281a92e655b3ac4b80b, Platform 858752e414a69b8e4f69045477052fe37e857de1 (219a). No code change; not committed; not pushed.
+- Findings (the Owner reads OQ-AUDR-1..4 and orders the staging read DIST-Q1..Q8; then the d24b / R11b briefs and the 219-B / 47 list):
+  - AUDR-1 P2 locked relics never show progress: server rule_signal names vs client signal keys (relics-d21.ts:96, 116-122) and v4 has no counts ([userId].tsx:79) - d24b
+  - AUDR-2 P2 tier / points-to-next / ring computed on the phone: pts = max(points, tier.min) -> "1300 to Legend" under a Sahne floor (relics-d21.ts:41-42); server to_next differs; header tier from v3 - d24b
+  - AUDR-3 P2 Legendary Host: user relic at >= 100 created Events incl. drafts (M149:738,751) vs Host badge at >= 100 completed Host Events (M216:3375-3391); mascot legendary_host has no art -> blank tile + date, first Vitrin slot - ruling + 219-B + d24b
+  - AUDR-4 P2 approved TR titles (D-RELIC-TITLES-TR-1) not read by mobile; region headings raw continent codes on mobile and web - d24b + R11b
+  - AUDR-5 P2 Vitrin device-local (AsyncStorage); set_relic_vitrin_v1 called by no client - d24b
+  - AUDR-6 P2 award rules in code (engine VALUES, 45-id ARRAY), the table rule columns read only for display; user-activated cities never carry a relic - 219-B / 47
+  - AUDR-7 P2 irregular award timing: ticket / RSVP attendance waits for a written end or the next act / own-profile open; no reconcile; earned_at = award time (216a backfilled 16 staging / 21 production rows) - 219-B
+  - AUDR-8 P2 points recomputed from current rows, not event-sourced: deletions lower total / ring (D-RELICS-1 0.3 says never) - 47 points_ledger
+  - AUDR-9 P3 inflation paths: wall photo counted twice (one half uncapped), uncapped follows / followers / comments received / personal-Event invites; relic thresholds count drafts and hidden media - 219-B
+  - AUDR-10 P3 three point systems on one phone (v4, v3 aura, client relic-point tiers) - d24b + ruling
+  - AUDR-11 P3 miras ribbon computed by the server, never drawn on mobile; its rule flags honest holders after an Event / photo deletion - 219-B + d24b
+  - AUDR-12 P3 city expansion: one toggle for all regions, every locked city listed under every region - d24b + R11b
+  - AUDR-13 P3 two visitor rules (mobile full collection via get_user_relics_public_v2 vs web Vitrin only, D-RELICS-VISITOR-1) - ruling + d24b
+  - AUDR-14 P3 own-profile open awards (sync_my_relics_v2, a read that writes) without a notification row - keep until the reconcile job, then drop
+  - AUDR-15 P4 catalogue in 7 copies; 112 unused mascot arts bundled - 47
+  - AUDR-16 P4 relic_earned stored TR text "Yeni rozet" (push carries it) - 219-B
+- Open questions:
+  - OQ-AUDR-1 Legendary Host: one rule (100 completed Host Events, personal rows kept as miras) / keep both / drop the personal relic; art now (ops) or glyph until 47
+  - OQ-AUDR-2 relic points feed the ring or stay decorative (then removed from every screen)
+  - OQ-AUDR-3 mobile visitors: Vitrin only (as web, D-RELICS-VISITOR-1) or the full collection for friends
+  - OQ-AUDR-4 a floor-raised person: the floor tier with to_next from the floor's top (today's server) or the points tier (D-RELIC-RING-1)
+- Deviations:
+  - DV-AUDR-1 staging reads NOT RUN: the permission layer refused access to the staging secret (as AUDIT-46 DV-AUD46-1); not worked around. RELICS_DISTRIBUTION gives the record counts (OPS-216 / OPS-PROD-1 v2 216a logs, INV-RELICS-1, d23d-R1 device dump) and scripts/distribution_readonly.sql (read-only, aggregates only) for DIST-Q1..Q8
+  - DV-AUDR-2 mobile audited at the d23e-R1 branch head 7f7b035 (no D-23e-R1-ACCEPT in jf-briefs); git diff f2e2e52..7f7b035 touches no relic path, so every finding holds at f2e2e52 too
+  - DV-AUDR-3 the review account award rows were not read (DV-AUDR-1); DIST-Q8 reports them as one row of counts
+  - DV-AUDR-4 no emulator run ("emulator free" not given; no finding needed one); the Owner observations are explained from code and the d23d-R1 device dump
+- Reports: RELICS_CATALOGUE.md (ADDD686086F0CCDA), RELICS_ENGINE.md (313AA6CBDE7F4F1F), RELICS_DISTRIBUTION.md (53BD067B620A06D3), RELICS_SURFACES.md (C7CB1F095F1FB243), RELICS_PROPOSAL.md (41B11E4A20DEB88E) in C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-relics-20261128.
+- Production unchanged: 218 @ 09f59a03; staging at 218 (219-A on branch 219a); web production site 2083294 / dashboard 1a61614; AUDIT-RELICS-1 changed nothing (static reading of read-only clones; staging reads not run - the secret was refused by the permission layer; no emulator; production never contacted).
+
+## D-027-AUDIT-RELICS-1 - addendum 1 (audit note; X track; 2026-11-27T17:11:35.000Z)
+
+- ADDENDUM 1: the staging reads ran 2026-11-27T17:07:14Z (18:07 Europe/Berlin) on the Owner's instruction - scripts/distribution_readonly.sql (Q3 with the 216a apply-instant class; the review account resolved inside the transaction) + one follow-up catalogue / wall read, as postgres in a READ ONLY transaction (rolled back), URL from staging.env never printed and checked to be the staging ref; production never contacted. Counts in RELICS_DISTRIBUTION.md: staging (78 profiles, 20 holders, 84 rows): missing 3 (relic_city_berlin 2 - city relics never backfilled; relic_first_step 1 - lazy award), extra 1 (relic_photo_hunter, photos deleted), outside catalogue 0; dates: 37 client-chosen (2026-03/04), 16 at the 216a instant, 31 write-time, 0 future; Jul 1 2026 = one relic_legendary_host row written 2026-06-30 22:14Z by a pre-148 app on a profile open (confirmed); EU = 18 city relics (16 + Istanbul, Izmir; Ankara, Antalya in AS: Turkey split) -> "17 more cities" correct; Legendary Host 2 holders / 0 Host badges; 4 of 76 floor-raised, no Sahne floor on staging; review-account candidate (id prefix / "review" handle) 1, 0 relics. DV-AUDR-1 CLOSED.
+- Files: RELICS_DISTRIBUTION.md (F4BFE64A49E11914), out/distribution_staging.txt (C13D564754857331), out/distribution_staging_q5b_q2b.txt (B363EC71969ED93F), scripts/distribution_readonly.sql (5A6332AD16359BA5), BRIDGE_AUDIT_RELICS.txt (B13AAB64C1A5F3AC), SHA256_EVIDENCE.txt (2E3AF1FA3003B1E0).
+
+## D-027-D23E-R1 (implementation note, not an Owner decision; D track; 2026-11-27T17:18:47.000Z)
+
+- Brief: C:/dev/jf-briefs/d23e-R1.md (SHA-256 84FADC0D485B270A1DB1CB0264387D56BAD64D49FE8EEFA4C46214D9A3770037). Heads: Mobile bd231579ba8bb1fac3d26bf9ff837582ac3f33ef, Platform 09f59a03c61e4c9a7250fbe58a6a1fc95ff68160. Branch d23e from f2e2e52: 4 commits (32dd3d4 REPAIRS, b5da819 TESTS, 7f7b035 ITEM9+DEVICE-FIX, bd23157 DEVICE-FIX-3), all OTA-OK; 52 files, +1405 / -111; no dependency / native / config change; runtime 1.0.1 unchanged; not pushed.
+- Items (per TASK_RECORD; 219 list there):
+  - Item 1 DONE [OTA-OK]: reproduced (REVIEW-173 draft 39e6cd3e refused by the create flow's own firstInvalidStep, published by Yonet with no place / a past start); one rule publishVerdict (cover, place, start, draftVideoVerdict) on both entry points; device: both refuse the no-place draft by name, 0 publish calls
+  - Item 2 DONE [OTA-OK]: every refusal named (events:d23er1.block.*, the existing server map, unknown = Yayinlanamadi (CODE); save / session / throw carry their code); COPY_TABLE_R1.md
+  - Item 3 DONE [OTA-OK]: poster-size cover frame (the poster was captured from the 720 px candidate), Stream first frame at display size, the detail re-reads a processing video; D-FRAME-PROOF-1: header sharp while processing and after the ready poll (no blurred frame); Owner blur answer not received (OQ-D23ER1-3)
+  - Item 4 DONE [OTA-OK]: frames sequential, <= 240 px, 4 s each -> slider, first frame first; poster frame after the strip with its own 10 s bound; JS-thread watchdog JS_THREAD_STALL (logged a 5.4 s stall at the pick on Android); first tile 0.4 s vs the base 10.6 s
+  - Item 5 DONE [OTA-OK]: cancelled Event panel (why, Iptal edildi · date, reason, Kopyala new draft without media, Cope tasi 'yakinda'), never Yayinla; 219-A cancelled/ended -> trash (trash_draft_event_v2 STATUS_LOCKED)
+  - Item 6 DONE [OTA-OK]: stable image sources / style boxes (iOS expo-image reload per prop update) + ImageLoadingFrame memory cache; HEAT_R1: Glide decodes 1211 -> 410 in 10 min, Android CPU unchanged (7.6 -> 8.3 %); iOS on TestFlight
+  - Item 7 DONE [OTA-OK] (R173-01): process-wide in-flight upload registry; Yonet > Kapak mid-upload = 'Video yukleniyor %43', never 'yuklenemedi · yeniden sec'; Yonet > Yayinla = 'Video hala yukleniyor (%n)'
+  - Item 8 (addendum) DONE [OTA-OK]: staging had 74 unattributed Host go-live reminders counted by get_my_notification_counts_v2 (the app-icon badge) while the list was empty; every badge = the list's visible unread (one source), refreshed on foreground / list open / dismissal, cleared on sign-out; device proofs; 219-B host_id on Host notifications
+  - Item 9 (addendum, D-COVER-ASPECT-1) DONE [OTA-OK]: the create preview / Yonet > Kapak fill the 4:5 box (contentFit cover); 9:16 and 16:9 clips: 0 black columns
+- suite 1971/1971 (f2e2e52 1961); d23er1.test.mjs 10 rows, fails-before 10/10 on f2e2e52 by AssertionError (run twice); tsc clean; eslint 0 errors; 4 commits all OTA-OK (native surface none); APK apk_d23er1_bd23157.apk 6ca23511.
+- staging artefacts of the test Host (synthetic): Events 17be99ff, b5f53da0, a09ba476, 3f170799 (published) and REVIEW-173's 39e6cd3e (now published); drafts 7411b2c5, 3a3d7852, 7d07f763, 4d17b9ac, d937864e; one read reminder notification - cleanup at the Owner choice.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d23e-r1-20261127/RECORD_d23e_R1.md (SHA-256 0B7959336BF0611E9F82B856D05A37F406D553377B128AA3EFF1FE148207EC9A). Production unchanged: 218 @ 09f59a03; d23e-R1 never targeted production (staging otzfwilsiqrvbpcyahuv + the emulator; app writes by the test Host only).
+
+## D-027-S-PW-R10A-5 (implementation note, not an Owner decision; W track; 2026-11-27T18:10:13.000Z)
+
+- Web spw-web branch r10a-5 338a7cd8685edac4c00820b9ac0722dcb3f1a13d = 2083294 + 3 commits (338a7cd, da5e127, 4bd12b8); not pushed.
+- 338a7cd (2083294 + 3: 4bd12b8 FLAGS, da5e127 BADGE-POSITION, 338a7cd LOGIN-CLS): (1) dashboard login h1 "JoinFolk'a giriş yap" + sub "Etkinliklerin, biletlerin ve ekibin — telefondaki hesabınla." (EN / DE / ES in the i18n files; button keeps "Giriş yap"; two lines reserved under 480 px so the font swap shifts nothing); (2) web/FLAGS.md for STORE_LINKS_ENABLED (RELEASE-1) and LAUNCH_45_LIVE (RELEASE-2) + spwr10a5-flags FLAGS-1..7 (both states rendered, the one-line flip rendered), the false-only pins in 7 web test files made flag-aware: flip simulation as is / STORE true / LAUNCH true / both true = 293 / 291 / 0 fail / 2 skipped each; (3) /download: APP_STORE_URL / PLAY_URL, two fixed 220 x 66 boxes in both states (true = store links, false = "Yakında", no link), the separate TestFlight line removed so the boxes keep position (headless 52 / 52 at 1280 / 390 / 360 x 4 languages); (4) web/SCREENSHOTS_SLOTS.md (11 slots x 4 languages). Clone web 296 / 295 / 0 / 1; dashboard node 699 / 0, vitest 1717 / 0 / 11; Lighthouse (5 interleaved, base 2083294) /download mobile 87 -> 85, desktop 100 -> 99, /login 55 -> 55 / 77 -> 77, CLS no increase, badge toggle CLS 0.
+- S-PW pointer OPS-WEB-15 / RELEASE-1 -> REVIEW-R11a (one review for R10a-5 + R11a).
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r10a-5-20261128/RECORD_R10a_5.md (SHA-256 D3D94598DCF10B94A3706AC0DF4D4BBC0EB63B82CE48BEE00BE49F03C4B99233). PRODUCTION APPLIED through 218 @ 09f59a03; web production: site 2083294, dashboard 1a61614 (Pages-direct); this packet deploys nothing (production touched: NO; no staging deploy either: local builds only).
+
+## D-R11A-SCOPE-1 (Owner, 2026-11-27; W track; answers in the S-PW-R11a session to the brief-vs-DASHBOARD-SPEC-1 questions; recorded at 2026-11-27T21:21:20.000Z, verbatim)
+
+> Sidebar (question in session): "Both, by workspace"; then: "Option 3: host/venue workspace = DASHBOARD-SPEC-1 §1 sidebar (D-DASH-SIDEBAR-1); personal workspace = the brief's Join-rail list (§5)."
+> Event tabs (question in session): "Spec §3 (Recommended)" (five tabs, the Paylaş tab removed; share row in Genel; audience in İçerik)
+> Measurements (question in session): "Wait for device phase" (D-MACHINE-IDLE-4)
+
+## D-027-S-PW-R11A (implementation note, not an Owner decision; W track; 2026-11-27T21:21:20.000Z)
+
+- Web spw-web branch r11a 5c61e858389ec4cfe8bb4a27da3fc8120361849e = 338a7cd + 9 commits (aa91b67, 2a61417, 60ca864, 7d066ac, 842f136, 0f8709e, 219027b, 38848d3, 5c61e85); not pushed.
+- 9 commits on r11a (338a7cd + 9; commit 9 = the CLS / one-screen fixes the measurement walk found): item 6 lib/errors.ts (79 frozen codes x tr / de / en (+ es), jf_code carrier in rpc-error, English matching removed) + the typed 219-A client (src/config.ts SERVER_219A = false, TODO(219A) 218 paths); item 1 Host menu Etkinlikler · Ekip · Üyeler · Mesajlar · Ayarlar, display_state pills, header search input + bell (mobile Host-shell rule), personal Join rail gated on the hub can_edit; items 2-3 all-user team search (search_users_v2) + invitation, editable template lists (219-A upsert / delete, else 218 list RPCs; 40 / 80); item 4 five tabs (no Paylaş), compact Genel / İçerik, set_event_audience_v3, D-TRASH-1 actions from the flags, named publish refusals (mobile table via the byte-identical lib/mobile-port); item 5 language + danger zone (release preview); item 7 web gate = mobile publishVerdict incl. VIDEO_NOT_READY, title 80, end +6 h (end_set=false), description, copy, 4:5; site nav Giriş yap, hero badge boxes 160 x 48 both states, no TestFlight line. Gate: dashboard tsc 0, node 693 / 1 env-gated, vitest 1778 / 11 skipped; web tsc 0, 299 / 297 / 0 / 2; measured on local staging builds (brotli, test Host signed in; production hosts blocked, 0 hits): Lighthouse desktop /host/events 10 runs head 92 / LCP 1750 ms / TBT 13 ms / CLS 0.0006 (D-LIGHTHOUSE-3 absolute PASS; base 338a7cd 93 / 1542 / 15 / 0.0006), Event page 5 runs head 93 vs base 92 (Delta +1); tab switches CLS 0 on every tab in two rounds (base 0.0629); Genel 752 px and Icerik 784 px of 800 at 1280 x 800; 32 redacted screenshots.
+- dashboard/src/config.ts SERVER_219A = false; the R11a dashboard ships only with OPS-WEB-16 after OPS-PROD-219 (dashboard/FLAGS.md). Pointer REVIEW-R11a unchanged.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r11a-20261128/RECORD_R11a.md (SHA-256 F1B43AEC8DF926C94A5F9861A4D257EFB258ABF902B74DA9D9BB742C53192403). PRODUCTION APPLIED through 218 @ 09f59a03; staging at 218 (219-A pending); web production site 2083294 / dashboard 1a61614 (Pages-direct); this packet deploys nothing (production touched: NO).
+
+## D-027-D23E-R2 (implementation note, not an Owner decision; D track; 2026-11-27T22:28:59.000Z)
+
+- Brief: C:/dev/jf-briefs/d23e-R2.md (SHA-256 21FE43AAE2862041A543B699F34BE089F63DE24E14955383AA347B6BEFC91AA7). Heads: Mobile 6c7b02ee6f5bad8faa9dd8834dd30ed1485db888, Platform 09f59a03c61e4c9a7250fbe58a6a1fc95ff68160. Branch d23e from bd23157: 2 commits (27ef663 REPAIRS, 6c7b02e TESTS), both OTA-OK; 34 files, +494 / -77; no dependency / native / config change; runtime 1.0.1 unchanged; not pushed.
+- Items (per TASK_RECORD; 219 list there):
+  - R173R1-01 P1 DONE [OTA-OK]: the create flow's Yayinla runs publishVerdict only (firstInvalidStep removed from the publish path); the step rules are the rule's (fields -> stepErrors forPublish, named codes, the step's copy); Yonet passes the stored draft's step model (storedPublishFields); D-END-1 end > start, the +1 h minimum deleted (create, Yonet basics editor, sessions, err_end_min removed); emulator matrix 9 rows (REVIEW-173-R1's six + this phone + end = start + 30 min + end <= start): identical verdicts on both entries, 0 publish calls on every refusal
+  - R173R1-02 P3 DONE [OTA-OK]: JS_THREAD_STALL written only with the diagnostics flag (default off; __DEV__ or Ayarlar > Ayrintili gunluk); the ping clock pauses on AppState / around the system picker; device 13 -> 13 -> 13 rows over four 8-9 s picker holds (flag off and on); the 11 staging rows are picker artefacts; d23f carries nothing from the 5.4 s lead
+  - R173R1-03 P3 DONE [OTA-OK]: Kopyala opens step 2 with the date / start / end empty (proof screenshot)
+  - R173R1-04 P3 DONE [OTA-OK]: the cancelled panel's note and the record point to D-TRASH-1 / trash_event_v1 (219-A)
+- suite 1977/1977 (bd23157 1971); d23er2.test.mjs 6 rows, fails-before 6/6 on bd23157 by AssertionError (run twice); tsc clean; eslint 0 errors; 2 commits both OTA-OK (native surface none); APK apk_d23er2_6c7b02e.apk a2bd1430.
+- staging artefacts of the test Host (synthetic): published d937864e, 7411b2c5, a3c39ea1, beb8ca00, dce4c59e, da37eec1, 7e97946d, 7634ebd0; drafts 3fd562f7 (REVIEW-173's), b1cd543a, 6b75e5c1, d2a83966, cea8b792, 04b401f7 - cleanup at the Owner choice.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d23e-r2-20261128/RECORD_d23e_R2.md (SHA-256 C7D4BD4E88E535F0F883FFE4B656E431C6994052BF8D990E07675F7D09555CF9). Production unchanged: 218 @ 09f59a03; d23e-R2 never targeted production (staging otzfwilsiqrvbpcyahuv + the emulator; app writes by the test Host only).
+
+## D-027-S-PW-R11A-R1 (implementation note, not an Owner decision; W track; 2026-11-28T01:05:24.000Z)
+
+- Web spw-web branch r11a e473ba9854a565363fdd15466119f0d1e51f1d30 = 5c61e85 + 4 commits (41134c0, 167f8f6, b2cb5d1, e473ba9); not pushed.
+- 4 commits on r11a (5c61e85 + 4): 41134c0 bell badge = the unread rows the list draws (bellListRows, cap 30; open clears: hidden while open, the shown rows marked read) [R11A-01]; 167f8f6 publishVerdict + its closed import graph copied byte for byte from d12-mobile 6c7b02ee6f5bad8faa9dd8834dd30ed1485db888 (publish-rule-d23er1.ts a2fbaabaf7bac769c5bd37d1c7119bb2d852f683018ca86ba223a3bbe7cf14fc, upload-state-d23dr1.ts 4698ea17... unchanged, create-flow-d12.ts 30a4c7f7..., place-d18a.ts 1ae64ce8...), EV-5 pins fixed sha256 literals, no mobile-tree read; the web passes no `fields` (OQ-R11AR1-1) [R11A-03]; b2cb5d1 create subtitle x4 [R11A-04]; e473ba9 /download .entry__badge-store 800 (no 700 file) + Brand comment [R11A-09, R11A-08]. Walk masks address / postcode / city / phone; 6 settings shots retaken, R11a manifest re-hashed (2 lines changed). Gate: dashboard tsc 0, node 693 / 1 env-gated, vitest 1786 / 11 skipped; web tsc 0, 301 / 299 / 0 / 2; the 11 new rows fail at 5c61e85; measured after "emulator free": /download mobile perf 85 -> 87, LCP 3663 -> 3370 ms (the 700 font file gone), desktop 99 -> 99, CLS 0, D-LIGHTHOUSE-3 PASS vs 338a7cd; 6 settings shots retaken masked (13/14/15 x 1280/390, check hits 0), R11a manifest re-hashed.
+- Machine gate (D-MACHINE-IDLE-4): Machine gate (question in session, 2026-11-28): "Not yet — wait" -> then (Owner message): "emulator free". S-PW pointer S-PW-R11a-R1 -> REVIEW-R11a-R1.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r11a-r1-20261128/RECORD_R11a_R1.md (SHA-256 6C3B8A2780DEE05877D3586B440A654FCDA7C9AF0DA88B8806B6DE752544B1C1). PRODUCTION APPLIED through 218 @ 09f59a03; staging at 218 (219-A on branch 219a, not applied); web production site 2083294 / dashboard 1a61614; this packet deploys nothing (production touched: NO).
 
 ## D-027-AUDIT-VENUE-1 (audit note, not an Owner decision; X track; 2026-11-28T02:00:06.000Z)
 
@@ -11278,6 +12135,25 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
   - DV-AUDV-4 ledger script ported from audit-relics-20261128 scripts/ledger_auditrelics1.py (same guards); dry run on a copy of the live ledger first
 - Reports: VENUE_MAP.md (9952438AE93CFC63), RESERVATION_FINDINGS.md (094A54761B206A32), LAYOUT_EDITOR_SEMI_PRO.md (771981D2972DC31A), RESERVATION_QR.md (A7212AD5BE7E836B), VENUE_RAILS.md (D70462BA519B97E6), VENUE_PROPOSAL.md (067C4DA7A76D3613), BRIDGE_AUDIT_VENUE.txt (432048F211DA1B8B) in C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-20261128.
 - Production unchanged: 218 @ 09f59a03; staging 218 -> 219-A (apply in progress); web production site 2083294 (-> e473ba9 by OPS-WEB-15) / dashboard 1a61614; AUDIT-VENUE-1 changed nothing (static reading of read-only clones; no staging read, no counts taken; no emulator; production never contacted).
+
+## S-PW-R11a-ACCEPT (S-PW-R10a-5 + S-PW-R11a (+R1); Owner decision; W track, Web; 2026-11-28 02:30 (Europe/Berlin); recorded 2026-11-28T02:04:54.000Z by JF027-OPS-WEB-15)
+
+- Source: `C:/dev/jf-briefs/S-PW-R11a-ACCEPT.txt` (SHA-256 285B75A7A0C12CB450F74FF25BB054626815ECC3BE077126A5EA209A1765761E), verbatim:
+
+  > S-PW-R11a-ACCEPT — Owner acceptance of web packets S-PW-R10a-5 + S-PW-R11a (+R1) (JF-CLOSE-027, Track W)
+  > Date: 2026-11-28 02:30 Europe/Berlin
+  > Accepted head: spw-web r11a @ e473ba9 (= 2083294 [S-PW-R10a-4-ACCEPT] + R10a-5 3 + R11a 9 + R11a-R1 4; not pushed)
+  > Basis: REVIEW-R11a REPAIR_REQUIRED (P1 PII shot, P2 badge rule, P3 port pin, P3 copy) → S-PW-R11a-R1 → REVIEW-R11a-R1 PASS (P1 0 · P2 0 · P3 1 · P4 1): badge counts list-visible unread only; retaken shots masked (address/postcode/city/phone), 0 copies of the old shots; publish rule byte-identical to d12-mobile@6c7b02e with a fixed-hash pin test that fails on drift without the mobile folder; subtitle in 4 languages; /download weight-700 font request gone (mobile 85 → 87, LCP back to the 2083294 figure); SERVER_219A=false; routing/auth/dependencies untouched; Lighthouse within D-LIGHTHOUSE-3; CLS 0 on tabs and flag flips; Genel/İçerik ≤ 800 px; 390 px clean.
+  > Ships now (OPS-WEB-15, site project only): login heading/sub (4 languages), nav "Giriş yap", hero badges fixed 160×48, /download badge boxes same size both states, web/FLAGS.md + flip tests, web/SCREENSHOTS_SLOTS.md; flags unchanged (STORE_LINKS_ENABLED=false, LAUNCH_45_LIVE=false).
+  > Ships later (OPS-WEB-16, after OPS-PROD-219 and R11b): the dashboard (sidebar/tabs/Ekip/templates/settings/error map/create alignment) with SERVER_219A=true.
+  > Carried → S-PW-R11b (blocking OPS-WEB-16): OQ-R11AR1-1 the web publish gate must feed the ported rule's title/date/end checks; R11AR1-01 walk-script labels for EN/DE/ES + test row; R11AR1-02 rendered-behaviour test for badge clearing; R11A-05/-06/-07/-10 notes; /host/events LCP 1980 ms watch.
+  > Process: D-STAGING-TESTHOST-1 — the staging test Host is the Owner's personal account; before the next web packet that screenshots account pages, the Owner creates a synthetic staging Host (fake name/photo/address) and the briefs name it; until then the masking walk is mandatory.
+  > Ledger: the OPS-WEB-15 session records this acceptance (W node S-PW-R11a-ACCEPT → OPS-WEB-15) append-only with before-copies; dry run on a copy; no push.
+  > PRODUCTION APPLIED through 218 @ 09f59a03; staging at 218 (219-A apply in progress on staging); web production site 2083294 / dashboard 1a61614.
+
+- Accepted Web head spw-web r11a `e473ba9854a565363fdd15466119f0d1e51f1d30` (= 2083294 + 16 commits by git; 0 merges; web/ 20 files, dashboard/ 109 files). The site part ships with OPS-WEB-15 (site project only); the dashboard part with OPS-WEB-16.
+- Review: REVIEW-R11a-R1 PASS (P1 0 · P2 0 · P3 1 · P4 1); FINDINGS_R11A_R1.md BB1366713641B7BB973458CD6DFC9D8BB971314766E9BC39EA0877FCA876E28D, SHA256_EVIDENCE.txt 7BB419FB1740AFF3B9C47C0D080CB3459FB2B11A89D722D459A7CCE45DBE9C7D, BRIDGE_REVIEW_R11A_R1.txt 25B27CBA15114ED429A3F2F044AEDE942EB2EE61F965197BB62C722FE18B5DC2, VERDICT_R11A_R1.json 09F4CBCFACF19E51941CCC5B3B6A7BB58032AE50466C28325AC9CAB3C0C9DAAF.
+- S-PW node -> ACCEPTED (Owner) · e473ba9 (node +s-pw-r11a-accept), pointer -> OPS-WEB-15. G6, task statuses, track / global pointers unchanged. PRODUCTION APPLIED through 218 @ 09f59a03; staging 219-A apply in progress; web production site 2083294 (f9fda39b) until OPS-WEB-15, dashboard 1a61614 (26654339).
 
 ## D-027-AUDIT-VENUE-1B (audit note, not an Owner decision; X track; 2026-11-28T10:41:53.000Z)
 
@@ -11337,3 +12213,98 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
   - DV-AUDI2-4 ledger script ported from audit-venue-1b-20261128 scripts/ledger_auditvenue1b.py (same guards); dry run on a copy of the live ledger first; the bridge records the ledger plan, the write results are in LEDGER_RESULT.txt
 - Reports: IDEAS_ASSESSMENT.md (5846C6C4763E762D), CONCEPT_EVENT_IDEA_CARDS.md (B7EE1EAF2FBD6AFB), CONCEPT_MENUS_PREORDER.md (314C80E77C8C5309), PERSONA_MODEL.md (D1F6A87D3E7CBC47), BRIDGE_AUDIT_IDEAS_2.txt (9D58097AE288EDB3) in C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-ideas-2-20261128.
 - Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14; web production site e473ba9 / dashboard 1a61614; AUDIT-IDEAS-2 changed nothing (static reading of read-only clones + public desk research; no staging read; no emulator; production never contacted).
+
+## D-027-D23E-R3 (implementation note, not an Owner decision; D track; 2026-11-28T11:33:20.000Z)
+
+- Brief: C:/dev/jf-briefs/d23e-R3.md (SHA-256 32013FF67EC2F760408E0B1AB3B77C32F487A4E5E402B300CBF06FCEE27D6DF9). Heads: Mobile 22173b0c4db0aed5d5fa45a1d60ed1c575368cb5, Platform 09f59a03c61e4c9a7250fbe58a6a1fc95ff68160. Branch d23e from 00d8f06: 6 commits (4640fdf REPAIRS, 7684b06 TESTS, 54e28af / 019c76c / b465b04 / 22173b0 DEVICE-FIX-1..4), all OTA-OK; 31 files, +591 / -50; no dependency / native / config change; runtime 1.0.1 unchanged; not pushed.
+- Items (per TASK_RECORD; 219 list there):
+  - Item 1 P1 DONE [OTA-OK]: root (device-confirmed on 6c7b02e) = Kaldir was screen-only (CoverMediaStep:174) and the new pick took the server video A as B (createFlowUploadPlan use_server with this device completed record + server ready); still replaced but a ready video draws its own first frame + the launch kept A playback URL. Now the server video is removed first unless it IS the file on screen (lib/cover-replace-d23er3), checked; playback URL / status dropped; AUDC-11 writes checked, failures named Kapak kaydedilemedi (KOD). Proof: video A->B and photo A->B on detail / feed / Kesfet, same launch, og:image v2 -> v4, A Stream asset rows gone
+  - Item 2 P2 DONE [OTA-OK]: ONE selector lib/video-readiness-d23er3 (newest read of the process; same video forward-only) for feed / Kesfet cards, video states, reels items, detail; mounted cards of the focused surface poll processing (5 s / 10 s; foreground re-read); React Compiler memo fix (DEVICE-FIX-4). Proof: feed card left Hazirlaniyor 3.8 s after the server ready, Kesfet drew ready on first draw
+  - Item 3 P3 DONE [OTA-OK]: D-YONET-HEADER-1 ModalHeader icons (x / check, 44 dp, labelled, centred title) on cover / basics / content / join limit; x with changes -> the shared leave sheet (cover editor, join limit). Proof at 390 dp with a long title
+  - Item 4 regression spot-check clean: publish rule 3 rows, named refusals, badge 0, cover fill 0 black columns, cold-open first frame no black
+- suite 1983/1983 (00d8f06 1977); d23er3.test.mjs 6 rows, fails-before 6/6 on 00d8f06 by AssertionError (run twice); tsc clean; eslint 0 errors (121 vs 119 warnings, 2 intended exhaustive-deps); 6 commits all OTA-OK (native surface none); APK apk_d23er3_22173b0.apk da1537d5; leaks / PII 0.
+- staging artefacts of the test Host (synthetic): published 3f280221, ef818b7b, c7bee025, d8c82ff7, 8c8ad903, bdd8d404, 386d57c8, a1be442a, a3fd29f4; draft 961d1fb6 - cleanup at the Owner choice.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d23e-r3-20261128/RECORD_d23e_R3.md (SHA-256 B62BD28BAF2A21DFA664101CD42F4D169192AAD9B4566F717C4184680CA5AE15). Production unchanged: 218 @ 09f59a03; d23e-R3 never targeted production (staging otzfwilsiqrvbpcyahuv + the emulator; app writes by the test Host only).
+
+## D-027-D23E-R4 (implementation note, not an Owner decision; D track; 2026-11-28T14:51:25.000Z)
+
+- Brief: C:/dev/jf-briefs/d23e-R4.md (SHA-256 BE4F46BBDC19CBA038DEB916FBD405229BEA5379A262127D8EAE4F47117A796C). Heads: Mobile 86c152375b632fc601cf2ec1f556a0173099403e, Platform 09f59a03c61e4c9a7250fbe58a6a1fc95ff68160. 2 commits on d23e (d2227e6 REPAIRS, 86c1523 TESTS), 18 files +405 / -41, new lib/video-replace-d23er4.ts; OTA only, no dependency / native change.
+- Items (per TASK_RECORD; 219 list there):
+  - Item 1 (R173R3-01 P1) DONE [OTA-OK]: readServerVideoStatus is a tri-state none / video / unknown (lib/video-replace-d23er4 serverVideoReadOf; 404 VIDEO_NOT_FOUND_OR_UNAUTHORIZED or a deleted row = none, checked live; no answer / 401 / 5xx / unknown body = unknown); the replace path refuses unknown with Kapak kaydedilemedi (VIDEO_STATUS_UNAVAILABLE) - baglantiyi kontrol et (4 locales)
+  - Item 2 DONE [OTA-OK]: the picked file becomes this session's upload only in onCreated (create_upload answered, the device record holds the provider uid), after the old asset's checked delete or a server none; until then the record says pending_replace and createFlowUploadPlan / coverPlan never take a server ready video as the upload
+  - Item 3 DONE [OTA-OK]: the cover editor's check waits for upload created before the still (awaitVideoCreated, a failed step re-run once); a failure is named and the editor stays; x -> leave sheet Kapak degisikligi kaydedilmedi - vazgec? (Vazgec ve cik clears the pending record)
+  - Item 4: d23er4.test.mjs 5 rows (read fails then ready, delete fails, upload create fails, offline pick then online check, create-flow plan); emulator: the review's sequence (unpublish, Kaldir, airplane, pick B, check offline named + stays, leave sheet, online check, republish) -> detail / Kesfet B, 0 captures of A, A's asset 404, og:image v14 -> v16; normal runs video->video, video->photo, photo->photo pass (old assets 404, og:image v18 / v20 / v22)
+  - Item 5 carry-over: drafts 63d72a5f (ready video) and 77bc67cd (timing) publishable for the feed-card timing check; 961d1fb6 for the 390 dp long-title headers; publish matrix / 30-min end / watchdog files not in the diff; R173R3-02 left for d24a
+- suite 1988/1988 (22173b0 1983); d23er4.test.mjs 5 rows, fails-before 5/5 on 22173b0 by AssertionError (run twice); tsc clean; eslint 0 errors 0 warnings on the 7 changed files; 2 commits both OTA-OK (native surface none); APK apk_d23er4_86c1523.apk 78264eb4; leaks / PII 0.
+- staging artefacts of the test Host (synthetic): published afe60fdc (photo A); drafts 63d72a5f, 77bc67cd (item 5); Stream assets 8226a2a6 / c527115b / c9a003c7 deleted by the runs; R3 artefacts as listed in RECORD_d23e_R3 - cleanup at the Owner choice.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d23e-r4-20261128/RECORD_d23e_R4.md (SHA-256 4B3315519FFAADB28CBE6D0AA44440F0CF52DEAE27D3A0DDF49443DFC552A58E). Production unchanged: 218 @ 09f59a03; d23e-R4 never targeted production (staging otzfwilsiqrvbpcyahuv + the emulator; app writes by the test Host only).
+
+## D-SUBMIT47-ANSWERS (Owner, 2026-11-28, during SUBMIT-47; D track; recorded 2026-11-28T17:58:02.000Z by JF027-SUBMIT-47)
+
+- Brief: C:/dev/jf-briefs/submit-47.md (SHA-256 94FB4B620E96EE2F65F8888097F8ABB0A23362667A39FB352258CCE6E44ABC83).
+- The Owner's answers (verbatim log C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/submit-47-20261128/logs/owner_answers.log, SHA-256 E9C7585FC155D01A1E87649DDA633F6A951129BFBA4F3F8C4A81C74CFB8A3A6F; no credentials, no e-mail addresses; placeholder lines of messages 1-2 superseded by messages 2-3):
+
+  - === Owner message 1 — received 2026-11-28T17:51:36Z — verbatim; contains unfilled template placeholders (<…>), NOT recorded as answers ===
+  - 0. TestFlight 47: 12c4f266 succeeded; checks (1)(2)(3) all passed on iPhone (28 Nov).
+  - 1. ASC: cancelled 43's pending release at <saat>; version <edited 1.0→1.0.1 | new 1.0.1>; build 1.0.1 (47) attached: yes; What's new TR/DE/EN: yes; review notes 6 points + Yönet line: yes; recording link: <attached | field not allowed>; rotated password typed in ASC only: yes; manual release: yes; export compliance as 43: yes; submission id <…> at <saat>, status "<…>".
+  - 2. Play: managed publishing AÇIK: yes; icon 512 uploaded: yes; release 1.0.1 (47) versionCode 47 with TR/DE/EN notes: yes; countries: <…>; "Üretime sunmayı başlat" at <saat>, status "<…>"; new prompts: none.
+  - 3. Screenshots: <none | in owner\>.
+  - === Owner message 2 — received 2026-11-28T17:52:25Z — verbatim; item 4 still an unfilled placeholder ===
+  - 1. 43's pending release cancelled at ~18:20 (28 Nov).
+  - 2. Version: edited the existing 1.0 entry to 1.0.1 (no new entry).
+  - 3. Recording link: included in the review notes text (iCloud link), not as an attachment.
+  - 4. ASC submission ID: <id or "not captured; visible on the App-Prüfung page">.
+  - 5. ASC submitted 28 Nov 18:26, status "Warten auf Prüfung" (dialog: "1 Element übermittelt").
+  - 6. Play countries: all 178 (177 + rest of world).
+  - 7. Play "incelemeye gönder" at 28 Nov 18:50; status "İncelenmekte olan değişiklikler" (quick checks running). Correction: release notes are tr-TR only (the listing has one language); release name "1.0.1 (47)".
+  - 8. Screenshots: none beyond play-icon-512.png.
+  - === Owner message 3 — received 2026-11-28T17:55:15Z — verbatim (AskUserQuestion, item 4) ===
+  - 2f70c42f-54ef-4211-a4d8-9a12339886ec
+
+- Effects: D-23e-R4-ACCEPT condition met (TestFlight 47 items 1-3 passed); Play release notes tr-TR only (DEV-SUBMIT47-1); release hold confirmed on both stores.
+
+## D-027-SUBMIT-47 (submission note, not an Owner decision; D track; 2026-11-28T17:58:02.000Z)
+
+- Owner TestFlight 47 check (D-23e-R4-ACCEPT condition): expo.dev submission 12c4f266 succeeded, 1.0.1 (47) Ready to Test; items (1) republish with new media, (2) Hazırlanıyor leaves within ~10 s, (3) Yönet headers not squeezed - all passed on iPhone 28 Nov -> condition met, no d23e-R5 (node d_23e_r4_accept_20261128_d23e_r4_accept left as written).
+- iOS: ASC iOS: 43 pending release "Breche diese Freigabe ab" (~18:20); existing 1.0 entry edited to 1.0.1; build 1.0.1 (47) attached; What's new TR/DE/EN; review account with the rotated password typed by the Owner into ASC only; notes = SUBMIT-43 6 points + "Cover photo/video can be changed after unpublishing from Yönet", recording link in the notes text; Versionsfreigabe manuell; export compliance as 43; age-rating Standort/Dating left (optional until 15 Jan 2027); 18:26 submitted ("1 Element übermittelt") -> "Warten auf Prüfung"; submission 2f70c42f-54ef-4211-a4d8-9a12339886ec.
+- Android: Play: Yönetilen yayınlama AÇIK; listing icon -> 512 butterfly (owner/play-icon-512.png, only listing change); Production new release AAB C:/jfb/joinfolk-47.aab (sha256 14ddbb87e65def78e299b071c6e55ae6ba988f4872bb16d08c443fff479054fe, versionCode 47 / 1.0.1), name "1.0.1 (47)", notes tr-TR only (DEV-SUBMIT47-1), countries all 178 (177 + rest of world); 18:50 "incelemeye gönder" -> "İncelenmekte olan değişiklikler"; data safety / content rating / target audience: no new prompts; closed test track kept.
+- Node D +submit-47 -> RELEASE-1 (10 Dec iOS / 12 Dec Android) via RELEASE-1-DAY; D track rests until then. Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/submit-47-20261128/RECORD_SUBMIT_47.md (SHA-256 9ED45AE1C12D1B3B17C2EAD54D46CC386D4464A65F7B311ADA413DD0E8D8D696). Production unchanged: 218 @ 09f59a03; SUBMIT-47 ran no production command and changed no code.
+
+## D-219A-ACCEPT (Owner decision; P track; 2026-11-28 19:45 (Europe/Berlin); recorded 2026-11-28T18:46:46.000Z by JF027-LEDGER-COMMIT-1)
+
+- Source: C:/dev/jf-briefs/D-219A-ACCEPT.txt (SHA-256 EB1232F0217FB41F31A7EC09D8EA27D0DFC91CC6A581E1DFD698352DAC949F9C), verbatim:
+
+  > D-219A-ACCEPT — Owner acceptance of platform packet P9-R20 (219-A) on staging (JF-CLOSE-027, Track P)
+  > Date: 2026-11-28 19:45 Europe/Berlin
+  > Accepted head: p9-platform 219a @ d14e50a2 (= 09f59a03 [218] + contracts + migrations 219_01–219_10, 219_12–219_14; manifest #228–#240); applied to staging otzfwilsiqrvbpcyahuv (backups A/B in C:\dev\staging-backups\); production unchanged at 218.
+  > Basis: REVIEW-219A-1 PASS (P1 0 · P2 0 against 219-A · P3 6): 22 client RPCs match the frozen contracts (143 key sets); additive (nothing removed/retyped; the ten legacy RPCs keep every 218 line and message); local rebuild from backup A — 13 migrations commit, re-apply no-op, down scripts restore 218 exactly, behaviour suites 250/250 fail-before/pass-after; RLS on the 6 new tables, no anon execute (73 unchanged), reader audit at its 218 state; 68/68 behaviour probes incl. constraints; hub shape for four personas, p95 341–508 / 260–303 ms (F-7 closed as reduced; S-1b in 219-B); 028E profile selective (staging 141/1, the 1 a data row); COMPAT_45 clean except C45-F1 (ruled (a)).
+  > Rulings on the carried items:
+  > - OQ-219A-1 (P2, pre-existing at 218): the daily retention job fails since 24 Nov (218 media-release step vs trashed drafts with a ready video; 219_06 purge never commits). Fix in 219-B G1 as 219_20a: media-release tolerant of trashed drafts with ready video (release the video, or skip with a counted reason), purge handler counts every non-fatal error as a skip (R219A-06), job commits per row. Production is presumed affected; no action on production before OPS-PROD-219; PC-POST-2 gains a "cron job failures" read.
+  > - R219A-02/-03/-04: one docs-only commit on 219b day 1 writes the accepted readings (C-3, R-3, R-4, R-6) into the contract files, lists the granted helpers in DISPLAY_STATE §4, adds withdraw_gift_v1.model to LIFECYCLES §2.3 — before d24a/R11b touch the audience editor or persona chip.
+  > - R219A-01/-05: the P9-R20 record names e540d59c; staging runs d14e50a2 — the ledger node already reads d14e50a2 (review); the record gets an addendum line; C45-F1 ruling copied into COMPAT_45.md and DECISIONS.md (LEDGER-COMMIT-1).
+  > Status: d24a and R11b build on d14e50a2 + the frozen contracts; P9-R21 (219-B) branches from d14e50a2; OPS-PROD-219 = 219-A + 219-B together, after 20 Dec, under its own ruling (backups, 028E, PITR on, the retention fix included).
+  > Ledger: LEDGER-COMMIT-1 records this acceptance and commits the handbook's pending ledger entries consistently (append-only; no push).
+  > PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 @ d14e50a2; web production site e473ba9 / dashboard 1a61614.
+
+- Accepted Platform head p9-platform 219a `d14e50a288942f27c5c83757e079aa744c71b6a6` (supersedes 09f59a03 as platform_accepted_head; production stays at 218 @ 09f59a03 until OPS-PROD-219). P node -> ACCEPTED (Owner) · d14e50a2 · 219-A + 219_14 on staging (D-219A-ACCEPT) · production 218 @ 09f59a03 (unchanged; OPS-PROD-219 = 219-A + 219-B after 20 Dec), pointer P9-R21 + OPS-PROD-219. PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 @ d14e50a2 (otzfwilsiqrvbpcyahuv); web production site e473ba9 / dashboard 1a61614; this packet changes no code and ran no staging / production command.
+
+## C45-F1 (Owner ruling; P track; 2026-11-28T16:43:30Z; copied 2026-11-28T18:46:46.000Z by JF027-LEDGER-COMMIT-1 per D-219A-ACCEPT / R219A-05; not a new decision)
+
+- Finding (COMPAT_45.md, the 45-APK compatibility hour 2026-11-28 16:07-16:45Z against staging at 219_14): after a Host cancels an Event, build 45 hides the attendee's ticket (219_05 revokes it in the cancel's transaction; build 45 lists only non-revoked tickets); at 218 the ticket stayed valid and showed "İptal edildi". The cancellation notice still arrives; no error. Options were (a) accept, (b) a 219_15 keeping the 218 ticket status on Event cancel, (c) a client fix.
+- Ruling, verbatim from C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r20-20261128/BRIDGE_219A.txt (SHA-256 8ABA00A6329C8B6DB3AEF7CE955BBEA2C744AF5F8889FAAA8126C4067E62EE8A):
+
+  > RULING 2026-11-28T16:43:30Z (Owner): C45-F1 option (a) accepted - the 219_05 revoke on Event cancel stays. OPS-PROD-219 to be scheduled near RELEASE-2 (after 20 Dec);
+  >             d24a shows revoked tickets of cancelled Events as "İptal edildi". OBS-C45-1 (Girişleri yönet blank on reopen: realtime channel reused) -> d24a.
+  >             P9-R20 implementer work ends here. Next: REVIEW-219A-1 in a fresh session (binds d14e50a2). Production untouched (218 @ 09f59a03); not pushed.
+
+- Short form (as appended to COMPAT_45.md): Ruling 2026-11-28T16:43:30Z (Owner): option (a); OPS-PROD-219 near RELEASE-2 (after 20 Dec); d24a shows revoked tickets of cancelled Events as 'İptal edildi'; OBS-C45-1 → d24a.
+- Related, verbatim from the same bridge: RULING 2026-11-28 (Owner): F-7 closed as reduced (219_14, accepted). Set-based card flags and single-pass counts / first pages -> 219-B (S-1b).
+
+## OQ-219A-1 (Owner ruling in D-219A-ACCEPT; P track; 2026-11-28 19:45 (Europe/Berlin); recorded 2026-11-28T18:46:46.000Z by JF027-LEDGER-COMMIT-1)
+
+- Finding (REVIEW-219A-1, P2, pre-existing at 218): the daily retention job `joinfolk_cleanup_trashed_drafts_v1` fails since 2026-11-24 (the 218 media-release step vs trashed drafts with a ready video; the deferred presentation invariant aborts the transaction, so 219_06's purge never commits).
+- Ruling, verbatim from C:/dev/jf-briefs/D-219A-ACCEPT.txt:
+
+  > OQ-219A-1 (P2, pre-existing at 218): the daily retention job fails since 24 Nov (218 media-release step vs trashed drafts with a ready video; 219_06 purge never commits). Fix in 219-B G1 as 219_20a: media-release tolerant of trashed drafts with ready video (release the video, or skip with a counted reason), purge handler counts every non-fatal error as a skip (R219A-06), job commits per row. Production is presumed affected; no action on production before OPS-PROD-219; PC-POST-2 gains a "cron job failures" read.
+
+- Production: no action before OPS-PROD-219. PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 @ d14e50a2 (otzfwilsiqrvbpcyahuv); web production site e473ba9 / dashboard 1a61614; this packet changes no code and ran no staging / production command.
