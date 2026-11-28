@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-28T02:00:06.000Z",
+  "updated_at": "2026-11-28T10:41:53.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -36131,6 +36131,13 @@
           "status": "OPEN",
           "reason": "JF027-AUDIT-VENUE-1 (auditor; 0 sub-agents; no code change, no commit, no push; static reading of read-only clones; Production unchanged: 218 @ 09f59a03; staging 218 -> 219-A (apply in progress); web production site 2083294 (-> e473ba9 by OPS-WEB-15) / dashboard 1a61614; AUDIT-VENUE-1 changed nothing (static reading of read-only clones; no staging read, no counts taken; no emulator; production never contacted)): venue map, reservation findings 13, layout editor verdict (47), reservation QR (47), rails, proposal. Deviations 4. New node X +audit-venue-1 AUDITED, pointer Owner ruling on AUDV-1 (which tier owns Event reservations: semi_pro only / semi_pro + pro) -> 219-B item (create_reservation_v2 gate, AUDV-2 hub incoming with kind, AUDV-3 can_show_qr guard) + d24a item (offer Rezervasyonlu only where it books; party size AUDV-7) + R11a sidebar Mekanlar explicit; G6, track pointers, accepted heads and every other node unchanged.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-20261128/RESERVATION_FINDINGS.md"
+        },
+        {
+          "at": "2026-11-28T10:41:53.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-AUDIT-VENUE-1b (auditor; 0 sub-agents; no code change, no code commit, no push; static reading of read-only clones; Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14; web production site e473ba9 / dashboard 1a61614; AUDIT-VENUE-1b changed nothing (static reading of read-only clones; no staging read, no counts taken; no emulator; production never contacted)): edit matrix (artboards 9-10), parity findings 12, editor quality, RELEASE-2 list, DASHBOARD-SPEC-1 section 8 Mekan proposal. Deviations 4. New node X +audit-venue-1b AUDITED, pointer Owner rulings OQ-AUDVB-1 (mobile / web split for a business), OQ-AUDVB-2 (opening hours separate from booking: 219-B public hours read), OQ-AUDVB-3 (one cover source with \"Kapak yap\") and the DASHBOARD-SPEC-1 section 8 proposal -> 219-B / R11b / d24b items per VENUE_R2_LIST.md; G6, track pointers, accepted heads and every other node unchanged.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-1b-20261128/VENUE_PARITY.md"
         }
       ],
       "execution_subgates": [
@@ -86952,6 +86959,66 @@
         "evidence_sha256": "written after this ledger write (hash in the bridge addendum)",
         "pushed": false,
         "production": "Production unchanged: 218 @ 09f59a03; staging 218 -> 219-A (apply in progress); web production site 2083294 (-> e473ba9 by OPS-WEB-15) / dashboard 1a61614; AUDIT-VENUE-1 changed nothing (static reading of read-only clones; no staging read, no counts taken; no emulator; production never contacted)"
+      },
+      "audit_venue_1b_20261128_audit_venue_1b": {
+        "at": "2026-11-28T10:41:53.000Z",
+        "date": "2026-11-28",
+        "packet": "JF027-AUDIT-VENUE-1b (X track, read-only addendum to AUDIT-VENUE-1: the business owner editing side, Kroki artboards 9-10; auditor session; 0 sub-agents)",
+        "node": "X +audit-venue-1b",
+        "status": "AUDITED (read-only; mobile 00d8f06, web e473ba9, platform 219a d14e50a2): Kroki artboards 9-10 = 33 blocks mapped to field / web editor / mobile editor / public read (web exists 13, partial 8, missing 9; mobile exists 11, partial 3, missing 16); 12 parity findings AUDVB-1..12 (P2 x2: turning reservations off erases the public opening hours - hours are the reservation windows; three covers and mobile cannot set the poster; P3 x6, P4 x4); the 2026-04-03 web-only freeze no longer matches the D-16 Yonet panel (Owner ruling); RELEASE-2 list 219-B S x4, R11b S x8, d24b S x8, rest 47 (D-VENUE-46 kept); DASHBOARD-SPEC-1 section 8 Mekan proposed (Genel, Galeri, Alanlar, Rezervasyonlar, Onizleme + one readiness checklist)",
+        "pointer": "Owner rulings OQ-AUDVB-1 (mobile / web split for a business), OQ-AUDVB-2 (opening hours separate from booking: 219-B public hours read), OQ-AUDVB-3 (one cover source with \"Kapak yap\") and the DASHBOARD-SPEC-1 section 8 proposal -> 219-B / R11b / d24b items per VENUE_R2_LIST.md",
+        "heads": {
+          "mobile": "00d8f06234ac76c6ade53a0d4f696a73db49eec6",
+          "web": "e473ba9854a565363fdd15466119f0d1e51f1d30",
+          "platform": "d14e50a288942f27c5c83757e079aa744c71b6a6 (219a)"
+        },
+        "brief": "C:/dev/jf-briefs/AUDIT-VENUE-1b.md (sha256 8808B096BCB3DE9D9E26F1223332E170C8928AAED7AC6707753E37A917CCFF33)",
+        "decisions_recorded": [
+          "D-027-AUDIT-VENUE-1B"
+        ],
+        "findings": [
+          "AUDVB-1 P2 opening hours = reservation-enabled general windows (_venue_service_slots_all_v1 r7:1192-1225); the Rezervasyon switch rewrites every window off (BusinessPage.tsx:119-125, ModulesBlock.tsx:57) -> public hours, open state and band vanish - 219-B (public hours read) + R11b/d24b copy",
+          "AUDVB-2 P3 the 2026-04-03 web-only freeze (venue-edit.tsx:1-15, :53-57) vs the D-16 Yonet panel editing name, description, address, gallery, products, closures, rules (BusinessSection.tsx:1-9) - Owner ruling + d24b",
+          "AUDVB-3 P2 three covers: poster_image_path (web only, VenueMediaPage.tsx:110-138), venue_media kind cover (written by nobody; read by surface_v3 r8:2815-2817 and Yonet semipro-manage.ts:194-198), gallery order; mobile cannot set the poster; gallery cap 6 vs none - R11b + d24b",
+          "AUDVB-4 P3 same fields, different semantics: web sends null for an emptied description (VenueDetailPage.tsx:222; COALESCE keeps it), mobile sends empty string; address text composed (web) vs raw (mobile) - R11b + d24b",
+          "AUDVB-5 P3 PLAUSIBLE host-panel location and BusinessRootCard gate write via legacy owner-bound update_venue_v1 (host-panel.tsx:672, BusinessRootCard.tsx:147; 20261121120000:48-56) - d24b",
+          "AUDVB-6 P3 two readiness checklists (VenueDetailPage.tsx:383-405 vs BusinessPage.tsx:203-209), neither has the timezone; mobile none - R11b + d24b",
+          "AUDVB-7 P3 per-area windows (service_windows.offering_id) validated by the server, editable nowhere (VenueDetailPage.tsx:49-50, :254 carry only) - R11b",
+          "AUDVB-8 P4 city / district / venue_type have no writer (update_host_venue_v2 signature 20261220120000:303); the AddressField city is folded into address_text and not re-read (VenueDetailPage.tsx:118-119) - 219-B + R11b",
+          "AUDVB-9 P4 two mobile product editors: Yonet ProductsBlock (_v2, Ozel alan) vs host-panel OfferingFormSheet (_v1, no flag) - d24b",
+          "AUDVB-10 P4 closures editor on BusinessPage without the venue today (BusinessPage.tsx:109 venueToday null) vs the inbox and mobile - R11b",
+          "AUDVB-11 P3 mobile detail reads reservation_module_on from get_public_venue_detail_v2, which never returns it (index.tsx:476; r7:3470-3519) -> products listed as bookable on a venue with reservations off; surface_v3.services.reservation exists - d24b",
+          "AUDVB-12 P4 stale copy: linked Events \"via the mobile app\" (VenueDetailPage.tsx:641) though the web Event form links venues (api.ts:166, :229) - R11b"
+        ],
+        "open_questions": [
+          "OQ-AUDVB-1 the mobile / web split for a business (proposal: identity, gallery, areas, closures, rules, inbox on both; timezone, hours grid, area windows, create / archive web-only)",
+          "OQ-AUDVB-2 opening hours separate from booking for RELEASE-2 (219-B S public hours read over every general window) - yes / no",
+          "OQ-AUDVB-3 one cover source = poster_image_path with \"Kapak yap\" on any gallery photo (R11b + d24b S) - yes / no"
+        ],
+        "deviations": [
+          "DV-AUDVB-1 the brief named C:/dev/jf-specs/Merkez-Tab-Kroki-v6 (absent); the Owner confirmed in session the export C:/dev/jf-briefs/Merkez Tab Kroki.html + Merkez Tab Kroki-png.zip; artboards 9 and 10 read from the PNGs",
+          "DV-AUDVB-2 D-VENUE-46 has no entry in RULINGS-46.md; the brief wording (offerings as areas, readiness checklist only, no geometry, no QR) was used",
+          "DV-AUDVB-3 platform 219a head is d14e50a2 (P9R20-19, 219_14) - the head at session time; no staging read and no counts taken; no emulator; every finding is from code (CONFIRMED = read end to end, PLAUSIBLE = one link not followed)",
+          "DV-AUDVB-4 ledger script ported from audit-venue-20261128 scripts/ledger_auditvenue1.py (same guards); dry run on a copy of the live ledger first; the bridge records the ledger plan, the write results are in LEDGER_RESULT.txt"
+        ],
+        "reports": {
+          "VENUE_EDIT_MATRIX.md": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-1b-20261128/VENUE_EDIT_MATRIX.md (sha256 C0E20604917525994E2967865CFF8CE134BB027E059F4F448F44227196A4A696)",
+          "VENUE_PARITY.md": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-1b-20261128/VENUE_PARITY.md (sha256 E24BECFAA93B112C4D7372AB1656F53201B56785C68FCCE2DC6246AB9FFC7192)",
+          "VENUE_EDITORS.md": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-1b-20261128/VENUE_EDITORS.md (sha256 8A8CBB831EB5BA4C89949A84FCB590A96381E0F00761A97B30872679E26D39AC)",
+          "VENUE_R2_LIST.md": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-1b-20261128/VENUE_R2_LIST.md (sha256 58557C4453079C1A175F266D3ABF00B4D3DB58358171012B912DD3BEDC71009F)",
+          "DASHBOARD_SPEC_8_MEKAN.md": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-1b-20261128/DASHBOARD_SPEC_8_MEKAN.md (sha256 3F4ABC465B25EDB7C0980B2DADF8621786A00A46F5A8FB3375D30BCE58EDEE62)",
+          "BRIDGE_AUDIT_VENUE_1B.txt": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-1b-20261128/BRIDGE_AUDIT_VENUE_1B.txt (sha256 A5C4DA330F122309001134250A73C38412183232A02A130890C58A0239EC9705)"
+        },
+        "code_change": "none",
+        "track_pointers": "asserted unchanged (D-LEDGER-POINTERS-1); every other node unchanged",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-1b-20261128/VENUE_PARITY.md",
+        "record_sha256": "E24BECFAA93B112C4D7372AB1656F53201B56785C68FCCE2DC6246AB9FFC7192",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-1b-20261128/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge addendum)",
+        "pushed": false,
+        "production": "Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14; web production site e473ba9 / dashboard 1a61614; AUDIT-VENUE-1b changed nothing (static reading of read-only clones; no staging read, no counts taken; no emulator; production never contacted)"
       }
     },
     {
@@ -173362,6 +173429,16 @@
       "change_request": "none",
       "authority": "AUDITOR (the AUDIT-VENUE-1 session; 0 sub-agents; brief by the Owner)",
       "reason": "JF027-AUDIT-VENUE-1 (auditor; 0 sub-agents; no code change, no commit, no push; static reading of read-only clones; Production unchanged: 218 @ 09f59a03; staging 218 -> 219-A (apply in progress); web production site 2083294 (-> e473ba9 by OPS-WEB-15) / dashboard 1a61614; AUDIT-VENUE-1 changed nothing (static reading of read-only clones; no staging read, no counts taken; no emulator; production never contacted)): venue map, reservation findings 13, layout editor verdict (47), reservation QR (47), rails, proposal. Deviations 4. New node X +audit-venue-1 AUDITED, pointer Owner ruling on AUDV-1 (which tier owns Event reservations: semi_pro only / semi_pro + pro) -> 219-B item (create_reservation_v2 gate, AUDV-2 hub incoming with kind, AUDV-3 can_show_qr guard) + d24a item (offer Rezervasyonlu only where it books; party size AUDV-7) + R11a sidebar Mekanlar explicit; G6, track pointers, accepted heads and every other node unchanged."
+    },
+    {
+      "at": "2026-11-28T10:41:53.000Z",
+      "kind": "JF027_AUDIT_VENUE_1B_AUDITED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "AUDITOR (the AUDIT-VENUE-1b session; 0 sub-agents; brief by the Owner)",
+      "reason": "JF027-AUDIT-VENUE-1b (auditor; 0 sub-agents; no code change, no code commit, no push; static reading of read-only clones; Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14; web production site e473ba9 / dashboard 1a61614; AUDIT-VENUE-1b changed nothing (static reading of read-only clones; no staging read, no counts taken; no emulator; production never contacted)): edit matrix (artboards 9-10), parity findings 12, editor quality, RELEASE-2 list, DASHBOARD-SPEC-1 section 8 Mekan proposal. Deviations 4. New node X +audit-venue-1b AUDITED, pointer Owner rulings OQ-AUDVB-1 (mobile / web split for a business), OQ-AUDVB-2 (opening hours separate from booking: 219-B public hours read), OQ-AUDVB-3 (one cover source with \"Kapak yap\") and the DASHBOARD-SPEC-1 section 8 proposal -> 219-B / R11b / d24b items per VENUE_R2_LIST.md; G6, track pointers, accepted heads and every other node unchanged."
     }
   ],
   "delegated_decision_policy": {
@@ -199633,6 +199710,14 @@
       "note": "audit note, not an Owner decision (the Owner rules OQ-AUDV-1..3)",
       "track": "X",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-20261128/RESERVATION_FINDINGS.md"
+    },
+    {
+      "id": "D-027-AUDIT-VENUE-1B",
+      "status": "OPS_DONE",
+      "at": "2026-11-28T10:41:53.000Z",
+      "note": "audit note, not an Owner decision (the Owner rules OQ-AUDVB-1..3)",
+      "track": "X",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-1b-20261128/VENUE_PARITY.md"
     }
   ],
   "scope_dispositions": [
@@ -330919,5 +331004,6 @@
   "updated_at_before_20261127_build_44": "2026-11-24T08:16:47.000Z",
   "updated_at_before_20261127_build_45": "2026-11-27T07:59:31.000Z",
   "updated_at_before_20261128_build_46": "2026-11-27T13:03:45.000Z",
-  "updated_at_before_20261128_audit_venue_1": "2026-11-28T01:36:38.000Z"
+  "updated_at_before_20261128_audit_venue_1": "2026-11-28T01:36:38.000Z",
+  "updated_at_before_20261128_audit_venue_1b": "2026-11-28T02:10:17.000Z"
 }

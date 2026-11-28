@@ -11278,3 +11278,31 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
   - DV-AUDV-4 ledger script ported from audit-relics-20261128 scripts/ledger_auditrelics1.py (same guards); dry run on a copy of the live ledger first
 - Reports: VENUE_MAP.md (9952438AE93CFC63), RESERVATION_FINDINGS.md (094A54761B206A32), LAYOUT_EDITOR_SEMI_PRO.md (771981D2972DC31A), RESERVATION_QR.md (A7212AD5BE7E836B), VENUE_RAILS.md (D70462BA519B97E6), VENUE_PROPOSAL.md (067C4DA7A76D3613), BRIDGE_AUDIT_VENUE.txt (432048F211DA1B8B) in C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-20261128.
 - Production unchanged: 218 @ 09f59a03; staging 218 -> 219-A (apply in progress); web production site 2083294 (-> e473ba9 by OPS-WEB-15) / dashboard 1a61614; AUDIT-VENUE-1 changed nothing (static reading of read-only clones; no staging read, no counts taken; no emulator; production never contacted).
+
+## D-027-AUDIT-VENUE-1B (audit note, not an Owner decision; X track; 2026-11-28T10:41:53.000Z)
+
+- Brief: C:/dev/jf-briefs/AUDIT-VENUE-1b.md (SHA-256 8808B096BCB3DE9D9E26F1223332E170C8928AAED7AC6707753E37A917CCFF33). Heads: Mobile 00d8f06234ac76c6ade53a0d4f696a73db49eec6, Web e473ba9854a565363fdd15466119f0d1e51f1d30, Platform d14e50a288942f27c5c83757e079aa744c71b6a6 (219a). No code change; only these ledger hunks committed; not pushed.
+- Findings (the Owner rules OQ-AUDVB-1..3 first; then the 219-B / R11b / d24b items):
+  - AUDVB-1 P2 opening hours = reservation-enabled general windows (_venue_service_slots_all_v1 r7:1192-1225); the Rezervasyon switch rewrites every window off (BusinessPage.tsx:119-125, ModulesBlock.tsx:57) -> public hours, open state and band vanish - 219-B (public hours read) + R11b/d24b copy
+  - AUDVB-2 P3 the 2026-04-03 web-only freeze (venue-edit.tsx:1-15, :53-57) vs the D-16 Yonet panel editing name, description, address, gallery, products, closures, rules (BusinessSection.tsx:1-9) - Owner ruling + d24b
+  - AUDVB-3 P2 three covers: poster_image_path (web only, VenueMediaPage.tsx:110-138), venue_media kind cover (written by nobody; read by surface_v3 r8:2815-2817 and Yonet semipro-manage.ts:194-198), gallery order; mobile cannot set the poster; gallery cap 6 vs none - R11b + d24b
+  - AUDVB-4 P3 same fields, different semantics: web sends null for an emptied description (VenueDetailPage.tsx:222; COALESCE keeps it), mobile sends empty string; address text composed (web) vs raw (mobile) - R11b + d24b
+  - AUDVB-5 P3 PLAUSIBLE host-panel location and BusinessRootCard gate write via legacy owner-bound update_venue_v1 (host-panel.tsx:672, BusinessRootCard.tsx:147; 20261121120000:48-56) - d24b
+  - AUDVB-6 P3 two readiness checklists (VenueDetailPage.tsx:383-405 vs BusinessPage.tsx:203-209), neither has the timezone; mobile none - R11b + d24b
+  - AUDVB-7 P3 per-area windows (service_windows.offering_id) validated by the server, editable nowhere (VenueDetailPage.tsx:49-50, :254 carry only) - R11b
+  - AUDVB-8 P4 city / district / venue_type have no writer (update_host_venue_v2 signature 20261220120000:303); the AddressField city is folded into address_text and not re-read (VenueDetailPage.tsx:118-119) - 219-B + R11b
+  - AUDVB-9 P4 two mobile product editors: Yonet ProductsBlock (_v2, Ozel alan) vs host-panel OfferingFormSheet (_v1, no flag) - d24b
+  - AUDVB-10 P4 closures editor on BusinessPage without the venue today (BusinessPage.tsx:109 venueToday null) vs the inbox and mobile - R11b
+  - AUDVB-11 P3 mobile detail reads reservation_module_on from get_public_venue_detail_v2, which never returns it (index.tsx:476; r7:3470-3519) -> products listed as bookable on a venue with reservations off; surface_v3.services.reservation exists - d24b
+  - AUDVB-12 P4 stale copy: linked Events "via the mobile app" (VenueDetailPage.tsx:641) though the web Event form links venues (api.ts:166, :229) - R11b
+- Open questions:
+  - OQ-AUDVB-1 the mobile / web split for a business (proposal: identity, gallery, areas, closures, rules, inbox on both; timezone, hours grid, area windows, create / archive web-only)
+  - OQ-AUDVB-2 opening hours separate from booking for RELEASE-2 (219-B S public hours read over every general window) - yes / no
+  - OQ-AUDVB-3 one cover source = poster_image_path with "Kapak yap" on any gallery photo (R11b + d24b S) - yes / no
+- Deviations:
+  - DV-AUDVB-1 the brief named C:/dev/jf-specs/Merkez-Tab-Kroki-v6 (absent); the Owner confirmed in session the export C:/dev/jf-briefs/Merkez Tab Kroki.html + Merkez Tab Kroki-png.zip; artboards 9 and 10 read from the PNGs
+  - DV-AUDVB-2 D-VENUE-46 has no entry in RULINGS-46.md; the brief wording (offerings as areas, readiness checklist only, no geometry, no QR) was used
+  - DV-AUDVB-3 platform 219a head is d14e50a2 (P9R20-19, 219_14) - the head at session time; no staging read and no counts taken; no emulator; every finding is from code (CONFIRMED = read end to end, PLAUSIBLE = one link not followed)
+  - DV-AUDVB-4 ledger script ported from audit-venue-20261128 scripts/ledger_auditvenue1.py (same guards); dry run on a copy of the live ledger first; the bridge records the ledger plan, the write results are in LEDGER_RESULT.txt
+- Reports: VENUE_EDIT_MATRIX.md (C0E2060491752599), VENUE_PARITY.md (E24BECFAA93B112C), VENUE_EDITORS.md (8A8CBB831EB5BA4C), VENUE_R2_LIST.md (58557C4453079C1A), DASHBOARD_SPEC_8_MEKAN.md (3F4ABC465B25EDB7), BRIDGE_AUDIT_VENUE_1B.txt (A5C4DA330F122309) in C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-1b-20261128.
+- Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14; web production site e473ba9 / dashboard 1a61614; AUDIT-VENUE-1b changed nothing (static reading of read-only clones; no staging read, no counts taken; no emulator; production never contacted).

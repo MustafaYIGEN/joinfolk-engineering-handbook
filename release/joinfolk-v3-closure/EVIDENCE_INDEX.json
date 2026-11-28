@@ -89863,6 +89863,30 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge addendum)"
       },
       "limitations": "static reading only; no staging read; no emulator run; Production unchanged: 218 @ 09f59a03; staging 218 -> 219-A (apply in progress); web production site 2083294 (-> e473ba9 by OPS-WEB-15) / dashboard 1a61614; AUDIT-VENUE-1 changed nothing (static reading of read-only clones; no staging read, no counts taken; no emulator; production never contacted)"
+    },
+    {
+      "evidence_id": "EV-JF027-AUDIT-VENUE-1B-20261128",
+      "class": "AUDIT_RECORD+STATIC_READING+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-1b-20261128/VENUE_PARITY.md",
+      "sha256": "E24BECFAA93B112C4D7372AB1656F53201B56785C68FCCE2DC6246AB9FFC7192",
+      "observed_at": "2026-11-28T10:41:53.000Z",
+      "status": "AUDITED",
+      "track": "X",
+      "task": "JF-CLOSE-027",
+      "command": "read-only clones (git clone --no-checkout + detached checkout); static reading (git grep, sed over migrations and the post-r2 baseline; Kroki PNGs read); scripts/ledger_auditvenue1b.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-AUDIT-VENUE-1b (Mobile 00d8f062, Web e473ba98, Platform d14e50a2; static only)",
+      "verdict": "AUDITED",
+      "files": {
+        "VENUE_EDIT_MATRIX.md": "C0E20604917525994E2967865CFF8CE134BB027E059F4F448F44227196A4A696",
+        "VENUE_PARITY.md": "E24BECFAA93B112C4D7372AB1656F53201B56785C68FCCE2DC6246AB9FFC7192",
+        "VENUE_EDITORS.md": "8A8CBB831EB5BA4C89949A84FCB590A96381E0F00761A97B30872679E26D39AC",
+        "VENUE_R2_LIST.md": "58557C4453079C1A175F266D3ABF00B4D3DB58358171012B912DD3BEDC71009F",
+        "DASHBOARD_SPEC_8_MEKAN.md": "3F4ABC465B25EDB7C0980B2DADF8621786A00A46F5A8FB3375D30BCE58EDEE62",
+        "BRIDGE_AUDIT_VENUE_1B.txt": "A5C4DA330F122309001134250A73C38412183232A02A130890C58A0239EC9705",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge addendum)"
+      },
+      "limitations": "static reading only; no staging read; no emulator run; Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14; web production site e473ba9 / dashboard 1a61614; AUDIT-VENUE-1b changed nothing (static reading of read-only clones; no staging read, no counts taken; no emulator; production never contacted)"
     }
   ],
   "source_references": [
@@ -90355,7 +90379,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R19_IMPLEMENTED_REVIEW_169_NEXT_P_09f59a03",
-  "updated_at": "2026-11-28T02:00:06.000Z",
+  "updated_at": "2026-11-28T10:41:53.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -90988,5 +91012,6 @@
   "updated_at_before_20261127_build_44": "2026-11-24T08:16:47.000Z",
   "updated_at_before_20261127_build_45": "2026-11-27T07:59:31.000Z",
   "updated_at_before_20261128_build_46": "2026-11-27T13:03:45.000Z",
-  "updated_at_before_20261128_audit_venue_1": "2026-11-28T01:36:38.000Z"
+  "updated_at_before_20261128_audit_venue_1": "2026-11-28T01:36:38.000Z",
+  "updated_at_before_20261128_audit_venue_1b": "2026-11-28T02:10:17.000Z"
 }
