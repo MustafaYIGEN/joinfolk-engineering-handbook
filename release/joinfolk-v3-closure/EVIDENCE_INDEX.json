@@ -89910,6 +89910,25 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge addendum)"
       },
       "limitations": "static reading + public desk research only; no staging read; no emulator run; Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14; web production site e473ba9 / dashboard 1a61614; AUDIT-IDEAS-2 changed nothing (static reading of read-only clones + public desk research; no staging read; no emulator; production never contacted)"
+    },
+    {
+      "evidence_id": "EV-JF027-BUILD-47-20261128",
+      "class": "BUILD_RECORD",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-47-20261128/RECORD_BUILD_47.md",
+      "sha256": "740C80F7FCBA063324825988BF3446A5EDE83B5600D4A609BE8F14FC1F42AC00",
+      "observed_at": "2026-11-28T16:55:07.000Z",
+      "status": "BUILT_NOT_SUBMITTED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "build-47-20261128/scripts: env_names_47.py, pair_hash_47.py, poll_47.sh, verify_b47.py, latest_b47.py, secrets_grep_b47.py, ledger_b47.py (+ the BUILD47-VERSION-47 commit); eas build --platform ios --profile production --auto-submit --non-interactive; eas build --platform android --profile production --non-interactive; eas build --platform android --profile production-apk --non-interactive",
+      "exit_code": 0,
+      "scope": "JF027-BUILD-47 (Mobile d12-mobile d23e a6a2e90e, build 47 = RELEASE-1 build; + D-23e-R4-ACCEPT node)",
+      "verdict": "BUILT_NOT_SUBMITTED",
+      "files": {
+        "RECORD_BUILD_47.md": "740C80F7FCBA063324825988BF3446A5EDE83B5600D4A609BE8F14FC1F42AC00",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "build session self-check; ASC / TestFlight / EAS submission state not read; iPhone TestFlight 47 checks are the Owner's; eas credentials not readable non-interactively (artefact identities compared); the staging flows ran on the staging APK of the same code, the production APK only to its sign-in screen; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14; web production site e473ba9 / dashboard 1a61614; this packet ran no production command (the binaries only carry the public production pair)"
     }
   ],
   "source_references": [
@@ -90402,7 +90421,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R19_IMPLEMENTED_REVIEW_169_NEXT_P_09f59a03",
-  "updated_at": "2026-11-28T11:19:50.000Z",
+  "updated_at": "2026-11-28T16:55:07.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -91037,5 +91056,6 @@
   "updated_at_before_20261128_build_46": "2026-11-27T13:03:45.000Z",
   "updated_at_before_20261128_audit_venue_1": "2026-11-28T01:36:38.000Z",
   "updated_at_before_20261128_audit_venue_1b": "2026-11-28T02:10:17.000Z",
-  "updated_at_before_20261128_audit_ideas_2": "2026-11-28T10:41:53.000Z"
+  "updated_at_before_20261128_audit_ideas_2": "2026-11-28T10:41:53.000Z",
+  "updated_at_before_20261128_build_47": "2026-11-28T11:19:50.000Z"
 }
