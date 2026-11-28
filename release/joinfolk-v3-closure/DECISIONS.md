@@ -11306,3 +11306,34 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
   - DV-AUDVB-4 ledger script ported from audit-venue-20261128 scripts/ledger_auditvenue1.py (same guards); dry run on a copy of the live ledger first; the bridge records the ledger plan, the write results are in LEDGER_RESULT.txt
 - Reports: VENUE_EDIT_MATRIX.md (C0E2060491752599), VENUE_PARITY.md (E24BECFAA93B112C), VENUE_EDITORS.md (8A8CBB831EB5BA4C), VENUE_R2_LIST.md (58557C4453079C1A), DASHBOARD_SPEC_8_MEKAN.md (3F4ABC465B25EDB7), BRIDGE_AUDIT_VENUE_1B.txt (A5C4DA330F122309) in C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-1b-20261128.
 - Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14; web production site e473ba9 / dashboard 1a61614; AUDIT-VENUE-1b changed nothing (static reading of read-only clones; no staging read, no counts taken; no emulator; production never contacted).
+
+## D-027-AUDIT-IDEAS-2 (study note, not an Owner decision; X track; 2026-11-28T11:19:50.000Z)
+
+- Brief: C:/dev/jf-briefs/AUDIT-IDEAS-2.md (SHA-256 FB6D657B222F3BDABCE882CCA1DF57D7DF00E3087855169B0E6F063CC918C0AA). Heads: Mobile 00d8f06234ac76c6ade53a0d4f696a73db49eec6, Web e473ba9854a565363fdd15466119f0d1e51f1d30, Platform d14e50a288942f27c5c83757e079aa744c71b6a6 (219a). No code change; only these ledger hunks committed; not pushed.
+- Verdicts and facts (the Owner answers OQ-AUDI2-1..5; then 219-B / d24b / R11b scoping):
+  - IDEA-10 Event idea cards: 47 (M-L) - personal draft + idea_at flag (D-STATE-1 kept), one visibility branch in can_view_event_for_user_v1 (r15:478-530), polls exist on drafts (<=20, r5:1776-1890), comment thread as the group space, per-head field D-EXPENSE-DETAIL-1, convert = existing publish to acceptors (CONCEPT_EVENT_IDEA_CARDS.md)
+  - IDEA-12 menus + pre-order: reshape - menu 47 (M), pre-order + pay + kitchen 48 (L), table QR 48 (L), delivery later (XL); one catalogue, one order object, tables = areas (D-VENUE-46-2), after the 47 QR / deposits (D-VENUE-46-3) (CONCEPT_MENUS_PREORDER.md)
+  - IDEA-9 Google + Apple sign-in: 47 (M) - both together (Apple 4.8); account deletion re-auths by password (lib/account-deletion.ts:29) -> provider re-auth + Apple token revocation
+  - IDEA-8/7 persona model + professions: 47 kinds as data (S-M), 48 offers on the engagement object
+  - IDEA-3 bucket list 47-48 (reminder kind goal + relic data rows), trip planning later
+  - IDEA-5 wedding marketplace: 48 (L-XL); money-free slice (package + invitation QR on personal Events) 47
+  - IDEA-1 hotel: later; QR-at-desk (L) simpler than the PMS API (XL: OHIP partner subscription, Marketplace listing, per-hotel integration user); stays need a nights model (venue_reservations is slot-based, Baseline:1149)
+  - IDEA-6 product / service businesses: reshape into 12 + engagements; delivery later
+  - IDEA-2 buddy: later, reshaped to "in my network" (no stranger / gender matching; Apple 1.2, GDPR)
+  - IDEA-4 live streaming: later (XL); paid one-to-many streaming needs IAP (Apple 3.1.1 / 3.1.3(d)); free link + certificate relic as the reshape
+  - IDEA-11 games: later, wheel as a poll mode
+  - PART-B flags computed from the tier (_hub_persona_flags_v1 219_03:248-258); server tier authority (can_scan Pro-only 20260917120011:279, area plans Pro-only, public visibility / Kesfet by tier); client tier branches 24 mobile files / 59 lines, 24 dashboard files / 58 lines
+  - PART-B payments: Stripe Connect + platform_fee_bps setting exist (p6:2443-2467, payments-checkout-create/index.ts:93-98) but commerce_orders.event_id NOT NULL (Baseline:180) and fee 0 -> the engagement order generalisation opens ideas 1, 5, 6, 7, 12
+- Open questions:
+  - OQ-AUDI2-1 Event idea cards for 47 as specified (draft + idea flag + visibility branch + comment thread + per-head field); Belki as a third answer or only Varim / Yokum
+  - OQ-AUDI2-2 capabilities, not personas: hosts.profile_kind + host_capabilities in 219-B (47) and the client tier-check removal list as d24b / R11b scope
+  - OQ-AUDI2-3 the commission: platform_fee_bps per engagement kind (tickets, deposits, orders, organiser services)
+  - OQ-AUDI2-4 the profession set for idea 7 (Sanatci / Muzisyen, DJ, Egitmen / Konusmaci, Sahne sanatcisi, Fotografci / Video, Organizator)
+  - OQ-AUDI2-5 hotel: QR at the desk first, no PMS API, as the direction
+- Deviations:
+  - DV-AUDI2-1 the earlier ideas review: not found (the brief names no packet; the JF-CLOSE-027 evidence tree has no ideas folder; the disk was not searched); IDEAS-20261115.md is the 15 Nov English rendering of the list, used to read the Turkish only
+  - DV-AUDI2-2 platform 219a head is d14e50a2 (P9R20-19, 219_14) - the head at session time; no staging read; no emulator; every code fact is from static reading
+  - DV-AUDI2-3 desk research: public pages via web search only (Apple guidelines + forums, Google Play policy, Oracle OHIP docs, Stripe docs); guideline wording to be re-checked at implementation time
+  - DV-AUDI2-4 ledger script ported from audit-venue-1b-20261128 scripts/ledger_auditvenue1b.py (same guards); dry run on a copy of the live ledger first; the bridge records the ledger plan, the write results are in LEDGER_RESULT.txt
+- Reports: IDEAS_ASSESSMENT.md (5846C6C4763E762D), CONCEPT_EVENT_IDEA_CARDS.md (B7EE1EAF2FBD6AFB), CONCEPT_MENUS_PREORDER.md (314C80E77C8C5309), PERSONA_MODEL.md (D1F6A87D3E7CBC47), BRIDGE_AUDIT_IDEAS_2.txt (9D58097AE288EDB3) in C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-ideas-2-20261128.
+- Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14; web production site e473ba9 / dashboard 1a61614; AUDIT-IDEAS-2 changed nothing (static reading of read-only clones + public desk research; no staging read; no emulator; production never contacted).

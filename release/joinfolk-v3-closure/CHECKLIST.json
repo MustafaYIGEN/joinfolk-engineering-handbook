@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-28T10:41:53.000Z",
+  "updated_at": "2026-11-28T11:19:50.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -36138,6 +36138,13 @@
           "status": "OPEN",
           "reason": "JF027-AUDIT-VENUE-1b (auditor; 0 sub-agents; no code change, no code commit, no push; static reading of read-only clones; Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14; web production site e473ba9 / dashboard 1a61614; AUDIT-VENUE-1b changed nothing (static reading of read-only clones; no staging read, no counts taken; no emulator; production never contacted)): edit matrix (artboards 9-10), parity findings 12, editor quality, RELEASE-2 list, DASHBOARD-SPEC-1 section 8 Mekan proposal. Deviations 4. New node X +audit-venue-1b AUDITED, pointer Owner rulings OQ-AUDVB-1 (mobile / web split for a business), OQ-AUDVB-2 (opening hours separate from booking: 219-B public hours read), OQ-AUDVB-3 (one cover source with \"Kapak yap\") and the DASHBOARD-SPEC-1 section 8 proposal -> 219-B / R11b / d24b items per VENUE_R2_LIST.md; G6, track pointers, accepted heads and every other node unchanged.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-1b-20261128/VENUE_PARITY.md"
+        },
+        {
+          "at": "2026-11-28T11:19:50.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-AUDIT-IDEAS-2 (analyst; 0 sub-agents; no code change, no code commit, no push; static reading of read-only clones + public desk research; Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14; web production site e473ba9 / dashboard 1a61614; AUDIT-IDEAS-2 changed nothing (static reading of read-only clones + public desk research; no staging read; no emulator; production never contacted)): 12 ideas assessed, items 13, two one-page concepts (idea 10, idea 12), Part B persona model. Deviations 4. New node X +audit-ideas-2 STUDIED, pointer Owner answers OQ-AUDI2-1 (idea cards for 47), OQ-AUDI2-2 (capabilities, not personas, in 219-B), OQ-AUDI2-3 (commission rate per engagement kind), OQ-AUDI2-4 (profession set), OQ-AUDI2-5 (hotel QR-at-desk direction) -> 219-B / d24b / R11b scoping; G6, track pointers, accepted heads and every other node unchanged.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-ideas-2-20261128/IDEAS_ASSESSMENT.md"
         }
       ],
       "execution_subgates": [
@@ -87019,6 +87026,68 @@
         "evidence_sha256": "written after this ledger write (hash in the bridge addendum)",
         "pushed": false,
         "production": "Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14; web production site e473ba9 / dashboard 1a61614; AUDIT-VENUE-1b changed nothing (static reading of read-only clones; no staging read, no counts taken; no emulator; production never contacted)"
+      },
+      "audit_ideas_2_20261128_audit_ideas_2": {
+        "at": "2026-11-28T11:19:50.000Z",
+        "date": "2026-11-28",
+        "packet": "JF027-AUDIT-IDEAS-2 (X track, read-only feasibility study: the Owner 12 product ideas and the persona model; analyst session; 0 sub-agents)",
+        "node": "X +audit-ideas-2",
+        "status": "STUDIED (read-only; mobile 00d8f06, web e473ba9, platform 219a d14e50a2): the Owner 12 ideas assessed - 47: idea cards (10), Google + Apple sign-in (9), profile kinds + capabilities (8/7), menu on the business page (12 slice 1), bucket list (3, with the relic engine); 48: pre-order + kitchen + table QR (12), wedding / organiser marketplace (5), artist offers (7); later: hotel (1, QR-at-desk first, PMS API only via an OHIP partner contract), buddy (2, reshaped), live streaming (4, paid one-to-many = IAP), games (11, wheel-poll mode), delivery (6); nothing for RELEASE-2; Part B: flags computed from the tier (219_03:248-258), tier branches in 24 mobile + 24 dashboard files; proposal hosts.profile_kind + host_capabilities and one engagement object with one Stripe Connect path (platform_fee_bps) and one review object",
+        "pointer": "Owner answers OQ-AUDI2-1 (idea cards for 47), OQ-AUDI2-2 (capabilities, not personas, in 219-B), OQ-AUDI2-3 (commission rate per engagement kind), OQ-AUDI2-4 (profession set), OQ-AUDI2-5 (hotel QR-at-desk direction) -> 219-B / d24b / R11b scoping",
+        "heads": {
+          "mobile": "00d8f06234ac76c6ade53a0d4f696a73db49eec6",
+          "web": "e473ba9854a565363fdd15466119f0d1e51f1d30",
+          "platform": "d14e50a288942f27c5c83757e079aa744c71b6a6 (219a)"
+        },
+        "brief": "C:/dev/jf-briefs/AUDIT-IDEAS-2.md (sha256 FB6D657B222F3BDABCE882CCA1DF57D7DF00E3087855169B0E6F063CC918C0AA)",
+        "decisions_recorded": [
+          "D-027-AUDIT-IDEAS-2"
+        ],
+        "findings": [
+          "IDEA-10 Event idea cards: 47 (M-L) - personal draft + idea_at flag (D-STATE-1 kept), one visibility branch in can_view_event_for_user_v1 (r15:478-530), polls exist on drafts (<=20, r5:1776-1890), comment thread as the group space, per-head field D-EXPENSE-DETAIL-1, convert = existing publish to acceptors (CONCEPT_EVENT_IDEA_CARDS.md)",
+          "IDEA-12 menus + pre-order: reshape - menu 47 (M), pre-order + pay + kitchen 48 (L), table QR 48 (L), delivery later (XL); one catalogue, one order object, tables = areas (D-VENUE-46-2), after the 47 QR / deposits (D-VENUE-46-3) (CONCEPT_MENUS_PREORDER.md)",
+          "IDEA-9 Google + Apple sign-in: 47 (M) - both together (Apple 4.8); account deletion re-auths by password (lib/account-deletion.ts:29) -> provider re-auth + Apple token revocation",
+          "IDEA-8/7 persona model + professions: 47 kinds as data (S-M), 48 offers on the engagement object",
+          "IDEA-3 bucket list 47-48 (reminder kind goal + relic data rows), trip planning later",
+          "IDEA-5 wedding marketplace: 48 (L-XL); money-free slice (package + invitation QR on personal Events) 47",
+          "IDEA-1 hotel: later; QR-at-desk (L) simpler than the PMS API (XL: OHIP partner subscription, Marketplace listing, per-hotel integration user); stays need a nights model (venue_reservations is slot-based, Baseline:1149)",
+          "IDEA-6 product / service businesses: reshape into 12 + engagements; delivery later",
+          "IDEA-2 buddy: later, reshaped to \"in my network\" (no stranger / gender matching; Apple 1.2, GDPR)",
+          "IDEA-4 live streaming: later (XL); paid one-to-many streaming needs IAP (Apple 3.1.1 / 3.1.3(d)); free link + certificate relic as the reshape",
+          "IDEA-11 games: later, wheel as a poll mode",
+          "PART-B flags computed from the tier (_hub_persona_flags_v1 219_03:248-258); server tier authority (can_scan Pro-only 20260917120011:279, area plans Pro-only, public visibility / Kesfet by tier); client tier branches 24 mobile files / 59 lines, 24 dashboard files / 58 lines",
+          "PART-B payments: Stripe Connect + platform_fee_bps setting exist (p6:2443-2467, payments-checkout-create/index.ts:93-98) but commerce_orders.event_id NOT NULL (Baseline:180) and fee 0 -> the engagement order generalisation opens ideas 1, 5, 6, 7, 12"
+        ],
+        "open_questions": [
+          "OQ-AUDI2-1 Event idea cards for 47 as specified (draft + idea flag + visibility branch + comment thread + per-head field); Belki as a third answer or only Varim / Yokum",
+          "OQ-AUDI2-2 capabilities, not personas: hosts.profile_kind + host_capabilities in 219-B (47) and the client tier-check removal list as d24b / R11b scope",
+          "OQ-AUDI2-3 the commission: platform_fee_bps per engagement kind (tickets, deposits, orders, organiser services)",
+          "OQ-AUDI2-4 the profession set for idea 7 (Sanatci / Muzisyen, DJ, Egitmen / Konusmaci, Sahne sanatcisi, Fotografci / Video, Organizator)",
+          "OQ-AUDI2-5 hotel: QR at the desk first, no PMS API, as the direction"
+        ],
+        "deviations": [
+          "DV-AUDI2-1 the earlier ideas review: not found (the brief names no packet; the JF-CLOSE-027 evidence tree has no ideas folder; the disk was not searched); IDEAS-20261115.md is the 15 Nov English rendering of the list, used to read the Turkish only",
+          "DV-AUDI2-2 platform 219a head is d14e50a2 (P9R20-19, 219_14) - the head at session time; no staging read; no emulator; every code fact is from static reading",
+          "DV-AUDI2-3 desk research: public pages via web search only (Apple guidelines + forums, Google Play policy, Oracle OHIP docs, Stripe docs); guideline wording to be re-checked at implementation time",
+          "DV-AUDI2-4 ledger script ported from audit-venue-1b-20261128 scripts/ledger_auditvenue1b.py (same guards); dry run on a copy of the live ledger first; the bridge records the ledger plan, the write results are in LEDGER_RESULT.txt"
+        ],
+        "reports": {
+          "IDEAS_ASSESSMENT.md": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-ideas-2-20261128/IDEAS_ASSESSMENT.md (sha256 5846C6C4763E762D60AF63322D794D7817BDA34DAD186E8BFDF31C6FBC1971B2)",
+          "CONCEPT_EVENT_IDEA_CARDS.md": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-ideas-2-20261128/CONCEPT_EVENT_IDEA_CARDS.md (sha256 B7EE1EAF2FBD6AFB6A7B67A186795D213D6710705D5729E442482E0F03560CAC)",
+          "CONCEPT_MENUS_PREORDER.md": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-ideas-2-20261128/CONCEPT_MENUS_PREORDER.md (sha256 314C80E77C8C5309349017D78811ACF73A252A8785C068A3D5C57A5571EE71A2)",
+          "PERSONA_MODEL.md": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-ideas-2-20261128/PERSONA_MODEL.md (sha256 D1F6A87D3E7CBC47660FCBD66759F5179FF0A467141795AF00CEBAF8444791BB)",
+          "BRIDGE_AUDIT_IDEAS_2.txt": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-ideas-2-20261128/BRIDGE_AUDIT_IDEAS_2.txt (sha256 9D58097AE288EDB3F5A02A485D633953B7D9811E446A47FBD39ECFF31C1A7A80)"
+        },
+        "code_change": "none",
+        "track_pointers": "asserted unchanged (D-LEDGER-POINTERS-1); every other node unchanged",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-ideas-2-20261128/IDEAS_ASSESSMENT.md",
+        "record_sha256": "5846C6C4763E762D60AF63322D794D7817BDA34DAD186E8BFDF31C6FBC1971B2",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-ideas-2-20261128/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge addendum)",
+        "pushed": false,
+        "production": "Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14; web production site e473ba9 / dashboard 1a61614; AUDIT-IDEAS-2 changed nothing (static reading of read-only clones + public desk research; no staging read; no emulator; production never contacted)"
       }
     },
     {
@@ -173439,6 +173508,16 @@
       "change_request": "none",
       "authority": "AUDITOR (the AUDIT-VENUE-1b session; 0 sub-agents; brief by the Owner)",
       "reason": "JF027-AUDIT-VENUE-1b (auditor; 0 sub-agents; no code change, no code commit, no push; static reading of read-only clones; Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14; web production site e473ba9 / dashboard 1a61614; AUDIT-VENUE-1b changed nothing (static reading of read-only clones; no staging read, no counts taken; no emulator; production never contacted)): edit matrix (artboards 9-10), parity findings 12, editor quality, RELEASE-2 list, DASHBOARD-SPEC-1 section 8 Mekan proposal. Deviations 4. New node X +audit-venue-1b AUDITED, pointer Owner rulings OQ-AUDVB-1 (mobile / web split for a business), OQ-AUDVB-2 (opening hours separate from booking: 219-B public hours read), OQ-AUDVB-3 (one cover source with \"Kapak yap\") and the DASHBOARD-SPEC-1 section 8 proposal -> 219-B / R11b / d24b items per VENUE_R2_LIST.md; G6, track pointers, accepted heads and every other node unchanged."
+    },
+    {
+      "at": "2026-11-28T11:19:50.000Z",
+      "kind": "JF027_AUDIT_IDEAS_2_STUDIED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "ANALYST (the AUDIT-IDEAS-2 session; 0 sub-agents; brief by the Owner)",
+      "reason": "JF027-AUDIT-IDEAS-2 (analyst; 0 sub-agents; no code change, no code commit, no push; static reading of read-only clones + public desk research; Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14; web production site e473ba9 / dashboard 1a61614; AUDIT-IDEAS-2 changed nothing (static reading of read-only clones + public desk research; no staging read; no emulator; production never contacted)): 12 ideas assessed, items 13, two one-page concepts (idea 10, idea 12), Part B persona model. Deviations 4. New node X +audit-ideas-2 STUDIED, pointer Owner answers OQ-AUDI2-1 (idea cards for 47), OQ-AUDI2-2 (capabilities, not personas, in 219-B), OQ-AUDI2-3 (commission rate per engagement kind), OQ-AUDI2-4 (profession set), OQ-AUDI2-5 (hotel QR-at-desk direction) -> 219-B / d24b / R11b scoping; G6, track pointers, accepted heads and every other node unchanged."
     }
   ],
   "delegated_decision_policy": {
@@ -199718,6 +199797,14 @@
       "note": "audit note, not an Owner decision (the Owner rules OQ-AUDVB-1..3)",
       "track": "X",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-1b-20261128/VENUE_PARITY.md"
+    },
+    {
+      "id": "D-027-AUDIT-IDEAS-2",
+      "status": "OPS_DONE",
+      "at": "2026-11-28T11:19:50.000Z",
+      "note": "study note, not an Owner decision (the Owner answers OQ-AUDI2-1..5)",
+      "track": "X",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-ideas-2-20261128/IDEAS_ASSESSMENT.md"
     }
   ],
   "scope_dispositions": [
@@ -331005,5 +331092,6 @@
   "updated_at_before_20261127_build_45": "2026-11-27T07:59:31.000Z",
   "updated_at_before_20261128_build_46": "2026-11-27T13:03:45.000Z",
   "updated_at_before_20261128_audit_venue_1": "2026-11-28T01:36:38.000Z",
-  "updated_at_before_20261128_audit_venue_1b": "2026-11-28T02:10:17.000Z"
+  "updated_at_before_20261128_audit_venue_1b": "2026-11-28T02:10:17.000Z",
+  "updated_at_before_20261128_audit_ideas_2": "2026-11-28T10:41:53.000Z"
 }
