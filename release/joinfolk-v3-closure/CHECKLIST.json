@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-28T18:46:46.000Z",
+  "updated_at": "2026-11-28T20:21:04.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -36775,6 +36775,13 @@
           "status": "OPEN",
           "reason": "D-219A-ACCEPT recorded (Owner 2026-11-28 19:45 (Europe/Berlin)) by JF027-LEDGER-COMMIT-1 (records; 0 sub-agents): Platform p9-platform 219a accepted head 09f59a03 -> d14e50a2 (= 09f59a03 [218] + contracts + migrations 219_01-219_10, 219_12-219_14; manifest #228-#240; on staging otzfwilsiqrvbpcyahuv); basis REVIEW-219A-1 PASS (P1 0 / P2 0 / P3 6). Rulings: OQ-219A-1 -> 219-B G1 as 219_20a (retention job fix; production presumed affected, no action before OPS-PROD-219); R219A-02/-03/-04 -> one docs-only commit on 219b day 1; R219A-01/-05 -> record addendum + C45-F1 ruling copied (this packet); C45-F1 option (a) and F-7 closed as reduced quoted from BRIDGE_219A.txt. P node -> ACCEPTED (Owner) · d14e50a2 · 219-A + 219_14 on staging (D-219A-ACCEPT) · production 218 @ 09f59a03 (unchanged; OPS-PROD-219 = 219-A + 219-B after 20 Dec), pointer P9-R21 + OPS-PROD-219. Task statuses, next_checkpoint, execution checkpoint and G6 unchanged. PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 @ d14e50a2 (otzfwilsiqrvbpcyahuv); web production site e473ba9 / dashboard 1a61614; this packet changes no code and ran no staging / production command.",
           "evidence": "C:/dev/jf-briefs/D-219A-ACCEPT.txt"
+        },
+        {
+          "at": "2026-11-28T20:21:04.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-P9-R21 G1 (P9 track, 219-B, implementer; FREEZE-219B) at Platform 219b d9fe48e9 (d14e50a2 + 8 commits, 0 sub-agents): the 219-B contracts (frozen) and the five G1 migrations (manifest 241-245: 219_20, 219_20a, 219_21, 219_22, 219_23); applied to staging otzfwilsiqrvbpcyahuv after a dry run on a restore of backup C; each G1 migration through the runbook as postgres on the local chain: 1 attempt + REAPPLY, 0 warnings, the previous mode nothing_to_do, drift refused, down = the previous fingerprint; behaviour 12/12, 6/6, 14/14, 11/11, 10/10 (each fails on its previous head); all eighteen 219 suites pass on 219_23; node tests pass except the 3 pre-existing failures; open: 028E profile 219-B after the last group (a G1 world answers 104 / 37 locally); the first real 04:00 UTC retention run; G2 next; P9 node +p9-r21 IMPLEMENTED on staging (219-B G1: 219_20, 219_20a, 219_21, 219_22, 219_23) · G2 next · 219-A ACCEPTED (Owner) d14e50a2 unchanged · production 218 @ 09f59a03 (unchanged; OPS-PROD-219 = 219-A + 219-B after 20 Dec), node pointer P9-R21 G2 + OPS-PROD-219 (binds d9fe48e9); track, global, S and D pointers, G6, accepted heads (platform_accepted_head d14e50a2) and task statuses unchanged; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 + 219-B G1 (219_20 .. 219_23) @ d9fe48e9 (otzfwilsiqrvbpcyahuv); production is never a target.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r21-20261129/RECORD_219B_G1.md"
         }
       ],
       "execution_subgates": [
@@ -63930,9 +63937,9 @@
         "pointer_rule_20261028_records_3": "node pointer -> STORE-READY (the next packet on the D-13 head); track pointers unchanged (D-LEDGER-POINTERS-1: acceptances move the node pointer only)"
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2 +review-151-r2 +p9-r15-accept +p9-r16 +review-155 +p9-r16-accept +p9-r17 +p9-r17-r1 +review-161 +p9-r17-r2 +p9-r17-r3 +review-161-r1 +p9-r17-accept +p9-r18 +review-168 +p9-r18-r1 +review-168-r1 +p9-r18-accept +ops-218 +ops-prod-0 +p9-r19 +review-169 +p9-r19-accept +ops-prod-1 +pc-post-1 +hygiene-prod-1 +p9-r20 +review-219a +d-219a-accept",
-        "status": "ACCEPTED (Owner) · d14e50a2 · 219-A + 219_14 on staging (D-219A-ACCEPT) · production 218 @ 09f59a03 (unchanged; OPS-PROD-219 = 219-A + 219-B after 20 Dec)",
-        "pointer": "P9-R21 + OPS-PROD-219",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2 +review-151-r2 +p9-r15-accept +p9-r16 +review-155 +p9-r16-accept +p9-r17 +p9-r17-r1 +review-161 +p9-r17-r2 +p9-r17-r3 +review-161-r1 +p9-r17-accept +p9-r18 +review-168 +p9-r18-r1 +review-168-r1 +p9-r18-accept +ops-218 +ops-prod-0 +p9-r19 +review-169 +p9-r19-accept +ops-prod-1 +pc-post-1 +hygiene-prod-1 +p9-r20 +review-219a +d-219a-accept +p9-r21",
+        "status": "IMPLEMENTED on staging (219-B G1: 219_20, 219_20a, 219_21, 219_22, 219_23) · G2 next · 219-A ACCEPTED (Owner) d14e50a2 unchanged · production 218 @ 09f59a03 (unchanged; OPS-PROD-219 = 219-A + 219-B after 20 Dec)",
+        "pointer": "P9-R21 G2 + OPS-PROD-219",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -66047,6 +66054,18 @@
           "pointer": "P9-R21 + OPS-PROD-219",
           "pushed": false,
           "production": "PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 @ d14e50a2 (otzfwilsiqrvbpcyahuv); web production site e473ba9 / dashboard 1a61614; this packet changes no code and ran no staging / production command"
+        },
+        "node_before_20261128_p9r21g1": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2 +review-151-r2 +p9-r15-accept +p9-r16 +review-155 +p9-r16-accept +p9-r17 +p9-r17-r1 +review-161 +p9-r17-r2 +p9-r17-r3 +review-161-r1 +p9-r17-accept +p9-r18 +review-168 +p9-r18-r1 +review-168-r1 +p9-r18-accept +ops-218 +ops-prod-0 +p9-r19 +review-169 +p9-r19-accept +ops-prod-1 +pc-post-1 +hygiene-prod-1 +p9-r20 +review-219a +d-219a-accept",
+        "status_before_20261128_p9r21g1": "ACCEPTED (Owner) · d14e50a2 · 219-A + 219_14 on staging (D-219A-ACCEPT) · production 218 @ 09f59a03 (unchanged; OPS-PROD-219 = 219-A + 219-B after 20 Dec)",
+        "pointer_before_20261128_p9r21g1": "P9-R21 + OPS-PROD-219",
+        "p9_r21_g1_20261128_p9r21g1": {
+          "at": "2026-11-28T20:21:04.000Z",
+          "head": "d9fe48e96027eb66dbf045024776955d14b9802b",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r21-20261129/RECORD_219B_G1.md",
+          "record_sha256": "C0E9E4555234F81CC8641802F96388BA378BDDB5982D02E41A5CA85F7410756C",
+          "next": "P9-R21 G2 + OPS-PROD-219",
+          "see": "p9_r21_g1_implemented_20261128_p9r21g1",
+          "note": "219-B G1 (manifest entries 241-245) applied to staging otzfwilsiqrvbpcyahuv 2026-11-28 20:15:33-20:16:08Z at d9fe48e9; production stays at 218 @ 09f59a03 (platform_accepted_head d14e50a2 unchanged); G2 next"
         }
       },
       "s_de_d_20261024_records_1": {
@@ -95754,6 +95773,91 @@
         "accepted_heads": "unchanged (platform_accepted_head 09f59a03; acceptance = D-219A-ACCEPT)",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 @ d14e50a2 (otzfwilsiqrvbpcyahuv); web production site e473ba9 / dashboard 1a61614; production touched: NO"
+      },
+      "p9_r21_g1_implemented_20261128_p9r21g1": {
+        "at": "2026-11-28T20:21:04.000Z",
+        "date": "2026-11-28",
+        "packet": "JF027-P9-R21 (P9 track, 219-B, the RELEASE-2 server train; implementer; FREEZE-219B; group G1 Event time & lifecycle applied to staging by the Owner instruction of 2026-11-28)",
+        "node": "+p9-r21",
+        "status": "IMPLEMENTED on staging (219-B G1: 219_20, 219_20a, 219_21, 219_22, 219_23) · G2 next · 219-A ACCEPTED (Owner) d14e50a2 unchanged · production 218 @ 09f59a03 (unchanged; OPS-PROD-219 = 219-A + 219-B after 20 Dec)",
+        "pointer": "P9-R21 G2 + OPS-PROD-219",
+        "implementer": "one AI session, 0 sub-agents",
+        "brief": "C:/dev/jf-briefs/P9-R21.md (sha256 4433A4205CEBCCC459B4F5FE9DD6E5C25FAE926367D6DCF0BB573253FAC50461)",
+        "freeze": "C:/dev/jf-briefs/FREEZE-219B.txt (sha256 56E543BE9CFC19E6939EE76E0151FAB84A3858129CFB39DB571074A571B719C3)",
+        "binds": "d9fe48e96027eb66dbf045024776955d14b9802b",
+        "freeze_219b_answers": "FQ-B1 ideas with tasks / Varim+Belki notice / client id; FQ-B2 219B-S2c IN (memory archive); FQ-B3 ledger opening balance; FQ-B4 (a); FQ-B5 kept + venue ownership capability; FQ-B6 (a); FQ-B7 anon for get_venue_hours_v1 only; FQ-B8 (b); FQ-B9 confirmed; FQ-B10 accepted; FQ-B11 1 hour; FQ-B12 decide after G4",
+        "platform": {
+          "worktree": "C:/dev/joinfolk-worktrees/p9-platform",
+          "branch": "219b",
+          "base": "d14e50a288942f27c5c83757e079aa744c71b6a6",
+          "head": "d9fe48e96027eb66dbf045024776955d14b9802b",
+          "commits": [
+            "77dc754c P9R21-1: the accepted 219-A readings written into the frozen contracts (docs only; D-219A-ACCEPT, REVIEW-219A-1 R219A-02/-03/-04). FLAGS_V1 §1 can_scan gains \"checkin_opened_at IS NOT NULL an",
+            "a1525e8c P9R21-2: the 219-B contracts, day 1 (docs only; status DRAFT until FREEZE-219B). The 219-A text is extended, never changed: each frozen file gains a trailing \"219-B (JF027-P9-R21)\" section an",
+            "d457ceb9 P9R21-3: FREEZE-219B (2026-11-28 20:20) applied to the 219-B contracts (docs only; before 219_20). Every 219-B section and new file now reads FROZEN by FREEZE-219B. FQ-B1: IDEAS_V1 reconciled",
+            "a505d1d0 P9R21-4: migration 219_20 - the end time is optional for real (D-END-1; FREEZE-219A FQ-2 -> 219B-S2b; contract LIFECYCLES.md §7.1, FROZEN by FREEZE-219B). 20270307000000_p9_r21_219_20_end_tim",
+            "08fd88a6 P9R21-5: migration 219_20a - the daily retention job no longer aborts (OQ-219A-1 and R219A-06, D-219A-ACCEPT; contract LIFECYCLES.md §7.2, FROZEN by FREEZE-219B). 20270307003000_p9_r21_219_20",
+            "415711fa P9R21-6: migration 219_21 - trash completion: the memory archive instead of a purge (219B-S2c IN, FREEZE-219B FQ-B2), copy_event_v1 (AUDC-13), the 25 219-B error codes (contract LIFECYCLES.md",
+            "e7067e41 P9R21-7: migration 219_22 - publish readiness v3 (AUDC-1, D-COVER-REQ-1; FREEZE-219B FQ-B11; contract LIFECYCLES.md §7.5, FROZEN by FREEZE-219B; a ruled behaviour change of publish v4). 20270",
+            "d9fe48e9 P9R21-8: migration 219_23 - save_event_draft_v1, the one-transaction idempotent draft save (AUDC-5; contract LIFECYCLES.md §7.6, FROZEN by FREEZE-219B; G1 complete). 20270307030000_p9_r21_219"
+          ],
+          "pushed": false
+        },
+        "migrations_219b_g1": [
+          {
+            "mode": "219_20",
+            "entry": 241,
+            "file": "20270307000000_p9_r21_219_20_end_time.sql",
+            "pin": "7AB9EC3DE8A4C31A13A7C4579282EE9C38CE4FD13FFA22189CA7F680BF9DE2AE"
+          },
+          {
+            "mode": "219_20a",
+            "entry": 242,
+            "file": "20270307003000_p9_r21_219_20a_retention_fix.sql",
+            "pin": "0641E399831C4DCEE78F95FFEE9FA4C20806072CFE43D65A83B797C71FCE250D"
+          },
+          {
+            "mode": "219_21",
+            "entry": 243,
+            "file": "20270307010000_p9_r21_219_21_trash_copy.sql",
+            "pin": "55F2C06C56760C7D8F0DC4EE5F1A3DA1A549F33F1448C09D38B2E7A104E78974"
+          },
+          {
+            "mode": "219_22",
+            "entry": 244,
+            "file": "20270307020000_p9_r21_219_22_readiness.sql",
+            "pin": "B3202B1A61306391A91F0540D57951D1A6573BEA424A0BD20DC916237AD6107A"
+          },
+          {
+            "mode": "219_23",
+            "entry": 245,
+            "file": "20270307030000_p9_r21_219_23_save_draft.sql",
+            "pin": "A2A8CB33B047AD7BB6AE6BF16A970FA161F019F0BBBF0CC36ADAF585F52C9D5B"
+          }
+        ],
+        "staging": {
+          "summary": "backup C C:/dev/staging-backups/staging-pre-219b-g1-20261128T201102Z.dump (77,649,370 B, sha256 abcd59ad...); dry run on its restore 5/5 committed, 303/303 suite rows; live 2026-11-28 20:15:33.711Z-20:16:08.158Z five runbook calls committed on attempt 1, 0 warnings, 0 lock waits; ledger 277 -> 282 (head 20270307030000); db diff vs the local train: the one pre-existing operator function; anon 73; reader audit listed only; retention trial (rolled back) commits: 7 drafts purged, 0 skipped",
+          "backup_c_sha256": "abcd59ad61464b5640ee0ddd390bdf3b5601c96d438fe84f098e20cbde9583b0"
+        },
+        "proof": {
+          "summary": "each G1 migration through the runbook as postgres on the local chain: 1 attempt + REAPPLY, 0 warnings, the previous mode nothing_to_do, drift refused, down = the previous fingerprint; behaviour 12/12, 6/6, 14/14, 11/11, 10/10 (each fails on its previous head); all eighteen 219 suites pass on 219_23; node tests pass except the 3 pre-existing failures",
+          "suites_on_staging_copy": "303 / 303",
+          "logs": "p9-r21-20261129/logs/PROOF_219_*.txt, ALL_SUITES_ON_245.txt"
+        },
+        "open": "028E profile 219-B after the last group (a G1 world answers 104 / 37 locally); the first real 04:00 UTC retention run; G2 next",
+        "declared_deviations": "D-1 no events_ends_after_starts_v1 (events_time_order is the same rule); D-2 per-row subtransactions instead of a per-row COMMIT (the cron command is pinned by 028E); D-3 copy_event_v1 does not share a managed video; D-4 save_event_draft_v1 needs starts_at, refuses access.price_cents; D-5 the two event_rsvps write policies keep the stored end; D-6 no supabase db reset (the inventory instead)",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r21-20261129/RECORD_219B_G1.md",
+        "record_sha256": "C0E9E4555234F81CC8641802F96388BA378BDDB5982D02E41A5CA85F7410756C",
+        "record_note": "the SHA-256 of the complete record file (RECORD_219B_G1.md), computed after its last section (10, Ledger); frozen before the dry run (R113-3 method)",
+        "bridge": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r21-20261129/BRIDGE_219B_G1.txt (final after this write)",
+        "contract_bridge": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r21-20261129/BRIDGE_219B_CONTRACT.txt",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r21-20261129/SHA256_EVIDENCE_G1.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge)",
+        "next": "P9-R21 G2 (219_24 .. 219_26, relics) on d9fe48e9, the same proof discipline, a staging backup before its apply; after G5: 028E profile 219-B, the build-47 compatibility hour, REVIEW-219B-1; OPS-PROD-219 (219-A + 219-B) after 20 Dec under its own ruling",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged (platform_accepted_head d14e50a2)",
+        "owner_acceptance": "NOT_RECORDED",
+        "production": "PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 + 219-B G1 (219_20 .. 219_23) @ d9fe48e9 (otzfwilsiqrvbpcyahuv); production is never a target"
       }
     },
     {
@@ -175267,7 +175371,7 @@
       "write_boundary": "This run only001/002 documentation/evidence; later tasks require exact write authorization. Decision acceptance is not implementation, security, browser/native UAT or release acceptance."
     }
   ],
-  "execution_checkpoint": "JF027_P9_R20_IMPLEMENTED_ON_STAGING_REVIEW_219A_1_NEXT_P_e540d59c",
+  "execution_checkpoint": "JF027_P9_R21_G1_IMPLEMENTED_ON_STAGING_G2_NEXT_P_d9fe48e9",
   "revision_history": [
     {
       "at": "2026-09-08T11:17:46.836Z",
@@ -183074,6 +183178,16 @@
       "change_request": "none",
       "authority": "OWNER (D-219A-ACCEPT) + RECORDS (JF027-LEDGER-COMMIT-1; 0 sub-agents)",
       "reason": "D-219A-ACCEPT recorded (Owner 2026-11-28 19:45 (Europe/Berlin)) by JF027-LEDGER-COMMIT-1 (records; 0 sub-agents): Platform p9-platform 219a accepted head 09f59a03 -> d14e50a2 (= 09f59a03 [218] + contracts + migrations 219_01-219_10, 219_12-219_14; manifest #228-#240; on staging otzfwilsiqrvbpcyahuv); basis REVIEW-219A-1 PASS (P1 0 / P2 0 / P3 6). Rulings: OQ-219A-1 -> 219-B G1 as 219_20a (retention job fix; production presumed affected, no action before OPS-PROD-219); R219A-02/-03/-04 -> one docs-only commit on 219b day 1; R219A-01/-05 -> record addendum + C45-F1 ruling copied (this packet); C45-F1 option (a) and F-7 closed as reduced quoted from BRIDGE_219A.txt. P node -> ACCEPTED (Owner) · d14e50a2 · 219-A + 219_14 on staging (D-219A-ACCEPT) · production 218 @ 09f59a03 (unchanged; OPS-PROD-219 = 219-A + 219-B after 20 Dec), pointer P9-R21 + OPS-PROD-219. Task statuses, next_checkpoint, execution checkpoint and G6 unchanged. PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 @ d14e50a2 (otzfwilsiqrvbpcyahuv); web production site e473ba9 / dashboard 1a61614; this packet changes no code and ran no staging / production command."
+    },
+    {
+      "at": "2026-11-28T20:21:04.000Z",
+      "kind": "JF027_P9_R21_G1_IMPLEMENTED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "IMPLEMENTER (P9-R21 brief; FREEZE-219B; the Owner instruction of 2026-11-28 \"continue with G1 ... staging apply\"; 0 sub-agents)",
+      "reason": "JF027-P9-R21 G1 (P9 track, 219-B, implementer; FREEZE-219B) at Platform 219b d9fe48e9 (d14e50a2 + 8 commits, 0 sub-agents): the 219-B contracts (frozen) and the five G1 migrations (manifest 241-245: 219_20, 219_20a, 219_21, 219_22, 219_23); applied to staging otzfwilsiqrvbpcyahuv after a dry run on a restore of backup C; each G1 migration through the runbook as postgres on the local chain: 1 attempt + REAPPLY, 0 warnings, the previous mode nothing_to_do, drift refused, down = the previous fingerprint; behaviour 12/12, 6/6, 14/14, 11/11, 10/10 (each fails on its previous head); all eighteen 219 suites pass on 219_23; node tests pass except the 3 pre-existing failures; open: 028E profile 219-B after the last group (a G1 world answers 104 / 37 locally); the first real 04:00 UTC retention run; G2 next; P9 node +p9-r21 IMPLEMENTED on staging (219-B G1: 219_20, 219_20a, 219_21, 219_22, 219_23) · G2 next · 219-A ACCEPTED (Owner) d14e50a2 unchanged · production 218 @ 09f59a03 (unchanged; OPS-PROD-219 = 219-A + 219-B after 20 Dec), node pointer P9-R21 G2 + OPS-PROD-219 (binds d9fe48e9); track, global, S and D pointers, G6, accepted heads (platform_accepted_head d14e50a2) and task statuses unchanged; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 + 219-B G1 (219_20 .. 219_23) @ d9fe48e9 (otzfwilsiqrvbpcyahuv); production is never a target."
     }
   ],
   "delegated_decision_policy": {
@@ -210854,7 +210968,7 @@
     ]
   },
   "check_level_gate_policy": "Conjunctive task_dependencies/dependencies (VERIFIED), check_dependencies (VERIFIED), decision_dependencies (ADOPTED_UNDER_OWNER_DELEGATION). Subgates only open their exact scope; parent completion retains all original required checks/dependencies. Missing references/cycles fail closed. D07/final release gates unchanged.",
-  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r20-20261128/RECORD_219A.md",
+  "checkpoint_evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r21-20261129/RECORD_219B_G1.md",
   "execution_checkpoint_history": [
     {
       "at": "2026-09-08T12:54:52.118Z",
@@ -323026,6 +323140,14 @@
       "kind": "INDEPENDENT_REVIEW_RECORDED",
       "detail": "review 219A-1 of JF027-P9-R20 at platform 219a d14e50a2: PASS; P node pointer D-219A-ACCEPT; the execution checkpoint, track and global pointers unchanged",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-219a-20261128/FINDINGS_219A.md"
+    },
+    {
+      "at": "2026-11-28T20:21:04.000Z",
+      "previous": "JF027_P9_R20_IMPLEMENTED_ON_STAGING_REVIEW_219A_1_NEXT_P_e540d59c",
+      "current": "JF027_P9_R21_G1_IMPLEMENTED_ON_STAGING_G2_NEXT_P_d9fe48e9",
+      "kind": "IMPLEMENTATION_RECORDED",
+      "detail": "P9-R21 G1 (219-B) implemented at Platform 219b d9fe48e9 and applied to staging (IMPLEMENTED on staging (219-B G1)); P9 node pointer P9-R21 G2 + OPS-PROD-219; track / global pointers unchanged",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r21-20261129/RECORD_219B_G1.md"
     }
   ],
   "next_checkpoint": {
@@ -342664,5 +342786,8 @@
   "updated_at_before_20261128_build_47": "2026-11-28T15:54:47.000Z",
   "updated_at_before_20261128_submit_47": "2026-11-28T16:55:07.000Z",
   "updated_at_before_20261128_review219a": "2026-11-28T17:58:02.000Z",
-  "updated_at_before_20261128_d219a_accept": "2026-11-28T18:37:36.000Z"
+  "updated_at_before_20261128_d219a_accept": "2026-11-28T18:37:36.000Z",
+  "execution_checkpoint_before_20261128_p9r21g1": "JF027_P9_R20_IMPLEMENTED_ON_STAGING_REVIEW_219A_1_NEXT_P_e540d59c",
+  "checkpoint_evidence_before_20261128_p9r21g1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r20-20261128/RECORD_219A.md",
+  "updated_at_before_20261128_p9r21g1": "2026-11-28T18:46:46.000Z"
 }

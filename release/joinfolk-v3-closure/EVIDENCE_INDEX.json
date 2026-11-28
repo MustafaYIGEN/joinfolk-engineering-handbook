@@ -91614,6 +91614,27 @@
         "RECORD_LEDGER_COMMIT_1.md": "written after the commit (hash in BRIDGE_LEDGER_COMMIT_1.txt)"
       },
       "limitations": "records only; the evidence tree is not a git repository, so the two record addenda are not in the commit (their hashes are); PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 @ d14e50a2 (otzfwilsiqrvbpcyahuv); web production site e473ba9 / dashboard 1a61614; this packet changes no code and ran no staging / production command"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R21-G1-20261128",
+      "class": "TASK_RECORD+CONTRACTS_219B+MIGRATIONS_219B_G1+LOCAL_PROOFS+STAGING_BACKUP_C+STAGING_DRY_RUN+STAGING_APPLY+CATALOGUE_DIFF+RETENTION_TRIAL",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r21-20261129/RECORD_219B_G1.md",
+      "sha256": "C0E9E4555234F81CC8641802F96388BA378BDDB5982D02E41A5CA85F7410756C",
+      "observed_at": "2026-11-28T20:21:04.000Z",
+      "status": "IMPLEMENTED_ON_STAGING_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "the runbook (tools/jf022-apply-runbook/apply_022s_migration.sh) modes 219_20, 219_20a, 219_21, 219_22, 219_23 on staging (scripts/live_g1.sh), after the dry run on a restore of backup C (scripts/dryrun_g1.sh)",
+      "exit_code": 0,
+      "scope": "JF027-P9-R21 G1 (Platform 219b d9fe48e9 = d14e50a2 + 8 commits; 219-B contracts; G1 migrations 241-245) applied to staging otzfwilsiqrvbpcyahuv",
+      "verdict": "IMPLEMENTED_ON_STAGING_G1_AWAITING_G2_AND_REVIEW_219B_1",
+      "files": {
+        "RECORD_219B_G1.md (final, all sections)": "C0E9E4555234F81CC8641802F96388BA378BDDB5982D02E41A5CA85F7410756C",
+        "SHA256_EVIDENCE_G1.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_219B_G1.txt": "the bridge, kept in the evidence folder",
+        "BRIDGE_219B_CONTRACT.txt": "the day-1 contract bridge"
+      },
+      "limitations": "implementer self-check (REVIEW-219B-1 is another session, after G5); proofs on the local disposable container p20-db; 028E profile 219-B not yet (after the last group: a G1 world answers 104 / 37 locally); supabase db reset not run (no CLI; the per-object inventory instead); PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 + 219-B G1 (219_20 .. 219_23) @ d9fe48e9 (otzfwilsiqrvbpcyahuv); production is never a target"
     }
   ],
   "source_references": [
@@ -92105,8 +92126,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R20_IMPLEMENTED_ON_STAGING_REVIEW_219A_1_NEXT_P_e540d59c",
-  "updated_at": "2026-11-28T18:46:46.000Z",
+  "execution_checkpoint": "JF027_P9_R21_G1_IMPLEMENTED_ON_STAGING_G2_NEXT_P_d9fe48e9",
+  "updated_at": "2026-11-28T20:21:04.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -92826,5 +92847,7 @@
   "updated_at_before_20261128_build_47": "2026-11-28T15:54:47.000Z",
   "updated_at_before_20261128_submit_47": "2026-11-28T16:55:07.000Z",
   "updated_at_before_20261128_review219a": "2026-11-28T17:58:02.000Z",
-  "updated_at_before_20261128_d219a_accept": "2026-11-28T18:37:36.000Z"
+  "updated_at_before_20261128_d219a_accept": "2026-11-28T18:37:36.000Z",
+  "updated_at_before_20261128_p9r21g1": "2026-11-28T18:46:46.000Z",
+  "execution_checkpoint_before_20261128_p9r21g1": "JF027_P9_R20_IMPLEMENTED_ON_STAGING_REVIEW_219A_1_NEXT_P_e540d59c"
 }
