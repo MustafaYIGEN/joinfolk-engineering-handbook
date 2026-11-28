@@ -11249,3 +11249,32 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
   > **D-028E-1 (Owner, 2026-11-24 08:30)** — 028E checks the function bodies as of the current head: updated to the 218 bodies so that a clean 218 database gives **0 FAIL** apart from the cron-row items the runbook lists as expected; its #215 expectation (128/12) is kept as a second profile selectable by head, so OPS-PROD-1's pre-run at #215 and full run at #218 both have exact expectations.
 
 - Applied by JF027-P9-R19 (fresh implementer session; Platform worktree p9-r10 from 889ff84b; subagents 0; commit budget 4). PRODUCTION NOT_APPLIED (at #44).
+
+## D-027-AUDIT-VENUE-1 (audit note, not an Owner decision; X track; 2026-11-28T02:00:06.000Z)
+
+- Brief: C:/dev/jf-briefs/AUDIT-VENUE-1.md (SHA-256 F102371F06B8473DCD7CF7FE5F4BD2A96A32BBA8F3C6D7E766CBCD17C1B66E3B). Heads: Mobile 6c7b02ee6f5bad8faa9dd8834dd30ed1485db888, Web e473ba9854a565363fdd15466119f0d1e51f1d30, Platform 27e0431ad127037e50ec121179584faa3c26c78e (219a). No code change; not committed; not pushed.
+- Findings (the Owner rules OQ-AUDV-1 first; then the 219-B / d24a / R11 items):
+  - AUDV-1 P1 Event reservation tier contradiction: set_event_modules_v1 RESERVATION_REQUIRES_SEMI_PRO (20270222120000:3740-3828) vs create_reservation_v2 -> _event_native_commerce_allowed_v1 tier pro (20260917120023:614-633); mobile offers Rezervasyonlu to semi_pro only (CreateEventScreen.tsx:176-181) -> every guest refused - 219-B + d24a
+  - AUDV-2 P2 hub incoming_reservations = venue_reservations only (219_03:455-466); Event reservations of a venue Host never reach the Semi-Pro rail - 219-B
+  - AUDV-3 P2 hub ReservationCard can_show_qr = confirmed (219_03:445) but no reservation code exists - 219-B guard
+  - AUDV-4 P2 no reservation reminder (venue or Event) - 219-B
+  - AUDV-5 P2 no no-show status; pending consumes capacity (_venue_reservation_consumes_capacity_v1 20261018120000:54-61; max_reservations counts pending) - 219-B
+  - AUDV-6 P3 host venue check-in not idempotent vs staff idempotent; window closes at slot end (r10:1498 vs :1566) - 219-B
+  - AUDV-7 P3 mobile hard-codes Event reservation guest_count 1 (my-reservations.unified.ts:178) though the column exists - d24a
+  - AUDV-8 P3 dashboard shows the Event-reservation block for every semi_pro Event (AttendeesPage.tsx:125-126) - R11b
+  - AUDV-9 P3 a venue is public with only a name (_venue_public_visible_v1 r10:1999-2012; no readiness / published flag) - 219-B + R11b
+  - AUDV-10 P4 two public reads for one business page (mobile get_public_venue_detail_v2, web get_public_venue_surface_v3) - 47
+  - AUDV-11 P4 host decision note appended into the guest note (r10:1463-1466) - 47
+  - AUDV-12 P4 PLAUSIBLE create_layout_v2 does not check p_venue_id belongs to p_host_id (r13:2892) - 219-B
+  - AUDV-13 P4 no reservation surface on the public web (app CTA only; PublicVenuePage.tsx:147-150) - 47
+- Open questions:
+  - OQ-AUDV-1 which tier owns Event reservations (semi_pro only per D-TICKET-CREATE-1 / semi_pro + pro)
+  - OQ-AUDV-2 RELEASE-2 slice: offerings shown as "Alanlar" (copy + UI only) - yes / no
+  - OQ-AUDV-3 venue publish readiness (name, address, timezone, poster, a window) before public - 219-B now or 47
+- Deviations:
+  - DV-AUDV-1 AUDIT-46 CAPABILITY_MATRIX.md / PLATFORM_MAP.md and AUDIT-CREATE-1 CREATE_INVENTORY.md not read (they live in evidence roots, which the brief forbade searching); facts re-derived from code
+  - DV-AUDV-2 the evidence root and the ledger node were completed after the Owner named the evidence root (2026-11-28); the reports were written first in C:/dev/jf-audit-venue/out and copied unchanged (byte-equal)
+  - DV-AUDV-3 no staging read and no counts taken (none needed); no emulator run ("emulator free" not given); every finding is from code (CONFIRMED = read end to end, PLAUSIBLE = one link not followed)
+  - DV-AUDV-4 ledger script ported from audit-relics-20261128 scripts/ledger_auditrelics1.py (same guards); dry run on a copy of the live ledger first
+- Reports: VENUE_MAP.md (9952438AE93CFC63), RESERVATION_FINDINGS.md (094A54761B206A32), LAYOUT_EDITOR_SEMI_PRO.md (771981D2972DC31A), RESERVATION_QR.md (A7212AD5BE7E836B), VENUE_RAILS.md (D70462BA519B97E6), VENUE_PROPOSAL.md (067C4DA7A76D3613), BRIDGE_AUDIT_VENUE.txt (432048F211DA1B8B) in C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-20261128.
+- Production unchanged: 218 @ 09f59a03; staging 218 -> 219-A (apply in progress); web production site 2083294 (-> e473ba9 by OPS-WEB-15) / dashboard 1a61614; AUDIT-VENUE-1 changed nothing (static reading of read-only clones; no staging read, no counts taken; no emulator; production never contacted).

@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-28T00:54:34.000Z",
+  "updated_at": "2026-11-28T02:00:06.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -36124,6 +36124,13 @@
           "status": "OPEN",
           "reason": "JF027-BUILD-46 (D-23e-R2-ACCEPT, BUILD-46 brief, D-LABELS-1 RELEASE-1 build): build 46 from the D-23e-R2-ACCEPT head 6c7b02e + the version commit 00d8f062 ([NATIVE] by policy, D-OTA-1: app.json buildNumber / versionCode 45 -> 46 only; version / runtime 1.0.1 unchanged; 0 sub-agents; not pushed), EAS profile production (+ the session-local production-apk profile of BUILD-44/45 for the APK of record, not committed), EAS environment production. Env: EAS environment production (the BUILD-43/44/45 mechanism), 10 names, identical name / visibility / type / updated date / value class to BUILD-45 (out/ENV_DIFF_46.txt SAME_AS_45; out/ENV_NAMES_46_production.tsv; values never printed). Pair: hash compare (sha256[:16], out/PAIR_HASH_GATE_46.txt before the builds against the 45 AAB, out/PAIR_HASH_46.txt after): EAS production URL 6a599411 = https://<PROD_PROJECT_REF>.supabase.co, EAS anon key da631727 = prod.env PROD_ANON_KEY = BUILD-45; baked 1x URL + 1x anon key in the 46 AAB / APK / IPA, staging pair 0x, PROD_PUBLISHABLE_KEY 0x -> the same production values as BUILD-45, no stop. Credentials: eas credentials interactive-only (OQ-B46-4); remote credentials used; IPA provisioning d5a78f9b + distribution cert sha1 A4F17ED3 = 45; AAB + APK upload cert SHA-1 B8:BC:...:D4:90 = 45; play.signing.txt = the Play app-signing fingerprints (SHA-1 21:86:...:57), not a build input; no credential changed. Bundle: Hermes bundles AAB = APK ae66a284, IPA 7945a7c0: production id 1, staging id 0, production URL 1, anon key 1, staging anon key 0, Maps key 0, secrets 0 of 46 names, 0 over every AAB / APK entry, test aids 0, MEDIA_SWAP / VIEWER_READY 0 (out/ARTEFACT_CHECK_46.txt); evidence folder secret scan out/SECRETS_GREP_46.txt. iOS: EAS a77d96cd-4252-453f-a5df-a0eb0867cd05 FINISHED 2026-11-28T00:31:13Z (gitCommitHash 00d8f06, channel production, runtime 1.0.1), buildNumber 46 (remote 45 -> 46), IPA sha256 2e058c54d47cefe3614bb5a6d85c9dadab87cb9dd2dcba307773fbb380664365, 1.0.1 / 46; --auto-submit submission 00d4eed9-6f60-403e-bf73-20239e866084 scheduled (ASC 6763148887); TestFlight processing = Owner confirms (OQ-B46-5); no App Store version changed or submitted. Android: EAS 17eacb1c-608f-44b6-91d2-4f5e1ac2d044 FINISHED 2026-11-28T00:47:42Z (gitCommitHash 00d8f06, profile production), versionCode 46 (remote 45 -> 46) / 1.0.1, AAB C:/jfb/joinfolk-46.aab sha256 f9b42347e2cdef6657f16817dcfc8c8186337855b5800cacae8f3fe58c855d7b (LATEST_AAB.txt); 23 permission strings = 45; Play upload = SUBMIT-46. APK: EAS f03b0b5f-4ad1-44b8-ad92-cdb243be0508 FINISHED 2026-11-28T00:48:18Z (temporary profile production-apk = BUILD-45, restored right after the upload), C:/jfb/apk_build46_6c7b02e.apk sha256 60d553e4f553f250a6bf56f6eb12ea69f2d00319331f2a4608b01736dfe71a82 (LATEST_APK.txt), versionCode 46 / 1.0.1, 4 ABIs, upload-key v2-signed, 37 uses-permission = 45; JS bundle = the AAB's. Smoke: PASS on the API 36 emulator (read-only AVD): production APK 46 install / versionCode 46 1.0.1 / cold launch to sign-in / FATAL 0 ANR 0 (no sign-in); staging flows on the staging APK of the same code apk_d23er2_6c7b02e (OQ-B46-2): test Host sign-in, cold-open video Event d937864e never black (grey placeholder -> first frame), Yonet > Kapak on draft 0b40e22b open by 2.2 s no freeze, draft created + named refusals \"Enter a place\" / \"No place chosen - add the place\" with 0 publish calls, bell no count with an empty list (server total_unread 90 unattributed, OBS-B46-1); FATAL / ANR 0. Store states: ASC / TestFlight and the EAS submission state not readable (OQ-B46-5); Play not touched (SUBMIT-46); nothing submitted for review, nothing released. 7 open questions, 3 observations. New nodes D +d-23e-r2-accept (ACCEPTED conditionally, pointer BUILD-46) and D +build-46, BUILT (not submitted for review, not released) · RELEASE-1 build (D-LABELS-1) = build 46 (version 1.0.1, iOS buildNumber 46 + Android versionCode 46, runtime 1.0.1, EAS production, backend production nufwrcqjiwbtydgcsukv) from the D-23e-R2-ACCEPT head 6c7b02e + version commit 00d8f06 · iOS auto-submitted to App Store Connect / TestFlight; AAB C:/jfb/joinfolk-46.aab + production-config APK C:/jfb/apk_build46_6c7b02e.apk; nothing submitted for App Review / Play review (SUBMIT-46); D-23e-R2-ACCEPT condition (Owner TestFlight 46 check of items 1-5) pending, pointer Owner TestFlight 46 check -> SUBMIT-46 (by 2 Dec) -> RELEASE-1 (10 / 12 Dec); G6, track pointers, accepted heads and every other node unchanged; PRODUCTION APPLIED through 218 @ 09f59a03; web production site 2083294 / dashboard 1a61614; this packet ran no production command (the binaries only carry the public production pair).",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/build-46-20261128/RECORD_BUILD_46.md"
+        },
+        {
+          "at": "2026-11-28T02:00:06.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-AUDIT-VENUE-1 (auditor; 0 sub-agents; no code change, no commit, no push; static reading of read-only clones; Production unchanged: 218 @ 09f59a03; staging 218 -> 219-A (apply in progress); web production site 2083294 (-> e473ba9 by OPS-WEB-15) / dashboard 1a61614; AUDIT-VENUE-1 changed nothing (static reading of read-only clones; no staging read, no counts taken; no emulator; production never contacted)): venue map, reservation findings 13, layout editor verdict (47), reservation QR (47), rails, proposal. Deviations 4. New node X +audit-venue-1 AUDITED, pointer Owner ruling on AUDV-1 (which tier owns Event reservations: semi_pro only / semi_pro + pro) -> 219-B item (create_reservation_v2 gate, AUDV-2 hub incoming with kind, AUDV-3 can_show_qr guard) + d24a item (offer Rezervasyonlu only where it books; party size AUDV-7) + R11a sidebar Mekanlar explicit; G6, track pointers, accepted heads and every other node unchanged.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-20261128/RESERVATION_FINDINGS.md"
         }
       ],
       "execution_subgates": [
@@ -86883,6 +86890,68 @@
         "accepted_heads": "unchanged",
         "release": "NOT_SUBMITTED / NOT_RELEASED (Owner TestFlight 46 check, then SUBMIT-46; no Play release before 10 / 12 Dec)",
         "production": "PRODUCTION APPLIED through 218 @ 09f59a03; web production site 2083294 / dashboard 1a61614; this packet ran no production command (the binaries only carry the public production pair)"
+      },
+      "audit_venue_1_20261128_audit_venue_1": {
+        "at": "2026-11-28T02:00:06.000Z",
+        "date": "2026-11-28",
+        "packet": "JF027-AUDIT-VENUE-1 (X track, cross-track audit of the Semi-Pro venue persona, read-only; auditor session; 0 sub-agents)",
+        "node": "X +audit-venue-1",
+        "status": "AUDITED (read-only; mobile 6c7b02e, web e473ba9, platform 219a 27e0431a): 13 findings AUDV-1..13 (P1 x1: Event reservations cannot be taken on any newly configured Event - set_event_modules_v1 allows the reservation module only for semi_pro, create_reservation_v2 accepts only pro via _event_native_commerce_allowed_v1; P2 x4: hub incoming_reservations omits Event reservations, can_show_qr with no reservation code, no reminders, no no-show / pending holds capacity); venue map (no publish flag: public with a name only); layout editor for Semi-Pro -> 47 (RELEASE-2 slice: offerings as areas, no server change); reservation QR -> 47 as an additive 219-B sibling check_in_reservation_v1 (check_in_v1 is ticket-keyed, can_scan_event_v1 Pro-only); rails + first-class business list; proposal blocks for Kroki artboards 9-11",
+        "pointer": "Owner ruling on AUDV-1 (which tier owns Event reservations: semi_pro only / semi_pro + pro) -> 219-B item (create_reservation_v2 gate, AUDV-2 hub incoming with kind, AUDV-3 can_show_qr guard) + d24a item (offer Rezervasyonlu only where it books; party size AUDV-7) + R11a sidebar Mekanlar explicit",
+        "heads": {
+          "mobile": "6c7b02ee6f5bad8faa9dd8834dd30ed1485db888",
+          "web": "e473ba9854a565363fdd15466119f0d1e51f1d30",
+          "platform": "27e0431ad127037e50ec121179584faa3c26c78e (219a)"
+        },
+        "brief": "C:/dev/jf-briefs/AUDIT-VENUE-1.md (sha256 F102371F06B8473DCD7CF7FE5F4BD2A96A32BBA8F3C6D7E766CBCD17C1B66E3B)",
+        "decisions_recorded": [
+          "D-027-AUDIT-VENUE-1"
+        ],
+        "findings": [
+          "AUDV-1 P1 Event reservation tier contradiction: set_event_modules_v1 RESERVATION_REQUIRES_SEMI_PRO (20270222120000:3740-3828) vs create_reservation_v2 -> _event_native_commerce_allowed_v1 tier pro (20260917120023:614-633); mobile offers Rezervasyonlu to semi_pro only (CreateEventScreen.tsx:176-181) -> every guest refused - 219-B + d24a",
+          "AUDV-2 P2 hub incoming_reservations = venue_reservations only (219_03:455-466); Event reservations of a venue Host never reach the Semi-Pro rail - 219-B",
+          "AUDV-3 P2 hub ReservationCard can_show_qr = confirmed (219_03:445) but no reservation code exists - 219-B guard",
+          "AUDV-4 P2 no reservation reminder (venue or Event) - 219-B",
+          "AUDV-5 P2 no no-show status; pending consumes capacity (_venue_reservation_consumes_capacity_v1 20261018120000:54-61; max_reservations counts pending) - 219-B",
+          "AUDV-6 P3 host venue check-in not idempotent vs staff idempotent; window closes at slot end (r10:1498 vs :1566) - 219-B",
+          "AUDV-7 P3 mobile hard-codes Event reservation guest_count 1 (my-reservations.unified.ts:178) though the column exists - d24a",
+          "AUDV-8 P3 dashboard shows the Event-reservation block for every semi_pro Event (AttendeesPage.tsx:125-126) - R11b",
+          "AUDV-9 P3 a venue is public with only a name (_venue_public_visible_v1 r10:1999-2012; no readiness / published flag) - 219-B + R11b",
+          "AUDV-10 P4 two public reads for one business page (mobile get_public_venue_detail_v2, web get_public_venue_surface_v3) - 47",
+          "AUDV-11 P4 host decision note appended into the guest note (r10:1463-1466) - 47",
+          "AUDV-12 P4 PLAUSIBLE create_layout_v2 does not check p_venue_id belongs to p_host_id (r13:2892) - 219-B",
+          "AUDV-13 P4 no reservation surface on the public web (app CTA only; PublicVenuePage.tsx:147-150) - 47"
+        ],
+        "open_questions": [
+          "OQ-AUDV-1 which tier owns Event reservations (semi_pro only per D-TICKET-CREATE-1 / semi_pro + pro)",
+          "OQ-AUDV-2 RELEASE-2 slice: offerings shown as \"Alanlar\" (copy + UI only) - yes / no",
+          "OQ-AUDV-3 venue publish readiness (name, address, timezone, poster, a window) before public - 219-B now or 47"
+        ],
+        "deviations": [
+          "DV-AUDV-1 AUDIT-46 CAPABILITY_MATRIX.md / PLATFORM_MAP.md and AUDIT-CREATE-1 CREATE_INVENTORY.md not read (they live in evidence roots, which the brief forbade searching); facts re-derived from code",
+          "DV-AUDV-2 the evidence root and the ledger node were completed after the Owner named the evidence root (2026-11-28); the reports were written first in C:/dev/jf-audit-venue/out and copied unchanged (byte-equal)",
+          "DV-AUDV-3 no staging read and no counts taken (none needed); no emulator run (\"emulator free\" not given); every finding is from code (CONFIRMED = read end to end, PLAUSIBLE = one link not followed)",
+          "DV-AUDV-4 ledger script ported from audit-relics-20261128 scripts/ledger_auditrelics1.py (same guards); dry run on a copy of the live ledger first"
+        ],
+        "reports": {
+          "VENUE_MAP.md": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-20261128/VENUE_MAP.md (sha256 9952438AE93CFC63AC9120527C7E973DB0E4421897770E677419BE40850FEF5C)",
+          "RESERVATION_FINDINGS.md": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-20261128/RESERVATION_FINDINGS.md (sha256 094A54761B206A3210A72245AEDD8817012C23B8739D5DF9DE0F4C870FC3234F)",
+          "LAYOUT_EDITOR_SEMI_PRO.md": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-20261128/LAYOUT_EDITOR_SEMI_PRO.md (sha256 771981D2972DC31A4C34875BE0854C4F357E341AC033330E603E03239909E7F7)",
+          "RESERVATION_QR.md": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-20261128/RESERVATION_QR.md (sha256 A7212AD5BE7E836B799AC74111B33122CA8447C6139854FE94D5A93D3CE22225)",
+          "VENUE_RAILS.md": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-20261128/VENUE_RAILS.md (sha256 D70462BA519B97E6DF8DBF7366741FD8F32F46DAE3C68FB60C7B6DF5AE7214E3)",
+          "VENUE_PROPOSAL.md": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-20261128/VENUE_PROPOSAL.md (sha256 067C4DA7A76D36139732EF7C0127263064A32C5263505384DCBFB7461D5B34FD)",
+          "BRIDGE_AUDIT_VENUE.txt": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-20261128/BRIDGE_AUDIT_VENUE.txt (sha256 432048F211DA1B8B01ABF5FB73624FA5AAC1E076DEA9497B92A34FAF7736FEA1)"
+        },
+        "code_change": "none",
+        "track_pointers": "asserted unchanged (D-LEDGER-POINTERS-1); every other node unchanged",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-20261128/RESERVATION_FINDINGS.md",
+        "record_sha256": "094A54761B206A3210A72245AEDD8817012C23B8739D5DF9DE0F4C870FC3234F",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-20261128/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge addendum)",
+        "pushed": false,
+        "production": "Production unchanged: 218 @ 09f59a03; staging 218 -> 219-A (apply in progress); web production site 2083294 (-> e473ba9 by OPS-WEB-15) / dashboard 1a61614; AUDIT-VENUE-1 changed nothing (static reading of read-only clones; no staging read, no counts taken; no emulator; production never contacted)"
       }
     },
     {
@@ -173283,6 +173352,16 @@
       "change_request": "none",
       "authority": "OWNER (D-23e-R2-ACCEPT, BUILD-46 brief) + RELEASE ENGINEER (0 sub-agents)",
       "reason": "JF027-BUILD-46 (D-23e-R2-ACCEPT, BUILD-46 brief, D-LABELS-1 RELEASE-1 build): build 46 from the D-23e-R2-ACCEPT head 6c7b02e + the version commit 00d8f062 ([NATIVE] by policy, D-OTA-1: app.json buildNumber / versionCode 45 -> 46 only; version / runtime 1.0.1 unchanged; 0 sub-agents; not pushed), EAS profile production (+ the session-local production-apk profile of BUILD-44/45 for the APK of record, not committed), EAS environment production. Env: EAS environment production (the BUILD-43/44/45 mechanism), 10 names, identical name / visibility / type / updated date / value class to BUILD-45 (out/ENV_DIFF_46.txt SAME_AS_45; out/ENV_NAMES_46_production.tsv; values never printed). Pair: hash compare (sha256[:16], out/PAIR_HASH_GATE_46.txt before the builds against the 45 AAB, out/PAIR_HASH_46.txt after): EAS production URL 6a599411 = https://<PROD_PROJECT_REF>.supabase.co, EAS anon key da631727 = prod.env PROD_ANON_KEY = BUILD-45; baked 1x URL + 1x anon key in the 46 AAB / APK / IPA, staging pair 0x, PROD_PUBLISHABLE_KEY 0x -> the same production values as BUILD-45, no stop. Credentials: eas credentials interactive-only (OQ-B46-4); remote credentials used; IPA provisioning d5a78f9b + distribution cert sha1 A4F17ED3 = 45; AAB + APK upload cert SHA-1 B8:BC:...:D4:90 = 45; play.signing.txt = the Play app-signing fingerprints (SHA-1 21:86:...:57), not a build input; no credential changed. Bundle: Hermes bundles AAB = APK ae66a284, IPA 7945a7c0: production id 1, staging id 0, production URL 1, anon key 1, staging anon key 0, Maps key 0, secrets 0 of 46 names, 0 over every AAB / APK entry, test aids 0, MEDIA_SWAP / VIEWER_READY 0 (out/ARTEFACT_CHECK_46.txt); evidence folder secret scan out/SECRETS_GREP_46.txt. iOS: EAS a77d96cd-4252-453f-a5df-a0eb0867cd05 FINISHED 2026-11-28T00:31:13Z (gitCommitHash 00d8f06, channel production, runtime 1.0.1), buildNumber 46 (remote 45 -> 46), IPA sha256 2e058c54d47cefe3614bb5a6d85c9dadab87cb9dd2dcba307773fbb380664365, 1.0.1 / 46; --auto-submit submission 00d4eed9-6f60-403e-bf73-20239e866084 scheduled (ASC 6763148887); TestFlight processing = Owner confirms (OQ-B46-5); no App Store version changed or submitted. Android: EAS 17eacb1c-608f-44b6-91d2-4f5e1ac2d044 FINISHED 2026-11-28T00:47:42Z (gitCommitHash 00d8f06, profile production), versionCode 46 (remote 45 -> 46) / 1.0.1, AAB C:/jfb/joinfolk-46.aab sha256 f9b42347e2cdef6657f16817dcfc8c8186337855b5800cacae8f3fe58c855d7b (LATEST_AAB.txt); 23 permission strings = 45; Play upload = SUBMIT-46. APK: EAS f03b0b5f-4ad1-44b8-ad92-cdb243be0508 FINISHED 2026-11-28T00:48:18Z (temporary profile production-apk = BUILD-45, restored right after the upload), C:/jfb/apk_build46_6c7b02e.apk sha256 60d553e4f553f250a6bf56f6eb12ea69f2d00319331f2a4608b01736dfe71a82 (LATEST_APK.txt), versionCode 46 / 1.0.1, 4 ABIs, upload-key v2-signed, 37 uses-permission = 45; JS bundle = the AAB's. Smoke: PASS on the API 36 emulator (read-only AVD): production APK 46 install / versionCode 46 1.0.1 / cold launch to sign-in / FATAL 0 ANR 0 (no sign-in); staging flows on the staging APK of the same code apk_d23er2_6c7b02e (OQ-B46-2): test Host sign-in, cold-open video Event d937864e never black (grey placeholder -> first frame), Yonet > Kapak on draft 0b40e22b open by 2.2 s no freeze, draft created + named refusals \"Enter a place\" / \"No place chosen - add the place\" with 0 publish calls, bell no count with an empty list (server total_unread 90 unattributed, OBS-B46-1); FATAL / ANR 0. Store states: ASC / TestFlight and the EAS submission state not readable (OQ-B46-5); Play not touched (SUBMIT-46); nothing submitted for review, nothing released. 7 open questions, 3 observations. New nodes D +d-23e-r2-accept (ACCEPTED conditionally, pointer BUILD-46) and D +build-46, BUILT (not submitted for review, not released) · RELEASE-1 build (D-LABELS-1) = build 46 (version 1.0.1, iOS buildNumber 46 + Android versionCode 46, runtime 1.0.1, EAS production, backend production nufwrcqjiwbtydgcsukv) from the D-23e-R2-ACCEPT head 6c7b02e + version commit 00d8f06 · iOS auto-submitted to App Store Connect / TestFlight; AAB C:/jfb/joinfolk-46.aab + production-config APK C:/jfb/apk_build46_6c7b02e.apk; nothing submitted for App Review / Play review (SUBMIT-46); D-23e-R2-ACCEPT condition (Owner TestFlight 46 check of items 1-5) pending, pointer Owner TestFlight 46 check -> SUBMIT-46 (by 2 Dec) -> RELEASE-1 (10 / 12 Dec); G6, track pointers, accepted heads and every other node unchanged; PRODUCTION APPLIED through 218 @ 09f59a03; web production site 2083294 / dashboard 1a61614; this packet ran no production command (the binaries only carry the public production pair)."
+    },
+    {
+      "at": "2026-11-28T02:00:06.000Z",
+      "kind": "JF027_AUDIT_VENUE_1_AUDITED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "AUDITOR (the AUDIT-VENUE-1 session; 0 sub-agents; brief by the Owner)",
+      "reason": "JF027-AUDIT-VENUE-1 (auditor; 0 sub-agents; no code change, no commit, no push; static reading of read-only clones; Production unchanged: 218 @ 09f59a03; staging 218 -> 219-A (apply in progress); web production site 2083294 (-> e473ba9 by OPS-WEB-15) / dashboard 1a61614; AUDIT-VENUE-1 changed nothing (static reading of read-only clones; no staging read, no counts taken; no emulator; production never contacted)): venue map, reservation findings 13, layout editor verdict (47), reservation QR (47), rails, proposal. Deviations 4. New node X +audit-venue-1 AUDITED, pointer Owner ruling on AUDV-1 (which tier owns Event reservations: semi_pro only / semi_pro + pro) -> 219-B item (create_reservation_v2 gate, AUDV-2 hub incoming with kind, AUDV-3 can_show_qr guard) + d24a item (offer Rezervasyonlu only where it books; party size AUDV-7) + R11a sidebar Mekanlar explicit; G6, track pointers, accepted heads and every other node unchanged."
     }
   ],
   "delegated_decision_policy": {
@@ -199546,6 +199625,14 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-163-r2-20261118/TASK_RECORD_JF027_REVIEW_163_R2.md"
+    },
+    {
+      "id": "D-027-AUDIT-VENUE-1",
+      "status": "OPS_DONE",
+      "at": "2026-11-28T02:00:06.000Z",
+      "note": "audit note, not an Owner decision (the Owner rules OQ-AUDV-1..3)",
+      "track": "X",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-20261128/RESERVATION_FINDINGS.md"
     }
   ],
   "scope_dispositions": [
@@ -330831,5 +330918,6 @@
   "updated_at_before_20261124_p9r19": "2026-11-24T07:10:49.000Z",
   "updated_at_before_20261127_build_44": "2026-11-24T08:16:47.000Z",
   "updated_at_before_20261127_build_45": "2026-11-27T07:59:31.000Z",
-  "updated_at_before_20261128_build_46": "2026-11-27T13:03:45.000Z"
+  "updated_at_before_20261128_build_46": "2026-11-27T13:03:45.000Z",
+  "updated_at_before_20261128_audit_venue_1": "2026-11-28T01:36:38.000Z"
 }

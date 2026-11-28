@@ -89838,6 +89838,31 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
       },
       "limitations": "build session self-check; ASC / TestFlight / EAS submission state not read; iPhone TestFlight 46 checks and heat are the Owner's; eas credentials not readable non-interactively (artefact identities compared); the staging flows ran on the staging APK of the same code, the production APK only to its sign-in screen; PRODUCTION APPLIED through 218 @ 09f59a03; web production site 2083294 / dashboard 1a61614; this packet ran no production command (the binaries only carry the public production pair)"
+    },
+    {
+      "evidence_id": "EV-JF027-AUDIT-VENUE-1-20261128",
+      "class": "AUDIT_RECORD+STATIC_READING+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/audit-venue-20261128/RESERVATION_FINDINGS.md",
+      "sha256": "094A54761B206A3210A72245AEDD8817012C23B8739D5DF9DE0F4C870FC3234F",
+      "observed_at": "2026-11-28T02:00:06.000Z",
+      "status": "AUDITED",
+      "track": "X",
+      "task": "JF-CLOSE-027",
+      "command": "read-only clones (git clone --no-checkout + detached checkout); static reading (git grep, sed over migrations and the post-r2 baseline; scripts/lastdef.sh); scripts/ledger_auditvenue1.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-AUDIT-VENUE-1 (Mobile 6c7b02ee, Web e473ba98, Platform 27e0431a; static only)",
+      "verdict": "AUDITED",
+      "files": {
+        "VENUE_MAP.md": "9952438AE93CFC63AC9120527C7E973DB0E4421897770E677419BE40850FEF5C",
+        "RESERVATION_FINDINGS.md": "094A54761B206A3210A72245AEDD8817012C23B8739D5DF9DE0F4C870FC3234F",
+        "LAYOUT_EDITOR_SEMI_PRO.md": "771981D2972DC31A4C34875BE0854C4F357E341AC033330E603E03239909E7F7",
+        "RESERVATION_QR.md": "A7212AD5BE7E836B799AC74111B33122CA8447C6139854FE94D5A93D3CE22225",
+        "VENUE_RAILS.md": "D70462BA519B97E6DF8DBF7366741FD8F32F46DAE3C68FB60C7B6DF5AE7214E3",
+        "VENUE_PROPOSAL.md": "067C4DA7A76D36139732EF7C0127263064A32C5263505384DCBFB7461D5B34FD",
+        "BRIDGE_AUDIT_VENUE.txt": "432048F211DA1B8B01ABF5FB73624FA5AAC1E076DEA9497B92A34FAF7736FEA1",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge addendum)"
+      },
+      "limitations": "static reading only; no staging read; no emulator run; Production unchanged: 218 @ 09f59a03; staging 218 -> 219-A (apply in progress); web production site 2083294 (-> e473ba9 by OPS-WEB-15) / dashboard 1a61614; AUDIT-VENUE-1 changed nothing (static reading of read-only clones; no staging read, no counts taken; no emulator; production never contacted)"
     }
   ],
   "source_references": [
@@ -90330,7 +90355,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R19_IMPLEMENTED_REVIEW_169_NEXT_P_09f59a03",
-  "updated_at": "2026-11-28T00:54:34.000Z",
+  "updated_at": "2026-11-28T02:00:06.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -90962,5 +90987,6 @@
   "execution_checkpoint_before_20261124_p9r19": "JF027_P9_R18_R1_IMPLEMENTED_REVIEW_168_R1_NEXT_P_889ff84b",
   "updated_at_before_20261127_build_44": "2026-11-24T08:16:47.000Z",
   "updated_at_before_20261127_build_45": "2026-11-27T07:59:31.000Z",
-  "updated_at_before_20261128_build_46": "2026-11-27T13:03:45.000Z"
+  "updated_at_before_20261128_build_46": "2026-11-27T13:03:45.000Z",
+  "updated_at_before_20261128_audit_venue_1": "2026-11-28T01:36:38.000Z"
 }
