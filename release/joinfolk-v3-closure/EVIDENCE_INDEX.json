@@ -92066,6 +92066,28 @@
         "RECORD_LEDGER_COMMIT_2.md": "written after the commit (hash in BRIDGE_LEDGER_COMMIT_2.txt)"
       },
       "limitations": "records only; the evidence tree is not a git repository, so the record and bridge are not in the commit; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + R1 + R2 (219_36) @ cfc045e9 (otzfwilsiqrvbpcyahuv); web production site e473ba9 / dashboard 1a61614; this packet changes no code and ran no staging / production command"
+    },
+    {
+      "evidence_id": "EV-JF027-SEED-SHOWCASE-2-20261129",
+      "class": "STAGING_SEED+RPC_RUN+READ_BACK+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/seed-showcase-2-20261129/RECORD_SEED_SHOWCASE_2.md",
+      "sha256": "DD78974AA9A1C76C859BFBBC1BD3DFE31ECA0EA0AF3E2BF97DABEE0C15CD9229",
+      "observed_at": "2026-11-29T18:55:20.000Z",
+      "status": "SEEDED",
+      "track": "X",
+      "task": "JF-CLOSE-027",
+      "command": "pg_dump backup; node tools/unsplash.mjs search / pick / fetch / trigger; python tools/build_media2.py; node seed_showcase.mjs --unseed / --dry-run / --apply --locale tr|de / --verify (psql in a supabase/postgres container, staging-only guard); tools/gen_relic_v2.py + upload_relic_v2.mjs; reseed_live.sql dry run; scripts/ledger_seedshowcase2.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-SEED-SHOWCASE-2 (staging otzfwilsiqrvbpcyahuv; Platform 1ab7ce33 read-only)",
+      "verdict": "SEEDED",
+      "files": {
+        "RECORD_SEED_SHOWCASE_2.md": "DD78974AA9A1C76C859BFBBC1BD3DFE31ECA0EA0AF3E2BF97DABEE0C15CD9229",
+        "ASSETS_LICENSE.md": "2F528625772E0FD37E9D993D400A4167CDA101836A6291953C223C07F01237F8",
+        "SHOWCASE_SCREENS.md": "C67AF624D4B057FBFBD46811DBA7AD9A3048B11CE533AA66241F9211C4508B4C",
+        "BRIDGE_SEED_SHOWCASE_2.txt": "1C69A2AE9D9D00948164AC152D928DC3FB545ED924DF3C353ADD58A947AC0F58",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge addendum)"
+      },
+      "limitations": "no emulator walk; EN not applied live; verification through the app read RPCs as the hero (Elif / Mira); Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete (migrations through 20270307160000, unchanged by SEED-SHOWCASE-2; synthetic showcase data re-written: TR world applied at the end, plus 140 relic v2 placeholder assets); web production site e473ba9 / dashboard 1a61614; production never contacted"
     }
   ],
   "source_references": [
@@ -92558,7 +92580,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R21_R2_IMPLEMENTED_ON_STAGING_LEDGER_COMMIT_2_NEXT_P_cfc045e9",
-  "updated_at": "2026-11-29T15:58:12.000Z",
+  "updated_at": "2026-11-29T18:55:20.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -93305,5 +93327,6 @@
   "updated_at_before_20261129_p9r21r2": "2026-11-29T15:42:45.000Z",
   "execution_checkpoint_before_20261129_p9r21r2": "JF027_P9_R21_G5_IMPLEMENTED_ON_STAGING_REVIEW_NEXT_P_f96a55c1",
   "updated_at_before_20261129_p9r21r1": "2026-11-29T15:43:47.000Z",
-  "updated_at_before_20261129_ledgercommit2": "2026-11-29T15:57:48.000Z"
+  "updated_at_before_20261129_ledgercommit2": "2026-11-29T15:57:48.000Z",
+  "updated_at_before_20261129_seed_showcase_2": "2026-11-29T18:45:12.000Z"
 }

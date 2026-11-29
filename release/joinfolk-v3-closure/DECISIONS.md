@@ -12554,3 +12554,37 @@ P9-R21-R2 done: `219b` @ cfc045e9 (= 9a4e7fee + 219_36 closure-reason privacy [#
 - Brief: C:/dev/jf-briefs/LEDGER-COMMIT-2.md (SHA-256 6B952CE9888F7BF0DD0162B80591F6BD6F6760BEB64D231FCCEF96AF024EC993). One records session, 0 sub-agents.
 - P9-R21-R1 ledger script re-run against the live ledger (R219B1b-01; adaptations LC2-A1 .. A4 in ledger-commit-2-20261129/scripts/ledger_p9r21_r1_rerun.py); D-219B-ACCEPT and D-24a-ACCEPT recorded; the S node already carries REVIEW-R11b's verdict (REPAIR_REQUIRED -> S-PW-R11b-R1), not written again; 15 RULINGS-46 sections copied.
 - The pending ledger stack is committed as one local catch-up commit (no push; 10_Status/ not staged). PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + R1 + R2 (219_36) @ cfc045e9 (otzfwilsiqrvbpcyahuv); web production site e473ba9 / dashboard 1a61614; this packet changes no code and ran no staging / production command.
+
+## D-027-SEED-SHOWCASE-2 (record note, not an Owner decision; X track; 2026-11-29T18:55:20.000Z)
+
+- Brief: C:/dev/jf-briefs/SEED-SHOWCASE-2.md (SHA-256 DAEE48450A41C7BBB5A6D3F3B64FC7DBC14B3EF75AF023893BEE7B95E6019D1B). Platform 1ab7ce33ddcd7bfd0e11ffd168c588917a8d45ed (219b, read-only clone). Staging data write only (synthetic); no code change; only these ledger hunks committed; not pushed.
+- Facts:
+  - SEED2-1 imagery: 82 Unsplash photos (24 searches, cached in C:/dev/jf-assets/showcase/unsplash; 3 picks rejected at the visual review), 15 generated faces (SFHQ-T2I SDXL subset), media2/ 100 files; ASSETS_LICENSE.md one licence line per file; download endpoint triggered for 82 / 82 used photos, <= 48 API calls per rolling hour, no second key
+  - SEED2-2 locales: locales/tr.json (SEED-1 copy unchanged), de.json, en.json (same structure, checked); the seed SQL reads every user-visible string from the plan (showcase.t, showcase.area_title); --apply refuses while another locale is applied
+  - SEED2-3 runs: unseed SEED-1 TR (0) -> apply TR -> Elif read-back -> re-apply identical -> unseed (0) -> apply DE -> Mira read-back -> re-apply identical -> unseed (0) -> apply TR (final); 16 world counts equal in every run
+  - SEED2-4 fixes: unseed covers review_prompts_v1 + app_diagnostics (219-B tables); phase 2 waits for the per-minute cancel fan-out cron (K8) so the final mix is exactly 6 unread
+  - SEED2-5 relic v2 assets (R219B-09): 70 cards + 70 overlays, placeholder emblems in relic-assets/v2/ on staging; 70/70 pass the RELIC_ASSET_MISSING existence test
+  - SEED2-6 backup before any write: C:/dev/staging-backups/staging-pre-showcase2-20261129T164328Z.dump (sha256 09f0d63a64b10fbea0d14d8c69e8c856cb8e1ca6ed2b5c7dcb0c98054fa23c9b)
+- Open questions:
+  - OQ-S2-1 Unsplash hotlink guideline vs re-hosted crops: fine for staging screenshots and store / website images, or own photos only there?
+  - OQ-S2-2 keep the 140 placeholder relic v2 emblems on staging until the real art arrives, or remove them?
+  - OQ-S2-3 accept the DE / EN cast and the two adapted titles, or name them?
+- Deviations:
+  - DV-S2-1 staging at 20270307160000 (219-B complete), not the SEED-1 head
+  - DV-S2-2 unseed extended: review_prompts_v1, app_diagnostics (198 device-diagnostic rows of the showcase sign-ins); the first attempt refused itself and rolled back
+  - DV-S2-3 K8 cancel notifications arrive by a per-minute cron: phase 2 now waits for the fan-out; the first DE run (7 unread) was re-applied
+  - DV-S2-4 Unsplash hotlink guideline vs re-hosted crops in staging Storage (licence allows; OQ-S2-1)
+  - DV-S2-5 download triggers paced over three windows of the demo tier (22 / 48 / 12; never > 48 calls per rolling hour); 82 / 82 complete
+  - DV-S2-6 faces from the SFHQ-T2I set (no offline generator installed)
+  - DV-S2-7 one search answer lost to a file-name bug and asked again (counted)
+  - DV-S2-8 env keys are roles: SHOWCASE_ELIF_* signs in Mira Lindqvist in de / en
+  - DV-S2-9 event-media is private: checked through URLs signed with the hero session
+  - DV-S2-10 Storage API removes 19 objects per unseed, the platform the rest; 0 showcase objects left every time
+  - DV-S2-11 DE / EN cast and two adapted titles chosen in the session
+  - DV-S2-12 relic v2 emblem size chosen (v1 objects answer 404)
+  - DV-S2-13 EN not applied live (structure-checked)
+  - DV-S2-14 no emulator walk; read-back through the hero JWT
+  - DV-S2-15 venue gallery 4:5 (SEED-1 4:3)
+  - DV-S2-16 ledger script ported from seed-showcase-20261129 scripts/ledger_seedshowcase1.py (same guards); dry run on a copy of the live ledger first
+- Reports: RECORD_SEED_SHOWCASE_2.md (DD78974AA9A1C76C), ASSETS_LICENSE.md (2F528625772E0FD3), SHOWCASE_SCREENS.md (C67AF624D4B057FB), BRIDGE_SEED_SHOWCASE_2.txt (1C69A2AE9D9D0094) in C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/seed-showcase-2-20261129.
+- Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete (migrations through 20270307160000, unchanged by SEED-SHOWCASE-2; synthetic showcase data re-written: TR world applied at the end, plus 140 relic v2 placeholder assets); web production site e473ba9 / dashboard 1a61614; production never contacted.

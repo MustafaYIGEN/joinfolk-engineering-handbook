@@ -8646,3 +8646,11 @@ S-PW-R3 + S-PW-R3-R1 are ACCEPTED (Owner) at Web spw `d1d4224` = the Packet C We
 - D-24a-ACCEPT (Owner 2026-11-29 13:35 (Europe/Berlin)): Mobile d24 @ 1df3abb accepted (d24a + R1 + R2); row d_24a_accept_20261129_d24a_accept, pointer d24b; RR2-01 is the first d24b item (D-ERROR-COPY-1).
 - P9-R21-R1 recorded live by re-running its ledger script (R219B1b-01). S node: REVIEW-R11b REPAIR_REQUIRED -> S-PW-R11b-R1 (already written by REVIEW-R11b). DECISIONS.md: 15 RULINGS-46 rulings of 28-29 Nov copied verbatim.
 - Next: OPS-PROD-219 (219-A + 219-B + R1 + R2 at cfc045e9, after 20 Dec, own ruling); d24b from 1df3abb against Kroki v8; S-PW-R11b-R1 -> REVIEW-R11b-R1. Pushing the handbook is the Owner's call. PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + R1 + R2 (219_36) @ cfc045e9 (otzfwilsiqrvbpcyahuv); web production site e473ba9 / dashboard 1a61614; this packet changes no code and ran no staging / production command.
+
+# HANDOFF - JF-CLOSE-027 SEED-SHOWCASE-2: SEEDED (X track, staging seed write: real-looking imagery + three content locales; 2026-11-29)
+
+- World on staging (TR applied): the SEED-1 world with Unsplash photos (covers 4:5, memories / wall originals, venue gallery 4:5) and generated faces; licence log ASSETS_LICENSE.md.
+- Locales: node seed_showcase.mjs --unseed, then --apply --locale tr | de | en (hero Elif Aydin / Mira Lindqvist; venue Kahve Duragi / Cafe Ufer; about 4 min); reseed_live.sql after every switch.
+- Relic v2 placeholder assets on staging (70/70, R219B-09). Accounts: passwords only in C:/dev/.secrets/showcase.env (keys are roles: ELIF = the hero).
+- Next: the Owner shoots RELEASE-1 over the TR world (SHOWCASE_SCREENS.md; reseed_live.sql first) -> DE / EN by --unseed + --apply --locale de|en -> SCREENSHOTS-1.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/seed-showcase-2-20261129/RECORD_SEED_SHOWCASE_2.md (SHA-256 DD78974AA9A1C76C859BFBBC1BD3DFE31ECA0EA0AF3E2BF97DABEE0C15CD9229). Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete (migrations through 20270307160000, unchanged by SEED-SHOWCASE-2; synthetic showcase data re-written: TR world applied at the end, plus 140 relic v2 placeholder assets); web production site e473ba9 / dashboard 1a61614; production never contacted.
