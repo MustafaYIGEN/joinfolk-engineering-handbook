@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-29T12:21:41.000Z",
+  "updated_at": "2026-11-29T13:15:22.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -36817,6 +36817,13 @@
           "status": "OPEN",
           "reason": "JF027-P9-R21 G4b + G5 (P9 track, 219-B, implementer; FREEZE-219B) at Platform 219b f96a55c1 (d14e50a2 + 39 commits, 0 sub-agents): the G4b + G5 migrations (manifest 257-264: 219_30 reservation lifecycle (G4b, FQ-B12), 219_31 media, 219_32 notifications, 219_33 capabilities, 219_34 cost share, 219_34b / 34c / 34d the set-based hub - 34c / 34d by the Owner's rulings after the gate misses) and the 028E 219-B rows; applied to staging otzfwilsiqrvbpcyahuv after backups H / I / J / K and a dry run on each restore; the hub gate D-HUB-GATE-2 passed on 219_34d; each G4b / G5 migration through the runbook as postgres on the local chain: 1 attempt + REAPPLY, 0 warnings, the previous mode nothing_to_do, drift refused, down = the previous fingerprint, a second down refused; behaviour 9/9, 15/15, 8/8, 12/12, 8/8, 5/5, 4/4, 4/4 (on the previous head 0/9, 0/15, 1/8, 0/12, 0/8, 0/5, 0/4, 0/4); all 37 219 suites pass on 219_34d (511 rows); 219_34b / 34c / 34d byte-identical to their predecessor (the hub and the first page of every events section: 14 local accounts / 318 reads and 41 staging-copy accounts / 905 reads, 0 differences); the 219_31 legacy probe (168 staging rows unchanged, counted once); the task-template limits 40 / 80 verified; anon-executable 74 (unchanged); 028E level 5: a G5 world 131 / 11 locally, staging 142 / 1 ruled; node tests pass except the 3 pre-existing failures; open: REVIEW-219B-1 (another session; get_relic_page_v2 LISTED_NOT_HIT decided there); OPS-STAGING-EDGE-1 (the Edge video-provider delete drain - 5 pending, backed off at 5 attempts, DRAIN_NOT_DEPLOYED - and the push badge / claim v3); the build-47 compatibility hour; OPS-PROD-219 after 20 Dec, 219_33 in its own step with a stated window (hosts ACCESS EXCLUSIVE 25.1 s over the pooler on staging); P9 node +p9-r21 IMPLEMENTED on staging (219-B G1 .. G5: 219_20 .. 219_23a, 219_24 .. 219_26a, 219_27 .. 219_27c, 219_27d .. 219_30, 219_31 .. 219_34d; hub gate D-HUB-GATE-2 passed on 219_34d) · REVIEW-219B-1 + OPS-STAGING-EDGE-1 next · 219-A ACCEPTED (Owner) d14e50a2 unchanged · production 218 @ 09f59a03 (unchanged; OPS-PROD-219 = 219-A + 219-B after 20 Dec), node pointer REVIEW-219B-1 + OPS-STAGING-EDGE-1 + OPS-PROD-219 (binds f96a55c1); track, global, S and D pointers, G6, accepted heads (platform_accepted_head d14e50a2) and task statuses unchanged; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 + 219-B G1 .. G5 (219_20 .. 219_34d) @ f96a55c1 (otzfwilsiqrvbpcyahuv); production is never a target.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r21-20261129/RECORD_219B_G5.md"
+        },
+        {
+          "at": "2026-11-29T13:15:22.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-OPS-STAGING-EDGE-1 DEPLOYED, drain proof pending (ops, staging otzfwilsiqrvbpcyahuv only; 0 sub-agents), 2026-11-29: event-video-stream (the 219_31 drain_deletes mode) and push-dispatch (219_32 badge / claim v3) deployed from Platform 219b (--use-api; import map not attached, functionally equal); the gateway refused the drainer's pg_net call (apikey only) under verify_jwt = true (OPS-EDGE-1-F1), so by the Owner's ruling (a) commit 8c27e293 sets event-video-stream verify_jwt = false (in-code auth.getUser + the drain secret; every mode read and probed: no mode open) and v15 is deployed --no-verify-jwt; VIDEO_DELETE_DRAIN_SECRET (function setting) and joinfolk_video_delete_drain_secret (vault) set to one generated value, never printed; outbox 5 pending (backed off, due 2026-11-30T11:50Z) and 44 done unchanged; no reset, no manual drain, no table write, no schedule change; 028E level 5 142 / 1 (the ruled row), inventory vs G5 0 diff lines, cron byte-identical. P9 node +ops-staging-edge-1, pointer REVIEW-219B-1 + OPS-STAGING-EDGE-1 drain proof (read after 2026-11-30T12:00Z) + OPS-PROD-219. Task statuses, track / global pointers, the execution checkpoint, G6 and the accepted heads unchanged. PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete @ f96a55c1 (migrations; Platform 219b now 8c27e293 = + the event-video-stream verify_jwt commit); Edge on staging: event-video-stream v15 (verify_jwt false) and push-dispatch v15; production is never a target here.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-edge-1-20261129/RECORD_OPS_STAGING_EDGE_1.md"
         }
       ],
       "execution_subgates": [
@@ -63972,9 +63979,9 @@
         "pointer_rule_20261028_records_3": "node pointer -> STORE-READY (the next packet on the D-13 head); track pointers unchanged (D-LEDGER-POINTERS-1: acceptances move the node pointer only)"
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2 +review-151-r2 +p9-r15-accept +p9-r16 +review-155 +p9-r16-accept +p9-r17 +p9-r17-r1 +review-161 +p9-r17-r2 +p9-r17-r3 +review-161-r1 +p9-r17-accept +p9-r18 +review-168 +p9-r18-r1 +review-168-r1 +p9-r18-accept +ops-218 +ops-prod-0 +p9-r19 +review-169 +p9-r19-accept +ops-prod-1 +pc-post-1 +hygiene-prod-1 +p9-r20 +review-219a +d-219a-accept +p9-r21",
-        "status": "IMPLEMENTED on staging (219-B G1 .. G5: 219_20 .. 219_23a, 219_24 .. 219_26a, 219_27 .. 219_27c, 219_27d .. 219_30, 219_31 .. 219_34d; hub gate D-HUB-GATE-2 passed on 219_34d) · REVIEW-219B-1 + OPS-STAGING-EDGE-1 next · 219-A ACCEPTED (Owner) d14e50a2 unchanged · production 218 @ 09f59a03 (unchanged; OPS-PROD-219 = 219-A + 219-B after 20 Dec)",
-        "pointer": "REVIEW-219B-1 + OPS-STAGING-EDGE-1 + OPS-PROD-219",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2 +review-151-r2 +p9-r15-accept +p9-r16 +review-155 +p9-r16-accept +p9-r17 +p9-r17-r1 +review-161 +p9-r17-r2 +p9-r17-r3 +review-161-r1 +p9-r17-accept +p9-r18 +review-168 +p9-r18-r1 +review-168-r1 +p9-r18-accept +ops-218 +ops-prod-0 +p9-r19 +review-169 +p9-r19-accept +ops-prod-1 +pc-post-1 +hygiene-prod-1 +p9-r20 +review-219a +d-219a-accept +p9-r21 +ops-staging-edge-1",
+        "status": "IMPLEMENTED on staging (219-B G1 .. G5: 219_20 .. 219_23a, 219_24 .. 219_26a, 219_27 .. 219_27c, 219_27d .. 219_30, 219_31 .. 219_34d; hub gate D-HUB-GATE-2 passed on 219_34d) · OPS-STAGING-EDGE-1 DEPLOYED (event-video-stream v15 verify_jwt off @ 8c27e293 + push-dispatch v15; drain secret both sides; drain proof pending 30 Nov) · REVIEW-219B-1 next · 219-A ACCEPTED (Owner) d14e50a2 unchanged · production 218 @ 09f59a03 (unchanged; OPS-PROD-219 = 219-A + 219-B after 20 Dec)",
+        "pointer": "REVIEW-219B-1 + OPS-STAGING-EDGE-1 drain proof (read after 2026-11-30T12:00Z) + OPS-PROD-219",
         "at": "2026-10-24T08:29:40.000Z",
         "date": "2026-10-24",
         "ruled_by": "JF027-RECORDS-1 (records session, AE track)",
@@ -66145,6 +66152,51 @@
           "next": "REVIEW-219B-1 + OPS-STAGING-EDGE-1 + OPS-PROD-219",
           "see": "p9_r21_g5_implemented_20261129_p9r21g5",
           "note": "219-B G4b (entry 257: 219_30 at 09:41:53Z) and G5 (entries 258-264: 219_31 .. 219_34b at 11:02:39-11:03:56Z, 219_34c at 11:38:17Z, 219_34d at 12:10:57Z) applied to staging otzfwilsiqrvbpcyahuv 2026-11-29 at f96a55c1; production stays at 218 @ 09f59a03 (platform_accepted_head d14e50a2 unchanged); REVIEW-219B-1 next"
+        },
+        "node_before_20261129_opsedge1": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2 +review-151-r2 +p9-r15-accept +p9-r16 +review-155 +p9-r16-accept +p9-r17 +p9-r17-r1 +review-161 +p9-r17-r2 +p9-r17-r3 +review-161-r1 +p9-r17-accept +p9-r18 +review-168 +p9-r18-r1 +review-168-r1 +p9-r18-accept +ops-218 +ops-prod-0 +p9-r19 +review-169 +p9-r19-accept +ops-prod-1 +pc-post-1 +hygiene-prod-1 +p9-r20 +review-219a +d-219a-accept +p9-r21",
+        "status_before_20261129_opsedge1": "IMPLEMENTED on staging (219-B G1 .. G5: 219_20 .. 219_23a, 219_24 .. 219_26a, 219_27 .. 219_27c, 219_27d .. 219_30, 219_31 .. 219_34d; hub gate D-HUB-GATE-2 passed on 219_34d) · REVIEW-219B-1 + OPS-STAGING-EDGE-1 next · 219-A ACCEPTED (Owner) d14e50a2 unchanged · production 218 @ 09f59a03 (unchanged; OPS-PROD-219 = 219-A + 219-B after 20 Dec)",
+        "pointer_before_20261129_opsedge1": "REVIEW-219B-1 + OPS-STAGING-EDGE-1 + OPS-PROD-219",
+        "ops_staging_edge_1": {
+          "at": "2026-11-29T13:15:22.000Z",
+          "date": "2026-11-29",
+          "packet": "JF027-OPS-STAGING-EDGE-1 (ops, staging; 0 sub-agents)",
+          "brief": "C:/dev/jf-briefs/ops-staging-edge-1.md (sha256 A2673DA5E31417F8B6E613254C0F42ECE440F26F579E36362176B4B9DF963940)",
+          "owner_rulings": [
+            "the first answers (secret, no reset, npx, push-delivery)",
+            "D-OPS-EDGE-1-F1 option (a)"
+          ],
+          "decisions_recorded": [
+            "D-OPS-EDGE-1-F1"
+          ],
+          "target": "staging otzfwilsiqrvbpcyahuv only; production never a target (every command grepped for the production ref)",
+          "platform": {
+            "worktree": "C:/dev/joinfolk-worktrees/p9-platform",
+            "branch": "219b",
+            "before": "f96a55c184cd3aa07cb2780dcc8601db9bc17fba",
+            "head": "8c27e2935dc99e765d65bb6befff80d297d6958e",
+            "commit": "8c27e293 [219b-ops] event-video-stream: verify_jwt off (config.toml + the D-EDGE-2 contract map line, declared)",
+            "pushed": false
+          },
+          "deploys": "event-video-stream v14 12:57:42Z (f96a55c1, verify_jwt true) -> v15 13:07:32Z (8c27e293, --no-verify-jwt; same bundle ezbr 471ce461); push-dispatch v15 12:57:46Z (ezbr 9bf5bd3e); all --use-api (the Docker bundler: no free Docker address pool); import_map false (was deno.json; no bare specifier used; a Docker redeploy restores it); the other 13 functions unchanged",
+          "secrets": "VIDEO_DELETE_DRAIN_SECRET generated (32 B hex) into staging.env, set by --env-file (count 1); vault joinfolk_video_delete_drain_secret created 13:08:23Z from the same value (\\getenv), equal true; never printed; 0 occurrences in the evidence and the clone",
+          "finding": "OPS-EDGE-1-F1: under verify_jwt = true the gateway answered 401 UNAUTHORIZED_NO_AUTH_HEADER to a call without Authorization (the drainer sends apikey only); fixed by D-OPS-EDGE-1-F1",
+          "modes": "OPTIONS ok only; non-POST 405; drain header -> drainSecretOk else 401 AUTH_REQUIRED; create_upload / status / refresh / playback / delete / other -> Authorization + auth.getUser() else 401 AUTH_REQUIRED (before the body); no mode open",
+          "probes": "v15: wrong / empty drain secret (with and without a Bearer) 401 AUTH_REQUIRED from the code; every non-drain action without a token and with the anon JWT as a Bearer 401 AUTH_REQUIRED (14 / 14); GET 405; OPTIONS 200",
+          "outbox": "before = after: pending 5 (attempts 25, max 5, DRAIN_NOT_DEPLOYED, updated 2026-11-29T11:50:00Z, due 2026-11-30T11:50:00Z), done 44; rows 25538110, 90784de2, 91633586, 98addd28, f19f3ff0; provider answers pending",
+          "unchanged": "028E level 5 142 PASS / 1 FAIL (outcomes:password_notice_failures_7d, ruled) / 2 MANUAL; inventory vs G5 staging_after 0 diff lines (db diff empty); ledger 20270307148000 / 301; 10 joinfolk cron jobs byte-identical (drain */10 active)",
+          "drain_proof": "PENDING: a read after 2026-11-30T12:00Z (outbox 5 -> completed with per-id classes, the 028E outbox row, edge_dispatch_requests_v1); failures listed, not retried by hand",
+          "production_note": "OPS-PROD-219: a head containing 8c27e293 (event-video-stream verify_jwt = false); order: 219_31 -> the production VIDEO_DELETE_DRAIN_SECRET (a new value) -> deploy event-video-stream (no JWT verification) + push-dispatch -> the probes -> the vault secret last; watch the 028E dispatch-outcomes row",
+          "open": "the drain proof (30 Nov); the import-map redeploy (Docker); the 028E MANUAL text line 2044 (informational, with the next 028E pin change); REVIEW-219B-1 reviews 219b at 8c27e293",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-edge-1-20261129/RECORD_OPS_STAGING_EDGE_1.md",
+          "record_sha256": "40D385942D4EF25C946AD2AA975A5330966D7348FCD936CF6DFAFDF2FA69F678",
+          "bridge": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-edge-1-20261129/BRIDGE_OPS_STAGING_EDGE_1.txt (final after this write)",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-edge-1-20261129/SHA256_EVIDENCE.txt",
+          "evidence_sha256": "written after this ledger write (hash in the bridge)",
+          "g6": "unchanged",
+          "accepted_heads": "unchanged (platform_accepted_head d14e50a2)",
+          "owner_acceptance": "NOT_RECORDED",
+          "pushed": false,
+          "production": "PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete @ f96a55c1 (migrations; Platform 219b now 8c27e293 = + the event-video-stream verify_jwt commit); Edge on staging: event-video-stream v15 (verify_jwt false) and push-dispatch v15; production is never a target here"
         }
       },
       "s_de_d_20261024_records_1": {
@@ -183802,6 +183854,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (P9-R21 brief; FREEZE-219B; the Owner instructions of 2026-11-29 \"G4 accepted (D-219B-G4; D-23...D-32 confirmed) ... ship 219_30 now as G4b ... continue straight into G5 (219_31-219_34 incl. the set-based hub) with backup I\", \"Build 219_34c\" and \"Build 219_34d (option 1) ... D-HUB-GATE-2 ... Whatever the result, stop after this measurement: write the ledger (G4b + G5)\"; 0 sub-agents)",
       "reason": "JF027-P9-R21 G4b + G5 (P9 track, 219-B, implementer; FREEZE-219B) at Platform 219b f96a55c1 (d14e50a2 + 39 commits, 0 sub-agents): the G4b + G5 migrations (manifest 257-264: 219_30 reservation lifecycle (G4b, FQ-B12), 219_31 media, 219_32 notifications, 219_33 capabilities, 219_34 cost share, 219_34b / 34c / 34d the set-based hub - 34c / 34d by the Owner's rulings after the gate misses) and the 028E 219-B rows; applied to staging otzfwilsiqrvbpcyahuv after backups H / I / J / K and a dry run on each restore; the hub gate D-HUB-GATE-2 passed on 219_34d; each G4b / G5 migration through the runbook as postgres on the local chain: 1 attempt + REAPPLY, 0 warnings, the previous mode nothing_to_do, drift refused, down = the previous fingerprint, a second down refused; behaviour 9/9, 15/15, 8/8, 12/12, 8/8, 5/5, 4/4, 4/4 (on the previous head 0/9, 0/15, 1/8, 0/12, 0/8, 0/5, 0/4, 0/4); all 37 219 suites pass on 219_34d (511 rows); 219_34b / 34c / 34d byte-identical to their predecessor (the hub and the first page of every events section: 14 local accounts / 318 reads and 41 staging-copy accounts / 905 reads, 0 differences); the 219_31 legacy probe (168 staging rows unchanged, counted once); the task-template limits 40 / 80 verified; anon-executable 74 (unchanged); 028E level 5: a G5 world 131 / 11 locally, staging 142 / 1 ruled; node tests pass except the 3 pre-existing failures; open: REVIEW-219B-1 (another session; get_relic_page_v2 LISTED_NOT_HIT decided there); OPS-STAGING-EDGE-1 (the Edge video-provider delete drain - 5 pending, backed off at 5 attempts, DRAIN_NOT_DEPLOYED - and the push badge / claim v3); the build-47 compatibility hour; OPS-PROD-219 after 20 Dec, 219_33 in its own step with a stated window (hosts ACCESS EXCLUSIVE 25.1 s over the pooler on staging); P9 node +p9-r21 IMPLEMENTED on staging (219-B G1 .. G5: 219_20 .. 219_23a, 219_24 .. 219_26a, 219_27 .. 219_27c, 219_27d .. 219_30, 219_31 .. 219_34d; hub gate D-HUB-GATE-2 passed on 219_34d) · REVIEW-219B-1 + OPS-STAGING-EDGE-1 next · 219-A ACCEPTED (Owner) d14e50a2 unchanged · production 218 @ 09f59a03 (unchanged; OPS-PROD-219 = 219-A + 219-B after 20 Dec), node pointer REVIEW-219B-1 + OPS-STAGING-EDGE-1 + OPS-PROD-219 (binds f96a55c1); track, global, S and D pointers, G6, accepted heads (platform_accepted_head d14e50a2) and task statuses unchanged; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 + 219-B G1 .. G5 (219_20 .. 219_34d) @ f96a55c1 (otzfwilsiqrvbpcyahuv); production is never a target."
+    },
+    {
+      "at": "2026-11-29T13:15:22.000Z",
+      "kind": "JF027_OPS_STAGING_EDGE_1_DEPLOYED_DRAIN_PROOF_PENDING",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OWNER (the OPS-STAGING-EDGE-1 answers and D-OPS-EDGE-1-F1) + OPERATOR (the OPS-STAGING-EDGE-1 session; 0 sub-agents)",
+      "reason": "JF027-OPS-STAGING-EDGE-1 DEPLOYED, drain proof pending (ops, staging otzfwilsiqrvbpcyahuv only; 0 sub-agents), 2026-11-29: event-video-stream (the 219_31 drain_deletes mode) and push-dispatch (219_32 badge / claim v3) deployed from Platform 219b (--use-api; import map not attached, functionally equal); the gateway refused the drainer's pg_net call (apikey only) under verify_jwt = true (OPS-EDGE-1-F1), so by the Owner's ruling (a) commit 8c27e293 sets event-video-stream verify_jwt = false (in-code auth.getUser + the drain secret; every mode read and probed: no mode open) and v15 is deployed --no-verify-jwt; VIDEO_DELETE_DRAIN_SECRET (function setting) and joinfolk_video_delete_drain_secret (vault) set to one generated value, never printed; outbox 5 pending (backed off, due 2026-11-30T11:50Z) and 44 done unchanged; no reset, no manual drain, no table write, no schedule change; 028E level 5 142 / 1 (the ruled row), inventory vs G5 0 diff lines, cron byte-identical. P9 node +ops-staging-edge-1, pointer REVIEW-219B-1 + OPS-STAGING-EDGE-1 drain proof (read after 2026-11-30T12:00Z) + OPS-PROD-219. Task statuses, track / global pointers, the execution checkpoint, G6 and the accepted heads unchanged. PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete @ f96a55c1 (migrations; Platform 219b now 8c27e293 = + the event-video-stream verify_jwt commit); Edge on staging: event-video-stream v15 (verify_jwt false) and push-dispatch v15; production is never a target here."
     }
   ],
   "delegated_decision_policy": {
@@ -211495,6 +211557,14 @@
       "note": "record note, not an Owner decision (the Owner answers OQ-SHOW-1..3)",
       "track": "X",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/seed-showcase-20261129/RECORD_SEED_SHOWCASE.md"
+    },
+    {
+      "id": "D-OPS-EDGE-1-F1",
+      "status": "OWNER_DECISION_RECORDED",
+      "at": "2026-11-29T13:15:22.000Z",
+      "track": "OPS",
+      "note": "Owner ruling on OPS-EDGE-1-F1: option (a), event-video-stream verify_jwt = false (commit 8c27e293 on 219b), redeploy --no-verify-jwt, the vault drain secret, no manual drain; the same flag and order in OPS-PROD-219 (verbatim in DECISIONS.md)",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-edge-1-20261129/RECORD_OPS_STAGING_EDGE_1.md"
     }
   ],
   "scope_dispositions": [
@@ -343456,5 +343526,6 @@
   "updated_at_before_20261129_p9r21g4": "2026-11-29T05:25:48.000Z",
   "execution_checkpoint_before_20261129_p9r21g5": "JF027_P9_R21_G4_IMPLEMENTED_ON_STAGING_G5_NEXT_P_72553fe5",
   "checkpoint_evidence_before_20261129_p9r21g5": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r21-20261129/RECORD_219B_G4.md",
-  "updated_at_before_20261129_p9r21g5": "2026-11-29T09:21:49.000Z"
+  "updated_at_before_20261129_p9r21g5": "2026-11-29T09:21:49.000Z",
+  "updated_at_before_20261129_opsedge1": "2026-11-29T12:21:41.000Z"
 }

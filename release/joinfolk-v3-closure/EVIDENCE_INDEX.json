@@ -91737,6 +91737,26 @@
         "BRIDGE_219B_G4b.txt": "the G4b short bridge"
       },
       "limitations": "implementer self-check (REVIEW-219B-1 is another session, after G5); proofs on the local disposable container p20-db; no production backfill (D-RELICS-46-5); supabase db reset not run (no CLI; the per-object inventory instead); PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 + 219-B G1 .. G5 (219_20 .. 219_34d) @ f96a55c1 (otzfwilsiqrvbpcyahuv); production is never a target"
+    },
+    {
+      "evidence_id": "EV-JF027-OPS-STAGING-EDGE-1-20261129",
+      "class": "OPS_STAGING_EDGE_DEPLOY+SECRETS_BY_NAME+VAULT_SECRET+GATEWAY_PROBES+MODE_REVIEW+CONFIG_COMMIT+OUTBOX_READ_ONLY+028E+CATALOGUE_DIFF+CRON+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-edge-1-20261129/RECORD_OPS_STAGING_EDGE_1.md",
+      "sha256": "40D385942D4EF25C946AD2AA975A5330966D7348FCD936CF6DFAFDF2FA69F678",
+      "observed_at": "2026-11-29T13:15:22.000Z",
+      "status": "OPS_DEPLOYED_DRAIN_PROOF_PENDING",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "npx supabase@latest secrets set --env-file / functions deploy event-video-stream | push-dispatch --use-api [--no-verify-jwt] --project-ref otzfwilsiqrvbpcyahuv; scripts/state.sh + state.sql (read only), RELEASE_PREFLIGHT_028E.sql, p9-r21 inventory.sql; vault.create_secret via \\getenv; curl probes (deploy/); ledger_opsedge1.py (--dry-run on a HEAD copy first)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-STAGING-EDGE-1: event-video-stream + push-dispatch on staging otzfwilsiqrvbpcyahuv from Platform 219b 8c27e293 (f96a55c1 + the verify_jwt commit)",
+      "verdict": "DEPLOYED_DRAIN_PROOF_PENDING_2026_11_30",
+      "files": {
+        "RECORD_OPS_STAGING_EDGE_1.md": "40D385942D4EF25C946AD2AA975A5330966D7348FCD936CF6DFAFDF2FA69F678",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_OPS_STAGING_EDGE_1.txt": "the bridge"
+      },
+      "limitations": "the drain itself not yet observed (rows backed off until 2026-11-30T11:50Z; no manual drain by ruling); --use-api bundles without the import map; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete @ f96a55c1 (migrations; Platform 219b now 8c27e293 = + the event-video-stream verify_jwt commit); Edge on staging: event-video-stream v15 (verify_jwt false) and push-dispatch v15; production is never a target here"
     }
   ],
   "source_references": [
@@ -92229,7 +92249,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R21_G5_IMPLEMENTED_ON_STAGING_REVIEW_NEXT_P_f96a55c1",
-  "updated_at": "2026-11-29T12:21:41.000Z",
+  "updated_at": "2026-11-29T13:15:22.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -92960,5 +92980,6 @@
   "updated_at_before_20261129_p9r21g4": "2026-11-29T05:25:48.000Z",
   "execution_checkpoint_before_20261129_p9r21g4": "JF027_P9_R21_G3_IMPLEMENTED_ON_STAGING_G4_NEXT_P_23fc0a91",
   "updated_at_before_20261129_p9r21g5": "2026-11-29T09:21:49.000Z",
-  "execution_checkpoint_before_20261129_p9r21g5": "JF027_P9_R21_G4_IMPLEMENTED_ON_STAGING_G5_NEXT_P_72553fe5"
+  "execution_checkpoint_before_20261129_p9r21g5": "JF027_P9_R21_G4_IMPLEMENTED_ON_STAGING_G5_NEXT_P_72553fe5",
+  "updated_at_before_20261129_opsedge1": "2026-11-29T12:21:41.000Z"
 }
