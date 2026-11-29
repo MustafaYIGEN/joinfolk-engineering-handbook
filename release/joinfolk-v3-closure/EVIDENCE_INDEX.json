@@ -91635,6 +91635,27 @@
         "BRIDGE_219B_CONTRACT.txt": "the day-1 contract bridge"
       },
       "limitations": "implementer self-check (REVIEW-219B-1 is another session, after G5); proofs on the local disposable container p20-db; 028E profile 219-B not yet (after the last group: a G1 world answers 104 / 37 locally); supabase db reset not run (no CLI; the per-object inventory instead); PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 + 219-B G1 (219_20 .. 219_23) @ d9fe48e9 (otzfwilsiqrvbpcyahuv); production is never a target"
+    },
+    {
+      "evidence_id": "EV-JF027-SEED-SHOWCASE-1-20261129",
+      "class": "STAGING_SEED+RPC_RUN+READ_BACK+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/seed-showcase-20261129/RECORD_SEED_SHOWCASE.md",
+      "sha256": "B41EC33B1F5DD05D52A208C8FE2276561A4693EF73A041C0A882ED53D0E363BC",
+      "observed_at": "2026-11-29T03:05:45.000Z",
+      "status": "SEEDED",
+      "track": "X",
+      "task": "JF-CLOSE-027",
+      "command": "pg_dump backup; node seed_showcase.mjs --dry-run / --apply / --verify / --unseed (psql in a supabase/postgres container, staging-only guard); reseed_live.sql dry run; scripts/ledger_seedshowcase1.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-SEED-SHOWCASE-1 (staging otzfwilsiqrvbpcyahuv; Platform 1ab7ce33 read-only)",
+      "verdict": "SEEDED",
+      "files": {
+        "RECORD_SEED_SHOWCASE.md": "B41EC33B1F5DD05D52A208C8FE2276561A4693EF73A041C0A882ED53D0E363BC",
+        "SHOWCASE_SCREENS.md": "C9DF7AE3F8E6E83C5FF86AA38F5B9028FCA3A4C87DC5AC51C89177F8E6D4C32C",
+        "BRIDGE_SEED_SHOWCASE.txt": "47C10D9C7969983FDE26BA236234CB946D5ACE1AA394513521F1EF0D446E73E4",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge addendum)"
+      },
+      "limitations": "no emulator walk; verification through the app read RPCs as Elif; Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B G1 + G2 (migrations through 20270307063000, unchanged by SEED-SHOWCASE-1; synthetic showcase data written: 15 accounts, 2 Hosts, 1 venue, 18 Events); web production site e473ba9 / dashboard 1a61614; production never contacted"
     }
   ],
   "source_references": [
@@ -92127,7 +92148,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R21_G1_IMPLEMENTED_ON_STAGING_G2_NEXT_P_d9fe48e9",
-  "updated_at": "2026-11-28T20:21:04.000Z",
+  "updated_at": "2026-11-29T03:05:45.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -92849,5 +92870,6 @@
   "updated_at_before_20261128_review219a": "2026-11-28T17:58:02.000Z",
   "updated_at_before_20261128_d219a_accept": "2026-11-28T18:37:36.000Z",
   "updated_at_before_20261128_p9r21g1": "2026-11-28T18:46:46.000Z",
-  "execution_checkpoint_before_20261128_p9r21g1": "JF027_P9_R20_IMPLEMENTED_ON_STAGING_REVIEW_219A_1_NEXT_P_e540d59c"
+  "execution_checkpoint_before_20261128_p9r21g1": "JF027_P9_R20_IMPLEMENTED_ON_STAGING_REVIEW_219A_1_NEXT_P_e540d59c",
+  "updated_at_before_20261129_seed_showcase_1": "2026-11-29T02:01:31.000Z"
 }

@@ -12308,3 +12308,36 @@ Source: the D-23b brief `C:\dev\jf-briefs\D-23b.md` (sha256 94F50CD15A1989E081C0
   > OQ-219A-1 (P2, pre-existing at 218): the daily retention job fails since 24 Nov (218 media-release step vs trashed drafts with a ready video; 219_06 purge never commits). Fix in 219-B G1 as 219_20a: media-release tolerant of trashed drafts with ready video (release the video, or skip with a counted reason), purge handler counts every non-fatal error as a skip (R219A-06), job commits per row. Production is presumed affected; no action on production before OPS-PROD-219; PC-POST-2 gains a "cron job failures" read.
 
 - Production: no action before OPS-PROD-219. PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 @ d14e50a2 (otzfwilsiqrvbpcyahuv); web production site e473ba9 / dashboard 1a61614; this packet changes no code and ran no staging / production command.
+
+## D-027-SEED-SHOWCASE-1 (record note, not an Owner decision; X track; 2026-11-29T03:05:45.000Z)
+
+- Brief: C:/dev/jf-briefs/SEED-SHOWCASE-1.md (SHA-256 B0620938513D8C8E67C2DB41A84110280E4844A174353E9AC11887D7E19B2F97). Platform 1ab7ce33ddcd7bfd0e11ffd168c588917a8d45ed (219b, read-only clone). Staging data write only (synthetic); no code change; only these ledger hunks committed; not pushed.
+- Facts:
+  - SEED-1 world: 15 accounts (names only in the record; passwords only in C:/dev/.secrets/showcase.env), Hosts klub-nord (pro) / kahve-duragi (semi_pro), venue 4f36a769, 18 Events (deterministic v4-shaped ids, RECORD section 4)
+  - SEED-2 method: RPCs as the acting user (request.jwt.claims + role authenticated); service_role only for confirm_order_payment_v1; counters / relics / points / notifications from their triggers; showcase.showcase_rows 287 rows (rpc 257, direct 8, time_shift 16, trigger 6)
+  - SEED-3 direct writes (no client RPC): 2 Hosts + owner tiers, synthetic test-mode payment account, venue address parts, time shift of the 4 ended Events, wall post dates + 1 cooldown, paid_ticketing switch on inside the seed transaction only and restored to false before COMMIT
+  - SEED-4 Stream: K4 clip through the event-video-stream edge function as the Klub Nord owner (create_upload -> direct upload -> ready in about 25 s), then published
+  - SEED-5 verification: Elif read-back through her own JWT (hub, tickets, notification counts 6, relic page Semt 159.5, suggestions, reservations, reminders, conversations); idempotency re-run 16 counts identical; unseed live once with 0 leftovers; reseed_live dry run ok
+  - SEED-6 backup before any write: C:/dev/staging-backups/staging-pre-showcase-20261129T021323Z.dump (sha256 c26a0aea6b8d4b195ff5a9809a180d09f8f13a485f5557f4bdf97deb93f3840a)
+- Open questions:
+  - OQ-SHOW-1 paid ticketing on on staging for the shoot (K1-K3 buy CTA), then off?
+  - OQ-SHOW-2 Event reservations at a Semi-Pro venue in 47, or keep FQ-B5 (Pro-only)?
+  - OQ-SHOW-3 hide the Berlin wall 10 older non-showcase posts for the shoot, or leave them (the Yeni sort leads with the showcase)?
+- Deviations:
+  - DV-SHOW-1 staging at 219-A + 219-B G1 + G2 (20270307063000), not 219-A + 219_14; clone 219b 1ab7ce33
+  - DV-SHOW-2 C:/dev/jf-assets/showcase absent -> generated typographic / gradient posters and abstract images (Pillow), clip by ffmpeg
+  - DV-SHOW-3 Event reservations / ticket products refused for the Semi-Pro venue (EVENT_NATIVE_COMMERCE_REQUIRES_PRO_HOST, TIER_NO_TICKETS; FQ-B5): the pending request is a venue reservation request for the V2 morning; Kahve Events are free RSVP
+  - DV-SHOW-4 personal accounts are not followable (NOT_FOLLOWABLE): friendships + Host follows instead
+  - DV-SHOW-5 paid ticketing off on staging (transaction-local switch) and a synthetic test-mode payment account: screenshots only
+  - DV-SHOW-6 ids re-shaped to RFC 4122 v4 after the first apply (edge function isUuid); the first world unseeded with 0 leftovers, then applied fresh
+  - DV-SHOW-7 "a ticket for two, one gifted" read as tickets for two of the three ticketed Events, one a gift
+  - DV-SHOW-8 four extra fictional accounts for the live crowd and the friends-of-friends rail
+  - DV-SHOW-9 17 non-showcase suggestions dismissed by Elif (7 days; reseed_live renews)
+  - DV-SHOW-10 First Reaction relic not earned (its votes counter ignores memory votes); 8 relics
+  - DV-SHOW-11 Auth accounts + Storage written before the SQL dry run; phase 2 after the Stream upload, committed and re-run idempotently
+  - DV-SHOW-12 no emulator walk (no "emulator free"); verification through the app read RPCs
+  - DV-SHOW-13 the Berlin wall also holds 10 older non-showcase posts (untouched)
+  - DV-SHOW-14 copy tables from the d24a mobile export
+  - DV-SHOW-15 ledger script ported from audit-ideas-2-20261128 scripts/ledger_auditideas2.py (same guards); dry run on a copy of the live ledger first
+- Reports: RECORD_SEED_SHOWCASE.md (B41EC33B1F5DD05D), SHOWCASE_SCREENS.md (C9DF7AE3F8E6E83C), BRIDGE_SEED_SHOWCASE.txt (47C10D9C7969983F) in C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/seed-showcase-20261129.
+- Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B G1 + G2 (migrations through 20270307063000, unchanged by SEED-SHOWCASE-1; synthetic showcase data written: 15 accounts, 2 Hosts, 1 venue, 18 Events); web production site e473ba9 / dashboard 1a61614; production never contacted.

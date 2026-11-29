@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-28T20:21:04.000Z",
+  "updated_at": "2026-11-29T03:05:45.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -36782,6 +36782,13 @@
           "status": "OPEN",
           "reason": "JF027-P9-R21 G1 (P9 track, 219-B, implementer; FREEZE-219B) at Platform 219b d9fe48e9 (d14e50a2 + 8 commits, 0 sub-agents): the 219-B contracts (frozen) and the five G1 migrations (manifest 241-245: 219_20, 219_20a, 219_21, 219_22, 219_23); applied to staging otzfwilsiqrvbpcyahuv after a dry run on a restore of backup C; each G1 migration through the runbook as postgres on the local chain: 1 attempt + REAPPLY, 0 warnings, the previous mode nothing_to_do, drift refused, down = the previous fingerprint; behaviour 12/12, 6/6, 14/14, 11/11, 10/10 (each fails on its previous head); all eighteen 219 suites pass on 219_23; node tests pass except the 3 pre-existing failures; open: 028E profile 219-B after the last group (a G1 world answers 104 / 37 locally); the first real 04:00 UTC retention run; G2 next; P9 node +p9-r21 IMPLEMENTED on staging (219-B G1: 219_20, 219_20a, 219_21, 219_22, 219_23) · G2 next · 219-A ACCEPTED (Owner) d14e50a2 unchanged · production 218 @ 09f59a03 (unchanged; OPS-PROD-219 = 219-A + 219-B after 20 Dec), node pointer P9-R21 G2 + OPS-PROD-219 (binds d9fe48e9); track, global, S and D pointers, G6, accepted heads (platform_accepted_head d14e50a2) and task statuses unchanged; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 + 219-B G1 (219_20 .. 219_23) @ d9fe48e9 (otzfwilsiqrvbpcyahuv); production is never a target.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r21-20261129/RECORD_219B_G1.md"
+        },
+        {
+          "at": "2026-11-29T03:05:45.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-SEED-SHOWCASE-1 (seeder; 0 sub-agents; no code change, no code commit, no push; staging data write through the app RPCs after a backup; Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B G1 + G2 (migrations through 20270307063000, unchanged by SEED-SHOWCASE-1; synthetic showcase data written: 15 accounts, 2 Hosts, 1 venue, 18 Events); web production site e473ba9 / dashboard 1a61614; production never contacted): facts 6, deviations 15. New node X +seed-showcase-1 SEEDED, pointer BUILD-STAGING-IOS-1 -> the Owner shoots (SHOWCASE_SCREENS.md; reseed_live.sql first) -> SCREENSHOTS-1 -> OPS-WEB-15b + store listings (RELEASE-2 reuses the seed); G6, track pointers, accepted heads and every other node unchanged.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/seed-showcase-20261129/RECORD_SEED_SHOWCASE.md"
         }
       ],
       "execution_subgates": [
@@ -95858,6 +95865,69 @@
         "accepted_heads": "unchanged (platform_accepted_head d14e50a2)",
         "owner_acceptance": "NOT_RECORDED",
         "production": "PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 + 219-B G1 (219_20 .. 219_23) @ d9fe48e9 (otzfwilsiqrvbpcyahuv); production is never a target"
+      },
+      "seed_showcase_1_20261129_seed_showcase_1": {
+        "at": "2026-11-29T03:05:45.000Z",
+        "date": "2026-11-29",
+        "packet": "JF027-SEED-SHOWCASE-1 (X track, staging seed write: a synthetic showcase world for store and website screenshots; seeder session; 0 sub-agents)",
+        "node": "X +seed-showcase-1",
+        "status": "SEEDED (staging otzfwilsiqrvbpcyahuv, synthetic, through the app RPCs as each user): hero Elif Aydin + 8 friends + 4 friends of friends + 2 organiser owners; Klub Nord (Pro) and Kahve Duragi (Semi-Pro venue: 3 areas, hours, closures, gallery 6, reservations on); 18 Events (3 ticketed 12-25 EUR, 4 free RSVP incl. a Stream video cover, 1 live with 12 check-ins, 4 ended with 14/9/7/11 memories, Elif draft with 3 tasks, Elif published brunch 5 going, 1 cancelled with revoked tickets, 3 friends personal); Elif: 2 tickets (1 gifted), Teras 4 tonight approved + Bahce request pending, 2 special days, 3 saved, 2 lists, 2 Berlin wall posts, 6 unread notifications, 3 DM threads, 8 relics, tier Semt 159.5; idempotent, unseed proven (0 leftovers), reseed_live.sql for the live Event",
+        "pointer": "BUILD-STAGING-IOS-1 -> the Owner shoots (SHOWCASE_SCREENS.md; reseed_live.sql first) -> SCREENSHOTS-1 -> OPS-WEB-15b + store listings (RELEASE-2 reuses the seed)",
+        "heads": {
+          "platform": "1ab7ce33ddcd7bfd0e11ffd168c588917a8d45ed (219b, read-only clone for RPC signatures)",
+          "staging": "otzfwilsiqrvbpcyahuv migrations through 20270307063000 (219-B G2, 219_26a)"
+        },
+        "brief": "C:/dev/jf-briefs/SEED-SHOWCASE-1.md (sha256 B0620938513D8C8E67C2DB41A84110280E4844A174353E9AC11887D7E19B2F97)",
+        "decisions_recorded": [
+          "D-027-SEED-SHOWCASE-1"
+        ],
+        "backup": "C:/dev/staging-backups/staging-pre-showcase-20261129T021323Z.dump (sha256 c26a0aea6b8d4b195ff5a9809a180d09f8f13a485f5557f4bdf97deb93f3840a)",
+        "findings": [
+          "SEED-1 world: 15 accounts (names only in the record; passwords only in C:/dev/.secrets/showcase.env), Hosts klub-nord (pro) / kahve-duragi (semi_pro), venue 4f36a769, 18 Events (deterministic v4-shaped ids, RECORD section 4)",
+          "SEED-2 method: RPCs as the acting user (request.jwt.claims + role authenticated); service_role only for confirm_order_payment_v1; counters / relics / points / notifications from their triggers; showcase.showcase_rows 287 rows (rpc 257, direct 8, time_shift 16, trigger 6)",
+          "SEED-3 direct writes (no client RPC): 2 Hosts + owner tiers, synthetic test-mode payment account, venue address parts, time shift of the 4 ended Events, wall post dates + 1 cooldown, paid_ticketing switch on inside the seed transaction only and restored to false before COMMIT",
+          "SEED-4 Stream: K4 clip through the event-video-stream edge function as the Klub Nord owner (create_upload -> direct upload -> ready in about 25 s), then published",
+          "SEED-5 verification: Elif read-back through her own JWT (hub, tickets, notification counts 6, relic page Semt 159.5, suggestions, reservations, reminders, conversations); idempotency re-run 16 counts identical; unseed live once with 0 leftovers; reseed_live dry run ok",
+          "SEED-6 backup before any write: C:/dev/staging-backups/staging-pre-showcase-20261129T021323Z.dump (sha256 c26a0aea6b8d4b195ff5a9809a180d09f8f13a485f5557f4bdf97deb93f3840a)"
+        ],
+        "open_questions": [
+          "OQ-SHOW-1 paid ticketing on on staging for the shoot (K1-K3 buy CTA), then off?",
+          "OQ-SHOW-2 Event reservations at a Semi-Pro venue in 47, or keep FQ-B5 (Pro-only)?",
+          "OQ-SHOW-3 hide the Berlin wall 10 older non-showcase posts for the shoot, or leave them (the Yeni sort leads with the showcase)?"
+        ],
+        "deviations": [
+          "DV-SHOW-1 staging at 219-A + 219-B G1 + G2 (20270307063000), not 219-A + 219_14; clone 219b 1ab7ce33",
+          "DV-SHOW-2 C:/dev/jf-assets/showcase absent -> generated typographic / gradient posters and abstract images (Pillow), clip by ffmpeg",
+          "DV-SHOW-3 Event reservations / ticket products refused for the Semi-Pro venue (EVENT_NATIVE_COMMERCE_REQUIRES_PRO_HOST, TIER_NO_TICKETS; FQ-B5): the pending request is a venue reservation request for the V2 morning; Kahve Events are free RSVP",
+          "DV-SHOW-4 personal accounts are not followable (NOT_FOLLOWABLE): friendships + Host follows instead",
+          "DV-SHOW-5 paid ticketing off on staging (transaction-local switch) and a synthetic test-mode payment account: screenshots only",
+          "DV-SHOW-6 ids re-shaped to RFC 4122 v4 after the first apply (edge function isUuid); the first world unseeded with 0 leftovers, then applied fresh",
+          "DV-SHOW-7 \"a ticket for two, one gifted\" read as tickets for two of the three ticketed Events, one a gift",
+          "DV-SHOW-8 four extra fictional accounts for the live crowd and the friends-of-friends rail",
+          "DV-SHOW-9 17 non-showcase suggestions dismissed by Elif (7 days; reseed_live renews)",
+          "DV-SHOW-10 First Reaction relic not earned (its votes counter ignores memory votes); 8 relics",
+          "DV-SHOW-11 Auth accounts + Storage written before the SQL dry run; phase 2 after the Stream upload, committed and re-run idempotently",
+          "DV-SHOW-12 no emulator walk (no \"emulator free\"); verification through the app read RPCs",
+          "DV-SHOW-13 the Berlin wall also holds 10 older non-showcase posts (untouched)",
+          "DV-SHOW-14 copy tables from the d24a mobile export",
+          "DV-SHOW-15 ledger script ported from audit-ideas-2-20261128 scripts/ledger_auditideas2.py (same guards); dry run on a copy of the live ledger first"
+        ],
+        "reports": {
+          "RECORD_SEED_SHOWCASE.md": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/seed-showcase-20261129/RECORD_SEED_SHOWCASE.md (sha256 B41EC33B1F5DD05D52A208C8FE2276561A4693EF73A041C0A882ED53D0E363BC)",
+          "SHOWCASE_SCREENS.md": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/seed-showcase-20261129/SHOWCASE_SCREENS.md (sha256 C9DF7AE3F8E6E83C5FF86AA38F5B9028FCA3A4C87DC5AC51C89177F8E6D4C32C)",
+          "BRIDGE_SEED_SHOWCASE.txt": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/seed-showcase-20261129/BRIDGE_SEED_SHOWCASE.txt (sha256 47C10D9C7969983FDE26BA236234CB946D5ACE1AA394513521F1EF0D446E73E4)"
+        },
+        "scripts": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/seed-showcase-20261129/scripts (seed_showcase.sql, seed_showcase.mjs, unseed_showcase.sql, reseed_live.sql, world.json, tools/)",
+        "code_change": "none",
+        "track_pointers": "asserted unchanged (D-LEDGER-POINTERS-1); every other node unchanged",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/seed-showcase-20261129/RECORD_SEED_SHOWCASE.md",
+        "record_sha256": "B41EC33B1F5DD05D52A208C8FE2276561A4693EF73A041C0A882ED53D0E363BC",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/seed-showcase-20261129/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge addendum)",
+        "pushed": false,
+        "production": "Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B G1 + G2 (migrations through 20270307063000, unchanged by SEED-SHOWCASE-1; synthetic showcase data written: 15 accounts, 2 Hosts, 1 venue, 18 Events); web production site e473ba9 / dashboard 1a61614; production never contacted"
       }
     },
     {
@@ -183188,6 +183258,16 @@
       "change_request": "none",
       "authority": "IMPLEMENTER (P9-R21 brief; FREEZE-219B; the Owner instruction of 2026-11-28 \"continue with G1 ... staging apply\"; 0 sub-agents)",
       "reason": "JF027-P9-R21 G1 (P9 track, 219-B, implementer; FREEZE-219B) at Platform 219b d9fe48e9 (d14e50a2 + 8 commits, 0 sub-agents): the 219-B contracts (frozen) and the five G1 migrations (manifest 241-245: 219_20, 219_20a, 219_21, 219_22, 219_23); applied to staging otzfwilsiqrvbpcyahuv after a dry run on a restore of backup C; each G1 migration through the runbook as postgres on the local chain: 1 attempt + REAPPLY, 0 warnings, the previous mode nothing_to_do, drift refused, down = the previous fingerprint; behaviour 12/12, 6/6, 14/14, 11/11, 10/10 (each fails on its previous head); all eighteen 219 suites pass on 219_23; node tests pass except the 3 pre-existing failures; open: 028E profile 219-B after the last group (a G1 world answers 104 / 37 locally); the first real 04:00 UTC retention run; G2 next; P9 node +p9-r21 IMPLEMENTED on staging (219-B G1: 219_20, 219_20a, 219_21, 219_22, 219_23) · G2 next · 219-A ACCEPTED (Owner) d14e50a2 unchanged · production 218 @ 09f59a03 (unchanged; OPS-PROD-219 = 219-A + 219-B after 20 Dec), node pointer P9-R21 G2 + OPS-PROD-219 (binds d9fe48e9); track, global, S and D pointers, G6, accepted heads (platform_accepted_head d14e50a2) and task statuses unchanged; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 + 219-B G1 (219_20 .. 219_23) @ d9fe48e9 (otzfwilsiqrvbpcyahuv); production is never a target."
+    },
+    {
+      "at": "2026-11-29T03:05:45.000Z",
+      "kind": "JF027_SEED_SHOWCASE_1_SEEDED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "SEEDER (the SEED-SHOWCASE-1 session; 0 sub-agents; brief by the Owner)",
+      "reason": "JF027-SEED-SHOWCASE-1 (seeder; 0 sub-agents; no code change, no code commit, no push; staging data write through the app RPCs after a backup; Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B G1 + G2 (migrations through 20270307063000, unchanged by SEED-SHOWCASE-1; synthetic showcase data written: 15 accounts, 2 Hosts, 1 venue, 18 Events); web production site e473ba9 / dashboard 1a61614; production never contacted): facts 6, deviations 15. New node X +seed-showcase-1 SEEDED, pointer BUILD-STAGING-IOS-1 -> the Owner shoots (SHOWCASE_SCREENS.md; reseed_live.sql first) -> SCREENSHOTS-1 -> OPS-WEB-15b + store listings (RELEASE-2 reuses the seed); G6, track pointers, accepted heads and every other node unchanged."
     }
   ],
   "delegated_decision_policy": {
@@ -210873,6 +210953,14 @@
         }
       ],
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-219a-20261128/FINDINGS_219A.md"
+    },
+    {
+      "id": "D-027-SEED-SHOWCASE-1",
+      "status": "OPS_DONE",
+      "at": "2026-11-29T03:05:45.000Z",
+      "note": "record note, not an Owner decision (the Owner answers OQ-SHOW-1..3)",
+      "track": "X",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/seed-showcase-20261129/RECORD_SEED_SHOWCASE.md"
     }
   ],
   "scope_dispositions": [
@@ -342789,5 +342877,6 @@
   "updated_at_before_20261128_d219a_accept": "2026-11-28T18:37:36.000Z",
   "execution_checkpoint_before_20261128_p9r21g1": "JF027_P9_R20_IMPLEMENTED_ON_STAGING_REVIEW_219A_1_NEXT_P_e540d59c",
   "checkpoint_evidence_before_20261128_p9r21g1": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r20-20261128/RECORD_219A.md",
-  "updated_at_before_20261128_p9r21g1": "2026-11-28T18:46:46.000Z"
+  "updated_at_before_20261128_p9r21g1": "2026-11-28T18:46:46.000Z",
+  "updated_at_before_20261129_seed_showcase_1": "2026-11-29T02:01:31.000Z"
 }
