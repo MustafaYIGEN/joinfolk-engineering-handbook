@@ -91716,6 +91716,27 @@
         "BRIDGE_219B_G4.txt": "the bridge, kept in the evidence folder"
       },
       "limitations": "implementer self-check (REVIEW-219B-1 is another session, after G5); proofs on the local disposable container p20-db; no production backfill (D-RELICS-46-5); supabase db reset not run (no CLI; the per-object inventory instead); PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 + 219-B G1 .. G4 (219_20 .. 219_29) @ 72553fe5 (otzfwilsiqrvbpcyahuv); production is never a target"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R21-G5-20261129",
+      "class": "TASK_RECORD+MIGRATIONS_219B_G4B_G5+PREFLIGHT_028E_219B+LOCAL_PROOFS+BYTE_IDENTITY+STAGING_BACKUP_H_I_J_K+STAGING_DRY_RUN+STAGING_APPLY+CATALOGUE_DIFF+HUB_GATE",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r21-20261129/RECORD_219B_G5.md",
+      "sha256": "BDBF30C949122768C219677F909746F3D0B1770AC3035DDC921348E39FE8C9F2",
+      "observed_at": "2026-11-29T12:21:41.000Z",
+      "status": "IMPLEMENTED_ON_STAGING_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "the runbook (tools/jf022-apply-runbook/apply_022s_migration.sh) modes 219_30 (scripts/live_g4b.sh), 219_31 .. 219_34b (live_g5.sh), 219_34c (live_g5c.sh), 219_34d (live_g5d.sh) on staging, after backups H / I / J / K (scripts/backup_g4b.sh, backup_g5*.sh) and the dry run on each restore (scripts/dryrun_g4b.sh, dryrun_g5*.sh)",
+      "exit_code": 0,
+      "scope": "JF027-P9-R21 G4b + G5 (Platform 219b f96a55c1 = d14e50a2 + 39 commits; the migrations 257-264; the 028E 219-B rows for G4b and G5) applied to staging otzfwilsiqrvbpcyahuv",
+      "verdict": "IMPLEMENTED_ON_STAGING_G5_HUB_GATE_PASSED_AWAITING_REVIEW_219B_1",
+      "files": {
+        "RECORD_219B_G5.md (final, all sections)": "BDBF30C949122768C219677F909746F3D0B1770AC3035DDC921348E39FE8C9F2",
+        "SHA256_EVIDENCE_G5.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_219B_G5.txt": "the bridge, kept in the evidence folder",
+        "BRIDGE_219B_G4b.txt": "the G4b short bridge"
+      },
+      "limitations": "implementer self-check (REVIEW-219B-1 is another session, after G5); proofs on the local disposable container p20-db; no production backfill (D-RELICS-46-5); supabase db reset not run (no CLI; the per-object inventory instead); PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 + 219-B G1 .. G5 (219_20 .. 219_34d) @ f96a55c1 (otzfwilsiqrvbpcyahuv); production is never a target"
     }
   ],
   "source_references": [
@@ -92207,8 +92228,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R21_G4_IMPLEMENTED_ON_STAGING_G5_NEXT_P_72553fe5",
-  "updated_at": "2026-11-29T09:21:49.000Z",
+  "execution_checkpoint": "JF027_P9_R21_G5_IMPLEMENTED_ON_STAGING_REVIEW_NEXT_P_f96a55c1",
+  "updated_at": "2026-11-29T12:21:41.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -92937,5 +92958,7 @@
   "updated_at_before_20261129_p9r21g3": "2026-11-29T04:10:21.000Z",
   "execution_checkpoint_before_20261129_p9r21g3": "JF027_P9_R21_G2_IMPLEMENTED_ON_STAGING_G3_NEXT_P_1ab7ce33",
   "updated_at_before_20261129_p9r21g4": "2026-11-29T05:25:48.000Z",
-  "execution_checkpoint_before_20261129_p9r21g4": "JF027_P9_R21_G3_IMPLEMENTED_ON_STAGING_G4_NEXT_P_23fc0a91"
+  "execution_checkpoint_before_20261129_p9r21g4": "JF027_P9_R21_G3_IMPLEMENTED_ON_STAGING_G4_NEXT_P_23fc0a91",
+  "updated_at_before_20261129_p9r21g5": "2026-11-29T09:21:49.000Z",
+  "execution_checkpoint_before_20261129_p9r21g5": "JF027_P9_R21_G4_IMPLEMENTED_ON_STAGING_G5_NEXT_P_72553fe5"
 }
