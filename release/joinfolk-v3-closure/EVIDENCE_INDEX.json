@@ -91676,6 +91676,26 @@
         "BRIDGE_219B_G2.txt": "the bridge, kept in the evidence folder"
       },
       "limitations": "implementer self-check (REVIEW-219B-1 is another session, after G5); proofs on the local disposable container p20-db; no production backfill (D-RELICS-46-5); supabase db reset not run (no CLI; the per-object inventory instead); PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 + 219-B G1 + G2 (219_20 .. 219_26a) @ 1ab7ce33 (otzfwilsiqrvbpcyahuv); production is never a target"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R21-G3-20261129",
+      "class": "TASK_RECORD+MIGRATIONS_219B_G3+PREFLIGHT_028E_219B+LOCAL_PROOFS+STAGING_BACKUP_F+STAGING_DRY_RUN+STAGING_APPLY+CATALOGUE_DIFF+HUB_TIMING",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r21-20261129/RECORD_219B_G3.md",
+      "sha256": "4FACBE71FC4800A746A2B8B197DD5F50CF48BF54EA8269BFF37FCF0E237B7C15",
+      "observed_at": "2026-11-29T05:25:48.000Z",
+      "status": "IMPLEMENTED_ON_STAGING_AWAITING_INDEPENDENT_REVIEW",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "the runbook (tools/jf022-apply-runbook/apply_022s_migration.sh) modes 219_27, 219_27b, 219_27c on staging (scripts/live_g3.sh), after backup F (scripts/backup_g3.sh) and the dry run on its restore (scripts/dryrun_g3.sh)",
+      "exit_code": 0,
+      "scope": "JF027-P9-R21 G3 (Platform 219b 23fc0a91 = d14e50a2 + 21 commits; the G3 migrations 251-253; the 028E 219-B rows for G3) applied to staging otzfwilsiqrvbpcyahuv",
+      "verdict": "IMPLEMENTED_ON_STAGING_G3_AWAITING_G4_AND_REVIEW_219B_1",
+      "files": {
+        "RECORD_219B_G3.md (final, all sections)": "4FACBE71FC4800A746A2B8B197DD5F50CF48BF54EA8269BFF37FCF0E237B7C15",
+        "SHA256_EVIDENCE_G3.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_219B_G3.txt": "the bridge, kept in the evidence folder"
+      },
+      "limitations": "implementer self-check (REVIEW-219B-1 is another session, after G5); proofs on the local disposable container p20-db; no production backfill (D-RELICS-46-5); supabase db reset not run (no CLI; the per-object inventory instead); PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219_14 + 219-B G1 + G2 + G3 (219_20 .. 219_27c) @ 23fc0a91 (otzfwilsiqrvbpcyahuv); production is never a target"
     }
   ],
   "source_references": [
@@ -92167,8 +92187,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R21_G2_IMPLEMENTED_ON_STAGING_G3_NEXT_P_1ab7ce33",
-  "updated_at": "2026-11-29T04:10:21.000Z",
+  "execution_checkpoint": "JF027_P9_R21_G3_IMPLEMENTED_ON_STAGING_G4_NEXT_P_23fc0a91",
+  "updated_at": "2026-11-29T05:25:48.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -92893,5 +92913,7 @@
   "execution_checkpoint_before_20261128_p9r21g1": "JF027_P9_R20_IMPLEMENTED_ON_STAGING_REVIEW_219A_1_NEXT_P_e540d59c",
   "updated_at_before_20261129_seed_showcase_1": "2026-11-29T02:01:31.000Z",
   "updated_at_before_20261129_p9r21g2": "2026-11-29T03:05:45.000Z",
-  "execution_checkpoint_before_20261129_p9r21g2": "JF027_P9_R21_G1_IMPLEMENTED_ON_STAGING_G2_NEXT_P_d9fe48e9"
+  "execution_checkpoint_before_20261129_p9r21g2": "JF027_P9_R21_G1_IMPLEMENTED_ON_STAGING_G2_NEXT_P_d9fe48e9",
+  "updated_at_before_20261129_p9r21g3": "2026-11-29T04:10:21.000Z",
+  "execution_checkpoint_before_20261129_p9r21g3": "JF027_P9_R21_G2_IMPLEMENTED_ON_STAGING_G3_NEXT_P_1ab7ce33"
 }
