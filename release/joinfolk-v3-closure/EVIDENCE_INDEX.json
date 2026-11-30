@@ -92149,6 +92149,26 @@
         "BRIDGE_OPS_STAGING_AUTH_1.txt": "the bridge"
       },
       "limitations": "runtime integration reachable only (no token exchange, no sign-in; the Apple JWT is proven only by a real sign-in); console configuration and Skip nonce checks per the Owner, not inspected; End-to-End Authentication Verified NO (REVIEW-d24s); PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete @ b6fde731; web production site 93dc8fd / dashboard 1a61614; this packet never targets production"
+    },
+    {
+      "evidence_id": "EV-JF027-OPS-STAGING-EDGE-2-20261201",
+      "class": "OPS_STAGING_EDGE_DEPLOY+PROBES+DIAGNOSIS_READ_ONLY+028E+CRON+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-edge-2-20261201/RECORD_OPS_STAGING_EDGE_2.md",
+      "sha256": "D984323A4FD1E9F77EFD4DBAB96101F6A151A750A46FE9ED4795B07AE710EC19",
+      "observed_at": "2026-11-30T23:54:06.000Z",
+      "status": "OPS_DEPLOYED",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "[219b-ops] 62db2834 (deno tests); npx supabase@latest functions deploy event-video-stream --project-ref otzfwilsiqrvbpcyahuv --no-verify-jwt --use-api --yes; functions list / download (scratch); probes_live.py, handler_probe_local.ts; stg2.sh (staging ref check, session read only, ephemeral psql) -> diag_*.sql, state2.sql, RELEASE_PREFLIGHT_028E.62db2834.sql (all BEGIN READ ONLY ... ROLLBACK); edge_logs.py (403); ledger_opsedge2.py (--dry-run on a HEAD copy first)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-STAGING-EDGE-2: event-video-stream from 219b 62db2834 to staging (250 MiB + tus answer, drain back-off); F1b-2 / F1b-1 read-only diagnosis",
+      "verdict": "DEPLOYED",
+      "files": {
+        "RECORD_OPS_STAGING_EDGE_2.md": "D984323A4FD1E9F77EFD4DBAB96101F6A151A750A46FE9ED4795B07AE710EC19",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_OPS_STAGING_EDGE_2.txt": "the bridge"
+      },
+      "limitations": "no real Cloudflare tus session (d24s-S4); the drain back-off not yet met by a real due row; function execution times not read (analytics_logs_read); F1b-1 / F1b-2 fixes are later platform work; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38 @ 43104917 (Platform 219b now 62db2834 = + the drain back-off commit; Edge event-video-stream v16 from it); web production site 93dc8fd / dashboard 1a61614; this packet never targets production"
     }
   ],
   "source_references": [
@@ -92641,7 +92661,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R21_R2_IMPLEMENTED_ON_STAGING_LEDGER_COMMIT_2_NEXT_P_cfc045e9",
-  "updated_at": "2026-11-30T23:03:00.000Z",
+  "updated_at": "2026-11-30T23:54:06.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -93392,5 +93412,6 @@
   "updated_at_before_20261129_seed_showcase_2": "2026-11-29T18:45:12.000Z",
   "updated_at_before_20261130_opsedge1b": "2026-11-29T18:55:20.000Z",
   "updated_at_before_20261130_seed_showcase_2b": "2026-11-30T21:24:37.000Z",
-  "updated_at_before_20261130_opsauth1": "2026-11-30T22:04:33.000Z"
+  "updated_at_before_20261130_opsauth1": "2026-11-30T22:04:33.000Z",
+  "updated_at_before_20261201_opsedge2": "2026-11-30T23:03:00.000Z"
 }
