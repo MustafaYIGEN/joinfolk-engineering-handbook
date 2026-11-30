@@ -12588,3 +12588,35 @@ P9-R21-R2 done: `219b` @ cfc045e9 (= 9a4e7fee + 219_36 closure-reason privacy [#
   - DV-S2-16 ledger script ported from seed-showcase-20261129 scripts/ledger_seedshowcase1.py (same guards); dry run on a copy of the live ledger first
 - Reports: RECORD_SEED_SHOWCASE_2.md (DD78974AA9A1C76C), ASSETS_LICENSE.md (2F528625772E0FD3), SHOWCASE_SCREENS.md (C67AF624D4B057FB), BRIDGE_SEED_SHOWCASE_2.txt (1C69A2AE9D9D0094) in C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/seed-showcase-2-20261129.
 - Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete (migrations through 20270307160000, unchanged by SEED-SHOWCASE-2; synthetic showcase data re-written: TR world applied at the end, plus 140 relic v2 placeholder assets); web production site e473ba9 / dashboard 1a61614; production never contacted.
+
+## D-027-SEED-SHOWCASE-2B (record note, not an Owner decision; X track; 2026-11-30T22:04:33.000Z)
+
+- Brief: C:/dev/jf-briefs/SEED-SHOWCASE-2b.md (SHA-256 8BCCE2F84346BE0F6BE6E7BC31144149D7427A8D4D6CC1B188ADBD6BC7340FBB). Contracts b6fde7319db5aff97ad10d35fcf7515a61277a63 (read-only copy). Staging data write only (synthetic); no code change; only these ledger hunks committed; not pushed.
+- Facts:
+  - SEED2B-1 staff account (key staff; SHOWCASE_STAFF_EMAIL / _PASSWORD): Kahve Duragi staff (create_host_member_invite_v5 + accept), Event scanner on K5 (invite_event_team_member_v1 + respond); read back: persona staff, Gorevli card, scanner list K5, can_scan true, staff queue can_check_in true (Ayse open, Lara too_early), incoming can_decide false, venue edit HOST_FORBIDDEN
+  - SEED2B-2 K5 seating: layout v2 Sahne onu 6 + Salon 8 (DE Buehnennah / Saal, EN Stage front / Hall), published, attached, mapped to the K5 ticket type, snapshot; readiness ready 14; get_event_plan_v2 as a buyer shows 6 + 8 available
+  - SEED2B-3 KP (free GA, 3 days ahead on a fresh world) and the two ideas: d24b-R1 rows adopted by id while present (17 per-table counts and updated_at unchanged), re-created with the same content otherwise (proven on the copy)
+  - SEED2B-4 reseed_live.sql section 5: the guest tables by tag into the current 2-hour grid slot (Geldi) and about 3 h ahead (ARRIVAL_TOO_EARLY); the seed Teras table revived from no_show
+  - SEED2B-5 runs: dry runs -> apply TR -> re-apply identical -> reseed -> read-back Elif / Selin -> copy: unseed 0 of 9 additions, DE fresh apply, read-back Mira / Lea, re-apply identical, unseed 0 of 9 -> final apply TR (no count change)
+  - SEED2B-6 backup before any write: C:/dev/staging-backups/staging-pre-showcase2b-20261130T213549Z.dump (sha256 e04ecf982a41d54539b7410652e5ffa98641414df06bb440950d202026a58dd1)
+- Open questions:
+  - OQ-2b-1 the next full reseed re-creates KP / IA / IB with the clean R1 content under new ids: fine, or wait for the reviewer?
+  - OQ-2b-2 rename the live General Admission ticket types now, or at the next full reseed?
+  - OBS-2b-1 staff: queue can_check_in true but the hub incoming card can_check_in false (owner card true): which one the app draws Geldi from decides the staff row
+  - OBS-2b-2 K5: get_event_seat_availability_v5 answers seating disabled / plan null, get_event_plan_v2 shows the plan
+- Deviations:
+  - DV-2b-1 DE read-back on a local copy restored from the post-apply dump (a live unseed is forbidden by the brief and would end the kept ids); claims instead of a JWT there; no Storage / Auth / Stream on the copy
+  - DV-2b-2 kept rows re-created inside the seed (not an unseed exclusion list: they hang off accounts the unseed deletes); adopted unchanged while present (live KP stays 31.12)
+  - DV-2b-3 re-created covers: 4:5 crops of three licensed SEED-2 photos (the R1 covers are a stale BOULDER SABAHI poster)
+  - DV-2b-4 the seed Teras table was no_show on live: lookups by tag incl. no_show, reseed revives it (else a second table per re-apply)
+  - DV-2b-5 pre-existing: ticket names were sent as name, the RPC reads title (General Admission everywhere); title now sent for fresh worlds; live untouched
+  - DV-2b-6 idea discussion comment via create_event_comment_v1
+  - DV-2b-7 idea audience document needs list_ids / friend_ids / member_group_ids
+  - DV-2b-8 the explicit 2b unseed scope missed KP once on a fresh world (the generic check covered it); fixed and re-proven 0 of 9
+  - DV-2b-9 Gorevli with a scan task = the Event-level scanner role on K5 (no scan-task kind in the task engine)
+  - DV-2b-10 can_check_in_reservations / can_decide mapped to the staff capabilities, the staff queue and the incoming-card flags (FLAGS_V1 can_check_in_reservations is per Event)
+  - DV-2b-11 live counts drifted by reviewers before the run; the apply changed only events (+KP) and showcase rows
+  - DV-2b-12 time over the S estimate
+  - DV-2b-13 ledger script ported from seed-showcase-2 scripts/ledger_seedshowcase2.py (same guards); dry run on a copy of the live ledger first
+- Reports: RECORD_SEED_SHOWCASE_2b.md (7D8C455699106759), ASSETS_LICENSE.md (10882F2CD5B780F4), BRIDGE_SEED_SHOWCASE_2b.txt (F42B1C4780709AEA) in C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/seed-showcase-2b-20261130.
+- Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete @ b6fde731 (migrations through 20270307162000, unchanged by SEED-SHOWCASE-2b; synthetic showcase data written: staff account, K5 layout v2, guest tables; d24b-R1 kept rows adopted unchanged; TR applied); web production site 93dc8fd / dashboard 1a61614; production never contacted.

@@ -92108,6 +92108,27 @@
         "BRIDGE_OPS_STAGING_EDGE_1b.txt": "the bridge"
       },
       "limitations": "drained 29 Nov 16:50Z ahead of the back-off (Edge drain has no back-off filter), not on the 30 Nov due path; the dispatch record and its HTTP status not observable (F1b-1; pg_net responses ~6 h); 028E outcomes:last_24h FAIL (F1b-2) outside this read; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete @ b6fde731; web production site 93dc8fd / dashboard 1a61614; this packet reads only"
+    },
+    {
+      "evidence_id": "EV-JF027-SEED-SHOWCASE-2B-20261130",
+      "class": "STAGING_SEED+RPC_RUN+READ_BACK+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/seed-showcase-2b-20261130/RECORD_SEED_SHOWCASE_2b.md",
+      "sha256": "7D8C4556991067596F1335D4125542FF6041572352D3075422423664F0BF4820",
+      "observed_at": "2026-11-30T22:04:33.000Z",
+      "status": "SEEDED",
+      "track": "X",
+      "task": "JF-CLOSE-027",
+      "command": "tools/backup.sh; python tools/patch_seed2b_data.py + build_media2b.py; node seed_showcase.mjs --dry-run / --apply --locale tr / --verify (staging-only guard); reseed_live.sql dry + commit; post-apply dump restored into a local copy: unseed_showcase.sql, --apply --locale de --target copy, copy_readback.sql; scripts/ledger_seedshowcase2b.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-SEED-SHOWCASE-2b (staging otzfwilsiqrvbpcyahuv; contracts b6fde731 read-only)",
+      "verdict": "SEEDED",
+      "files": {
+        "RECORD_SEED_SHOWCASE_2b.md": "7D8C4556991067596F1335D4125542FF6041572352D3075422423664F0BF4820",
+        "ASSETS_LICENSE.md": "10882F2CD5B780F4B923DC2DDFFF3BCE0E1F93898A3A926D6550C9A0DAD298F1",
+        "BRIDGE_SEED_SHOWCASE_2b.txt": "F42B1C4780709AEAEA1B12AE90BAC174D8F4F069FB63BF33398B633DE3E732B6",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge addendum)"
+      },
+      "limitations": "no emulator walk; DE read back on a local copy (claims, no Storage); EN structure-checked; verification through the app read RPCs as Elif / Selin (JWT) and Mira / Lea (copy); Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete @ b6fde731 (migrations through 20270307162000, unchanged by SEED-SHOWCASE-2b; synthetic showcase data written: staff account, K5 layout v2, guest tables; d24b-R1 kept rows adopted unchanged; TR applied); web production site 93dc8fd / dashboard 1a61614; production never contacted"
     }
   ],
   "source_references": [
@@ -92600,7 +92621,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R21_R2_IMPLEMENTED_ON_STAGING_LEDGER_COMMIT_2_NEXT_P_cfc045e9",
-  "updated_at": "2026-11-30T21:24:37.000Z",
+  "updated_at": "2026-11-30T22:04:33.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -93349,5 +93370,6 @@
   "updated_at_before_20261129_p9r21r1": "2026-11-29T15:43:47.000Z",
   "updated_at_before_20261129_ledgercommit2": "2026-11-29T15:57:48.000Z",
   "updated_at_before_20261129_seed_showcase_2": "2026-11-29T18:45:12.000Z",
-  "updated_at_before_20261130_opsedge1b": "2026-11-29T18:55:20.000Z"
+  "updated_at_before_20261130_opsedge1b": "2026-11-29T18:55:20.000Z",
+  "updated_at_before_20261130_seed_showcase_2b": "2026-11-30T21:24:37.000Z"
 }
