@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-11-30T22:04:33.000Z",
+  "updated_at": "2026-11-30T23:03:00.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -36950,6 +36950,13 @@
           "status": "OPEN",
           "reason": "JF027-SEED-SHOWCASE-2b (seed operator; 0 sub-agents; no code change, no code commit, no push; staging data write through the app RPCs after a backup; Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete @ b6fde731 (migrations through 20270307162000, unchanged by SEED-SHOWCASE-2b; synthetic showcase data written: staff account, K5 layout v2, guest tables; d24b-R1 kept rows adopted unchanged; TR applied); web production site 93dc8fd / dashboard 1a61614; production never contacted): facts 6, deviations 13. New node X +seed-showcase-2b SEEDED, pointer the reviewer runs the open d24b rows (staff Geldi / ARRIVAL_TOO_EARLY, K5 seated purchase, purchase success on KP) after reseed_live.sql; G6, track pointers, accepted heads and every other node unchanged.",
           "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/seed-showcase-2b-20261130/RECORD_SEED_SHOWCASE_2b.md"
+        },
+        {
+          "at": "2026-11-30T23:03:00.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-OPS-STAGING-AUTH-1 CONFIGURED (ops, staging otzfwilsiqrvbpcyahuv + EAS preview only; 0 sub-agents), 2026-11-30: Apple Sign-in key verified (EC P-256; Key ID 10 chars; Team ID / Services ID = the Owner report); Apple provider client-secret JWT (ES256, exp 2027-05-29, sha256 cab103d6...) generated to .secrets and pasted by the Owner into Supabase staging; Google names recorded (3 client ids, URL scheme = reversed iOS id; Skip nonce checks ON as seen by the Owner); EAS preview +EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID +EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID +GOOGLE_IOS_URL_SCHEME (plain; fingerprints = staging.env), production EAS identical; provider liveness: settings external.apple / google true, authorize 302 to accounts.google.com (web client id, after the Owner reordered the Supabase Google Client IDs - D3) and appleid.apple.com (Services ID) = runtime integration REACHABLE; End-to-End Authentication Verified NO (REVIEW-d24s). No DB / RPC / RLS / auth-architecture change, no deploy, no build. P9 node +ops-staging-auth-1; status and pointer, task statuses, track / global pointers, the execution checkpoint, G6 and the accepted heads unchanged. PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete @ b6fde731; web production site 93dc8fd / dashboard 1a61614; this packet never targets production.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-auth-1-20261130/RECORD_OPS_STAGING_AUTH_1.md"
         }
       ],
       "execution_subgates": [
@@ -64137,7 +64144,7 @@
         "pointer_rule_20261028_records_3": "node pointer -> STORE-READY (the next packet on the D-13 head); track pointers unchanged (D-LEDGER-POINTERS-1: acceptances move the node pointer only)"
       },
       "p9_platform_20261024_records_1": {
-        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2 +review-151-r2 +p9-r15-accept +p9-r16 +review-155 +p9-r16-accept +p9-r17 +p9-r17-r1 +review-161 +p9-r17-r2 +p9-r17-r3 +review-161-r1 +p9-r17-accept +p9-r18 +review-168 +p9-r18-r1 +review-168-r1 +p9-r18-accept +ops-218 +ops-prod-0 +p9-r19 +review-169 +p9-r19-accept +ops-prod-1 +pc-post-1 +hygiene-prod-1 +p9-r20 +review-219a +d-219a-accept +p9-r21 +ops-staging-edge-1 +review-219b +review-219b-1b +p9-r21-r2 +p9-r21-r1 +d-219b-accept +ops-staging-edge-1b",
+        "node": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2 +review-151-r2 +p9-r15-accept +p9-r16 +review-155 +p9-r16-accept +p9-r17 +p9-r17-r1 +review-161 +p9-r17-r2 +p9-r17-r3 +review-161-r1 +p9-r17-accept +p9-r18 +review-168 +p9-r18-r1 +review-168-r1 +p9-r18-accept +ops-218 +ops-prod-0 +p9-r19 +review-169 +p9-r19-accept +ops-prod-1 +pc-post-1 +hygiene-prod-1 +p9-r20 +review-219a +d-219a-accept +p9-r21 +ops-staging-edge-1 +review-219b +review-219b-1b +p9-r21-r2 +p9-r21-r1 +d-219b-accept +ops-staging-edge-1b +ops-staging-auth-1",
         "status": "ACCEPTED (Owner) · 9a4e7fee · 219-A + 219-B + R1 on staging (D-219B-ACCEPT) · R2 (219_36) applied at cfc045e9 = the final 219-B head for OPS-PROD-219 (D-219B-R2) · production 218 @ 09f59a03 (unchanged; OPS-PROD-219 = 219-A + 219-B (+ R2) after 20 Dec, own ruling)",
         "pointer": "OPS-PROD-219 + LEDGER",
         "at": "2026-10-24T08:29:40.000Z",
@@ -66497,6 +66504,38 @@
           "owner_acceptance": "NOT_RECORDED",
           "pushed": false,
           "production": "PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete @ b6fde731; web production site 93dc8fd / dashboard 1a61614; this packet reads only"
+        },
+        "node_before_20261130_opsauth1": "P9 +p9 +review-110 +p9-r1 +review-111 +p9-r2 +review-112 +p9-r3 +review-113 +p9-r4 +review-114 +p9-accept +p9-r5 +review-126 +p9-r5-r1 +review-127 +p9-r5-r2 +review-128 +p9-r6 +review-131 +p9-r7 +p9-r7-r1 +review-132 +p9-r7-r2 +review-132-r1 +p9-r7-accept +p9-r8 +review-134 +p9-r8 +review-134-r1 +p9-r8-accept +p9-r9 +review-136 +p9-r9-r1 +review-136-r1 +p9-r9-accept +p9-r10 +review-138 +p9-r10-r1 +review-138-r1 +p9-r10-accept +p9-r11 +review-139 +p9-r11-r1 +review-139-r1 +p9-r11-r2 +review-139-r2 +p9-r11-r3 +review-139-r3 +p9-r11-accept +p9-r12 +p9-r12-r1 +review-142 +p9-r12-accept +p9-r13 +review-144 +p9-r13-r1 +review-144-r1 +p9-r13-r2 +review-144-r2 +p9-r13-accept +p9-r14 +p9-r14-r1 +review-149 +p9-r14-r2 +review-149-r1 +p9-r14-r3 +p9-r14-r4 +review-149-r2 +p9-r14-accept +p9-r15 +review-151 +p9-r15-r1 +review-151-r1 +p9-r15-r2 +review-151-r2 +p9-r15-accept +p9-r16 +review-155 +p9-r16-accept +p9-r17 +p9-r17-r1 +review-161 +p9-r17-r2 +p9-r17-r3 +review-161-r1 +p9-r17-accept +p9-r18 +review-168 +p9-r18-r1 +review-168-r1 +p9-r18-accept +ops-218 +ops-prod-0 +p9-r19 +review-169 +p9-r19-accept +ops-prod-1 +pc-post-1 +hygiene-prod-1 +p9-r20 +review-219a +d-219a-accept +p9-r21 +ops-staging-edge-1 +review-219b +review-219b-1b +p9-r21-r2 +p9-r21-r1 +d-219b-accept +ops-staging-edge-1b",
+        "ops_staging_auth_1": {
+          "at": "2026-11-30T23:03:00.000Z",
+          "date": "2026-11-30",
+          "packet": "JF027-OPS-STAGING-AUTH-1 (ops, staging; Owner at the keyboard for the pastes; 0 sub-agents)",
+          "brief": "C:/dev/jf-briefs/OPS-STAGING-AUTH-1.md (sha256 7DF4DF36D3D36842B9AC495A198B1FC7DCF8508E80412EFBF5F4212D9CF7C8B8)",
+          "verdict": "CONFIGURED",
+          "target": "staging otzfwilsiqrvbpcyahuv + EAS environment preview (profiles staging / staging-ios) only; production Supabase and the production EAS environment never a target",
+          "four_status": {
+            "console_configuration_complete": "YES - per the Owner report (Team ID XRGNTRSV94, Services ID com.joinfolk.app.signin, Supabase providers enabled)",
+            "secrets_configuration_complete": "YES - this packet",
+            "runtime_integration_verified": "REACHABLE only (provider enabled + authorize redirect with the expected client id)",
+            "end_to_end_authentication_verified": "NO - REVIEW-d24s"
+          },
+          "apple_key": "C:/dev/.secrets/apple-signin.p8 262 bytes, EC P-256 (prime256v1); staging.env APPLE_SIGNIN_KEY_ID (len 10), APPLE_TEAM_ID, APPLE_SERVICES_ID (Owner by hand)",
+          "apple_jwt": "ES256, kid = Key ID, iss = Team ID, sub = Services ID, aud https://appleid.apple.com, iat 2026-11-30T22:30:59Z, exp 2027-05-29T22:30:59Z; C:/dev/.secrets/apple-provider-staging.jwt sha256 cab103d6e8cba3ef013da2db92b604964634203883014a6239f12c6c07edd015; pasted by the Owner (Supabase staging Apple Secret Key); Client IDs com.joinfolk.app.signin,com.joinfolk.app (Owner); staging.env APPLE_PROVIDER_JWT_EXP=2027-05-29 (rotate before; production = OPS-PROD-219)",
+          "google_names": "staging.env GOOGLE_WEB_CLIENT_ID, GOOGLE_WEB_CLIENT_SECRET, GOOGLE_IOS_CLIENT_ID, GOOGLE_IOS_URL_SCHEME, GOOGLE_ANDROID_CLIENT_ID (Owner by hand); ids .apps.googleusercontent.com, distinct; scheme = reversed iOS id; Skip nonce checks ON as seen by the Owner (ruled: native Google sign-in on iOS)",
+          "eas_preview": "+EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID, +EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID, +GOOGLE_IOS_URL_SCHEME (plaintext, project scope; 8 -> 11 names; fingerprints = staging.env); production 10 names identical before / after",
+          "liveness": "GET /auth/v1/settings 200 external.apple true, external.google true; authorize google 302 accounts.google.com /o/oauth2/v2/auth client_id = GOOGLE_WEB_CLIENT_ID (sha8 cdb6965d); authorize apple 302 appleid.apple.com /auth/authorize client_id = APPLE_SERVICES_ID (sha8 9abd555c); 2026-11-30T22:59:53Z",
+          "deviations": "D1 EAS from a minimal project context (eas-ctx: slug / owner / projectId of b8ae224; the clone has no node_modules); D2 eas-cli 18.7.0 has no --env-file: values from staging.env passed by a script as --value, never echoed; D3 run 1 Google authorize carried the Android client id (first in the Supabase Google Client IDs), Owner reordered web, iOS, Android -> run 2 web id; D4 APPLE_PROVIDER_JWT_EXP re-saved by the Owner (first check 0)",
+          "open": "REVIEW-d24s end-to-end sign-in (Google Android / iOS, Apple iOS, SOCIAL_EMAIL_EXISTS); Apple JWT rotation before 2027-05-29; OPS-PROD-219 production JWT + provider config (take D3: web client id first); mobile.env.staging has no Google names (local APKs)",
+          "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-auth-1-20261130/RECORD_OPS_STAGING_AUTH_1.md",
+          "record_sha256": "917DE7528625728A1ACDAEA01D2CEDAB0CD1111A4E5492FA4F31DD48F3252DEB",
+          "bridge": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-auth-1-20261130/BRIDGE_OPS_STAGING_AUTH_1.txt (final after this write)",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-auth-1-20261130/SHA256_EVIDENCE.txt",
+          "evidence_sha256": "written after this ledger write (hash in the bridge)",
+          "g6": "unchanged",
+          "accepted_heads": "unchanged",
+          "owner_acceptance": "NOT_RECORDED",
+          "pushed": false,
+          "production": "PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete @ b6fde731; web production site 93dc8fd / dashboard 1a61614; this packet never targets production"
         }
       },
       "s_de_d_20261024_records_1": {
@@ -185918,6 +185957,16 @@
       "change_request": "none",
       "authority": "SEED OPERATOR (the SEED-SHOWCASE-2b session; 0 sub-agents; brief by the Owner)",
       "reason": "JF027-SEED-SHOWCASE-2b (seed operator; 0 sub-agents; no code change, no code commit, no push; staging data write through the app RPCs after a backup; Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete @ b6fde731 (migrations through 20270307162000, unchanged by SEED-SHOWCASE-2b; synthetic showcase data written: staff account, K5 layout v2, guest tables; d24b-R1 kept rows adopted unchanged; TR applied); web production site 93dc8fd / dashboard 1a61614; production never contacted): facts 6, deviations 13. New node X +seed-showcase-2b SEEDED, pointer the reviewer runs the open d24b rows (staff Geldi / ARRIVAL_TOO_EARLY, K5 seated purchase, purchase success on KP) after reseed_live.sql; G6, track pointers, accepted heads and every other node unchanged."
+    },
+    {
+      "at": "2026-11-30T23:03:00.000Z",
+      "kind": "JF027_OPS_STAGING_AUTH_1_CONFIGURED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OPERATOR (the OPS-STAGING-AUTH-1 session with the Owner; 0 sub-agents)",
+      "reason": "JF027-OPS-STAGING-AUTH-1 CONFIGURED (ops, staging otzfwilsiqrvbpcyahuv + EAS preview only; 0 sub-agents), 2026-11-30: Apple Sign-in key verified (EC P-256; Key ID 10 chars; Team ID / Services ID = the Owner report); Apple provider client-secret JWT (ES256, exp 2027-05-29, sha256 cab103d6...) generated to .secrets and pasted by the Owner into Supabase staging; Google names recorded (3 client ids, URL scheme = reversed iOS id; Skip nonce checks ON as seen by the Owner); EAS preview +EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID +EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID +GOOGLE_IOS_URL_SCHEME (plain; fingerprints = staging.env), production EAS identical; provider liveness: settings external.apple / google true, authorize 302 to accounts.google.com (web client id, after the Owner reordered the Supabase Google Client IDs - D3) and appleid.apple.com (Services ID) = runtime integration REACHABLE; End-to-End Authentication Verified NO (REVIEW-d24s). No DB / RPC / RLS / auth-architecture change, no deploy, no build. P9 node +ops-staging-auth-1; status and pointer, task statuses, track / global pointers, the execution checkpoint, G6 and the accepted heads unchanged. PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete @ b6fde731; web production site 93dc8fd / dashboard 1a61614; this packet never targets production."
     }
   ],
   "delegated_decision_policy": {
@@ -346053,5 +346102,6 @@
   "updated_at_before_20261129_ledgercommit2": "2026-11-29T15:57:48.000Z",
   "updated_at_before_20261129_seed_showcase_2": "2026-11-29T18:45:12.000Z",
   "updated_at_before_20261130_opsedge1b": "2026-11-29T18:55:20.000Z",
-  "updated_at_before_20261130_seed_showcase_2b": "2026-11-30T21:24:37.000Z"
+  "updated_at_before_20261130_seed_showcase_2b": "2026-11-30T21:24:37.000Z",
+  "updated_at_before_20261130_opsauth1": "2026-11-30T22:04:33.000Z"
 }

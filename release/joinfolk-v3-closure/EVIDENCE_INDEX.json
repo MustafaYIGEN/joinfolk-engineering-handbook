@@ -92129,6 +92129,26 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge addendum)"
       },
       "limitations": "no emulator walk; DE read back on a local copy (claims, no Storage); EN structure-checked; verification through the app read RPCs as Elif / Selin (JWT) and Mira / Lea (copy); Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete @ b6fde731 (migrations through 20270307162000, unchanged by SEED-SHOWCASE-2b; synthetic showcase data written: staff account, K5 layout v2, guest tables; d24b-R1 kept rows adopted unchanged; TR applied); web production site 93dc8fd / dashboard 1a61614; production never contacted"
+    },
+    {
+      "evidence_id": "EV-JF027-OPS-STAGING-AUTH-1-20261130",
+      "class": "OPS_STAGING_SECRETS_CONFIG+EAS_ENV+PROVIDER_LIVENESS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-auth-1-20261130/RECORD_OPS_STAGING_AUTH_1.md",
+      "sha256": "917DE7528625728A1ACDAEA01D2CEDAB0CD1111A4E5492FA4F31DD48F3252DEB",
+      "observed_at": "2026-11-30T23:03:00.000Z",
+      "status": "OPS_CONFIGURED",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "openssl pkey (curve check); scripts/gen_apple_jwt.js (JWT to .secrets only); verify_google_names.py; eas env:list (mask_env_list.py), eas_create_preview.py (eas env:create --environment preview --visibility plaintext), eas_fp_check.py; provider_liveness.py (settings + authorize, redirects not followed); secrets_scan.py; ledger_opsauth1.py (--dry-run on a HEAD copy first)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-STAGING-AUTH-1: Apple + Google social-auth secrets and build variables for staging otzfwilsiqrvbpcyahuv / EAS preview",
+      "verdict": "CONFIGURED",
+      "files": {
+        "RECORD_OPS_STAGING_AUTH_1.md": "917DE7528625728A1ACDAEA01D2CEDAB0CD1111A4E5492FA4F31DD48F3252DEB",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_OPS_STAGING_AUTH_1.txt": "the bridge"
+      },
+      "limitations": "runtime integration reachable only (no token exchange, no sign-in; the Apple JWT is proven only by a real sign-in); console configuration and Skip nonce checks per the Owner, not inspected; End-to-End Authentication Verified NO (REVIEW-d24s); PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete @ b6fde731; web production site 93dc8fd / dashboard 1a61614; this packet never targets production"
     }
   ],
   "source_references": [
@@ -92621,7 +92641,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R21_R2_IMPLEMENTED_ON_STAGING_LEDGER_COMMIT_2_NEXT_P_cfc045e9",
-  "updated_at": "2026-11-30T22:04:33.000Z",
+  "updated_at": "2026-11-30T23:03:00.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -93371,5 +93391,6 @@
   "updated_at_before_20261129_ledgercommit2": "2026-11-29T15:57:48.000Z",
   "updated_at_before_20261129_seed_showcase_2": "2026-11-29T18:45:12.000Z",
   "updated_at_before_20261130_opsedge1b": "2026-11-29T18:55:20.000Z",
-  "updated_at_before_20261130_seed_showcase_2b": "2026-11-30T21:24:37.000Z"
+  "updated_at_before_20261130_seed_showcase_2b": "2026-11-30T21:24:37.000Z",
+  "updated_at_before_20261130_opsauth1": "2026-11-30T22:04:33.000Z"
 }
