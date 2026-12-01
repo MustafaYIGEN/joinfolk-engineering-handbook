@@ -12893,3 +12893,37 @@ REVIEW-d24s RD24S-01: Supabase links a verified-e-mail provider identity (Google
 - F-AUTH1-1: the handbook merge script's theirs-restored check restored (release/joinfolk-v3-closure/scripts/merge_ledger.py, SHA-256 E0839A2ADFDFEE1CFD242A7D7D31C337F9850FEEC048C706990D2FAD146DC116, + test_merge_ledger.py; own commit); the EDGE-1, EDGE-1b and AUTH-1 merges re-verified with it byte for byte against the next writer's live before-copy: no divergence.
 - D-24b-ACCEPT and S-PW-R11b-ACCEPT recorded; 17 RULINGS-46 sections copied; every packet since LEDGER-COMMIT-2 already had its EVIDENCE entry (21 checked).
 - The pending ledger stack is committed as one local catch-up commit (no push; 10_Status/ not staged). PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38 @ 43104917 (otzfwilsiqrvbpcyahuv); web production site 93dc8fd / dashboard 1a61614; this packet changes no code outside the ledger scripts and ran no staging / production command.
+
+## D-027-OPS-STAGING-CLEAN-1 (record note, not an Owner decision; X track; 2026-12-01T15:56:01.000Z)
+
+- Brief: C:/dev/jf-briefs/OPS-STAGING-CLEAN-1.md (SHA-256 2A2099F10EF8585027CCA8A9E4F39B0DFFFCB49E9399432EA357F9F76946BC77). Contracts bc38f9cd (read-only copy). Staging data write only (synthetic); no code change; only these ledger hunks committed; not pushed.
+- Facts:
+  - CL-1 backup before any write: C:/dev/staging-backups/staging-pre-clean-20261201T145931Z.dump (sha256 15f44116bb916b60450f8875a82d30b24343fae0d3ead59224babfdfac8b9850)
+  - CL-2 inventory (hashed): 96 accounts, keep 17, non-keep 79 (8 Host owners, 49 test-domain users, 18 real-provider users, 1 open request, 1 Apple); shown before deletion; the Owner: delete - option C, keep 449cac3545, 537afd58f8 (emptied), b43f5e88a5
+  - CL-3 product path: account-deletion edge function as each user (admin magic link, no mail), item10 request -> advance -> storage manifest -> Auth delete -> complete; 76/76 completed in three runs (rate limit; 7 + 15 STORAGE_OWNERSHIP_MISMATCH on hygiene placeholders)
+  - CL-4 option C scoped removal (unseed statements, dry run first): 9 Hosts, 6 venues, 846 Events + 17 archived / draft Events, 87 orders; 83 Stream assets drained; Storage 548 + 21 + 153 objects through the API / shared-media worker
+  - CL-5 proofs: auth.users 20 = keep set; e-mail classes synthetic 18 / Apple relay 1 / real 1 (64ff9704); event_media 58/58 showcase; Berlin wall 9/9 showcase, 0 unknown owner; Events 56 showcase + 46 system walls; 0 Storage objects of deleted accounts; 25 id-only retained rows (financial 23, immutable report 1, wall attribution 1)
+  - CL-6 showcase intact: 16 counts identical except Elif +3 notifications / unread / points from another session task at 15:26 UTC; 2b additions 11/11; read-back 103/103 media 200; 028E 150 PASS / 2 FAIL / 2 MANUAL / 6 INFO = EDGE-2 rows (+9 for 219_38/39)
+  - CL-7 SEED-2c (Teras / Bahce / Ozel oda area covers, Unsplash): found applied at 15:32 UTC by another session (seed-showcase-2c-20261201), not re-run; verified 3 objects 200 with the licence hashes
+- Open questions:
+  - OQ-CL-1 item10 refuses forever when an avatar or draft poster names a shared object outside the user folder (STORAGE_OWNERSHIP_MISMATCH): check production / route a platform fix?
+  - OQ-CL-2 64ff9704 (kept review user) carries a real-provider e-mail, a personal-looking display name and Google metadata: rename / replace the test Google account, or keep as the recorded exception?
+  - OBS-CL-2 item10 leaves host_notifications / fan-out / dismissal / wall-attribution rows of the deleted user
+  - OBS-CL-3 the account-deletion edge function records Postgrest errors as UNEXPECTED_ERROR
+  - OBS-CL-4 Storage DELETE on governed buckets answers 200 [] and the shared-media worker deletes after the grace period
+  - OBS-CL-6 another session wrote on showcase accounts during the packet (task 15:26, SEED-2c 15:32)
+- Deviations:
+  - DV-CL-1 option C scoped removal by the unseed statements (item10 has no Host deletion and archives Events) + orphan non-FK rows; audit / immutable / Stream bookkeeping kept
+  - DV-CL-2 the immutability trigger of event_published_venue_layout_snapshots_v1 disabled for the Event delete inside the transaction (8 rows, 3 Events), enabled before commit
+  - DV-CL-3 the platform plan-write token for 1 Event with an event-owned seat-plan snapshot
+  - DV-CL-4 OPS-STAGING-HYGIENE-1 placeholder avatar references cleared on 15 accounts (item10 STORAGE_OWNERSHIP_MISMATCH)
+  - DV-CL-5 sessions from admin magic links (no mail); Auth verify rate limit paced; runs repeated (requests resume)
+  - DV-CL-6 keep set enlarged by the Owner (449cac3545, 537afd58f8 emptied, b43f5e88a5)
+  - DV-CL-7 17 residual rows item10 leaves (host_notifications with text 3, fan-out 2, dismissals 12) deleted; financial / immutable / wall-attribution ids retained
+  - DV-CL-8 3 stale showcase posters of Events that no longer exist left (keep set untouched)
+  - DV-CL-9 SEED-2c not re-run (found applied); carried by this record
+  - DV-CL-10 028E not run before the writes; baseline = OPS-STAGING-EDGE-2
+  - DV-CL-11 time over the S estimate
+  - DV-CL-12 ledger script ported from seed-showcase-2b scripts/ledger_seedshowcase2b.py (same guards); dry run on a copy of the live ledger first
+- Reports: RECORD_OPS_STAGING_CLEAN_1.md (A5C16EBE0180B749), BRIDGE_OPS_STAGING_CLEAN_1.txt (A6A65C4074F98237) in C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-clean-1-20261201.
+- Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38/39 @ bc38f9cd (migrations unchanged by OPS-STAGING-CLEAN-1; data only: 76 non-keep accounts deleted, their Hosts / venues / Events / media / Storage / Stream removed); web production site 93dc8fd / dashboard 1a61614; production never contacted.

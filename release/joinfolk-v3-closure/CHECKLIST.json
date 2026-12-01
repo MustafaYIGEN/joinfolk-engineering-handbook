@@ -4,7 +4,7 @@
   "plan_version": "0.4.0",
   "approval_state": "FRAMEWORK_ADOPTED_DELEGATED_DECISIONS_RECORDED",
   "owner_approved_at": null,
-  "updated_at": "2026-12-01T08:29:40.000Z",
+  "updated_at": "2026-12-01T15:56:01.000Z",
   "authoritative_status_source": "CHECKLIST.json",
   "counts": {
     "total_tasks": 41,
@@ -37090,6 +37090,13 @@
           "status": "OPEN",
           "reason": "D-24b-ACCEPT recorded (Owner 2026-11-30 12:30 (Europe/Berlin)) by JF027-LEDGER-COMMIT-3 (records; 0 sub-agents): Mobile d12-mobile d24 @ 82b47ac (= 1df3abb [D-24a-ACCEPT] + 23 + 19 + 7 [OTA-OK] commits; no native / dependency change) accepted on staging; basis REVIEW-d24b -> d24b-R1 -> REVIEW-d24b-R1 -> d24b-R2 -> REVIEW-d24b-R2 PASS (P1 0 / P2 0 / P3 2); D row d_24b_accept_20261130_d24b_accept -> ACCEPTED (Owner) · 82b47ac · d24b + d24b-R1 + d24b-R2 on staging (219-B @ b6fde731) · REVIEW-d24b-R2 PASS (P1 0 · P2 0 · P3 2) · carried to d24s (RD24BR1-01 / -02, RD24BR2-01 / -02, 219_38 reads, ARRIVAL_TOO_EARLY device proof) · next d24s, pointer d24s/REVIEW-d24s; mobile_accepted_head 1df3abb -> 82b47ac. The D track itself is at d24s-R1 -> REVIEW-d24s-R1 (unchanged). PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38 @ 43104917 (otzfwilsiqrvbpcyahuv); web production site 93dc8fd / dashboard 1a61614; this packet changes no code outside the ledger scripts and ran no staging / production command.",
           "evidence": "C:/dev/jf-briefs/D-24b-ACCEPT.txt"
+        },
+        {
+          "at": "2026-12-01T15:56:01.000Z",
+          "from": "OPEN",
+          "status": "OPEN",
+          "reason": "JF027-OPS-STAGING-CLEAN-1 (ops; 0 sub-agents; no code change, no code commit, no push; staging data clean through the product deletion path after a backup; Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38/39 @ bc38f9cd (migrations unchanged by OPS-STAGING-CLEAN-1; data only: 76 non-keep accounts deleted, their Hosts / venues / Events / media / Storage / Stream removed); web production site 93dc8fd / dashboard 1a61614; production never contacted): facts 7, deviations 12. New node X +ops-staging-clean-1 CLEANED, pointer staging shoots and reviews sign in with the showcase accounts only; the Owner answers OQ-CL-1 (item10 shared-path refusal on production) and OQ-CL-2 (64ff9704 profile name / picture); G6, track pointers, accepted heads and every other node unchanged.",
+          "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-clean-1-20261201/RECORD_OPS_STAGING_CLEAN_1.md"
         }
       ],
       "execution_subgates": [
@@ -100089,6 +100096,69 @@
         "implementer": "records session JF027-LEDGER-COMMIT-3, 0 sub-agents",
         "ota": "nothing from d24 goes OTA to production before OPS-PROD-219 (D-24b-ACCEPT)",
         "production": "PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38 @ 43104917 (otzfwilsiqrvbpcyahuv); web production site 93dc8fd / dashboard 1a61614; this packet changes no code outside the ledger scripts and ran no staging / production command"
+      },
+      "ops_staging_clean_1_20261201_ops_staging_clean_1": {
+        "at": "2026-12-01T15:56:01.000Z",
+        "date": "2026-12-01",
+        "packet": "JF027-OPS-STAGING-CLEAN-1 (X track, staging data clean: non-showcase accounts deleted through item10, option C scoped removal; ops session; 0 sub-agents)",
+        "node": "X +ops-staging-clean-1",
+        "status": "CLEANED (staging otzfwilsiqrvbpcyahuv; backup first): 96 accounts -> 20 (16 showcase + review users 64ff9704 / 449cac3545 + Ops 537afd58f8 emptied + b43f5e88a5 system walls); 76 deleted through the product path (edge function account-deletion = item10, as each user; 76/76 completed); option C (the Owner): 9 Hosts, 6 venues, 863 Events of those accounts removed by the scoped unseed statements, Storage through the API / shared-media worker (0 objects of deleted accounts left), 83 Stream assets through the provider-delete outbox (0 pending); proofs: e-mails synthetic 18 / Apple relay 1 / real 1 = 64ff9704 (recorded exception), media 58/58 showcase, wall 9/9 showcase; showcase counts and 2b additions unchanged (except +3 from another session task); 028E 150/2/2/6 = the ruled rows; SEED-2c area covers found applied and verified",
+        "pointer": "staging shoots and reviews sign in with the showcase accounts only; the Owner answers OQ-CL-1 (item10 shared-path refusal on production) and OQ-CL-2 (64ff9704 profile name / picture)",
+        "heads": {
+          "platform": "bc38f9cd (028E file read from p9-platform at this head)",
+          "staging": "otzfwilsiqrvbpcyahuv 219-A + 219-B + 219_38/39 @ bc38f9cd (unchanged)"
+        },
+        "brief": "C:/dev/jf-briefs/OPS-STAGING-CLEAN-1.md (sha256 2A2099F10EF8585027CCA8A9E4F39B0DFFFCB49E9399432EA357F9F76946BC77)",
+        "decisions_recorded": [
+          "D-027-OPS-STAGING-CLEAN-1"
+        ],
+        "backup": "C:/dev/staging-backups/staging-pre-clean-20261201T145931Z.dump (sha256 15f44116bb916b60450f8875a82d30b24343fae0d3ead59224babfdfac8b9850)",
+        "findings": [
+          "CL-1 backup before any write: C:/dev/staging-backups/staging-pre-clean-20261201T145931Z.dump (sha256 15f44116bb916b60450f8875a82d30b24343fae0d3ead59224babfdfac8b9850)",
+          "CL-2 inventory (hashed): 96 accounts, keep 17, non-keep 79 (8 Host owners, 49 test-domain users, 18 real-provider users, 1 open request, 1 Apple); shown before deletion; the Owner: delete - option C, keep 449cac3545, 537afd58f8 (emptied), b43f5e88a5",
+          "CL-3 product path: account-deletion edge function as each user (admin magic link, no mail), item10 request -> advance -> storage manifest -> Auth delete -> complete; 76/76 completed in three runs (rate limit; 7 + 15 STORAGE_OWNERSHIP_MISMATCH on hygiene placeholders)",
+          "CL-4 option C scoped removal (unseed statements, dry run first): 9 Hosts, 6 venues, 846 Events + 17 archived / draft Events, 87 orders; 83 Stream assets drained; Storage 548 + 21 + 153 objects through the API / shared-media worker",
+          "CL-5 proofs: auth.users 20 = keep set; e-mail classes synthetic 18 / Apple relay 1 / real 1 (64ff9704); event_media 58/58 showcase; Berlin wall 9/9 showcase, 0 unknown owner; Events 56 showcase + 46 system walls; 0 Storage objects of deleted accounts; 25 id-only retained rows (financial 23, immutable report 1, wall attribution 1)",
+          "CL-6 showcase intact: 16 counts identical except Elif +3 notifications / unread / points from another session task at 15:26 UTC; 2b additions 11/11; read-back 103/103 media 200; 028E 150 PASS / 2 FAIL / 2 MANUAL / 6 INFO = EDGE-2 rows (+9 for 219_38/39)",
+          "CL-7 SEED-2c (Teras / Bahce / Ozel oda area covers, Unsplash): found applied at 15:32 UTC by another session (seed-showcase-2c-20261201), not re-run; verified 3 objects 200 with the licence hashes"
+        ],
+        "open_questions": [
+          "OQ-CL-1 item10 refuses forever when an avatar or draft poster names a shared object outside the user folder (STORAGE_OWNERSHIP_MISMATCH): check production / route a platform fix?",
+          "OQ-CL-2 64ff9704 (kept review user) carries a real-provider e-mail, a personal-looking display name and Google metadata: rename / replace the test Google account, or keep as the recorded exception?",
+          "OBS-CL-2 item10 leaves host_notifications / fan-out / dismissal / wall-attribution rows of the deleted user",
+          "OBS-CL-3 the account-deletion edge function records Postgrest errors as UNEXPECTED_ERROR",
+          "OBS-CL-4 Storage DELETE on governed buckets answers 200 [] and the shared-media worker deletes after the grace period",
+          "OBS-CL-6 another session wrote on showcase accounts during the packet (task 15:26, SEED-2c 15:32)"
+        ],
+        "deviations": [
+          "DV-CL-1 option C scoped removal by the unseed statements (item10 has no Host deletion and archives Events) + orphan non-FK rows; audit / immutable / Stream bookkeeping kept",
+          "DV-CL-2 the immutability trigger of event_published_venue_layout_snapshots_v1 disabled for the Event delete inside the transaction (8 rows, 3 Events), enabled before commit",
+          "DV-CL-3 the platform plan-write token for 1 Event with an event-owned seat-plan snapshot",
+          "DV-CL-4 OPS-STAGING-HYGIENE-1 placeholder avatar references cleared on 15 accounts (item10 STORAGE_OWNERSHIP_MISMATCH)",
+          "DV-CL-5 sessions from admin magic links (no mail); Auth verify rate limit paced; runs repeated (requests resume)",
+          "DV-CL-6 keep set enlarged by the Owner (449cac3545, 537afd58f8 emptied, b43f5e88a5)",
+          "DV-CL-7 17 residual rows item10 leaves (host_notifications with text 3, fan-out 2, dismissals 12) deleted; financial / immutable / wall-attribution ids retained",
+          "DV-CL-8 3 stale showcase posters of Events that no longer exist left (keep set untouched)",
+          "DV-CL-9 SEED-2c not re-run (found applied); carried by this record",
+          "DV-CL-10 028E not run before the writes; baseline = OPS-STAGING-EDGE-2",
+          "DV-CL-11 time over the S estimate",
+          "DV-CL-12 ledger script ported from seed-showcase-2b scripts/ledger_seedshowcase2b.py (same guards); dry run on a copy of the live ledger first"
+        ],
+        "reports": {
+          "RECORD_OPS_STAGING_CLEAN_1.md": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-clean-1-20261201/RECORD_OPS_STAGING_CLEAN_1.md (sha256 A5C16EBE0180B749A96661286CA27B5A4F45B5810F38BE55E3C5AF146AA98625)",
+          "BRIDGE_OPS_STAGING_CLEAN_1.txt": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-clean-1-20261201/BRIDGE_OPS_STAGING_CLEAN_1.txt (sha256 A6A65C4074F98237187CE83F0C63E7389AEF0A862A65528484D8CDA2A577C869)"
+        },
+        "scripts": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-clean-1-20261201/scripts (rm_scope.sql, item10_run.mjs, storage_rm.mjs, inventory / probe / proof SQL, RELEASE_PREFLIGHT_028E.sql copy)",
+        "code_change": "none",
+        "track_pointers": "asserted unchanged (D-LEDGER-POINTERS-1); every other node unchanged",
+        "g6": "unchanged",
+        "accepted_heads": "unchanged",
+        "record": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-clean-1-20261201/RECORD_OPS_STAGING_CLEAN_1.md",
+        "record_sha256": "A5C16EBE0180B749A96661286CA27B5A4F45B5810F38BE55E3C5AF146AA98625",
+        "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-clean-1-20261201/SHA256_EVIDENCE.txt",
+        "evidence_sha256": "written after this ledger write (hash in the bridge addendum)",
+        "pushed": false,
+        "production": "Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38/39 @ bc38f9cd (migrations unchanged by OPS-STAGING-CLEAN-1; data only: 76 non-keep accounts deleted, their Hosts / venues / Events / media / Storage / Stream removed); web production site 93dc8fd / dashboard 1a61614; production never contacted"
       }
     },
     {
@@ -187859,6 +187929,16 @@
       "change_request": "none",
       "authority": "OWNER (D-24b-ACCEPT) + RECORDS (JF027-LEDGER-COMMIT-3; 0 sub-agents)",
       "reason": "D-24b-ACCEPT recorded (Owner 2026-11-30 12:30 (Europe/Berlin)) by JF027-LEDGER-COMMIT-3 (records; 0 sub-agents): Mobile d12-mobile d24 @ 82b47ac (= 1df3abb [D-24a-ACCEPT] + 23 + 19 + 7 [OTA-OK] commits; no native / dependency change) accepted on staging; basis REVIEW-d24b -> d24b-R1 -> REVIEW-d24b-R1 -> d24b-R2 -> REVIEW-d24b-R2 PASS (P1 0 / P2 0 / P3 2); D row d_24b_accept_20261130_d24b_accept -> ACCEPTED (Owner) · 82b47ac · d24b + d24b-R1 + d24b-R2 on staging (219-B @ b6fde731) · REVIEW-d24b-R2 PASS (P1 0 · P2 0 · P3 2) · carried to d24s (RD24BR1-01 / -02, RD24BR2-01 / -02, 219_38 reads, ARRIVAL_TOO_EARLY device proof) · next d24s, pointer d24s/REVIEW-d24s; mobile_accepted_head 1df3abb -> 82b47ac. The D track itself is at d24s-R1 -> REVIEW-d24s-R1 (unchanged). PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38 @ 43104917 (otzfwilsiqrvbpcyahuv); web production site 93dc8fd / dashboard 1a61614; this packet changes no code outside the ledger scripts and ran no staging / production command."
+    },
+    {
+      "at": "2026-12-01T15:56:01.000Z",
+      "kind": "JF027_OPS_STAGING_CLEAN_1_CLEANED",
+      "from_version": "0.4.0",
+      "to_version": "0.4.0",
+      "to_revision": "UNIFIED-V1-01",
+      "change_request": "none",
+      "authority": "OPS (the OPS-STAGING-CLEAN-1 session; 0 sub-agents; brief and the option C ruling by the Owner)",
+      "reason": "JF027-OPS-STAGING-CLEAN-1 (ops; 0 sub-agents; no code change, no code commit, no push; staging data clean through the product deletion path after a backup; Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38/39 @ bc38f9cd (migrations unchanged by OPS-STAGING-CLEAN-1; data only: 76 non-keep accounts deleted, their Hosts / venues / Events / media / Storage / Stream removed); web production site 93dc8fd / dashboard 1a61614; production never contacted): facts 7, deviations 12. New node X +ops-staging-clean-1 CLEANED, pointer staging shoots and reviews sign in with the showcase accounts only; the Owner answers OQ-CL-1 (item10 shared-path refusal on production) and OQ-CL-2 (64ff9704 profile name / picture); G6, track pointers, accepted heads and every other node unchanged."
     }
   ],
   "delegated_decision_policy": {
@@ -216183,6 +216263,14 @@
       "note": "d24s-R1 repaired RD24S-01 (P2) / -02 / -03 (P3) on d24 172f804..152afb9; REPAIRED -> REVIEW-d24s-R1",
       "track": "D",
       "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d24s-r1-20261201/RECORD_d24s_R1.md"
+    },
+    {
+      "id": "D-027-OPS-STAGING-CLEAN-1",
+      "status": "OPS_DONE",
+      "at": "2026-12-01T15:56:01.000Z",
+      "note": "record note; the Owner ruled in session: delete - option C, keep 449cac3545 / 537afd58f8 (emptied) / b43f5e88a5, 64ff9704 the recorded e-mail exception (the Owner answers OQ-CL-1..2)",
+      "track": "X",
+      "evidence": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-clean-1-20261201/RECORD_OPS_STAGING_CLEAN_1.md"
     }
   ],
   "scope_dispositions": [
@@ -348331,5 +348419,6 @@
   "updated_at_before_20261201_d24s4head": "2026-12-01T01:24:10.000Z",
   "updated_at_before_20261201_reviewd24s": "2026-12-01T04:57:14.000Z",
   "updated_at_before_20261201_d24sr1": "2026-12-01T06:54:17.000Z",
-  "updated_at_before_20261201_ledgercommit3": "2026-12-01T08:15:31.000Z"
+  "updated_at_before_20261201_ledgercommit3": "2026-12-01T08:15:31.000Z",
+  "updated_at_before_20261201_ops_staging_clean_1": "2026-12-01T13:14:04.000Z"
 }

@@ -92557,6 +92557,26 @@
         "RECORD_LEDGER_COMMIT_3.md": "written after the commit (hash in BRIDGE_LEDGER_COMMIT_3.txt)"
       },
       "limitations": "records only; the evidence tree is not a git repository, so the record and bridge are not in the commit; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38 @ 43104917 (otzfwilsiqrvbpcyahuv); web production site 93dc8fd / dashboard 1a61614; this packet changes no code outside the ledger scripts and ran no staging / production command"
+    },
+    {
+      "evidence_id": "EV-JF027-OPS-STAGING-CLEAN-1-20261201",
+      "class": "STAGING_DATA_CLEAN+ACCOUNT_DELETION_RUN+PROOF+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-clean-1-20261201/RECORD_OPS_STAGING_CLEAN_1.md",
+      "sha256": "A5C16EBE0180B749A96661286CA27B5A4F45B5810F38BE55E3C5AF146AA98625",
+      "observed_at": "2026-12-01T15:56:01.000Z",
+      "status": "CLEANED",
+      "track": "X",
+      "task": "JF-CLOSE-027",
+      "command": "tools/backup.sh pre-clean; work/clean/inventory.sql + probe2.sql (read-only, hashed); rm_scope.sql mode=hosts / events (dry run, commit) + storage_rm.mjs; item10_run.mjs (edge function account-deletion as each user); clear_hygiene_avatars.sql; storage_classify.sql + sweep; residuals.sql; proof_after.sql; count_world.sql / count_additions.sql; seed_showcase.mjs --verify; RELEASE_PREFLIGHT_028E.sql; scripts/ledger_opsclean1.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-OPS-STAGING-CLEAN-1 (staging otzfwilsiqrvbpcyahuv; 028E file at bc38f9cd read-only)",
+      "verdict": "CLEANED",
+      "files": {
+        "RECORD_OPS_STAGING_CLEAN_1.md": "A5C16EBE0180B749A96661286CA27B5A4F45B5810F38BE55E3C5AF146AA98625",
+        "BRIDGE_OPS_STAGING_CLEAN_1.txt": "A6A65C4074F98237187CE83F0C63E7389AEF0A862A65528484D8CDA2A577C869",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge addendum)"
+      },
+      "limitations": "no face scan of Storage images (ownership proof instead); 028E baseline from OPS-STAGING-EDGE-2; another session wrote on showcase accounts during the run; Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38/39 @ bc38f9cd (migrations unchanged by OPS-STAGING-CLEAN-1; data only: 76 non-keep accounts deleted, their Hosts / venues / Events / media / Storage / Stream removed); web production site 93dc8fd / dashboard 1a61614; production never contacted"
     }
   ],
   "source_references": [
@@ -93049,7 +93069,7 @@
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
   "execution_checkpoint": "JF027_P9_R21_R4_IMPLEMENTED_ON_STAGING_OPS_PROD_219_NEXT_P_43104917",
-  "updated_at": "2026-12-01T08:29:40.000Z",
+  "updated_at": "2026-12-01T15:56:01.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -93820,5 +93840,6 @@
   "updated_at_before_20261201_d24s4head": "2026-12-01T01:24:10.000Z",
   "updated_at_before_20261201_reviewd24s": "2026-12-01T04:57:14.000Z",
   "updated_at_before_20261201_d24sr1": "2026-12-01T06:54:17.000Z",
-  "updated_at_before_20261201_ledgercommit3": "2026-12-01T08:15:31.000Z"
+  "updated_at_before_20261201_ledgercommit3": "2026-12-01T08:15:31.000Z",
+  "updated_at_before_20261201_ops_staging_clean_1": "2026-12-01T13:14:04.000Z"
 }
