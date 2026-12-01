@@ -92068,6 +92068,92 @@
       "limitations": "records only; the evidence tree is not a git repository, so the record and bridge are not in the commit; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + R1 + R2 (219_36) @ cfc045e9 (otzfwilsiqrvbpcyahuv); web production site e473ba9 / dashboard 1a61614; this packet changes no code and ran no staging / production command"
     },
     {
+      "evidence_id": "EV-JF027-SPW-R11B-R1-20261129",
+      "class": "REPAIR_RECORD+RENDER_TESTS+NETWORK_DIFF+FLAGS_ON_WALK+LIGHTHOUSE+SCREENSHOTS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r11b-r1-20261129/RECORD_R11b_R1.md",
+      "sha256": "D0604FC61A0D1F846DA436617A98F198BD1AFC21F7085CE51718D778ADFF137A",
+      "observed_at": "2026-11-29T16:43:26.000Z",
+      "status": "REPAIRED",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "dashboard: npm run typecheck / node --test / npm run test:vitest; web: npm test / npm run typecheck / npm run build(:publish); build_r11b_r1.sh; walk_r11b_r1.mjs network|shots|seedidea|flagson|cls; lh_r11b_r1.mjs; redact_r11b_paths.py; leak_scan_r11b_r1.py; ledger_spwr11b_r1.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-S-PW-R11b-R1 (Web spw-web r11b 93dc8fdd, dashboard/ + web/)",
+      "verdict": "REPAIRED",
+      "files": {
+        "RECORD_R11b_R1.md": "D0604FC61A0D1F846DA436617A98F198BD1AFC21F7085CE51718D778ADFF137A",
+        "out/commits.txt": "8A7AF2060020BE44997081FAA318ABC0140CED3EE5226C786E4264EEA7FF0258",
+        "out/files_changed_7cd116e.txt": "195A3D0EE4A8E44DC292C7C0FB06CBE2A608DAB363196E910C5825E4276FD39E",
+        "lighthouse/LH_R11B_R1.json": "DF30DDE8ED5A2DC110F343EB438237B477A677F96F420A698F895350AC42D300",
+        "out/walk_r11b_r1_network.json": "2D3D14A80E22F37FD3F91D1D73B2B1B18A2BE5A79BCD6EC1D1460AB09C71329D",
+        "out/walk_r11b_r1_flagson.json": "8DC956374A33D4532707EA5CD4F6A0AE53D19070603DF70063C608D786EA7344",
+        "out/walk_r11b_r1_shots.json": "895BE7A437C3437896EC84604F917B0CDF29E56478593ADCF150DB0C85A52639",
+        "out/walk_r11b_r1_cls.json": "0B6047DE967ADFF4563D048C9A3CC6C7735E7BA48A3FE3A7C661E99AADCE4A32",
+        "logs/leak_scan.txt": "48EC7E2CA4B4E375F097D0D234D795EE5514108712AD4B71B9ACCD91A1D4B518",
+        "out/measurements_line.txt": "98516585489AC8CC470C38614F33FBD63FA8AD2B9B5C0421DD72B72826ABEBD6",
+        "SHA256_EVIDENCE.txt": "written after this ledger write"
+      },
+      "limitations": "SERVER_219A = SERVER_219B = false as committed (production at 218); the flags-on walk ran a scratch build against staging; checklist item 5 shown by a response rewrite (DEV-R11BR1-1); LH (desktop simulate, interleaved vs e473ba9): /host/events head median 91 / LCP 1772 ms (base 91 / 1781), 0 of 10 runs > 2.0 s, one run perf 89; Event page 92 / 1660 (delta 0); Mekan 92 / 1608; tab-switch CLS 0 (Mekan, Event); flags-off request sets identical to e473ba9 (2 owners x 3 pages); flags-on walk: hub 2 idea cards readable, inbox 3 groups via get_my_hub_page_v1, Geldi refusal ARRIVAL_TOO_EARLY, draft save = one save_event_draft_v1; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B @ 9a4e7fee (+ R2); web production site e473ba9 / dashboard 1a61614; this packet never targets production"
+    },
+    {
+      "evidence_id": "EV-JF027-P9-R21-R3-20261129",
+      "class": "TASK_RECORD+MIGRATION_219_37+PREFLIGHT_028E_219B+LOCAL_PROOFS+STAGING_BACKUP_O+STAGING_DRY_RUN+STAGING_APPLY+CATALOGUE_DIFF+CONTRACT_DOCS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r21-r3-20261129/RECORD_219B_R3.md",
+      "sha256": "A561DCC8F7C25053E289C1117761DA5DFC8AD99C0D16DA928F473C3ED705D227",
+      "observed_at": "2026-11-29T17:40:41.000Z",
+      "status": "IMPLEMENTED_ON_STAGING_AWAITING_OPS_PROD_219",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "the runbook mode 219_37 on staging (scripts/live_r3.sh) after backup O (backup_o.sh) and the dry run on its restore (dryrun_o.sh)",
+      "exit_code": 0,
+      "scope": "JF027-P9-R21-R3 (Platform 219b b6fde731 = cfc045e9 + 3 commits; migration 271; the 028E R3 rows; the docs) applied to staging otzfwilsiqrvbpcyahuv",
+      "verdict": "IMPLEMENTED_ON_STAGING",
+      "files": {
+        "RECORD_219B_R3.md": "A561DCC8F7C25053E289C1117761DA5DFC8AD99C0D16DA928F473C3ED705D227"
+      },
+      "limitations": "implementer self-check (no separate review: OPS-PROD-219 re-runs 028E and the 219_37 suite on the production rehearsal copy); proofs on restores of backups N / O in p21r3-db; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + R1 + R2 + R3 (219_37) @ b6fde731 (otzfwilsiqrvbpcyahuv) = the OPS-PROD-219 head; production is never a target"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-REVIEWR11B-R1-20261129",
+      "class": "INDEPENDENT_REVIEW+DIFF_SCOPE+SUITES+SITE_BUILD_PUBLISH+FLAGS_OFF_REQUEST_LOG+FLAG_ON_STAGING_WALK+COVER_ASPECT+MASK_CHECK+LIGHTHOUSE+TAB_CLS+MANIFEST_VERIFY+LEAK_PII_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-r11b-r1-20261129/FINDINGS_R11b_R1.md",
+      "sha256": "BC3AC1CFB432504C2780E0DCBEA2F54EA7B6A923B72AE9A8C6072B9A7F5DB71C",
+      "observed_at": "2026-11-29T18:07:42.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "W",
+      "task": "JF-CLOSE-027",
+      "command": "git clone x3 (spw-web 93dc8fd / 7cd116e / e473ba9, LF checkout); scripts/gate_rr11br1.sh (dashboard typecheck + node + vitest; web typecheck + npm run build + npm test + build:publish); build_rr11br1.sh; walk_network_rr11br1.mjs; walk_flag_rr11br1.mjs + walk_flag2_rr11br1.mjs + probe_geldi / probe_ideaat (local flag build, staging); walk_covers_rr11br1.mjs; lh_rr11br1.mjs; leak_scan_rr11br1.py; ledger_reviewr11b_r1.py (--dry-run first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-R11b-R1 of JF027-S-PW-R11b-R1 (spw-web 93dc8fdd = 7cd116e + 12)",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_R11b_R1.md": "BC3AC1CFB432504C2780E0DCBEA2F54EA7B6A923B72AE9A8C6072B9A7F5DB71C",
+        "VERDICT_R11b_R1.json": "B85B1476D36C41ABAB7CEA262F26B8EDDA2A73E3F033D322B40B5CB031A1D7AF",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_REVIEW_R11b_R1.txt": "the bridge, outside the manifest"
+      },
+      "limitations": "local builds only (nothing deployed); the flag build is a local flip, never committed; staging was reseeded after REVIEW-R11b (ids resolved at run time); staging writes listed in the findings; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete @ cfc045e9; web production site e473ba9 / dashboard 1a61614 (unchanged by this packet); production touched: NO"
+    },
+    {
+      "evidence_id": "JF027-OPS-WEB-15b-20261130",
+      "class": "BUILD+ARTEFACT+DIFF+PRODUCTION_WEB_DEPLOY+CRAWL+HEADLESS+LIGHTHOUSE+LEAK_SCAN",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-web-15b-20261130/RECORD_OPS_WEB_15b.md",
+      "sha256": "8513ADFDDBE048E2054AACB95475550A57FEB90EF998476B1FA6A093EAAAC148",
+      "observed_at": "2026-11-29T18:45:12.000Z",
+      "status": "DEPLOYED",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "build_opsweb15b.sh; diff_opsweb15b.py; diff_functions_opsweb15b.py; beacon_local_opsweb15b.mjs; make_artefacts_opsweb15b.py; unzip_opsweb15b.py; state.sh before/after; crawl.sh (rows.txt, before / after); deploy_opsweb15b.sh (--check, then deploy); headless_opsweb15b.mjs; headless_extra_opsweb15b.mjs; lh_opsweb15b.mjs; lh_verdict_opsweb15b.py; rollback_opsweb15b.sh --check; ledger_opsweb15b.py (dry run first); redact_crawl_opsweb15b.py; lf_normalise.py; leak_scan_opsweb15b.py; leak_scan_crawl.py; sha_evidence_opsweb15b.py",
+      "exit_code": 0,
+      "scope": "JF027-OPS-WEB-15b (production public site joinfolk-web-live only; Web 93dc8fd; dashboard 1a61614 untouched)",
+      "files": {
+        "RECORD_OPS_WEB_15b.md": "8513ADFDDBE048E2054AACB95475550A57FEB90EF998476B1FA6A093EAAAC148",
+        "C:/jfb/web-prod-93dc8fd.zip": "0D20BC2D685A837FBDE1A57E61468A3C0035EA7F36A3B8FB5B5B2C81838358E1",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "anonymous curl + headless only; no city route; no live public venue page; Event mobile Lighthouse 84 (= base, open); PRODUCTION APPLIED through 218 @ 09f59a03 (database untouched); staging at 219-A + 219-B complete @ b6fde731; web production site e473ba9 -> 93dc8fd by OPS-WEB-15b / dashboard 1a61614 unchanged"
+    },
+    {
       "evidence_id": "EV-JF027-SEED-SHOWCASE-2-20261129",
       "class": "STAGING_SEED+RPC_RUN+READ_BACK+LEDGER",
       "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/seed-showcase-2-20261129/RECORD_SEED_SHOWCASE_2.md",
@@ -92088,6 +92174,145 @@
         "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge addendum)"
       },
       "limitations": "no emulator walk; EN not applied live; verification through the app read RPCs as the hero (Elif / Mira); Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete (migrations through 20270307160000, unchanged by SEED-SHOWCASE-2; synthetic showcase data re-written: TR world applied at the end, plus 140 relic v2 placeholder assets); web production site e473ba9 / dashboard 1a61614; production never contacted"
+    },
+    {
+      "evidence_id": "EV-JF027-D24B-20261130",
+      "class": "TASK_RECORD+COMMITS+TESTS+FAILS_BEFORE+TYPECHECK+ESLINT+EMULATOR_MEASUREMENTS+STAGING_PROOFS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d24b-20261130/RECORD_d24b.md",
+      "sha256": "202234F2432D07B8F4148EF9941D3FEC31AC98F06CF7F6AE15A6B86E8E10CDA3",
+      "observed_at": "2026-11-29T22:34:38.000Z",
+      "status": "IMPLEMENTED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "node --test (git-listed *.test.mjs incl. d24b); d24b.test.mjs on a 1df3abb export; tsc; eslint; emulator proofs (emu_d24b.sh, dev_d24b.py, mask_d24b.py, side_by_side_d24b.py, signin_d24b.sh, kill_d24b.sh); staging (stg_d24b.py, spsql_d24b.sh); build_d24b.sh; leak_scan_d24b.py",
+      "exit_code": 0,
+      "scope": "JF027-d24b (Mobile d24 1df3abb..1107a3b8; staging only)",
+      "verdict": "IMPLEMENTED",
+      "files": {
+        "RECORD_d24b.md": "202234F2432D07B8F4148EF9941D3FEC31AC98F06CF7F6AE15A6B86E8E10CDA3",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "staging only; device rows on one emulator (API 36); open rows listed in the record; PRODUCTION APPLIED through 218 @ 09f59a03; d24b never targeted production (staging otzfwilsiqrvbpcyahuv 219-A + 219-B + 219_37 + the emulator; showcase accounts only)"
+    },
+    {
+      "evidence_id": "EV-JF027-D24B-REVIEWD24B-20261130",
+      "class": "INDEPENDENT_REVIEW+DIFF_SCOPE+OTA_TAG_AUDIT+STAGING_UPLOADS+DEVICE_SCREENSHOTS+DEVICE_LOGS+UNIT_TESTS+FAILS_BEFORE+TYPECHECK+ESLINT+LEAK_SCAN+PII_BLUR",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-d24b-20261130/FINDINGS_d24b.md",
+      "sha256": "AE4A4E37A2A6CB1AF30E7BF6336C18C321A027CA3ACD47671DE8780602613EC1",
+      "observed_at": "2026-11-30T02:22:56.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "own read-only clones (C:/dev/jf-review-d24b/head @1107a3b, /base @1df3abb; node_modules = a junction to the d12-mobile worktree); node --test (git-listed *.test.mjs) at head + d24b.test.mjs on a 1df3abb export (twice); ed0497e suite in a checked-out clone; tsc --noEmit; eslint on the 92 changed files; (scripts/emu_rd24b.sh, setup_rd24b.sh, signout_rd24b.sh, d.sh, dev_rd24b.py, lc.sh, st.sh, stg_rd24b.py, spsql_rd24b.sh, mask_rd24b.py, redact_rd24b.py, sbs_rd24b.py, kroki_leak_rd24b.py, codes_rd24b.mjs, reseed_live.sql (the seed tool); leak_scan_rd24b.py; sha_evidence_rd24b.py; ledger_rd24b.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-d24b of JF027-d24b (Mobile d12-mobile d24 1107a3b8 = 1df3abb + 23)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_d24b.md": "AE4A4E37A2A6CB1AF30E7BF6336C18C321A027CA3ACD47671DE8780602613EC1",
+        "VERDICT_d24b.json": "A38022919038FC389953860FE9FA2EB0A98CD76168258AAF45B6AB84816FC047",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_REVIEW_d24b.txt": "the bridge, outside the manifest"
+      },
+      "limitations": "device rows on one API 36 emulator that froze once and exited once; Elif / Kahve Durağı owner personas driven; Pro Host and staff personas only through server reads; B6 / B8 / forced refusals / regression create-flow rows not re-run (open rows); PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete + 219_37 @ b6fde731; production touched: NO (staging otzfwilsiqrvbpcyahuv + the emulator only)"
+    },
+    {
+      "evidence_id": "EV-JF027-D24B-R1-20261130",
+      "class": "TASK_RECORD+COMMITS+TESTS+FAILS_BEFORE+TYPECHECK+ESLINT+EMULATOR_MEASUREMENTS+STAGING_PROOFS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d24b-r1-20261130/RECORD_d24b_R1.md",
+      "sha256": "FFBFC2607D499FFAEDD0F288A9B8A10B988B503D00ACEF37C4AA14ECBA50F6E2",
+      "observed_at": "2026-11-30T06:12:45.000Z",
+      "status": "REPAIRED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "node --test (git-listed *.test.mjs incl. d24br1); d24br1.test.mjs on a 1107a3b export; tsc; eslint; emulator proofs (emu_d24br1.sh, dev_d24br1.py, mask_d24br1.py, side_by_side_d24br1.py, signin_d24br1.sh); staging (stg_d24br1.py, spsql_d24br1.sh)",
+      "exit_code": 0,
+      "scope": "JF027-d24b-R1 (Mobile d24 1107a3b..82f1495e; staging only)",
+      "verdict": "REPAIRED",
+      "files": {
+        "RECORD_d24b_R1.md": "FFBFC2607D499FFAEDD0F288A9B8A10B988B503D00ACEF37C4AA14ECBA50F6E2",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "staging + emulator API 36 only; ARRIVAL_TOO_EARLY and the staff walk need a staff account (SEED-2b); PRODUCTION APPLIED through 218 @ 09f59a03; d24b-R1 never targeted production (staging otzfwilsiqrvbpcyahuv 219-A + 219-B @ b6fde731 + the emulator; showcase accounts only)"
+    },
+    {
+      "evidence_id": "EV-JF027-D24B-REVIEWD24BR1-20261130",
+      "class": "INDEPENDENT_REVIEW+DIFF_SCOPE+OTA_TAG_AUDIT+STAGING_UPLOADS+DEVICE_SCREENSHOTS+DEVICE_LOGS+UNIT_TESTS+FAILS_BEFORE+TYPECHECK+ESLINT+LEAK_SCAN+PII_BLUR",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-d24b-r1-20261130/FINDINGS_d24b_R1.md",
+      "sha256": "8D08F90A8B20CEEF0D04D85019FFA3D014188DA1AE285C76162CAE351EC0E689",
+      "observed_at": "2026-11-30T09:03:37.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "own read-only clones (C:/dev/jf-review-d24b-r1/head @82f1495, /base @1107a3b; node_modules = a junction to the d12-mobile worktree); node --test (git-listed *.test.mjs) at head + d24br1.test.mjs on a 1107a3b export (twice); tsc --noEmit; eslint on the 33 changed files at head and base; (scripts/emu_rd24br1.sh, setup_rd24br1.sh, signout_rd24br1.sh, d.sh, dev_rd24br1.py, lc.sh, st.sh, stg_rd24br1.py, spsql_rd24br1.sh, mask_rd24br1.py, redact_rd24br1.py, sbs_rd24br1.py, attr_rd24br1.py, join_rd24br1.sh, scan_detail_rd24br1.sh; the OQ-16 bundle repeat on the APK); leak_scan_rd24br1.py; sha_evidence_rd24br1.py; ledger_rd24br1.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-d24b-R1 of JF027-d24b-R1 (Mobile d12-mobile d24 82f1495e = 1107a3b + 19)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_d24b_R1.md": "8D08F90A8B20CEEF0D04D85019FFA3D014188DA1AE285C76162CAE351EC0E689",
+        "VERDICT_d24b_R1.json": "A26EDEBE21B27E9DF2C6207AABAC5617251E8DB9972B34572676BABC11109D4C",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_REVIEW_d24b_R1.txt": "the bridge, outside the manifest"
+      },
+      "limitations": "one API 36 emulator (one self-exit); personas elif / kerem / mert / kahveowner / nordowner; COVER_FRAME_PENDING, the module load block, R-02 two-timing kill, staff walk not run on the device; the REVIEW-d24b rulings text not on disk (read from the implementer's commits / record); PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete + 219_37 @ b6fde731; production touched: NO (staging otzfwilsiqrvbpcyahuv + the emulator only)"
+    },
+    {
+      "evidence_id": "EV-JF027-D24B-R2-20261130",
+      "class": "TASK_RECORD+COMMITS+TESTS+FAILS_BEFORE+TYPECHECK+ESLINT+EMULATOR_MEASUREMENTS+STAGING_PROOFS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d24b-r2-20261130/RECORD_d24b_R2.md",
+      "sha256": "569DE062AD3F812B6C3C79BB1C5B5617D87A63BA59B32259AE7E4514E40B99D1",
+      "observed_at": "2026-11-30T10:14:33.000Z",
+      "status": "REPAIRED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "node --test (git-listed *.test.mjs incl. d24br2); d24br2.test.mjs on a 82f1495 export; tsc; eslint; emulator proofs (emu_d24br2.sh, dev_d24br2.py, mask_d24br2.py, side_by_side_d24br2.py, signin_d24br2.sh); staging (stg_d24br2.py, spsql_d24br2.sh)",
+      "exit_code": 0,
+      "scope": "JF027-d24b-R2 (Mobile d24 82f1495..82b47ace; staging only)",
+      "verdict": "REPAIRED",
+      "files": {
+        "RECORD_d24b_R2.md": "569DE062AD3F812B6C3C79BB1C5B5617D87A63BA59B32259AE7E4514E40B99D1",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "one API 36 emulator; showcase accounts nordowner / elif / kerem; district and idea friends audience wait for 219_38; place picker typed; PRODUCTION APPLIED through 218 @ 09f59a03; d24b-R2 never targeted production (staging otzfwilsiqrvbpcyahuv 219-A + 219-B @ b6fde731 + the emulator; showcase accounts only)"
+    },
+    {
+      "evidence_id": "EV-JF027-D24B-REVIEWD24BR2-20261130",
+      "class": "INDEPENDENT_REVIEW+DIFF_SCOPE+OTA_TAG_AUDIT+STAGING_UPLOADS+DEVICE_SCREENSHOTS+DEVICE_LOGS+UNIT_TESTS+FAILS_BEFORE+TYPECHECK+ESLINT+LEAK_SCAN+PII_BLUR",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-d24b-r2-20261130/FINDINGS_d24b_R2.md",
+      "sha256": "46AB209DB8A4F45223C94D326C5AEA482ED4E74D1777E629B073221B0B29C24E",
+      "observed_at": "2026-11-30T11:18:55.000Z",
+      "status": "INDEPENDENT_REVIEW_PASS",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "own read-only clones (C:/dev/jf-review-d24b-r2/head @82b47ac, /base @82f1495; node_modules = a junction to the d12-mobile worktree); node --test (git-listed *.test.mjs) at head + d24br2.test.mjs on a 82f1495 export (twice); tsc --noEmit; eslint on the 37 changed files at head and base; npx expo export (android, EXPO_PUBLIC_APP_ENV=production) from an 82b47ac archive for the dev-link proof; (scripts/emu_rd24br2.sh, setup_rd24br2.sh, signout_rd24br2.sh, d.sh, dev_rd24br2.py, lc.sh, spsql_rd24br2.sh, mask_rd24br2.py, redact_rd24br2.py, sbs_rd24br2.py, join_rd24br2.sh, scan_detail2_rd24br2.sh, modfail_rd24br2.sh, yonet_row_rd24br2.sh, *.sql read-only probes); leak_scan_rd24br2.py; sha_evidence_rd24br2.py; ledger_rd24br2.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-d24b-R2 of JF027-d24b-R2 (Mobile d12-mobile d24 82b47ace = 82f1495 + 7)",
+      "verdict": "PASS",
+      "files": {
+        "FINDINGS_d24b_R2.md": "46AB209DB8A4F45223C94D326C5AEA482ED4E74D1777E629B073221B0B29C24E",
+        "VERDICT_d24b_R2.json": "B350028BE2C7BE47746D83EA5C802D99B6071516A9A39EFE9A156236CE9FB7C6",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_REVIEW_d24b_R2.txt": "the bridge, outside the manifest"
+      },
+      "limitations": "three of six sheet routes from source; the muted-failure denied branch (OQ-D24BR2-2) not forced; no iOS; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete + 219_37 @ b6fde731; production touched: NO (staging otzfwilsiqrvbpcyahuv + the emulator only)"
+    },
+    {
+      "evidence_id": "EV-JF027-D24S-20261130",
+      "class": "TASK_RECORD+COMMITS+TESTS+FAILS_BEFORE+TYPECHECK+ESLINT+EMULATOR_MEASUREMENTS+STAGING_PROOFS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d24s-20261201/RECORD_d24s.md",
+      "sha256": "BB509874D14BC836D18B8D13D9550E10184C88C1464AB0E9460B10225D363C27",
+      "observed_at": "2026-11-30T14:34:16.000Z",
+      "status": "IMPLEMENTED (PARTIAL-1: S4 not done - 219_38 not on staging)",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "node --test (git-listed *.test.mjs incl. d24s); d24s.test.mjs on a 82b47ac export; tsc; eslint; expo-doctor; build_d24s.sh; emulator proofs (emu_d24s.sh, dev_d24s.py, s2_run_d24s.sh, signin_d24s.sh, mask_d24s.py, proof_mask_d24s.py); staging read-only (spsql_d24s.sh)",
+      "exit_code": 0,
+      "scope": "JF027-d24s (Mobile d24 82b47ac..b8ae2241; staging only)",
+      "verdict": "IMPLEMENTED (PARTIAL-1: S4 not done - 219_38 not on staging)",
+      "files": {
+        "RECORD_d24s.md": "BB509874D14BC836D18B8D13D9550E10184C88C1464AB0E9460B10225D363C27",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "S4 not done (219_38 absent); Google / Apple not end to end (no provider config); Android emulator only (iOS code compiled nowhere in the session); PRODUCTION APPLIED through 218 @ 09f59a03; d24s never targeted production (staging otzfwilsiqrvbpcyahuv 219-A + 219-B @ b6fde731 + the emulator; showcase accounts only)"
     },
     {
       "evidence_id": "EV-JF027-OPS-STAGING-EDGE-1b-20261130",
@@ -92151,6 +92376,24 @@
       "limitations": "runtime integration reachable only (no token exchange, no sign-in; the Apple JWT is proven only by a real sign-in); console configuration and Skip nonce checks per the Owner, not inspected; End-to-End Authentication Verified NO (REVIEW-d24s); PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B complete @ b6fde731; web production site 93dc8fd / dashboard 1a61614; this packet never targets production"
     },
     {
+      "evidence_id": "EV-JF027-P9-R21-R4-20261130",
+      "class": "TASK_RECORD+MIGRATION_219_38+EDGE_UPLOAD_CEILING+PREFLIGHT_028E_219B+LOCAL_PROOFS+STAGING_BACKUP_P+STAGING_DRY_RUN+STAGING_APPLY+CATALOGUE_DIFF+SHOWCASE_PROBES+CONTRACT_DOCS",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r21-r4-20261130/RECORD_219B_R4.md",
+      "sha256": "FDC1B0F50FD53BD838B087C11FEB0DC0D8F355A147DEFA5BC741C698EF2A2825",
+      "observed_at": "2026-11-30T23:22:06.000Z",
+      "status": "IMPLEMENTED_ON_STAGING_AWAITING_OPS_PROD_219",
+      "track": "P9",
+      "task": "JF-CLOSE-027",
+      "command": "the runbook mode 219_38 on staging (scripts/live_r4.sh) after backup P (backup_p.sh) and the dry run on its restore (dryrun_p.sh)",
+      "exit_code": 0,
+      "scope": "JF027-P9-R21-R4 (Platform 219b 43104917 = b6fde731 + 4 commits; migration 272; the edge upload ceiling; the 028E level 6; the docs) applied to staging otzfwilsiqrvbpcyahuv",
+      "verdict": "IMPLEMENTED_ON_STAGING",
+      "files": {
+        "RECORD_219B_R4.md": "FDC1B0F50FD53BD838B087C11FEB0DC0D8F355A147DEFA5BC741C698EF2A2825"
+      },
+      "limitations": "implementer self-check (no separate review: OPS-PROD-219 re-runs 028E and the 219_38 suite on the production rehearsal copy); the edge function is not deployed; proofs on restores of the newest staging-pre dump and of backup P in p21r4-db; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + R1 .. R4 (219_38) @ 43104917 (otzfwilsiqrvbpcyahuv) = the OPS-PROD-219 head; production is never a target"
+    },
+    {
       "evidence_id": "EV-JF027-OPS-STAGING-EDGE-2-20261201",
       "class": "OPS_STAGING_EDGE_DEPLOY+PROBES+DIAGNOSIS_READ_ONLY+028E+CRON+LEDGER",
       "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-edge-2-20261201/RECORD_OPS_STAGING_EDGE_2.md",
@@ -92169,6 +92412,151 @@
         "BRIDGE_OPS_STAGING_EDGE_2.txt": "the bridge"
       },
       "limitations": "no real Cloudflare tus session (d24s-S4); the drain back-off not yet met by a real due row; function execution times not read (analytics_logs_read); F1b-1 / F1b-2 fixes are later platform work; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38 @ 43104917 (Platform 219b now 62db2834 = + the drain back-off commit; Edge event-video-stream v16 from it); web production site 93dc8fd / dashboard 1a61614; this packet never targets production"
+    },
+    {
+      "evidence_id": "EV-JF027-D24S-S4-20261201",
+      "class": "TASK_RECORD+COMMITS+TESTS+FAILS_BEFORE+TYPECHECK+ESLINT+EMULATOR_MEASUREMENTS+STAGING_PROOFS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d24s-s4-20261201/RECORD_d24s_S4.md",
+      "sha256": "478AEDE9A3F1E88B21B370D713D7D3BE3539571C95F0E90E3DDCDFE1C65FDC81",
+      "observed_at": "2026-12-01T01:24:10.000Z",
+      "status": "IMPLEMENTED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "node --test (git-listed *.test.mjs incl. d24s4); d24s4.test.mjs on a b8ae224 export; tsc; eslint; build_d24s4.sh (SHELL_REUSE); emulator proofs (emu_d24s4.sh, dev_d24s4.py, signin_d24s4.sh, proof_s4.py, blur_raw_d24s4.py); staging (spsql_d24s4.sh probes / plants / cleanup, rest_as_d24s4.sh, fn_as_d24s4.sh, reseed_live.sql)",
+      "exit_code": 0,
+      "scope": "JF027-d24s-S4 (Mobile d24 b8ae224..6b0f8277; staging only)",
+      "verdict": "IMPLEMENTED",
+      "files": {
+        "RECORD_d24s_S4.md": "478AEDE9A3F1E88B21B370D713D7D3BE3539571C95F0E90E3DDCDFE1C65FDC81",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "Android emulator only; Google callback / session not run (no Google account); iOS not built in the session; PRODUCTION APPLIED through 218 @ 09f59a03; d24s-S4 never targeted production (staging otzfwilsiqrvbpcyahuv 219-A + 219-B + 219_38 @ 43104917 + the emulator; showcase accounts only)"
+    },
+    {
+      "evidence_id": "EV-JF027-D24S-S4-HEAD-20261201",
+      "class": "TASK_RECORD+COMMITS+TESTS+FAILS_BEFORE+TYPECHECK+ESLINT+EMULATOR_MEASUREMENTS+STAGING_PROOFS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d24s-s4-20261201/RECORD_d24s_S4.md",
+      "sha256": "D91B31F2628F75F0A7A6EE3FC685D3B89462BAEB8A834193B05CAAAD65C0DAEA",
+      "observed_at": "2026-12-01T04:57:14.000Z",
+      "status": "IMPLEMENTED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "node --test (git-listed *.test.mjs incl. d24s4 D24S4-8-5 / -6); the two rows on 6b0f827 / 8db1031 exports; tsc; eslint; build_d24s4.sh (SHELL_REUSE); emulator (emu_writable_d24s4.sh, dev_d24s4.py, signin_d24s4.sh); staging (spsql_d24s4.sh: plant_incomplete / restore_incomplete, s8f_watch*, s8g2_probe)",
+      "exit_code": 0,
+      "scope": "JF027-d24s-S4 head update (Mobile d24 6b0f827..172f8047; staging only)",
+      "verdict": "IMPLEMENTED",
+      "files": {
+        "RECORD_d24s_S4.md": "D91B31F2628F75F0A7A6EE3FC685D3B89462BAEB8A834193B05CAAAD65C0DAEA",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "the diagnostics hold is proven by D24S4-8-5 only (the build writes almost no diagnostics); iOS social sign-in, SOCIAL_EMAIL_EXISTS and the tus cancel on a device stay carried to REVIEW-d24s; PRODUCTION APPLIED through 218 @ 09f59a03; d24s-S4 never targeted production (staging otzfwilsiqrvbpcyahuv 219-A + 219-B + 219_38 @ 43104917 + the emulator; showcase accounts only)"
+    },
+    {
+      "evidence_id": "EV-JF027-D24S-REVIEWD24S-20261201",
+      "class": "INDEPENDENT_REVIEW+DIFF_SCOPE+OTA_TAG_AUDIT+STAGING_UPLOADS+DEVICE_SCREENSHOTS+DEVICE_LOGS+UNIT_TESTS+FAILS_BEFORE+TYPECHECK+ESLINT+LEAK_SCAN+PII_BLUR",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/review-d24s-20261201/FINDINGS_d24s.md",
+      "sha256": "07924F5475FAF6204256DEE08D6D768EF655A5437065A12D9912D2A2B3677326",
+      "observed_at": "2026-12-01T06:54:17.000Z",
+      "status": "INDEPENDENT_REVIEW_REPAIR_REQUIRED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "own read-only clone C:/dev/jf-review-d24s-2/repo @172f804 (frozen yarn install per TEST_ENV) + exports of 82b47ac / b8ae224; node --test (git-listed *.test.mjs) at head + d24s.test.mjs on 82b47ac and d24s4.test.mjs on b8ae224 (twice); tsc --noEmit x2; eslint; expo-doctor; expo-updates runtimeversion:resolve; aapt2 on the 47 and S4 APKs; emulator rows (scripts/emu_rd24s.sh, setup_rd24s.sh, signout_rd24s.sh, d.sh, dev_rd24s.py, lc.sh, s2_row_rd24s.sh, st.sh, stg_rd24s.py, gadmin_rd24s.py, g.sh, spsql_rd24s.sh, *.sql probes, reseed_live.sql); blur_raw_rd24s.py; redact_rd24s.py; leak_scan_rd24s.py; sha_evidence_rd24s.py; ledger_rd24s.py (--dry-run on a copy first)",
+      "exit_code": 0,
+      "scope": "JF027-REVIEW-d24s of JF027-d24s + d24s-S4 (Mobile d12-mobile d24 172f8047 = 82b47ac + 21)",
+      "verdict": "REPAIR_REQUIRED",
+      "files": {
+        "FINDINGS_d24s.md": "07924F5475FAF6204256DEE08D6D768EF655A5437065A12D9912D2A2B3677326",
+        "VERDICT_d24s.json": "63DE2CFB4272A64BC09BF7EEC985D130E0010CCFBB610C086C0F96DB7E66E1A2",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)",
+        "BRIDGE_REVIEW_d24s.txt": "the bridge, outside the manifest"
+      },
+      "limitations": "Android emulator only; 250 MiB refusal, publish matrix and cover replace by code + suite; PROFILE_INCOMPLETE proven on the server (the gate leaves no write surface on the device); the friend notice row read as deniz; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38 @ 43104917; production touched: NO (staging otzfwilsiqrvbpcyahuv + the emulator only)"
+    },
+    {
+      "evidence_id": "EV-JF027-D24S-R1-20261201",
+      "class": "TASK_RECORD+COMMITS+TESTS+FAILS_BEFORE+TYPECHECK+ESLINT+EMULATOR_MEASUREMENTS+STAGING_PROOFS+LEDGER",
+      "artifact": "C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d24s-r1-20261201/RECORD_d24s_R1.md",
+      "sha256": "D02948D36E268B32D3E05B24AF5908A908C688478636F4B223BD95CBD62C79D5",
+      "observed_at": "2026-12-01T08:15:31.000Z",
+      "status": "REPAIRED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "node --test (git-listed *.test.mjs incl. d24sr1); d24sr1.test.mjs on a 172f804 export; tsc; eslint; build_d24sr1.sh (SHELL_REUSE); emulator proofs (emu_writable_d24sr1.sh, dev_d24sr1.py, signin_d24sr1.sh, signin_link_d24sr1.sh, proof_d24sr1.py, blur_raw_d24sr1.py); staging (spsql_d24sr1.sh probes / link_sim / cleanup, gadmin_d24sr1.py, rest_as_d24sr1.sh, fn_as_d24sr1.sh)",
+      "exit_code": 0,
+      "scope": "JF027-d24s-R1 (Mobile d24 172f804..152afb90; staging only)",
+      "verdict": "REPAIRED",
+      "files": {
+        "RECORD_d24s_R1.md": "D02948D36E268B32D3E05B24AF5908A908C688478636F4B223BD95CBD62C79D5",
+        "SHA256_EVIDENCE.txt": "written after this ledger write (hash in the bridge)"
+      },
+      "limitations": "the Google identity of the link row server-written (DV-D24SR1-1); unlink success not runnable on staging (manual linking off); Apple code only; PRODUCTION APPLIED through 218 @ 09f59a03; d24s-R1 never targeted production (staging otzfwilsiqrvbpcyahuv 219-A + 219-B + 219_38 @ 62db2834 + the emulators; showcase / own test accounts only)"
+    },
+    {
+      "evidence_id": "EV-JF027-SPW-R11B-ACCEPT-20261129",
+      "class": "OWNER_ACCEPTANCE+LEDGER",
+      "artifact": "C:/dev/jf-briefs/S-PW-R11b-ACCEPT.txt",
+      "sha256": "6DC93DCABBB3C4ADD5B09DAA18027161D05A72BDAD5DB0B305CAF985A5A40B0C",
+      "observed_at": "2026-12-01T08:29:40.000Z",
+      "status": "OWNER_ACCEPTED",
+      "track": "S",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/ledger_commit3.py (dry run on a copy first, then live)",
+      "exit_code": 0,
+      "scope": "S-PW-R11b-ACCEPT: Web spw-web r11b accepted head e473ba9 -> 93dc8fd (S-PW-R11b + R1); S node s_pw_20261022_s_pw; production_web 93dc8fd verified (OPS-WEB-15b)",
+      "files": {
+        "S-PW-R11b-ACCEPT.txt": "6DC93DCABBB3C4ADD5B09DAA18027161D05A72BDAD5DB0B305CAF985A5A40B0C",
+        "VERDICT_R11b_R1.json": "B85B1476D36C41ABAB7CEA262F26B8EDDA2A73E3F033D322B40B5CB031A1D7AF",
+        "FINDINGS_R11b_R1.md": "BC3AC1CFB432504C2780E0DCBEA2F54EA7B6A923B72AE9A8C6072B9A7F5DB71C"
+      },
+      "limitations": "records only; the Owner's acceptance text is the evidence; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38 @ 43104917 (otzfwilsiqrvbpcyahuv); web production site 93dc8fd / dashboard 1a61614; this packet changes no code outside the ledger scripts and ran no staging / production command"
+    },
+    {
+      "evidence_id": "EV-JF027-D24B-ACCEPT-20261130",
+      "class": "OWNER_ACCEPTANCE+LEDGER",
+      "artifact": "C:/dev/jf-briefs/D-24b-ACCEPT.txt",
+      "sha256": "AF520EE273B09FBE3653B7F5076FC5E503C0C2E1768E8EA22A413D5894E53AFA",
+      "observed_at": "2026-12-01T08:29:40.000Z",
+      "status": "OWNER_ACCEPTED",
+      "track": "D",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/ledger_commit3.py (dry run on a copy first, then live)",
+      "exit_code": 0,
+      "scope": "D-24b-ACCEPT: Mobile d12-mobile d24 accepted head 1df3abb -> 82b47ac (d24b + R1 + R2; staging 219-B @ b6fde731); row d_24b_accept_20261130_d24b_accept",
+      "files": {
+        "D-24b-ACCEPT.txt": "AF520EE273B09FBE3653B7F5076FC5E503C0C2E1768E8EA22A413D5894E53AFA",
+        "VERDICT_d24b_R2.json": "B350028BE2C7BE47746D83EA5C802D99B6071516A9A39EFE9A156236CE9FB7C6",
+        "FINDINGS_d24b_R2.md": "46AB209DB8A4F45223C94D326C5AEA482ED4E74D1777E629B073221B0B29C24E"
+      },
+      "limitations": "records only; the Owner's acceptance text is the evidence; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38 @ 43104917 (otzfwilsiqrvbpcyahuv); web production site 93dc8fd / dashboard 1a61614; this packet changes no code outside the ledger scripts and ran no staging / production command"
+    },
+    {
+      "evidence_id": "EV-JF027-LEDGER-COMMIT-3-20261201",
+      "class": "MERGE_SCRIPT_FIX+OWNER_ACCEPTANCE+DECISIONS_COPY+LEDGER+LEDGER_CATCH_UP_COMMIT",
+      "artifact": "C:/dev/jf-briefs/LEDGER-COMMIT-3.md",
+      "sha256": "2150DE182B5B22C4BD1729FE69F71B40482B17CD5E94AEA7D3C9B2A4EC148A3B",
+      "observed_at": "2026-12-01T08:29:40.000Z",
+      "status": "RECORDED",
+      "track": "X",
+      "task": "JF-CLOSE-027",
+      "command": "scripts/merge_ledger.py + test_merge_ledger.py (own commit; the EDGE-1 / EDGE-1b / AUTH-1 merges re-verified byte for byte); scripts/ledger_commit3.py (dry run on a copy first, then live); one local catch-up commit of the ledger files; no push",
+      "exit_code": 0,
+      "scope": "F-AUTH1-1 fixed (the theirs-restored check restored, 7 tests); D-24b-ACCEPT + S-PW-R11b-ACCEPT recorded; 17 RULINGS-46 sections after D-219B-R2 copied; EVIDENCE entries checked for the 21 packets since LEDGER-COMMIT-2 (all present, none added); the handbook catch-up commit through D-24b-ACCEPT + S-PW-R11b-ACCEPT",
+      "files": {
+        "D-24b-ACCEPT.txt": "AF520EE273B09FBE3653B7F5076FC5E503C0C2E1768E8EA22A413D5894E53AFA",
+        "S-PW-R11b-ACCEPT.txt": "6DC93DCABBB3C4ADD5B09DAA18027161D05A72BDAD5DB0B305CAF985A5A40B0C",
+        "RULINGS-46.md": "1641876E31F4D07058913E5149CB380F30D32D2AB5790AE92401ECE4B89F0BA0",
+        "LEDGER-COMMIT-3.md": "2150DE182B5B22C4BD1729FE69F71B40482B17CD5E94AEA7D3C9B2A4EC148A3B",
+        "VERDICT_d24b_R2.json": "B350028BE2C7BE47746D83EA5C802D99B6071516A9A39EFE9A156236CE9FB7C6",
+        "FINDINGS_d24b_R2.md": "46AB209DB8A4F45223C94D326C5AEA482ED4E74D1777E629B073221B0B29C24E",
+        "VERDICT_R11b_R1.json": "B85B1476D36C41ABAB7CEA262F26B8EDDA2A73E3F033D322B40B5CB031A1D7AF",
+        "FINDINGS_R11b_R1.md": "BC3AC1CFB432504C2780E0DCBEA2F54EA7B6A923B72AE9A8C6072B9A7F5DB71C",
+        "RECORD_OPS_STAGING_AUTH_1.md": "917DE7528625728A1ACDAEA01D2CEDAB0CD1111A4E5492FA4F31DD48F3252DEB",
+        "RECORD_LEDGER_COMMIT_2.md": "8C1B321D42F0A2EBC6AED3708220B48C36A8E1DBF6D351CEEFEB92000EB54CDF",
+        "BRIDGE_d24s_R1.txt": "814B18F51896032C944F5CCADDB8142081B18189E70DACB5BFC83BE9A5D3FFA0",
+        "scripts/merge_ledger.py": "E0839A2ADFDFEE1CFD242A7D7D31C337F9850FEEC048C706990D2FAD146DC116",
+        "RECORD_LEDGER_COMMIT_3.md": "written after the commit (hash in BRIDGE_LEDGER_COMMIT_3.txt)"
+      },
+      "limitations": "records only; the evidence tree is not a git repository, so the record and bridge are not in the commit; PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38 @ 43104917 (otzfwilsiqrvbpcyahuv); web production site 93dc8fd / dashboard 1a61614; this packet changes no code outside the ledger scripts and ran no staging / production command"
     }
   ],
   "source_references": [
@@ -92660,8 +93048,8 @@
   },
   "reuse_policy": "Reuse only when source/env/fixture and impacted dependency hashes match and evidence proves the requested kind of behavior. A later finding reopens affected task only, with reason.",
   "review_revision": "UNIFIED-V1-01",
-  "execution_checkpoint": "JF027_P9_R21_R2_IMPLEMENTED_ON_STAGING_LEDGER_COMMIT_2_NEXT_P_cfc045e9",
-  "updated_at": "2026-11-30T23:54:06.000Z",
+  "execution_checkpoint": "JF027_P9_R21_R4_IMPLEMENTED_ON_STAGING_OPS_PROD_219_NEXT_P_43104917",
+  "updated_at": "2026-12-01T08:29:40.000Z",
   "updated_at_before_20261009_rpc_contract_reacceptance": "2026-10-09T09:56:22.000Z",
   "updated_at_before_20261009_r22s2_reacceptance": "2026-10-09T13:37:07.000Z",
   "updated_at_before_20261009_authority_revocation_reacceptance": "2026-10-09T18:12:39.000Z",
@@ -93409,9 +93797,28 @@
   "execution_checkpoint_before_20261129_p9r21r2": "JF027_P9_R21_G5_IMPLEMENTED_ON_STAGING_REVIEW_NEXT_P_f96a55c1",
   "updated_at_before_20261129_p9r21r1": "2026-11-29T15:43:47.000Z",
   "updated_at_before_20261129_ledgercommit2": "2026-11-29T15:57:48.000Z",
+  "updated_at_before_20261129_spwr11b_r1": "2026-11-29T15:58:12.000Z",
+  "updated_at_before_20261129_p9r21r3": "2026-11-29T16:43:26.000Z",
+  "execution_checkpoint_before_20261129_p9r21r3": "JF027_P9_R21_R2_IMPLEMENTED_ON_STAGING_LEDGER_COMMIT_2_NEXT_P_cfc045e9",
+  "updated_at_before_20261129_reviewr11b_r1": "2026-11-29T17:40:41.000Z",
+  "updated_at_before_20261130_opsweb15b": "2026-11-29T18:07:42.000Z",
   "updated_at_before_20261129_seed_showcase_2": "2026-11-29T18:45:12.000Z",
-  "updated_at_before_20261130_opsedge1b": "2026-11-29T18:55:20.000Z",
+  "updated_at_before_20261129_d24b": "2026-11-29T18:55:20.000Z",
+  "updated_at_before_20261130_reviewd24b": "2026-11-29T22:34:38.000Z",
+  "updated_at_before_20261130_d24br1": "2026-11-30T02:22:56.000Z",
+  "updated_at_before_20261130_reviewd24br1": "2026-11-30T06:12:45.000Z",
+  "updated_at_before_20261130_d24br2": "2026-11-30T09:03:37.000Z",
+  "updated_at_before_20261130_reviewd24br2": "2026-11-30T10:14:33.000Z",
+  "updated_at_before_20261130_d24s": "2026-11-30T11:18:55.000Z",
+  "updated_at_before_20261130_opsedge1b": "2026-11-30T14:34:16.000Z",
   "updated_at_before_20261130_seed_showcase_2b": "2026-11-30T21:24:37.000Z",
   "updated_at_before_20261130_opsauth1": "2026-11-30T22:04:33.000Z",
-  "updated_at_before_20261201_opsedge2": "2026-11-30T23:03:00.000Z"
+  "updated_at_before_20261130_p9r21r4": "2026-11-30T23:03:00.000Z",
+  "execution_checkpoint_before_20261130_p9r21r4": "JF027_P9_R21_R3_IMPLEMENTED_ON_STAGING_OPS_PROD_219_NEXT_P_b6fde731",
+  "updated_at_before_20261201_opsedge2": "2026-11-30T23:22:06.000Z",
+  "updated_at_before_20261201_d24s4": "2026-11-30T23:54:06.000Z",
+  "updated_at_before_20261201_d24s4head": "2026-12-01T01:24:10.000Z",
+  "updated_at_before_20261201_reviewd24s": "2026-12-01T04:57:14.000Z",
+  "updated_at_before_20261201_d24sr1": "2026-12-01T06:54:17.000Z",
+  "updated_at_before_20261201_ledgercommit3": "2026-12-01T08:15:31.000Z"
 }
