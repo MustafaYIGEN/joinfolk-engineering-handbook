@@ -12894,6 +12894,31 @@ REVIEW-d24s RD24S-01: Supabase links a verified-e-mail provider identity (Google
 - D-24b-ACCEPT and S-PW-R11b-ACCEPT recorded; 17 RULINGS-46 sections copied; every packet since LEDGER-COMMIT-2 already had its EVIDENCE entry (21 checked).
 - The pending ledger stack is committed as one local catch-up commit (no push; 10_Status/ not staged). PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38 @ 43104917 (otzfwilsiqrvbpcyahuv); web production site 93dc8fd / dashboard 1a61614; this packet changes no code outside the ledger scripts and ran no staging / production command.
 
+## D-027-D24S-R2 (implementation note, not an Owner decision; D track; 2026-12-01T10:34:42.000Z)
+
+- Brief: C:/dev/jf-briefs/d24s-r2.md (SHA-256 984817B21A92D5F58027A485EC120A48192E5F5618FDAE7E025CF9829D66AAFC). Heads: Mobile eb60ff4aa0fd3ade5fb94efa88b9088c16471e0f (from 152afb9), Platform staging 62db2834. 2 [OTA-OK] commits 43883cc / eb60ff4 (no native / dependency change).
+- Items:
+  - RD24SR1-01 (P1) 43883cc: the identity-linked sheet on the sign-in that links - after Google / Apple signed_in the server's identities (getUserIdentities) decide (decideSocialLink; known set replaced by the server ids before the sheet); the auth-event listener (sign-in answer's identities) deleted; device: unlink -> Google sign-in -> sheet at once; next sign-in, cold start, fresh install after 10 min -> no sheet
+  - RD24SR1-02 (P3) eb60ff4: a picked original gone before / during the compression -> 'Video dosyası bulunamadı — yeniden seç' (compressFailureView; before-start check), never 'orijinal hâliyle yüklenecek'; device (API 31 root): source removed -> trim move -> the line
+- P1 1 / P3 1 repaired (RD24SR1-01, RD24SR1-02); suite 2145/2145; d24sr2.test.mjs 7/7 fail by assertion on a 152afb9 export (twice); tsc 0 + nodom 0; eslint 0 errors (warnings = 152afb9).
+- Open questions (proceeded with, D-UNATTENDED-1; Owner rulings noted):
+  - OQ-D24SR2-1 the check runs after a social sign-in only (a link made on another phone is not announced on a restored session; 219_39 identity_linked covers it)
+  - OQ-D24SR2-2 the known set is replaced by the server's ids (not merged)
+  - OQ-D24SR2-3 fresh-install rule keeps 'beside an older identity'
+- Open rows (carried to REVIEW-d24s-R2): iOS Apple + Google sheet (TestFlight).
+- Staging: 64ff9704 (@rd24sr1_glink) unlinked + re-linked by the device rows (Google 8c7a5bf9 -> 825fd96d), left with e-mail + Google as REVIEW-d24s-R1 left it; no draft / event / idea / notice / upload made.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d24s-r2-20261201/RECORD_d24s_R2.md (SHA-256 F1058CAE3F1672217B090CBDC7EAE5B8BEBEA8CAFCD6CDB85FE1E3F523691E64). PRODUCTION APPLIED through 218 @ 09f59a03; d24s-R2 never targeted production (staging otzfwilsiqrvbpcyahuv 219-A + 219-B + 219_38 @ 62db2834 + the emulators; showcase / own test accounts only).
+
+## D-027-P9-R21-R5 (implementation note, not an Owner decision; P track; 2026-12-01T13:14:04.000Z)
+
+- Brief: C:/dev/jf-briefs/P9-R21-R5.md (SHA-256 CFE436D69C8194D9E8653E018EAD5C8FB57159C9A6AB86AA3A43B21F04FCD7C2). Head: Platform 219b ddffd17d = 62db2834 + 3 commits (not pushed). The head after this packet is the OPS-PROD-219 head.
+- 219_39 (manifest 273), additive: (1) edge_dispatch_requests_v1 keyed on its own id; the 8 dispatchers log every request (no ON CONFLICT (request_id) DO NOTHING); reconcile by id, pg_net timeout = TIMEOUT; a gap note from the log (staging 11 Nov 21:31Z .. 29 Nov 19:55Z, ~19,949 requests, no backfill). (2) the recheck job invoke_event_video_recheck_v2 (cron jf-event-video-recheck switched): at most 10 videos a run, one request per video, 15 s, logged per asset; 48 h stale rule (FAILED_STALE, cover failed, counted) - staging: 4 assets retired (the 3 test uploads e4e0d684 / 1c385d60 / 4536023c and the September legacy asset c0d8592b). (3) get_legal_versions_v1 (authenticated only; anon 74) from the Ops table (2026-10-29 / 2026-10-29); completion and e-mail sign-up record the versions shown. (4) identity_linked by a trigger on auth.identities (no auth hook), one per identity, never pushed.
+- OPS-PROD-219 preflight line: compare net.http_request_queue_id_seq last_value with max(request_id) of edge_dispatch_requests_v1 before the apply (runbook mode 219_39, LIFECYCLES 17).
+- 028E: level 7 at 219_39 (two pins), P7-5 / P7-5c; local 131 / 3 both worlds; staging 141 / 2 read twice (12:15Z, 13:10Z; outcomes:last_24h stays FAIL inside its 24 h window - 0 webhook failures since the apply, DV-R5-6 - and the ruled password row).
+- Staging: backup R, dry run on its restore, live apply 12:14:26Z-12:14:34Z (attempt 1); bodies = local (16); db diff change-vs-change 0; anon 74; reader audit unchanged; cron: only the recheck job command changed.
+- Declared deviations DV-R5-1 .. DV-R5-9: the record, section 7.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r21-r5-20261201/RECORD_219B_R5.md (SHA-256 DF962A007713226B3A1407EF4F473AD1D40ACD75AE96063860EC474D5B038E45). PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + R1 .. R5 (219_39) @ ddffd17d (otzfwilsiqrvbpcyahuv) = the OPS-PROD-219 head; production is never a target.
+
 ## D-027-OPS-STAGING-CLEAN-1 (record note, not an Owner decision; X track; 2026-12-01T15:56:01.000Z)
 
 - Brief: C:/dev/jf-briefs/OPS-STAGING-CLEAN-1.md (SHA-256 2A2099F10EF8585027CCA8A9E4F39B0DFFFCB49E9399432EA357F9F76946BC77). Contracts bc38f9cd (read-only copy). Staging data write only (synthetic); no code change; only these ledger hunks committed; not pushed.
@@ -12927,3 +12952,523 @@ REVIEW-d24s RD24S-01: Supabase links a verified-e-mail provider identity (Google
   - DV-CL-12 ledger script ported from seed-showcase-2b scripts/ledger_seedshowcase2b.py (same guards); dry run on a copy of the live ledger first
 - Reports: RECORD_OPS_STAGING_CLEAN_1.md (A5C16EBE0180B749), BRIDGE_OPS_STAGING_CLEAN_1.txt (A6A65C4074F98237) in C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-staging-clean-1-20261201.
 - Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38/39 @ bc38f9cd (migrations unchanged by OPS-STAGING-CLEAN-1; data only: 76 non-keep accounts deleted, their Hosts / venues / Events / media / Storage / Stream removed); web production site 93dc8fd / dashboard 1a61614; production never contacted.
+
+## D-027-D24S-R3 (implementation note, not an Owner decision; D track; 2026-12-01T15:59:20.000Z)
+
+- Brief: C:/dev/jf-briefs/d24s-R3.md (SHA-256 688C3D1AC857119F59F62067C6D4D88BBB22D44397CB6753ADA798FCD6081050). Heads: Mobile c9b50f31daa8bd7de2c74f0720a1da1ccc323a65 (from eb60ff4), Platform staging 62db2834. 23 [OTA-OK] commits eb60ff4..HEAD (no native / dependency change).
+- Items:
+  - R3-1 (P2, OBS-BR2-1) 71e828b + 7439db9: a Google / Apple sign-up runs the e-mail sign-up's profile step after complete_my_profile_v1 (a device step marker; no back; relaunch returns); Apple fullName / Google given+family kept on the device before the network call, prefilled, saved; the save re-reads the profile (Join chip names it); device: fresh Google sign-up end to end
+  - R3-2 (P3, OBS-BR2-5) 33e3853: the Apple button's title from the i18n table (HIG wording, 4 locales) - the native button was titled in the device language; auth screens one language (TR/EN/DE/ES device rows)
+  - R3-3 (D-GRID-FEED-2) ce60abe..5a0e6f4, 5e519c6: a photo grid opens a scrolling post feed of THE Senin için card at the tapped photo (anchored), pull / Back return to the grid at its position; grid -> ReelsFeed routing deleted
+  - R3-4 (P2) 0b17000: Yönet › Masraflar never blank (no item / refusal drew nothing; upsert_event_cost_v1 had no caller): page states + add / delete items
+  - R3-5 (D-TASKS-SURFACE-1) 4d20da6: Yönet task list deleted; the Modüller Görevler row opens the Tasks page
+  - R3-6 (P2) 67c34fa: Join card task rows follow every hub read (rows were read once per mount)
+  - R3-7 (D-RELIC-CITY-1) 90b46ac: city tab = the tabs' card grid per region, earned first, first row, 'n şehir daha' in place
+  - R3-8 (D-POST-BUTTERFLY-1) e515582 + 2ce50c7: build 47's source element / card on the post feed (v4 row source or gridSource); city-wall line opens the wall
+  - R3-9 (P2) 110d906 + 5e519c6: detail cover in its final 4:5 frame from the first frame with the feed card's cached render; no fade from empty
+  - R3-10 (P2) e3437a3: BlurFill's 32 px decode under its own key - it pinned the card's cache key to a blurred copy until restart
+  - R3-11 (P2, D-HEADER-COLLAPSE-1 revised) a6be6bf: hysteresis 24/12 px at >= 60 px/s, one decision per gesture, content-height changes ignored, two resting states, overlay header with a constant inset on Join / Mesajlar
+  - R3-12 + R3-13 (D-TASK-ROW-1 + addendum) 6d22e44 + 7439db9: one task row (avatar · name · mark) on the Join card and the Tasks page; sub-tasks inline with k/n, ring, claim / tick, parent auto-complete
+  - R3-15 (P3) Modüller rows: the switch, then the chevron at the far right (row = open, switch = toggle)
+  - R3-14 (D-YONET-HEADER-1 on sheets) 53213e4: BottomSheet icon header; Assign sheet check = assign + notify + close; photos not initials; '+ Yardımcı ekle' / '+ Ekip üyesi ekle'; Helpers screen header line, check closes
+- P2 7 / P3 2 + 7 Owner rulings repaired (R3-1..R3-15); suite 2167/2167; d24sr3.test.mjs 21 rows fail by assertion on the export before each item (twice); tsc 0 + nodom 0; eslint 0 errors.
+- Open questions (proceeded with, D-UNATTENDED-1; Owner rulings noted):
+  - OQ-D24SR3-1 the 1048 Apple user's name + username were written 21 s after completion; proceeded with a deterministic step marker + provider name + profile re-read
+  - OQ-D24SR3-2 two cost engines remain (Yönet d18a single total vs Masraflar items)
+  - OQ-D24SR3-3 the Görevler row reads 'm açık · n görev' (Modüller format)
+  - OQ-D24SR3-4 relic / QR on grid posts only when the session holds the v4 row; a per-media source read is server work (219_39)
+  - OQ-D24SR3-5 Senin için / post page photo tap -> the full-screen viewer (photo reels deleted)
+  - OQ-D24SR3-6 Tasks page 'Al / Bırak' text left the row (one mark cell)
+  - OQ-D24SR3-7 parent completion asked by the client after the last sub-task
+  - OQ-D24SR3-8 Pro Host '+ Ekip üyesi ekle' opens /host/team; not device-run
+  - OQ-D24SR3-9 locked cities carry no server progress ('Kilitli', no bar)
+- Open rows (carried to REVIEW-d24s-R3): iOS Apple sign-up on 1050 (the Owner's row); R3-10 fresh personal upload on iOS; R3-3 pinch on a device; R3-14 Pro Host row.
+- Staging: 64ff9704 moved aside and restored (Google identity now e8776a4d); fresh Google user e35a8c79 deleted; ec415d55 / 302acd78 test items, tasks, helpers and claims restored (notices of those writes remain); SEED-2c: Kahve Durağı's three areas got one Unsplash cover each (seed-showcase-2c-20261201).
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d24s-r3-20261201/RECORD_d24s_R3.md (SHA-256 D1494FC233D0B14B0C51DC61098F9BC77B9141AF99BC80BFCDF5B3815748A312). PRODUCTION APPLIED through 218 @ 09f59a03; d24s-R3 never targeted production (staging otzfwilsiqrvbpcyahuv 219-A + 219-B + 219_38 @ 62db2834 + the emulator; showcase / own test accounts only).
+
+## D-027-D24S-R4 (implementation note, not an Owner decision; D track; 2026-12-01T20:39:10.000Z)
+
+- Brief: C:/dev/jf-briefs/d24s-R4.md (SHA-256 0EA945C2AD0776B28C94F56B1C912ED955EC119CA2079C359E55392D232B253D). Heads: Mobile 19b5fb9c9540f326ba8ff4e0598ef75cd8c47918 (from c9b50f3), Platform staging bc38f9cd. 15 [OTA-OK] commits c9b50f3..HEAD (no native / dependency change).
+- Items:
+  - R4-1 (RD24SR3-01 P2) a48c633 + 104d0a0: one keyed hero instance from the loading to the loaded page (same keyed scroll view + RefreshControl), the drawn source held while a new one resolves, no grey ground before the first image; device: 3 final cold opens, 0 grey frames (classifier validated on the c9b50f3 review recordings)
+  - R4-2 (RD24SR3-02 P2) 11911be: Join's + menu and backdrop on MENU_LAYER (zIndex 30 + elevation) above the header (Fabric flattens the frame); device: both personas, Create event reached with the header open
+  - R4-3 (RD24SR3-03 P2) 71ddef1: the reveal = cumulative upward travel >= 12 px of the gesture (no per-event speed), height changes remove only their jump, onScrollBeginDrag starts a gesture; device: 12 / 12 on two APKs
+  - R4-4 (RD24SR3-04 P2) 0c4f331: the memory wall's post feed = the strip's order (postListInGridOrder); device: tile n -> index n, the winner first
+  - R4-5 (RD24SR3-05 P2) e3524b3 + 1a60dc1: the viewer's own task / sub-task cell = the profile photo (personCellOf), a failed photo -> glyph, each cell kind its own view; device: a claim draws Elif's photo at once
+  - R4-6 (RD24SR3-06 / -07 P3) b7bad6f: venue gallery posts name the venue (no moment label, no made-up time); the Helpers note wraps; device: both
+  - R4-7 (OQ-2) 64cf0f5: one Masraflar row on Yönet (the d18a cost split deleted); device: one Expenses row, no Cost Split
+  - R4-8 (OQ-5) 187c4d3: no full-screen viewer - Senin için / post page photos pinch in place, double tap likes; every photo set -> the post feed; Event posters -> reels; device: tap / double tap / poster
+  - R4-9 (OQ-6) ffc41eb: long press on the own not-done task / sub-task -> Bırak -> unassign_event_task_v1 -> the claim box; device: five releases; a participant by RPC; the Host notice needs the server (OQ-D24SR4-2)
+  - OQ-7 7c3ca45: no client parent-complete call (the server completes / reopens the parent); device: 5/5 -> parent done by the server
+  - R4-10 (the Owner in session) e312ece: a video cover offers "Videodan kare seç" + "Galeriden kapak seç"; the photo is the poster (detail + 4:5 covers), the record marks gallery, the reels / feed video start on the video frame; device: Klub Nord draft, reel 0 cover frames
+  - R4-11 (the Owner in session, P2) 5be0c1b + 19b5fb9: "Harita" opens the in-app map sheet with Yol tarifi; one handler for the sheet, the map card and the venue Directions (system maps with the address); device: both surfaces into Google Maps
+- P2 5 + P3 2 + Owner rulings OQ-2 / OQ-5 / OQ-6 / OQ-7 + the Owner in-session R4-10 / R4-11 repaired; suite 2181/2181; d24sr4.test.mjs 14 rows fail on c9b50f3 by assertion (twice); tsc 0 + nodom 0; eslint 0 errors.
+- Open questions (proceeded with, D-UNATTENDED-1; Owner rulings noted):
+  - OQ-D24SR4-1 venue gallery payload has no uploader / time; proceeded with the venue as author, no time line (server: created_at in get_public_venue_surface_v3)
+  - OQ-D24SR4-2 R4-9 Host notice: unassign_event_task_v1 writes none, the client cannot notify; proceeded with the release; server addition task_released
+  - OQ-D24SR4-3 a personal account gets no video cover in create; the gallery option is wherever a video cover is
+  - OQ-D24SR4-4 R4-1: before a disk-decoded bitmap the hero box shows the page background inside the fade-in (0 grey frames measured)
+- Open rows (carried to REVIEW-d24s-R4): R4-8 pinch on a real device; R4-9 Host notice after the server addition; TR copy on the device.
+- Staging: Klub Nord draft 12d178fe created and trashed (purge 2026-12-31); 302acd78 İçecekler sub-tasks claimed / ticked / unticked / released back to open + unassigned; Deniz Kola take / release (one task_claimed notice stays); Elif like on b370a6f0 removed.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d24s-r4-20261201/RECORD_d24s_R4.md (SHA-256 7DB07CAC9AF652615923CC2BE15238C040FF01B2358429199A14EADBAF86A4C5). PRODUCTION APPLIED through 218 @ 09f59a03; d24s-R4 never targeted production (staging otzfwilsiqrvbpcyahuv 219-A + 219-B + 219_38/39 @ bc38f9cd + the emulator; showcase / own test accounts only).
+
+## D-027-D24T (implementation note, not an Owner decision; D track; 2026-12-02T02:18:48.000Z)
+
+- Brief: C:/dev/jf-briefs/d24t.md (SHA-256 CBA3DAF7B5E80BB72788AB9E7D62D55AFD5981428FC604B8815E7F570C2761E3). Heads: Mobile 0dee7f67d500a64bbcefbe75e3f8a1eac958ccce (from 19b5fb9), Platform staging bc38f9cd. 26 [OTA-OK] commits 19b5fb9..0dee7f6, no native / dependency path.
+- Items:
+  - T-1 (RD24SR4-01, P2): venue carousel + grid open ONE post feed (venuePostFeed / openVenuePosts) - held (Kahve Durağı)
+  - T-2 (RD24SR4-02, P2): Join card long press on the own top-level task -> Bırak (taskRowPress) - held (participant, server unassigned, restored)
+  - T-3 (RD24SR4-03 + D-COVER-STEP-1, P2): root cause = the gallery photo replaced the frame's source on the SAME image view of the hidden still (never painted) -> keyed view; ONE tile in four states (artboard 14); device fixes 3d-3i (paint wait, masked server status, Modal gestures, kept clip, reels cover time, paint mark) - frame 3/3, gallery 3/3 panel + 3/3 summary, detail / Join card = gallery photo, reel = the video frame
+  - T-4 (O-1, P3): a cold (seedless) open keeps the hero's grey ground + scrim until decoded (4b: the page's seed fact) - held on 06ad2ef
+  - T-5 (D-MEMORIES-1, P2): the independent Memories page, the detail's Memories card, Profile past 'Anılar' - held
+  - T-6 (D-COVER-CHIP-1, P2): live 'Anı bırak' (composer) / ended 'Etkinlik anıları' / none; Videoyu izle gone - held
+  - T-7 (D-FEED-ATTENDEES-1, P2): the stack from the card's preview + count - the 219_39 card has none -> nothing (OQ, 219_40)
+  - T-8 (D-SUGGEST-RAIL-1 + Mekânlar, P2): venues after the organisers with a type badge, the Mekânlar pill - no server venues -> empty state (OQ, 219_40)
+  - T-9 (Join badge, P2): the dot = the hub's pending counter > 0 - held (pending -> dot, approve -> gone on that read)
+  - T-10 (D-PILL-STYLE-1, P2): ONE Pill; 10b the Relikler categories + option chips - held
+  - T-11 (D-PERSONA-APPLY-1, P3): 'İşletmeni JoinFolk ile büyüt' / 'Yeni işletme ekle' -> /professional - held
+  - T-12 (D-DETAIL-HEADER-1 + artboard 8 v8.1, P2): no title in the collapsed header; the lower order - held
+  - T-13 (P3): Mesajlar row press = the theme's accentSoft, no white frame - held
+  - T-14 (P3): area without a photo -> the placeholder tile - held
+- suite 2204/2204; d24t.test.mjs 23 rows fail on a 19b5fb9 export by ERR_ASSERTION (x2); tsc 0 + nodom 0; eslint 0 errors (166 warnings over 56 files); device rows on the emulator for every row (T-7 / T-8: server-less state).
+- Open questions (proceeded with, D-UNATTENDED-1; Owner rulings noted):
+  - OQ-D24T-1 the RULINGS-46 last-section gate: proceeded on the Owner's in-session answer
+  - OQ-D24T-2 T-1 on Kahve Durağı (Klub Nord has no venue on staging)
+  - OQ-D24T-3 T-7: attendees_preview + attendee_count absent (219_40)
+  - OQ-D24T-4 T-8: suggestions venues + dm other_host_kind absent (219_40)
+  - OQ-D24T-5 T-9: no single Join pending counter (proposed counts.pending per persona)
+  - OQ-D24T-6 T-5: no memory count on the profile reads
+  - OQ-D24T-7 T-6: no server memory-window field
+  - OQ-D24T-8 T-3: the upload strip, the trimmer and the crop page kept
+  - OQ-D24T-9 T-10: segments / tabs / table cells not pills
+  - OQ-D24T-10 outside the rows: 'Joined' in English, two 'Detay' in the reel, the strip after Bırak
+- Open rows (carried to REVIEW-d24t): iOS rows on 1050 (the Owner); T-7 / T-8 once 219_40 sends the fields; T-1 on a Klub Nord venue if one exists.
+- 20 synthetic Klub Nord test drafts trashed (purge in 30 days); restored: Boulder Sabahı's times / status, the 'Pasta siparişi ver' assignment, the Kahve Durağı reservation request (pending); stays: the notices of those actions.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d24t-20261202/RECORD_d24t.md (SHA-256 4F5358C6F0348838B95410243FAD0F43DAC1FBE21A603F1397BB4BC1D596A7B0). PRODUCTION APPLIED through 218 @ 09f59a03; d24t never targeted production (staging otzfwilsiqrvbpcyahuv 219-A + 219-B + 219_38/39 @ bc38f9cd + the emulator; showcase / own test accounts only).
+
+## D-027-D24TR1 (implementation note, not an Owner decision; D track; 2026-12-02T08:53:15.000Z)
+
+- Brief: C:/dev/jf-briefs/d24t-r1.md (SHA-256 65EF5B0A4D2B7DC74937BD6B6A8F2DD3F322CABC5C733A16A854C3413A392FD3). Heads: Mobile 254fe583d4b69cf9a1ee2e1d52624fb28bc35856 (from 0dee7f6), Platform staging bc38f9cd. 7 [OTA-OK] commits 479d57e..254fe58 on d24 (30 files, +593/-146; no native / dependency change); new d24tr1.test.mjs 13 rows; 5 declared legacy test edits (d13 D13-DRAFT-STORE, d18a D18A-CREATE-3, d24t D24T-3-2 / D24T-5-1 / D24T-6-1).
+- Items:
+  - R1-1 PASS: venue area photos through publicStorageUrl('venue-media') - Teras / Bahce / Ozel oda draw on the device (0 placeholders)
+  - R1-2 PASS: the Memories page reads can_view_memories (event_capabilities_v1), the composer entitlement (get_photo_post_context_v1 events[].event_id), is_self + display fields (get_public_event_v2), voting.state (get_event_memory_summary_v1); the link carries the id (+ compose intent) only; participant identical 'ready' on detail / Profile Gecmis / deep link, non-participant 'unavailable' (recorded)
+  - R1-3 PASS: no dead 'Videonun karesi' - a server video without a local clip draws only 'Galeriden gorsel'
+  - R1-4 PASS: the cover tile spans the content column (39..1041 px = the title field)
+  - R1-5 PASS: the Memories body's a11y label reads 'Anilar' once loaded (skeleton and body keyed apart)
+  - R1-6 PASS (code): dead Discover chip styles removed
+  - R1-7 PASS: 'Joined' -> events:d24tr1_cta.joined in tr / en / de / es ('Katiliyorsun' on the device)
+  - R1-8 PASS: an ended Event's reel draws one 'Detay'
+  - R1-9 PASS: 'Ani birak' only when the server lists the Event for the viewer (may_post): live non-participant no chip, participant 'Ani birak'
+  - R1-10 PASS: the Join dot follows the persona selected inside Join (personal shell, Kahve Duragi picked -> dot)
+  - R1-11 PASS: offline save = the fifth in-tile state + chip 'Kapak bekliyor', no strip; back online the cover save ran by itself (recorded)
+- Suite 2217/2217; d24tr1 13/13 fail on 0dee7f6 (x2); tsc 0, nodom 0; eslint 0 errors (115 warnings, none new); 11/11 rows PASS (R1-6 code-only).
+- Open questions (proceeded with, D-UNATTENDED-1; Owner rulings noted):
+  - OQ-D24TR1-1: post context looks back 7 days + geo needs a last-known fix (proceeded: the server's answer; per-event may-post field for 219_40?)
+  - OQ-D24TR1-2: a non-participant reaches the page only by deep link (no Profile row, detail EVENT_NOT_FOUND) (proceeded)
+  - OQ-D24TR1-3: compose=1 kept as intent only, server-gated (proceeded)
+  - OQ-D24TR1-4: a server Stream video is not scrubbed on the device; no frame part without a clip (proceeded)
+  - OQ-D24TR1-5: page gutter 16 pt (D-LAYOUT-1) vs 20 pt on the artboard; tile = content column (proceeded)
+  - OQ-D24TR1-6: only 'Joined' localized; 'Join' stays under D-JOIN-VERB-1 (proceeded)
+  - OQ-D24TR1-7: ended + may_post true draws 'Ani birak'; every other viewer keeps 'Etkinlik anilari' (proceeded)
+  - OQ-D24TR1-8: Join publishes its scope once the hub has loaded (proceeded)
+- Open rows (carried to REVIEW-d24t-R1): none - every row proven on the emulator or by code (R1-6).
+- Staging: none left changed (Panel 6 re-trashed with its original deleted_at; Boulder Sabahi times restored; the R1-11 test draft trashed by the app).
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d24t-r1-20261202/RECORD_d24t_R1.md (SHA-256 650676B92B7AC87B43AA05DB2DC74E396316F71A14177746E10159410DCB3CC0). PRODUCTION APPLIED through 218 @ 09f59a03; d24t-R1 never targeted production (staging otzfwilsiqrvbpcyahuv 219-A + 219-B + 219_38/39 @ bc38f9cd + the emulator; showcase / own test accounts only).
+
+## D-027-D24U (implementation note, not an Owner decision; D track; 2026-12-02T10:53:28.000Z)
+
+- Brief: C:/dev/jf-briefs/d24u.md (SHA-256 D5AFECF55F5B75D7AC4B4D45366B8193DE13371E574E335104A06C7B0EE51558). Heads: Mobile 718e21ec63104ed45229e9d3de193c3c85c44a2a (from 254fe58), Platform staging bc38f9cd. Mobile d24 254fe58..718e21e: 2 [OTA-OK] commits (658410f rows U-1..U-4, 718e21e test file); 13 files +197/-55; no native / dependency / config change; not pushed.
+- Items:
+  - U-1 (P3, RD24TR1-01): the not-available view keyed apart with its own a11y label "Bu anilar sana acik degil" - device 3/3 cold deep links as [showcase:nordowner] - PASS
+  - U-2 (P3, RD24TR1-02): header = "<name> · Anilar" when get_public_event_v2 returned the name, else "Anilar"; Paylas / bell only on the ready page - device nordowner (plain) + ezel on scheduled Boulder (named) - PASS
+  - U-3 (OQ-D24TR1-1): chip = live AND the server participation rows (Host / accepted-checked_in participant / admissible ticket), no location term; the page reads participation so a live participant gets the composer - device elif with location services off: Anı bırak, page ready may_add true; ezel: no chip - PASS (OQ-D24U-1)
+  - U-4 (OQ-D24TR1-7): live -> Anı bırak (participant) / none; ended -> Etkinlik anıları always; else none - device elif on Boulder ended 1 h before with the memories window open (Anı ekle · 3 gün kaldı) shows Etkinlik anıları - PASS
+- Rows 4/4 PASS; suite 2223/2223; fails-before 6/6 (x2); tsc 0 / nodom 0; eslint 0 errors.
+- Open questions (proceeded with, D-UNATTENDED-1; Owner rulings noted):
+  - OQ-D24U-1 normal-Event composer has no location step (CameraModule asks only on system Events; the server checks the place on upload); proceeded with: no location term at chip / page entry
+  - OQ-D24U-2 the local APK of record has runtime 1.1.0-staging-b8ae224 and no channel header: it will not take a staging OTA at runtime 1.1.0; the shoot needs an EAS staging Android build (runtime 1.1.0, channel staging) or a rebuilt copy with those values
+  - OQ-D24U-3 lib/cover-chip-d24tr1 mayPostTo has no app caller (kept for its d24tr1 test row)
+- Open rows (carried to REVIEW-d24u): U-4 not-started state device capture (test only); the OTA publish itself (OPS-OTA-STAGING-1 after the Owner go).
+- Boulder Sabahı (316b6f24) live / ended for U-3 / U-4 and restored to 2026-12-07 08:30..10:30 published, updated_at unchanged; nothing created; nothing left changed.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d24u-20261202/RECORD_d24u.md (SHA-256 16456429AFD54B47ADC39E8BA8FEA2D09EAF4D799E0E02F1BA166A9C8732D348). PRODUCTION APPLIED through 218 @ 09f59a03; d24u never targeted production; no OTA published (dry run only) (staging otzfwilsiqrvbpcyahuv 219-A + 219-B + 219_38/39 @ bc38f9cd + the emulator; showcase / own test accounts only).
+
+## D-027-D24UR1 (implementation note, not an Owner decision; D track; 2026-12-02T12:43:49.000Z)
+
+- Brief: C:/dev/jf-briefs/d24u-R1.md (SHA-256 B232B99A574333B65EADA255C55A2342C6FFD0684F6C411CEA0ACB807B594455). Heads: Mobile 11f0541ee8dba2b4f1db218a54467b0ec2cd5e45 (from 718e21e), Platform staging bc38f9cd. Mobile d24 718e21e..11f0541 (4 OTA-OK commits, not pushed): components/d0/SegmentSwitch + lib/segment-switch-d24ur1 (Keşfet switch), lib/social-username-d24ur1 + displayNameOf + profile-complete (suggestion, autofill types), lib/language-d24ur1 + lib/i18n + IdentityProvider (language), d24ur1.test.mjs; no native, dependency or config change.
+- Items:
+  - UR1-1 (P3, D-SEGMENT-1) PASS: Keşfet Etkinlikler / Mekânlar is a two-segment switch (one container, a sliding filled block in the pill family's colours / radius), distinct from the category pill row (THE Pill); device TR + EN (+ DE); other two-way toggles listed, not restyled
+  - UR1-2 (P2) PASS: the profile step prefills display name 'given family' and a uniqueness-checked username from both parts (jonasweber, then jonasweber2..9), never the family name alone; name / username autofill types; device on the Google path (Jonas Weber / jonasweber), Apple by test
+  - UR1-3 (P2) PASS: root cause = the first launch stored the detected language as a choice (+ locales[0] only + no account language); now the device language on every launch, only explicit choices stored, the account's preferred_language applied on sign-in or recorded when absent, released on sign-out; device tr-TR and de-DE fresh sign-ups in Turkish / German, server recorded tr / de
+- suite 2231/2231; d24ur1.test.mjs 8/8 fail on a 718e21e export x2 (ERR_ASSERTION); tsc 0; eslint 0 errors; declared legacy edit d24t D24T-10-1; app FATAL/ANR 0.
+- Open questions (proceeded with, D-UNATTENDED-1; Owner rulings noted):
+  - OQ-D24UR1-1: the account language is recorded at the first sign-in (before the first profile save; e-mail sign-ups have no profile step); existing accounts without one record theirs at the next sign-in
+  - OQ-D24UR1-2: the 718e21e key @joinfolk/lang is not read; a signed-out device's earlier Ayarlar choice is forgotten once
+  - OQ-D24UR1-3: the Owner's iPhone not reproducible here; a phone whose first preferred language is English still opens in English by design
+  - OQ-D24UR1-4: Apple's second authorisation sends no name - the step asks; the username follows the typed name; Apple by test only
+  - OBS-D24UR1-1: after recording, the local choice is stored at the next sign-in sync - one launch after a device-language change shows the device language ~3 s first
+- Open rows (carried to REVIEW-d24u): UR1-2 on an iPhone with a brand-new Apple ID (display 'given family', username from both); UR1-3 on the Owner's Turkish iPhone after the staging OTA (fresh install and existing install).
+- Staging: two in-app throwaway sign-ups (d24ur1_tr, d24ur1_de; .invalid aliases) confirmed and deleted; rd24sr1_glink restored exactly; nothing else written.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d24u-r1-20261202/RECORD_d24u_R1.md (SHA-256 AFC72D9906F8E98B026B24E67D032F7F1FF867A8293AB4C5BFDBB60371B8A46B). PRODUCTION APPLIED through 218 @ 09f59a03; d24u-R1 never targeted production; no OTA published (staging otzfwilsiqrvbpcyahuv 219-A + 219-B + 219_38/39 @ bc38f9cd + the emulator; showcase / own test accounts only).
+
+## D-027-P9-R21-R6 (implementation note, not an Owner decision; P track; 2026-12-02T14:08:23.000Z)
+
+- Brief: C:/dev/jf-briefs/P9-R21-R6.md (SHA-256 938D1B0BF0215C11A839D144AB308193F8DA0391F024471A61DCC137679FD478). Head: Platform 219b 02749cf2 = bc38f9cd + 3 commits (not pushed). The head after this packet is the OPS-PROD-219 head.
+- 219_40 (manifest 274), additive: (1) get_home_feed_events_v7 = v6 + attendees_preview / attendee_count (the client names; <= 3 faces, owner first; hidden members counted, not shown; the detail set). (2) venue suggestions in get_people_suggestions_v2 (kind venue, venue_type badge, the organiser order, venue dismissal) and dm_get_conversations_v2.other_host_kind (venue / organizer). (3) task_released: owner + task staff, in-app, one per release, the task name, never pushed. (4) the venue gallery created_at (no index: the read does not sort by it). (5) legal_acceptances_v1 kept under the deletion subject token with anonymised_at, purged after 3 years by the retention job function. (6) the account deletion unlinks foreign avatar / draft poster / cover video references (recorded; the object never deleted); ops_list_pending_account_deletions_v1 for PC-POST-2.
+- v7 / dm v2 are new versions, not new columns (a RETURNS TABLE read cannot gain a column in place, D-219-SCOPE-1): the client must call them (OQ-R6-1). The retention job command is unchanged; the purge is in its function (DV-R6-4). The anonymised token is the random stable deletion subject token, not a hash (DV-R6-5, OQ-R6-2).
+- 028E: level 8 at 219_40 (three pins), P7-5 / P7-5c; local 131 / 3 both worlds; staging 141 / 2 read twice (14:00Z, 14:05Z; the R5 rows).
+- Staging: backup T, dry run on its restore, live apply 13:59:01Z-13:59:09Z (attempt 1); bodies = local (15); db diff change-vs-change 0; anon 74; reader audit no UNLISTED / FAILED; cron: all 18 byte-identical. Shoot on staging data: Elif cards 3 avatars + count; Kahve Duragi venue row (badge cafe); venue thread mark shown in a rolled-back transaction; Klub Nord is a Pro organiser without a venue.
+- Counted note OQ-CL-1: 4 foreign avatar references on staging (one account, the hygiene placeholders), 0 foreign draft posters; 0 pending deletions.
+- Declared deviations DV-R6-1 .. DV-R6-10: the record, section 7.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r21-r6-20261202/RECORD_219B_R6.md (SHA-256 6E418E50BAD1DE0F5358222730026AFB491FBBF3A26D8D2C9BA6E4F7BE532D3C). PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + R1 .. R6 (219_40) @ 02749cf2 (otzfwilsiqrvbpcyahuv) = the OPS-PROD-219 head; production is never a target.
+
+## D-027-D24UR2 (implementation note, not an Owner decision; D track; 2026-12-02T17:55:36.000Z)
+
+- Brief: C:/dev/jf-briefs/d24u-R2.md (SHA-256 FBA50233E660D7FBD75E295328D63973902374C7BF46007E16BBD19B5CFDCFED). Heads: Mobile 1d6e70b792df8a0c287a9f496aab4825a6b01137 (from 11f0541), Platform staging 02749cf2. 13 [OTA-OK] commits 11f0541..1d6e70b on d24 (no native / dependency / config change; not pushed).
+- Items:
+  - R2-1 (P2, RD24U-01) PASS: Memories page Anı ekle = server participation AND memories window (ends_at_effective/ends_at + 72 h); no location term; device: accepted participant, location off, ended 1 h -> Anı ekle; 73 h -> none; non-participant -> none
+  - R2-2 (P2, OQ-R6-1) PASS: feed v7 (attendees_preview / attendee_count, Participants sheet), Mesajlar dm v2 (other_host_kind -> Mekânlar), gallery created_at; v6 / dm v1 call sites 0
+  - R2-3 (P3) PASS: long task names wrap on the Tasks page and the Join card; side cells top-aligned to the first line (120-char task, 3 lines)
+  - R2-4 (P2) PASS: publish gate video part = get_event_publish_readiness_v1 row, re-read every 5 s; gallery 3/3 + frame 3/3 on staging; 218 showed it because it has no server video gate (client state only)
+  - R2-5 (P2) PASS with DV-D24UR2-4: two windows Video 9:16 / Kapak 4:5, full-screen fit page with edge-colour fill, composed 4:5 cover published (1329 x 1662); no media-object field for the video fit -> cover-only fit + muted line (OQ-D24UR2-2 -> 219_41); pinch by unit tests (not injectable on the emulator)
+  - R2-6 (P3) PASS: feed poster scrim removed; white 700 + text shadow 0 1px 2px rgba(0,0,0,0.45); detail / reels keep D-POSTER-SCRIM-1
+  - R2-7 (P2) PASS with OQ-D24UR2-7: root cause = the Join card had no add row and Görev ata sat in the draft-only strip; Join card + Görev from the hub can_assign_tasks; Klub Nord owner added tasks + a sub-task on a Pro Event; participant visibility not allowed by the server (team only)
+- suite 2244/2244 at 1d6e70b; d24ur2.test.mjs 13 rows fail 13/13 on 11f0541 (x2); tsc 0; eslint 0 errors; declared legacy test edits listed (logs/03_legacy_test_edits.txt).
+- Open questions (proceeded with, D-UNATTENDED-1; Owner rulings noted):
+  - OQ-D24UR2-1 no memories-window field (219_41)
+  - OQ-D24UR2-2 no video-fit field on the media object (219_41)
+  - OQ-D24UR2-3 dm v2 without v1 fallback (OPS-PROD-219 first)
+  - OQ-D24UR2-4 readiness video gate unknown on 218 -> previous device rule
+  - OQ-D24UR2-5 Tümü rail labels Kahve Durağı as organizer
+  - OQ-D24UR2-6 LATEST_APK.txt names apk_d24u_r1_11f0541.apk, untouched
+  - OQ-D24UR2-7 Pro tasks are team-only; participant visibility not shown
+  - OQ-D24UR2-8 R2-6 also on the Keşfet city rail
+- Open rows (carried to REVIEW-d24u-R2): REVIEW-d24u-R2: the seven rows + the RD24U-01 repro + 10-min regression.
+- Staging left: Boulder Sabahı restored to 2026-12-07 08:30-10:30 published; this packet's 12 Klub Nord test Events trashed (purge 2027-01-01); no migration.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d24u-r2-20261202/RECORD_d24u_R2.md (SHA-256 B2524AA6B75E5D38C224CBD85868EE944A92458E4118260430F55F2ECE0F2795). PRODUCTION APPLIED through 218 @ 09f59a03; d24u-R2 never targeted production; no OTA published (staging otzfwilsiqrvbpcyahuv 219-A + 219-B + 219_38/39/40 @ 02749cf2 + the emulator; showcase / own test accounts only).
+
+## D-027-D24UR3 (implementation note, not an Owner decision; D track; 2026-12-02T20:09:41.000Z)
+
+- Brief: C:/dev/jf-briefs/d24u-R3.md (SHA-256 E706A96471CFEF15FB951AB1753C060CA9483A1715D1FCBC26EABAF37D6C2959). Heads: Mobile 6e028dace978e203c00585a72b44d3d080927ef5 (from 1d6e70b), Platform staging 02749cf2. 3 [OTA-OK] commits 1d6e70b..6e028da on d24 (no native / dependency / config change; not pushed).
+- Items:
+  - R3-1 (P2, RD24UR2-01) PASS: the early-tap 'Video hazırlanıyor' refusal is a render of the held server readiness row (lib/video-refusal-d24ur3 shownRefusal / shownPublishView + an effect on draftVideo.status); device 2/2 recorded: poll_ready -> refusal_cleared 11 / 7 ms, strip gone with no tap, the first next tap published (RPC_OK)
+  - R3-2 (P2, pre-emptive, OBS-RD24UR2-2) PASS (unit tests + one-finger device check): the cover-fit page reads the touches in one Gesture.Manual and lib/cover-fit-gesture-d24ur3 folds them - scale and offset together, focal-point zoom, lift re-anchors, clampFit bounds; two-finger pinch on hardware = the Owner's 1050 row after the OTA
+- suite 2250/2250 at 6e028da; d24ur3.test.mjs 6 rows fail 6/6 on 1d6e70b (x2); tsc 0; eslint 0; no legacy test edits.
+- Open questions (proceeded with, D-UNATTENDED-1; Owner rulings noted):
+  - OQ-D24UR3-1 the ready row clears VIDEO_PROCESSING / VIDEO_OTHER_DEVICE only (not VIDEO_UPLOADING / VIDEO_UNAVAILABLE)
+  - OQ-D24UR3-2 the composed gesture runs on the JS thread (as the 1d6e70b handlers' updates did); UI-thread version if 1050 lags
+  - OQ-D24UR3-3 the 1050 pinch row needs the OTA
+- Open rows (carried to REVIEW-d24u-R3): REVIEW-d24u-R3: the two rows + the K4 repro + 10-min regression; the Owner's pinch row on the 1050 iPhone after OPS-OTA-STAGING-1.
+- Staging left: this packet's 4 Klub Nord test Events trashed (purge 2027-01-01); 15 notifications_v2 rows on the 2 published ones listed for OPS-OTA-STAGING-1; no migration.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d24u-r3-20261202/RECORD_d24u_R3.md (SHA-256 CBCF2F0F64AFFECA6AA407EA03B5096ECA75D402FC09C20D46334A6A4DB1D51F). PRODUCTION APPLIED through 218 @ 09f59a03; d24u-R3 never targeted production; no OTA published (staging otzfwilsiqrvbpcyahuv 219-A + 219-B + 219_38/39/40 @ 02749cf2 + the emulator; showcase / own test accounts only).
+
+## D-027-S-PW-R11C (implementation note, not an Owner decision; W track; 2026-12-02T20:55:56.000Z)
+
+- Web spw-web branch r11b cfb1bc59f9955a08a567687d7e731462341ecae9 = 93dc8fd + 12 commits (c1b52c8, a85724d, eb63709, 6b32113, 0a51438, ecc9ee4, dd67714, 9e094a4, d321452, 4020205, d1a2877, cfb1bc5); not pushed, not deployed.
+- 12 commits on r11b (93dc8fd + 12): c1b52c8 W-3 Iptal only from actions.can_cancel; a85724d W-5 venue type clear (p_venue_type = empty, 219_37); eb63709 + 6b32113 W-4 one shared ErrorNotice (sentence + muted code line); 0a51438 W-2 one 4:5 cover per area (client crop, venue-media upload, readiness row alan fotografi); ecc9ee4 W-6 credential-free signed-in hint, / -> the app, header avatar; dd67714 W-1 hero video + shot slots (placeholders under web/public/media, pair <= 3 MB enforced) + W-8 footer 29.10 app privacy link, badges Yakinda; 9e094a4 dashboard /e reverted by d321452; 4020205 + d1a2877 + cfb1bc5 W-7 edge-drawn Event hero, entry after the poster paints. Gate: web typecheck 0, web 317 / 0 / 2 skipped; dashboard tsc -b 0, node 693 / 1 env-gated, vitest 1860 / 2 (spwr9bb clock, same on 93dc8fd) / 11 skipped; 32 new rows (fail on 93dc8fd but 2 guards); Lighthouse 13.5.0 interleaved local builds (R11b method): public Event page mobile (throttled 4G simulate, 7 runs) LCP median 5156 -> 1813 ms (max 1818), perf 81 -> 99, CLS 0; Home /?lang=tr mobile LCP 2124 -> 2334 ms (+210, the video poster is the LCP element; DEV-R11C-1), desktop 577 -> 595 ms (quiet run), CLS 0.
+- Owner message: Owner (session): "Read C:\dev\jf-briefs\S-PW-R11c.md in full and execute it exactly.". S-PW pointer OPS-WEB-16 + S-PW-R11c -> REVIEW-R11c.
+- Open: DEV-R11C-1 (Home mobile LCP +210 ms with the placeholder poster), DEV-R11C-2..5, OQ-R11C-1 (29.10 terms / privacy texts), OQ-R11C-2 (edge Home hero).
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/s-pw-r11c-20261202/RECORD_S_PW_R11c.md (SHA-256 E637F3EE064E44580184387D66B52F2973DFD023C36A4B71C542A8950EFC9843). PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38/39/40 @ 02749cf2; web production site 93dc8fd / dashboard 1a61614; this packet never deploys.
+
+## D-027-D24UR4 (implementation note, not an Owner decision; D track; 2026-12-02T22:46:05.000Z)
+
+- Brief: C:/dev/jf-briefs/d24u-R4.md (SHA-256 7B10925692F52EF524A052AD0FFDCAACA09EC4EB032022122AF0023C99CDB8A5). Heads: Mobile 01568becb366c4994e7208ebc6c97e28606210a1 (from 6e028da), Platform staging 02749cf2. 4 [OTA-OK] commits 6e028da..01568be on d24 (ba6e0916 / 0e233da3 / bc4be063 / 01568bec; no native / dependency / config change; not pushed).
+- Items:
+  - R4-1 (P2, RD24UR3-01) PASS: every step-4 refusal strip is a render of its condition now (lib/step4-refusal-d24ur4 liveRefusal / liveView; frame pending = the device preparation flag; R4-1 b: the RPC's VIDEO_NOT_READY clears at the ready row); device: frame strip cleared with no tap 22:31:22.480 (fg run 9) and 22:35:28.469 (bg run 1), VIDEO_NOT_READY cleared 11-16 ms after poll_ready; tests D24UR4-1-1..1-5
+  - R4-2 (P2, OBS-RD24UR3-1) PASS: the cover video's preparation is the draft's job (step 1 kept mounted hidden while preparing; a process export job keyed by its input; no-job / 3-min stale restart; the record keeps the flag + source); device: pick -> Devam et at once -> step 4 -> job_done on step 4 / while backgrounded -> strip cleared -> published (74573539 fg, ca866e3f bg; recorded); tests D24UR4-2-1..2-4
+- suite 2259/2259 at 01568be; d24ur4.test.mjs 9 rows fail 9/9 on a 6e028da export (x2); tsc 0; eslint 0; no legacy test edits.
+- Open questions (proceeded with, D-UNATTENDED-1; Owner rulings noted):
+  - OQ-D24UR4-1 an attempt answer (save / session / RPC error / poster / capture / audience) stays until the next Yayinla
+  - OQ-D24UR4-2 leaving the draft = the in-process job runs on; after process death the next open restarts from the persisted source
+  - OQ-D24UR4-3 stale threshold 3 min of foreground silence
+  - OQ-D24UR4-4 R4-1 b widened the ready-row rule to the RPC VIDEO_NOT_READY
+- Open rows (carried to REVIEW-d24u-R4): REVIEW-d24u-R4: the two rows by the review timelines + 10-min regression; OBS-D24UR4-1 (pre-existing: Ekiple yayina hazirla while preparing drops the picked video) for the review to rule.
+- Staging left: this packet's 11 Klub Nord test Events trashed (purge 2027-01-01); 22 notifications_v2 rows on the 3 published ones listed for OPS-OTA-STAGING-1 (cleanup list 116); no migration.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d24u-r4-20261202/RECORD_d24u_R4.md (SHA-256 264251133A129F710661282E18A9E867589EC242A6482B76AB3E006098BB8406). PRODUCTION APPLIED through 218 @ 09f59a03; d24u-R4 never targeted production; no OTA published (staging otzfwilsiqrvbpcyahuv 219-A + 219-B + 219_38/39/40 @ 02749cf2 + the emulator; showcase / own test accounts only).
+
+## D-027-D24UR5 (implementation note, not an Owner decision; D track; 2026-12-03T08:53:21.000Z)
+
+- Brief: C:/dev/jf-briefs/d24u-R5.md (SHA-256 BD673ED37788988B206A98A9FB5EF00E1EF4AA3E861FB2EE2121E46A3B733906). Heads: Mobile 5e54214b10c0ffbfbec847f851d2bc2e91b1ec89 (from 01568be), Platform staging 02749cf2. 5 [OTA-OK] commits 01568be..5e54214 on d24 (415dcadd / d7c25b44 / 6052d880 / 481e10c2 / 5e54214b; no native / dependency / config change; not pushed).
+- Items:
+  - R5-1 (P2, RD24UR4-01) PASS: the step-4 prepare-with-team during the cover's preparation saves the draft now and the draft's cover job (DraftCoverJobHost at the app root, persisted) attaches still + video + cover time; server record frame_pending until then (never none); Manage shows the job's line; the sheet offers publish-as-saved only from prepPublishOffer (no job, no frame pending, readiness row ready); R5-1 b: React Compiler memo of the host's registry lookup (useSyncExternalStore version input); device: fg 5067ab09 (sheet WAIT during the job, done 08:21:58, offer at ready 08:23:04, published) and bg cae10c66 (30 s HOME, done 08:26:18, published), resume after restart 03d1103a; tests D24UR5-1-1..1-5
+  - R5-2 (P3, photo-only check) PASS: one window / no Video window / no selector already so (pinned); made so: the Event poster's photo opens the fit editor (edge colour), the still drawn from the fit, Reels draws a photo poster whole full-screen on its edge colour; R5-2 b: the edge probe never throws outside its promise (white screen from the feed card); device on the record APK: 90b75d4d created (fit editor, edge rgb(31,112,139)), published, seen on detail / feed card / Reels (reel-edge); tests D24UR5-2-1..2-3
+- suite 2267/2267 at 5e54214; d24ur5.test.mjs 8 rows fail 8/8 on a 01568be export (x2); tsc 0; eslint 0; no legacy test edits.
+- Open questions (proceeded with, D-UNATTENDED-1; Owner rulings noted):
+  - OQ-D24UR5-1 the cover job persists; after process death the next start resumes it
+  - OQ-D24UR5-2 3 tries (again on each foreground return), then "Kapak taslağa eklenemedi" and the sheet keeps waiting
+  - OQ-D24UR5-3 Event poster = an account that may attach a cover video; personal posters keep the crop page; no blurred Doldur for Event posters
+  - OQ-D24UR5-4 Reels edge colour = the border average of the published 4:5 still; the blur layer stays mounted under it
+  - OQ-D24UR5-5 bg run: the harness sheet open during the job missed; the wait proven in the fg run and run 2
+- Open rows (carried to REVIEW-d24u-R5): REVIEW-d24u-R5: R5-1 by the review draft timeline + R5-2 photo-only Pro Event (detail / feed / Reels) + 5-min regression.
+- Staging left: this packet's 7 Klub Nord test Events trashed (purge 2027-01-02); 47 notifications_v2 rows on the 6 published ones listed for OPS-OTA-STAGING-1 (cleanup list 132 + 47); no migration.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d24u-r5-20261203/RECORD_d24u_R5.md (SHA-256 265F8547D57571FE3C54EB653FFF9389FF3173C3E8AC86871D2401E31BEFD8E5). PRODUCTION APPLIED through 218 @ 09f59a03; d24u-R5 never targeted production; no OTA published (staging otzfwilsiqrvbpcyahuv 219-A + 219-B + 219_38/39/40 @ 02749cf2 + the emulator; showcase / own test accounts only).
+
+## D-027-OPS-OTA-STAGING-1 (record note, not an Owner decision; X track; 2026-12-03T10:17:36.000Z)
+
+- Brief: C:/dev/jf-briefs/OPS-OTA-STAGING-1.md (SHA-256 45DAEB0F7EA5C4A9FAB01047EF84A844490A0332F2B519872192544157BC9B69). Head 5e54214; staging update channel + staging data only; no code change on d24; only these ledger hunks; not pushed.
+- Facts:
+  - OTA-1 pre-flight: origin/d24 contains 5e54214 = D-24s-ACCEPT addendum 2; tree clean; app.config at 5e54214 runtime 1.1.0; staging channel = branch staging (0 groups before); the 1050 builds 3acad606 / 495b6f7e run runtime 1.1.1050 (build:view + RECORD_BUILD_RELEASE_2b)
+  - OTA-2 publish: JF_STAGING_IOS=1 eas update --channel staging --environment preview --platform all --message "d24u 5e54214" --non-interactive from 7d92a33 (ota-staging-1 = 5e54214 + app.config.js / app.json / eas.json of d64c0e6) -> group 305d5b48, runtime 1.1.1050, android + ios, top of update:list --branch staging
+  - OTA-3 production channel read only before / after: 25 groups identical, every runtime 1.0.0, newest 49151b59 (2026-08-31); no update newer than the 254fe58 bundle
+  - OTA-4 stale notifications: 7 lists (review-d24u-r2 63, d24u-r3 15, review-d24u-r3 16, d24u-r4 22, review-d24u-r4 16, d24u-r5 47, review-d24u-r5 22) = 201 ids, per-Event counts matched; before-copy; deleted 201 by id; 0 already gone; total 755 -> 554; 201 dependent push-delivery rows went with them by FK
+  - OTA-5 Owner device row (verbatim): "Passed" / "Update verified by the new Keşfet switch on both devices (no Hakkında row exists in settings — noted for housekeeping)"
+- Open questions / deviations:
+  - OQ-OTASTG-1 runtime 1.1.1050 (staging train), not 1.1.0: published with the 1050 builds' own staging config (7d92a33, never merged, not pushed); the literal runtime-1.1.0 update was not published
+  - OQ-OTASTG-2 the d24u-r3 list (15) is not named in the brief but is inside its 201 (78 = 63 + 15): included; review-d24u-r2 event_team_invite / task_package_assigned rows left
+  - OQ-OTASTG-3 the push-delivery before-copy was overwritten by the after-check (counts 201 -> 0 kept)
+  - OQ-OTASTG-4 ledger node written live, not committed (other sessions' uncommitted hunks in the same files)
+- Observations:
+  - OBS-OTASTG-1 no Ayarlar › Hakkında row with the update id / commit (Owner) -> HOUSEKEEPING-1
+  - OBS-OTASTG-2 worktree d12-staging left on ota-staging-1 @ 7d92a33 (clean)
+- Reports: RECORD_OPS_OTA_STAGING_1.md (D665745B2A17059E), BRIDGE_OPS_OTA_STAGING_1.txt (636879101E1A01FE) in C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-ota-staging-1-20261203.
+- Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38/39/40 @ 02749cf2 (migrations unchanged; data only: 201 stale notifications_v2 rows deleted by id); web production site 93dc8fd / dashboard 1a61614; production update channel read only (25 groups, all runtime 1.0.0, identical before and after); production Supabase never contacted.
+
+## D-027-D24V (implementation note, not an Owner decision; D track; 2026-12-03T11:37:18.000Z)
+
+- Brief: C:/dev/jf-briefs/d24v.md (SHA-256 987D54F9A8E2443D2A63EB88A1692C3BAAFD3396A7B92E4222080FF683E96EF2). Heads: Mobile 2096497b29a63d648f143dc82a406b249c75cd4b (from 5e54214), Platform staging 02749cf2. 6 [OTA-OK] commits 5e54214..2096497 on d24 (bb5c2f6a / 92a6d63b / bab349cc / c2c1914e / 720a6288 / 2096497b; no native / dependency / config change; not pushed).
+- Items:
+  - V-1 (P3) PASS: Keşfet switch -> pill row 10 pt clear space (switch row padding 10, chip row bottom padding 0: the pill no longer pokes above its row); device 25 px = 10.26 pt in Etkinlikler and Mekânlar (was 5 pt)
+  - V-2 (P2) PASS: the top rail is the header of every list (feed, filtered Events, Mekânlar; static for loading / error / empty), location-only (city wall card + up to 3 nearby venues + other cities, 5 max; no Event cards), unchanged by segment / category / sub-filter; the blank band under Gece hayatı gone (the filtered list kept the rail room as padding); no items = no rail, no room
+  - V-3 (P2, D-VENUE-DOOR-1) PASS: the Mekânlar row is a venue door (4:5 photo + 1/7; name T.row; type · distance · open; chip; <=3 tags; one bio line; Rezervasyon › / Etkinlikler › opening the venue page booking / upcoming Events via ?open=); server fields only (discover row name / venue_type|category / distance_m / reservation_ready; surface v3 offerings[].title, venue.description | short_description); open_now / closes_at / today_event_count / tags skipped today (OQs for 219_41); Kahve Durağı TR / DE / EN
+  - V-4 (P3, OQ-D24UR5-4) PASS: per-edge fill by one function (lib/edge-fill-d24v edgeColours / edgeGapRects) and one drawing (EdgeGround) in the fit editor, the captured still and Reels; two-colour image: editor probe = unit test (top rgb(220,30,30), bottom rgb(21,60,200)), published still red top / blue bottom, Reels top band rgb(220,30,30), bottom blue
+  - V-5 (P3) PASS: Ayarlar › Hakkında - version, build, runtime (+ channel), update id short (or yüklü sürüm) + commit short sha, Yasal sürümler (get_legal_versions_v1); copy proven by paste; TR / DE / EN
+  - V-6 (P3) PASS: segment labels TR Etkinlikler / Mekânlar, DE Events / Orte, EN Events / Venues; sweep of discover.json (189 keys): the DE "Location(s)" in 4 more Keşfet strings -> Ort / Orte; other DE = EN values are German words; all 49 Keşfet discover: keys present in 4 locales
+- suite 2277/2277 at 2096497; d24v.test.mjs 10 rows fail 10/10 on a 5e54214 export (x2); tsc 0; eslint 0 errors (warnings pre-existing); 9 declared legacy test edits.
+- Open questions (proceeded with, D-UNATTENDED-1; Owner rulings noted):
+  - OQ-D24V-1 open_now / closes_at on the discover venue row (only get_venue_hours_v1 has them) - 219_41
+  - OQ-D24V-2 today_event_count for "bugün n etkinlik" - 219_41
+  - OQ-D24V-3 a venue tags field (tags = offerings[].title today) - 219_41
+  - OQ-D24V-4 the stars kept under the bio (pinned; not in the brief list)
+  - OQ-D24V-5 EXPO_PUBLIC_JF_COMMIT set at the OTA publish and in EAS builds, else "—"
+  - OQ-D24V-6 Kroki artboard 6 is not the venue row; built from the brief + D-VENUE-DOOR-1
+  - OQ-D24V-7 location-only rail composition (city, 3 venues, other cities; 5 max; no Event cards)
+  - OQ-D24V-8 bio = venue.description, else short_description
+  - OQ-D24V-9 the venue page DE strings still say "Location" (outside the Keşfet sweep)
+  - OQ-D24V-10 rail venue card label source discover:venue_type vs the door venue:categories (EN Café / Cafe), pre-existing
+  - OQ-D24V-11 V-4 sides differ by design (editor probes the photo, Reels the published still); top / bottom equal
+- Open rows (carried to REVIEW-d24v): REVIEW-d24v: V-1..V-6 on the APK of record 2096497 (Keşfet TR, Kahve Durağı row TR / DE / EN, Hakkında TR / DE / EN + copy, a two-colour photo poster editor vs Reels) + 5-min regression.
+- Staging left: the V-4 test Event 895c1950 (Klub Nord) trashed (purge 2027-01-02); its 8 notifications_v2 rows listed for OPS-OTA-STAGING-2; no booking request; no migration.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/d24v-20261203/RECORD_d24v.md (SHA-256 FA2844E066DD81AC1C6BE85FF31F4B1690E9CD57E0384EC0B98A723F6746AD84). PRODUCTION APPLIED through 218 @ 09f59a03; d24v never targeted production; no OTA published (staging otzfwilsiqrvbpcyahuv 219-A + 219-B + 219_38/39/40 @ 02749cf2 + the emulator; showcase / own test accounts only).
+
+## D-027-OPS-OTA-STAGING-2 (record note, not an Owner decision; X track; 2026-12-03T12:36:28.000Z)
+
+- Brief: C:/dev/jf-briefs/OPS-OTA-STAGING-2.md (SHA-256 2A012231C3184EBFD7E0E2BEA1F6243DEA2AF5855625C9F61547F260D0C9FB52). Head 2096497; staging update channel + staging data only; no code change on d24; only these ledger hunks; not pushed.
+- Facts:
+  - OTA2-1 pre-flight: origin/d24 contains 2096497 = D-24s-ACCEPT addendum 3; tree clean; 5e54214..2096497 changes no config file; ota-staging-2 = 2096497 + app.config.js / app.json / eas.json of d64c0e6 (c99ade5; diff = those 3 files); the 1050 builds 3acad606 / 495b6f7e run runtime 1.1.1050 on channel staging; staging config resolves to 1.1.1050
+  - OTA2-2 publish: JF_STAGING_IOS=1 EXPO_PUBLIC_JF_COMMIT=2096497 eas update --channel staging --environment preview --platform all --message "d24v 2096497" --non-interactive --json from c99ade5 -> group 93559d5c, runtime 1.1.1050, android + ios, top of update:list --branch staging; "2096497" once in each published bundle, "5e54214" none
+  - OTA2-3 production channel read only before / after: 25 groups identical, every runtime 1.0.0, newest 49151b59
+  - OTA2-4 stale notifications: d24v 895c1950 (8, by Event + type, counts matched) + review-d24v 9b109aea / 0103911d (14 ids verbatim, all found) = 22; before-copies of the 22 notifications and their 22 push-delivery rows; deleted 22 by id; 0 left; 577 -> 555, push deliveries 526 -> 504
+  - OTA2-5 Owner device row: open (asked in the bridge; answer to be appended verbatim)
+- Open questions / deviations:
+  - OQ-OTASTG2-1 the device row needs the Owner; unattended session (D-UNATTENDED-1): everything else done, the row left open in record / bridge / this node
+  - OQ-OTASTG2-2 d24v's 8 rows were listed by Event + type, not by id: resolved by Event 895c1950 and the listed types; counts equal the list exactly
+  - OQ-OTASTG2-3 ledger node written live, not committed (other sessions' uncommitted hunks in the same files)
+- Observations:
+  - OBS-OTASTG2-1 the baked commit is proven by the published bundle bytes (dist/ of this eas update); the Hakkında line on a device is the Owner row
+  - OBS-OTASTG2-2 worktree d12-staging left on ota-staging-2 @ c99ade5 (clean); ota-staging-1 @ 7d92a33 kept, local
+- Reports: RECORD_OPS_OTA_STAGING_2.md (494D3A35756BA541), BRIDGE_OPS_OTA_STAGING_2.txt (E994C9DD7CA33FCE) in C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/ops-ota-staging-2-20261203.
+- Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38/39/40 @ 02749cf2 (migrations unchanged; data only: 22 stale notifications_v2 rows + their 22 push-delivery rows deleted by id); web production site 93dc8fd / dashboard 1a61614; production update channel read only (25 groups, all runtime 1.0.0, identical before and after); production Supabase never contacted.
+
+## D-027-SHOOT-1 (record note, not an Owner decision; X track; 2026-12-03T18:46:20.000Z)
+
+- Brief: C:/dev/jf-briefs/SHOOT-1.md (SHA-256 D7E125D4A2D4E260E3552D26A708B8E52ABAF7DD08E97AACA87F1DB5CEC415DF). Head 1.1.1050 + OTA 2096497; staging data only; no code change; only these ledger hunks; not pushed.
+- Facts:
+  - SHOOT1-1 head: 1.1.1050 + OTA 01a23be4 / 2096497 seen in Hakkinda on the emulator and the Owner iPhone
+  - SHOOT1-2 staging: backup first, then the TR showcase world re-applied (Owner: full TR reseed); seed addition shoot1_tasks.sql (P2: 7 tasks, 3 sub-tasks)
+  - SHOOT1-3 Android: 10 scenes x tr/de/en + es bonus on emulator r121_api36 (demo bar, Berlin test location); DE/EN/ES by UI language on the TR world (Owner)
+  - SHOOT1-4 iPhone: 40 Owner files checked by name, 8 retaken, status bars normalised in post (Owner)
+  - SHOOT1-5 site: promo cut from one Android take (Owner), stills 780x1690 per web/SCREENSHOTS_SLOTS.md; feature graphics from the site brand mark and copy
+  - SHOOT1-6 face / name scan on every output: showcase accounts and Unsplash set only; OBS-SHOOT1-PII-1 Neukoelln on P2 for the Owner
+  - SHOOT1-7 hand-back: drafts trashed (deleted_at set), account languages Tuerkce, emulator restored and closed, Docker stopped
+- Deviations:
+  - DEV-SHOOT1-1 promo 780x1690 (the site slot, 9:19.5) instead of the brief 9:16; App Store preview not made (Owner)
+  - DEV-SHOOT1-2 Play 1080x2400 exceeds 2:1: padded to 1200x2400 with edge columns
+  - DEV-SHOOT1-3 scenes 8 and 10 changed by Owner rulings (ticket page with QR; Profil > Fotograflar)
+  - DEV-SHOOT1-4 staging not left as the drifted pre-shoot world: TR showcase re-applied (Owner) + scene-5 tasks
+  - DEV-SHOOT1-5 ledger node written live, not committed (other sessions' uncommitted hunks in the same files)
+- Open questions:
+  - OQ-SHOOT1-1..13 in the record section 9 (white-on-white status bar, "Joined" in English, sub-task avatars dashed, Anilar badge, Kahve Duragi twice, ~1.5 feed cards, K4 chip / synthetic clip, 9:16 create gate, account-level language, ES Kesfet order, 6.5" unverified, showcase.env keys dropped, draft video files)
+- Reports: RECORD_SHOOT_1.md (E3D93FDE1875BF65), BRIDGE_SHOOT_1.txt (D8766C93D609D365) in C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/shoot-1-20261203.
+- Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38/39/40 @ 02749cf2 (migrations unchanged; data only: TR showcase world re-applied after backup staging-pre-shoot1-20261203T130407Z.dump, seed addition shoot1_tasks.sql on P2, 5 create drafts trashed); web production site 93dc8fd / dashboard 1a61614; production Supabase never contacted.
+
+## D-027-SHOOT-1b (record note, not an Owner decision; M track; 2026-12-03T19:04:46.000Z)
+
+- Brief: C:/dev/jf-briefs/SHOOT-1b.md (SHA-256 6A1B3D0129D311E893810A555C7030DE4EDF40C9BE14766D021456EF5B282A7D). Screens from the SHOOT-1 sets (1.1.1050 + OTA 2096497); post only; no code change; only these ledger hunks; not pushed.
+- Facts:
+  - SHOOT1b-1 captions: SHOOT-1 section 8 with the Owner edits (scene 06 all locales; scene 10 DE/EN); every line ends with a full stop
+  - SHOOT1b-2 layout: one template; band 18 % of H on --jf-bg #181B20, Plus Jakarta Sans 600 white, <= 2 lines, 48 px margins; BrandMark on scene 01 only; screenshot fitted below, 28 px radius, 1 px --jf-line hairline
+  - SHOOT1b-3 output: 120 files at the store sizes, RGB; third-line check before writing: none rejected; caption box inside the band on every file
+  - SHOOT1b-4 checks: contact sheets per locale read; tr_01 6.9" at 100 % (text crisp, nothing cut); originals 142/142 OK after the render
+- Deviations:
+  - DEV-SHOOT1b-1 row 08 (all locales) had no full stop in section 8: added per the brief
+  - DEV-SHOOT1b-2 caption colour #FFFFFF (brief: white) rather than the text token #F2F3F5
+  - DEV-SHOOT1b-3 Play screen cropped back out of the padded Play original (60 px edge columns) before framing
+  - DEV-SHOOT1b-4 ledger node written live, not committed (other sessions' uncommitted hunks in the same files)
+- Open questions:
+  - OBS-SHOOT1b-1 no bottom margin under the screenshot (brief: remaining height); a script constant if the Owner wants one
+  - carried from SHOOT-1: OBS-SHOOT1-PII-1, OQ-SHOOT1-1..13 (record SHOOT-1 section 9)
+- Reports: RECORD_SHOOT_1b.md (57FA8330ACDB4692), BRIDGE_SHOOT_1b.txt (F62E77C0C36C19E6) in C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/shoot-1b-20261203.
+- Production unchanged: PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38/39/40 @ 02749cf2 (unchanged; not contacted); web production site 93dc8fd / dashboard 1a61614; this packet touches no environment (post only).
+
+## D-027-P9-R21-R6b (implementation note, not an Owner decision; P track; 2026-12-03T19:26:47.000Z)
+
+- Brief: C:/dev/jf-briefs/P9-R21-R6b.md (SHA-256 13373138637F3F38F708466005CD8EC086210105855AE3BCD240866D1F71CB26). Head: Platform 219b 68026178 = 02749cf2 + 3 commits (not pushed). The head after this packet is the OPS-PROD-219 head.
+- 219_40b (manifest 275), additive (R219BR6-01): after a completed deletion no retained row joins the anonymised token or the request id to the account id. account_deletion_unlinked_refs_v1 stores no account id (ref_row_id NULL for a profile row; the retained-domains step nulls the rest and redacts a path naming the account); the request <-> account pairing was already severed at auth_deleted (DV-R6b-1); the PC-POST-2 read works by request id. A data step treats rows written under 219_40 (staging: 0).
+- The suite runs a full deletion to completed and sweeps every JoinFolk table from the catalog (one and two hops); the review probe J01 4 -> 0. The account id may still appear in Storage object names of the shared-media lifecycle and of retained Events, rows that carry neither the token nor the request id (DV-R6b-3).
+- 028E: level 8 stays (no pinned body); P7-5 / P7-5c admit 20270307169000; the R6 header note names its three pins (R219BR6-02). Staging 141 / 2 read twice.
+- Staging: backup U, dry run on its restore, live apply 19:20:09Z-19:20:14Z (attempt 1); bodies = local (10); db diff change-vs-change 0; anon 74; reader audit unchanged; cron 18 / 18 byte-identical; shoot reads unchanged.
+- Open for the Owner: OQ-R6b-1 (a cleared draft poster reference dereferences the object through the shared-media lifecycle, a shared hygiene placeholder included when it was the last reference); O-1 (points_ledger friend rows of other accounts keep the deleted id).
+- Declared deviations DV-R6b-1 .. DV-R6b-10: the record, section 7.
+- Record: C:/dev/joinfolk-evidence/joinfolk-v3-master-closure-audit/JF-CLOSE-027/p9-r21-r6b-20261202/RECORD_219B_R6b.md (SHA-256 865F74070FE3F87734527D39DE2BF6B741B7ABEB32B4468723E463D975E8A964). PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + R1 .. R6 (219_40) + R6b (219_40b) @ 68026178 (otzfwilsiqrvbpcyahuv) = the OPS-PROD-219 head; production is never a target.
+
+## D-24s-ACCEPT + addenda 1-3 (Owner decisions; D track; 2026-12-01 12:25 (Europe/Berlin) / 2026-12-02 11:05 (Europe/Berlin) / 2026-12-03 10:45 (Europe/Berlin) / 2026-12-03 13:30 (Europe/Berlin); recorded 2026-12-03T21:18:35.000Z by JF027-LEDGER-COMMIT-4)
+
+- Source: C:/dev/jf-briefs/D-24s-ACCEPT.txt (SHA-256 1B8AA6E916F5DA9756BBF1EC85F32E326B22C1AF371E47DA6C455CD0483F4770), verbatim:
+
+  > D-24s-ACCEPT — Owner acceptance of mobile packet d24s (+S4, +R1, +R2): the RELEASE-2 native layer (JF-CLOSE-027, Track D)
+  > Date: 2026-12-01 12:25 Europe/Berlin
+  > Accepted head: d12-mobile d24 @ eb60ff4 (= 82b47ac [D-24b-ACCEPT] + 7 [NATIVE]/[OTA-OK] d24s + 12 + 2 + 4 + 2 [OTA-OK]); app version 1.1.0, build 48 both platforms, runtime 1.1.0 (47 = 1.0.1, channel isolation proven); packages added: expo-apple-authentication, @react-native-google-signin/google-signin, expo-print, expo-brightness (+ the declared tus JS client); APK of record C:\jfb\apk_d24s_r2_eb60ff4.apk (sha256 d19bbe72…); staging 219_38 @ 62db2834 with Edge v16; production unchanged at 218.
+  > Basis: REVIEW-d24s (REPAIR_REQUIRED P2 1 → D-SOCIAL-LOGIN-1 revised), REVIEW-d24s-R1 (P1 1: sheet one sign-in late), REVIEW-d24s-R2 PASS (0/0/0): Google sign-in end to end on Android incl. the incomplete-account gate (PROFILE_INCOMPLETE, AGE_BELOW_MINIMUM, complete_my_profile_v1), the verified-e-mail link with the one-time sheet on the linking sign-in, settings with linked providers and unlink (manual linking ON), on-device compression matrix (4K/60 → 5.6 MB etc.), 250 MiB ceiling + first real tus upload (208 MiB), ticket PDF (A4) + door brightness, every 219_38 read on the device, staff check-in, convert sheet from `winner`, compressed clip surviving cache eviction, hygiene clean.
+  > Carried (not blocking): iOS Apple + Google sign-in = the Owner's row on staging build 1048 (edit the name on Apple's sheet, hide e-mail); the server `identity_linked` notification and `get_legal_versions_v1` (219_39); fresh-install sheet within 10 minutes (unit test only); the stale upload attempt after "Yeniden seç" (observation); the Google consent screen must be published before 5 Jan; manual linking ON on production and the Google web client first in Supabase (OPS-PROD-219); Android OAuth clients per signing key (BUILD-RELEASE-2 step 2).
+  > Status: BUILD-RELEASE-2 from eb60ff4 (production iOS 48 + Android 48; staging iOS 1.1.1048 + staging APK for the shoot); legal versions 2026-10-29 in both EAS environments; then SHOOT-1/PREVIEW-1 → SUBMIT-RELEASE-2 by 19 Dec; OPS-PROD-219 after 20 Dec with head 62db2834 (+219_39 if ready).
+  > Ledger: the D node reads ACCEPTED at eb60ff4, pointer BUILD-RELEASE-2 (next ledger commit).
+  > PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38 @ 62db2834; web production site 93dc8fd / dashboard 1a61614.
+  >
+  > D-24s-ACCEPT addendum 1 — the OTA layer after the 1048/49/48 builds: d24s-R3 + d24s-R4 + d24t + d24t-R1
+  > Date: 2026-12-02 11:05 Europe/Berlin
+  > Accepted head: d12-mobile d24 @ 254fe58 (= eb60ff4 + 23 [R3] + 15 [R4] + 26 [d24t] + 7 [d24t-R1], all [OTA-OK]; no native/dependency/config change since eb60ff4 — the native layer of eb60ff4 stands); APK of record C:\jfb\apk_d24t_r1_254fe58.apk (sha256 e51065ac…); staging 219_39 @ bc38f9cd, fully synthetic (OPS-STAGING-CLEAN-1).
+  > Basis: REVIEW-d24s-R3 (REPAIR_REQUIRED P2 5 / P3 2 → R4), REVIEW-d24s-R4 (REPAIR_REQUIRED P2 3 → folded into d24t), REVIEW-d24t (REPAIR_REQUIRED P2 2 / P3 6 → R1), REVIEW-d24t-R1 PASS (P1 0 / P2 0 / P3 2): social sign-up profile step + one-language auth screens; post feed everywhere a grid opens (D-GRID-FEED-2), single Tasks surface, Expenses engine, relics City tab, butterfly, cover without aspect shift/blur, header two resting states, task rows + subtasks (D-TASK-ROW-1), sheets × / ✓, module rows; Memories page from server fields only (D-MEMORIES-1), contextual cover chip (D-COVER-CHIP-1 + addendum), Mekânlar pill, one Pill component everywhere (D-PILL-STYLE-1), persona apply row, detail header without title + artboard 8 v8.1 order, Join dot from the server counter per persona, create-step cover block in five states (D-COVER-STEP-1 + offline addendum) with the gallery-cover root cause and six cover-flow defects fixed, area photos via publicStorageUrl, map sheet + Yol tarifi, hygiene clean.
+  > Carried to d24u (OTA on the staging channel before SHOOT-1; never blocks 50/1050): RD24TR1-01/02 (not-available Memories page a11y label + header/icon row), OQ-D24TR1-1 (chip must not depend on a device location fix), OQ-D24TR1-7 (ended Event must show "Etkinlik anıları", never "Anı bırak"). Carried to 219_40: feed attendees preview + count, venue suggestions, venue mark on threads, task_released, gallery created_at, deletion unlink, anonymised legal rows.
+  > Status: BUILD-RELEASE-2b from 254fe58 (production iOS 50 + Android 50; staging iOS 1.1.1050 + staging APK for the shoot) → the Owner's Apple row on 1050 → d24u → SHOOT-1/PREVIEW-1 → SUBMIT-RELEASE-2 by 19 Dec; OPS-PROD-219 after 20 Dec with head bc38f9cd.
+  > Ledger: the D node reads ACCEPTED at 254fe58, pointer BUILD-RELEASE-2b (next ledger commit).
+  > PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38/39 @ bc38f9cd; web production site 93dc8fd / dashboard 1a61614.
+  >
+  > D-24s-ACCEPT addendum 2 — the pre-shoot OTA layer: d24u + d24u-R1…R5
+  > Date: 2026-12-03 10:45 Europe/Berlin
+  > Accepted head: d12-mobile d24 @ 5e54214 (= 254fe58 [addendum 1] + 6 + 7 + 13 + 3 + 4 + 5 [OTA-OK]; no native/dependency/config change — the 50/1050 native layer stands); proof APK apk_d24u_r5_5e54214.apk (sha256 caf15599…); staging 219_40 @ 02749cf2.
+  > Basis: REVIEW-d24u (P2 1 → R2), REVIEW-d24u-R2 (P2 1 → R3), REVIEW-d24u-R3 (P2 1 → R4), REVIEW-d24u-R4 (P2 1 → R5), REVIEW-d24u-R5 PASS (0/0/0): Memories page and cover chip from participation records only, ended → "Etkinlik anıları"; Keşfet two-segment switch (D-SEGMENT-1); full-name display + username from both names; app language follows the device; client on get_home_feed_events_v7 / dm_get_conversations_v2 (attendee avatars, Mekânlar pill, gallery times); task rows wrap; feed posters without scrim (D-POSTER-SCRIM-2); Pro hosts add tasks from the Join card; the create-step cover block in two windows with the full-screen fit editor and edge-colour fill (D-COVER-STEP-2), photo-only path; every refusal strip a live render of its cause; cover preparation owned by the draft (continues across steps/background/restart; prepare-with-team keeps the cover); Reels white screen fixed; scenario rows (staff vs team member, open tasks publish, assignment in-app notice) proven.
+  > Carried: pinch on a real device = the Owner's row on 1050 after the OTA; OQ-D24UR5-4 (Reels fill colour = the editor's, per edge) → d24v; assignment push to staff assignees, video fit on the media object, Event-media foreign paths on deletion → 219_41; the ~3 s language flash → HOUSEKEEPING-1.
+  > Status: OPS-OTA-STAGING-1 (staging channel publish of 5e54214 + the 201-row stale-notification cleanup) → SHOOT-1 / PREVIEW-1 → SUBMIT-RELEASE-2 (12–15 Dec; the 50 build ships the 254fe58 bundle, this OTA reaches production after approval under D-OTA-1).
+  > Ledger: the D node reads ACCEPTED at 5e54214, pointer OPS-OTA-STAGING-1 (next ledger commit).
+  > PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38/39/40 @ 02749cf2; web production site 93dc8fd / dashboard 1a61614.
+  >
+  > D-24s-ACCEPT addendum 3 — the pre-shoot polish OTA: d24v
+  > Date: 2026-12-03 13:30 Europe/Berlin
+  > Accepted head: d12-mobile d24 @ 2096497 (= 5e54214 [addendum 2] + 6 [OTA-OK]; no native/dependency/config change); proof APK apk_d24v_2096497.apk.
+  > Basis: REVIEW-d24v PASS (0/0/0): Keşfet switch spacing (10 pt), the top rail location-only and identical across segments/filters (D-SUGGEST-RAIL-1 addendum), the venue door row from server fields (D-VENUE-DOOR-1; distance from distance_m), per-edge fill colour identical in editor/still/Reels, Ayarlar › Hakkında (TR/DE/EN, copyable), DE Keşfet labels Events / Orte.
+  > Carried: 219_41 — venue open-now/closing, today's Event count, tags field; venue page DE "Location" strings and the "Etkinlikler ›" behaviour for a venue with neither reservations nor Events → first post-launch OTA; EXPO_PUBLIC_JF_COMMIT set at every OTA publish.
+  > Status: the Owner pushes d24 → OPS-OTA-STAGING-2 (publish 2096497 to the staging channel with the staging switch on and EXPO_PUBLIC_JF_COMMIT=2096497; delete the 22 listed notification rows) → SHOOT-1 on that OTA → SUBMIT-RELEASE-2 (12–15 Dec).
+  > Ledger: the D node reads ACCEPTED at 2096497, pointer OPS-OTA-STAGING-2 (next ledger commit).
+  > PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38/39/40 @ 02749cf2; web production site 93dc8fd / dashboard 1a61614.
+
+- Accepted Mobile heads: eb60ff4 (native layer) -> 254fe58 -> 5e54214 -> d12-mobile d24 `2096497b29a63d648f143dc82a406b249c75cd4b` (row d_24s_accept_20261203_d24s_accept; mobile_accepted_head 82b47ac -> 2096497). D row -> ACCEPTED (Owner) · 2096497 · D-24s-ACCEPT + addenda 1-3: d24s + S4 + R1 + R2 (native layer eb60ff4), d24s-R3 + R4 + d24t + d24t-R1 (254fe58, the 50 / 1050 builds of BUILD-RELEASE-2b), d24u + R1 .. R5 (5e54214), d24v (2096497) · REVIEW-d24v PASS (0/0/0) · on the staging update channel as group 93559d5c (OPS-OTA-STAGING-2); nothing native changes before SUBMIT-RELEASE-2; production OTA only by OPS-PROD-OTA-1 after OPS-PROD-219 (D-LAUNCH-BUILD-3), pointer OPS-OTA-STAGING-2 (as D-24s-ACCEPT addendum 3 writes it ("pointer OPS-OTA-STAGING-2 (next ledger commit)"); OPS-OTA-STAGING-2 ran 2026-12-03 13:37 (group 93559d5c, row ops_ota_staging_2_20261203_ops_ota_staging_2), SHOOT-1 and SHOOT-1b are done; the order since D-LAUNCH-BUILD-3 (3 Dec 18:01): OPS-PROD-219 (5-6 Dec) -> OPS-PROD-OTA-1 (2096497 -> production channel, runtime 1.1.0) -> STORE-COPY-1 -> SUBMIT-RELEASE-2 (target <= 10 Dec); d24w-A / d24w-B per REVIEW-POSTER-1 / D-POSTER-MODEL-1. This row records the acceptances and moves no track pointer). PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38/39/40/40b @ 68026178 (otzfwilsiqrvbpcyahuv); web production site 93dc8fd / dashboard 1a61614; this packet touches the handbook only and ran no staging / production command.
+
+## D-219B-ACCEPT addendum 1 (Owner decision; P track; 2026-12-03 21:15 (Europe/Berlin); recorded 2026-12-03T21:18:35.000Z by JF027-LEDGER-COMMIT-4)
+
+- Source: C:/dev/jf-briefs/D-219B-ACCEPT.txt (SHA-256 C1FC1A1069DE4A53A1D91B30CB5588425E50C689BCB63BD41DFE9D7C67EFCCB0; the file's first part, D-219B-ACCEPT, was recorded by JF027-LEDGER-COMMIT-2), addendum 1 verbatim:
+
+  > D-219B-ACCEPT addendum 1 — 219_40 + 219_40b: the OPS-PROD-219 head
+  > Date: 2026-12-03 21:15 Europe/Berlin
+  > Accepted head: p9-platform 219b @ 68026178 (= bc38f9cd [D-219B-ACCEPT] + 219_40 (02749cf2, manifest #274) + 219_40b (68026178, #275); 028E level 8).
+  > Basis: REVIEW-219B-R6 (P1 1 → R6b), REVIEW-219B-R6b PASS (0/0/0): feed v7 (attendees preview/count), dm v2 + venue suggestions, task_released, gallery created_at, anonymised legal rows (3 y), deletion unlinking foreign-path references + PC-POST-2 operator read, and after 219_40b no join from the token or the request id to a user id after completion (catalog sweep over 311 tables; CHECK constraint on completed requests).
+  > Carried to 219_41: placeholder protection; friend-award pseudonymisation; assignment push to staff assignees; media fit windows (D-POSTER-MODEL-1); venue open-now / today's count / tags; Event-media foreign paths on deletion. OPS-PROD-219 preflight: assert 0 rows in account_deletion_unlinked_refs_v1 before the train (reviewer's observation).
+  > Status: the Owner pushes 219b → OPS-PROD-219 applies 219-A + 219-B + 219_38/39/40/40b to production from this head.
+  > Ledger: the P node reads ACCEPTED at 68026178, pointer OPS-PROD-219 (next ledger commit).
+  > PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38/39/40/40b @ 68026178; web production site 93dc8fd / dashboard 1a61614.
+
+- Accepted Platform head p9-platform 219b `680261781b1f133a0238b8f304175a8b0f79c727` (platform_accepted_head 9a4e7fee -> 68026178). P node -> ACCEPTED (Owner) · 68026178 · D-219B-ACCEPT addendum 1: 219-A + 219-B + R1 .. R6b on staging (219_38/39/40/40b; manifest #275; 028E level 8) · REVIEW-219B-R6b PASS (0/0/0) · the OPS-PROD-219 head · production 218 @ 09f59a03 (OPS-PROD-219 applies 219-A + 219-B + 219_38/39/40/40b from this head, 5-6 Dec per D-LAUNCH-BUILD-3, under D-PROD-TARGET-1; preflight asserts 0 rows in account_deletion_unlinked_refs_v1), pointer OPS-PROD-219. PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38/39/40/40b @ 68026178 (otzfwilsiqrvbpcyahuv); web production site 93dc8fd / dashboard 1a61614; this packet touches the handbook only and ran no staging / production command.
+
+## S-PW-R11c-ACCEPT (Owner decision; S track; 2026-12-02 22:55 (Europe/Berlin); recorded 2026-12-03T21:18:35.000Z by JF027-LEDGER-COMMIT-4)
+
+- Source: C:/dev/jf-briefs/S-PW-R11c-ACCEPT.txt (SHA-256 C676ED9C65A643EC37C9DEAE834C6A7C5CE845C3C637EA0EE5F9BB2ECBB83717), verbatim:
+
+  > S-PW-R11c-ACCEPT — Owner acceptance of web packet S-PW-R11c (JF-CLOSE-027, Track W)
+  > Date: 2026-12-02 22:55 Europe/Berlin
+  > Accepted head: spw-web r11b @ cfb1bc5 (= 93dc8fd [S-PW-R11b-ACCEPT] + 12); not deployed (production site 93dc8fd / dashboard 1a61614 unchanged).
+  > Basis: REVIEW-R11c PASS (0/0/0): hero media slots with placeholder names (D-WEB-HERO-1; reduced-motion/Save-Data → poster; 3 MiB build guard), dashboard §8 area covers 4:5 + "Alan fotoğrafı" readiness row, İptal from `can_cancel` only, one ErrorNotice (codes muted), venue type clear, `/` routing by persona with stale-cookie fallback, Event page mobile LCP 5.2 s → 1.8 s (edge-drawn hero, hand-over 1.19 s), Home mobile LCP +214 ms accepted (poster = LCP element, ≤ 2.5 s), bundles clean.
+  > Carried: OQ-R11C-1 legal dates (Owner/legal: re-issue the 27.10 terms/privacy as 29.10 before OPS-WEB-16); the 218-path İptal derivation in the venue reservation row goes with the 219 flag removal (HOUSEKEEPING / post-OPS-PROD-219); OPS-WEB-16 re-measures Home LCP with the real poster (edge hero only if > 2.5 s).
+  > Status: OPS-WEB-16 after SHOOT-1 (real media assets + deploy site and dashboard; flags on); OPS-WEB-16b at launch (store links live).
+  > Ledger: the S-PW node reads ACCEPTED at cfb1bc5, pointer OPS-WEB-16 (next ledger commit).
+  > PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38/39/40 @ 02749cf2; web production site 93dc8fd / dashboard 1a61614.
+
+- Accepted Web head spw-web r11b `cfb1bc59f9955a08a567687d7e731462341ecae9` (web_accepted_head 93dc8fd -> cfb1bc5), not deployed. S node -> ACCEPTED (Owner) · cfb1bc5 · S-PW-R11c (REVIEW-R11c PASS, P1 0 · P2 0 · P3 0) · not deployed: public site 93dc8fd / dashboard 1a61614 unchanged until OPS-WEB-16 (after SHOOT-1: real media assets, deploy site and dashboard, flags on); OPS-WEB-16b at launch (store links live), pointer OPS-WEB-16. production_web 93dc8fd / 1a61614 unchanged (verified, not written). PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38/39/40/40b @ 68026178 (otzfwilsiqrvbpcyahuv); web production site 93dc8fd / dashboard 1a61614; this packet touches the handbook only and ran no staging / production command.
+
+## RULINGS-46 rulings of 1 - 3 Dec 2026 (Owner rulings; recorded 2026-12-03T21:18:35.000Z by JF027-LEDGER-COMMIT-4 as titles + dates; the text is in C:/dev/jf-briefs/RULINGS-46.md, SHA-256 FFC2817DB056B411FA078E651196FF8339D44B174924B10960C4B5648D17DE24, copied into the handbook as release/joinfolk-v3-closure/docs/rulings/RULINGS-46.md, SHA-256 E7A32F68E02E29840333FF06EB8B40AFD6494A5B0AEAAD186D5465DB56F32386; the copy names APPLE_SIGNIN_KEY_ID instead of copying its value (a C:/dev/.secrets value), every other byte verbatim; not new decisions)
+
+- **D-COVER-STEP-1** (1 Dec 2026, 22:50): create flow step 1 media block (Kroki v8.4 artboard 14); addenda: offline state (2 Dec 08:45).
+- **D-COVER-STEP-2** (2 Dec 2026, 16:05): two windows (Video 9:16, Kapak 4:5) with the full-screen fit editor; addenda 16:11 (fit to frame, edge-colour fill), 16:22 (the page is the frame).
+- **D-COVER-STEP-3** (3 Dec 2026, 20:25): the create media step, final shape (replaces the two-window layout of D-COVER-STEP-2).
+- **D-POSTER-MODEL-1** (3 Dec 2026, 20:42): the poster model: one source media + Reels 9:16 and Cover 4:5 window records on the media object (219_41); refines D-COVER-STEP-3.
+- **D-SEGMENT-1** (2 Dec 2026, 12:50): the Keşfet Events / Venues control stays a two-segment sliding switch (in the section "d24u done (2 Dec 2026, 11:54)").
+- **D-VENUE-DOOR-1** (3 Dec 2026, 11:30): the Mekânlar row is a venue door, from the venue surface fields (with the pre-shoot polish -> d24v).
+- **D-PILL-STYLE-1** (1 Dec 2026, 20:50): one pill style (Keşfet / Senin için) on every tab (in the section "Owner walk 2 (1 Dec 2026, 20:50)"; restated 21:00 under D-COVER-CHIP-1).
+- **D-MACHINE-IDLE-5** (2 Dec 2026, 14:45): during an emulator packet the Docker engine is stopped; platform packets with a local chain run before or after, never alongside.
+- **D-PROD-TARGET-1** (3 Dec 2026, 21:15): production is a command target only inside OPS-PROD-219 (and later OPS-PROD-* packets issued by name), backup P first, train proven on a restore (in the section "REVIEW-219B-R6b PASS -> D-219B-ACCEPT addendum 1 at 68026178").
+- **D-LAUNCH-BUILD-3** (3 Dec 2026, 18:01): plan pulled forward: OPS-PROD-219 5-6 Dec, then OPS-PROD-OTA-1; 50 never submitted before OPS-PROD-219; SUBMIT-RELEASE-2 target <= 10 Dec.
+- **D-WEB-HERO-1** (2 Dec 2026, 19:08): the site hero plays the SHOOT-1 promo video (9:16, muted, loop; poster on reduced motion / data saver); Pages static files; placeholders in S-PW-R11c.
+
+- Every RULINGS-46 section after "D-SOCIAL-LOGIN-1 revised (1 Dec 2026, 08:10)" (the last one LEDGER-COMMIT-3 copied), by heading, in the handbook copy:
+
+  - D-24s-ACCEPT (1 Dec 2026, 12:25)
+  - BUILD-RELEASE-2 notes (1 Dec 2026, 13:15)
+  - BUILD-RELEASE-2 Owner rows (1 Dec 2026, 13:50)
+  - Owner walk on 1048 (1 Dec 2026, 14:25) — four rulings/findings → d24s-R3 addendum
+  - D-219B-R5 (1 Dec 2026, 14:30) — 219_39 on staging; OPS-PROD-219 head ddffd17d
+  - D-RELIC-CITY-1 (1 Dec 2026, 14:40)
+  - D-POST-BUTTERFLY-1 (1 Dec 2026, 15:30)
+  - Detail cover load (1 Dec 2026, 15:35)
+  - Shoot data hygiene (1 Dec 2026, 16:00)
+  - D-TASK-ROW-1 (1 Dec 2026, 16:10)
+  - Venue area covers (1 Dec 2026, 16:25)
+  - OPS-STAGING-CLEAN-1 (1 Dec 2026, 18:30) — staging fully synthetic
+  - REVIEW-d24s-R3 rulings (1 Dec 2026, 19:10) → d24s-R4
+  - D-MEMORIES-1 (1 Dec 2026, 20:25)
+  - Owner walk 2 (1 Dec 2026, 20:50) → d24t
+  - Apple review status inquiry (1 Dec 2026, 21:31)
+  - Kroki v8.3 (1 Dec 2026, 22:40)
+  - D-COVER-STEP-1 — create flow step 1 media block (1 Dec 2026, 22:50; Kroki v8.4 artboard 14)
+  - REVIEW-d24s-R4 verdict (1 Dec 2026, 23:05) → folded into d24t
+  - d24t done (2 Dec 2026, 03:19) → REVIEW-d24t
+  - REVIEW-d24t verdict (2 Dec 2026, 08:45) → d24t-R1
+  - d24t-R1 done (2 Dec 2026, 09:54) → REVIEW-d24t-R1
+  - REVIEW-d24t-R1 PASS → D-24s-ACCEPT addendum 1 at 254fe58 (2 Dec 2026, 11:05)
+  - d24u done (2 Dec 2026, 11:54) → d24u-R1
+  - d24u-R1 done (2 Dec 2026, 13:44) → REVIEW-d24u
+  - BUILD-RELEASE-2b built (2 Dec 2026, 13:01)
+  - D-MACHINE-IDLE-5 (2 Dec 2026, 14:45)
+  - D-TASK-ASSIGN-2 + D-TASK-REPORT-1 (2 Dec 2026, 15:10) → d24u-R2
+  - P9-R21-R6 (219_40) applied on staging (2 Dec 2026, 15:30) — partial bridge
+  - REVIEW-219B-R6 rulings (2 Dec 2026, 15:35)
+  - REVIEW-d24u verdict (2 Dec 2026, 15:33) → d24u-R2
+  - D-COVER-STEP-2 + R2-4 (2 Dec 2026, 16:05; Kroki v8.5 artboard 14) → d24u-R2
+  - REVIEW-219B-R6 verdict (2 Dec 2026, 16:13) → P9-R21-R6b
+  - d24u-R2 done (2 Dec 2026, 18:57) → REVIEW-d24u-R2
+  - D-WEB-HERO-1 (2 Dec 2026, 19:08) → S-PW-R11c
+  - REVIEW-d24u-R2 verdict (2 Dec 2026, 20:21) → d24u-R3
+  - d24u-R3 done (2 Dec 2026, 21:10) → REVIEW-d24u-R3
+  - REVIEW-d24u-R3 verdict (2 Dec 2026, 21:57) → d24u-R4
+  - REVIEW-R11c rulings (2 Dec 2026, 22:05)
+  - REVIEW-R11c PASS → S-PW-R11c-ACCEPT at cfb1bc5 (2 Dec 2026, 22:55)
+  - d24u-R4 done (2 Dec 2026, 23:49) → REVIEW-d24u-R4
+  - REVIEW-d24u-R4 verdict (3 Dec 2026, 07:59) → d24u-R5
+  - d24u-R5 done (3 Dec 2026, 09:54) → REVIEW-d24u-R5
+  - REVIEW-d24u-R5 PASS → D-24s-ACCEPT addendum 2 at 5e54214 (3 Dec 2026, 10:45)
+  - OPS-OTA-STAGING-1 done (3 Dec 2026, 11:18)
+  - D-VENUE-DOOR-1 + pre-shoot polish (3 Dec 2026, 11:30) → d24v
+  - d24v done (3 Dec 2026, 12:38) → REVIEW-d24v
+  - REVIEW-d24v PASS → D-24s-ACCEPT addendum 3 at 2096497 (3 Dec 2026, 13:30)
+  - OPS-OTA-STAGING-2 done (3 Dec 2026, 13:37) — Owner device row Passed (13:36)
+  - SHOOT-1 progress (3 Dec 2026, 14:38) — TR Android done; Owner TR iPhone round next
+  - D-LAUNCH-BUILD-3 (3 Dec 2026, 18:01) — plan pulled forward
+  - SHOOT-1 done (3 Dec 2026, 19:46)
+  - D-COVER-STEP-3 (3 Dec 2026, 20:25) — the create media step, final shape (replaces the two-window layout of D-COVER-STEP-2)
+  - REVIEW-219B-R6b rulings (3 Dec 2026, 20:35)
+  - D-POSTER-MODEL-1 (3 Dec 2026, 20:42) — the poster model (refines D-COVER-STEP-3)
+  - REVIEW-219B-R6b PASS → D-219B-ACCEPT addendum 1 at 68026178 (3 Dec 2026, 21:15)
+  - REVIEW-POSTER-1 report (3 Dec 2026, 21:49) → d24w-A tonight; 219_41 + d24w-B + S-PW-R11d later
+
+## D-027-LEDGER-COMMIT-4 (records note, not an Owner decision; X track; 2026-12-03T21:18:35.000Z)
+
+- Brief: C:/dev/jf-briefs/LEDGER-COMMIT-4.md (SHA-256 860ACCD2AD7A18CC2AA66A348747A57B1460C88B715B9C0B38061CCCC3AC9F07). One records session, 0 sub-agents.
+- Step 1: every uncommitted hunk attributed: the live-write chain from 47570bb to the working tree is continuous, each link one packet's own before/after copy or OWN_HUNKS.diff (byte-exact). Six packets outside the brief's list (REVIEW-d24s-R1, d24s-R2, REVIEW-d24s-R2, BUILD-RELEASE-2, P9-R21-R5 of 1 Dec; REVIEW-POSTER-1 of 3 Dec 21:48) are included on the Owner's answer.
+- D-24s-ACCEPT + addenda 1-3, D-219B-ACCEPT addendum 1 and S-PW-R11c-ACCEPT recorded; 11 rulings recorded by title and date; RULINGS-46.md copied to release/joinfolk-v3-closure/docs/rulings/RULINGS-46.md; every packet since LEDGER-COMMIT-3 already had its EVIDENCE entry (39 checked).
+- The ledger stack is committed as one local commit (no push; 10_Status/ not staged). PRODUCTION APPLIED through 218 @ 09f59a03; staging at 219-A + 219-B + 219_38/39/40/40b @ 68026178 (otzfwilsiqrvbpcyahuv); web production site 93dc8fd / dashboard 1a61614; this packet touches the handbook only and ran no staging / production command.
