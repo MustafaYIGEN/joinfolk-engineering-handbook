@@ -533,3 +533,21 @@ PD-006 is operator-accepted and bound: new JoinFolk event videos use the managed
 Cloudflare Stream is not yet production-active. Production enablement remains blocked on the intended provider account and owner binding, plan/cost approval, least-privilege API token, webhook secret and callback registration, the hash-bound migration/functions/mobile release projection, provider smoke testing, disposable event-video lifecycle/delete UAT, and the Item11 processor/DPA review at legal-entity maturity. Item11 remains `BLOCKED_EXTERNAL_DEPENDENCY_LEGAL_ENTITY_FORMATION_AND_LEGAL_REVIEW`.
 
 All four Wave V2-01 assigned P0s now have local remediation and require production verification. The next gate is a hash-bound scoped Wave01 production release projection that excludes unrelated parked Item11 source-ahead work. Wave V2-02 has not started.
+
+## 49. Launch Completion V2 Wave01 Scoped Release Projection Freeze
+
+Wave V2-01 remains locally closed at 4/4 assigned P0 remediations; every issue remains `LOCAL_REMEDIATION_PASS_PRODUCTION_VERIFY_REQUIRED`. No production verification is claimed.
+
+The production release source is frozen as canonical-repository Git refs built from the immutable Item10 production bases, never from the source-ahead development heads. Two safe release units are defined: a non-video unit for `FUNC-MEMORY-001`, `FUNC-TICKET-001`, and `PRIVACY-PROFILE-001`; and a full Wave01 Event Visual roll-forward that preserves the non-video mobile changes while adding `EVENT-VISUAL-001`. The grouping reflects the whole-bundle EAS update boundary and prevents later issue-only bundles from overwriting earlier remediations. Web has no Wave01 delta and requires no release unit.
+
+Parked Item11 commits and files, Item12 CI-only changes, Item13 tooling, unrelated tests, evidence, scratch, and later-wave work are absent from the projected trees. The profile ACL and Event Visual migrations are separate files; the Event Visual migration contains no Item11 legal-acceptance schema. Both projected trees were generated twice from the same declared inputs with identical results, and projected typechecks, platform builds, unsigned Android exports, and 55 targeted tests pass.
+
+Cloudflare Stream production enablement remains operationally unbound: Stream/account ownership, plan/cost approval, least-privilege API token, webhook signing secret, and provider callback registration still require operator action. The callback code route, server-authorized direct upload, bounded polling recovery, and retryable delete propagation are implemented locally. Explicitly authorized pre-release technical testing may proceed later under an operator-controlled account, but public launch legal/DPA processor binding remains incomplete while Item11 is blocked.
+
+This freeze grants no production authority. Database/Edge/mobile deployment and production UAT require a subsequent explicit authorization bound to the frozen manifest hashes. No production connection, migration apply, Edge deployment, Cloudflare call, EAS update, or production UAT occurred, and Wave V2-02 has not begun.
+
+## 50. Launch Completion V2 Wave01 Non-Video Production Partial State
+
+The hash-bound non-video authorization was consumed. Its exact production prewrite passed, and the sole authorized profile-visibility migration committed and passed immediate read-only postverification. Item11 and Event Visual remained excluded; no Edge, web, Cloudflare, or unrelated migration deployment occurred.
+
+The EAS phase failed closed before publication because the read-only production-branch prelist was invoked outside the frozen mobile project working directory. No EAS update was sent, and the three UAT contracts were not executed. The gate is single-attempt, so no retry occurred. All three non-video issues remain `LOCAL_REMEDIATION_PASS_PRODUCTION_VERIFY_REQUIRED`. A separate explicit EAS-only continuation authorization is required and must not rerun the committed migration. See `10_Status/Wave01NonVideoProductionPartialState.md`.
